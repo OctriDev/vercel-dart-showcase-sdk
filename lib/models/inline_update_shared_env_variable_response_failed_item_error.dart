@@ -57,57 +57,81 @@ class UpdateSharedEnvVariableResponseFailedItemError implements SdkJsonModel {
     Object? project = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateSharedEnvVariableResponseFailedItemError(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String?,
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    envVarId: identical(envVarId, sdkOmittedValue) ? this.envVarId : envVarId as String?,
-    envVarKey: identical(envVarKey, sdkOmittedValue) ? this.envVarKey : envVarKey as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    link: identical(link, sdkOmittedValue) ? this.link : link as String?,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as UpdateSharedEnvVariableResponseFailedItemErrorTarget?,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as UpdateSharedEnvVariableResponseFailedItemErrorValue?,
-  );
+  }) =>
+      UpdateSharedEnvVariableResponseFailedItemError(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as String?,
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        envVarId: identical(envVarId, sdkOmittedValue)
+            ? this.envVarId
+            : envVarId as String?,
+        envVarKey: identical(envVarKey, sdkOmittedValue)
+            ? this.envVarKey
+            : envVarKey as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        link: identical(link, sdkOmittedValue) ? this.link : link as String?,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target as UpdateSharedEnvVariableResponseFailedItemErrorTarget?,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value as UpdateSharedEnvVariableResponseFailedItemErrorValue?,
+      );
 
-  factory UpdateSharedEnvVariableResponseFailedItemError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSharedEnvVariableResponseFailedItemError(
-    action: json['action'] as String?,
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    envVarId: json['envVarId'] as String?,
-    envVarKey: json['envVarKey'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    key: json['key'] as String?,
-    link: json['link'] as String?,
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    project: json['project'] as String?,
-    target: json['target'] != null
-      ? UpdateSharedEnvVariableResponseFailedItemErrorTarget.fromJson(json['target'])
-      : null,
-    value: json['value'] != null ? UpdateSharedEnvVariableResponseFailedItemErrorValue.fromJson(json['value']) : null,
-  ), json);
+  factory UpdateSharedEnvVariableResponseFailedItemError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSharedEnvVariableResponseFailedItemError(
+            action: json['action'] as String?,
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            envVarId: json['envVarId'] as String?,
+            envVarKey: json['envVarKey'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            key: json['key'] as String?,
+            link: json['link'] as String?,
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            project: json['project'] as String?,
+            target: json['target'] != null
+                ? UpdateSharedEnvVariableResponseFailedItemErrorTarget.fromJson(
+                    json['target'])
+                : null,
+            value: json['value'] != null
+                ? UpdateSharedEnvVariableResponseFailedItemErrorValue.fromJson(
+                    json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value,
-    'code': code,
-    if (envVarId case final value?) 'envVarId': value,
-    if (envVarKey case final value?) 'envVarKey': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (key case final value?) 'key': value,
-    if (link case final value?) 'link': value,
-    'message': message,
-    if (project case final value?) 'project': value,
-    if (target case final value?) 'target': value.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        if (action case final value?) 'action': value,
+        'code': code,
+        if (envVarId case final value?) 'envVarId': value,
+        if (envVarKey case final value?) 'envVarKey': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (key case final value?) 'key': value,
+        if (link case final value?) 'link': value,
+        'message': message,
+        if (project case final value?) 'project': value,
+        if (target case final value?) 'target': value.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 class UpdateSharedEnvVariableResponseFailedItem implements SdkJsonModel {
@@ -115,71 +139,98 @@ class UpdateSharedEnvVariableResponseFailedItem implements SdkJsonModel {
 
   const UpdateSharedEnvVariableResponseFailedItem({required this.error});
 
-  UpdateSharedEnvVariableResponseFailedItem Function({
-    UpdateSharedEnvVariableResponseFailedItemError error
-  }) get copyWith => _copyWith;
+  UpdateSharedEnvVariableResponseFailedItem Function(
+          {UpdateSharedEnvVariableResponseFailedItemError error})
+      get copyWith => _copyWith;
 
   UpdateSharedEnvVariableResponseFailedItem _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => UpdateSharedEnvVariableResponseFailedItem(
-    error: identical(error, sdkOmittedValue) ? this.error : error as UpdateSharedEnvVariableResponseFailedItemError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      UpdateSharedEnvVariableResponseFailedItem(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as UpdateSharedEnvVariableResponseFailedItemError,
+      );
 
-  factory UpdateSharedEnvVariableResponseFailedItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSharedEnvVariableResponseFailedItem(
-    error: sdkRequired<UpdateSharedEnvVariableResponseFailedItemError>(
-      json['error'] != null
-        ? UpdateSharedEnvVariableResponseFailedItemError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory UpdateSharedEnvVariableResponseFailedItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSharedEnvVariableResponseFailedItem(
+            error: sdkRequired<UpdateSharedEnvVariableResponseFailedItemError>(
+              json['error'] != null
+                  ? UpdateSharedEnvVariableResponseFailedItemError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 class UpdateSharedEnvVariableResponseUpdatedItem implements SdkJsonModel {
   /// whether or not this env varible applies to custom environments
-  final UpdateSharedEnvVariableResponseUpdatedItemApplyToAllCustomEnvironments? applyToAllCustomEnvironments;
+  final UpdateSharedEnvVariableResponseUpdatedItemApplyToAllCustomEnvironments?
+      applyToAllCustomEnvironments;
+
   /// A user provided comment that describes what this Shared Env Var is for.
   final String? comment;
+
   /// The date when the Shared Env Var was created.
   final String? created;
+
   /// Timestamp for when the Shared Env Var was created.
   final double? createdAt;
+
   /// The unique identifier of the user who created the Shared Env Var.
   final String? createdBy;
+
   /// The custom environment IDs that this Shared Env Var is scoped to.
   final List<String>? customEnvironmentIds;
+
   /// whether or not this env variable is decrypted
   final UpdateSharedEnvVariableResponseUpdatedItemDecrypted? decrypted;
+
   /// Timestamp for when the Shared Env Var was (soft) deleted.
   final double? deletedAt;
+
   /// The unique identifier of the user who deleted the Shared Env Var.
   final String? deletedBy;
+
   /// The unique identifier of the Shared Env Var.
   final String? id;
+
   /// The name of the Shared Env Var.
   final String? key;
+
   /// The last editor full name or username.
   final String? lastEditedByDisplayName;
+
   /// Typed representation of the `UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal` API schema.
-  final UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal? lastEditedByPrincipal;
+  final UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal?
+      lastEditedByPrincipal;
+
   /// The unique identifier of the owner (team) the Shared Env Var was created for.
   final String? ownerId;
+
   /// The unique identifiers of the projects which the Shared Env Var is linked to.
   final List<String>? projectId;
+
   /// environments this env variable targets
   final List<UpdateSharedEnvVariableResponseUpdatedItemTargetItem>? target;
+
   /// The type of this cosmos doc instance, if blank, assume secret.
   final UpdateSharedEnvVariableResponseUpdatedItemType? type;
+
   /// Timestamp for when the Shared Env Var was last updated.
   final double? updatedAt;
+
   /// The unique identifier of the user who last updated the Shared Env Var.
   final String? updatedBy;
+
   /// The value of the Shared Env Var.
   final String? value;
 
@@ -207,7 +258,8 @@ class UpdateSharedEnvVariableResponseUpdatedItem implements SdkJsonModel {
   });
 
   UpdateSharedEnvVariableResponseUpdatedItem Function({
-    UpdateSharedEnvVariableResponseUpdatedItemApplyToAllCustomEnvironments? applyToAllCustomEnvironments,
+    UpdateSharedEnvVariableResponseUpdatedItemApplyToAllCustomEnvironments?
+        applyToAllCustomEnvironments,
     String? comment,
     String? created,
     double? createdAt,
@@ -219,7 +271,8 @@ class UpdateSharedEnvVariableResponseUpdatedItem implements SdkJsonModel {
     String? id,
     String? key,
     String? lastEditedByDisplayName,
-    UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal? lastEditedByPrincipal,
+    UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal?
+        lastEditedByPrincipal,
     String? ownerId,
     List<String>? projectId,
     List<UpdateSharedEnvVariableResponseUpdatedItemTargetItem>? target,
@@ -250,114 +303,170 @@ class UpdateSharedEnvVariableResponseUpdatedItem implements SdkJsonModel {
     Object? updatedAt = sdkOmittedValue,
     Object? updatedBy = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateSharedEnvVariableResponseUpdatedItem(
-    applyToAllCustomEnvironments: identical(
-      applyToAllCustomEnvironments,
-      sdkOmittedValue,
-    )
-      ? this.applyToAllCustomEnvironments
-      : applyToAllCustomEnvironments as UpdateSharedEnvVariableResponseUpdatedItemApplyToAllCustomEnvironments?,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    created: identical(created, sdkOmittedValue) ? this.created : created as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as UpdateSharedEnvVariableResponseUpdatedItemDecrypted?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deletedBy: identical(deletedBy, sdkOmittedValue) ? this.deletedBy : deletedBy as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    lastEditedByDisplayName: identical(
-      lastEditedByDisplayName,
-      sdkOmittedValue,
-    ) ? this.lastEditedByDisplayName : lastEditedByDisplayName as String?,
-    lastEditedByPrincipal: identical(
-      lastEditedByPrincipal,
-      sdkOmittedValue,
-    )
-      ? this.lastEditedByPrincipal
-      : lastEditedByPrincipal as UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as List<String>?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as List<UpdateSharedEnvVariableResponseUpdatedItemTargetItem>?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateSharedEnvVariableResponseUpdatedItemType?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      UpdateSharedEnvVariableResponseUpdatedItem(
+        applyToAllCustomEnvironments: identical(
+          applyToAllCustomEnvironments,
+          sdkOmittedValue,
+        )
+            ? this.applyToAllCustomEnvironments
+            : applyToAllCustomEnvironments
+                as UpdateSharedEnvVariableResponseUpdatedItemApplyToAllCustomEnvironments?,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as UpdateSharedEnvVariableResponseUpdatedItemDecrypted?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deletedBy: identical(deletedBy, sdkOmittedValue)
+            ? this.deletedBy
+            : deletedBy as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        lastEditedByDisplayName: identical(
+          lastEditedByDisplayName,
+          sdkOmittedValue,
+        )
+            ? this.lastEditedByDisplayName
+            : lastEditedByDisplayName as String?,
+        lastEditedByPrincipal: identical(
+          lastEditedByPrincipal,
+          sdkOmittedValue,
+        )
+            ? this.lastEditedByPrincipal
+            : lastEditedByPrincipal
+                as UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as List<String>?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target
+                as List<UpdateSharedEnvVariableResponseUpdatedItemTargetItem>?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateSharedEnvVariableResponseUpdatedItemType?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory UpdateSharedEnvVariableResponseUpdatedItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSharedEnvVariableResponseUpdatedItem(
-    applyToAllCustomEnvironments: json['applyToAllCustomEnvironments'] != null
-      ? UpdateSharedEnvVariableResponseUpdatedItemApplyToAllCustomEnvironments.fromJson(
-      json['applyToAllCustomEnvironments'] as bool
-    ) : null,
-    comment: json['comment'] as String?,
-    created: json['created'] as String?,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? UpdateSharedEnvVariableResponseUpdatedItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deletedBy: json['deletedBy'] as String?,
-    id: json['id'] as String?,
-    key: json['key'] as String?,
-    lastEditedByDisplayName: json['lastEditedByDisplayName'] as String?,
-    lastEditedByPrincipal: json['lastEditedByPrincipal'] != null
-      ? UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal.fromJson(json['lastEditedByPrincipal'])
-      : null,
-    ownerId: json['ownerId'] as String?,
-    projectId: (json['projectId'] as List?)?.map((e) => e as String).toList(),
-    target: (json['target'] as List?)?.map(
-      (e) => UpdateSharedEnvVariableResponseUpdatedItemTargetItem.fromJson(e as String)
-    ).toList(),
-    type: json['type'] != null ? UpdateSharedEnvVariableResponseUpdatedItemType.fromJson(json['type'] as String) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: json['value'] as String?,
-  ), json);
+  factory UpdateSharedEnvVariableResponseUpdatedItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSharedEnvVariableResponseUpdatedItem(
+            applyToAllCustomEnvironments: json[
+                        'applyToAllCustomEnvironments'] !=
+                    null
+                ? UpdateSharedEnvVariableResponseUpdatedItemApplyToAllCustomEnvironments
+                    .fromJson(json['applyToAllCustomEnvironments'] as bool)
+                : null,
+            comment: json['comment'] as String?,
+            created: json['created'] as String?,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? UpdateSharedEnvVariableResponseUpdatedItemDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deletedBy: json['deletedBy'] as String?,
+            id: json['id'] as String?,
+            key: json['key'] as String?,
+            lastEditedByDisplayName: json['lastEditedByDisplayName'] as String?,
+            lastEditedByPrincipal: json['lastEditedByPrincipal'] != null
+                ? UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal
+                    .fromJson(json['lastEditedByPrincipal'])
+                : null,
+            ownerId: json['ownerId'] as String?,
+            projectId:
+                (json['projectId'] as List?)?.map((e) => e as String).toList(),
+            target: (json['target'] as List?)
+                ?.map((e) =>
+                    UpdateSharedEnvVariableResponseUpdatedItemTargetItem
+                        .fromJson(e as String))
+                .toList(),
+            type: json['type'] != null
+                ? UpdateSharedEnvVariableResponseUpdatedItemType.fromJson(
+                    json['type'] as String)
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (applyToAllCustomEnvironments case final value?) 'applyToAllCustomEnvironments': value.toJson(),
-    if (comment case final value?) 'comment': value,
-    if (created case final value?) 'created': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (deletedAt case final value?) 'deletedAt': value,
-    if (deletedBy case final value?) 'deletedBy': value,
-    if (id case final value?) 'id': value,
-    if (key case final value?) 'key': value,
-    if (lastEditedByDisplayName case final value?) 'lastEditedByDisplayName': value,
-    if (lastEditedByPrincipal case final value?) 'lastEditedByPrincipal': value.toJson(),
-    if (ownerId case final value?) 'ownerId': value,
-    if (projectId case final value?) 'projectId': value,
-    if (target case final value?) 'target': value.map((item) => item.toJson()).toList(),
-    if (type case final value?) 'type': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    if (value case final value?) 'value': value,
-  };
+        if (applyToAllCustomEnvironments case final value?)
+          'applyToAllCustomEnvironments': value.toJson(),
+        if (comment case final value?) 'comment': value,
+        if (created case final value?) 'created': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (deletedAt case final value?) 'deletedAt': value,
+        if (deletedBy case final value?) 'deletedBy': value,
+        if (id case final value?) 'id': value,
+        if (key case final value?) 'key': value,
+        if (lastEditedByDisplayName case final value?)
+          'lastEditedByDisplayName': value,
+        if (lastEditedByPrincipal case final value?)
+          'lastEditedByPrincipal': value.toJson(),
+        if (ownerId case final value?) 'ownerId': value,
+        if (projectId case final value?) 'projectId': value,
+        if (target case final value?)
+          'target': value.map((item) => item.toJson()).toList(),
+        if (type case final value?) 'type': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        if (value case final value?) 'value': value,
+      };
 }
 
 class UpdateSharedEnvVariableResponse implements SdkJsonModel {
   final List<UpdateSharedEnvVariableResponseFailedItem> failed;
   final List<UpdateSharedEnvVariableResponseUpdatedItem> updated;
 
-  const UpdateSharedEnvVariableResponse({required this.failed, required this.updated});
+  const UpdateSharedEnvVariableResponse(
+      {required this.failed, required this.updated});
 
   UpdateSharedEnvVariableResponse Function({
     List<UpdateSharedEnvVariableResponseFailedItem> failed,
@@ -367,38 +476,51 @@ class UpdateSharedEnvVariableResponse implements SdkJsonModel {
   UpdateSharedEnvVariableResponse _copyWith({
     Object? failed = sdkOmittedValue,
     Object? updated = sdkOmittedValue,
-  }) => UpdateSharedEnvVariableResponse(
-    failed: identical(
-      failed,
-      sdkOmittedValue,
-    ) ? this.failed : failed as List<UpdateSharedEnvVariableResponseFailedItem>,
-    updated: identical(
-      updated,
-      sdkOmittedValue,
-    ) ? this.updated : updated as List<UpdateSharedEnvVariableResponseUpdatedItem>,
-  );
+  }) =>
+      UpdateSharedEnvVariableResponse(
+        failed: identical(
+          failed,
+          sdkOmittedValue,
+        )
+            ? this.failed
+            : failed as List<UpdateSharedEnvVariableResponseFailedItem>,
+        updated: identical(
+          updated,
+          sdkOmittedValue,
+        )
+            ? this.updated
+            : updated as List<UpdateSharedEnvVariableResponseUpdatedItem>,
+      );
 
   factory UpdateSharedEnvVariableResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSharedEnvVariableResponse(
-    failed: sdkRequired<List<UpdateSharedEnvVariableResponseFailedItem>>(
-      (json['failed'] as List?)?.map(
-        (e) => UpdateSharedEnvVariableResponseFailedItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'failed',
-    ),
-    updated: sdkRequired<List<UpdateSharedEnvVariableResponseUpdatedItem>>(
-      (json['updated'] as List?)?.map(
-        (e) => UpdateSharedEnvVariableResponseUpdatedItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'updated',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UpdateSharedEnvVariableResponse(
+            failed:
+                sdkRequired<List<UpdateSharedEnvVariableResponseFailedItem>>(
+              (json['failed'] as List?)
+                  ?.map((e) =>
+                      UpdateSharedEnvVariableResponseFailedItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'failed',
+            ),
+            updated:
+                sdkRequired<List<UpdateSharedEnvVariableResponseUpdatedItem>>(
+              (json['updated'] as List?)
+                  ?.map((e) =>
+                      UpdateSharedEnvVariableResponseUpdatedItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'updated',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'failed': failed.map((item) => item.toJson()).toList(),
-    'updated': updated.map((item) => item.toJson()).toList(),
-  };
+        'failed': failed.map((item) => item.toJson()).toList(),
+        'updated': updated.map((item) => item.toJson()).toList(),
+      };
 }
 
 class DeleteSharedEnvVariableRequestBody implements SdkJsonModel {
@@ -407,19 +529,27 @@ class DeleteSharedEnvVariableRequestBody implements SdkJsonModel {
 
   const DeleteSharedEnvVariableRequestBody({required this.ids});
 
-  DeleteSharedEnvVariableRequestBody Function({List<String> ids}) get copyWith => _copyWith;
+  DeleteSharedEnvVariableRequestBody Function({List<String> ids})
+      get copyWith => _copyWith;
 
-  DeleteSharedEnvVariableRequestBody _copyWith({Object? ids = sdkOmittedValue}) => DeleteSharedEnvVariableRequestBody(
-    ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>,
-  );
+  DeleteSharedEnvVariableRequestBody _copyWith(
+          {Object? ids = sdkOmittedValue}) =>
+      DeleteSharedEnvVariableRequestBody(
+        ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>,
+      );
 
-  factory DeleteSharedEnvVariableRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteSharedEnvVariableRequestBody(
-    ids: sdkRequired<List<String>>((json['ids'] as List?)?.map((e) => e as String).toList(), 'ids'),
-  ), json);
+  factory DeleteSharedEnvVariableRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteSharedEnvVariableRequestBody(
+            ids: sdkRequired<List<String>>(
+                (json['ids'] as List?)?.map((e) => e as String).toList(),
+                'ids'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ids': ids,
-  };
+        'ids': ids,
+      };
 }

@@ -5,76 +5,86 @@ part of 'integrations_create_integration_store.dart';
 
 // integrations_create_integration_store domain models
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 sealed class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden();
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden.fromJson(
+      Object? json) {
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObjectModel(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetFalse(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetWithFalse.fromJson(json as bool)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetWithFalse
+              .fromJson(json as bool));
     } catch (_) {}
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPreset(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetWithCreate.fromJson(json as String)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetWithCreate
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden"
-    );
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObjectModel
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObject
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetFalse
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetWithFalse value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetFalse(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetWithFalse
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetFalse(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPreset
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetWithCreate value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPreset(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHidden {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPresetWithCreate
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiHiddenPreset(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -8,27 +8,41 @@ part of 'user.dart';
 class UserEventPayloadWithIsDowngradeWithoutActorId implements SdkJsonModel {
   /// Whether the plan change was system-initiated rather than human-initiated.
   final UserEventPayloadWithIsDowngradeWithoutActorIdAutomated? automated;
+
   /// Optional enumerated value serialized in the `isDowngrade` wire field.
   final UserEventPayloadWithIsDowngradeWithoutActorIdIsDowngrade? isDowngrade;
+
   /// Optional enumerated value serialized in the `isReactivate` wire field.
   final UserEventPayloadWithIsDowngradeWithoutActorIdIsReactivate? isReactivate;
+
   /// Optional enumerated value serialized in the `isTrialUpgrade` wire field.
-  final UserEventPayloadWithIsDowngradeWithoutActorIdIsTrialUpgrade? isTrialUpgrade;
+  final UserEventPayloadWithIsDowngradeWithoutActorIdIsTrialUpgrade?
+      isTrialUpgrade;
+
   /// Required `string` value serialized in the `plan` wire field.
   final String plan;
+
   /// Optional `string` value serialized in the `prevPlan` wire field.
   final String? prevPlan;
+
   /// Optional `string` value serialized in the `priorPlan` wire field.
   final String? priorPlan;
+
   /// Why the plan changed. For downgrades, this is a {@link DowngradeReason} from `@api/pubsub-types` (e.g.
   /// `user_downgrade`, `trial_expired`).
   final String? reason;
+
   /// Optional `number` value serialized in the `removedMemberCount` wire field.
   final double? removedMemberCount;
+
   /// Optional object value serialized in the `removedUsers` wire field.
-  final Map<String, UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue>? removedUsers;
+  final Map<String,
+          UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue>?
+      removedUsers;
+
   /// Optional `number` value serialized in the `timestamp` wire field.
   final double? timestamp;
+
   /// Optional `string` value serialized in the `userAgent` wire field.
   final String? userAgent;
 
@@ -57,7 +71,8 @@ class UserEventPayloadWithIsDowngradeWithoutActorId implements SdkJsonModel {
     String? priorPlan,
     String? reason,
     double? removedMemberCount,
-    Map<String, UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue>? removedUsers,
+    Map<String, UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue>?
+        removedUsers,
     double? timestamp,
     String? userAgent,
   }) get copyWith => _copyWith;
@@ -75,92 +90,132 @@ class UserEventPayloadWithIsDowngradeWithoutActorId implements SdkJsonModel {
     Object? removedUsers = sdkOmittedValue,
     Object? timestamp = sdkOmittedValue,
     Object? userAgent = sdkOmittedValue,
-  }) => UserEventPayloadWithIsDowngradeWithoutActorId(
-    automated: identical(
-      automated,
-      sdkOmittedValue,
-    ) ? this.automated : automated as UserEventPayloadWithIsDowngradeWithoutActorIdAutomated?,
-    isDowngrade: identical(
-      isDowngrade,
-      sdkOmittedValue,
-    ) ? this.isDowngrade : isDowngrade as UserEventPayloadWithIsDowngradeWithoutActorIdIsDowngrade?,
-    isReactivate: identical(
-      isReactivate,
-      sdkOmittedValue,
-    ) ? this.isReactivate : isReactivate as UserEventPayloadWithIsDowngradeWithoutActorIdIsReactivate?,
-    isTrialUpgrade: identical(
-      isTrialUpgrade,
-      sdkOmittedValue,
-    ) ? this.isTrialUpgrade : isTrialUpgrade as UserEventPayloadWithIsDowngradeWithoutActorIdIsTrialUpgrade?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String,
-    prevPlan: identical(prevPlan, sdkOmittedValue) ? this.prevPlan : prevPlan as String?,
-    priorPlan: identical(priorPlan, sdkOmittedValue) ? this.priorPlan : priorPlan as String?,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-    removedMemberCount: identical(
-      removedMemberCount,
-      sdkOmittedValue,
-    ) ? this.removedMemberCount : removedMemberCount as double?,
-    removedUsers: identical(
-      removedUsers,
-      sdkOmittedValue,
-    )
-      ? this.removedUsers
-      : removedUsers as Map<String, UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue>?,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as double?,
-    userAgent: identical(userAgent, sdkOmittedValue) ? this.userAgent : userAgent as String?,
-  );
+  }) =>
+      UserEventPayloadWithIsDowngradeWithoutActorId(
+        automated: identical(
+          automated,
+          sdkOmittedValue,
+        )
+            ? this.automated
+            : automated
+                as UserEventPayloadWithIsDowngradeWithoutActorIdAutomated?,
+        isDowngrade: identical(
+          isDowngrade,
+          sdkOmittedValue,
+        )
+            ? this.isDowngrade
+            : isDowngrade
+                as UserEventPayloadWithIsDowngradeWithoutActorIdIsDowngrade?,
+        isReactivate: identical(
+          isReactivate,
+          sdkOmittedValue,
+        )
+            ? this.isReactivate
+            : isReactivate
+                as UserEventPayloadWithIsDowngradeWithoutActorIdIsReactivate?,
+        isTrialUpgrade: identical(
+          isTrialUpgrade,
+          sdkOmittedValue,
+        )
+            ? this.isTrialUpgrade
+            : isTrialUpgrade
+                as UserEventPayloadWithIsDowngradeWithoutActorIdIsTrialUpgrade?,
+        plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String,
+        prevPlan: identical(prevPlan, sdkOmittedValue)
+            ? this.prevPlan
+            : prevPlan as String?,
+        priorPlan: identical(priorPlan, sdkOmittedValue)
+            ? this.priorPlan
+            : priorPlan as String?,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+        removedMemberCount: identical(
+          removedMemberCount,
+          sdkOmittedValue,
+        )
+            ? this.removedMemberCount
+            : removedMemberCount as double?,
+        removedUsers: identical(
+          removedUsers,
+          sdkOmittedValue,
+        )
+            ? this.removedUsers
+            : removedUsers as Map<String,
+                UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue>?,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as double?,
+        userAgent: identical(userAgent, sdkOmittedValue)
+            ? this.userAgent
+            : userAgent as String?,
+      );
 
-  factory UserEventPayloadWithIsDowngradeWithoutActorId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithIsDowngradeWithoutActorId(
-    automated: json['automated'] != null
-      ? UserEventPayloadWithIsDowngradeWithoutActorIdAutomated.fromJson(json['automated'] as bool)
-      : null,
-    isDowngrade: json['isDowngrade'] != null
-      ? UserEventPayloadWithIsDowngradeWithoutActorIdIsDowngrade.fromJson(json['isDowngrade'] as bool)
-      : null,
-    isReactivate: json['isReactivate'] != null
-      ? UserEventPayloadWithIsDowngradeWithoutActorIdIsReactivate.fromJson(json['isReactivate'] as bool)
-      : null,
-    isTrialUpgrade: json['isTrialUpgrade'] != null
-      ? UserEventPayloadWithIsDowngradeWithoutActorIdIsTrialUpgrade.fromJson(json['isTrialUpgrade'] as bool)
-      : null,
-    plan: sdkRequired<String>(json['plan'] as String?, 'plan'),
-    prevPlan: json['prevPlan'] as String?,
-    priorPlan: json['priorPlan'] as String?,
-    reason: json['reason'] as String?,
-    removedMemberCount: (json['removedMemberCount'] as num?)?.toDouble(),
-    removedUsers: json['removedUsers'] == null ? null : Map<String, dynamic>.from(json['removedUsers'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    timestamp: (json['timestamp'] as num?)?.toDouble(),
-    userAgent: json['userAgent'] as String?,
-  ), json);
+  factory UserEventPayloadWithIsDowngradeWithoutActorId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithIsDowngradeWithoutActorId(
+            automated: json['automated'] != null
+                ? UserEventPayloadWithIsDowngradeWithoutActorIdAutomated
+                    .fromJson(json['automated'] as bool)
+                : null,
+            isDowngrade: json['isDowngrade'] != null
+                ? UserEventPayloadWithIsDowngradeWithoutActorIdIsDowngrade
+                    .fromJson(json['isDowngrade'] as bool)
+                : null,
+            isReactivate: json['isReactivate'] != null
+                ? UserEventPayloadWithIsDowngradeWithoutActorIdIsReactivate
+                    .fromJson(json['isReactivate'] as bool)
+                : null,
+            isTrialUpgrade: json['isTrialUpgrade'] != null
+                ? UserEventPayloadWithIsDowngradeWithoutActorIdIsTrialUpgrade
+                    .fromJson(json['isTrialUpgrade'] as bool)
+                : null,
+            plan: sdkRequired<String>(json['plan'] as String?, 'plan'),
+            prevPlan: json['prevPlan'] as String?,
+            priorPlan: json['priorPlan'] as String?,
+            reason: json['reason'] as String?,
+            removedMemberCount:
+                (json['removedMemberCount'] as num?)?.toDouble(),
+            removedUsers: json['removedUsers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['removedUsers'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+            timestamp: (json['timestamp'] as num?)?.toDouble(),
+            userAgent: json['userAgent'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (automated case final value?) 'automated': value.toJson(),
-    if (isDowngrade case final value?) 'isDowngrade': value.toJson(),
-    if (isReactivate case final value?) 'isReactivate': value.toJson(),
-    if (isTrialUpgrade case final value?) 'isTrialUpgrade': value.toJson(),
-    'plan': plan,
-    if (prevPlan case final value?) 'prevPlan': value,
-    if (priorPlan case final value?) 'priorPlan': value,
-    if (reason case final value?) 'reason': value,
-    if (removedMemberCount case final value?) 'removedMemberCount': value,
-    if (removedUsers case final value?) 'removedUsers': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (timestamp case final value?) 'timestamp': value,
-    if (userAgent case final value?) 'userAgent': value,
-  };
+        if (automated case final value?) 'automated': value.toJson(),
+        if (isDowngrade case final value?) 'isDowngrade': value.toJson(),
+        if (isReactivate case final value?) 'isReactivate': value.toJson(),
+        if (isTrialUpgrade case final value?) 'isTrialUpgrade': value.toJson(),
+        'plan': plan,
+        if (prevPlan case final value?) 'prevPlan': value,
+        if (priorPlan case final value?) 'priorPlan': value,
+        if (reason case final value?) 'reason': value,
+        if (removedMemberCount case final value?) 'removedMemberCount': value,
+        if (removedUsers case final value?)
+          'removedUsers':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+        if (timestamp case final value?) 'timestamp': value,
+        if (userAgent case final value?) 'userAgent': value,
+      };
 }
 
-class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom implements SdkJsonModel {
+class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom
+    implements SdkJsonModel {
   final String? commitId;
   final double? dsyncConnectedAt;
   final String? dsyncUserId;
-  final UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId? gitUserId;
+  final UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId?
+      gitUserId;
   final String? gitUserLogin;
   final String? idpUserId;
   final UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromOrigin origin;
@@ -187,7 +242,8 @@ class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom implements SdkJso
     String? commitId,
     double? dsyncConnectedAt,
     String? dsyncUserId,
-    UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId? gitUserId,
+    UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId?
+        gitUserId,
     String? gitUserLogin,
     String? idpUserId,
     UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromOrigin origin,
@@ -209,65 +265,96 @@ class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom implements SdkJso
     Object? repoPath = sdkOmittedValue,
     Object? ssoConnectedAt = sdkOmittedValue,
     Object? ssoUserId = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom(
-    commitId: identical(commitId, sdkOmittedValue) ? this.commitId : commitId as String?,
-    dsyncConnectedAt: identical(
-      dsyncConnectedAt,
-      sdkOmittedValue,
-    ) ? this.dsyncConnectedAt : dsyncConnectedAt as double?,
-    dsyncUserId: identical(dsyncUserId, sdkOmittedValue) ? this.dsyncUserId : dsyncUserId as String?,
-    gitUserId: identical(
-      gitUserId,
-      sdkOmittedValue,
-    ) ? this.gitUserId : gitUserId as UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId?,
-    gitUserLogin: identical(gitUserLogin, sdkOmittedValue) ? this.gitUserLogin : gitUserLogin as String?,
-    idpUserId: identical(idpUserId, sdkOmittedValue) ? this.idpUserId : idpUserId as String?,
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromOrigin,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String?,
-    repoPath: identical(repoPath, sdkOmittedValue) ? this.repoPath : repoPath as String?,
-    ssoConnectedAt: identical(ssoConnectedAt, sdkOmittedValue) ? this.ssoConnectedAt : ssoConnectedAt as double?,
-    ssoUserId: identical(ssoUserId, sdkOmittedValue) ? this.ssoUserId : ssoUserId as String?,
-  );
+  }) =>
+      UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom(
+        commitId: identical(commitId, sdkOmittedValue)
+            ? this.commitId
+            : commitId as String?,
+        dsyncConnectedAt: identical(
+          dsyncConnectedAt,
+          sdkOmittedValue,
+        )
+            ? this.dsyncConnectedAt
+            : dsyncConnectedAt as double?,
+        dsyncUserId: identical(dsyncUserId, sdkOmittedValue)
+            ? this.dsyncUserId
+            : dsyncUserId as String?,
+        gitUserId: identical(
+          gitUserId,
+          sdkOmittedValue,
+        )
+            ? this.gitUserId
+            : gitUserId
+                as UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId?,
+        gitUserLogin: identical(gitUserLogin, sdkOmittedValue)
+            ? this.gitUserLogin
+            : gitUserLogin as String?,
+        idpUserId: identical(idpUserId, sdkOmittedValue)
+            ? this.idpUserId
+            : idpUserId as String?,
+        origin: identical(
+          origin,
+          sdkOmittedValue,
+        )
+            ? this.origin
+            : origin
+                as UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromOrigin,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as String?,
+        repoPath: identical(repoPath, sdkOmittedValue)
+            ? this.repoPath
+            : repoPath as String?,
+        ssoConnectedAt: identical(ssoConnectedAt, sdkOmittedValue)
+            ? this.ssoConnectedAt
+            : ssoConnectedAt as double?,
+        ssoUserId: identical(ssoUserId, sdkOmittedValue)
+            ? this.ssoUserId
+            : ssoUserId as String?,
+      );
 
-  factory UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom(
-    commitId: json['commitId'] as String?,
-    dsyncConnectedAt: (json['dsyncConnectedAt'] as num?)?.toDouble(),
-    dsyncUserId: json['dsyncUserId'] as String?,
-    gitUserId: json['gitUserId'] != null
-      ? UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId.fromJson(json['gitUserId'])
-      : null,
-    gitUserLogin: json['gitUserLogin'] as String?,
-    idpUserId: json['idpUserId'] as String?,
-    origin: sdkRequired<UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromOrigin>(
-      json['origin'] != null
-        ? UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromOrigin.fromJson(json['origin'] as String)
-        : null,
-      'origin',
-    ),
-    repoId: json['repoId'] as String?,
-    repoPath: json['repoPath'] as String?,
-    ssoConnectedAt: (json['ssoConnectedAt'] as num?)?.toDouble(),
-    ssoUserId: json['ssoUserId'] as String?,
-  ), json);
+  factory UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom(
+            commitId: json['commitId'] as String?,
+            dsyncConnectedAt: (json['dsyncConnectedAt'] as num?)?.toDouble(),
+            dsyncUserId: json['dsyncUserId'] as String?,
+            gitUserId: json['gitUserId'] != null
+                ? UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId
+                    .fromJson(json['gitUserId'])
+                : null,
+            gitUserLogin: json['gitUserLogin'] as String?,
+            idpUserId: json['idpUserId'] as String?,
+            origin: sdkRequired<
+                UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromOrigin>(
+              json['origin'] != null
+                  ? UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromOrigin
+                      .fromJson(json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            repoId: json['repoId'] as String?,
+            repoPath: json['repoPath'] as String?,
+            ssoConnectedAt: (json['ssoConnectedAt'] as num?)?.toDouble(),
+            ssoUserId: json['ssoUserId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitId case final value?) 'commitId': value,
-    if (dsyncConnectedAt case final value?) 'dsyncConnectedAt': value,
-    if (dsyncUserId case final value?) 'dsyncUserId': value,
-    if (gitUserId case final value?) 'gitUserId': value.toJson(),
-    if (gitUserLogin case final value?) 'gitUserLogin': value,
-    if (idpUserId case final value?) 'idpUserId': value,
-    'origin': origin.toJson(),
-    if (repoId case final value?) 'repoId': value,
-    if (repoPath case final value?) 'repoPath': value,
-    if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
-    if (ssoUserId case final value?) 'ssoUserId': value,
-  };
+        if (commitId case final value?) 'commitId': value,
+        if (dsyncConnectedAt case final value?) 'dsyncConnectedAt': value,
+        if (dsyncUserId case final value?) 'dsyncUserId': value,
+        if (gitUserId case final value?) 'gitUserId': value.toJson(),
+        if (gitUserLogin case final value?) 'gitUserLogin': value,
+        if (idpUserId case final value?) 'idpUserId': value,
+        'origin': origin.toJson(),
+        if (repoId case final value?) 'repoId': value,
+        if (repoPath case final value?) 'repoPath': value,
+        if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
+        if (ssoUserId case final value?) 'ssoUserId': value,
+      };
 }
 
 class UserEventPayloadAdminWithPlanRemovedUsersValue implements SdkJsonModel {
@@ -295,77 +382,113 @@ class UserEventPayloadAdminWithPlanRemovedUsersValue implements SdkJsonModel {
     Object? confirmedAt = sdkOmittedValue,
     Object? joinedFrom = sdkOmittedValue,
     Object? role = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithPlanRemovedUsersValue(
-    confirmed: identical(
-      confirmed,
-      sdkOmittedValue,
-    ) ? this.confirmed : confirmed as UserEventPayloadAdminWithPlanRemovedUsersValueConfirmed,
-    confirmedAt: identical(confirmedAt, sdkOmittedValue) ? this.confirmedAt : confirmedAt as double?,
-    joinedFrom: identical(
-      joinedFrom,
-      sdkOmittedValue,
-    ) ? this.joinedFrom : joinedFrom as UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as UserEventPayloadAdminWithPlanRemovedUsersValueRole,
-  );
+  }) =>
+      UserEventPayloadAdminWithPlanRemovedUsersValue(
+        confirmed: identical(
+          confirmed,
+          sdkOmittedValue,
+        )
+            ? this.confirmed
+            : confirmed
+                as UserEventPayloadAdminWithPlanRemovedUsersValueConfirmed,
+        confirmedAt: identical(confirmedAt, sdkOmittedValue)
+            ? this.confirmedAt
+            : confirmedAt as double?,
+        joinedFrom: identical(
+          joinedFrom,
+          sdkOmittedValue,
+        )
+            ? this.joinedFrom
+            : joinedFrom
+                as UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom?,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as UserEventPayloadAdminWithPlanRemovedUsersValueRole,
+      );
 
-  factory UserEventPayloadAdminWithPlanRemovedUsersValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithPlanRemovedUsersValue(
-    confirmed: sdkRequired<UserEventPayloadAdminWithPlanRemovedUsersValueConfirmed>(
-      json['confirmed'] != null
-        ? UserEventPayloadAdminWithPlanRemovedUsersValueConfirmed.fromJson(json['confirmed'] as bool)
-        : null,
-      'confirmed',
-    ),
-    confirmedAt: (json['confirmedAt'] as num?)?.toDouble(),
-    joinedFrom: json['joinedFrom'] != null ? UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom.fromJson(
-      json['joinedFrom'] as Map<String, dynamic>
-    ) : null,
-    role: sdkRequired<UserEventPayloadAdminWithPlanRemovedUsersValueRole>(
-      json['role'] != null ? UserEventPayloadAdminWithPlanRemovedUsersValueRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-  ), json);
+  factory UserEventPayloadAdminWithPlanRemovedUsersValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithPlanRemovedUsersValue(
+            confirmed: sdkRequired<
+                UserEventPayloadAdminWithPlanRemovedUsersValueConfirmed>(
+              json['confirmed'] != null
+                  ? UserEventPayloadAdminWithPlanRemovedUsersValueConfirmed
+                      .fromJson(json['confirmed'] as bool)
+                  : null,
+              'confirmed',
+            ),
+            confirmedAt: (json['confirmedAt'] as num?)?.toDouble(),
+            joinedFrom: json['joinedFrom'] != null
+                ? UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFrom
+                    .fromJson(json['joinedFrom'] as Map<String, dynamic>)
+                : null,
+            role:
+                sdkRequired<UserEventPayloadAdminWithPlanRemovedUsersValueRole>(
+              json['role'] != null
+                  ? UserEventPayloadAdminWithPlanRemovedUsersValueRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'confirmed': confirmed.toJson(),
-    if (confirmedAt case final value?) 'confirmedAt': value,
-    if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
-    'role': role.toJson(),
-  };
+        'confirmed': confirmed.toJson(),
+        if (confirmedAt case final value?) 'confirmedAt': value,
+        if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
+        'role': role.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadAdminWithPlan implements SdkJsonModel {
   /// Whether the plan change was system-initiated rather than human-initiated.
   final UserEventPayloadAdminWithPlanAutomated? automated;
+
   /// Optional enumerated value serialized in the `isDowngrade` wire field.
   final UserEventPayloadAdminWithPlanIsDowngrade? isDowngrade;
+
   /// Optional enumerated value serialized in the `isReactivate` wire field.
   final UserEventPayloadAdminWithPlanIsReactivate? isReactivate;
+
   /// Optional enumerated value serialized in the `isTrialUpgrade` wire field.
   final UserEventPayloadAdminWithPlanIsTrialUpgrade? isTrialUpgrade;
+
   /// Required `string` value serialized in the `plan` wire field.
   final String plan;
+
   /// Optional `string` value serialized in the `prevPlan` wire field.
   final String? prevPlan;
+
   /// Optional `string` value serialized in the `priorPlan` wire field.
   final String? priorPlan;
+
   /// Why the plan changed. For downgrades, this is a {@link DowngradeReason} from `@api/pubsub-types` (e.g.
   /// `user_downgrade`, `trial_expired`).
   final String? reason;
+
   /// Optional `number` value serialized in the `removedMemberCount` wire field.
   final double? removedMemberCount;
+
   /// Optional object value serialized in the `removedUsers` wire field.
-  final Map<String, UserEventPayloadAdminWithPlanRemovedUsersValue>? removedUsers;
+  final Map<String, UserEventPayloadAdminWithPlanRemovedUsersValue>?
+      removedUsers;
+
   /// Optional `number` value serialized in the `timestamp` wire field.
   final double? timestamp;
+
   /// Optional `string` value serialized in the `userAgent` wire field.
   final String? userAgent;
+
   /// Okta user id.
   final String actorId;
+
   /// Optional `string` value serialized in the `actorName` wire field.
   final String? actorName;
+
   /// Required enumerated value serialized in the `actorType` wire field.
   final UserEventPayloadAdminWithPlanActorType actorType;
 
@@ -421,96 +544,140 @@ class UserEventPayloadAdminWithPlan implements SdkJsonModel {
     Object? actorId = sdkOmittedValue,
     Object? actorName = sdkOmittedValue,
     Object? actorType = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithPlan(
-    automated: identical(
-      automated,
-      sdkOmittedValue,
-    ) ? this.automated : automated as UserEventPayloadAdminWithPlanAutomated?,
-    isDowngrade: identical(
-      isDowngrade,
-      sdkOmittedValue,
-    ) ? this.isDowngrade : isDowngrade as UserEventPayloadAdminWithPlanIsDowngrade?,
-    isReactivate: identical(
-      isReactivate,
-      sdkOmittedValue,
-    ) ? this.isReactivate : isReactivate as UserEventPayloadAdminWithPlanIsReactivate?,
-    isTrialUpgrade: identical(
-      isTrialUpgrade,
-      sdkOmittedValue,
-    ) ? this.isTrialUpgrade : isTrialUpgrade as UserEventPayloadAdminWithPlanIsTrialUpgrade?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String,
-    prevPlan: identical(prevPlan, sdkOmittedValue) ? this.prevPlan : prevPlan as String?,
-    priorPlan: identical(priorPlan, sdkOmittedValue) ? this.priorPlan : priorPlan as String?,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-    removedMemberCount: identical(
-      removedMemberCount,
-      sdkOmittedValue,
-    ) ? this.removedMemberCount : removedMemberCount as double?,
-    removedUsers: identical(
-      removedUsers,
-      sdkOmittedValue,
-    ) ? this.removedUsers : removedUsers as Map<String, UserEventPayloadAdminWithPlanRemovedUsersValue>?,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as double?,
-    userAgent: identical(userAgent, sdkOmittedValue) ? this.userAgent : userAgent as String?,
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String,
-    actorName: identical(actorName, sdkOmittedValue) ? this.actorName : actorName as String?,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    ) ? this.actorType : actorType as UserEventPayloadAdminWithPlanActorType,
-  );
+  }) =>
+      UserEventPayloadAdminWithPlan(
+        automated: identical(
+          automated,
+          sdkOmittedValue,
+        )
+            ? this.automated
+            : automated as UserEventPayloadAdminWithPlanAutomated?,
+        isDowngrade: identical(
+          isDowngrade,
+          sdkOmittedValue,
+        )
+            ? this.isDowngrade
+            : isDowngrade as UserEventPayloadAdminWithPlanIsDowngrade?,
+        isReactivate: identical(
+          isReactivate,
+          sdkOmittedValue,
+        )
+            ? this.isReactivate
+            : isReactivate as UserEventPayloadAdminWithPlanIsReactivate?,
+        isTrialUpgrade: identical(
+          isTrialUpgrade,
+          sdkOmittedValue,
+        )
+            ? this.isTrialUpgrade
+            : isTrialUpgrade as UserEventPayloadAdminWithPlanIsTrialUpgrade?,
+        plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String,
+        prevPlan: identical(prevPlan, sdkOmittedValue)
+            ? this.prevPlan
+            : prevPlan as String?,
+        priorPlan: identical(priorPlan, sdkOmittedValue)
+            ? this.priorPlan
+            : priorPlan as String?,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+        removedMemberCount: identical(
+          removedMemberCount,
+          sdkOmittedValue,
+        )
+            ? this.removedMemberCount
+            : removedMemberCount as double?,
+        removedUsers: identical(
+          removedUsers,
+          sdkOmittedValue,
+        )
+            ? this.removedUsers
+            : removedUsers
+                as Map<String, UserEventPayloadAdminWithPlanRemovedUsersValue>?,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as double?,
+        userAgent: identical(userAgent, sdkOmittedValue)
+            ? this.userAgent
+            : userAgent as String?,
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String,
+        actorName: identical(actorName, sdkOmittedValue)
+            ? this.actorName
+            : actorName as String?,
+        actorType: identical(
+          actorType,
+          sdkOmittedValue,
+        )
+            ? this.actorType
+            : actorType as UserEventPayloadAdminWithPlanActorType,
+      );
 
   factory UserEventPayloadAdminWithPlan.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithPlan(
-    automated: json['automated'] != null
-      ? UserEventPayloadAdminWithPlanAutomated.fromJson(json['automated'] as bool)
-      : null,
-    isDowngrade: json['isDowngrade'] != null
-      ? UserEventPayloadAdminWithPlanIsDowngrade.fromJson(json['isDowngrade'] as bool)
-      : null,
-    isReactivate: json['isReactivate'] != null
-      ? UserEventPayloadAdminWithPlanIsReactivate.fromJson(json['isReactivate'] as bool)
-      : null,
-    isTrialUpgrade: json['isTrialUpgrade'] != null
-      ? UserEventPayloadAdminWithPlanIsTrialUpgrade.fromJson(json['isTrialUpgrade'] as bool)
-      : null,
-    plan: sdkRequired<String>(json['plan'] as String?, 'plan'),
-    prevPlan: json['prevPlan'] as String?,
-    priorPlan: json['priorPlan'] as String?,
-    reason: json['reason'] as String?,
-    removedMemberCount: (json['removedMemberCount'] as num?)?.toDouble(),
-    removedUsers: json['removedUsers'] == null ? null : Map<String, dynamic>.from(json['removedUsers'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        UserEventPayloadAdminWithPlanRemovedUsersValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    timestamp: (json['timestamp'] as num?)?.toDouble(),
-    userAgent: json['userAgent'] as String?,
-    actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
-    actorName: json['actorName'] as String?,
-    actorType: sdkRequired<UserEventPayloadAdminWithPlanActorType>(
-      json['actorType'] != null ? UserEventPayloadAdminWithPlanActorType.fromJson(json['actorType'] as String) : null,
-      'actorType',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithPlan(
+            automated: json['automated'] != null
+                ? UserEventPayloadAdminWithPlanAutomated.fromJson(
+                    json['automated'] as bool)
+                : null,
+            isDowngrade: json['isDowngrade'] != null
+                ? UserEventPayloadAdminWithPlanIsDowngrade.fromJson(
+                    json['isDowngrade'] as bool)
+                : null,
+            isReactivate: json['isReactivate'] != null
+                ? UserEventPayloadAdminWithPlanIsReactivate.fromJson(
+                    json['isReactivate'] as bool)
+                : null,
+            isTrialUpgrade: json['isTrialUpgrade'] != null
+                ? UserEventPayloadAdminWithPlanIsTrialUpgrade.fromJson(
+                    json['isTrialUpgrade'] as bool)
+                : null,
+            plan: sdkRequired<String>(json['plan'] as String?, 'plan'),
+            prevPlan: json['prevPlan'] as String?,
+            priorPlan: json['priorPlan'] as String?,
+            reason: json['reason'] as String?,
+            removedMemberCount:
+                (json['removedMemberCount'] as num?)?.toDouble(),
+            removedUsers: json['removedUsers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['removedUsers'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          UserEventPayloadAdminWithPlanRemovedUsersValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+            timestamp: (json['timestamp'] as num?)?.toDouble(),
+            userAgent: json['userAgent'] as String?,
+            actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
+            actorName: json['actorName'] as String?,
+            actorType: sdkRequired<UserEventPayloadAdminWithPlanActorType>(
+              json['actorType'] != null
+                  ? UserEventPayloadAdminWithPlanActorType.fromJson(
+                      json['actorType'] as String)
+                  : null,
+              'actorType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (automated case final value?) 'automated': value.toJson(),
-    if (isDowngrade case final value?) 'isDowngrade': value.toJson(),
-    if (isReactivate case final value?) 'isReactivate': value.toJson(),
-    if (isTrialUpgrade case final value?) 'isTrialUpgrade': value.toJson(),
-    'plan': plan,
-    if (prevPlan case final value?) 'prevPlan': value,
-    if (priorPlan case final value?) 'priorPlan': value,
-    if (reason case final value?) 'reason': value,
-    if (removedMemberCount case final value?) 'removedMemberCount': value,
-    if (removedUsers case final value?) 'removedUsers': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (timestamp case final value?) 'timestamp': value,
-    if (userAgent case final value?) 'userAgent': value,
-    'actorId': actorId,
-    if (actorName case final value?) 'actorName': value,
-    'actorType': actorType.toJson(),
-  };
+        if (automated case final value?) 'automated': value.toJson(),
+        if (isDowngrade case final value?) 'isDowngrade': value.toJson(),
+        if (isReactivate case final value?) 'isReactivate': value.toJson(),
+        if (isTrialUpgrade case final value?) 'isTrialUpgrade': value.toJson(),
+        'plan': plan,
+        if (prevPlan case final value?) 'prevPlan': value,
+        if (priorPlan case final value?) 'priorPlan': value,
+        if (reason case final value?) 'reason': value,
+        if (removedMemberCount case final value?) 'removedMemberCount': value,
+        if (removedUsers case final value?)
+          'removedUsers':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+        if (timestamp case final value?) 'timestamp': value,
+        if (userAgent case final value?) 'userAgent': value,
+        'actorId': actorId,
+        if (actorName case final value?) 'actorName': value,
+        'actorType': actorType.toJson(),
+      };
 }

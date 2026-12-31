@@ -5,36 +5,51 @@ part of 'projects_filter.dart';
 
 // projects_filter domain models
 final class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordModel
-  extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPassword value;
-  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPassword
+      value;
+  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseModel
-  extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabase value;
-  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabase
+      value;
+  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslModel
-  extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSsl value;
-  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSsl
+      value;
+  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretModel
-  extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecret value;
-  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecret
+      value;
+  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringModel
-  extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionString value;
-  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionString
+      value;
+  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

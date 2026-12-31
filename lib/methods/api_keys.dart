@@ -38,13 +38,18 @@ Future<CreateApiKeysResponse> createApiKeys(ClientConfig config,
             'metadata': SdkUtils.optional(metadata)
           },
           operationId: 'createApiKeys',
-          fromJsonRaw: (value) => CreateApiKeysResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateApiKeysResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => CreateApiKeysUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => CreateApiKeysPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => CreateApiKeysRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => CreateApiKeysInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => CreateApiKeysUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) => CreateApiKeysPermissionDeniedError.fromJson(
+                value as Map<String, dynamic>),
+            '429': (value) => CreateApiKeysRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => CreateApiKeysInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }

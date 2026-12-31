@@ -14,22 +14,22 @@ import '../types.dart';
 /// [id] The ID of the deployment the aliases should be listed for
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListAliasesForDeploymentResponse>
-    listAliasesForDeployment(ClientConfig config,
-        {required String id,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ListAliasesForDeploymentResponse> listAliasesForDeployment(
+    ClientConfig config,
+    {required String id,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListAliasesForDeploymentResponse>(
           'GET', '/v2/deployments/${SdkUtils.pathSegment('id', id)}/aliases',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listAliasesForDeployment',
-          fromJsonRaw: (value) => ListAliasesForDeploymentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListAliasesForDeploymentResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates an alias for the deployment identified by a deployment or alias ID or URL. Provide the alias name in
 /// `alias`, and optionally set `redirect` to route the alias to another hostname with a 307 status code. If the alias
@@ -62,11 +62,11 @@ Future<AssignAliasResponse> assignAlias(ClientConfig config,
             'redirect': SdkUtils.optional(redirect)
           },
           operationId: 'assignAlias',
-          fromJsonRaw: (value) => AssignAliasResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AssignAliasResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists aliases for the authenticated user or team, with optional filters for domain, project, creation time, or
 /// rollback deployment. Use `limit` to control the number of aliases returned, and inspect `pagination` for the
@@ -110,11 +110,11 @@ Future<ListAliasesResponse> listAliases(ClientConfig config,
             'slug': slug
           },
           operationId: 'listAliases',
-          fromJsonRaw: (value) => ListAliasesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListAliasesResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves an alias by its hostname or alias ID. Use `projectId` to restrict the result to an alias assigned to a
 /// specific project, or use `since` and `until` to filter by creation time.
@@ -150,11 +150,11 @@ Future<GetAliasResponse> getAlias(ClientConfig config,
             'slug': slug
           },
           operationId: 'getAlias',
-          fromJsonRaw: (value) => GetAliasResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetAliasResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an alias by its ID or alias name. Use `teamId` or `slug` to specify the team context for the request. A
 /// successful response confirms that the alias was removed.
@@ -174,11 +174,11 @@ Future<DeleteAliasResponse> deleteAlias(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteAlias',
-          fromJsonRaw: (value) => DeleteAliasResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteAliasResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates protection-bypass settings for an alias or deployment URL. Use the request body to configure a shareable
 /// link, user-scoped access, or an override for access behavior. The `ttl` value for a shareable link cannot exceed
@@ -203,7 +203,8 @@ Future<Map<String, Object?>> patchUrlProtectionBypass(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: SdkUtils.optional(body),
           operationId: 'patchUrlProtectionBypass',
-          fromJsonRaw: (value) => Map<String, dynamic>.from(value as Map).map((key, value) => MapEntry(key, value)),
+          fromJsonRaw: (value) => Map<String, dynamic>.from(value as Map)
+              .map((key, value) => MapEntry(key, value)),
           options: requestOptions))
       .data;
 }

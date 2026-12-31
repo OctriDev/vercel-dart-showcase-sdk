@@ -6,26 +6,33 @@ part of 'deployments_cancel_deployment_response.dart';
 // deployments_cancel_deployment_response domain models
 /// Queue trigger input event for v1beta (from vercel.json config). Requires explicit consumer name.
 class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Name of the consumer group for this trigger (REQUIRED)
   final String consumer;
+
   /// Initial delay in seconds before first execution attempt (OPTIONAL) Must be 0 or greater. Use 0 for no initial
   /// delay. Behavior when not specified depends on the server's default configuration.
   final double? initialDelaySeconds;
+
   /// Maximum number of concurrent executions for this consumer (OPTIONAL) Must be at least 1 if specified. Behavior
   /// when not specified depends on the server's default configuration.
   final double? maxConcurrency;
+
   /// Maximum number of delivery attempts for message processing (OPTIONAL) This represents the total number of times a
   /// message can be delivered, not the number of retries. Must be at least 1 if specified. Behavior when not specified
   /// depends on the server's default configuration.
   final double? maxDeliveries;
+
   /// Delay in seconds before retrying failed executions (OPTIONAL) Behavior when not specified depends on the server's
   /// default configuration.
   final double? retryAfterSeconds;
+
   /// Name of the queue topic to consume from (REQUIRED)
   final String topic;
+
   /// Event type - must be "queue/v1beta" (REQUIRED)
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
+      type;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta({
     required this.consumer,
@@ -37,17 +44,20 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueEx
     required this.type,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta
+      Function({
     String consumer,
     double? initialDelaySeconds,
     double? maxConcurrency,
     double? maxDeliveries,
     double? retryAfterSeconds,
     String topic,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType type,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
+        type,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta
+      _copyWith({
     Object? consumer = sdkOmittedValue,
     Object? initialDelaySeconds = sdkOmittedValue,
     Object? maxConcurrency = sdkOmittedValue,
@@ -55,76 +65,103 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueEx
     Object? retryAfterSeconds = sdkOmittedValue,
     Object? topic = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta(
-    consumer: identical(consumer, sdkOmittedValue) ? this.consumer : consumer as String,
-    initialDelaySeconds: identical(
-      initialDelaySeconds,
-      sdkOmittedValue,
-    ) ? this.initialDelaySeconds : initialDelaySeconds as double?,
-    maxConcurrency: identical(maxConcurrency, sdkOmittedValue) ? this.maxConcurrency : maxConcurrency as double?,
-    maxDeliveries: identical(maxDeliveries, sdkOmittedValue) ? this.maxDeliveries : maxDeliveries as double?,
-    retryAfterSeconds: identical(
-      retryAfterSeconds,
-      sdkOmittedValue,
-    ) ? this.retryAfterSeconds : retryAfterSeconds as double?,
-    topic: identical(topic, sdkOmittedValue) ? this.topic : topic as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta(
+            consumer: identical(consumer, sdkOmittedValue)
+                ? this.consumer
+                : consumer as String,
+            initialDelaySeconds: identical(
+              initialDelaySeconds,
+              sdkOmittedValue,
+            )
+                ? this.initialDelaySeconds
+                : initialDelaySeconds as double?,
+            maxConcurrency: identical(maxConcurrency, sdkOmittedValue)
+                ? this.maxConcurrency
+                : maxConcurrency as double?,
+            maxDeliveries: identical(maxDeliveries, sdkOmittedValue)
+                ? this.maxDeliveries
+                : maxDeliveries as double?,
+            retryAfterSeconds: identical(
+              retryAfterSeconds,
+              sdkOmittedValue,
+            )
+                ? this.retryAfterSeconds
+                : retryAfterSeconds as double?,
+            topic: identical(topic, sdkOmittedValue)
+                ? this.topic
+                : topic as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta(
-    consumer: sdkRequired<String>(json['consumer'] as String?, 'consumer'),
-    initialDelaySeconds: (json['initialDelaySeconds'] as num?)?.toDouble(),
-    maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
-    maxDeliveries: (json['maxDeliveries'] as num?)?.toDouble(),
-    retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
-    topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta(
+            consumer:
+                sdkRequired<String>(json['consumer'] as String?, 'consumer'),
+            initialDelaySeconds:
+                (json['initialDelaySeconds'] as num?)?.toDouble(),
+            maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
+            maxDeliveries: (json['maxDeliveries'] as num?)?.toDouble(),
+            retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
+            topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'consumer': consumer,
-    if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
-    if (maxConcurrency case final value?) 'maxConcurrency': value,
-    if (maxDeliveries case final value?) 'maxDeliveries': value,
-    if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
-    'topic': topic,
-    'type': type.toJson(),
-  };
+        'consumer': consumer,
+        if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
+        if (maxConcurrency case final value?) 'maxConcurrency': value,
+        if (maxDeliveries case final value?) 'maxDeliveries': value,
+        if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
+        'topic': topic,
+        'type': type.toJson(),
+      };
 }
 
 /// Queue trigger input event for v2beta (from vercel.json config). Consumer name is implicitly derived from the
 /// function path. Only one trigger per function is allowed.
 class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Initial delay in seconds before first execution attempt (OPTIONAL) Must be 0 or greater. Use 0 for no initial
   /// delay. Behavior when not specified depends on the server's default configuration.
   final double? initialDelaySeconds;
+
   /// Maximum number of concurrent executions for this consumer (OPTIONAL) Must be at least 1 if specified. Behavior
   /// when not specified depends on the server's default configuration.
   final double? maxConcurrency;
+
   /// Maximum number of delivery attempts for message processing (OPTIONAL) This represents the total number of times a
   /// message can be delivered, not the number of retries. Must be at least 1 if specified. Behavior when not specified
   /// depends on the server's default configuration.
   final double? maxDeliveries;
+
   /// Delay in seconds before retrying failed executions (OPTIONAL) Behavior when not specified depends on the server's
   /// default configuration.
   final double? retryAfterSeconds;
+
   /// Name of the queue topic to consume from (REQUIRED)
   final String topic;
+
   /// Event type - must be "queue/v2beta" (REQUIRED)
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
+      type;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta({
     this.initialDelaySeconds,
@@ -135,170 +172,215 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueEx
     required this.type,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta
+      Function({
     double? initialDelaySeconds,
     double? maxConcurrency,
     double? maxDeliveries,
     double? retryAfterSeconds,
     String topic,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType type,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
+        type,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta
+      _copyWith({
     Object? initialDelaySeconds = sdkOmittedValue,
     Object? maxConcurrency = sdkOmittedValue,
     Object? maxDeliveries = sdkOmittedValue,
     Object? retryAfterSeconds = sdkOmittedValue,
     Object? topic = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta(
-    initialDelaySeconds: identical(
-      initialDelaySeconds,
-      sdkOmittedValue,
-    ) ? this.initialDelaySeconds : initialDelaySeconds as double?,
-    maxConcurrency: identical(maxConcurrency, sdkOmittedValue) ? this.maxConcurrency : maxConcurrency as double?,
-    maxDeliveries: identical(maxDeliveries, sdkOmittedValue) ? this.maxDeliveries : maxDeliveries as double?,
-    retryAfterSeconds: identical(
-      retryAfterSeconds,
-      sdkOmittedValue,
-    ) ? this.retryAfterSeconds : retryAfterSeconds as double?,
-    topic: identical(topic, sdkOmittedValue) ? this.topic : topic as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta(
+            initialDelaySeconds: identical(
+              initialDelaySeconds,
+              sdkOmittedValue,
+            )
+                ? this.initialDelaySeconds
+                : initialDelaySeconds as double?,
+            maxConcurrency: identical(maxConcurrency, sdkOmittedValue)
+                ? this.maxConcurrency
+                : maxConcurrency as double?,
+            maxDeliveries: identical(maxDeliveries, sdkOmittedValue)
+                ? this.maxDeliveries
+                : maxDeliveries as double?,
+            retryAfterSeconds: identical(
+              retryAfterSeconds,
+              sdkOmittedValue,
+            )
+                ? this.retryAfterSeconds
+                : retryAfterSeconds as double?,
+            topic: identical(topic, sdkOmittedValue)
+                ? this.topic
+                : topic as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta(
-    initialDelaySeconds: (json['initialDelaySeconds'] as num?)?.toDouble(),
-    maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
-    maxDeliveries: (json['maxDeliveries'] as num?)?.toDouble(),
-    retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
-    topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta(
+            initialDelaySeconds:
+                (json['initialDelaySeconds'] as num?)?.toDouble(),
+            maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
+            maxDeliveries: (json['maxDeliveries'] as num?)?.toDouble(),
+            retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
+            topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
-    if (maxConcurrency case final value?) 'maxConcurrency': value,
-    if (maxDeliveries case final value?) 'maxDeliveries': value,
-    if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
-    'topic': topic,
-    'type': type.toJson(),
-  };
+        if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
+        if (maxConcurrency case final value?) 'maxConcurrency': value,
+        if (maxDeliveries case final value?) 'maxDeliveries': value,
+        if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
+        'topic': topic,
+        'type': type.toJson(),
+      };
 }
 
 class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Event type - must be "schedule/v1beta" (REQUIRED)
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
+      type;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta(
-    {required this.type}
-  );
+      {required this.type});
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType type
-  }) get copyWith => _copyWith;
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta Function(
+      {CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
+          type}) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType,
-  );
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta
+      _copyWith({Object? type = sdkOmittedValue}) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta(
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta(
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
 sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem
-  extends SdkUnion {
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json);
+        final value =
+            CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel(value);
+          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json);
+        final value =
+            CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel(value);
+          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json);
+        final value =
+            CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel(value);
+          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

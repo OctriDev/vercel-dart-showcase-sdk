@@ -4,44 +4,57 @@
 part of 'feature_flags_update.dart';
 
 // feature_flags_update domain models
-class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll implements SdkJsonModel {
-  final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType type;
+class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll
+    implements SdkJsonModel {
+  final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+      type;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll({required this.type});
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll(
+      {required this.type});
 
-  UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll Function({
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType type
-  }) get copyWith => _copyWith;
+  UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll Function(
+      {UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+          type}) get copyWith => _copyWith;
 
   UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType,
+      );
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll(
-    type: sdkRequired<UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType>(
-      json['type'] != null
-        ? UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll(
+            type: sdkRequired<
+                UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType>(
+              json['type'] != null
+                  ? UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
-class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase implements SdkJsonModel {
+class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase
+    implements SdkJsonModel {
   final String attribute;
   final String kind;
-  final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType type;
+  final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType
+      type;
 
   const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase({
     required this.attribute,
@@ -49,49 +62,67 @@ class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase impl
     required this.type,
   });
 
-  UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase Function({
+  UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase
+      Function({
     String attribute,
     String kind,
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType type,
+    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType
+        type,
   }) get copyWith => _copyWith;
 
-  UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase _copyWith({
+  UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase
+      _copyWith({
     Object? attribute = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase(
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType,
-  );
+  }) =>
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase(
+            attribute: identical(attribute, sdkOmittedValue)
+                ? this.attribute
+                : attribute as String,
+            kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType,
+          );
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase(
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    type: sdkRequired<UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType>(
-      json['type'] != null
-        ? UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase(
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            type: sdkRequired<
+                UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType>(
+              json['type'] != null
+                  ? UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attribute': attribute,
-    'kind': kind,
-    'type': type.toJson(),
-  };
+        'attribute': attribute,
+        'kind': kind,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit implements SdkJsonModel {
-  final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase base;
+class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit
+    implements SdkJsonModel {
+  final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase
+      base;
   final double passPromille;
-  final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType type;
+  final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType
+      type;
 
   const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit({
     required this.base,
@@ -109,84 +140,114 @@ class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit implemen
     Object? base = sdkOmittedValue,
     Object? passPromille = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit(
-    base: identical(
-      base,
-      sdkOmittedValue,
-    ) ? this.base : base as UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase,
-    passPromille: identical(passPromille, sdkOmittedValue) ? this.passPromille : passPromille as double,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType,
-  );
+  }) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit(
+        base: identical(
+          base,
+          sdkOmittedValue,
+        )
+            ? this.base
+            : base
+                as UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase,
+        passPromille: identical(passPromille, sdkOmittedValue)
+            ? this.passPromille
+            : passPromille as double,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType,
+      );
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit(
-    base: sdkRequired<UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase>(
-      json['base'] != null
-        ? UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase.fromJson(json['base'] as Map<String, dynamic>)
-        : null,
-      'base',
-    ),
-    passPromille: sdkRequired<double>((json['passPromille'] as num?)?.toDouble(), 'passPromille'),
-    type: sdkRequired<UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType>(
-      json['type'] != null
-        ? UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit(
+            base: sdkRequired<
+                UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase>(
+              json['base'] != null
+                  ? UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBase
+                      .fromJson(json['base'] as Map<String, dynamic>)
+                  : null,
+              'base',
+            ),
+            passPromille: sdkRequired<double>(
+                (json['passPromille'] as num?)?.toDouble(), 'passPromille'),
+            type: sdkRequired<
+                UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType>(
+              json['type'] != null
+                  ? UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'base': base.toJson(),
-    'passPromille': passPromille,
-    'type': type.toJson(),
-  };
+        'base': base.toJson(),
+        'passPromille': passPromille,
+        'type': type.toJson(),
+      };
 }
 
-sealed class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome extends SdkUnion {
+sealed class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome
+    extends SdkUnion {
   const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome();
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome.fromJson(Object? json) {
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll.fromJson(json);
+        final value =
+            UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel(value);
+          return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit.fromJson(json);
+        final value =
+            UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel(value);
+          return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel(
-        UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel(
-        UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome");
+    throw FormatException(
+        "No variant matched for UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome");
   }
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel
-  extends UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome {
+    extends UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome {
   final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll value;
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel
-  extends UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome {
+    extends UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome {
   final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit value;
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

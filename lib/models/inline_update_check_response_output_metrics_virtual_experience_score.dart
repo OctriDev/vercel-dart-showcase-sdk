@@ -4,7 +4,8 @@
 part of 'inline.dart';
 
 // Inline operation models
-class UpdateCheckResponseOutputMetricsVirtualExperienceScore implements SdkJsonModel {
+class UpdateCheckResponseOutputMetricsVirtualExperienceScore
+    implements SdkJsonModel {
   final double? previousValue;
   final UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource source;
   final double? value;
@@ -25,33 +26,45 @@ class UpdateCheckResponseOutputMetricsVirtualExperienceScore implements SdkJsonM
     Object? previousValue = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateCheckResponseOutputMetricsVirtualExperienceScore(
-    previousValue: identical(previousValue, sdkOmittedValue) ? this.previousValue : previousValue as double?,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double?,
-  );
+  }) =>
+      UpdateCheckResponseOutputMetricsVirtualExperienceScore(
+        previousValue: identical(previousValue, sdkOmittedValue)
+            ? this.previousValue
+            : previousValue as double?,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source
+                as UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as double?,
+      );
 
-  factory UpdateCheckResponseOutputMetricsVirtualExperienceScore.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateCheckResponseOutputMetricsVirtualExperienceScore(
-    previousValue: (json['previousValue'] as num?)?.toDouble(),
-    source: sdkRequired<UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource>(
-      json['source'] != null
-        ? UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource.fromJson(json['source'] as String)
-        : null,
-      'source',
-    ),
-    value: (json['value'] as num?)?.toDouble(),
-  ), json);
+  factory UpdateCheckResponseOutputMetricsVirtualExperienceScore.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateCheckResponseOutputMetricsVirtualExperienceScore(
+            previousValue: (json['previousValue'] as num?)?.toDouble(),
+            source: sdkRequired<
+                UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource>(
+              json['source'] != null
+                  ? UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource
+                      .fromJson(json['source'] as String)
+                  : null,
+              'source',
+            ),
+            value: (json['value'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (previousValue case final value?) 'previousValue': value,
-    'source': source.toJson(),
-    'value': value,
-  };
+        if (previousValue case final value?) 'previousValue': value,
+        'source': source.toJson(),
+        'value': value,
+      };
 }
 
 class UpdateCheckResponseOutputMetrics implements SdkJsonModel {
@@ -59,7 +72,8 @@ class UpdateCheckResponseOutputMetrics implements SdkJsonModel {
   final UpdateCheckResponseOutputMetricsFCP fcp;
   final UpdateCheckResponseOutputMetricsLCP lcp;
   final UpdateCheckResponseOutputMetricsTBT tbt;
-  final UpdateCheckResponseOutputMetricsVirtualExperienceScore? virtualExperienceScore;
+  final UpdateCheckResponseOutputMetricsVirtualExperienceScore?
+      virtualExperienceScore;
 
   const UpdateCheckResponseOutputMetrics({
     required this.cls,
@@ -74,7 +88,8 @@ class UpdateCheckResponseOutputMetrics implements SdkJsonModel {
     UpdateCheckResponseOutputMetricsFCP fcp,
     UpdateCheckResponseOutputMetricsLCP lcp,
     UpdateCheckResponseOutputMetricsTBT tbt,
-    UpdateCheckResponseOutputMetricsVirtualExperienceScore? virtualExperienceScore,
+    UpdateCheckResponseOutputMetricsVirtualExperienceScore?
+        virtualExperienceScore,
   }) get copyWith => _copyWith;
 
   UpdateCheckResponseOutputMetrics _copyWith({
@@ -83,49 +98,78 @@ class UpdateCheckResponseOutputMetrics implements SdkJsonModel {
     Object? lcp = sdkOmittedValue,
     Object? tbt = sdkOmittedValue,
     Object? virtualExperienceScore = sdkOmittedValue,
-  }) => UpdateCheckResponseOutputMetrics(
-    cls: identical(cls, sdkOmittedValue) ? this.cls : cls as UpdateCheckResponseOutputMetricsCLS,
-    fcp: identical(fcp, sdkOmittedValue) ? this.fcp : fcp as UpdateCheckResponseOutputMetricsFCP,
-    lcp: identical(lcp, sdkOmittedValue) ? this.lcp : lcp as UpdateCheckResponseOutputMetricsLCP,
-    tbt: identical(tbt, sdkOmittedValue) ? this.tbt : tbt as UpdateCheckResponseOutputMetricsTBT,
-    virtualExperienceScore: identical(
-      virtualExperienceScore,
-      sdkOmittedValue,
-    ) ? this.virtualExperienceScore : virtualExperienceScore as UpdateCheckResponseOutputMetricsVirtualExperienceScore?,
-  );
+  }) =>
+      UpdateCheckResponseOutputMetrics(
+        cls: identical(cls, sdkOmittedValue)
+            ? this.cls
+            : cls as UpdateCheckResponseOutputMetricsCLS,
+        fcp: identical(fcp, sdkOmittedValue)
+            ? this.fcp
+            : fcp as UpdateCheckResponseOutputMetricsFCP,
+        lcp: identical(lcp, sdkOmittedValue)
+            ? this.lcp
+            : lcp as UpdateCheckResponseOutputMetricsLCP,
+        tbt: identical(tbt, sdkOmittedValue)
+            ? this.tbt
+            : tbt as UpdateCheckResponseOutputMetricsTBT,
+        virtualExperienceScore: identical(
+          virtualExperienceScore,
+          sdkOmittedValue,
+        )
+            ? this.virtualExperienceScore
+            : virtualExperienceScore
+                as UpdateCheckResponseOutputMetricsVirtualExperienceScore?,
+      );
 
-  factory UpdateCheckResponseOutputMetrics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateCheckResponseOutputMetrics(
-    cls: sdkRequired<UpdateCheckResponseOutputMetricsCLS>(
-      json['CLS'] != null ? UpdateCheckResponseOutputMetricsCLS.fromJson(json['CLS'] as Map<String, dynamic>) : null,
-      'CLS',
-    ),
-    fcp: sdkRequired<UpdateCheckResponseOutputMetricsFCP>(
-      json['FCP'] != null ? UpdateCheckResponseOutputMetricsFCP.fromJson(json['FCP'] as Map<String, dynamic>) : null,
-      'FCP',
-    ),
-    lcp: sdkRequired<UpdateCheckResponseOutputMetricsLCP>(
-      json['LCP'] != null ? UpdateCheckResponseOutputMetricsLCP.fromJson(json['LCP'] as Map<String, dynamic>) : null,
-      'LCP',
-    ),
-    tbt: sdkRequired<UpdateCheckResponseOutputMetricsTBT>(
-      json['TBT'] != null ? UpdateCheckResponseOutputMetricsTBT.fromJson(json['TBT'] as Map<String, dynamic>) : null,
-      'TBT',
-    ),
-    virtualExperienceScore: json['virtualExperienceScore'] != null
-      ? UpdateCheckResponseOutputMetricsVirtualExperienceScore.fromJson(
-      json['virtualExperienceScore'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateCheckResponseOutputMetrics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateCheckResponseOutputMetrics(
+            cls: sdkRequired<UpdateCheckResponseOutputMetricsCLS>(
+              json['CLS'] != null
+                  ? UpdateCheckResponseOutputMetricsCLS.fromJson(
+                      json['CLS'] as Map<String, dynamic>)
+                  : null,
+              'CLS',
+            ),
+            fcp: sdkRequired<UpdateCheckResponseOutputMetricsFCP>(
+              json['FCP'] != null
+                  ? UpdateCheckResponseOutputMetricsFCP.fromJson(
+                      json['FCP'] as Map<String, dynamic>)
+                  : null,
+              'FCP',
+            ),
+            lcp: sdkRequired<UpdateCheckResponseOutputMetricsLCP>(
+              json['LCP'] != null
+                  ? UpdateCheckResponseOutputMetricsLCP.fromJson(
+                      json['LCP'] as Map<String, dynamic>)
+                  : null,
+              'LCP',
+            ),
+            tbt: sdkRequired<UpdateCheckResponseOutputMetricsTBT>(
+              json['TBT'] != null
+                  ? UpdateCheckResponseOutputMetricsTBT.fromJson(
+                      json['TBT'] as Map<String, dynamic>)
+                  : null,
+              'TBT',
+            ),
+            virtualExperienceScore: json['virtualExperienceScore'] != null
+                ? UpdateCheckResponseOutputMetricsVirtualExperienceScore
+                    .fromJson(
+                        json['virtualExperienceScore'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'CLS': cls.toJson(),
-    'FCP': fcp.toJson(),
-    'LCP': lcp.toJson(),
-    'TBT': tbt.toJson(),
-    if (virtualExperienceScore case final value?) 'virtualExperienceScore': value.toJson(),
-  };
+        'CLS': cls.toJson(),
+        'FCP': fcp.toJson(),
+        'LCP': lcp.toJson(),
+        'TBT': tbt.toJson(),
+        if (virtualExperienceScore case final value?)
+          'virtualExperienceScore': value.toJson(),
+      };
 }
 
 class UpdateCheckResponseOutput implements SdkJsonModel {
@@ -133,22 +177,30 @@ class UpdateCheckResponseOutput implements SdkJsonModel {
 
   const UpdateCheckResponseOutput({this.metrics});
 
-  UpdateCheckResponseOutput Function({UpdateCheckResponseOutputMetrics? metrics}) get copyWith => _copyWith;
+  UpdateCheckResponseOutput Function(
+      {UpdateCheckResponseOutputMetrics? metrics}) get copyWith => _copyWith;
 
-  UpdateCheckResponseOutput _copyWith({Object? metrics = sdkOmittedValue}) => UpdateCheckResponseOutput(
-    metrics: identical(metrics, sdkOmittedValue) ? this.metrics : metrics as UpdateCheckResponseOutputMetrics?,
-  );
+  UpdateCheckResponseOutput _copyWith({Object? metrics = sdkOmittedValue}) =>
+      UpdateCheckResponseOutput(
+        metrics: identical(metrics, sdkOmittedValue)
+            ? this.metrics
+            : metrics as UpdateCheckResponseOutputMetrics?,
+      );
 
-  factory UpdateCheckResponseOutput.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateCheckResponseOutput(
-    metrics: json['metrics'] != null
-      ? UpdateCheckResponseOutputMetrics.fromJson(json['metrics'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory UpdateCheckResponseOutput.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateCheckResponseOutput(
+            metrics: json['metrics'] != null
+                ? UpdateCheckResponseOutputMetrics.fromJson(
+                    json['metrics'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (metrics case final value?) 'metrics': value.toJson(),
-  };
+        if (metrics case final value?) 'metrics': value.toJson(),
+      };
 }
 
 class UpdateCheckResponse implements SdkJsonModel {
@@ -224,84 +276,131 @@ class UpdateCheckResponse implements SdkJsonModel {
     Object? startedAt = sdkOmittedValue,
     Object? status = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateCheckResponse(
-    blocking: identical(blocking, sdkOmittedValue) ? this.blocking : blocking as UpdateCheckResponseBlocking,
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    conclusion: identical(conclusion, sdkOmittedValue) ? this.conclusion : conclusion as UpdateCheckResponseConclusion?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    detailsUrl: identical(detailsUrl, sdkOmittedValue) ? this.detailsUrl : detailsUrl as String?,
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    output: identical(output, sdkOmittedValue) ? this.output : output as UpdateCheckResponseOutput?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    rerequestable: identical(
-      rerequestable,
-      sdkOmittedValue,
-    ) ? this.rerequestable : rerequestable as UpdateCheckResponseRerequestable?,
-    startedAt: identical(startedAt, sdkOmittedValue) ? this.startedAt : startedAt as double?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as UpdateCheckResponseStatus,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UpdateCheckResponse(
+        blocking: identical(blocking, sdkOmittedValue)
+            ? this.blocking
+            : blocking as UpdateCheckResponseBlocking,
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        conclusion: identical(conclusion, sdkOmittedValue)
+            ? this.conclusion
+            : conclusion as UpdateCheckResponseConclusion?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String,
+        detailsUrl: identical(detailsUrl, sdkOmittedValue)
+            ? this.detailsUrl
+            : detailsUrl as String?,
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        output: identical(output, sdkOmittedValue)
+            ? this.output
+            : output as UpdateCheckResponseOutput?,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        rerequestable: identical(
+          rerequestable,
+          sdkOmittedValue,
+        )
+            ? this.rerequestable
+            : rerequestable as UpdateCheckResponseRerequestable?,
+        startedAt: identical(startedAt, sdkOmittedValue)
+            ? this.startedAt
+            : startedAt as double?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as UpdateCheckResponseStatus,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UpdateCheckResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateCheckResponse(
-    blocking: sdkRequired<UpdateCheckResponseBlocking>(
-      json['blocking'] != null ? UpdateCheckResponseBlocking.fromJson(json['blocking'] as bool) : null,
-      'blocking',
-    ),
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    conclusion: json['conclusion'] != null
-      ? UpdateCheckResponseConclusion.fromJson(json['conclusion'] as String)
-      : null,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    detailsUrl: json['detailsUrl'] as String?,
-    externalId: json['externalId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    output: json['output'] != null ? UpdateCheckResponseOutput.fromJson(json['output'] as Map<String, dynamic>) : null,
-    path: json['path'] as String?,
-    rerequestable: json['rerequestable'] != null
-      ? UpdateCheckResponseRerequestable.fromJson(json['rerequestable'] as bool)
-      : null,
-    startedAt: (json['startedAt'] as num?)?.toDouble(),
-    status: sdkRequired<UpdateCheckResponseStatus>(
-      json['status'] != null ? UpdateCheckResponseStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UpdateCheckResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateCheckResponse(
+            blocking: sdkRequired<UpdateCheckResponseBlocking>(
+              json['blocking'] != null
+                  ? UpdateCheckResponseBlocking.fromJson(
+                      json['blocking'] as bool)
+                  : null,
+              'blocking',
+            ),
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            conclusion: json['conclusion'] != null
+                ? UpdateCheckResponseConclusion.fromJson(
+                    json['conclusion'] as String)
+                : null,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            detailsUrl: json['detailsUrl'] as String?,
+            externalId: json['externalId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            output: json['output'] != null
+                ? UpdateCheckResponseOutput.fromJson(
+                    json['output'] as Map<String, dynamic>)
+                : null,
+            path: json['path'] as String?,
+            rerequestable: json['rerequestable'] != null
+                ? UpdateCheckResponseRerequestable.fromJson(
+                    json['rerequestable'] as bool)
+                : null,
+            startedAt: (json['startedAt'] as num?)?.toDouble(),
+            status: sdkRequired<UpdateCheckResponseStatus>(
+              json['status'] != null
+                  ? UpdateCheckResponseStatus.fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'blocking': blocking.toJson(),
-    if (completedAt case final value?) 'completedAt': value,
-    if (conclusion case final value?) 'conclusion': value.toJson(),
-    'createdAt': createdAt,
-    'deploymentId': deploymentId,
-    if (detailsUrl case final value?) 'detailsUrl': value,
-    if (externalId case final value?) 'externalId': value,
-    'id': id,
-    'integrationId': integrationId,
-    'name': name,
-    if (output case final value?) 'output': value.toJson(),
-    if (path case final value?) 'path': value,
-    if (rerequestable case final value?) 'rerequestable': value.toJson(),
-    if (startedAt case final value?) 'startedAt': value,
-    'status': status.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'blocking': blocking.toJson(),
+        if (completedAt case final value?) 'completedAt': value,
+        if (conclusion case final value?) 'conclusion': value.toJson(),
+        'createdAt': createdAt,
+        'deploymentId': deploymentId,
+        if (detailsUrl case final value?) 'detailsUrl': value,
+        if (externalId case final value?) 'externalId': value,
+        'id': id,
+        'integrationId': integrationId,
+        'name': name,
+        if (output case final value?) 'output': value.toJson(),
+        if (path case final value?) 'path': value,
+        if (rerequestable case final value?) 'rerequestable': value.toJson(),
+        if (startedAt case final value?) 'startedAt': value,
+        'status': status.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class CreateNetworkRequestBody implements SdkJsonModel {
   final List<String>? awsAvailabilityZoneIds;
+
   /// The CIDR block of the network
   final String cidr;
+
   /// The name of the network
   final String name;
+
   /// The region where the network will be created
   final String region;
 
@@ -324,30 +423,40 @@ class CreateNetworkRequestBody implements SdkJsonModel {
     Object? cidr = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? region = sdkOmittedValue,
-  }) => CreateNetworkRequestBody(
-    awsAvailabilityZoneIds: identical(
-      awsAvailabilityZoneIds,
-      sdkOmittedValue,
-    ) ? this.awsAvailabilityZoneIds : awsAvailabilityZoneIds as List<String>?,
-    cidr: identical(cidr, sdkOmittedValue) ? this.cidr : cidr as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String,
-  );
+  }) =>
+      CreateNetworkRequestBody(
+        awsAvailabilityZoneIds: identical(
+          awsAvailabilityZoneIds,
+          sdkOmittedValue,
+        )
+            ? this.awsAvailabilityZoneIds
+            : awsAvailabilityZoneIds as List<String>?,
+        cidr: identical(cidr, sdkOmittedValue) ? this.cidr : cidr as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        region:
+            identical(region, sdkOmittedValue) ? this.region : region as String,
+      );
 
-  factory CreateNetworkRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateNetworkRequestBody(
-    awsAvailabilityZoneIds: (json['awsAvailabilityZoneIds'] as List?)?.map((e) => e as String).toList(),
-    cidr: sdkRequired<String>(json['cidr'] as String?, 'cidr'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    region: sdkRequired<String>(json['region'] as String?, 'region'),
-  ), json);
+  factory CreateNetworkRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateNetworkRequestBody(
+            awsAvailabilityZoneIds: (json['awsAvailabilityZoneIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            cidr: sdkRequired<String>(json['cidr'] as String?, 'cidr'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            region: sdkRequired<String>(json['region'] as String?, 'region'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (awsAvailabilityZoneIds case final value?) 'awsAvailabilityZoneIds': value,
-    'cidr': cidr,
-    'name': name,
-    'region': region,
-  };
+        if (awsAvailabilityZoneIds case final value?)
+          'awsAvailabilityZoneIds': value,
+        'cidr': cidr,
+        'name': name,
+        'region': region,
+      };
 }
 
 class UpdateNetworkRequestBody implements SdkJsonModel {
@@ -358,31 +467,39 @@ class UpdateNetworkRequestBody implements SdkJsonModel {
 
   UpdateNetworkRequestBody Function({String name}) get copyWith => _copyWith;
 
-  UpdateNetworkRequestBody _copyWith({Object? name = sdkOmittedValue}) => UpdateNetworkRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  UpdateNetworkRequestBody _copyWith({Object? name = sdkOmittedValue}) =>
+      UpdateNetworkRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UpdateNetworkRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateNetworkRequestBody(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UpdateNetworkRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateNetworkRequestBody(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 class CreatePrivateLinkEndpointRequestBody implements SdkJsonModel {
   /// The project ID to create the PrivateLink endpoint for.
   final String projectId;
+
   /// The name of the PrivateLink endpoint, used as its label in the Vercel dashboard.
   final String name;
+
   /// The Vercel region to provision the endpoint in. Advanced Networking must be enabled for the project in that
   /// region. The endpoint service itself may live in another AWS region.
   final String vercelRegion;
+
   /// The name of the AWS VPC endpoint service to connect to. Its AWS region is read from the name; when that region
   /// differs from the one behind `vercelRegion`, the service must allow cross-region access.
   final String awsServiceName;
+
   /// Whether to resolve the endpoint service through its private DNS names, which are then returned in
   /// `privateDnsNames`. Defaults to `false`, in which case the endpoint is reachable through the DNS names in
   /// `awsDnsEntries`.
@@ -410,29 +527,44 @@ class CreatePrivateLinkEndpointRequestBody implements SdkJsonModel {
     Object? vercelRegion = sdkOmittedValue,
     Object? awsServiceName = sdkOmittedValue,
     Object? enablePrivateDns = sdkOmittedValue,
-  }) => CreatePrivateLinkEndpointRequestBody(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    vercelRegion: identical(vercelRegion, sdkOmittedValue) ? this.vercelRegion : vercelRegion as String,
-    awsServiceName: identical(awsServiceName, sdkOmittedValue) ? this.awsServiceName : awsServiceName as String,
-    enablePrivateDns: identical(enablePrivateDns, sdkOmittedValue) ? this.enablePrivateDns : enablePrivateDns as bool?,
-  );
+  }) =>
+      CreatePrivateLinkEndpointRequestBody(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        vercelRegion: identical(vercelRegion, sdkOmittedValue)
+            ? this.vercelRegion
+            : vercelRegion as String,
+        awsServiceName: identical(awsServiceName, sdkOmittedValue)
+            ? this.awsServiceName
+            : awsServiceName as String,
+        enablePrivateDns: identical(enablePrivateDns, sdkOmittedValue)
+            ? this.enablePrivateDns
+            : enablePrivateDns as bool?,
+      );
 
-  factory CreatePrivateLinkEndpointRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreatePrivateLinkEndpointRequestBody(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    vercelRegion: sdkRequired<String>(json['vercelRegion'] as String?, 'vercelRegion'),
-    awsServiceName: sdkRequired<String>(json['awsServiceName'] as String?, 'awsServiceName'),
-    enablePrivateDns: json['enablePrivateDns'] as bool?,
-  ), json);
+  factory CreatePrivateLinkEndpointRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreatePrivateLinkEndpointRequestBody(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            vercelRegion: sdkRequired<String>(
+                json['vercelRegion'] as String?, 'vercelRegion'),
+            awsServiceName: sdkRequired<String>(
+                json['awsServiceName'] as String?, 'awsServiceName'),
+            enablePrivateDns: json['enablePrivateDns'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'name': name,
-    'vercelRegion': vercelRegion,
-    'awsServiceName': awsServiceName,
-    if (enablePrivateDns case final value?) 'enablePrivateDns': value,
-  };
+        'projectId': projectId,
+        'name': name,
+        'vercelRegion': vercelRegion,
+        'awsServiceName': awsServiceName,
+        if (enablePrivateDns case final value?) 'enablePrivateDns': value,
+      };
 }

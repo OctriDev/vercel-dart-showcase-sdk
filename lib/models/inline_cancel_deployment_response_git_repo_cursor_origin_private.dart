@@ -5,41 +5,51 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CancelDeploymentResponseGitRepoCursorOriginPrivate {
-
   final bool value;
 
   const CancelDeploymentResponseGitRepoCursorOriginPrivate._(this.value);
 
-  factory CancelDeploymentResponseGitRepoCursorOriginPrivate.fromJson(bool value) =>
-    CancelDeploymentResponseGitRepoCursorOriginPrivate._(value);
+  factory CancelDeploymentResponseGitRepoCursorOriginPrivate.fromJson(
+          bool value) =>
+      CancelDeploymentResponseGitRepoCursorOriginPrivate._(value);
 
-  static const false_ = CancelDeploymentResponseGitRepoCursorOriginPrivate._(false);
-  static const true_ = CancelDeploymentResponseGitRepoCursorOriginPrivate._(true);
+  static const false_ =
+      CancelDeploymentResponseGitRepoCursorOriginPrivate._(false);
+  static const true_ =
+      CancelDeploymentResponseGitRepoCursorOriginPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoCursorOriginPrivate && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoCursorOriginPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CancelDeploymentResponseGitRepoCursorOriginType {
   cursorOrigin;
 
-  static CancelDeploymentResponseGitRepoCursorOriginType fromJson(String value) {
+  static CancelDeploymentResponseGitRepoCursorOriginType fromJson(
+      String value) {
     switch (value) {
-      case 'cursor-origin': return CancelDeploymentResponseGitRepoCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown CancelDeploymentResponseGitRepoCursorOriginType: $value');
+      case 'cursor-origin':
+        return CancelDeploymentResponseGitRepoCursorOriginType.cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseGitRepoCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseGitRepoCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case CancelDeploymentResponseGitRepoCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 
@@ -48,270 +58,315 @@ enum CancelDeploymentResponseGitRepoCursorOriginType {
 }
 
 final class CancelDeploymentResponseGitSourceGithubType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGithubType._(this.value);
 
   factory CancelDeploymentResponseGitSourceGithubType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubType._(value);
+      CancelDeploymentResponseGitSourceGithubType._(value);
 
   static const github = CancelDeploymentResponseGitSourceGithubType._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceGithubType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceGithubType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceGithubWithOrgType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGithubWithOrgType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceGithubWithOrgType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubWithOrgType._(value);
+  factory CancelDeploymentResponseGitSourceGithubWithOrgType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGithubWithOrgType._(value);
 
-  static const github = CancelDeploymentResponseGitSourceGithubWithOrgType._('github');
+  static const github =
+      CancelDeploymentResponseGitSourceGithubWithOrgType._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceGithubWithOrgType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceGithubWithOrgType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceCursorOriginType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceCursorOriginType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceCursorOriginType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceCursorOriginType._(value);
+  factory CancelDeploymentResponseGitSourceCursorOriginType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceCursorOriginType._(value);
 
-  static const cursorOrigin = CancelDeploymentResponseGitSourceCursorOriginType._('cursor-origin');
+  static const cursorOrigin =
+      CancelDeploymentResponseGitSourceCursorOriginType._('cursor-origin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceCursorOriginType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceCursorOriginType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceCustomType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceCustomType._(this.value);
 
   factory CancelDeploymentResponseGitSourceCustomType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceCustomType._(value);
+      CancelDeploymentResponseGitSourceCustomType._(value);
 
   static const custom = CancelDeploymentResponseGitSourceCustomType._('custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceCustomType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceCustomType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceGithubWithRefType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGithubWithRefType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceGithubWithRefType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubWithRefType._(value);
+  factory CancelDeploymentResponseGitSourceGithubWithRefType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGithubWithRefType._(value);
 
-  static const github = CancelDeploymentResponseGitSourceGithubWithRefType._('github');
+  static const github =
+      CancelDeploymentResponseGitSourceGithubWithRefType._('github');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceGithubWithRefType && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class CancelDeploymentResponseGitSourceGithubCustomHostWithRefType {
-
-  final String value;
-
-  const CancelDeploymentResponseGitSourceGithubCustomHostWithRefType._(this.value);
-
-  factory CancelDeploymentResponseGitSourceGithubCustomHostWithRefType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubCustomHostWithRefType._(value);
-
-  static const githubCustomHost = CancelDeploymentResponseGitSourceGithubCustomHostWithRefType._('github-custom-host');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitSourceGithubCustomHostWithRefType && other.value == value;
+      other is CancelDeploymentResponseGitSourceGithubWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class CancelDeploymentResponseGitSourceGithubCustomHostWithRefType {
+  final String value;
+
+  const CancelDeploymentResponseGitSourceGithubCustomHostWithRefType._(
+      this.value);
+
+  factory CancelDeploymentResponseGitSourceGithubCustomHostWithRefType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGithubCustomHostWithRefType._(value);
+
+  static const githubCustomHost =
+      CancelDeploymentResponseGitSourceGithubCustomHostWithRefType._(
+          'github-custom-host');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceGithubCustomHostWithRefType &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceGithubLimitedWithRefType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGithubLimitedWithRefType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceGithubLimitedWithRefType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubLimitedWithRefType._(value);
+  factory CancelDeploymentResponseGitSourceGithubLimitedWithRefType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGithubLimitedWithRefType._(value);
 
-  static const githubLimited = CancelDeploymentResponseGitSourceGithubLimitedWithRefType._('github-limited');
+  static const githubLimited =
+      CancelDeploymentResponseGitSourceGithubLimitedWithRefType._(
+          'github-limited');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitSourceGithubLimitedWithRefType && other.value == value;
+      other is CancelDeploymentResponseGitSourceGithubLimitedWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceGitlabWithRefType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGitlabWithRefType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceGitlabWithRefType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGitlabWithRefType._(value);
+  factory CancelDeploymentResponseGitSourceGitlabWithRefType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGitlabWithRefType._(value);
 
-  static const gitlab = CancelDeploymentResponseGitSourceGitlabWithRefType._('gitlab');
+  static const gitlab =
+      CancelDeploymentResponseGitSourceGitlabWithRefType._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceGitlabWithRefType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceGitlabWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceBitbucketWithRefType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceBitbucketWithRefType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceBitbucketWithRefType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceBitbucketWithRefType._(value);
+  factory CancelDeploymentResponseGitSourceBitbucketWithRefType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceBitbucketWithRefType._(value);
 
-  static const bitbucket = CancelDeploymentResponseGitSourceBitbucketWithRefType._('bitbucket');
+  static const bitbucket =
+      CancelDeploymentResponseGitSourceBitbucketWithRefType._('bitbucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitSourceBitbucketWithRefType && other.value == value;
+      other is CancelDeploymentResponseGitSourceBitbucketWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceVercelWithOrgType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceVercelWithOrgType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceVercelWithOrgType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceVercelWithOrgType._(value);
+  factory CancelDeploymentResponseGitSourceVercelWithOrgType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceVercelWithOrgType._(value);
 
-  static const vercel = CancelDeploymentResponseGitSourceVercelWithOrgType._('vercel');
+  static const vercel =
+      CancelDeploymentResponseGitSourceVercelWithOrgType._('vercel');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceVercelWithOrgType && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class CancelDeploymentResponseGitSourceCursorOriginWithOwnerType {
-
-  final String value;
-
-  const CancelDeploymentResponseGitSourceCursorOriginWithOwnerType._(this.value);
-
-  factory CancelDeploymentResponseGitSourceCursorOriginWithOwnerType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceCursorOriginWithOwnerType._(value);
-
-  static const cursorOrigin = CancelDeploymentResponseGitSourceCursorOriginWithOwnerType._('cursor-origin');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitSourceCursorOriginWithOwnerType && other.value == value;
+      other is CancelDeploymentResponseGitSourceVercelWithOrgType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class CancelDeploymentResponseGitSourceCursorOriginWithOwnerType {
+  final String value;
+
+  const CancelDeploymentResponseGitSourceCursorOriginWithOwnerType._(
+      this.value);
+
+  factory CancelDeploymentResponseGitSourceCursorOriginWithOwnerType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceCursorOriginWithOwnerType._(value);
+
+  static const cursorOrigin =
+      CancelDeploymentResponseGitSourceCursorOriginWithOwnerType._(
+          'cursor-origin');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceCursorOriginWithOwnerType &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceGithubCustomHostType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGithubCustomHostType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceGithubCustomHostType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubCustomHostType._(value);
+  factory CancelDeploymentResponseGitSourceGithubCustomHostType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGithubCustomHostType._(value);
 
-  static const githubCustomHost = CancelDeploymentResponseGitSourceGithubCustomHostType._('github-custom-host');
+  static const githubCustomHost =
+      CancelDeploymentResponseGitSourceGithubCustomHostType._(
+          'github-custom-host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitSourceGithubCustomHostType && other.value == value;
+      other is CancelDeploymentResponseGitSourceGithubCustomHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

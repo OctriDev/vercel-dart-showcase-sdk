@@ -9,46 +9,61 @@ class RegistrantFieldEnumRequiredWhenObject implements SdkJsonModel {
 
   const RegistrantFieldEnumRequiredWhenObject({required this.valueIn});
 
-  RegistrantFieldEnumRequiredWhenObject Function({List<String> valueIn}) get copyWith => _copyWith;
+  RegistrantFieldEnumRequiredWhenObject Function({List<String> valueIn})
+      get copyWith => _copyWith;
 
   RegistrantFieldEnumRequiredWhenObject _copyWith(
-    {Object? valueIn = sdkOmittedValue}
-  ) => RegistrantFieldEnumRequiredWhenObject(
-    valueIn: identical(valueIn, sdkOmittedValue) ? this.valueIn : valueIn as List<String>,
-  );
+          {Object? valueIn = sdkOmittedValue}) =>
+      RegistrantFieldEnumRequiredWhenObject(
+        valueIn: identical(valueIn, sdkOmittedValue)
+            ? this.valueIn
+            : valueIn as List<String>,
+      );
 
-  factory RegistrantFieldEnumRequiredWhenObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RegistrantFieldEnumRequiredWhenObject(
-    valueIn: sdkRequired<List<String>>((json['value_in'] as List?)?.map((e) => e as String).toList(), 'value_in'),
-  ), json);
+  factory RegistrantFieldEnumRequiredWhenObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RegistrantFieldEnumRequiredWhenObject(
+            valueIn: sdkRequired<List<String>>(
+                (json['value_in'] as List?)?.map((e) => e as String).toList(),
+                'value_in'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value_in': valueIn,
-  };
+        'value_in': valueIn,
+      };
 }
 
 sealed class RegistrantFieldEnumRequiredWhen extends SdkUnion {
   const RegistrantFieldEnumRequiredWhen();
   factory RegistrantFieldEnumRequiredWhen.fromJson(Object? json) {
-    if (json is String) { return RegistrantFieldEnumRequiredWhenString(json); }
+    if (json is String) {
+      return RegistrantFieldEnumRequiredWhenString(json);
+    }
     try {
       return RegistrantFieldEnumRequiredWhenObjectModel(
-        RegistrantFieldEnumRequiredWhenObject.fromJson(json as Map<String, dynamic>)
-      );
+          RegistrantFieldEnumRequiredWhenObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for RegistrantFieldEnumRequiredWhen");
+    throw FormatException(
+        "No variant matched for RegistrantFieldEnumRequiredWhen");
   }
 }
 
-final class RegistrantFieldEnumRequiredWhenString extends RegistrantFieldEnumRequiredWhen {
+final class RegistrantFieldEnumRequiredWhenString
+    extends RegistrantFieldEnumRequiredWhen {
   final String value;
   const RegistrantFieldEnumRequiredWhenString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class RegistrantFieldEnumRequiredWhenObjectModel extends RegistrantFieldEnumRequiredWhen {
+final class RegistrantFieldEnumRequiredWhenObjectModel
+    extends RegistrantFieldEnumRequiredWhen {
   final RegistrantFieldEnumRequiredWhenObject value;
   const RegistrantFieldEnumRequiredWhenObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

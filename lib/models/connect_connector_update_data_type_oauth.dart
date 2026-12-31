@@ -8,45 +8,62 @@ part of 'connect.dart';
 class ConnectConnectorUpdateDataTypeOauth implements SdkJsonModel {
   /// Authorization server base URL used for discovery.
   final String? serverUrl;
+
   /// Authorization server metadata. Values override discovered metadata. Empty known string fields remove their stored
   /// overrides.
   final ConnectConnectorUpdateDataTypeOauthServerConfig? serverConfig;
+
   /// OAuth client ID.
   final String? clientId;
+
   /// OAuth client name.
   final String? clientName;
+
   /// OAuth token endpoint authentication method. Common values are client_secret_post, client_secret_basic, none, and
   /// private_key_jwt. If omitted, Vercel selects a supported method from serverConfig and otherwise uses
   /// client_secret_post.
   final String? tokenEndpointAuthMethod;
+
   /// OAuth authorization response type. Defaults to code. Other provider-supported values are accepted. An empty string
   /// clears the configured type.
   final String? responseType;
+
   /// Whether user authorization must use PKCE.
   final bool? pkceRequired;
+
   /// PKCE code challenge method. Supported values are S256 and plain. Vercel prefers S256 when the provider supports
   /// it. An empty string clears the configured method.
   final String? codeChallengeMethod;
+
   /// User authorization grant settings.
   final ConnectConnectorUpdateDataTypeOauthUserAuthorization? userAuthorization;
+
   /// Refresh token settings.
   final ConnectConnectorUpdateDataTypeOauthRefreshTokens? refreshTokens;
+
   /// Client credentials grant settings.
   final ConnectConnectorUpdateDataTypeOauthClientCredentials? clientCredentials;
+
   /// Allow-list of extra claims to propagate, keyed by source (idToken). Only claims named here and present in that
   /// source are exposed.
   final ConnectConnectorUpdateDataTypeOauthForwardedClaims? forwardedClaims;
+
   /// Default audience used when a token request omits one. An empty string clears the default.
   final String? defaultAudience;
+
   /// Default RFC 8707 resource sent on authorization and token requests when a token request omits one. An empty string
   /// clears the default.
   final String? defaultResource;
+
   /// Default token lifetime in seconds to use when the token response omits expires_in.
   final double? defaultTokenExpiresIn;
+
   /// Extra query parameters added to authorization URLs.
   final Map<String, String>? authorizationUrlParams;
+
   /// JWT bearer grant settings.
   final ConnectConnectorUpdateDataTypeOauthJwtBearer? jwtBearer;
+
   /// `private_key_jwt` client assertion settings.
   final ConnectConnectorUpdateDataTypeOauthClientAssertion? clientAssertion;
 
@@ -111,182 +128,259 @@ class ConnectConnectorUpdateDataTypeOauth implements SdkJsonModel {
     Object? authorizationUrlParams = sdkOmittedValue,
     Object? jwtBearer = sdkOmittedValue,
     Object? clientAssertion = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeOauth(
-    serverUrl: identical(serverUrl, sdkOmittedValue) ? this.serverUrl : serverUrl as String?,
-    serverConfig: identical(
-      serverConfig,
-      sdkOmittedValue,
-    ) ? this.serverConfig : serverConfig as ConnectConnectorUpdateDataTypeOauthServerConfig?,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    clientName: identical(clientName, sdkOmittedValue) ? this.clientName : clientName as String?,
-    tokenEndpointAuthMethod: identical(
-      tokenEndpointAuthMethod,
-      sdkOmittedValue,
-    ) ? this.tokenEndpointAuthMethod : tokenEndpointAuthMethod as String?,
-    responseType: identical(responseType, sdkOmittedValue) ? this.responseType : responseType as String?,
-    pkceRequired: identical(pkceRequired, sdkOmittedValue) ? this.pkceRequired : pkceRequired as bool?,
-    codeChallengeMethod: identical(
-      codeChallengeMethod,
-      sdkOmittedValue,
-    ) ? this.codeChallengeMethod : codeChallengeMethod as String?,
-    userAuthorization: identical(
-      userAuthorization,
-      sdkOmittedValue,
-    ) ? this.userAuthorization : userAuthorization as ConnectConnectorUpdateDataTypeOauthUserAuthorization?,
-    refreshTokens: identical(
-      refreshTokens,
-      sdkOmittedValue,
-    ) ? this.refreshTokens : refreshTokens as ConnectConnectorUpdateDataTypeOauthRefreshTokens?,
-    clientCredentials: identical(
-      clientCredentials,
-      sdkOmittedValue,
-    ) ? this.clientCredentials : clientCredentials as ConnectConnectorUpdateDataTypeOauthClientCredentials?,
-    forwardedClaims: identical(
-      forwardedClaims,
-      sdkOmittedValue,
-    ) ? this.forwardedClaims : forwardedClaims as ConnectConnectorUpdateDataTypeOauthForwardedClaims?,
-    defaultAudience: identical(defaultAudience, sdkOmittedValue) ? this.defaultAudience : defaultAudience as String?,
-    defaultResource: identical(defaultResource, sdkOmittedValue) ? this.defaultResource : defaultResource as String?,
-    defaultTokenExpiresIn: identical(
-      defaultTokenExpiresIn,
-      sdkOmittedValue,
-    ) ? this.defaultTokenExpiresIn : defaultTokenExpiresIn as double?,
-    authorizationUrlParams: identical(
-      authorizationUrlParams,
-      sdkOmittedValue,
-    ) ? this.authorizationUrlParams : authorizationUrlParams as Map<String, String>?,
-    jwtBearer: identical(
-      jwtBearer,
-      sdkOmittedValue,
-    ) ? this.jwtBearer : jwtBearer as ConnectConnectorUpdateDataTypeOauthJwtBearer?,
-    clientAssertion: identical(
-      clientAssertion,
-      sdkOmittedValue,
-    ) ? this.clientAssertion : clientAssertion as ConnectConnectorUpdateDataTypeOauthClientAssertion?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeOauth(
+        serverUrl: identical(serverUrl, sdkOmittedValue)
+            ? this.serverUrl
+            : serverUrl as String?,
+        serverConfig: identical(
+          serverConfig,
+          sdkOmittedValue,
+        )
+            ? this.serverConfig
+            : serverConfig as ConnectConnectorUpdateDataTypeOauthServerConfig?,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        clientName: identical(clientName, sdkOmittedValue)
+            ? this.clientName
+            : clientName as String?,
+        tokenEndpointAuthMethod: identical(
+          tokenEndpointAuthMethod,
+          sdkOmittedValue,
+        )
+            ? this.tokenEndpointAuthMethod
+            : tokenEndpointAuthMethod as String?,
+        responseType: identical(responseType, sdkOmittedValue)
+            ? this.responseType
+            : responseType as String?,
+        pkceRequired: identical(pkceRequired, sdkOmittedValue)
+            ? this.pkceRequired
+            : pkceRequired as bool?,
+        codeChallengeMethod: identical(
+          codeChallengeMethod,
+          sdkOmittedValue,
+        )
+            ? this.codeChallengeMethod
+            : codeChallengeMethod as String?,
+        userAuthorization: identical(
+          userAuthorization,
+          sdkOmittedValue,
+        )
+            ? this.userAuthorization
+            : userAuthorization
+                as ConnectConnectorUpdateDataTypeOauthUserAuthorization?,
+        refreshTokens: identical(
+          refreshTokens,
+          sdkOmittedValue,
+        )
+            ? this.refreshTokens
+            : refreshTokens
+                as ConnectConnectorUpdateDataTypeOauthRefreshTokens?,
+        clientCredentials: identical(
+          clientCredentials,
+          sdkOmittedValue,
+        )
+            ? this.clientCredentials
+            : clientCredentials
+                as ConnectConnectorUpdateDataTypeOauthClientCredentials?,
+        forwardedClaims: identical(
+          forwardedClaims,
+          sdkOmittedValue,
+        )
+            ? this.forwardedClaims
+            : forwardedClaims
+                as ConnectConnectorUpdateDataTypeOauthForwardedClaims?,
+        defaultAudience: identical(defaultAudience, sdkOmittedValue)
+            ? this.defaultAudience
+            : defaultAudience as String?,
+        defaultResource: identical(defaultResource, sdkOmittedValue)
+            ? this.defaultResource
+            : defaultResource as String?,
+        defaultTokenExpiresIn: identical(
+          defaultTokenExpiresIn,
+          sdkOmittedValue,
+        )
+            ? this.defaultTokenExpiresIn
+            : defaultTokenExpiresIn as double?,
+        authorizationUrlParams: identical(
+          authorizationUrlParams,
+          sdkOmittedValue,
+        )
+            ? this.authorizationUrlParams
+            : authorizationUrlParams as Map<String, String>?,
+        jwtBearer: identical(
+          jwtBearer,
+          sdkOmittedValue,
+        )
+            ? this.jwtBearer
+            : jwtBearer as ConnectConnectorUpdateDataTypeOauthJwtBearer?,
+        clientAssertion: identical(
+          clientAssertion,
+          sdkOmittedValue,
+        )
+            ? this.clientAssertion
+            : clientAssertion
+                as ConnectConnectorUpdateDataTypeOauthClientAssertion?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeOauth.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeOauth(
-    serverUrl: json['serverUrl'] as String?,
-    serverConfig: json['serverConfig'] != null ? ConnectConnectorUpdateDataTypeOauthServerConfig.fromJson(
-      json['serverConfig'] as Map<String, dynamic>
-    ) : null,
-    clientId: json['clientId'] as String?,
-    clientName: json['clientName'] as String?,
-    tokenEndpointAuthMethod: json['tokenEndpointAuthMethod'] as String?,
-    responseType: json['responseType'] as String?,
-    pkceRequired: json['pkceRequired'] as bool?,
-    codeChallengeMethod: json['codeChallengeMethod'] as String?,
-    userAuthorization: json['userAuthorization'] != null
-      ? ConnectConnectorUpdateDataTypeOauthUserAuthorization.fromJson(
-      json['userAuthorization'] as Map<String, dynamic>
-    ) : null,
-    refreshTokens: json['refreshTokens'] != null ? ConnectConnectorUpdateDataTypeOauthRefreshTokens.fromJson(
-      json['refreshTokens'] as Map<String, dynamic>
-    ) : null,
-    clientCredentials: json['clientCredentials'] != null
-      ? ConnectConnectorUpdateDataTypeOauthClientCredentials.fromJson(
-      json['clientCredentials'] as Map<String, dynamic>
-    ) : null,
-    forwardedClaims: json['forwardedClaims'] != null ? ConnectConnectorUpdateDataTypeOauthForwardedClaims.fromJson(
-      json['forwardedClaims'] as Map<String, dynamic>
-    ) : null,
-    defaultAudience: json['defaultAudience'] as String?,
-    defaultResource: json['defaultResource'] as String?,
-    defaultTokenExpiresIn: (json['defaultTokenExpiresIn'] as num?)?.toDouble(),
-    authorizationUrlParams: json['authorizationUrlParams'] == null
-      ? null
-      : Map<String, dynamic>.from(json['authorizationUrlParams'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    jwtBearer: json['jwtBearer'] != null ? ConnectConnectorUpdateDataTypeOauthJwtBearer.fromJson(
-      json['jwtBearer'] as Map<String, dynamic>
-    ) : null,
-    clientAssertion: json['clientAssertion'] != null ? ConnectConnectorUpdateDataTypeOauthClientAssertion.fromJson(
-      json['clientAssertion'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ConnectConnectorUpdateDataTypeOauth.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeOauth(
+            serverUrl: json['serverUrl'] as String?,
+            serverConfig: json['serverConfig'] != null
+                ? ConnectConnectorUpdateDataTypeOauthServerConfig.fromJson(
+                    json['serverConfig'] as Map<String, dynamic>)
+                : null,
+            clientId: json['clientId'] as String?,
+            clientName: json['clientName'] as String?,
+            tokenEndpointAuthMethod: json['tokenEndpointAuthMethod'] as String?,
+            responseType: json['responseType'] as String?,
+            pkceRequired: json['pkceRequired'] as bool?,
+            codeChallengeMethod: json['codeChallengeMethod'] as String?,
+            userAuthorization: json['userAuthorization'] != null
+                ? ConnectConnectorUpdateDataTypeOauthUserAuthorization.fromJson(
+                    json['userAuthorization'] as Map<String, dynamic>)
+                : null,
+            refreshTokens: json['refreshTokens'] != null
+                ? ConnectConnectorUpdateDataTypeOauthRefreshTokens.fromJson(
+                    json['refreshTokens'] as Map<String, dynamic>)
+                : null,
+            clientCredentials: json['clientCredentials'] != null
+                ? ConnectConnectorUpdateDataTypeOauthClientCredentials.fromJson(
+                    json['clientCredentials'] as Map<String, dynamic>)
+                : null,
+            forwardedClaims: json['forwardedClaims'] != null
+                ? ConnectConnectorUpdateDataTypeOauthForwardedClaims.fromJson(
+                    json['forwardedClaims'] as Map<String, dynamic>)
+                : null,
+            defaultAudience: json['defaultAudience'] as String?,
+            defaultResource: json['defaultResource'] as String?,
+            defaultTokenExpiresIn:
+                (json['defaultTokenExpiresIn'] as num?)?.toDouble(),
+            authorizationUrlParams: json['authorizationUrlParams'] == null
+                ? null
+                : Map<String, dynamic>.from(
+                        json['authorizationUrlParams'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            jwtBearer: json['jwtBearer'] != null
+                ? ConnectConnectorUpdateDataTypeOauthJwtBearer.fromJson(
+                    json['jwtBearer'] as Map<String, dynamic>)
+                : null,
+            clientAssertion: json['clientAssertion'] != null
+                ? ConnectConnectorUpdateDataTypeOauthClientAssertion.fromJson(
+                    json['clientAssertion'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (serverUrl case final value?) 'serverUrl': value,
-    if (serverConfig case final value?) 'serverConfig': value.toJson(),
-    if (clientId case final value?) 'clientId': value,
-    if (clientName case final value?) 'clientName': value,
-    if (tokenEndpointAuthMethod case final value?) 'tokenEndpointAuthMethod': value,
-    if (responseType case final value?) 'responseType': value,
-    if (pkceRequired case final value?) 'pkceRequired': value,
-    if (codeChallengeMethod case final value?) 'codeChallengeMethod': value,
-    if (userAuthorization case final value?) 'userAuthorization': value.toJson(),
-    if (refreshTokens case final value?) 'refreshTokens': value.toJson(),
-    if (clientCredentials case final value?) 'clientCredentials': value.toJson(),
-    if (forwardedClaims case final value?) 'forwardedClaims': value.toJson(),
-    if (defaultAudience case final value?) 'defaultAudience': value,
-    if (defaultResource case final value?) 'defaultResource': value,
-    if (defaultTokenExpiresIn case final value?) 'defaultTokenExpiresIn': value,
-    if (authorizationUrlParams case final value?) 'authorizationUrlParams': value,
-    if (jwtBearer case final value?) 'jwtBearer': value.toJson(),
-    if (clientAssertion case final value?) 'clientAssertion': value.toJson(),
-  };
+        if (serverUrl case final value?) 'serverUrl': value,
+        if (serverConfig case final value?) 'serverConfig': value.toJson(),
+        if (clientId case final value?) 'clientId': value,
+        if (clientName case final value?) 'clientName': value,
+        if (tokenEndpointAuthMethod case final value?)
+          'tokenEndpointAuthMethod': value,
+        if (responseType case final value?) 'responseType': value,
+        if (pkceRequired case final value?) 'pkceRequired': value,
+        if (codeChallengeMethod case final value?) 'codeChallengeMethod': value,
+        if (userAuthorization case final value?)
+          'userAuthorization': value.toJson(),
+        if (refreshTokens case final value?) 'refreshTokens': value.toJson(),
+        if (clientCredentials case final value?)
+          'clientCredentials': value.toJson(),
+        if (forwardedClaims case final value?)
+          'forwardedClaims': value.toJson(),
+        if (defaultAudience case final value?) 'defaultAudience': value,
+        if (defaultResource case final value?) 'defaultResource': value,
+        if (defaultTokenExpiresIn case final value?)
+          'defaultTokenExpiresIn': value,
+        if (authorizationUrlParams case final value?)
+          'authorizationUrlParams': value,
+        if (jwtBearer case final value?) 'jwtBearer': value.toJson(),
+        if (clientAssertion case final value?)
+          'clientAssertion': value.toJson(),
+      };
 }
 
 /// Required object value serialized in the `toAdd[]` wire field.
 class ConnectConnectorUpdateDataTypeApiKeyToAddItem implements SdkJsonModel {
   /// Optional scope associated with the API key value.
   final String? scope;
+
   /// The timestamp when the API key value expires in milliseconds.
   final int? expiresAt;
 
-  const ConnectConnectorUpdateDataTypeApiKeyToAddItem({this.scope, this.expiresAt});
+  const ConnectConnectorUpdateDataTypeApiKeyToAddItem(
+      {this.scope, this.expiresAt});
 
-  ConnectConnectorUpdateDataTypeApiKeyToAddItem Function({String? scope, int? expiresAt}) get copyWith => _copyWith;
+  ConnectConnectorUpdateDataTypeApiKeyToAddItem Function(
+      {String? scope, int? expiresAt}) get copyWith => _copyWith;
 
   ConnectConnectorUpdateDataTypeApiKeyToAddItem _copyWith({
     Object? scope = sdkOmittedValue,
     Object? expiresAt = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeApiKeyToAddItem(
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String?,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as int?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeApiKeyToAddItem(
+        scope:
+            identical(scope, sdkOmittedValue) ? this.scope : scope as String?,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as int?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeApiKeyToAddItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeApiKeyToAddItem(
-    scope: json['scope'] as String?,
-    expiresAt: (json['expiresAt'] as num?)?.toInt(),
-  ), json);
+  factory ConnectConnectorUpdateDataTypeApiKeyToAddItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeApiKeyToAddItem(
+            scope: json['scope'] as String?,
+            expiresAt: (json['expiresAt'] as num?)?.toInt(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (scope case final value?) 'scope': value,
-    if (expiresAt case final value?) 'expiresAt': value,
-  };
+        if (scope case final value?) 'scope': value,
+        if (expiresAt case final value?) 'expiresAt': value,
+      };
 }
 
-sealed class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope extends SdkUnion {
+sealed class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope
+    extends SdkUnion {
   const ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope();
-  factory ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope.fromJson(Object? json) {
-    if (json is String) { return ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScopeString(json); }
-    throw FormatException("No variant matched for ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope");
+  factory ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope.fromJson(
+      Object? json) {
+    if (json is String) {
+      return ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScopeString(json);
+    }
+    throw FormatException(
+        "No variant matched for ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope");
   }
 }
 
 final class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScopeString
-  extends ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope {
+    extends ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScope {
   final String value;
   const ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScopeString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 /// Required object value serialized in the `toUpdate[]` wire field.
 class ConnectConnectorUpdateDataTypeApiKeyToUpdateItem implements SdkJsonModel {
   /// Stored API key value ID.
   final String id;
+
   /// Replacement scope. Use null to remove the scope.
   final String? scope;
+
   /// The timestamp when the API key value expires in milliseconds.
   final ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt? expiresAt;
 
-  const ConnectConnectorUpdateDataTypeApiKeyToUpdateItem({required this.id, this.scope, this.expiresAt});
+  const ConnectConnectorUpdateDataTypeApiKeyToUpdateItem(
+      {required this.id, this.scope, this.expiresAt});
 
   ConnectConnectorUpdateDataTypeApiKeyToUpdateItem Function({
     String id,
@@ -298,45 +392,58 @@ class ConnectConnectorUpdateDataTypeApiKeyToUpdateItem implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? expiresAt = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeApiKeyToUpdateItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String?,
-    expiresAt: identical(
-      expiresAt,
-      sdkOmittedValue,
-    ) ? this.expiresAt : expiresAt as ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeApiKeyToUpdateItem(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        scope:
+            identical(scope, sdkOmittedValue) ? this.scope : scope as String?,
+        expiresAt: identical(
+          expiresAt,
+          sdkOmittedValue,
+        )
+            ? this.expiresAt
+            : expiresAt
+                as ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeApiKeyToUpdateItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeApiKeyToUpdateItem(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    scope: json['scope'] as String?,
-    expiresAt: json['expiresAt'] != null
-      ? ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt.fromJson(json['expiresAt'])
-      : null,
-  ), json);
+  factory ConnectConnectorUpdateDataTypeApiKeyToUpdateItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeApiKeyToUpdateItem(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            scope: json['scope'] as String?,
+            expiresAt: json['expiresAt'] != null
+                ? ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt
+                    .fromJson(json['expiresAt'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (scope case final value?) 'scope': value,
-    if (expiresAt case final value?) 'expiresAt': value.toJson(),
-  };
+        'id': id,
+        if (scope case final value?) 'scope': value,
+        if (expiresAt case final value?) 'expiresAt': value.toJson(),
+      };
 }
 
 /// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeApiKey implements SdkJsonModel {
   /// Stored API key value IDs to delete.
   final List<String>? toDelete;
+
   /// API key values to add.
   final List<ConnectConnectorUpdateDataTypeApiKeyToAddItem>? toAdd;
+
   /// Existing API key values to update.
   final List<ConnectConnectorUpdateDataTypeApiKeyToUpdateItem>? toUpdate;
+
   /// Markdown instructions shown to each user on the authorization screen, explaining how to obtain the key they should
   /// paste.
   final String? instructions;
 
-  const ConnectConnectorUpdateDataTypeApiKey({this.toDelete, this.toAdd, this.toUpdate, this.instructions});
+  const ConnectConnectorUpdateDataTypeApiKey(
+      {this.toDelete, this.toAdd, this.toUpdate, this.instructions});
 
   ConnectConnectorUpdateDataTypeApiKey Function({
     List<String>? toDelete,
@@ -350,48 +457,71 @@ class ConnectConnectorUpdateDataTypeApiKey implements SdkJsonModel {
     Object? toAdd = sdkOmittedValue,
     Object? toUpdate = sdkOmittedValue,
     Object? instructions = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeApiKey(
-    toDelete: identical(toDelete, sdkOmittedValue) ? this.toDelete : toDelete as List<String>?,
-    toAdd: identical(
-      toAdd,
-      sdkOmittedValue,
-    ) ? this.toAdd : toAdd as List<ConnectConnectorUpdateDataTypeApiKeyToAddItem>?,
-    toUpdate: identical(
-      toUpdate,
-      sdkOmittedValue,
-    ) ? this.toUpdate : toUpdate as List<ConnectConnectorUpdateDataTypeApiKeyToUpdateItem>?,
-    instructions: identical(instructions, sdkOmittedValue) ? this.instructions : instructions as String?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeApiKey(
+        toDelete: identical(toDelete, sdkOmittedValue)
+            ? this.toDelete
+            : toDelete as List<String>?,
+        toAdd: identical(
+          toAdd,
+          sdkOmittedValue,
+        )
+            ? this.toAdd
+            : toAdd as List<ConnectConnectorUpdateDataTypeApiKeyToAddItem>?,
+        toUpdate: identical(
+          toUpdate,
+          sdkOmittedValue,
+        )
+            ? this.toUpdate
+            : toUpdate
+                as List<ConnectConnectorUpdateDataTypeApiKeyToUpdateItem>?,
+        instructions: identical(instructions, sdkOmittedValue)
+            ? this.instructions
+            : instructions as String?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeApiKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeApiKey(
-    toDelete: (json['toDelete'] as List?)?.map((e) => e as String).toList(),
-    toAdd: (json['toAdd'] as List?)?.map(
-      (e) => ConnectConnectorUpdateDataTypeApiKeyToAddItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    toUpdate: (json['toUpdate'] as List?)?.map(
-      (e) => ConnectConnectorUpdateDataTypeApiKeyToUpdateItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    instructions: json['instructions'] as String?,
-  ), json);
+  factory ConnectConnectorUpdateDataTypeApiKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeApiKey(
+            toDelete:
+                (json['toDelete'] as List?)?.map((e) => e as String).toList(),
+            toAdd: (json['toAdd'] as List?)
+                ?.map((e) =>
+                    ConnectConnectorUpdateDataTypeApiKeyToAddItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            toUpdate: (json['toUpdate'] as List?)
+                ?.map((e) =>
+                    ConnectConnectorUpdateDataTypeApiKeyToUpdateItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            instructions: json['instructions'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (toDelete case final value?) 'toDelete': value,
-    if (toAdd case final value?) 'toAdd': value.map((item) => item.toJson()).toList(),
-    if (toUpdate case final value?) 'toUpdate': value.map((item) => item.toJson()).toList(),
-    if (instructions case final value?) 'instructions': value,
-  };
+        if (toDelete case final value?) 'toDelete': value,
+        if (toAdd case final value?)
+          'toAdd': value.map((item) => item.toJson()).toList(),
+        if (toUpdate case final value?)
+          'toUpdate': value.map((item) => item.toJson()).toList(),
+        if (instructions case final value?) 'instructions': value,
+      };
 }
 
 /// GitHub App owner.
 class ConnectConnectorUpdateDataTypeGithubOwner implements SdkJsonModel {
   /// GitHub App owner type.
   final ConnectConnectorUpdateDataTypeGithubOwnerType type;
+
   /// GitHub App owner numeric ID.
   final int id;
+
   /// GitHub App owner login.
   final String slug;
+
   /// GitHub App owner display name.
   final String? name;
 
@@ -414,29 +544,38 @@ class ConnectConnectorUpdateDataTypeGithubOwner implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeGithubOwner(
-    type: identical(type, sdkOmittedValue) ? this.type : type as ConnectConnectorUpdateDataTypeGithubOwnerType,
-    id: identical(id, sdkOmittedValue) ? this.id : id as int,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeGithubOwner(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as ConnectConnectorUpdateDataTypeGithubOwnerType,
+        id: identical(id, sdkOmittedValue) ? this.id : id as int,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeGithubOwner.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeGithubOwner(
-    type: sdkRequired<ConnectConnectorUpdateDataTypeGithubOwnerType>(
-      json['type'] != null ? ConnectConnectorUpdateDataTypeGithubOwnerType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    id: sdkRequired<int>((json['id'] as num?)?.toInt(), 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    name: json['name'] as String?,
-  ), json);
+  factory ConnectConnectorUpdateDataTypeGithubOwner.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeGithubOwner(
+            type: sdkRequired<ConnectConnectorUpdateDataTypeGithubOwnerType>(
+              json['type'] != null
+                  ? ConnectConnectorUpdateDataTypeGithubOwnerType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            id: sdkRequired<int>((json['id'] as num?)?.toInt(), 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'id': id,
-    'slug': slug,
-    if (name case final value?) 'name': value,
-  };
+        'type': type.toJson(),
+        'id': id,
+        'slug': slug,
+        if (name case final value?) 'name': value,
+      };
 }

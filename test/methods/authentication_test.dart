@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/authentication.dart' as authentication_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/authentication.dart'
+    as authentication_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -26,7 +28,8 @@ void main() {
       final example = MethodExample('deleteAuthToken');
       final actual = await authentication_methods.deleteAuthToken(
         config,
-        tokenId: '5d9f2ebd38ddca62e5d51e9c1704c72530bdc8bfdd41e782a6687c48399e8391',
+        tokenId:
+            '5d9f2ebd38ddca62e5d51e9c1704c72530bdc8bfdd41e782a6687c48399e8391',
         reason: DeleteAuthTokenReason.fromJson('logout'),
         logoutSource: DeleteAuthTokenLogoutSource.fromJson('v0'),
       );
@@ -37,7 +40,8 @@ void main() {
       final example = MethodExample('exchangeSsoToken');
       final actual = await authentication_methods.exchangeSsoToken(
         config,
-        body: ExchangeSsoTokenBody.fromJson((example.argument('body') as Map).cast<String, dynamic>()),
+        body: ExchangeSsoTokenBody.fromJson(
+            (example.argument('body') as Map).cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });
@@ -46,7 +50,8 @@ void main() {
       final example = MethodExample('getAuthToken');
       final actual = await authentication_methods.getAuthToken(
         config,
-        tokenId: '5d9f2ebd38ddca62e5d51e9c1704c72530bdc8bfdd41e782a6687c48399e8391',
+        tokenId:
+            '5d9f2ebd38ddca62e5d51e9c1704c72530bdc8bfdd41e782a6687c48399e8391',
       );
       example.expectAnswer(actual);
     });

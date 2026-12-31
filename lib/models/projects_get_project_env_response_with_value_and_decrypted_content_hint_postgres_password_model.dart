@@ -5,36 +5,51 @@ part of 'projects_get.dart';
 
 // projects_get domain models
 final class GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPasswordModel
-  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
-  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPassword value;
-  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPassword
+      value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabaseModel
-  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
-  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabase value;
-  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabase
+      value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel
-  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
-  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSsl value;
-  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSsl
+      value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel
-  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
-  final GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecret value;
-  const GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecret
+      value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel
-  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
-  final GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionString value;
-  const GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionString
+      value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

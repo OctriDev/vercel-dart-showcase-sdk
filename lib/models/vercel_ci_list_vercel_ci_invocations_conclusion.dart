@@ -5,12 +5,12 @@ part of 'vercel_ci_list_vercel_ci.dart';
 
 // vercel_ci_list_vercel_ci domain models
 final class ListVercelCiInvocationsConclusion {
-
   final String value;
 
   const ListVercelCiInvocationsConclusion._(this.value);
 
-  factory ListVercelCiInvocationsConclusion.fromJson(String value) => ListVercelCiInvocationsConclusion._(value);
+  factory ListVercelCiInvocationsConclusion.fromJson(String value) =>
+      ListVercelCiInvocationsConclusion._(value);
 
   static const succeeded = ListVercelCiInvocationsConclusion._('succeeded');
   static const failed = ListVercelCiInvocationsConclusion._('failed');
@@ -18,10 +18,13 @@ final class ListVercelCiInvocationsConclusion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListVercelCiInvocationsConclusion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListVercelCiInvocationsConclusion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

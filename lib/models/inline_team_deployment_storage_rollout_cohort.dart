@@ -6,88 +6,100 @@ part of 'inline.dart';
 // Inline operation models
 /// Required enumerated value serialized in the `cohort` wire field.
 final class TeamDeploymentStorageRolloutCohort {
-
   final String value;
 
   const TeamDeploymentStorageRolloutCohort._(this.value);
 
-  factory TeamDeploymentStorageRolloutCohort.fromJson(String value) => TeamDeploymentStorageRolloutCohort._(value);
+  factory TeamDeploymentStorageRolloutCohort.fromJson(String value) =>
+      TeamDeploymentStorageRolloutCohort._(value);
 
-  static const alreadyMetered = TeamDeploymentStorageRolloutCohort._('already_metered');
+  static const alreadyMetered =
+      TeamDeploymentStorageRolloutCohort._('already_metered');
   static const extreme = TeamDeploymentStorageRolloutCohort._('extreme');
   static const high = TeamDeploymentStorageRolloutCohort._('high');
   static const low = TeamDeploymentStorageRolloutCohort._('low');
   static const medium = TeamDeploymentStorageRolloutCohort._('medium');
   static const mediumPlus = TeamDeploymentStorageRolloutCohort._('medium_plus');
-  static const meteredOptIn = TeamDeploymentStorageRolloutCohort._('metered_opt_in');
+  static const meteredOptIn =
+      TeamDeploymentStorageRolloutCohort._('metered_opt_in');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamDeploymentStorageRolloutCohort && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamDeploymentStorageRolloutCohort && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `meterReason` wire field.
 final class TeamDeploymentStorageRolloutMeterReason {
-
   final String value;
 
   const TeamDeploymentStorageRolloutMeterReason._(this.value);
 
   factory TeamDeploymentStorageRolloutMeterReason.fromJson(String value) =>
-    TeamDeploymentStorageRolloutMeterReason._(value);
+      TeamDeploymentStorageRolloutMeterReason._(value);
 
-  static const lowScheduled = TeamDeploymentStorageRolloutMeterReason._('low_scheduled');
-  static const mediumScheduled = TeamDeploymentStorageRolloutMeterReason._('medium_scheduled');
-  static const retentionOptOut = TeamDeploymentStorageRolloutMeterReason._('retention_opt_out');
+  static const lowScheduled =
+      TeamDeploymentStorageRolloutMeterReason._('low_scheduled');
+  static const mediumScheduled =
+      TeamDeploymentStorageRolloutMeterReason._('medium_scheduled');
+  static const retentionOptOut =
+      TeamDeploymentStorageRolloutMeterReason._('retention_opt_out');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamDeploymentStorageRolloutMeterReason && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamDeploymentStorageRolloutMeterReason && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Default for projects in the team. When `true`, projects in this team will not emit GitHub repository-dispatch events
 /// on deployment events unless the project explicitly overrides this setting via
 /// `project.gitProviderOptions.disableRepositoryDispatchEvents`.
 final class TeamDisableRepositoryDispatchEvents {
-
   final bool value;
 
   const TeamDisableRepositoryDispatchEvents._(this.value);
 
-  factory TeamDisableRepositoryDispatchEvents.fromJson(bool value) => TeamDisableRepositoryDispatchEvents._(value);
+  factory TeamDisableRepositoryDispatchEvents.fromJson(bool value) =>
+      TeamDisableRepositoryDispatchEvents._(value);
 
   static const false_ = TeamDisableRepositoryDispatchEvents._(false);
   static const true_ = TeamDisableRepositoryDispatchEvents._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamDisableRepositoryDispatchEvents && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamDisableRepositoryDispatchEvents && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Require production secrets to use a different value than preview or development.
 final class TeamDisjunctiveProductionSecretPolicy {
-
   final String value;
 
   const TeamDisjunctiveProductionSecretPolicy._(this.value);
 
   factory TeamDisjunctiveProductionSecretPolicy.fromJson(String value) =>
-    TeamDisjunctiveProductionSecretPolicy._(value);
+      TeamDisjunctiveProductionSecretPolicy._(value);
 
   static const default_ = TeamDisjunctiveProductionSecretPolicy._('default');
   static const off = TeamDisjunctiveProductionSecretPolicy._('off');
@@ -95,22 +107,25 @@ final class TeamDisjunctiveProductionSecretPolicy {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamDisjunctiveProductionSecretPolicy && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamDisjunctiveProductionSecretPolicy && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Controls who can request access to protected deployments.
 final class TeamDpAccessRequestsMode {
-
   final String value;
 
   const TeamDpAccessRequestsMode._(this.value);
 
-  factory TeamDpAccessRequestsMode.fromJson(String value) => TeamDpAccessRequestsMode._(value);
+  factory TeamDpAccessRequestsMode.fromJson(String value) =>
+      TeamDpAccessRequestsMode._(value);
 
   static const all = TeamDpAccessRequestsMode._('all');
   static const emailDomain = TeamDpAccessRequestsMode._('email-domain');
@@ -118,22 +133,25 @@ final class TeamDpAccessRequestsMode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamDpAccessRequestsMode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamDpAccessRequestsMode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether toolbar is enabled on preview deployments
 final class TeamEnablePreviewFeedback {
-
   final String value;
 
   const TeamEnablePreviewFeedback._(this.value);
 
-  factory TeamEnablePreviewFeedback.fromJson(String value) => TeamEnablePreviewFeedback._(value);
+  factory TeamEnablePreviewFeedback.fromJson(String value) =>
+      TeamEnablePreviewFeedback._(value);
 
   static const default_ = TeamEnablePreviewFeedback._('default');
   static const defaultForce = TeamEnablePreviewFeedback._('default-force');
@@ -144,22 +162,25 @@ final class TeamEnablePreviewFeedback {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamEnablePreviewFeedback && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamEnablePreviewFeedback && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether toolbar is enabled on production deployments
 final class TeamEnableProductionFeedback {
-
   final String value;
 
   const TeamEnableProductionFeedback._(this.value);
 
-  factory TeamEnableProductionFeedback.fromJson(String value) => TeamEnableProductionFeedback._(value);
+  factory TeamEnableProductionFeedback.fromJson(String value) =>
+      TeamEnableProductionFeedback._(value);
 
   static const default_ = TeamEnableProductionFeedback._('default');
   static const defaultForce = TeamEnableProductionFeedback._('default-force');
@@ -170,78 +191,90 @@ final class TeamEnableProductionFeedback {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamEnableProductionFeedback && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamEnableProductionFeedback && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Indicates if IP addresses should be accessible in observability (o11y) tooling
 final class TeamHideIpAddresses {
-
   final bool value;
 
   const TeamHideIpAddresses._(this.value);
 
-  factory TeamHideIpAddresses.fromJson(bool value) => TeamHideIpAddresses._(value);
+  factory TeamHideIpAddresses.fromJson(bool value) =>
+      TeamHideIpAddresses._(value);
 
   static const false_ = TeamHideIpAddresses._(false);
   static const true_ = TeamHideIpAddresses._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamHideIpAddresses && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamHideIpAddresses && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Indicates if IP addresses should be accessible in log drains
 final class TeamHideIpAddressesInLogDrains {
-
   final bool value;
 
   const TeamHideIpAddressesInLogDrains._(this.value);
 
-  factory TeamHideIpAddressesInLogDrains.fromJson(bool value) => TeamHideIpAddressesInLogDrains._(value);
+  factory TeamHideIpAddressesInLogDrains.fromJson(bool value) =>
+      TeamHideIpAddressesInLogDrains._(value);
 
   static const false_ = TeamHideIpAddressesInLogDrains._(false);
   static const true_ = TeamHideIpAddressesInLogDrains._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamHideIpAddressesInLogDrains && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamHideIpAddressesInLogDrains && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `default` wire field.
 final class TeamIpBucketsItemDefault {
-
   final bool value;
 
   const TeamIpBucketsItemDefault._(this.value);
 
-  factory TeamIpBucketsItemDefault.fromJson(bool value) => TeamIpBucketsItemDefault._(value);
+  factory TeamIpBucketsItemDefault.fromJson(bool value) =>
+      TeamIpBucketsItemDefault._(value);
 
   static const false_ = TeamIpBucketsItemDefault._(false);
   static const true_ = TeamIpBucketsItemDefault._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamIpBucketsItemDefault && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamIpBucketsItemDefault && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Property indicating that this Team data contains full information. Limited Team data has `limited: true`.
@@ -250,14 +283,17 @@ enum TeamLimitedData {
 
   static TeamLimitedData fromJson(bool value) {
     switch (value) {
-      case false: return TeamLimitedData.false_;
-      default: throw ArgumentError('Unknown TeamLimitedData: $value');
+      case false:
+        return TeamLimitedData.false_;
+      default:
+        throw ArgumentError('Unknown TeamLimitedData: $value');
     }
   }
 
   bool toJson() {
     switch (this) {
-      case TeamLimitedData.false_: return false;
+      case TeamLimitedData.false_:
+        return false;
     }
   }
 
@@ -267,21 +303,24 @@ enum TeamLimitedData {
 
 /// Required enumerated value serialized in the `confirmed` wire field.
 final class TeamMembershipConfirmed {
-
   final bool value;
 
   const TeamMembershipConfirmed._(this.value);
 
-  factory TeamMembershipConfirmed.fromJson(bool value) => TeamMembershipConfirmed._(value);
+  factory TeamMembershipConfirmed.fromJson(bool value) =>
+      TeamMembershipConfirmed._(value);
 
   static const true_ = TeamMembershipConfirmed._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamMembershipConfirmed && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamMembershipConfirmed && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

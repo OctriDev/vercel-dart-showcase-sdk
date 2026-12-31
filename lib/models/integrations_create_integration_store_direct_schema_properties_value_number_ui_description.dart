@@ -5,62 +5,69 @@ part of 'integrations_create_integration_store.dart';
 
 // integrations_create_integration_store domain models
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 sealed class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription();
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionString(json);
+      return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionString(
+          json);
     }
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObjectModel(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription"
-    );
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionString
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription {
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription {
   final String value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionString(this.value);
-  @override Object? toJson() => value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObjectModel
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescription {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObject
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDescriptionObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

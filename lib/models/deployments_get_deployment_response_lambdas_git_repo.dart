@@ -49,62 +49,88 @@ class GetDeploymentResponseLambdasGitRepoGitlab implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitRepoGitlab(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as GetDeploymentResponseLambdasGitRepoGitlabOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as GetDeploymentResponseLambdasGitRepoGitlabPrivate,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as double,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasGitRepoGitlabType,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitRepoGitlab(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        namespace: identical(namespace, sdkOmittedValue)
+            ? this.namespace
+            : namespace as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType as GetDeploymentResponseLambdasGitRepoGitlabOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as GetDeploymentResponseLambdasGitRepoGitlabPrivate,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as double,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasGitRepoGitlabType,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory GetDeploymentResponseLambdasGitRepoGitlab.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitRepoGitlab(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    namespace: sdkRequired<String>(json['namespace'] as String?, 'namespace'),
-    ownerType: sdkRequired<GetDeploymentResponseLambdasGitRepoGitlabOwnerType>(
-      json['ownerType'] != null
-        ? GetDeploymentResponseLambdasGitRepoGitlabOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<GetDeploymentResponseLambdasGitRepoGitlabPrivate>(
-      json['private'] != null
-        ? GetDeploymentResponseLambdasGitRepoGitlabPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    projectId: sdkRequired<double>((json['projectId'] as num?)?.toDouble(), 'projectId'),
-    type: sdkRequired<GetDeploymentResponseLambdasGitRepoGitlabType>(
-      json['type'] != null ? GetDeploymentResponseLambdasGitRepoGitlabType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetDeploymentResponseLambdasGitRepoGitlab.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitRepoGitlab(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            namespace:
+                sdkRequired<String>(json['namespace'] as String?, 'namespace'),
+            ownerType:
+                sdkRequired<GetDeploymentResponseLambdasGitRepoGitlabOwnerType>(
+              json['ownerType'] != null
+                  ? GetDeploymentResponseLambdasGitRepoGitlabOwnerType.fromJson(
+                      json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private:
+                sdkRequired<GetDeploymentResponseLambdasGitRepoGitlabPrivate>(
+              json['private'] != null
+                  ? GetDeploymentResponseLambdasGitRepoGitlabPrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            projectId: sdkRequired<double>(
+                (json['projectId'] as num?)?.toDouble(), 'projectId'),
+            type: sdkRequired<GetDeploymentResponseLambdasGitRepoGitlabType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitRepoGitlabType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'namespace': namespace,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'projectId': projectId,
-    'type': type.toJson(),
-    'url': url,
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'namespace': namespace,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'projectId': projectId,
+        'type': type.toJson(),
+        'url': url,
+      };
 }
 
 class GetDeploymentResponseLambdasGitRepoGithub implements SdkJsonModel {
@@ -156,65 +182,90 @@ class GetDeploymentResponseLambdasGitRepoGithub implements SdkJsonModel {
     Object? repoId = sdkOmittedValue,
     Object? repoOwnerId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitRepoGithub(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as GetDeploymentResponseLambdasGitRepoGithubOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as GetDeploymentResponseLambdasGitRepoGithubPrivate,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
-    repoOwnerId: identical(repoOwnerId, sdkOmittedValue) ? this.repoOwnerId : repoOwnerId as double,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasGitRepoGithubType,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitRepoGithub(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType as GetDeploymentResponseLambdasGitRepoGithubOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as GetDeploymentResponseLambdasGitRepoGithubPrivate,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
+        repoOwnerId: identical(repoOwnerId, sdkOmittedValue)
+            ? this.repoOwnerId
+            : repoOwnerId as double,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasGitRepoGithubType,
+      );
 
-  factory GetDeploymentResponseLambdasGitRepoGithub.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitRepoGithub(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ownerType: sdkRequired<GetDeploymentResponseLambdasGitRepoGithubOwnerType>(
-      json['ownerType'] != null
-        ? GetDeploymentResponseLambdasGitRepoGithubOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<GetDeploymentResponseLambdasGitRepoGithubPrivate>(
-      json['private'] != null
-        ? GetDeploymentResponseLambdasGitRepoGithubPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<double>((json['repoId'] as num?)?.toDouble(), 'repoId'),
-    repoOwnerId: sdkRequired<double>((json['repoOwnerId'] as num?)?.toDouble(), 'repoOwnerId'),
-    type: sdkRequired<GetDeploymentResponseLambdasGitRepoGithubType>(
-      json['type'] != null ? GetDeploymentResponseLambdasGitRepoGithubType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasGitRepoGithub.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitRepoGithub(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ownerType:
+                sdkRequired<GetDeploymentResponseLambdasGitRepoGithubOwnerType>(
+              json['ownerType'] != null
+                  ? GetDeploymentResponseLambdasGitRepoGithubOwnerType.fromJson(
+                      json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private:
+                sdkRequired<GetDeploymentResponseLambdasGitRepoGithubPrivate>(
+              json['private'] != null
+                  ? GetDeploymentResponseLambdasGitRepoGithubPrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<double>(
+                (json['repoId'] as num?)?.toDouble(), 'repoId'),
+            repoOwnerId: sdkRequired<double>(
+                (json['repoOwnerId'] as num?)?.toDouble(), 'repoOwnerId'),
+            type: sdkRequired<GetDeploymentResponseLambdasGitRepoGithubType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitRepoGithubType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'org': org,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'repo': repo,
-    'repoId': repoId,
-    'repoOwnerId': repoOwnerId,
-    'type': type.toJson(),
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'org': org,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'repo': repo,
+        'repoId': repoId,
+        'repoOwnerId': repoOwnerId,
+        'type': type.toJson(),
+      };
 }
 
 class GetDeploymentResponseLambdasGitRepoBitbucket implements SdkJsonModel {
@@ -266,65 +317,92 @@ class GetDeploymentResponseLambdasGitRepoBitbucket implements SdkJsonModel {
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? workspaceUuid = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitRepoBitbucket(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as GetDeploymentResponseLambdasGitRepoBitbucketOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as GetDeploymentResponseLambdasGitRepoBitbucketPrivate,
-    repoUuid: identical(repoUuid, sdkOmittedValue) ? this.repoUuid : repoUuid as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasGitRepoBitbucketType,
-    workspaceUuid: identical(workspaceUuid, sdkOmittedValue) ? this.workspaceUuid : workspaceUuid as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitRepoBitbucket(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType
+                as GetDeploymentResponseLambdasGitRepoBitbucketOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as GetDeploymentResponseLambdasGitRepoBitbucketPrivate,
+        repoUuid: identical(repoUuid, sdkOmittedValue)
+            ? this.repoUuid
+            : repoUuid as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasGitRepoBitbucketType,
+        workspaceUuid: identical(workspaceUuid, sdkOmittedValue)
+            ? this.workspaceUuid
+            : workspaceUuid as String,
+      );
 
-  factory GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitRepoBitbucket(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerType: sdkRequired<GetDeploymentResponseLambdasGitRepoBitbucketOwnerType>(
-      json['ownerType'] != null
-        ? GetDeploymentResponseLambdasGitRepoBitbucketOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<GetDeploymentResponseLambdasGitRepoBitbucketPrivate>(
-      json['private'] != null
-        ? GetDeploymentResponseLambdasGitRepoBitbucketPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    repoUuid: sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<GetDeploymentResponseLambdasGitRepoBitbucketType>(
-      json['type'] != null ? GetDeploymentResponseLambdasGitRepoBitbucketType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    workspaceUuid: sdkRequired<String>(json['workspaceUuid'] as String?, 'workspaceUuid'),
-  ), json);
+  factory GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitRepoBitbucket(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerType: sdkRequired<
+                GetDeploymentResponseLambdasGitRepoBitbucketOwnerType>(
+              json['ownerType'] != null
+                  ? GetDeploymentResponseLambdasGitRepoBitbucketOwnerType
+                      .fromJson(json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private: sdkRequired<
+                GetDeploymentResponseLambdasGitRepoBitbucketPrivate>(
+              json['private'] != null
+                  ? GetDeploymentResponseLambdasGitRepoBitbucketPrivate
+                      .fromJson(json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            repoUuid:
+                sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<GetDeploymentResponseLambdasGitRepoBitbucketType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitRepoBitbucketType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            workspaceUuid: sdkRequired<String>(
+                json['workspaceUuid'] as String?, 'workspaceUuid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'owner': owner,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'repoUuid': repoUuid,
-    'slug': slug,
-    'type': type.toJson(),
-    'workspaceUuid': workspaceUuid,
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'owner': owner,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'repoUuid': repoUuid,
+        'slug': slug,
+        'type': type.toJson(),
+        'workspaceUuid': workspaceUuid,
+      };
 }
 
 class GetDeploymentResponseLambdasGitRepoVercel implements SdkJsonModel {
@@ -368,70 +446,92 @@ class GetDeploymentResponseLambdasGitRepoVercel implements SdkJsonModel {
     Object? private = sdkOmittedValue,
     Object? repo = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitRepoVercel(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as GetDeploymentResponseLambdasGitRepoVercelOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as GetDeploymentResponseLambdasGitRepoVercelPrivate,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasGitRepoVercelType,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitRepoVercel(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType as GetDeploymentResponseLambdasGitRepoVercelOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as GetDeploymentResponseLambdasGitRepoVercelPrivate,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasGitRepoVercelType,
+      );
 
-  factory GetDeploymentResponseLambdasGitRepoVercel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitRepoVercel(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ownerType: sdkRequired<GetDeploymentResponseLambdasGitRepoVercelOwnerType>(
-      json['ownerType'] != null
-        ? GetDeploymentResponseLambdasGitRepoVercelOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<GetDeploymentResponseLambdasGitRepoVercelPrivate>(
-      json['private'] != null
-        ? GetDeploymentResponseLambdasGitRepoVercelPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    type: sdkRequired<GetDeploymentResponseLambdasGitRepoVercelType>(
-      json['type'] != null ? GetDeploymentResponseLambdasGitRepoVercelType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasGitRepoVercel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitRepoVercel(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ownerType:
+                sdkRequired<GetDeploymentResponseLambdasGitRepoVercelOwnerType>(
+              json['ownerType'] != null
+                  ? GetDeploymentResponseLambdasGitRepoVercelOwnerType.fromJson(
+                      json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private:
+                sdkRequired<GetDeploymentResponseLambdasGitRepoVercelPrivate>(
+              json['private'] != null
+                  ? GetDeploymentResponseLambdasGitRepoVercelPrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            type: sdkRequired<GetDeploymentResponseLambdasGitRepoVercelType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitRepoVercelType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'org': org,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'repo': repo,
-    'type': type.toJson(),
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'org': org,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'repo': repo,
+        'type': type.toJson(),
+      };
 }
 
 class GetDeploymentResponseLambdasGitRepoCursorOrigin implements SdkJsonModel {
   final String defaultBranch;
   final String name;
+
   /// Owner (namespace) slug.
   final String owner;
   final GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType ownerType;
   final String path;
   final GetDeploymentResponseLambdasGitRepoCursorOriginPrivate private;
   final String repo;
+
   /// Origin repository id.
   final String repoId;
   final GetDeploymentResponseLambdasGitRepoCursorOriginType type;
@@ -470,64 +570,85 @@ class GetDeploymentResponseLambdasGitRepoCursorOrigin implements SdkJsonModel {
     Object? repo = sdkOmittedValue,
     Object? repoId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitRepoCursorOrigin(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as GetDeploymentResponseLambdasGitRepoCursorOriginPrivate,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasGitRepoCursorOriginType,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitRepoCursorOrigin(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType
+                as GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as GetDeploymentResponseLambdasGitRepoCursorOriginPrivate,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasGitRepoCursorOriginType,
+      );
 
-  factory GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitRepoCursorOrigin(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerType: sdkRequired<GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType>(
-      json['ownerType'] != null
-        ? GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<GetDeploymentResponseLambdasGitRepoCursorOriginPrivate>(
-      json['private'] != null
-        ? GetDeploymentResponseLambdasGitRepoCursorOriginPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    type: sdkRequired<GetDeploymentResponseLambdasGitRepoCursorOriginType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasGitRepoCursorOriginType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitRepoCursorOrigin(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerType: sdkRequired<
+                GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType>(
+              json['ownerType'] != null
+                  ? GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType
+                      .fromJson(json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private: sdkRequired<
+                GetDeploymentResponseLambdasGitRepoCursorOriginPrivate>(
+              json['private'] != null
+                  ? GetDeploymentResponseLambdasGitRepoCursorOriginPrivate
+                      .fromJson(json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasGitRepoCursorOriginType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitRepoCursorOriginType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'owner': owner,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'repo': repo,
-    'repoId': repoId,
-    'type': type.toJson(),
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'owner': owner,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'repo': repo,
+        'repoId': repoId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class GetDeploymentResponseLambdasGitRepo extends SdkUnion {
@@ -536,22 +657,32 @@ sealed class GetDeploymentResponseLambdasGitRepo extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = GetDeploymentResponseLambdasGitRepoGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitRepoGitlabModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDeploymentResponseLambdasGitRepoGitlabModel(value);
+        }
       } catch (_) {}
       try {
         final value = GetDeploymentResponseLambdasGitRepoGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitRepoGithubModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDeploymentResponseLambdasGitRepoGithubModel(value);
+        }
       } catch (_) {}
       try {
-        final value = GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitRepoBitbucketModel(value); }
+        final value =
+            GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDeploymentResponseLambdasGitRepoBitbucketModel(value);
+        }
       } catch (_) {}
       try {
         final value = GetDeploymentResponseLambdasGitRepoVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitRepoVercelModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDeploymentResponseLambdasGitRepoVercelModel(value);
+        }
       } catch (_) {}
       try {
-        final value = GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json);
+        final value =
+            GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetDeploymentResponseLambdasGitRepoCursorOriginModel(value);
         }
@@ -559,29 +690,30 @@ sealed class GetDeploymentResponseLambdasGitRepo extends SdkUnion {
     }
     try {
       return GetDeploymentResponseLambdasGitRepoGitlabModel(
-        GetDeploymentResponseLambdasGitRepoGitlab.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasGitRepoGitlab.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentResponseLambdasGitRepoGithubModel(
-        GetDeploymentResponseLambdasGitRepoGithub.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasGitRepoGithub.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentResponseLambdasGitRepoBitbucketModel(
-        GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentResponseLambdasGitRepoVercelModel(
-        GetDeploymentResponseLambdasGitRepoVercel.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasGitRepoVercel.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentResponseLambdasGitRepoCursorOriginModel(
-        GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasGitRepo");
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasGitRepo");
   }
 }

@@ -5,13 +5,16 @@ part of 'vercel_ci_list_vercel_ci.dart';
 
 // vercel_ci_list_vercel_ci domain models
 /// Required object value serialized in the `error` wire field.
-class ListVercelCiInvocationAttemptsInternalServerErrorError implements SdkJsonModel {
+class ListVercelCiInvocationAttemptsInternalServerErrorError
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const ListVercelCiInvocationAttemptsInternalServerErrorError({required this.code, required this.message});
+  const ListVercelCiInvocationAttemptsInternalServerErrorError(
+      {required this.code, required this.message});
 
   ListVercelCiInvocationAttemptsInternalServerErrorError Function({
     String code,
@@ -21,56 +24,71 @@ class ListVercelCiInvocationAttemptsInternalServerErrorError implements SdkJsonM
   ListVercelCiInvocationAttemptsInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiInvocationAttemptsInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiInvocationAttemptsInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiInvocationAttemptsInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiInvocationAttemptsInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiInvocationAttemptsInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiInvocationAttemptsInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `ListVercelCiInvocationAttemptsInternalServerError` API schema.
-class ListVercelCiInvocationAttemptsInternalServerError implements SdkJsonModel {
+class ListVercelCiInvocationAttemptsInternalServerError
+    implements SdkJsonModel {
   /// Required object value serialized in the `error` wire field.
   final ListVercelCiInvocationAttemptsInternalServerErrorError error;
 
-  const ListVercelCiInvocationAttemptsInternalServerError({required this.error});
+  const ListVercelCiInvocationAttemptsInternalServerError(
+      {required this.error});
 
-  ListVercelCiInvocationAttemptsInternalServerError Function({
-    ListVercelCiInvocationAttemptsInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiInvocationAttemptsInternalServerError Function(
+          {ListVercelCiInvocationAttemptsInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiInvocationAttemptsInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiInvocationAttemptsInternalServerError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as ListVercelCiInvocationAttemptsInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiInvocationAttemptsInternalServerError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as ListVercelCiInvocationAttemptsInternalServerErrorError,
+      );
 
-  factory ListVercelCiInvocationAttemptsInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiInvocationAttemptsInternalServerError(
-    error: sdkRequired<ListVercelCiInvocationAttemptsInternalServerErrorError>(
-      json['error'] != null
-        ? ListVercelCiInvocationAttemptsInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiInvocationAttemptsInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiInvocationAttemptsInternalServerError(
+            error: sdkRequired<
+                ListVercelCiInvocationAttemptsInternalServerErrorError>(
+              json['error'] != null
+                  ? ListVercelCiInvocationAttemptsInternalServerErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

@@ -6,312 +6,396 @@ part of 'inline.dart';
 // Inline operation models
 /// Required enumerated value serialized in the `plan` wire field.
 final class UserEventPayloadWithConvertedFromTrialPlan {
-
   final String value;
 
   const UserEventPayloadWithConvertedFromTrialPlan._(this.value);
 
   factory UserEventPayloadWithConvertedFromTrialPlan.fromJson(String value) =>
-    UserEventPayloadWithConvertedFromTrialPlan._(value);
+      UserEventPayloadWithConvertedFromTrialPlan._(value);
 
-  static const enterprise = UserEventPayloadWithConvertedFromTrialPlan._('enterprise');
+  static const enterprise =
+      UserEventPayloadWithConvertedFromTrialPlan._('enterprise');
   static const hobby = UserEventPayloadWithConvertedFromTrialPlan._('hobby');
   static const pro = UserEventPayloadWithConvertedFromTrialPlan._('pro');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithConvertedFromTrialPlan && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithConvertedFromTrialPlan &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `actorType` wire field.
 final class UserEventPayloadAdminWithNameActorType {
-
   final String value;
 
   const UserEventPayloadAdminWithNameActorType._(this.value);
 
   factory UserEventPayloadAdminWithNameActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithNameActorType._(value);
+      UserEventPayloadAdminWithNameActorType._(value);
 
   static const admin = UserEventPayloadAdminWithNameActorType._('admin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadAdminWithNameActorType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadAdminWithNameActorType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `decision` wire field.
 final class UserEventPayloadWithVersionDecision {
-
   final String value;
 
   const UserEventPayloadWithVersionDecision._(this.value);
 
-  factory UserEventPayloadWithVersionDecision.fromJson(String value) => UserEventPayloadWithVersionDecision._(value);
+  factory UserEventPayloadWithVersionDecision.fromJson(String value) =>
+      UserEventPayloadWithVersionDecision._(value);
 
   static const keepOn = UserEventPayloadWithVersionDecision._('keep_on');
   static const turnOff = UserEventPayloadWithVersionDecision._('turn_off');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithVersionDecision && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithVersionDecision && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `consent` wire field.
 final class UserEventPayloadWithOnlyConsentConsent {
-
   final String value;
 
   const UserEventPayloadWithOnlyConsentConsent._(this.value);
 
   factory UserEventPayloadWithOnlyConsentConsent.fromJson(String value) =>
-    UserEventPayloadWithOnlyConsentConsent._(value);
+      UserEventPayloadWithOnlyConsentConsent._(value);
 
   static const granted = UserEventPayloadWithOnlyConsentConsent._('granted');
   static const refused = UserEventPayloadWithOnlyConsentConsent._('refused');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithOnlyConsentConsent && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithOnlyConsentConsent && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithRemoteCachingRemoteCachingEnabled {
-
   final bool value;
 
   const UserEventPayloadWithRemoteCachingRemoteCachingEnabled._(this.value);
 
-  factory UserEventPayloadWithRemoteCachingRemoteCachingEnabled.fromJson(bool value) =>
-    UserEventPayloadWithRemoteCachingRemoteCachingEnabled._(value);
+  factory UserEventPayloadWithRemoteCachingRemoteCachingEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithRemoteCachingRemoteCachingEnabled._(value);
 
-  static const false_ = UserEventPayloadWithRemoteCachingRemoteCachingEnabled._(false);
-  static const true_ = UserEventPayloadWithRemoteCachingRemoteCachingEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithRemoteCachingRemoteCachingEnabled._(false);
+  static const true_ =
+      UserEventPayloadWithRemoteCachingRemoteCachingEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithRemoteCachingRemoteCachingEnabled && other.value == value;
+      other is UserEventPayloadWithRemoteCachingRemoteCachingEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled {
-
   final String value;
 
   const UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._(this.value);
 
-  factory UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled.fromJson(String value) =>
-    UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._(value);
+  factory UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled.fromJson(
+          String value) =>
+      UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._(value);
 
-  static const default_ = UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._('default');
-  static const off = UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._('off');
-  static const on = UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._('on');
+  static const default_ =
+      UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._('default');
+  static const off =
+      UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._('off');
+  static const on =
+      UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled._('on');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled && other.value == value;
+      other is UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `changedFields[]` wire field.
 final class UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem {
-
   final String value;
 
-  const UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._(this.value);
+  const UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._(
+      this.value);
 
-  factory UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem.fromJson(String value) =>
-    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._(value);
+  factory UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem.fromJson(
+          String value) =>
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._(value);
 
   static const allowfallbackfromfast =
-    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('allowFallbackFromFast');
-  static const baseurl = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('baseUrl');
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('allowFallbackFromFast');
+  static const baseurl =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('baseUrl');
   static const byokcredentialids =
-    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('byokCredentialIds');
-  static const caching = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('caching');
-  static const description = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('description');
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('byokCredentialIds');
+  static const caching =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('caching');
+  static const description =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('description');
   static const disallowprompttraining =
-    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('disallowPromptTraining');
-  static const displayname = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('displayName');
-  static const has = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('has');
-  static const hipaacompliant = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('hipaaCompliant');
-  static const inferenceregion = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('inferenceRegion');
-  static const modelslug = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('modelSlug');
-  static const models = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('models');
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('disallowPromptTraining');
+  static const displayname =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('displayName');
+  static const has =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('has');
+  static const hipaacompliant =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('hipaaCompliant');
+  static const inferenceregion =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('inferenceRegion');
+  static const modelslug =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('modelSlug');
+  static const models =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('models');
   static const observabilitytags =
-    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('observabilityTags');
-  static const provideronly = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('providerOnly');
-  static const provideroptions = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('providerOptions');
-  static const providerorder = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('providerOrder');
-  static const providertimeouts = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('providerTimeouts');
-  static const selector = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('selector');
-  static const selectoroptions = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('selectorOptions');
-  static const servicetier = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('serviceTier');
-  static const sort = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('sort');
-  static const speed = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('speed');
-  static const status = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('status');
-  static const visibility = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('visibility');
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('observabilityTags');
+  static const provideronly =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('providerOnly');
+  static const provideroptions =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('providerOptions');
+  static const providerorder =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('providerOrder');
+  static const providertimeouts =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('providerTimeouts');
+  static const selector =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('selector');
+  static const selectoroptions =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('selectorOptions');
+  static const servicetier =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('serviceTier');
+  static const sort =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('sort');
+  static const speed =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('speed');
+  static const status =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('status');
+  static const visibility =
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('visibility');
   static const zerodataretention =
-    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem._('zeroDataRetention');
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+          ._('zeroDataRetention');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem && other.value == value;
+      other
+          is UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithScopeDashboardEnabled {
-
   final bool value;
 
   const UserEventPayloadWithScopeDashboardEnabled._(this.value);
 
   factory UserEventPayloadWithScopeDashboardEnabled.fromJson(bool value) =>
-    UserEventPayloadWithScopeDashboardEnabled._(value);
+      UserEventPayloadWithScopeDashboardEnabled._(value);
 
   static const false_ = UserEventPayloadWithScopeDashboardEnabled._(false);
   static const true_ = UserEventPayloadWithScopeDashboardEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithScopeDashboardEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithScopeDashboardEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `scope` wire field.
 final class UserEventPayloadWithScopeDashboardScope {
-
   final String value;
 
   const UserEventPayloadWithScopeDashboardScope._(this.value);
 
   factory UserEventPayloadWithScopeDashboardScope.fromJson(String value) =>
-    UserEventPayloadWithScopeDashboardScope._(value);
+      UserEventPayloadWithScopeDashboardScope._(value);
 
-  static const dashboard = UserEventPayloadWithScopeDashboardScope._('dashboard');
-  static const logDrains = UserEventPayloadWithScopeDashboardScope._('log-drains');
+  static const dashboard =
+      UserEventPayloadWithScopeDashboardScope._('dashboard');
+  static const logDrains =
+      UserEventPayloadWithScopeDashboardScope._('log-drains');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithScopeDashboardScope && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithScopeDashboardScope && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `actorType` wire field.
 final class UserEventPayloadAdminWithSlugActorType {
-
   final String value;
 
   const UserEventPayloadAdminWithSlugActorType._(this.value);
 
   factory UserEventPayloadAdminWithSlugActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithSlugActorType._(value);
+      UserEventPayloadAdminWithSlugActorType._(value);
 
   static const admin = UserEventPayloadAdminWithSlugActorType._('admin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadAdminWithSlugActorType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadAdminWithSlugActorType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `env` wire field.
 final class UserEventPayloadWithSamplingSamplingItemEnv {
-
   final String value;
 
   const UserEventPayloadWithSamplingSamplingItemEnv._(this.value);
 
   factory UserEventPayloadWithSamplingSamplingItemEnv.fromJson(String value) =>
-    UserEventPayloadWithSamplingSamplingItemEnv._(value);
+      UserEventPayloadWithSamplingSamplingItemEnv._(value);
 
-  static const preview = UserEventPayloadWithSamplingSamplingItemEnv._('preview');
-  static const production = UserEventPayloadWithSamplingSamplingItemEnv._('production');
+  static const preview =
+      UserEventPayloadWithSamplingSamplingItemEnv._('preview');
+  static const production =
+      UserEventPayloadWithSamplingSamplingItemEnv._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithSamplingSamplingItemEnv && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithSamplingSamplingItemEnv &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 final class UserEventPayloadWithSamplingSamplingItemType {
-
   final String value;
 
   const UserEventPayloadWithSamplingSamplingItemType._(this.value);
 
   factory UserEventPayloadWithSamplingSamplingItemType.fromJson(String value) =>
-    UserEventPayloadWithSamplingSamplingItemType._(value);
+      UserEventPayloadWithSamplingSamplingItemType._(value);
 
-  static const headSampling = UserEventPayloadWithSamplingSamplingItemType._('head_sampling');
+  static const headSampling =
+      UserEventPayloadWithSamplingSamplingItemType._('head_sampling');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithSamplingSamplingItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithSamplingSamplingItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

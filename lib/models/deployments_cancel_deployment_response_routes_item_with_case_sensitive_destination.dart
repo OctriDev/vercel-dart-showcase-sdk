@@ -4,13 +4,16 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
-class CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService implements SdkJsonModel {
+class CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService
+    implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;
   final String service;
+
   /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no
   /// longer required.
-  final CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType? type;
+  final CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType?
+      type;
 
   const CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService({
     this.path,
@@ -18,65 +21,90 @@ class CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService impl
     this.type,
   });
 
-  CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService Function({
+  CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService
+      Function({
     String? path,
     String service,
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType? type,
+    CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType?
+        type,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService _copyWith({
+  CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService
+      _copyWith({
     Object? path = sdkOmittedValue,
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService(
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType?,
-  );
+  }) =>
+          CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService(
+            path:
+                identical(path, sdkOmittedValue) ? this.path : path as String?,
+            service: identical(service, sdkOmittedValue)
+                ? this.service
+                : service as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType?,
+          );
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService(
-    path: json['path'] as String?,
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: json['type'] != null
-      ? CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType.fromJson(json['type'] as String)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService(
+            path: json['path'] as String?,
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: json['type'] != null
+                ? CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType
+                    .fromJson(json['type'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (path case final value?) 'path': value,
-    'service': service,
-    if (type case final value?) 'type': value.toJson(),
-  };
+        if (path case final value?) 'path': value,
+        'service': service,
+        if (type case final value?) 'type': value.toJson(),
+      };
 }
 
-sealed class CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination extends SdkUnion {
+sealed class CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination
+    extends SdkUnion {
   const CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination();
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination.fromJson(Object? json) {
-    if (json is String) { return CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationString(json); }
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationString(
+          json);
+    }
     try {
       return CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceModel(
-        CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination");
   }
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationString
-  extends CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination {
+    extends CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination {
   final String value;
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceModel
-  extends CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination {
-  final CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService value;
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseRoutesItemWithCaseSensitiveDestination {
+  final CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationService
+      value;
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

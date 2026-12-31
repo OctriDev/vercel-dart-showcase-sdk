@@ -5,320 +5,408 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode._(this.value);
+  const GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode._(value);
+  factory GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode._(value);
 
   static const incorrectAuthCode =
-    GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode._('incorrect-auth-code');
+      GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode._(
+          'incorrect-auth-code');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode && other.value == value;
+      other is GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode._(this.value);
+  const GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode._(value);
+  factory GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode._(value);
 
   static const claimsNoticeRequired =
-    GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode._('claims-notice-required');
+      GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode._(
+          'claims-notice-required');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode._(this.value);
+  const GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode._(value);
+  factory GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode._(value);
 
   static const cannotTransferInUntil =
-    GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode._('cannot-transfer-in-until');
+      GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode._(
+          'cannot-transfer-in-until');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode._(this.value);
+  const GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode._(value);
+  factory GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode._(
+          value);
 
   static const accountTransferRequired =
-    GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode._('account-transfer-required');
+      GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode._(
+          'account-transfer-required');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorPriceChangeCode {
-
   final String value;
 
   const GetOrderResponseDomainsItemRenewalErrorPriceChangeCode._(this.value);
 
-  factory GetOrderResponseDomainsItemRenewalErrorPriceChangeCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalErrorPriceChangeCode._(value);
+  factory GetOrderResponseDomainsItemRenewalErrorPriceChangeCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemRenewalErrorPriceChangeCode._(value);
 
-  static const priceChange = GetOrderResponseDomainsItemRenewalErrorPriceChangeCode._('price-change');
+  static const priceChange =
+      GetOrderResponseDomainsItemRenewalErrorPriceChangeCode._('price-change');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemRenewalErrorPriceChangeCode && other.value == value;
+      other is GetOrderResponseDomainsItemRenewalErrorPriceChangeCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode._(this.value);
+  const GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode._(value);
+  factory GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode._(value);
 
-  static const unavailableLegal = GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode._('unavailable-legal');
+  static const unavailableLegal =
+      GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode._(
+          'unavailable-legal');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode && other.value == value;
+      other is GetOrderResponseDomainsItemRenewalErrorUnavailableLegalCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorInvalidContactCode {
-
   final String value;
 
   const GetOrderResponseDomainsItemRenewalErrorInvalidContactCode._(this.value);
 
-  factory GetOrderResponseDomainsItemRenewalErrorInvalidContactCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalErrorInvalidContactCode._(value);
+  factory GetOrderResponseDomainsItemRenewalErrorInvalidContactCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactCode._(value);
 
-  static const invalidContact = GetOrderResponseDomainsItemRenewalErrorInvalidContactCode._('invalid-contact');
+  static const invalidContact =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactCode._(
+          'invalid-contact');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemRenewalErrorInvalidContactCode && other.value == value;
+      other is GetOrderResponseDomainsItemRenewalErrorInvalidContactCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField {
-
   final String value;
 
-  const GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._(this.value);
+  const GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._(value);
+  factory GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._(value);
 
-  static const firstname = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('firstName');
-  static const lastname = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('lastName');
-  static const email = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('email');
-  static const phone = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('phone');
-  static const address1 = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('address1');
-  static const address2 = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('address2');
-  static const city = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('city');
-  static const state = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('state');
-  static const zip = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('zip');
-  static const country = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('country');
-  static const companyname = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('companyName');
-  static const fax = GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField._('fax');
+  static const firstname =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('firstName');
+  static const lastname =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('lastName');
+  static const email =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('email');
+  static const phone =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('phone');
+  static const address1 =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('address1');
+  static const address2 =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('address2');
+  static const city =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('city');
+  static const state =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('state');
+  static const zip =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('zip');
+  static const country =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('country');
+  static const companyname =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('companyName');
+  static const fax =
+      GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField
+          ._('fax');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField && other.value == value;
+      other
+          is GetOrderResponseDomainsItemRenewalErrorInvalidContactDetailsInvalidField &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode._(this.value);
+  const GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode._(value);
+  factory GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode._(
+          value);
 
   static const unsupportedLanguageCode =
-    GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode._('unsupported-language-code');
+      GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode._(
+          'unsupported-language-code');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode._(this.value);
+  const GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode._(value);
+  factory GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode._(
+          value);
 
   static const incorrectLanguageCode =
-    GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode._('incorrect-language-code');
+      GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode._(
+          'incorrect-language-code');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode._(this.value);
+  const GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode._(value);
+  factory GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode._(
+          value);
 
   static const clientTransferProhibited =
-    GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode._('client-transfer-prohibited');
+      GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode._(
+          'client-transfer-prohibited');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemTransferErrorClientTransferProhibitedCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode._(this.value);
+  const GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode._(value);
+  factory GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode._(value);
 
   static const incorrectAuthCode =
-    GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode._('incorrect-auth-code');
+      GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode._(
+          'incorrect-auth-code');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode && other.value == value;
+      other is GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode._(this.value);
+  const GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode._(value);
+  factory GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode._(value);
 
   static const claimsNoticeRequired =
-    GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode._('claims-notice-required');
+      GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode._(
+          'claims-notice-required');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

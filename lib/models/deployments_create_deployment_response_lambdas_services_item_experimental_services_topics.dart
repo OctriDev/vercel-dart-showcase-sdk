@@ -4,7 +4,8 @@
 part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
-class CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem implements SdkJsonModel {
+class CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem
+    implements SdkJsonModel {
   final double? initialDelaySeconds;
   final double? retryAfterSeconds;
   final String topic;
@@ -15,76 +16,92 @@ class CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjec
     required this.topic,
   });
 
-  CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem Function({
+  CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem
+      Function({
     double? initialDelaySeconds,
     double? retryAfterSeconds,
     String topic,
   }) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem _copyWith({
+  CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem
+      _copyWith({
     Object? initialDelaySeconds = sdkOmittedValue,
     Object? retryAfterSeconds = sdkOmittedValue,
     Object? topic = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem(
-    initialDelaySeconds: identical(
-      initialDelaySeconds,
-      sdkOmittedValue,
-    ) ? this.initialDelaySeconds : initialDelaySeconds as double?,
-    retryAfterSeconds: identical(
-      retryAfterSeconds,
-      sdkOmittedValue,
-    ) ? this.retryAfterSeconds : retryAfterSeconds as double?,
-    topic: identical(topic, sdkOmittedValue) ? this.topic : topic as String,
-  );
+  }) =>
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem(
+            initialDelaySeconds: identical(
+              initialDelaySeconds,
+              sdkOmittedValue,
+            )
+                ? this.initialDelaySeconds
+                : initialDelaySeconds as double?,
+            retryAfterSeconds: identical(
+              retryAfterSeconds,
+              sdkOmittedValue,
+            )
+                ? this.retryAfterSeconds
+                : retryAfterSeconds as double?,
+            topic: identical(topic, sdkOmittedValue)
+                ? this.topic
+                : topic as String,
+          );
 
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem(
-    initialDelaySeconds: (json['initialDelaySeconds'] as num?)?.toDouble(),
-    retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
-    topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
-  ), json);
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem(
+            initialDelaySeconds:
+                (json['initialDelaySeconds'] as num?)?.toDouble(),
+            retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
+            topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
-    if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
-    'topic': topic,
-  };
+        if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
+        if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
+        'topic': topic,
+      };
 }
 
-sealed class CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics();
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics.fromJson(Object? json) {
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics.fromJson(
+      Object? json) {
     if (json is List) {
       try {
         return CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsListString(
-          json.map((item) => item as String).toList()
-        );
+            json.map((item) => item as String).toList());
       } catch (_) {}
     }
     if (json is List) {
       try {
         return CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsListMapStringdynamic(
-          json.map((item) => item as Map<String, dynamic>).toList()
-        );
+            json.map((item) => item as Map<String, dynamic>).toList());
       } catch (_) {}
     }
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics");
   }
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsListString
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics {
   final List<String> value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsListString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsListString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsListMapStringdynamic
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopics {
   final List<Map<String, dynamic>> value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsListMapStringdynamic(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsListMapStringdynamic(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

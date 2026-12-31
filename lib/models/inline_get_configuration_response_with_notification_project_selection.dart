@@ -6,317 +6,424 @@ part of 'inline.dart';
 // Inline operation models
 /// A string representing the permission for projects. Possible values are `all` or `selected`.
 final class GetConfigurationResponseWithNotificationProjectSelection {
-
   final String value;
 
   const GetConfigurationResponseWithNotificationProjectSelection._(this.value);
 
-  factory GetConfigurationResponseWithNotificationProjectSelection.fromJson(String value) =>
-    GetConfigurationResponseWithNotificationProjectSelection._(value);
+  factory GetConfigurationResponseWithNotificationProjectSelection.fromJson(
+          String value) =>
+      GetConfigurationResponseWithNotificationProjectSelection._(value);
 
-  static const all = GetConfigurationResponseWithNotificationProjectSelection._('all');
-  static const selected = GetConfigurationResponseWithNotificationProjectSelection._('selected');
+  static const all =
+      GetConfigurationResponseWithNotificationProjectSelection._('all');
+  static const selected =
+      GetConfigurationResponseWithNotificationProjectSelection._('selected');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationResponseWithNotificationProjectSelection && other.value == value;
+      other is GetConfigurationResponseWithNotificationProjectSelection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Source defines where the configuration was installed from. It is used to analyze user engagement for integration
 /// installations in product metrics.
 final class GetConfigurationResponseWithNotificationSource {
-
   final String value;
 
   const GetConfigurationResponseWithNotificationSource._(this.value);
 
-  factory GetConfigurationResponseWithNotificationSource.fromJson(String value) =>
-    GetConfigurationResponseWithNotificationSource._(value);
+  factory GetConfigurationResponseWithNotificationSource.fromJson(
+          String value) =>
+      GetConfigurationResponseWithNotificationSource._(value);
 
-  static const backoffice = GetConfigurationResponseWithNotificationSource._('backoffice');
+  static const backoffice =
+      GetConfigurationResponseWithNotificationSource._('backoffice');
   static const cli = GetConfigurationResponseWithNotificationSource._('cli');
-  static const deployButton = GetConfigurationResponseWithNotificationSource._('deploy-button');
-  static const external_ = GetConfigurationResponseWithNotificationSource._('external');
+  static const deployButton =
+      GetConfigurationResponseWithNotificationSource._('deploy-button');
+  static const external_ =
+      GetConfigurationResponseWithNotificationSource._('external');
   static const importRecommendedIntegrations =
-    GetConfigurationResponseWithNotificationSource._('import-recommended-integrations');
-  static const marketplace = GetConfigurationResponseWithNotificationSource._('marketplace');
-  static const oauth = GetConfigurationResponseWithNotificationSource._('oauth');
-  static const organization = GetConfigurationResponseWithNotificationSource._('organization');
-  static const resourceClaims = GetConfigurationResponseWithNotificationSource._('resource-claims');
+      GetConfigurationResponseWithNotificationSource._(
+          'import-recommended-integrations');
+  static const marketplace =
+      GetConfigurationResponseWithNotificationSource._('marketplace');
+  static const oauth =
+      GetConfigurationResponseWithNotificationSource._('oauth');
+  static const organization =
+      GetConfigurationResponseWithNotificationSource._('organization');
+  static const resourceClaims =
+      GetConfigurationResponseWithNotificationSource._('resource-claims');
   static const v0 = GetConfigurationResponseWithNotificationSource._('v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetConfigurationResponseWithNotificationSource && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetConfigurationResponseWithNotificationSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The configuration status. Optional. If not defined, assume 'ready'.
 final class GetConfigurationResponseWithNotificationStatus {
-
   final String value;
 
   const GetConfigurationResponseWithNotificationStatus._(this.value);
 
-  factory GetConfigurationResponseWithNotificationStatus.fromJson(String value) =>
-    GetConfigurationResponseWithNotificationStatus._(value);
+  factory GetConfigurationResponseWithNotificationStatus.fromJson(
+          String value) =>
+      GetConfigurationResponseWithNotificationStatus._(value);
 
-  static const error = GetConfigurationResponseWithNotificationStatus._('error');
-  static const onboarding = GetConfigurationResponseWithNotificationStatus._('onboarding');
-  static const pending = GetConfigurationResponseWithNotificationStatus._('pending');
-  static const ready = GetConfigurationResponseWithNotificationStatus._('ready');
-  static const resumed = GetConfigurationResponseWithNotificationStatus._('resumed');
-  static const suspended = GetConfigurationResponseWithNotificationStatus._('suspended');
-  static const uninstalled = GetConfigurationResponseWithNotificationStatus._('uninstalled');
+  static const error =
+      GetConfigurationResponseWithNotificationStatus._('error');
+  static const onboarding =
+      GetConfigurationResponseWithNotificationStatus._('onboarding');
+  static const pending =
+      GetConfigurationResponseWithNotificationStatus._('pending');
+  static const ready =
+      GetConfigurationResponseWithNotificationStatus._('ready');
+  static const resumed =
+      GetConfigurationResponseWithNotificationStatus._('resumed');
+  static const suspended =
+      GetConfigurationResponseWithNotificationStatus._('suspended');
+  static const uninstalled =
+      GetConfigurationResponseWithNotificationStatus._('uninstalled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetConfigurationResponseWithNotificationStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetConfigurationResponseWithNotificationStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationResponseWithNotificationType {
-
   final String value;
 
   const GetConfigurationResponseWithNotificationType._(this.value);
 
   factory GetConfigurationResponseWithNotificationType.fromJson(String value) =>
-    GetConfigurationResponseWithNotificationType._(value);
+      GetConfigurationResponseWithNotificationType._(value);
 
-  static const integrationConfiguration = GetConfigurationResponseWithNotificationType._('integration-configuration');
+  static const integrationConfiguration =
+      GetConfigurationResponseWithNotificationType._(
+          'integration-configuration');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetConfigurationResponseWithNotificationType && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason {
-
-  final String value;
-
-  const GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(this.value);
-
-  factory GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason.fromJson(String value) =>
-    GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(value);
-
-  static const accountPlanDowngrade =
-    GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._('account-plan-downgrade');
-  static const disabledByAdmin = GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._('disabled-by-admin');
-  static const disabledByOwner = GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._('disabled-by-owner');
-  static const featureNotAvailable =
-    GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._('feature-not-available');
-  static const originalOwnerLeftTheTeam =
-    GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._('original-owner-left-the-team');
-  static const originalOwnerRoleDowngraded =
-    GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._('original-owner-role-downgraded');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason && other.value == value;
+      other is GetConfigurationResponseWithNotificationType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason {
+  final String value;
+
+  const GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(
+      this.value);
+
+  factory GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason.fromJson(
+          String value) =>
+      GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(
+          value);
+
+  static const accountPlanDowngrade =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(
+          'account-plan-downgrade');
+  static const disabledByAdmin =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(
+          'disabled-by-admin');
+  static const disabledByOwner =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(
+          'disabled-by-owner');
+  static const featureNotAvailable =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(
+          'feature-not-available');
+  static const originalOwnerLeftTheTeam =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(
+          'original-owner-left-the-team');
+  static const originalOwnerRoleDowngraded =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason._(
+          'original-owner-role-downgraded');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Defines the installation type. - 'external' integrations are installed via the existing integrations flow -
 /// 'marketplace' integrations are natively installed: - when accepting the TOS of a partner during the store creation
 /// process - if undefined, assume 'external'
 final class GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType {
-
   final String value;
 
-  const GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType._(this.value);
+  const GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType._(
+      this.value);
 
-  factory GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType.fromJson(String value) =>
-    GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType._(value);
+  factory GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType.fromJson(
+          String value) =>
+      GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType
+          ._(value);
 
-  static const external_ = GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType._('external');
-  static const marketplace = GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType._('marketplace');
+  static const external_ =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType
+          ._('external');
+  static const marketplace =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType
+          ._('marketplace');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType && other.value == value;
+      other
+          is GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Source defines where the configuration was installed from. It is used to analyze user engagement for integration
 /// installations in product metrics.
 final class GetConfigurationResponseWithCreatedAtWithoutNotificationSource {
-
   final String value;
 
-  const GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(this.value);
+  const GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(
+      this.value);
 
-  factory GetConfigurationResponseWithCreatedAtWithoutNotificationSource.fromJson(String value) =>
-    GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(value);
+  factory GetConfigurationResponseWithCreatedAtWithoutNotificationSource.fromJson(
+          String value) =>
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(value);
 
-  static const backoffice = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('backoffice');
-  static const cli = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('cli');
-  static const deployButton = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('deploy-button');
-  static const external_ = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('external');
+  static const backoffice =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(
+          'backoffice');
+  static const cli =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('cli');
+  static const deployButton =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(
+          'deploy-button');
+  static const external_ =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(
+          'external');
   static const importRecommendedIntegrations =
-    GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('import-recommended-integrations');
-  static const marketplace = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('marketplace');
-  static const oauth = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('oauth');
-  static const organization = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('organization');
-  static const resourceClaims = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('resource-claims');
-  static const v0 = GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('v0');
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(
+          'import-recommended-integrations');
+  static const marketplace =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(
+          'marketplace');
+  static const oauth =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('oauth');
+  static const organization =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(
+          'organization');
+  static const resourceClaims =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._(
+          'resource-claims');
+  static const v0 =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationSource._('v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationResponseWithCreatedAtWithoutNotificationSource && other.value == value;
+      other is GetConfigurationResponseWithCreatedAtWithoutNotificationSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The configuration status. Optional. If not defined, assume 'ready'.
 final class GetConfigurationResponseWithCreatedAtWithoutNotificationStatus {
-
   final String value;
 
-  const GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(this.value);
+  const GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(
+      this.value);
 
-  factory GetConfigurationResponseWithCreatedAtWithoutNotificationStatus.fromJson(String value) =>
-    GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(value);
+  factory GetConfigurationResponseWithCreatedAtWithoutNotificationStatus.fromJson(
+          String value) =>
+      GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(value);
 
-  static const error = GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('error');
-  static const onboarding = GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('onboarding');
-  static const pending = GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('pending');
-  static const ready = GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('ready');
-  static const resumed = GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('resumed');
-  static const suspended = GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('suspended');
-  static const uninstalled = GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('uninstalled');
+  static const error =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('error');
+  static const onboarding =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(
+          'onboarding');
+  static const pending =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(
+          'pending');
+  static const ready =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._('ready');
+  static const resumed =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(
+          'resumed');
+  static const suspended =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(
+          'suspended');
+  static const uninstalled =
+      GetConfigurationResponseWithCreatedAtWithoutNotificationStatus._(
+          'uninstalled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationResponseWithCreatedAtWithoutNotificationStatus && other.value == value;
+      other is GetConfigurationResponseWithCreatedAtWithoutNotificationStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationResponseWithCreatedAtWithoutNotificationType {
-
   final String value;
 
-  const GetConfigurationResponseWithCreatedAtWithoutNotificationType._(this.value);
+  const GetConfigurationResponseWithCreatedAtWithoutNotificationType._(
+      this.value);
 
-  factory GetConfigurationResponseWithCreatedAtWithoutNotificationType.fromJson(String value) =>
-    GetConfigurationResponseWithCreatedAtWithoutNotificationType._(value);
+  factory GetConfigurationResponseWithCreatedAtWithoutNotificationType.fromJson(
+          String value) =>
+      GetConfigurationResponseWithCreatedAtWithoutNotificationType._(value);
 
   static const integrationConfiguration =
-    GetConfigurationResponseWithCreatedAtWithoutNotificationType._('integration-configuration');
+      GetConfigurationResponseWithCreatedAtWithoutNotificationType._(
+          'integration-configuration');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationResponseWithCreatedAtWithoutNotificationType && other.value == value;
+      other is GetConfigurationResponseWithCreatedAtWithoutNotificationType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationResponseWithOptionalCreatedAtDisabledReason {
-
   final String value;
 
-  const GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(this.value);
+  const GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(
+      this.value);
 
-  factory GetConfigurationResponseWithOptionalCreatedAtDisabledReason.fromJson(String value) =>
-    GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(value);
+  factory GetConfigurationResponseWithOptionalCreatedAtDisabledReason.fromJson(
+          String value) =>
+      GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(value);
 
   static const accountPlanDowngrade =
-    GetConfigurationResponseWithOptionalCreatedAtDisabledReason._('account-plan-downgrade');
-  static const disabledByAdmin = GetConfigurationResponseWithOptionalCreatedAtDisabledReason._('disabled-by-admin');
-  static const disabledByOwner = GetConfigurationResponseWithOptionalCreatedAtDisabledReason._('disabled-by-owner');
+      GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(
+          'account-plan-downgrade');
+  static const disabledByAdmin =
+      GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(
+          'disabled-by-admin');
+  static const disabledByOwner =
+      GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(
+          'disabled-by-owner');
   static const featureNotAvailable =
-    GetConfigurationResponseWithOptionalCreatedAtDisabledReason._('feature-not-available');
+      GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(
+          'feature-not-available');
   static const originalOwnerLeftTheTeam =
-    GetConfigurationResponseWithOptionalCreatedAtDisabledReason._('original-owner-left-the-team');
+      GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(
+          'original-owner-left-the-team');
   static const originalOwnerRoleDowngraded =
-    GetConfigurationResponseWithOptionalCreatedAtDisabledReason._('original-owner-role-downgraded');
+      GetConfigurationResponseWithOptionalCreatedAtDisabledReason._(
+          'original-owner-role-downgraded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationResponseWithOptionalCreatedAtDisabledReason && other.value == value;
+      other is GetConfigurationResponseWithOptionalCreatedAtDisabledReason &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Defines the installation type. - 'external' integrations are installed via the existing integrations flow -
 /// 'marketplace' integrations are natively installed: - when accepting the TOS of a partner during the store creation
 /// process - if undefined, assume 'external'
 final class GetConfigurationResponseWithOptionalCreatedAtInstallationType {
-
   final String value;
 
-  const GetConfigurationResponseWithOptionalCreatedAtInstallationType._(this.value);
+  const GetConfigurationResponseWithOptionalCreatedAtInstallationType._(
+      this.value);
 
-  factory GetConfigurationResponseWithOptionalCreatedAtInstallationType.fromJson(String value) =>
-    GetConfigurationResponseWithOptionalCreatedAtInstallationType._(value);
+  factory GetConfigurationResponseWithOptionalCreatedAtInstallationType.fromJson(
+          String value) =>
+      GetConfigurationResponseWithOptionalCreatedAtInstallationType._(value);
 
-  static const external_ = GetConfigurationResponseWithOptionalCreatedAtInstallationType._('external');
-  static const marketplace = GetConfigurationResponseWithOptionalCreatedAtInstallationType._('marketplace');
+  static const external_ =
+      GetConfigurationResponseWithOptionalCreatedAtInstallationType._(
+          'external');
+  static const marketplace =
+      GetConfigurationResponseWithOptionalCreatedAtInstallationType._(
+          'marketplace');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationResponseWithOptionalCreatedAtInstallationType && other.value == value;
+      other is GetConfigurationResponseWithOptionalCreatedAtInstallationType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

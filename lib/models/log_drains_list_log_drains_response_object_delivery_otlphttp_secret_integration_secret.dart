@@ -5,72 +5,84 @@ part of 'log_drains.dart';
 
 // log_drains domain models
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret
-  implements SdkJsonModel {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind kind;
+    implements SdkJsonModel {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind
+      kind;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret(
-    {required this.kind}
-  );
+      {required this.kind});
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret Function({
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind kind
-  }) get copyWith => _copyWith;
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret Function(
+      {ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind
+          kind}) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret _copyWith(
-    {Object? kind = sdkOmittedValue}
-  ) => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    )
-      ? this.kind
-      : kind as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind,
-  );
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret
+      _copyWith({Object? kind = sdkOmittedValue}) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret(
-    kind: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind>(
-      json['kind'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret(
+            kind: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind>(
+              json['kind'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-  };
+        'kind': kind.toJson(),
+      };
 }
 
 sealed class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret
-  extends SdkUnion {
+    extends SdkUnion {
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret();
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret.fromJson(Object? json) {
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret.fromJson(
+      Object? json) {
     if (json is String) {
-      return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretString(json);
+      return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretString(
+          json);
     }
     try {
       return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret.fromJson(json as Map<String, dynamic>)
-      );
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret"
-    );
+        "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret");
   }
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretString
-  extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret {
+    extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret {
   final String value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretString(this.value);
-  @override Object? toJson() => value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret
-  extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecret(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

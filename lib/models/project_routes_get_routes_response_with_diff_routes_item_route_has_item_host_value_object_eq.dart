@@ -4,29 +4,38 @@
 part of 'project_routes_get_routes_response.dart';
 
 // project_routes_get_routes_response domain models
-sealed class GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq extends SdkUnion {
+sealed class GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq
+    extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq();
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq.fromJson(Object? json) {
-    if (json is String) { return GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqString(json); }
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqString(
+          json);
+    }
     if (json is num) {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq");
   }
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqString
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq {
   final String value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqDouble
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEq {
   final double value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

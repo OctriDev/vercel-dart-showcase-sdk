@@ -11,21 +11,31 @@ class AiGatewayRouterList implements SdkJsonModel {
 
   const AiGatewayRouterList({required this.routers});
 
-  AiGatewayRouterList Function({List<AiGatewayVirtualModelConfig> routers}) get copyWith => _copyWith;
+  AiGatewayRouterList Function({List<AiGatewayVirtualModelConfig> routers})
+      get copyWith => _copyWith;
 
-  AiGatewayRouterList _copyWith({Object? routers = sdkOmittedValue}) => AiGatewayRouterList(
-    routers: identical(routers, sdkOmittedValue) ? this.routers : routers as List<AiGatewayVirtualModelConfig>,
-  );
+  AiGatewayRouterList _copyWith({Object? routers = sdkOmittedValue}) =>
+      AiGatewayRouterList(
+        routers: identical(routers, sdkOmittedValue)
+            ? this.routers
+            : routers as List<AiGatewayVirtualModelConfig>,
+      );
 
-  factory AiGatewayRouterList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayRouterList(
-    routers: sdkRequired<List<AiGatewayVirtualModelConfig>>(
-      (json['routers'] as List?)?.map((e) => AiGatewayVirtualModelConfig.fromJson(e as Map<String, dynamic>)).toList(),
-      'routers',
-    ),
-  ), json);
+  factory AiGatewayRouterList.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayRouterList(
+            routers: sdkRequired<List<AiGatewayVirtualModelConfig>>(
+              (json['routers'] as List?)
+                  ?.map((e) => AiGatewayVirtualModelConfig.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'routers',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'routers': routers.map((item) => item.toJson()).toList(),
-  };
+        'routers': routers.map((item) => item.toJson()).toList(),
+      };
 }

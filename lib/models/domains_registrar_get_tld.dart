@@ -10,18 +10,24 @@ sealed class GetTldBadRequestError extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetTldBadRequestErrorNotSupported(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetTldBadRequestErrorNotSupported(value);
+        }
       } catch (_) {}
       try {
         final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetTldBadRequestErrorHttpApiDecode(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetTldBadRequestErrorHttpApiDecode(value);
+        }
       } catch (_) {}
     }
     try {
-      return GetTldBadRequestErrorNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
+      return GetTldBadRequestErrorNotSupported(
+          TldNotSupported.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return GetTldBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
+      return GetTldBadRequestErrorHttpApiDecode(
+          HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for GetTldBadRequestError");
   }
@@ -30,11 +36,13 @@ sealed class GetTldBadRequestError extends SdkUnion {
 final class GetTldBadRequestErrorNotSupported extends GetTldBadRequestError {
   final TldNotSupported value;
   const GetTldBadRequestErrorNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetTldBadRequestErrorHttpApiDecode extends GetTldBadRequestError {
   final HttpApiDecodeError value;
   const GetTldBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

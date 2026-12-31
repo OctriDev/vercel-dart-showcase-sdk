@@ -6,15 +6,20 @@ part of 'sandboxes_create.dart';
 // sandboxes_create domain models
 sealed class CreateSandboxesV3BodyKeepLastSnapshotsExpiration extends SdkUnion {
   const CreateSandboxesV3BodyKeepLastSnapshotsExpiration();
-  factory CreateSandboxesV3BodyKeepLastSnapshotsExpiration.fromJson(Object? json) {
-    if (json is num) { return CreateSandboxesV3BodyKeepLastSnapshotsExpirationInt(json.toInt()); }
-    throw FormatException("No variant matched for CreateSandboxesV3BodyKeepLastSnapshotsExpiration");
+  factory CreateSandboxesV3BodyKeepLastSnapshotsExpiration.fromJson(
+      Object? json) {
+    if (json is num) {
+      return CreateSandboxesV3BodyKeepLastSnapshotsExpirationInt(json.toInt());
+    }
+    throw FormatException(
+        "No variant matched for CreateSandboxesV3BodyKeepLastSnapshotsExpiration");
   }
 }
 
 final class CreateSandboxesV3BodyKeepLastSnapshotsExpirationInt
-  extends CreateSandboxesV3BodyKeepLastSnapshotsExpiration {
+    extends CreateSandboxesV3BodyKeepLastSnapshotsExpiration {
   final int value;
   const CreateSandboxesV3BodyKeepLastSnapshotsExpirationInt(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

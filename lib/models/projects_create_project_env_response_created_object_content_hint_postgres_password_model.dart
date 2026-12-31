@@ -5,36 +5,48 @@ part of 'projects_create.dart';
 
 // projects_create domain models
 final class CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordModel
-  extends CreateProjectEnvResponseCreatedObjectContentHint {
+    extends CreateProjectEnvResponseCreatedObjectContentHint {
   final CreateProjectEnvResponseCreatedObjectContentHintPostgresPassword value;
-  const CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseModel
-  extends CreateProjectEnvResponseCreatedObjectContentHint {
+    extends CreateProjectEnvResponseCreatedObjectContentHint {
   final CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabase value;
-  const CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslModel
-  extends CreateProjectEnvResponseCreatedObjectContentHint {
+    extends CreateProjectEnvResponseCreatedObjectContentHint {
   final CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSsl value;
-  const CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretModel
-  extends CreateProjectEnvResponseCreatedObjectContentHint {
-  final CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecret value;
-  const CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateProjectEnvResponseCreatedObjectContentHint {
+  final CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecret
+      value;
+  const CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringModel
-  extends CreateProjectEnvResponseCreatedObjectContentHint {
-  final CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionString value;
-  const CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateProjectEnvResponseCreatedObjectContentHint {
+  final CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionString
+      value;
+  const CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

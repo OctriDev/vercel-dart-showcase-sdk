@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class IntegrationsNamespace {
   final ClientConfig _config;
   IntegrationsNamespace(ClientConfig config) : _config = config;
+
   /// Lists Git namespaces for a supported provider. Use `provider` to select a provider, or omit it to let the API
   /// infer the provider from the authenticated user; provide `host` when using a custom Git host. Set `viewerMetadata`
   /// to include viewer information for each namespace.
@@ -231,5 +232,4 @@ class IntegrationsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

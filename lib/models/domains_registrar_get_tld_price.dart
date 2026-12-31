@@ -10,94 +10,131 @@ sealed class GetTldPriceBadRequestError extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetTldPriceBadRequestErrorNotSupported(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetTldPriceBadRequestErrorNotSupported(value);
+        }
       } catch (_) {}
       try {
         final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetTldPriceBadRequestErrorHttpApiDecode(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetTldPriceBadRequestErrorHttpApiDecode(value);
+        }
       } catch (_) {}
     }
     try {
-      return GetTldPriceBadRequestErrorNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
+      return GetTldPriceBadRequestErrorNotSupported(
+          TldNotSupported.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return GetTldPriceBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
+      return GetTldPriceBadRequestErrorHttpApiDecode(
+          HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for GetTldPriceBadRequestError");
   }
 }
 
-final class GetTldPriceBadRequestErrorNotSupported extends GetTldPriceBadRequestError {
+final class GetTldPriceBadRequestErrorNotSupported
+    extends GetTldPriceBadRequestError {
   final TldNotSupported value;
   const GetTldPriceBadRequestErrorNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetTldPriceBadRequestErrorHttpApiDecode extends GetTldPriceBadRequestError {
+final class GetTldPriceBadRequestErrorHttpApiDecode
+    extends GetTldPriceBadRequestError {
   final HttpApiDecodeError value;
   const GetTldPriceBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class GetTldPriceResponsePurchasePrice extends SdkUnion {
   const GetTldPriceResponsePurchasePrice();
   factory GetTldPriceResponsePurchasePrice.fromJson(Object? json) {
-    if (json is String) { return GetTldPriceResponsePurchasePriceString(json); }
-    if (json is num) { return GetTldPriceResponsePurchasePriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetTldPriceResponsePurchasePrice");
+    if (json is String) {
+      return GetTldPriceResponsePurchasePriceString(json);
+    }
+    if (json is num) {
+      return GetTldPriceResponsePurchasePriceDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetTldPriceResponsePurchasePrice");
   }
 }
 
-final class GetTldPriceResponsePurchasePriceDouble extends GetTldPriceResponsePurchasePrice {
+final class GetTldPriceResponsePurchasePriceDouble
+    extends GetTldPriceResponsePurchasePrice {
   final double value;
   const GetTldPriceResponsePurchasePriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetTldPriceResponsePurchasePriceString extends GetTldPriceResponsePurchasePrice {
+final class GetTldPriceResponsePurchasePriceString
+    extends GetTldPriceResponsePurchasePrice {
   final String value;
   const GetTldPriceResponsePurchasePriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class GetTldPriceResponseRenewalPrice extends SdkUnion {
   const GetTldPriceResponseRenewalPrice();
   factory GetTldPriceResponseRenewalPrice.fromJson(Object? json) {
-    if (json is String) { return GetTldPriceResponseRenewalPriceString(json); }
-    if (json is num) { return GetTldPriceResponseRenewalPriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetTldPriceResponseRenewalPrice");
+    if (json is String) {
+      return GetTldPriceResponseRenewalPriceString(json);
+    }
+    if (json is num) {
+      return GetTldPriceResponseRenewalPriceDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetTldPriceResponseRenewalPrice");
   }
 }
 
-final class GetTldPriceResponseRenewalPriceDouble extends GetTldPriceResponseRenewalPrice {
+final class GetTldPriceResponseRenewalPriceDouble
+    extends GetTldPriceResponseRenewalPrice {
   final double value;
   const GetTldPriceResponseRenewalPriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetTldPriceResponseRenewalPriceString extends GetTldPriceResponseRenewalPrice {
+final class GetTldPriceResponseRenewalPriceString
+    extends GetTldPriceResponseRenewalPrice {
   final String value;
   const GetTldPriceResponseRenewalPriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class GetTldPriceResponseTransferPrice extends SdkUnion {
   const GetTldPriceResponseTransferPrice();
   factory GetTldPriceResponseTransferPrice.fromJson(Object? json) {
-    if (json is String) { return GetTldPriceResponseTransferPriceString(json); }
-    if (json is num) { return GetTldPriceResponseTransferPriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetTldPriceResponseTransferPrice");
+    if (json is String) {
+      return GetTldPriceResponseTransferPriceString(json);
+    }
+    if (json is num) {
+      return GetTldPriceResponseTransferPriceDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetTldPriceResponseTransferPrice");
   }
 }
 
-final class GetTldPriceResponseTransferPriceDouble extends GetTldPriceResponseTransferPrice {
+final class GetTldPriceResponseTransferPriceDouble
+    extends GetTldPriceResponseTransferPrice {
   final double value;
   const GetTldPriceResponseTransferPriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetTldPriceResponseTransferPriceString extends GetTldPriceResponseTransferPrice {
+final class GetTldPriceResponseTransferPriceString
+    extends GetTldPriceResponseTransferPrice {
   final String value;
   const GetTldPriceResponseTransferPriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

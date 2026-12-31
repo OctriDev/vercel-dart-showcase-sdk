@@ -4,12 +4,14 @@
 part of 'projects_delete.dart';
 
 // projects_delete domain models
-class DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
+class DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+    implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
   final String createdBy;
   final String integrationId;
-  final DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope scope;
+  final DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+      scope;
 
   const DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass({
     required this.configurationId,
@@ -19,66 +21,95 @@ class DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypas
     required this.scope,
   });
 
-  DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass Function({
+  DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+      Function({
     String configurationId,
     double createdAt,
     String createdBy,
     String integrationId,
-    DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope scope,
+    DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+        scope,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass _copyWith({
+  DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+      _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? createdBy = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope,
-  );
+  }) =>
+          DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass(
+            configurationId: identical(configurationId, sdkOmittedValue)
+                ? this.configurationId
+                : configurationId as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            createdBy: identical(createdBy, sdkOmittedValue)
+                ? this.createdBy
+                : createdBy as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            scope: identical(
+              scope,
+              sdkOmittedValue,
+            )
+                ? this.scope
+                : scope
+                    as DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope,
+          );
 
-  factory DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    scope: sdkRequired<DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope>(
-      json['scope'] != null
-        ? DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            scope: sdkRequired<
+                DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope>(
+              json['scope'] != null
+                  ? DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    'integrationId': integrationId,
-    'scope': scope.toJson(),
-  };
+        'configurationId': configurationId,
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        'integrationId': integrationId,
+        'scope': scope.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass implements SdkJsonModel {
+class DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass
+    implements SdkJsonModel {
   final double createdAt;
   final String createdBy;
+
   /// When there was only one bypass, it was automatically set as an env var on deployments. With multiple bypasses,
   /// there is always one bypass that is selected as the default, and gets set as an env var on deployments. As this is
   /// a new field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one
   /// must be the env var.
-  final DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar? isEnvVar;
+  final DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar?
+      isEnvVar;
+
   /// Optional note about the bypass to be displayed in the UI
   final String? note;
-  final DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope scope;
+  final DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope
+      scope;
 
   const DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass({
     required this.createdAt,
@@ -91,7 +122,8 @@ class DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass implement
   DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass Function({
     double createdAt,
     String createdBy,
-    DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar? isEnvVar,
+    DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar?
+        isEnvVar,
     String? note,
     DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope scope,
   }) get copyWith => _copyWith;
@@ -102,87 +134,118 @@ class DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass implement
     Object? isEnvVar = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    isEnvVar: identical(
-      isEnvVar,
-      sdkOmittedValue,
-    ) ? this.isEnvVar : isEnvVar as DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope,
-  );
+  }) =>
+      DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        isEnvVar: identical(
+          isEnvVar,
+          sdkOmittedValue,
+        )
+            ? this.isEnvVar
+            : isEnvVar
+                as DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar?,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope,
+      );
 
-  factory DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    isEnvVar: json['isEnvVar'] != null
-      ? DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(json['isEnvVar'] as bool)
-      : null,
-    note: json['note'] as String?,
-    scope: sdkRequired<DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope>(
-      json['scope'] != null
-        ? DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            isEnvVar: json['isEnvVar'] != null
+                ? DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar
+                    .fromJson(json['isEnvVar'] as bool)
+                : null,
+            note: json['note'] as String?,
+            scope: sdkRequired<
+                DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope>(
+              json['scope'] != null
+                  ? DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
-    if (note case final value?) 'note': value,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
+        if (note case final value?) 'note': value,
+        'scope': scope.toJson(),
+      };
 }
 
 sealed class DeleteProjectAvatarResponseProtectionBypassValue extends SdkUnion {
   const DeleteProjectAvatarResponseProtectionBypassValue();
-  factory DeleteProjectAvatarResponseProtectionBypassValue.fromJson(Object? json) {
+  factory DeleteProjectAvatarResponseProtectionBypassValue.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation(value);
+          return DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseProtectionBypassValueAutomation(value);
+          return DeleteProjectAvatarResponseProtectionBypassValueAutomation(
+              value);
         }
       } catch (_) {}
     }
     try {
       return DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
-        DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseProtectionBypassValueAutomation(
-        DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseProtectionBypassValue");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseProtectionBypassValue");
   }
 }
 
 final class DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation
-  extends DeleteProjectAvatarResponseProtectionBypassValue {
-  final DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass value;
-  const DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseProtectionBypassValue {
+  final DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+      value;
+  const DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseProtectionBypassValueAutomation
-  extends DeleteProjectAvatarResponseProtectionBypassValue {
+    extends DeleteProjectAvatarResponseProtectionBypassValue {
   final DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass value;
   const DeleteProjectAvatarResponseProtectionBypassValueAutomation(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

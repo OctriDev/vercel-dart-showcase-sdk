@@ -6,15 +6,21 @@ part of 'user.dart';
 // user domain models
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
-class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser implements SdkJsonModel {
+class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser
+    implements SdkJsonModel {
   /// Optional `string` value serialized in the `avatar` wire field.
   final String? avatar;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Optional `string` value serialized in the `name` wire field.
   final String? name;
+
   /// Required enumerated value serialized in the `type` wire field.
-  final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType type;
+  final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType
+      type;
+
   /// Required `string` value serialized in the `username` wire field.
   final String username;
 
@@ -40,50 +46,68 @@ class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser implements
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    type: sdkRequired<UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType>(
-      json['type'] != null
-        ? UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            type: sdkRequired<
+                UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType>(
+              json['type'] != null
+                  ? UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    if (name case final value?) 'name': value,
-    'type': type.toJson(),
-    'username': username,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        if (name case final value?) 'name': value,
+        'type': type.toJson(),
+        'username': username,
+      };
 }
 
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
-class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp implements SdkJsonModel {
+class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp
+    implements SdkJsonModel {
   /// Optional `string` value serialized in the `avatar` wire field.
   final String? avatar;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType type;
 
@@ -106,79 +130,103 @@ class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp implements 
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType,
-  );
+  }) =>
+      UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType,
+      );
 
-  factory UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType>(
-      json['type'] != null
-        ? UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<
+                UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType>(
+              json['type'] != null
+                  ? UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    'name': name,
-    'type': type.toJson(),
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        'name': name,
+        'type': type.toJson(),
+      };
 }
 
-sealed class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal extends SdkUnion {
+sealed class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal
+    extends SdkUnion {
   const UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal();
-  factory UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal.fromJson(Object? json) {
+  factory UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser.fromJson(json);
+        final value =
+            UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(value);
+          return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp.fromJson(json);
+        final value =
+            UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel(value);
+          return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
-        UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel(
-        UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal");
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal");
   }
 }
 
 final class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser
-  extends UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal {
+    extends UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal {
   final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser value;
-  const UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(this.value);
-  @override Object? toJson() => value.toJson();
+  const UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel
-  extends UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal {
+    extends UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal {
   final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp value;
-  const UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

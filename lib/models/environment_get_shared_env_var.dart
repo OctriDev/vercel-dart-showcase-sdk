@@ -35,36 +35,49 @@ class GetSharedEnvVarResponseLastEditedByPrincipalUser implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetSharedEnvVarResponseLastEditedByPrincipalUser(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetSharedEnvVarResponseLastEditedByPrincipalUserType,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      GetSharedEnvVarResponseLastEditedByPrincipalUser(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetSharedEnvVarResponseLastEditedByPrincipalUserType,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSharedEnvVarResponseLastEditedByPrincipalUser(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    type: sdkRequired<GetSharedEnvVarResponseLastEditedByPrincipalUserType>(
-      json['type'] != null
-        ? GetSharedEnvVarResponseLastEditedByPrincipalUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSharedEnvVarResponseLastEditedByPrincipalUser(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            type: sdkRequired<
+                GetSharedEnvVarResponseLastEditedByPrincipalUserType>(
+              json['type'] != null
+                  ? GetSharedEnvVarResponseLastEditedByPrincipalUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    if (name case final value?) 'name': value,
-    'type': type.toJson(),
-    'username': username,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        if (name case final value?) 'name': value,
+        'type': type.toJson(),
+        'username': username,
+      };
 }
 
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
@@ -94,33 +107,43 @@ class GetSharedEnvVarResponseLastEditedByPrincipalApp implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetSharedEnvVarResponseLastEditedByPrincipalApp(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetSharedEnvVarResponseLastEditedByPrincipalAppType,
-  );
+  }) =>
+      GetSharedEnvVarResponseLastEditedByPrincipalApp(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetSharedEnvVarResponseLastEditedByPrincipalAppType,
+      );
 
-  factory GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSharedEnvVarResponseLastEditedByPrincipalApp(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<GetSharedEnvVarResponseLastEditedByPrincipalAppType>(
-      json['type'] != null
-        ? GetSharedEnvVarResponseLastEditedByPrincipalAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSharedEnvVarResponseLastEditedByPrincipalApp(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<
+                GetSharedEnvVarResponseLastEditedByPrincipalAppType>(
+              json['type'] != null
+                  ? GetSharedEnvVarResponseLastEditedByPrincipalAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    'name': name,
-    'type': type.toJson(),
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        'name': name,
+        'type': type.toJson(),
+      };
 }
 
 sealed class GetSharedEnvVarResponseLastEditedByPrincipal extends SdkUnion {
@@ -128,13 +151,15 @@ sealed class GetSharedEnvVarResponseLastEditedByPrincipal extends SdkUnion {
   factory GetSharedEnvVarResponseLastEditedByPrincipal.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(json);
+        final value =
+            GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetSharedEnvVarResponseLastEditedByPrincipalUserModel(value);
         }
       } catch (_) {}
       try {
-        final value = GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(json);
+        final value =
+            GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetSharedEnvVarResponseLastEditedByPrincipalAppModel(value);
         }
@@ -142,26 +167,31 @@ sealed class GetSharedEnvVarResponseLastEditedByPrincipal extends SdkUnion {
     }
     try {
       return GetSharedEnvVarResponseLastEditedByPrincipalUserModel(
-        GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(json as Map<String, dynamic>)
-      );
+          GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetSharedEnvVarResponseLastEditedByPrincipalAppModel(
-        GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(json as Map<String, dynamic>)
-      );
+          GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetSharedEnvVarResponseLastEditedByPrincipal");
+    throw FormatException(
+        "No variant matched for GetSharedEnvVarResponseLastEditedByPrincipal");
   }
 }
 
-final class GetSharedEnvVarResponseLastEditedByPrincipalUserModel extends GetSharedEnvVarResponseLastEditedByPrincipal {
+final class GetSharedEnvVarResponseLastEditedByPrincipalUserModel
+    extends GetSharedEnvVarResponseLastEditedByPrincipal {
   final GetSharedEnvVarResponseLastEditedByPrincipalUser value;
   const GetSharedEnvVarResponseLastEditedByPrincipalUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetSharedEnvVarResponseLastEditedByPrincipalAppModel extends GetSharedEnvVarResponseLastEditedByPrincipal {
+final class GetSharedEnvVarResponseLastEditedByPrincipalAppModel
+    extends GetSharedEnvVarResponseLastEditedByPrincipal {
   final GetSharedEnvVarResponseLastEditedByPrincipalApp value;
   const GetSharedEnvVarResponseLastEditedByPrincipalAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

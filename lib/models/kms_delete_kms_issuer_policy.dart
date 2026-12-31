@@ -6,22 +6,25 @@ part of 'kms.dart';
 // kms domain models
 /// The issuer policy kind.
 final class DeleteKmsIssuerPolicyKind {
-
   final String value;
 
   const DeleteKmsIssuerPolicyKind._(this.value);
 
-  factory DeleteKmsIssuerPolicyKind.fromJson(String value) => DeleteKmsIssuerPolicyKind._(value);
+  factory DeleteKmsIssuerPolicyKind.fromJson(String value) =>
+      DeleteKmsIssuerPolicyKind._(value);
 
   static const projectGrant = DeleteKmsIssuerPolicyKind._('project-grant');
   static const connexGrant = DeleteKmsIssuerPolicyKind._('connex-grant');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DeleteKmsIssuerPolicyKind && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DeleteKmsIssuerPolicyKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

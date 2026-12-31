@@ -10,33 +10,42 @@ sealed class GetContactInfoSchemaBadRequestError extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = BadRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetContactInfoSchemaBadRequestErrorBadRequest(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetContactInfoSchemaBadRequestErrorBadRequest(value);
+        }
       } catch (_) {}
       try {
         final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetContactInfoSchemaBadRequestErrorHttpApiDecode(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetContactInfoSchemaBadRequestErrorHttpApiDecode(value);
+        }
       } catch (_) {}
     }
     try {
-      return GetContactInfoSchemaBadRequestErrorBadRequest(BadRequest.fromJson(json as Map<String, dynamic>));
+      return GetContactInfoSchemaBadRequestErrorBadRequest(
+          BadRequest.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetContactInfoSchemaBadRequestErrorHttpApiDecode(
-        HttpApiDecodeError.fromJson(json as Map<String, dynamic>)
-      );
+          HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetContactInfoSchemaBadRequestError");
+    throw FormatException(
+        "No variant matched for GetContactInfoSchemaBadRequestError");
   }
 }
 
-final class GetContactInfoSchemaBadRequestErrorBadRequest extends GetContactInfoSchemaBadRequestError {
+final class GetContactInfoSchemaBadRequestErrorBadRequest
+    extends GetContactInfoSchemaBadRequestError {
   final BadRequest value;
   const GetContactInfoSchemaBadRequestErrorBadRequest(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetContactInfoSchemaBadRequestErrorHttpApiDecode extends GetContactInfoSchemaBadRequestError {
+final class GetContactInfoSchemaBadRequestErrorHttpApiDecode
+    extends GetContactInfoSchemaBadRequestError {
   final HttpApiDecodeError value;
   const GetContactInfoSchemaBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -6,202 +6,255 @@ part of 'inline.dart';
 // Inline operation models
 /// Required enumerated value serialized in the `enableFunctionsBeta` wire field.
 final class UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta {
-
   final bool value;
 
-  const UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta._(this.value);
+  const UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta._(
+      this.value);
 
-  factory UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta.fromJson(bool value) =>
-    UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta._(value);
+  factory UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta.fromJson(
+          bool value) =>
+      UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta._(value);
 
-  static const false_ = UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta._(false);
-  static const true_ = UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta._(true);
+  static const false_ =
+      UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta._(false);
+  static const true_ =
+      UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta && other.value == value;
+      other is UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `functionZeroConfigFailover` wire field.
 final class UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover {
-
   final bool value;
 
-  const UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover._(this.value);
+  const UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover._(
+      this.value);
 
-  factory UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover.fromJson(bool value) =>
-    UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover._(value);
+  factory UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover._(false);
-  static const true_ = UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover._(true);
+  static const false_ =
+      UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover && other.value == value;
+      other
+          is UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `functionZeroConfigFailover` wire field.
 final class UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover {
-
   final bool value;
 
-  const UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover._(this.value);
+  const UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover._(
+      this.value);
 
-  factory UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover.fromJson(bool value) =>
-    UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover._(value);
+  factory UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover._(false);
-  static const true_ = UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover._(true);
+  static const false_ =
+      UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover
-      && other.value == value;
+      other
+          is UserEventPayloadWithNextFunctionZeroConfigFailoverPreviousFunctionZeroConfigFailover &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `gitProvider` wire field.
 final class UserEventPayloadWithNextGitProviderNextGitProvider {
-
   final String value;
 
   const UserEventPayloadWithNextGitProviderNextGitProvider._(this.value);
 
-  factory UserEventPayloadWithNextGitProviderNextGitProvider.fromJson(String value) =>
-    UserEventPayloadWithNextGitProviderNextGitProvider._(value);
+  factory UserEventPayloadWithNextGitProviderNextGitProvider.fromJson(
+          String value) =>
+      UserEventPayloadWithNextGitProviderNextGitProvider._(value);
 
-  static const bitbucket = UserEventPayloadWithNextGitProviderNextGitProvider._('bitbucket');
-  static const cursorOrigin = UserEventPayloadWithNextGitProviderNextGitProvider._('cursor-origin');
-  static const github = UserEventPayloadWithNextGitProviderNextGitProvider._('github');
-  static const githubCustomHost = UserEventPayloadWithNextGitProviderNextGitProvider._('github-custom-host');
-  static const githubLimited = UserEventPayloadWithNextGitProviderNextGitProvider._('github-limited');
-  static const gitlab = UserEventPayloadWithNextGitProviderNextGitProvider._('gitlab');
+  static const bitbucket =
+      UserEventPayloadWithNextGitProviderNextGitProvider._('bitbucket');
+  static const cursorOrigin =
+      UserEventPayloadWithNextGitProviderNextGitProvider._('cursor-origin');
+  static const github =
+      UserEventPayloadWithNextGitProviderNextGitProvider._('github');
+  static const githubCustomHost =
+      UserEventPayloadWithNextGitProviderNextGitProvider._(
+          'github-custom-host');
+  static const githubLimited =
+      UserEventPayloadWithNextGitProviderNextGitProvider._('github-limited');
+  static const gitlab =
+      UserEventPayloadWithNextGitProviderNextGitProvider._('gitlab');
   static const v0 = UserEventPayloadWithNextGitProviderNextGitProvider._('v0');
-  static const vercel = UserEventPayloadWithNextGitProviderNextGitProvider._('vercel');
+  static const vercel =
+      UserEventPayloadWithNextGitProviderNextGitProvider._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithNextGitProviderNextGitProvider && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextGitProviderNextGitProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `gitProvider` wire field.
 final class UserEventPayloadWithNextGitProviderPreviousGitProvider {
-
   final String value;
 
   const UserEventPayloadWithNextGitProviderPreviousGitProvider._(this.value);
 
-  factory UserEventPayloadWithNextGitProviderPreviousGitProvider.fromJson(String value) =>
-    UserEventPayloadWithNextGitProviderPreviousGitProvider._(value);
+  factory UserEventPayloadWithNextGitProviderPreviousGitProvider.fromJson(
+          String value) =>
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._(value);
 
-  static const bitbucket = UserEventPayloadWithNextGitProviderPreviousGitProvider._('bitbucket');
-  static const cursorOrigin = UserEventPayloadWithNextGitProviderPreviousGitProvider._('cursor-origin');
-  static const github = UserEventPayloadWithNextGitProviderPreviousGitProvider._('github');
-  static const githubCustomHost = UserEventPayloadWithNextGitProviderPreviousGitProvider._('github-custom-host');
-  static const githubLimited = UserEventPayloadWithNextGitProviderPreviousGitProvider._('github-limited');
-  static const gitlab = UserEventPayloadWithNextGitProviderPreviousGitProvider._('gitlab');
-  static const v0 = UserEventPayloadWithNextGitProviderPreviousGitProvider._('v0');
-  static const vercel = UserEventPayloadWithNextGitProviderPreviousGitProvider._('vercel');
+  static const bitbucket =
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._('bitbucket');
+  static const cursorOrigin =
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._('cursor-origin');
+  static const github =
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._('github');
+  static const githubCustomHost =
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._(
+          'github-custom-host');
+  static const githubLimited =
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._(
+          'github-limited');
+  static const gitlab =
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._('gitlab');
+  static const v0 =
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._('v0');
+  static const vercel =
+      UserEventPayloadWithNextGitProviderPreviousGitProvider._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextGitProviderPreviousGitProvider && other.value == value;
+      other is UserEventPayloadWithNextGitProviderPreviousGitProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `gitProvider` wire field.
 final class UserEventPayloadWithGitRepoIdGitProvider {
-
   final String value;
 
   const UserEventPayloadWithGitRepoIdGitProvider._(this.value);
 
   factory UserEventPayloadWithGitRepoIdGitProvider.fromJson(String value) =>
-    UserEventPayloadWithGitRepoIdGitProvider._(value);
+      UserEventPayloadWithGitRepoIdGitProvider._(value);
 
-  static const bitbucket = UserEventPayloadWithGitRepoIdGitProvider._('bitbucket');
-  static const cursorOrigin = UserEventPayloadWithGitRepoIdGitProvider._('cursor-origin');
+  static const bitbucket =
+      UserEventPayloadWithGitRepoIdGitProvider._('bitbucket');
+  static const cursorOrigin =
+      UserEventPayloadWithGitRepoIdGitProvider._('cursor-origin');
   static const github = UserEventPayloadWithGitRepoIdGitProvider._('github');
-  static const githubCustomHost = UserEventPayloadWithGitRepoIdGitProvider._('github-custom-host');
-  static const githubLimited = UserEventPayloadWithGitRepoIdGitProvider._('github-limited');
+  static const githubCustomHost =
+      UserEventPayloadWithGitRepoIdGitProvider._('github-custom-host');
+  static const githubLimited =
+      UserEventPayloadWithGitRepoIdGitProvider._('github-limited');
   static const gitlab = UserEventPayloadWithGitRepoIdGitProvider._('gitlab');
   static const v0 = UserEventPayloadWithGitRepoIdGitProvider._('v0');
   static const vercel = UserEventPayloadWithGitRepoIdGitProvider._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithGitRepoIdGitProvider && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithGitRepoIdGitProvider && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `onPullRequest` wire field.
 final class UserEventPayloadWithOnPullRequestOnPullRequest {
-
   final bool value;
 
   const UserEventPayloadWithOnPullRequestOnPullRequest._(this.value);
 
   factory UserEventPayloadWithOnPullRequestOnPullRequest.fromJson(bool value) =>
-    UserEventPayloadWithOnPullRequestOnPullRequest._(value);
+      UserEventPayloadWithOnPullRequestOnPullRequest._(value);
 
   static const false_ = UserEventPayloadWithOnPullRequestOnPullRequest._(false);
   static const true_ = UserEventPayloadWithOnPullRequestOnPullRequest._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithOnPullRequestOnPullRequest && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithOnPullRequestOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `action` wire field.
 final class UserEventPayloadWithStateAction {
-
   final String value;
 
   const UserEventPayloadWithStateAction._(this.value);
 
-  factory UserEventPayloadWithStateAction.fromJson(String value) => UserEventPayloadWithStateAction._(value);
+  factory UserEventPayloadWithStateAction.fromJson(String value) =>
+      UserEventPayloadWithStateAction._(value);
 
   static const created = UserEventPayloadWithStateAction._('created');
   static const deleted = UserEventPayloadWithStateAction._('deleted');
@@ -210,108 +263,130 @@ final class UserEventPayloadWithStateAction {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithStateAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithStateAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled {
-
   final bool value;
 
   const UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled._(this.value);
 
-  factory UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled.fromJson(bool value) =>
-    UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled._(value);
+  factory UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled._(value);
 
-  static const false_ = UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled._(false);
-  static const true_ = UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled._(false);
+  static const true_ =
+      UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled && other.value == value;
+      other is UserEventPayloadWithOnlyEnabledAndEnabledFalseEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `onCommit` wire field.
 final class UserEventPayloadWithOnCommitOnCommit {
-
   final bool value;
 
   const UserEventPayloadWithOnCommitOnCommit._(this.value);
 
-  factory UserEventPayloadWithOnCommitOnCommit.fromJson(bool value) => UserEventPayloadWithOnCommitOnCommit._(value);
+  factory UserEventPayloadWithOnCommitOnCommit.fromJson(bool value) =>
+      UserEventPayloadWithOnCommitOnCommit._(value);
 
   static const false_ = UserEventPayloadWithOnCommitOnCommit._(false);
   static const true_ = UserEventPayloadWithOnCommitOnCommit._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithOnCommitOnCommit && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithOnCommitOnCommit && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `disableRepositoryDispatchEvents` wire field.
 final class UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents {
-
   final bool value;
 
-  const UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents._(this.value);
+  const UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents._(
+      this.value);
 
-  factory UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents.fromJson(bool value) =>
-    UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents._(value);
+  factory UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents.fromJson(
+          bool value) =>
+      UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents
+          ._(value);
 
-  static const false_ = UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents._(false);
-  static const true_ = UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents._(true);
+  static const false_ =
+      UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents
-      && other.value == value;
+      other
+          is UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdDisableRepositoryDispatchEvents &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `createDeployments` wire field.
 final class UserEventPayloadWithCreateDeploymentsCreateDeployments {
-
   final String value;
 
   const UserEventPayloadWithCreateDeploymentsCreateDeployments._(this.value);
 
-  factory UserEventPayloadWithCreateDeploymentsCreateDeployments.fromJson(String value) =>
-    UserEventPayloadWithCreateDeploymentsCreateDeployments._(value);
+  factory UserEventPayloadWithCreateDeploymentsCreateDeployments.fromJson(
+          String value) =>
+      UserEventPayloadWithCreateDeploymentsCreateDeployments._(value);
 
-  static const disabled = UserEventPayloadWithCreateDeploymentsCreateDeployments._('disabled');
-  static const enabled = UserEventPayloadWithCreateDeploymentsCreateDeployments._('enabled');
+  static const disabled =
+      UserEventPayloadWithCreateDeploymentsCreateDeployments._('disabled');
+  static const enabled =
+      UserEventPayloadWithCreateDeploymentsCreateDeployments._('enabled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithCreateDeploymentsCreateDeployments && other.value == value;
+      other is UserEventPayloadWithCreateDeploymentsCreateDeployments &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

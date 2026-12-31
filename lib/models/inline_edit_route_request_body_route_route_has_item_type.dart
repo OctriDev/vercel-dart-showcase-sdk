@@ -5,13 +5,12 @@ part of 'inline.dart';
 
 // Inline operation models
 final class EditRouteRequestBodyRouteRouteHasItemType {
-
   final String value;
 
   const EditRouteRequestBodyRouteRouteHasItemType._(this.value);
 
   factory EditRouteRequestBodyRouteRouteHasItemType.fromJson(String value) =>
-    EditRouteRequestBodyRouteRouteHasItemType._(value);
+      EditRouteRequestBodyRouteRouteHasItemType._(value);
 
   static const host = EditRouteRequestBodyRouteRouteHasItemType._('host');
   static const header = EditRouteRequestBodyRouteRouteHasItemType._('header');
@@ -20,282 +19,329 @@ final class EditRouteRequestBodyRouteRouteHasItemType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteRequestBodyRouteRouteHasItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteRequestBodyRouteRouteHasItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteRequestBodyRouteRouteMissingItemType {
-
   final String value;
 
   const EditRouteRequestBodyRouteRouteMissingItemType._(this.value);
 
-  factory EditRouteRequestBodyRouteRouteMissingItemType.fromJson(String value) =>
-    EditRouteRequestBodyRouteRouteMissingItemType._(value);
+  factory EditRouteRequestBodyRouteRouteMissingItemType.fromJson(
+          String value) =>
+      EditRouteRequestBodyRouteRouteMissingItemType._(value);
 
   static const host = EditRouteRequestBodyRouteRouteMissingItemType._('host');
-  static const header = EditRouteRequestBodyRouteRouteMissingItemType._('header');
-  static const cookie = EditRouteRequestBodyRouteRouteMissingItemType._('cookie');
+  static const header =
+      EditRouteRequestBodyRouteRouteMissingItemType._('header');
+  static const cookie =
+      EditRouteRequestBodyRouteRouteMissingItemType._('cookie');
   static const query = EditRouteRequestBodyRouteRouteMissingItemType._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteRequestBodyRouteRouteMissingItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteRequestBodyRouteRouteMissingItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteRequestBodyRouteRouteTransformsItemOp {
-
   final String value;
 
   const EditRouteRequestBodyRouteRouteTransformsItemOp._(this.value);
 
-  factory EditRouteRequestBodyRouteRouteTransformsItemOp.fromJson(String value) =>
-    EditRouteRequestBodyRouteRouteTransformsItemOp._(value);
+  factory EditRouteRequestBodyRouteRouteTransformsItemOp.fromJson(
+          String value) =>
+      EditRouteRequestBodyRouteRouteTransformsItemOp._(value);
 
-  static const append = EditRouteRequestBodyRouteRouteTransformsItemOp._('append');
+  static const append =
+      EditRouteRequestBodyRouteRouteTransformsItemOp._('append');
   static const set = EditRouteRequestBodyRouteRouteTransformsItemOp._('set');
-  static const delete = EditRouteRequestBodyRouteRouteTransformsItemOp._('delete');
+  static const delete =
+      EditRouteRequestBodyRouteRouteTransformsItemOp._('delete');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteRequestBodyRouteRouteTransformsItemOp && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteRequestBodyRouteRouteTransformsItemOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteRequestBodyRouteRouteTransformsItemType {
-
   final String value;
 
   const EditRouteRequestBodyRouteRouteTransformsItemType._(this.value);
 
-  factory EditRouteRequestBodyRouteRouteTransformsItemType.fromJson(String value) =>
-    EditRouteRequestBodyRouteRouteTransformsItemType._(value);
+  factory EditRouteRequestBodyRouteRouteTransformsItemType.fromJson(
+          String value) =>
+      EditRouteRequestBodyRouteRouteTransformsItemType._(value);
 
-  static const requestHeaders = EditRouteRequestBodyRouteRouteTransformsItemType._('request.headers');
-  static const requestQuery = EditRouteRequestBodyRouteRouteTransformsItemType._('request.query');
-  static const responseHeaders = EditRouteRequestBodyRouteRouteTransformsItemType._('response.headers');
+  static const requestHeaders =
+      EditRouteRequestBodyRouteRouteTransformsItemType._('request.headers');
+  static const requestQuery =
+      EditRouteRequestBodyRouteRouteTransformsItemType._('request.query');
+  static const responseHeaders =
+      EditRouteRequestBodyRouteRouteTransformsItemType._('response.headers');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteRequestBodyRouteRouteTransformsItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteRequestBodyRouteRouteTransformsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Pattern syntax type. If not provided, inferred from pattern.
 final class EditRouteRequestBodyRouteSrcSyntax {
-
   final String value;
 
   const EditRouteRequestBodyRouteSrcSyntax._(this.value);
 
-  factory EditRouteRequestBodyRouteSrcSyntax.fromJson(String value) => EditRouteRequestBodyRouteSrcSyntax._(value);
+  factory EditRouteRequestBodyRouteSrcSyntax.fromJson(String value) =>
+      EditRouteRequestBodyRouteSrcSyntax._(value);
 
   static const equals = EditRouteRequestBodyRouteSrcSyntax._('equals');
-  static const pathToRegexp = EditRouteRequestBodyRouteSrcSyntax._('path-to-regexp');
+  static const pathToRegexp =
+      EditRouteRequestBodyRouteSrcSyntax._('path-to-regexp');
   static const regex = EditRouteRequestBodyRouteSrcSyntax._('regex');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRouteRequestBodyRouteSrcSyntax && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRouteRequestBodyRouteSrcSyntax && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the routing rule is enabled. Defaults to true.
 final class EditRouteResponseRouteEnabled {
-
   final bool value;
 
   const EditRouteResponseRouteEnabled._(this.value);
 
-  factory EditRouteResponseRouteEnabled.fromJson(bool value) => EditRouteResponseRouteEnabled._(value);
+  factory EditRouteResponseRouteEnabled.fromJson(bool value) =>
+      EditRouteResponseRouteEnabled._(value);
 
   static const false_ = EditRouteResponseRouteEnabled._(false);
   static const true_ = EditRouteResponseRouteEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRouteResponseRouteEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteCaseSensitive {
-
   final bool value;
 
   const EditRouteResponseRouteRouteCaseSensitive._(this.value);
 
   factory EditRouteResponseRouteRouteCaseSensitive.fromJson(bool value) =>
-    EditRouteResponseRouteRouteCaseSensitive._(value);
+      EditRouteResponseRouteRouteCaseSensitive._(value);
 
   static const false_ = EditRouteResponseRouteRouteCaseSensitive._(false);
   static const true_ = EditRouteResponseRouteRouteCaseSensitive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRouteResponseRouteRouteCaseSensitive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteCaseSensitive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteCheck {
-
   final bool value;
 
   const EditRouteResponseRouteRouteCheck._(this.value);
 
-  factory EditRouteResponseRouteRouteCheck.fromJson(bool value) => EditRouteResponseRouteRouteCheck._(value);
+  factory EditRouteResponseRouteRouteCheck.fromJson(bool value) =>
+      EditRouteResponseRouteRouteCheck._(value);
 
   static const false_ = EditRouteResponseRouteRouteCheck._(false);
   static const true_ = EditRouteResponseRouteRouteCheck._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRouteResponseRouteRouteCheck && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteCheck && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteContinue {
-
   final bool value;
 
   const EditRouteResponseRouteRouteContinue._(this.value);
 
-  factory EditRouteResponseRouteRouteContinue.fromJson(bool value) => EditRouteResponseRouteRouteContinue._(value);
+  factory EditRouteResponseRouteRouteContinue.fromJson(bool value) =>
+      EditRouteResponseRouteRouteContinue._(value);
 
   static const false_ = EditRouteResponseRouteRouteContinue._(false);
   static const true_ = EditRouteResponseRouteRouteContinue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRouteResponseRouteRouteContinue && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteContinue && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteImportant {
-
   final bool value;
 
   const EditRouteResponseRouteRouteImportant._(this.value);
 
-  factory EditRouteResponseRouteRouteImportant.fromJson(bool value) => EditRouteResponseRouteRouteImportant._(value);
+  factory EditRouteResponseRouteRouteImportant.fromJson(bool value) =>
+      EditRouteResponseRouteRouteImportant._(value);
 
   static const false_ = EditRouteResponseRouteRouteImportant._(false);
   static const true_ = EditRouteResponseRouteRouteImportant._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRouteResponseRouteRouteImportant && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteImportant && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteMitigateAction {
-
   final String value;
 
   const EditRouteResponseRouteRouteMitigateAction._(this.value);
 
   factory EditRouteResponseRouteRouteMitigateAction.fromJson(String value) =>
-    EditRouteResponseRouteRouteMitigateAction._(value);
+      EditRouteResponseRouteRouteMitigateAction._(value);
 
-  static const challenge = EditRouteResponseRouteRouteMitigateAction._('challenge');
+  static const challenge =
+      EditRouteResponseRouteRouteMitigateAction._('challenge');
   static const deny = EditRouteResponseRouteRouteMitigateAction._('deny');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteResponseRouteRouteMitigateAction && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteMitigateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteOverride {
-
   final bool value;
 
   const EditRouteResponseRouteRouteOverride._(this.value);
 
-  factory EditRouteResponseRouteRouteOverride.fromJson(bool value) => EditRouteResponseRouteRouteOverride._(value);
+  factory EditRouteResponseRouteRouteOverride.fromJson(bool value) =>
+      EditRouteResponseRouteRouteOverride._(value);
 
   static const false_ = EditRouteResponseRouteRouteOverride._(false);
   static const true_ = EditRouteResponseRouteRouteOverride._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRouteResponseRouteRouteOverride && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteOverride && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteRespectOriginCacheControl {
-
   final bool value;
 
   const EditRouteResponseRouteRouteRespectOriginCacheControl._(this.value);
 
-  factory EditRouteResponseRouteRouteRespectOriginCacheControl.fromJson(bool value) =>
-    EditRouteResponseRouteRouteRespectOriginCacheControl._(value);
+  factory EditRouteResponseRouteRouteRespectOriginCacheControl.fromJson(
+          bool value) =>
+      EditRouteResponseRouteRouteRespectOriginCacheControl._(value);
 
-  static const false_ = EditRouteResponseRouteRouteRespectOriginCacheControl._(false);
-  static const true_ = EditRouteResponseRouteRouteRespectOriginCacheControl._(true);
+  static const false_ =
+      EditRouteResponseRouteRouteRespectOriginCacheControl._(false);
+  static const true_ =
+      EditRouteResponseRouteRouteRespectOriginCacheControl._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is EditRouteResponseRouteRouteRespectOriginCacheControl && other.value == value;
+      other is EditRouteResponseRouteRouteRespectOriginCacheControl &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

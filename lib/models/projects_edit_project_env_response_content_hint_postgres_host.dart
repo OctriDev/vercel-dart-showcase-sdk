@@ -8,7 +8,8 @@ class EditProjectEnvResponseContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final EditProjectEnvResponseContentHintPostgresHostType type;
 
-  const EditProjectEnvResponseContentHintPostgresHost({required this.storeId, required this.type});
+  const EditProjectEnvResponseContentHintPostgresHost(
+      {required this.storeId, required this.type});
 
   EditProjectEnvResponseContentHintPostgresHost Function({
     String storeId,
@@ -18,32 +19,46 @@ class EditProjectEnvResponseContentHintPostgresHost implements SdkJsonModel {
   EditProjectEnvResponseContentHintPostgresHost _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => EditProjectEnvResponseContentHintPostgresHost(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditProjectEnvResponseContentHintPostgresHostType,
-  );
+  }) =>
+      EditProjectEnvResponseContentHintPostgresHost(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditProjectEnvResponseContentHintPostgresHostType,
+      );
 
-  factory EditProjectEnvResponseContentHintPostgresHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditProjectEnvResponseContentHintPostgresHost(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<EditProjectEnvResponseContentHintPostgresHostType>(
-      json['type'] != null ? EditProjectEnvResponseContentHintPostgresHostType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory EditProjectEnvResponseContentHintPostgresHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvResponseContentHintPostgresHost(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type:
+                sdkRequired<EditProjectEnvResponseContentHintPostgresHostType>(
+              json['type'] != null
+                  ? EditProjectEnvResponseContentHintPostgresHostType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class EditProjectEnvResponseContentHintPostgresPassword implements SdkJsonModel {
+class EditProjectEnvResponseContentHintPostgresPassword
+    implements SdkJsonModel {
   final String storeId;
   final EditProjectEnvResponseContentHintPostgresPasswordType type;
 
-  const EditProjectEnvResponseContentHintPostgresPassword({required this.storeId, required this.type});
+  const EditProjectEnvResponseContentHintPostgresPassword(
+      {required this.storeId, required this.type});
 
   EditProjectEnvResponseContentHintPostgresPassword Function({
     String storeId,
@@ -53,34 +68,46 @@ class EditProjectEnvResponseContentHintPostgresPassword implements SdkJsonModel 
   EditProjectEnvResponseContentHintPostgresPassword _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => EditProjectEnvResponseContentHintPostgresPassword(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditProjectEnvResponseContentHintPostgresPasswordType,
-  );
+  }) =>
+      EditProjectEnvResponseContentHintPostgresPassword(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditProjectEnvResponseContentHintPostgresPasswordType,
+      );
 
-  factory EditProjectEnvResponseContentHintPostgresPassword.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditProjectEnvResponseContentHintPostgresPassword(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<EditProjectEnvResponseContentHintPostgresPasswordType>(
-      json['type'] != null
-        ? EditProjectEnvResponseContentHintPostgresPasswordType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory EditProjectEnvResponseContentHintPostgresPassword.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvResponseContentHintPostgresPassword(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                EditProjectEnvResponseContentHintPostgresPasswordType>(
+              json['type'] != null
+                  ? EditProjectEnvResponseContentHintPostgresPasswordType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class EditProjectEnvResponseContentHintPostgresDatabase implements SdkJsonModel {
+class EditProjectEnvResponseContentHintPostgresDatabase
+    implements SdkJsonModel {
   final String storeId;
   final EditProjectEnvResponseContentHintPostgresDatabaseType type;
 
-  const EditProjectEnvResponseContentHintPostgresDatabase({required this.storeId, required this.type});
+  const EditProjectEnvResponseContentHintPostgresDatabase(
+      {required this.storeId, required this.type});
 
   EditProjectEnvResponseContentHintPostgresDatabase Function({
     String storeId,
@@ -90,34 +117,46 @@ class EditProjectEnvResponseContentHintPostgresDatabase implements SdkJsonModel 
   EditProjectEnvResponseContentHintPostgresDatabase _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => EditProjectEnvResponseContentHintPostgresDatabase(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditProjectEnvResponseContentHintPostgresDatabaseType,
-  );
+  }) =>
+      EditProjectEnvResponseContentHintPostgresDatabase(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditProjectEnvResponseContentHintPostgresDatabaseType,
+      );
 
-  factory EditProjectEnvResponseContentHintPostgresDatabase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditProjectEnvResponseContentHintPostgresDatabase(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<EditProjectEnvResponseContentHintPostgresDatabaseType>(
-      json['type'] != null
-        ? EditProjectEnvResponseContentHintPostgresDatabaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory EditProjectEnvResponseContentHintPostgresDatabase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvResponseContentHintPostgresDatabase(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                EditProjectEnvResponseContentHintPostgresDatabaseType>(
+              json['type'] != null
+                  ? EditProjectEnvResponseContentHintPostgresDatabaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class EditProjectEnvResponseContentHintPostgresUrlNoSsl implements SdkJsonModel {
+class EditProjectEnvResponseContentHintPostgresUrlNoSsl
+    implements SdkJsonModel {
   final String storeId;
   final EditProjectEnvResponseContentHintPostgresUrlNoSslType type;
 
-  const EditProjectEnvResponseContentHintPostgresUrlNoSsl({required this.storeId, required this.type});
+  const EditProjectEnvResponseContentHintPostgresUrlNoSsl(
+      {required this.storeId, required this.type});
 
   EditProjectEnvResponseContentHintPostgresUrlNoSsl Function({
     String storeId,
@@ -127,30 +166,41 @@ class EditProjectEnvResponseContentHintPostgresUrlNoSsl implements SdkJsonModel 
   EditProjectEnvResponseContentHintPostgresUrlNoSsl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => EditProjectEnvResponseContentHintPostgresUrlNoSsl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditProjectEnvResponseContentHintPostgresUrlNoSslType,
-  );
+  }) =>
+      EditProjectEnvResponseContentHintPostgresUrlNoSsl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditProjectEnvResponseContentHintPostgresUrlNoSslType,
+      );
 
-  factory EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditProjectEnvResponseContentHintPostgresUrlNoSsl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<EditProjectEnvResponseContentHintPostgresUrlNoSslType>(
-      json['type'] != null
-        ? EditProjectEnvResponseContentHintPostgresUrlNoSslType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvResponseContentHintPostgresUrlNoSsl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                EditProjectEnvResponseContentHintPostgresUrlNoSslType>(
+              json['type'] != null
+                  ? EditProjectEnvResponseContentHintPostgresUrlNoSslType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class EditProjectEnvResponseContentHintIntegrationStoreSecret implements SdkJsonModel {
+class EditProjectEnvResponseContentHintIntegrationStoreSecret
+    implements SdkJsonModel {
   final String integrationConfigurationId;
   final String integrationId;
   final String integrationProductId;
@@ -179,55 +229,77 @@ class EditProjectEnvResponseContentHintIntegrationStoreSecret implements SdkJson
     Object? integrationProductId = sdkOmittedValue,
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => EditProjectEnvResponseContentHintIntegrationStoreSecret(
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductId: identical(
-      integrationProductId,
-      sdkOmittedValue,
-    ) ? this.integrationProductId : integrationProductId as String,
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as EditProjectEnvResponseContentHintIntegrationStoreSecretType,
-  );
+  }) =>
+      EditProjectEnvResponseContentHintIntegrationStoreSecret(
+        integrationConfigurationId: identical(
+          integrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationId
+            : integrationConfigurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        integrationProductId: identical(
+          integrationProductId,
+          sdkOmittedValue,
+        )
+            ? this.integrationProductId
+            : integrationProductId as String,
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as EditProjectEnvResponseContentHintIntegrationStoreSecretType,
+      );
 
-  factory EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditProjectEnvResponseContentHintIntegrationStoreSecret(
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductId: sdkRequired<String>(json['integrationProductId'] as String?, 'integrationProductId'),
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<EditProjectEnvResponseContentHintIntegrationStoreSecretType>(
-      json['type'] != null
-        ? EditProjectEnvResponseContentHintIntegrationStoreSecretType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvResponseContentHintIntegrationStoreSecret(
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductId: sdkRequired<String>(
+                json['integrationProductId'] as String?,
+                'integrationProductId'),
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                EditProjectEnvResponseContentHintIntegrationStoreSecretType>(
+              json['type'] != null
+                  ? EditProjectEnvResponseContentHintIntegrationStoreSecretType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'integrationProductId': integrationProductId,
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'integrationProductId': integrationProductId,
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class EditProjectEnvResponseContentHintFlagsConnectionString implements SdkJsonModel {
+class EditProjectEnvResponseContentHintFlagsConnectionString
+    implements SdkJsonModel {
   final String projectId;
   final EditProjectEnvResponseContentHintFlagsConnectionStringType type;
 
-  const EditProjectEnvResponseContentHintFlagsConnectionString({required this.projectId, required this.type});
+  const EditProjectEnvResponseContentHintFlagsConnectionString(
+      {required this.projectId, required this.type});
 
   EditProjectEnvResponseContentHintFlagsConnectionString Function({
     String projectId,
@@ -237,30 +309,42 @@ class EditProjectEnvResponseContentHintFlagsConnectionString implements SdkJsonM
   EditProjectEnvResponseContentHintFlagsConnectionString _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => EditProjectEnvResponseContentHintFlagsConnectionString(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as EditProjectEnvResponseContentHintFlagsConnectionStringType,
-  );
+  }) =>
+      EditProjectEnvResponseContentHintFlagsConnectionString(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as EditProjectEnvResponseContentHintFlagsConnectionStringType,
+      );
 
-  factory EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditProjectEnvResponseContentHintFlagsConnectionString(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    type: sdkRequired<EditProjectEnvResponseContentHintFlagsConnectionStringType>(
-      json['type'] != null
-        ? EditProjectEnvResponseContentHintFlagsConnectionStringType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvResponseContentHintFlagsConnectionString(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            type: sdkRequired<
+                EditProjectEnvResponseContentHintFlagsConnectionStringType>(
+              json['type'] != null
+                  ? EditProjectEnvResponseContentHintFlagsConnectionStringType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class EditProjectEnvResponseContentHint extends SdkUnion {
@@ -269,258 +353,317 @@ sealed class EditProjectEnvResponseContentHint extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = EditProjectEnvResponseContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return EditProjectEnvResponseContentHintRedisUrlModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return EditProjectEnvResponseContentHintRedisUrlModel(value);
+        }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintRedisRestApiUrl.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintRedisRestApiUrl.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return EditProjectEnvResponseContentHintRedisRestApiUrlModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintRedisRestApiToken.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintRedisRestApiToken.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return EditProjectEnvResponseContentHintRedisRestApiTokenModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintRedisRestApiReadOnlyToken.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintRedisRestApiReadOnlyToken.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel(value);
+          return EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintBlobReadWriteToken.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintBlobReadWriteToken.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintBlobReadWriteTokenModel(value);
+          return EditProjectEnvResponseContentHintBlobReadWriteTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return EditProjectEnvResponseContentHintBlobStoreIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintBlobWebhookPublicKey.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintBlobStoreId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel(value);
+          return EditProjectEnvResponseContentHintBlobStoreIdModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return EditProjectEnvResponseContentHintPostgresUrlModel(value); }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresUrlNonPooling.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintBlobWebhookPublicKey.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel(value);
+          return EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintPostgresPrismaUrl.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintPostgresUrl.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return EditProjectEnvResponseContentHintPostgresUrlModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            EditProjectEnvResponseContentHintPostgresUrlNonPooling.fromJson(
+                json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            EditProjectEnvResponseContentHintPostgresPrismaUrl.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return EditProjectEnvResponseContentHintPostgresPrismaUrlModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintPostgresUser.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintPostgresUser.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return EditProjectEnvResponseContentHintPostgresUserModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintPostgresHost.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintPostgresHost.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return EditProjectEnvResponseContentHintPostgresHostModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintPostgresPassword.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintPostgresPassword.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return EditProjectEnvResponseContentHintPostgresPasswordModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintPostgresDatabase.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintPostgresDatabase.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return EditProjectEnvResponseContentHintPostgresDatabaseModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return EditProjectEnvResponseContentHintPostgresUrlNoSslModel(value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintIntegrationStoreSecretModel(value);
+          return EditProjectEnvResponseContentHintIntegrationStoreSecretModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(json);
+        final value =
+            EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintFlagsConnectionStringModel(value);
+          return EditProjectEnvResponseContentHintFlagsConnectionStringModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return EditProjectEnvResponseContentHintRedisUrlModel(
-        EditProjectEnvResponseContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintRedisUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintRedisRestApiUrlModel(
-        EditProjectEnvResponseContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintRedisRestApiUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintRedisRestApiTokenModel(
-        EditProjectEnvResponseContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintRedisRestApiToken.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel(
-        EditProjectEnvResponseContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintRedisRestApiReadOnlyToken.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintBlobReadWriteTokenModel(
-        EditProjectEnvResponseContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintBlobReadWriteToken.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintBlobStoreIdModel(
-        EditProjectEnvResponseContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintBlobStoreId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel(
-        EditProjectEnvResponseContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintBlobWebhookPublicKey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintPostgresUrlModel(
-        EditProjectEnvResponseContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintPostgresUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel(
-        EditProjectEnvResponseContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintPostgresUrlNonPooling.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintPostgresPrismaUrlModel(
-        EditProjectEnvResponseContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintPostgresPrismaUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintPostgresUserModel(
-        EditProjectEnvResponseContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintPostgresUser.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintPostgresHostModel(
-        EditProjectEnvResponseContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintPostgresHost.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintPostgresPasswordModel(
-        EditProjectEnvResponseContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintPostgresPassword.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintPostgresDatabaseModel(
-        EditProjectEnvResponseContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintPostgresDatabase.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintPostgresUrlNoSslModel(
-        EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintIntegrationStoreSecretModel(
-        EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return EditProjectEnvResponseContentHintFlagsConnectionStringModel(
-        EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
+          EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for EditProjectEnvResponseContentHint");
+    throw FormatException(
+        "No variant matched for EditProjectEnvResponseContentHint");
   }
 }
 
-final class EditProjectEnvResponseContentHintRedisUrlModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintRedisUrlModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintRedisUrl value;
   const EditProjectEnvResponseContentHintRedisUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintRedisRestApiUrlModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintRedisRestApiUrlModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintRedisRestApiUrl value;
   const EditProjectEnvResponseContentHintRedisRestApiUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintRedisRestApiTokenModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintRedisRestApiTokenModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintRedisRestApiToken value;
   const EditProjectEnvResponseContentHintRedisRestApiTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintRedisRestApiReadOnlyToken value;
-  const EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintBlobReadWriteTokenModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintBlobReadWriteTokenModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintBlobReadWriteToken value;
   const EditProjectEnvResponseContentHintBlobReadWriteTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintBlobStoreIdModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintBlobStoreIdModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintBlobStoreId value;
   const EditProjectEnvResponseContentHintBlobStoreIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintBlobWebhookPublicKey value;
   const EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintPostgresUrlModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintPostgresUrlModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresUrl value;
   const EditProjectEnvResponseContentHintPostgresUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresUrlNonPooling value;
   const EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintPostgresPrismaUrlModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintPostgresPrismaUrlModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresPrismaUrl value;
   const EditProjectEnvResponseContentHintPostgresPrismaUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintPostgresUserModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintPostgresUserModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresUser value;
   const EditProjectEnvResponseContentHintPostgresUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintPostgresHostModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintPostgresHostModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresHost value;
   const EditProjectEnvResponseContentHintPostgresHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -4,10 +4,14 @@
 part of 'teams.dart';
 
 // teams domain models
-class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem implements SdkJsonModel {
+class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem
+    implements SdkJsonModel {
   final bool enabled;
-  final List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem> environments;
-  final List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem> sources;
+  final List<
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem>
+      environments;
+  final List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>
+      sources;
 
   const UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem({
     required this.enabled,
@@ -17,74 +21,102 @@ class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem implements SdkJsonMo
 
   UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem Function({
     bool enabled,
-    List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem> environments,
-    List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem> sources,
+    List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem>
+        environments,
+    List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as bool,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    ) ? this.environments : environments as List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>,
-  );
+  }) =>
+      UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as bool,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>,
+      );
 
-  factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem(
-    enabled: sdkRequired<bool>(json['enabled'] as bool?, 'enabled'),
-    environments: sdkRequired<List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem.fromJson(e)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItem(
+            enabled: sdkRequired<bool>(json['enabled'] as bool?, 'enabled'),
+            environments: sdkRequired<
+                List<
+                    UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem
+                          .fromJson(e))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled,
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled,
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
-sealed class UpdateTeamRequestDeploymentPolicyObjectGitSources extends SdkUnion {
+sealed class UpdateTeamRequestDeploymentPolicyObjectGitSources
+    extends SdkUnion {
   const UpdateTeamRequestDeploymentPolicyObjectGitSources();
-  factory UpdateTeamRequestDeploymentPolicyObjectGitSources.fromJson(Object? json) {
-    if (json is String) { return UpdateTeamRequestDeploymentPolicyObjectGitSourcesString(json); }
+  factory UpdateTeamRequestDeploymentPolicyObjectGitSources.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateTeamRequestDeploymentPolicyObjectGitSourcesString(json);
+    }
     if (json is List) {
       return UpdateTeamRequestDeploymentPolicyObjectGitSourcesList(
-        json.map((item) => item as Map<String, dynamic>).toList()
-      );
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
-    throw FormatException("No variant matched for UpdateTeamRequestDeploymentPolicyObjectGitSources");
+    throw FormatException(
+        "No variant matched for UpdateTeamRequestDeploymentPolicyObjectGitSources");
   }
 }
 
 final class UpdateTeamRequestDeploymentPolicyObjectGitSourcesList
-  extends UpdateTeamRequestDeploymentPolicyObjectGitSources {
+    extends UpdateTeamRequestDeploymentPolicyObjectGitSources {
   final List<Map<String, dynamic>> value;
   const UpdateTeamRequestDeploymentPolicyObjectGitSourcesList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateTeamRequestDeploymentPolicyObjectGitSourcesString
-  extends UpdateTeamRequestDeploymentPolicyObjectGitSources {
+    extends UpdateTeamRequestDeploymentPolicyObjectGitSources {
   final String value;
   const UpdateTeamRequestDeploymentPolicyObjectGitSourcesString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

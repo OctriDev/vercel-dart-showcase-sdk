@@ -10,24 +10,30 @@ class GetDeploymentResponseLambdas implements SdkJsonModel {
   /// A list of all the aliases (default aliases, staging aliases and production aliases) that were assigned upon
   /// deployment creation
   final List<String>? alias;
+
   /// A boolean that will be true when the aliases from the alias property were assigned successfully
   final GetDeploymentResponseLambdasAliasAssigned aliasAssigned;
   final GetDeploymentResponseLambdasAliasAssignedAt? aliasAssignedAt;
+
   /// An object that will contain a `code` and a `message` when the aliasing fails, otherwise the value will be `null`
   final GetDeploymentResponseLambdasAliasError? aliasError;
   final String? aliasFinal;
   final GetDeploymentResponseLambdasAliasWarning? aliasWarning;
   final GetDeploymentResponseLambdasAlwaysRefuseToBuild? alwaysRefuseToBuild;
   final GetDeploymentResponseLambdasAtproto? atproto;
+
   /// Attribution metadata for the deployment, linking commit author to git and Vercel users. Only populated when the
   /// `enable-deployment-attribution` flag is enabled.
   final GetDeploymentResponseLambdasAttribution? attribution;
+
   /// applies to custom domains only, defaults to `true`
-  final GetDeploymentResponseLambdasAutoAssignCustomDomains? autoAssignCustomDomains;
+  final GetDeploymentResponseLambdasAutoAssignCustomDomains?
+      autoAssignCustomDomains;
   final List<String>? automaticAliases;
   final double bootedAt;
   final GetDeploymentResponseLambdasBuild build;
   final List<String>? buildArtifactUrls;
+
   /// Since April 2025 it necessary for On-Demand Concurrency Minutes calculation
   final double? buildContainerFinishedAt;
   final double? buildErrorAt;
@@ -38,21 +44,26 @@ class GetDeploymentResponseLambdas implements SdkJsonModel {
   final GetDeploymentResponseLambdasChecks? checks;
   final GetDeploymentResponseLambdasChecksConclusion? checksConclusion;
   final GetDeploymentResponseLambdasChecksState? checksState;
+
   /// Since February 2025 the configuration must include snapshot data at the time of deployment creation to capture
   /// properties for the /deployments/:id/config endpoint utilized for displaying Deployment Configuration on the
   /// frontend This is optional because older deployments may not have this data captured
   final GetDeploymentResponseLambdasConfig? config;
   final GetDeploymentResponseLambdasConnectBuildsEnabled? connectBuildsEnabled;
   final String? connectConfigurationId;
+
   /// A number containing the date when the deployment was created in milliseconds
   final double createdAt;
   final String createdIn;
+
   /// Information about the deployment creator
   final GetDeploymentResponseLambdasCreator creator;
   final List<GetDeploymentResponseLambdasCronsItem>? crons;
   final GetDeploymentResponseLambdasCustomEnvironment? customEnvironment;
+
   /// Computed field that is only available for deployments with a microfrontend configuration.
   final String? defaultRoute;
+
   /// A number containing the date when the deployment was deleted at milliseconds
   final double? deletedAt;
   final GetDeploymentResponseLambdasDuration duration;
@@ -65,92 +76,121 @@ class GetDeploymentResponseLambdas implements SdkJsonModel {
   final Map<String, GetDeploymentResponseLambdasFunctionsValue>? functions;
   final GetDeploymentResponseLambdasGitRepo? gitRepo;
   final GetDeploymentResponseLambdasGitSource? gitSource;
+
   /// A string holding the unique ID of the deployment
   final String id;
   final GetDeploymentResponseLambdasImages? images;
   final double? initReadyAt;
   final String? inspectorUrl;
   final GetDeploymentResponseLambdasIntegrations? integrations;
-  final GetDeploymentResponseLambdasIsFirstBranchDeployment? isFirstBranchDeployment;
-  final GetDeploymentResponseLambdasIsInConcurrentBuildsQueue isInConcurrentBuildsQueue;
+  final GetDeploymentResponseLambdasIsFirstBranchDeployment?
+      isFirstBranchDeployment;
+  final GetDeploymentResponseLambdasIsInConcurrentBuildsQueue
+      isInConcurrentBuildsQueue;
+
   /// Whether this deployment completed through the instant static fast path.
   final GetDeploymentResponseLambdasIsInstantStatic? isInstantStatic;
   final GetDeploymentResponseLambdasIsInSystemBuildsQueue isInSystemBuildsQueue;
   final List<GetDeploymentResponseLambdasLambdasItem>? lambdas;
+
   /// Present when deployment was created with manual provisioning enabled, either explicitly or via the experimental
   /// BYOC git flow. The deployment stays in INITIALIZING until /continue is called.
   final GetDeploymentResponseLambdasManualProvisioning? manualProvisioning;
   final Map<String, String> meta;
   final GetDeploymentResponseLambdasMicrofrontends? microfrontends;
   final String? monorepoManager;
+
   /// The name of the project associated with the deployment at the time that the deployment was created
   final String name;
+
   /// If set it overrides the `projectSettings.nodeVersion` for this deployment.
   final GetDeploymentResponseLambdasNodeVersion? nodeVersion;
   final GetDeploymentResponseLambdasOidcTokenClaims? oidcTokenClaims;
   final GetDeploymentResponseLambdasOomReport? oomReport;
   final String? originCacheRegion;
   final String ownerId;
+
   /// Since November 2023 this field defines a Secure Compute network that will only be used to deploy passive lambdas
   /// to (as in passiveRegions)
   final String? passiveConnectConfigurationId;
+
   /// Since November 2023 this field defines a set of regions that we will deploy the lambda to passively Lambdas will
   /// be deployed to these regions but only invoked if all of the primary `regions` are marked as out of service
   final List<String>? passiveRegions;
   final GetDeploymentResponseLambdasPlan plan;
+
   /// Metadata about the source platform that triggered the deployment. Allows us to map a deployment back to a platform
   /// (e.g. the chat that created it)
   final GetDeploymentResponseLambdasPlatform? platform;
   final GetDeploymentResponseLambdasPrebuilt? prebuilt;
+
   /// Whether or not preview comments are enabled for the deployment
-  final GetDeploymentResponseLambdasPreviewCommentsEnabled? previewCommentsEnabled;
+  final GetDeploymentResponseLambdasPreviewCommentsEnabled?
+      previewCommentsEnabled;
+
   /// The public project information associated with the deployment.
   final GetDeploymentResponseLambdasProject? project;
   final String projectId;
   final GetDeploymentResponseLambdasProjectSettings projectSettings;
+
   /// A boolean representing if the deployment is public or not. By default this is `false`
   final GetDeploymentResponseLambdasPublic public;
   final double? ready;
+
   /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state
   final GetDeploymentResponseLambdasReadyState readyState;
   final String? readyStateReason;
+
   /// Substate of deployment when readyState is 'READY' Tracks whether or not deployment has seen production traffic: -
   /// STAGED: never seen production traffic - ROLLING: in the process of having production traffic gradually
   /// transitioned. - PROMOTED: has seen production traffic
   final GetDeploymentResponseLambdasReadySubstate? readySubstate;
+
   /// The regions the deployment exists in
   final List<String> regions;
   final GetDeploymentResponseLambdasResourceConfig? resourceConfig;
   final List<GetDeploymentResponseLambdasRoutesItem>? routes;
+
   /// NSNB Blocked metadata
   final GetDeploymentResponseLambdasSeatBlock? seatBlock;
+
   /// Services detected during build from vercel.json experimentalServices or auto-detected from project structure. Used
   /// to inject service URLs as environment variables at runtime.
   final List<GetDeploymentResponseLambdasServicesItem>? services;
+
   /// flag to indicate if the deployment was deleted by retention policy
-  final GetDeploymentResponseLambdasSoftDeletedByRetention? softDeletedByRetention;
+  final GetDeploymentResponseLambdasSoftDeletedByRetention?
+      softDeletedByRetention;
+
   /// Where was the deployment created from. Best-effort guess for metrics only — not authoritative; do not gate
   /// behavior on it.
   final GetDeploymentResponseLambdasSource? source;
   final GetDeploymentResponseLambdasStatus status;
+
   /// If defined, either `staging` if a staging alias in the format `&lt;project&gt;.&lt;team&gt;.now.sh` was assigned
   /// upon creation, or `production` if the aliases from `alias` were assigned. `null` value indicates the "preview"
   /// deployment.
   final GetDeploymentResponseLambdasTarget? target;
+
   /// The team that owns the deployment if any
   final GetDeploymentResponseLambdasTeam? team;
   final GetDeploymentResponseLambdasTtyBuildLogs? ttyBuildLogs;
   final GetDeploymentResponseLambdasType type;
+
   /// A number containing the date when the deployment was undeleted at milliseconds
   final double? undeletedAt;
+
   /// A string with the unique URL of the deployment
   final String url;
+
   /// An array of domains that were provided by the user when creating the Deployment.
   final List<String>? userAliases;
+
   /// Since January 2025 User-configured deployment ID for skew protection with pre-built deployments. This is set when
   /// users configure a custom deploymentId in their next.config.js file. This allows Next.js to use skew protection
   /// even when deployments are pre-built outside of Vercel's build system.
   final String? userConfiguredDeploymentId;
+
   /// The platform version that was used to create the deployment.
   final GetDeploymentResponseLambdasVersion version;
 
@@ -261,7 +301,8 @@ class GetDeploymentResponseLambdas implements SdkJsonModel {
     GetDeploymentResponseLambdasAlwaysRefuseToBuild? alwaysRefuseToBuild,
     GetDeploymentResponseLambdasAtproto? atproto,
     GetDeploymentResponseLambdasAttribution? attribution,
-    GetDeploymentResponseLambdasAutoAssignCustomDomains? autoAssignCustomDomains,
+    GetDeploymentResponseLambdasAutoAssignCustomDomains?
+        autoAssignCustomDomains,
     List<String>? automaticAliases,
     double bootedAt,
     GetDeploymentResponseLambdasBuild build,
@@ -300,8 +341,10 @@ class GetDeploymentResponseLambdas implements SdkJsonModel {
     double? initReadyAt,
     String? inspectorUrl,
     GetDeploymentResponseLambdasIntegrations? integrations,
-    GetDeploymentResponseLambdasIsFirstBranchDeployment? isFirstBranchDeployment,
-    GetDeploymentResponseLambdasIsInConcurrentBuildsQueue isInConcurrentBuildsQueue,
+    GetDeploymentResponseLambdasIsFirstBranchDeployment?
+        isFirstBranchDeployment,
+    GetDeploymentResponseLambdasIsInConcurrentBuildsQueue
+        isInConcurrentBuildsQueue,
     GetDeploymentResponseLambdasIsInstantStatic? isInstantStatic,
     GetDeploymentResponseLambdasIsInSystemBuildsQueue isInSystemBuildsQueue,
     List<GetDeploymentResponseLambdasLambdasItem>? lambdas,
@@ -443,551 +486,878 @@ class GetDeploymentResponseLambdas implements SdkJsonModel {
     Object? userAliases = sdkOmittedValue,
     Object? userConfiguredDeploymentId = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdas(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    aliasAssigned: identical(
-      aliasAssigned,
-      sdkOmittedValue,
-    ) ? this.aliasAssigned : aliasAssigned as GetDeploymentResponseLambdasAliasAssigned,
-    aliasAssignedAt: identical(
-      aliasAssignedAt,
-      sdkOmittedValue,
-    ) ? this.aliasAssignedAt : aliasAssignedAt as GetDeploymentResponseLambdasAliasAssignedAt?,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as GetDeploymentResponseLambdasAliasError?,
-    aliasFinal: identical(aliasFinal, sdkOmittedValue) ? this.aliasFinal : aliasFinal as String?,
-    aliasWarning: identical(
-      aliasWarning,
-      sdkOmittedValue,
-    ) ? this.aliasWarning : aliasWarning as GetDeploymentResponseLambdasAliasWarning?,
-    alwaysRefuseToBuild: identical(
-      alwaysRefuseToBuild,
-      sdkOmittedValue,
-    ) ? this.alwaysRefuseToBuild : alwaysRefuseToBuild as GetDeploymentResponseLambdasAlwaysRefuseToBuild?,
-    atproto: identical(atproto, sdkOmittedValue) ? this.atproto : atproto as GetDeploymentResponseLambdasAtproto?,
-    attribution: identical(
-      attribution,
-      sdkOmittedValue,
-    ) ? this.attribution : attribution as GetDeploymentResponseLambdasAttribution?,
-    autoAssignCustomDomains: identical(
-      autoAssignCustomDomains,
-      sdkOmittedValue,
-    ) ? this.autoAssignCustomDomains : autoAssignCustomDomains as GetDeploymentResponseLambdasAutoAssignCustomDomains?,
-    automaticAliases: identical(
-      automaticAliases,
-      sdkOmittedValue,
-    ) ? this.automaticAliases : automaticAliases as List<String>?,
-    bootedAt: identical(bootedAt, sdkOmittedValue) ? this.bootedAt : bootedAt as double,
-    build: identical(build, sdkOmittedValue) ? this.build : build as GetDeploymentResponseLambdasBuild,
-    buildArtifactUrls: identical(
-      buildArtifactUrls,
-      sdkOmittedValue,
-    ) ? this.buildArtifactUrls : buildArtifactUrls as List<String>?,
-    buildContainerFinishedAt: identical(
-      buildContainerFinishedAt,
-      sdkOmittedValue,
-    ) ? this.buildContainerFinishedAt : buildContainerFinishedAt as double?,
-    buildErrorAt: identical(buildErrorAt, sdkOmittedValue) ? this.buildErrorAt : buildErrorAt as double?,
-    buildingAt: identical(buildingAt, sdkOmittedValue) ? this.buildingAt : buildingAt as double,
-    builds: identical(builds, sdkOmittedValue) ? this.builds : builds as List<GetDeploymentResponseLambdasBuildsItem>?,
-    buildSkipped: identical(
-      buildSkipped,
-      sdkOmittedValue,
-    ) ? this.buildSkipped : buildSkipped as GetDeploymentResponseLambdasBuildSkipped,
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    checks: identical(checks, sdkOmittedValue) ? this.checks : checks as GetDeploymentResponseLambdasChecks?,
-    checksConclusion: identical(
-      checksConclusion,
-      sdkOmittedValue,
-    ) ? this.checksConclusion : checksConclusion as GetDeploymentResponseLambdasChecksConclusion?,
-    checksState: identical(
-      checksState,
-      sdkOmittedValue,
-    ) ? this.checksState : checksState as GetDeploymentResponseLambdasChecksState?,
-    config: identical(config, sdkOmittedValue) ? this.config : config as GetDeploymentResponseLambdasConfig?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    ) ? this.connectBuildsEnabled : connectBuildsEnabled as GetDeploymentResponseLambdasConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdIn: identical(createdIn, sdkOmittedValue) ? this.createdIn : createdIn as String,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as GetDeploymentResponseLambdasCreator,
-    crons: identical(crons, sdkOmittedValue) ? this.crons : crons as List<GetDeploymentResponseLambdasCronsItem>?,
-    customEnvironment: identical(
-      customEnvironment,
-      sdkOmittedValue,
-    ) ? this.customEnvironment : customEnvironment as GetDeploymentResponseLambdasCustomEnvironment?,
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as GetDeploymentResponseLambdasDuration,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>,
-    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
-    errorLink: identical(errorLink, sdkOmittedValue) ? this.errorLink : errorLink as String?,
-    errorMessage: identical(errorMessage, sdkOmittedValue) ? this.errorMessage : errorMessage as String?,
-    errorStep: identical(errorStep, sdkOmittedValue) ? this.errorStep : errorStep as String?,
-    flags: identical(flags, sdkOmittedValue) ? this.flags : flags as GetDeploymentResponseLambdasFlags?,
-    functions: identical(
-      functions,
-      sdkOmittedValue,
-    ) ? this.functions : functions as Map<String, GetDeploymentResponseLambdasFunctionsValue>?,
-    gitRepo: identical(gitRepo, sdkOmittedValue) ? this.gitRepo : gitRepo as GetDeploymentResponseLambdasGitRepo?,
-    gitSource: identical(
-      gitSource,
-      sdkOmittedValue,
-    ) ? this.gitSource : gitSource as GetDeploymentResponseLambdasGitSource?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    images: identical(images, sdkOmittedValue) ? this.images : images as GetDeploymentResponseLambdasImages?,
-    initReadyAt: identical(initReadyAt, sdkOmittedValue) ? this.initReadyAt : initReadyAt as double?,
-    inspectorUrl: identical(inspectorUrl, sdkOmittedValue) ? this.inspectorUrl : inspectorUrl as String?,
-    integrations: identical(
-      integrations,
-      sdkOmittedValue,
-    ) ? this.integrations : integrations as GetDeploymentResponseLambdasIntegrations?,
-    isFirstBranchDeployment: identical(
-      isFirstBranchDeployment,
-      sdkOmittedValue,
-    ) ? this.isFirstBranchDeployment : isFirstBranchDeployment as GetDeploymentResponseLambdasIsFirstBranchDeployment?,
-    isInConcurrentBuildsQueue: identical(
-      isInConcurrentBuildsQueue,
-      sdkOmittedValue,
-    )
-      ? this.isInConcurrentBuildsQueue
-      : isInConcurrentBuildsQueue as GetDeploymentResponseLambdasIsInConcurrentBuildsQueue,
-    isInstantStatic: identical(
-      isInstantStatic,
-      sdkOmittedValue,
-    ) ? this.isInstantStatic : isInstantStatic as GetDeploymentResponseLambdasIsInstantStatic?,
-    isInSystemBuildsQueue: identical(
-      isInSystemBuildsQueue,
-      sdkOmittedValue,
-    ) ? this.isInSystemBuildsQueue : isInSystemBuildsQueue as GetDeploymentResponseLambdasIsInSystemBuildsQueue,
-    lambdas: identical(
-      lambdas,
-      sdkOmittedValue,
-    ) ? this.lambdas : lambdas as List<GetDeploymentResponseLambdasLambdasItem>?,
-    manualProvisioning: identical(
-      manualProvisioning,
-      sdkOmittedValue,
-    ) ? this.manualProvisioning : manualProvisioning as GetDeploymentResponseLambdasManualProvisioning?,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>,
-    microfrontends: identical(
-      microfrontends,
-      sdkOmittedValue,
-    ) ? this.microfrontends : microfrontends as GetDeploymentResponseLambdasMicrofrontends?,
-    monorepoManager: identical(monorepoManager, sdkOmittedValue) ? this.monorepoManager : monorepoManager as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nodeVersion: identical(
-      nodeVersion,
-      sdkOmittedValue,
-    ) ? this.nodeVersion : nodeVersion as GetDeploymentResponseLambdasNodeVersion?,
-    oidcTokenClaims: identical(
-      oidcTokenClaims,
-      sdkOmittedValue,
-    ) ? this.oidcTokenClaims : oidcTokenClaims as GetDeploymentResponseLambdasOidcTokenClaims?,
-    oomReport: identical(
-      oomReport,
-      sdkOmittedValue,
-    ) ? this.oomReport : oomReport as GetDeploymentResponseLambdasOomReport?,
-    originCacheRegion: identical(
-      originCacheRegion,
-      sdkOmittedValue,
-    ) ? this.originCacheRegion : originCacheRegion as String?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    passiveConnectConfigurationId: identical(
-      passiveConnectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.passiveConnectConfigurationId : passiveConnectConfigurationId as String?,
-    passiveRegions: identical(passiveRegions, sdkOmittedValue) ? this.passiveRegions : passiveRegions as List<String>?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as GetDeploymentResponseLambdasPlan,
-    platform: identical(platform, sdkOmittedValue) ? this.platform : platform as GetDeploymentResponseLambdasPlatform?,
-    prebuilt: identical(prebuilt, sdkOmittedValue) ? this.prebuilt : prebuilt as GetDeploymentResponseLambdasPrebuilt?,
-    previewCommentsEnabled: identical(
-      previewCommentsEnabled,
-      sdkOmittedValue,
-    ) ? this.previewCommentsEnabled : previewCommentsEnabled as GetDeploymentResponseLambdasPreviewCommentsEnabled?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as GetDeploymentResponseLambdasProject?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectSettings: identical(
-      projectSettings,
-      sdkOmittedValue,
-    ) ? this.projectSettings : projectSettings as GetDeploymentResponseLambdasProjectSettings,
-    public: identical(public, sdkOmittedValue) ? this.public : public as GetDeploymentResponseLambdasPublic,
-    ready: identical(ready, sdkOmittedValue) ? this.ready : ready as double?,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as GetDeploymentResponseLambdasReadyState,
-    readyStateReason: identical(
-      readyStateReason,
-      sdkOmittedValue,
-    ) ? this.readyStateReason : readyStateReason as String?,
-    readySubstate: identical(
-      readySubstate,
-      sdkOmittedValue,
-    ) ? this.readySubstate : readySubstate as GetDeploymentResponseLambdasReadySubstate?,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>,
-    resourceConfig: identical(
-      resourceConfig,
-      sdkOmittedValue,
-    ) ? this.resourceConfig : resourceConfig as GetDeploymentResponseLambdasResourceConfig?,
-    routes: identical(routes, sdkOmittedValue) ? this.routes : routes as List<GetDeploymentResponseLambdasRoutesItem>?,
-    seatBlock: identical(
-      seatBlock,
-      sdkOmittedValue,
-    ) ? this.seatBlock : seatBlock as GetDeploymentResponseLambdasSeatBlock?,
-    services: identical(
-      services,
-      sdkOmittedValue,
-    ) ? this.services : services as List<GetDeploymentResponseLambdasServicesItem>?,
-    softDeletedByRetention: identical(
-      softDeletedByRetention,
-      sdkOmittedValue,
-    ) ? this.softDeletedByRetention : softDeletedByRetention as GetDeploymentResponseLambdasSoftDeletedByRetention?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as GetDeploymentResponseLambdasSource?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetDeploymentResponseLambdasStatus,
-    target: identical(target, sdkOmittedValue) ? this.target : target as GetDeploymentResponseLambdasTarget?,
-    team: identical(team, sdkOmittedValue) ? this.team : team as GetDeploymentResponseLambdasTeam?,
-    ttyBuildLogs: identical(
-      ttyBuildLogs,
-      sdkOmittedValue,
-    ) ? this.ttyBuildLogs : ttyBuildLogs as GetDeploymentResponseLambdasTtyBuildLogs?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasType,
-    undeletedAt: identical(undeletedAt, sdkOmittedValue) ? this.undeletedAt : undeletedAt as double?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    userAliases: identical(userAliases, sdkOmittedValue) ? this.userAliases : userAliases as List<String>?,
-    userConfiguredDeploymentId: identical(
-      userConfiguredDeploymentId,
-      sdkOmittedValue,
-    ) ? this.userConfiguredDeploymentId : userConfiguredDeploymentId as String?,
-    version: identical(version, sdkOmittedValue) ? this.version : version as GetDeploymentResponseLambdasVersion,
-  );
+  }) =>
+      GetDeploymentResponseLambdas(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        aliasAssigned: identical(
+          aliasAssigned,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssigned
+            : aliasAssigned as GetDeploymentResponseLambdasAliasAssigned,
+        aliasAssignedAt: identical(
+          aliasAssignedAt,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssignedAt
+            : aliasAssignedAt as GetDeploymentResponseLambdasAliasAssignedAt?,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError as GetDeploymentResponseLambdasAliasError?,
+        aliasFinal: identical(aliasFinal, sdkOmittedValue)
+            ? this.aliasFinal
+            : aliasFinal as String?,
+        aliasWarning: identical(
+          aliasWarning,
+          sdkOmittedValue,
+        )
+            ? this.aliasWarning
+            : aliasWarning as GetDeploymentResponseLambdasAliasWarning?,
+        alwaysRefuseToBuild: identical(
+          alwaysRefuseToBuild,
+          sdkOmittedValue,
+        )
+            ? this.alwaysRefuseToBuild
+            : alwaysRefuseToBuild
+                as GetDeploymentResponseLambdasAlwaysRefuseToBuild?,
+        atproto: identical(atproto, sdkOmittedValue)
+            ? this.atproto
+            : atproto as GetDeploymentResponseLambdasAtproto?,
+        attribution: identical(
+          attribution,
+          sdkOmittedValue,
+        )
+            ? this.attribution
+            : attribution as GetDeploymentResponseLambdasAttribution?,
+        autoAssignCustomDomains: identical(
+          autoAssignCustomDomains,
+          sdkOmittedValue,
+        )
+            ? this.autoAssignCustomDomains
+            : autoAssignCustomDomains
+                as GetDeploymentResponseLambdasAutoAssignCustomDomains?,
+        automaticAliases: identical(
+          automaticAliases,
+          sdkOmittedValue,
+        )
+            ? this.automaticAliases
+            : automaticAliases as List<String>?,
+        bootedAt: identical(bootedAt, sdkOmittedValue)
+            ? this.bootedAt
+            : bootedAt as double,
+        build: identical(build, sdkOmittedValue)
+            ? this.build
+            : build as GetDeploymentResponseLambdasBuild,
+        buildArtifactUrls: identical(
+          buildArtifactUrls,
+          sdkOmittedValue,
+        )
+            ? this.buildArtifactUrls
+            : buildArtifactUrls as List<String>?,
+        buildContainerFinishedAt: identical(
+          buildContainerFinishedAt,
+          sdkOmittedValue,
+        )
+            ? this.buildContainerFinishedAt
+            : buildContainerFinishedAt as double?,
+        buildErrorAt: identical(buildErrorAt, sdkOmittedValue)
+            ? this.buildErrorAt
+            : buildErrorAt as double?,
+        buildingAt: identical(buildingAt, sdkOmittedValue)
+            ? this.buildingAt
+            : buildingAt as double,
+        builds: identical(builds, sdkOmittedValue)
+            ? this.builds
+            : builds as List<GetDeploymentResponseLambdasBuildsItem>?,
+        buildSkipped: identical(
+          buildSkipped,
+          sdkOmittedValue,
+        )
+            ? this.buildSkipped
+            : buildSkipped as GetDeploymentResponseLambdasBuildSkipped,
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        checks: identical(checks, sdkOmittedValue)
+            ? this.checks
+            : checks as GetDeploymentResponseLambdasChecks?,
+        checksConclusion: identical(
+          checksConclusion,
+          sdkOmittedValue,
+        )
+            ? this.checksConclusion
+            : checksConclusion as GetDeploymentResponseLambdasChecksConclusion?,
+        checksState: identical(
+          checksState,
+          sdkOmittedValue,
+        )
+            ? this.checksState
+            : checksState as GetDeploymentResponseLambdasChecksState?,
+        config: identical(config, sdkOmittedValue)
+            ? this.config
+            : config as GetDeploymentResponseLambdasConfig?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as GetDeploymentResponseLambdasConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdIn: identical(createdIn, sdkOmittedValue)
+            ? this.createdIn
+            : createdIn as String,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as GetDeploymentResponseLambdasCreator,
+        crons: identical(crons, sdkOmittedValue)
+            ? this.crons
+            : crons as List<GetDeploymentResponseLambdasCronsItem>?,
+        customEnvironment: identical(
+          customEnvironment,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironment
+            : customEnvironment
+                as GetDeploymentResponseLambdasCustomEnvironment?,
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as GetDeploymentResponseLambdasDuration,
+        env: identical(env, sdkOmittedValue) ? this.env : env as List<String>,
+        errorCode: identical(errorCode, sdkOmittedValue)
+            ? this.errorCode
+            : errorCode as String?,
+        errorLink: identical(errorLink, sdkOmittedValue)
+            ? this.errorLink
+            : errorLink as String?,
+        errorMessage: identical(errorMessage, sdkOmittedValue)
+            ? this.errorMessage
+            : errorMessage as String?,
+        errorStep: identical(errorStep, sdkOmittedValue)
+            ? this.errorStep
+            : errorStep as String?,
+        flags: identical(flags, sdkOmittedValue)
+            ? this.flags
+            : flags as GetDeploymentResponseLambdasFlags?,
+        functions: identical(
+          functions,
+          sdkOmittedValue,
+        )
+            ? this.functions
+            : functions
+                as Map<String, GetDeploymentResponseLambdasFunctionsValue>?,
+        gitRepo: identical(gitRepo, sdkOmittedValue)
+            ? this.gitRepo
+            : gitRepo as GetDeploymentResponseLambdasGitRepo?,
+        gitSource: identical(
+          gitSource,
+          sdkOmittedValue,
+        )
+            ? this.gitSource
+            : gitSource as GetDeploymentResponseLambdasGitSource?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        images: identical(images, sdkOmittedValue)
+            ? this.images
+            : images as GetDeploymentResponseLambdasImages?,
+        initReadyAt: identical(initReadyAt, sdkOmittedValue)
+            ? this.initReadyAt
+            : initReadyAt as double?,
+        inspectorUrl: identical(inspectorUrl, sdkOmittedValue)
+            ? this.inspectorUrl
+            : inspectorUrl as String?,
+        integrations: identical(
+          integrations,
+          sdkOmittedValue,
+        )
+            ? this.integrations
+            : integrations as GetDeploymentResponseLambdasIntegrations?,
+        isFirstBranchDeployment: identical(
+          isFirstBranchDeployment,
+          sdkOmittedValue,
+        )
+            ? this.isFirstBranchDeployment
+            : isFirstBranchDeployment
+                as GetDeploymentResponseLambdasIsFirstBranchDeployment?,
+        isInConcurrentBuildsQueue: identical(
+          isInConcurrentBuildsQueue,
+          sdkOmittedValue,
+        )
+            ? this.isInConcurrentBuildsQueue
+            : isInConcurrentBuildsQueue
+                as GetDeploymentResponseLambdasIsInConcurrentBuildsQueue,
+        isInstantStatic: identical(
+          isInstantStatic,
+          sdkOmittedValue,
+        )
+            ? this.isInstantStatic
+            : isInstantStatic as GetDeploymentResponseLambdasIsInstantStatic?,
+        isInSystemBuildsQueue: identical(
+          isInSystemBuildsQueue,
+          sdkOmittedValue,
+        )
+            ? this.isInSystemBuildsQueue
+            : isInSystemBuildsQueue
+                as GetDeploymentResponseLambdasIsInSystemBuildsQueue,
+        lambdas: identical(
+          lambdas,
+          sdkOmittedValue,
+        )
+            ? this.lambdas
+            : lambdas as List<GetDeploymentResponseLambdasLambdasItem>?,
+        manualProvisioning: identical(
+          manualProvisioning,
+          sdkOmittedValue,
+        )
+            ? this.manualProvisioning
+            : manualProvisioning
+                as GetDeploymentResponseLambdasManualProvisioning?,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>,
+        microfrontends: identical(
+          microfrontends,
+          sdkOmittedValue,
+        )
+            ? this.microfrontends
+            : microfrontends as GetDeploymentResponseLambdasMicrofrontends?,
+        monorepoManager: identical(monorepoManager, sdkOmittedValue)
+            ? this.monorepoManager
+            : monorepoManager as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nodeVersion: identical(
+          nodeVersion,
+          sdkOmittedValue,
+        )
+            ? this.nodeVersion
+            : nodeVersion as GetDeploymentResponseLambdasNodeVersion?,
+        oidcTokenClaims: identical(
+          oidcTokenClaims,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenClaims
+            : oidcTokenClaims as GetDeploymentResponseLambdasOidcTokenClaims?,
+        oomReport: identical(
+          oomReport,
+          sdkOmittedValue,
+        )
+            ? this.oomReport
+            : oomReport as GetDeploymentResponseLambdasOomReport?,
+        originCacheRegion: identical(
+          originCacheRegion,
+          sdkOmittedValue,
+        )
+            ? this.originCacheRegion
+            : originCacheRegion as String?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        passiveConnectConfigurationId: identical(
+          passiveConnectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.passiveConnectConfigurationId
+            : passiveConnectConfigurationId as String?,
+        passiveRegions: identical(passiveRegions, sdkOmittedValue)
+            ? this.passiveRegions
+            : passiveRegions as List<String>?,
+        plan: identical(plan, sdkOmittedValue)
+            ? this.plan
+            : plan as GetDeploymentResponseLambdasPlan,
+        platform: identical(platform, sdkOmittedValue)
+            ? this.platform
+            : platform as GetDeploymentResponseLambdasPlatform?,
+        prebuilt: identical(prebuilt, sdkOmittedValue)
+            ? this.prebuilt
+            : prebuilt as GetDeploymentResponseLambdasPrebuilt?,
+        previewCommentsEnabled: identical(
+          previewCommentsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.previewCommentsEnabled
+            : previewCommentsEnabled
+                as GetDeploymentResponseLambdasPreviewCommentsEnabled?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as GetDeploymentResponseLambdasProject?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectSettings: identical(
+          projectSettings,
+          sdkOmittedValue,
+        )
+            ? this.projectSettings
+            : projectSettings as GetDeploymentResponseLambdasProjectSettings,
+        public: identical(public, sdkOmittedValue)
+            ? this.public
+            : public as GetDeploymentResponseLambdasPublic,
+        ready:
+            identical(ready, sdkOmittedValue) ? this.ready : ready as double?,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState as GetDeploymentResponseLambdasReadyState,
+        readyStateReason: identical(
+          readyStateReason,
+          sdkOmittedValue,
+        )
+            ? this.readyStateReason
+            : readyStateReason as String?,
+        readySubstate: identical(
+          readySubstate,
+          sdkOmittedValue,
+        )
+            ? this.readySubstate
+            : readySubstate as GetDeploymentResponseLambdasReadySubstate?,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>,
+        resourceConfig: identical(
+          resourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.resourceConfig
+            : resourceConfig as GetDeploymentResponseLambdasResourceConfig?,
+        routes: identical(routes, sdkOmittedValue)
+            ? this.routes
+            : routes as List<GetDeploymentResponseLambdasRoutesItem>?,
+        seatBlock: identical(
+          seatBlock,
+          sdkOmittedValue,
+        )
+            ? this.seatBlock
+            : seatBlock as GetDeploymentResponseLambdasSeatBlock?,
+        services: identical(
+          services,
+          sdkOmittedValue,
+        )
+            ? this.services
+            : services as List<GetDeploymentResponseLambdasServicesItem>?,
+        softDeletedByRetention: identical(
+          softDeletedByRetention,
+          sdkOmittedValue,
+        )
+            ? this.softDeletedByRetention
+            : softDeletedByRetention
+                as GetDeploymentResponseLambdasSoftDeletedByRetention?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as GetDeploymentResponseLambdasSource?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetDeploymentResponseLambdasStatus,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as GetDeploymentResponseLambdasTarget?,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as GetDeploymentResponseLambdasTeam?,
+        ttyBuildLogs: identical(
+          ttyBuildLogs,
+          sdkOmittedValue,
+        )
+            ? this.ttyBuildLogs
+            : ttyBuildLogs as GetDeploymentResponseLambdasTtyBuildLogs?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasType,
+        undeletedAt: identical(undeletedAt, sdkOmittedValue)
+            ? this.undeletedAt
+            : undeletedAt as double?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        userAliases: identical(userAliases, sdkOmittedValue)
+            ? this.userAliases
+            : userAliases as List<String>?,
+        userConfiguredDeploymentId: identical(
+          userConfiguredDeploymentId,
+          sdkOmittedValue,
+        )
+            ? this.userConfiguredDeploymentId
+            : userConfiguredDeploymentId as String?,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as GetDeploymentResponseLambdasVersion,
+      );
 
   factory GetDeploymentResponseLambdas.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdas(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    aliasAssigned: sdkRequired<GetDeploymentResponseLambdasAliasAssigned>(
-      json['aliasAssigned'] != null
-        ? GetDeploymentResponseLambdasAliasAssigned.fromJson(json['aliasAssigned'] as bool)
-        : null,
-      'aliasAssigned',
-    ),
-    aliasAssignedAt: json['aliasAssignedAt'] != null
-      ? GetDeploymentResponseLambdasAliasAssignedAt.fromJson(json['aliasAssignedAt'])
-      : null,
-    aliasError: json['aliasError'] != null ? GetDeploymentResponseLambdasAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasFinal: json['aliasFinal'] as String?,
-    aliasWarning: json['aliasWarning'] != null ? GetDeploymentResponseLambdasAliasWarning.fromJson(
-      json['aliasWarning'] as Map<String, dynamic>
-    ) : null,
-    alwaysRefuseToBuild: json['alwaysRefuseToBuild'] != null
-      ? GetDeploymentResponseLambdasAlwaysRefuseToBuild.fromJson(json['alwaysRefuseToBuild'] as bool)
-      : null,
-    atproto: json['atproto'] != null ? GetDeploymentResponseLambdasAtproto.fromJson(json['atproto']) : null,
-    attribution: json['attribution'] != null ? GetDeploymentResponseLambdasAttribution.fromJson(
-      json['attribution'] as Map<String, dynamic>
-    ) : null,
-    autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
-      ? GetDeploymentResponseLambdasAutoAssignCustomDomains.fromJson(json['autoAssignCustomDomains'] as bool)
-      : null,
-    automaticAliases: (json['automaticAliases'] as List?)?.map((e) => e as String).toList(),
-    bootedAt: sdkRequired<double>((json['bootedAt'] as num?)?.toDouble(), 'bootedAt'),
-    build: sdkRequired<GetDeploymentResponseLambdasBuild>(
-      json['build'] != null ? GetDeploymentResponseLambdasBuild.fromJson(json['build'] as Map<String, dynamic>) : null,
-      'build',
-    ),
-    buildArtifactUrls: (json['buildArtifactUrls'] as List?)?.map((e) => e as String).toList(),
-    buildContainerFinishedAt: (json['buildContainerFinishedAt'] as num?)?.toDouble(),
-    buildErrorAt: (json['buildErrorAt'] as num?)?.toDouble(),
-    buildingAt: sdkRequired<double>((json['buildingAt'] as num?)?.toDouble(), 'buildingAt'),
-    builds: (json['builds'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasBuildsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    buildSkipped: sdkRequired<GetDeploymentResponseLambdasBuildSkipped>(
-      json['buildSkipped'] != null
-        ? GetDeploymentResponseLambdasBuildSkipped.fromJson(json['buildSkipped'] as bool)
-        : null,
-      'buildSkipped',
-    ),
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    checks: json['checks'] != null
-      ? GetDeploymentResponseLambdasChecks.fromJson(json['checks'] as Map<String, dynamic>)
-      : null,
-    checksConclusion: json['checksConclusion'] != null
-      ? GetDeploymentResponseLambdasChecksConclusion.fromJson(json['checksConclusion'] as String)
-      : null,
-    checksState: json['checksState'] != null
-      ? GetDeploymentResponseLambdasChecksState.fromJson(json['checksState'] as String)
-      : null,
-    config: json['config'] != null
-      ? GetDeploymentResponseLambdasConfig.fromJson(json['config'] as Map<String, dynamic>)
-      : null,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? GetDeploymentResponseLambdasConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdIn: sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
-    creator: sdkRequired<GetDeploymentResponseLambdasCreator>(
-      json['creator'] != null
-        ? GetDeploymentResponseLambdasCreator.fromJson(json['creator'] as Map<String, dynamic>)
-        : null,
-      'creator',
-    ),
-    crons: (json['crons'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasCronsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    customEnvironment: json['customEnvironment'] != null
-      ? GetDeploymentResponseLambdasCustomEnvironment.fromJson(json['customEnvironment'])
-      : null,
-    defaultRoute: json['defaultRoute'] as String?,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    duration: sdkRequired<GetDeploymentResponseLambdasDuration>(
-      json['duration'] != null ? GetDeploymentResponseLambdasDuration.fromJson(
-        json['duration'] as Map<String, dynamic>
-      ) : null,
-      'duration',
-    ),
-    env: sdkRequired<List<String>>((json['env'] as List?)?.map((e) => e as String).toList(), 'env'),
-    errorCode: json['errorCode'] as String?,
-    errorLink: json['errorLink'] as String?,
-    errorMessage: json['errorMessage'] as String?,
-    errorStep: json['errorStep'] as String?,
-    flags: json['flags'] != null ? GetDeploymentResponseLambdasFlags.fromJson(json['flags']) : null,
-    functions: json['functions'] == null ? null : Map<String, dynamic>.from(json['functions'] as Map).map(
-      (key, value) => MapEntry(key, GetDeploymentResponseLambdasFunctionsValue.fromJson(value as Map<String, dynamic>))
-    ),
-    gitRepo: json['gitRepo'] != null ? GetDeploymentResponseLambdasGitRepo.fromJson(json['gitRepo']) : null,
-    gitSource: json['gitSource'] != null ? GetDeploymentResponseLambdasGitSource.fromJson(json['gitSource']) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    images: json['images'] != null
-      ? GetDeploymentResponseLambdasImages.fromJson(json['images'] as Map<String, dynamic>)
-      : null,
-    initReadyAt: (json['initReadyAt'] as num?)?.toDouble(),
-    inspectorUrl: json['inspectorUrl'] as String?,
-    integrations: json['integrations'] != null ? GetDeploymentResponseLambdasIntegrations.fromJson(
-      json['integrations'] as Map<String, dynamic>
-    ) : null,
-    isFirstBranchDeployment: json['isFirstBranchDeployment'] != null
-      ? GetDeploymentResponseLambdasIsFirstBranchDeployment.fromJson(json['isFirstBranchDeployment'] as bool)
-      : null,
-    isInConcurrentBuildsQueue: sdkRequired<GetDeploymentResponseLambdasIsInConcurrentBuildsQueue>(
-      json['isInConcurrentBuildsQueue'] != null ? GetDeploymentResponseLambdasIsInConcurrentBuildsQueue.fromJson(
-        json['isInConcurrentBuildsQueue'] as bool
-      ) : null,
-      'isInConcurrentBuildsQueue',
-    ),
-    isInstantStatic: json['isInstantStatic'] != null
-      ? GetDeploymentResponseLambdasIsInstantStatic.fromJson(json['isInstantStatic'] as bool)
-      : null,
-    isInSystemBuildsQueue: sdkRequired<GetDeploymentResponseLambdasIsInSystemBuildsQueue>(
-      json['isInSystemBuildsQueue'] != null
-        ? GetDeploymentResponseLambdasIsInSystemBuildsQueue.fromJson(json['isInSystemBuildsQueue'] as bool)
-        : null,
-      'isInSystemBuildsQueue',
-    ),
-    lambdas: (json['lambdas'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasLambdasItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    manualProvisioning: json['manualProvisioning'] != null ? GetDeploymentResponseLambdasManualProvisioning.fromJson(
-      json['manualProvisioning'] as Map<String, dynamic>
-    ) : null,
-    meta: sdkRequired<Map<String, String>>(
-      json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'meta',
-    ),
-    microfrontends: json['microfrontends'] != null
-      ? GetDeploymentResponseLambdasMicrofrontends.fromJson(json['microfrontends'])
-      : null,
-    monorepoManager: json['monorepoManager'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nodeVersion: json['nodeVersion'] != null
-      ? GetDeploymentResponseLambdasNodeVersion.fromJson(json['nodeVersion'] as String)
-      : null,
-    oidcTokenClaims: json['oidcTokenClaims'] != null ? GetDeploymentResponseLambdasOidcTokenClaims.fromJson(
-      json['oidcTokenClaims'] as Map<String, dynamic>
-    ) : null,
-    oomReport: json['oomReport'] != null
-      ? GetDeploymentResponseLambdasOomReport.fromJson(json['oomReport'] as String)
-      : null,
-    originCacheRegion: json['originCacheRegion'] as String?,
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    passiveConnectConfigurationId: json['passiveConnectConfigurationId'] as String?,
-    passiveRegions: (json['passiveRegions'] as List?)?.map((e) => e as String).toList(),
-    plan: sdkRequired<GetDeploymentResponseLambdasPlan>(
-      json['plan'] != null ? GetDeploymentResponseLambdasPlan.fromJson(json['plan'] as String) : null,
-      'plan',
-    ),
-    platform: json['platform'] != null ? GetDeploymentResponseLambdasPlatform.fromJson(
-      json['platform'] as Map<String, dynamic>
-    ) : null,
-    prebuilt: json['prebuilt'] != null ? GetDeploymentResponseLambdasPrebuilt.fromJson(json['prebuilt'] as bool) : null,
-    previewCommentsEnabled: json['previewCommentsEnabled'] != null
-      ? GetDeploymentResponseLambdasPreviewCommentsEnabled.fromJson(json['previewCommentsEnabled'] as bool)
-      : null,
-    project: json['project'] != null
-      ? GetDeploymentResponseLambdasProject.fromJson(json['project'] as Map<String, dynamic>)
-      : null,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectSettings: sdkRequired<GetDeploymentResponseLambdasProjectSettings>(
-      json['projectSettings'] != null ? GetDeploymentResponseLambdasProjectSettings.fromJson(
-        json['projectSettings'] as Map<String, dynamic>
-      ) : null,
-      'projectSettings',
-    ),
-    public: sdkRequired<GetDeploymentResponseLambdasPublic>(
-      json['public'] != null ? GetDeploymentResponseLambdasPublic.fromJson(json['public'] as bool) : null,
-      'public',
-    ),
-    ready: (json['ready'] as num?)?.toDouble(),
-    readyState: sdkRequired<GetDeploymentResponseLambdasReadyState>(
-      json['readyState'] != null ? GetDeploymentResponseLambdasReadyState.fromJson(json['readyState'] as String) : null,
-      'readyState',
-    ),
-    readyStateReason: json['readyStateReason'] as String?,
-    readySubstate: json['readySubstate'] != null
-      ? GetDeploymentResponseLambdasReadySubstate.fromJson(json['readySubstate'] as String)
-      : null,
-    regions: sdkRequired<List<String>>((json['regions'] as List?)?.map((e) => e as String).toList(), 'regions'),
-    resourceConfig: json['resourceConfig'] != null ? GetDeploymentResponseLambdasResourceConfig.fromJson(
-      json['resourceConfig'] as Map<String, dynamic>
-    ) : null,
-    routes: (json['routes'] as List?)?.map((e) => GetDeploymentResponseLambdasRoutesItem.fromJson(e)).toList(),
-    seatBlock: json['seatBlock'] != null ? GetDeploymentResponseLambdasSeatBlock.fromJson(
-      json['seatBlock'] as Map<String, dynamic>
-    ) : null,
-    services: (json['services'] as List?)?.map((e) => GetDeploymentResponseLambdasServicesItem.fromJson(e)).toList(),
-    softDeletedByRetention: json['softDeletedByRetention'] != null
-      ? GetDeploymentResponseLambdasSoftDeletedByRetention.fromJson(json['softDeletedByRetention'] as bool)
-      : null,
-    source: json['source'] != null ? GetDeploymentResponseLambdasSource.fromJson(json['source'] as String) : null,
-    status: sdkRequired<GetDeploymentResponseLambdasStatus>(
-      json['status'] != null ? GetDeploymentResponseLambdasStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    target: json['target'] != null ? GetDeploymentResponseLambdasTarget.fromJson(json['target'] as String) : null,
-    team: json['team'] != null ? GetDeploymentResponseLambdasTeam.fromJson(json['team'] as Map<String, dynamic>) : null,
-    ttyBuildLogs: json['ttyBuildLogs'] != null
-      ? GetDeploymentResponseLambdasTtyBuildLogs.fromJson(json['ttyBuildLogs'] as bool)
-      : null,
-    type: sdkRequired<GetDeploymentResponseLambdasType>(
-      json['type'] != null ? GetDeploymentResponseLambdasType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    undeletedAt: (json['undeletedAt'] as num?)?.toDouble(),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    userAliases: (json['userAliases'] as List?)?.map((e) => e as String).toList(),
-    userConfiguredDeploymentId: json['userConfiguredDeploymentId'] as String?,
-    version: sdkRequired<GetDeploymentResponseLambdasVersion>(
-      json['version'] != null ? GetDeploymentResponseLambdasVersion.fromJson((json['version'] as num).toInt()) : null,
-      'version',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdas(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            aliasAssigned:
+                sdkRequired<GetDeploymentResponseLambdasAliasAssigned>(
+              json['aliasAssigned'] != null
+                  ? GetDeploymentResponseLambdasAliasAssigned.fromJson(
+                      json['aliasAssigned'] as bool)
+                  : null,
+              'aliasAssigned',
+            ),
+            aliasAssignedAt: json['aliasAssignedAt'] != null
+                ? GetDeploymentResponseLambdasAliasAssignedAt.fromJson(
+                    json['aliasAssignedAt'])
+                : null,
+            aliasError: json['aliasError'] != null
+                ? GetDeploymentResponseLambdasAliasError.fromJson(
+                    json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasFinal: json['aliasFinal'] as String?,
+            aliasWarning: json['aliasWarning'] != null
+                ? GetDeploymentResponseLambdasAliasWarning.fromJson(
+                    json['aliasWarning'] as Map<String, dynamic>)
+                : null,
+            alwaysRefuseToBuild: json['alwaysRefuseToBuild'] != null
+                ? GetDeploymentResponseLambdasAlwaysRefuseToBuild.fromJson(
+                    json['alwaysRefuseToBuild'] as bool)
+                : null,
+            atproto: json['atproto'] != null
+                ? GetDeploymentResponseLambdasAtproto.fromJson(json['atproto'])
+                : null,
+            attribution: json['attribution'] != null
+                ? GetDeploymentResponseLambdasAttribution.fromJson(
+                    json['attribution'] as Map<String, dynamic>)
+                : null,
+            autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
+                ? GetDeploymentResponseLambdasAutoAssignCustomDomains.fromJson(
+                    json['autoAssignCustomDomains'] as bool)
+                : null,
+            automaticAliases: (json['automaticAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            bootedAt: sdkRequired<double>(
+                (json['bootedAt'] as num?)?.toDouble(), 'bootedAt'),
+            build: sdkRequired<GetDeploymentResponseLambdasBuild>(
+              json['build'] != null
+                  ? GetDeploymentResponseLambdasBuild.fromJson(
+                      json['build'] as Map<String, dynamic>)
+                  : null,
+              'build',
+            ),
+            buildArtifactUrls: (json['buildArtifactUrls'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            buildContainerFinishedAt:
+                (json['buildContainerFinishedAt'] as num?)?.toDouble(),
+            buildErrorAt: (json['buildErrorAt'] as num?)?.toDouble(),
+            buildingAt: sdkRequired<double>(
+                (json['buildingAt'] as num?)?.toDouble(), 'buildingAt'),
+            builds: (json['builds'] as List?)
+                ?.map((e) => GetDeploymentResponseLambdasBuildsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            buildSkipped: sdkRequired<GetDeploymentResponseLambdasBuildSkipped>(
+              json['buildSkipped'] != null
+                  ? GetDeploymentResponseLambdasBuildSkipped.fromJson(
+                      json['buildSkipped'] as bool)
+                  : null,
+              'buildSkipped',
+            ),
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            checks: json['checks'] != null
+                ? GetDeploymentResponseLambdasChecks.fromJson(
+                    json['checks'] as Map<String, dynamic>)
+                : null,
+            checksConclusion: json['checksConclusion'] != null
+                ? GetDeploymentResponseLambdasChecksConclusion.fromJson(
+                    json['checksConclusion'] as String)
+                : null,
+            checksState: json['checksState'] != null
+                ? GetDeploymentResponseLambdasChecksState.fromJson(
+                    json['checksState'] as String)
+                : null,
+            config: json['config'] != null
+                ? GetDeploymentResponseLambdasConfig.fromJson(
+                    json['config'] as Map<String, dynamic>)
+                : null,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? GetDeploymentResponseLambdasConnectBuildsEnabled.fromJson(
+                    json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdIn:
+                sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
+            creator: sdkRequired<GetDeploymentResponseLambdasCreator>(
+              json['creator'] != null
+                  ? GetDeploymentResponseLambdasCreator.fromJson(
+                      json['creator'] as Map<String, dynamic>)
+                  : null,
+              'creator',
+            ),
+            crons: (json['crons'] as List?)
+                ?.map((e) => GetDeploymentResponseLambdasCronsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            customEnvironment: json['customEnvironment'] != null
+                ? GetDeploymentResponseLambdasCustomEnvironment.fromJson(
+                    json['customEnvironment'])
+                : null,
+            defaultRoute: json['defaultRoute'] as String?,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            duration: sdkRequired<GetDeploymentResponseLambdasDuration>(
+              json['duration'] != null
+                  ? GetDeploymentResponseLambdasDuration.fromJson(
+                      json['duration'] as Map<String, dynamic>)
+                  : null,
+              'duration',
+            ),
+            env: sdkRequired<List<String>>(
+                (json['env'] as List?)?.map((e) => e as String).toList(),
+                'env'),
+            errorCode: json['errorCode'] as String?,
+            errorLink: json['errorLink'] as String?,
+            errorMessage: json['errorMessage'] as String?,
+            errorStep: json['errorStep'] as String?,
+            flags: json['flags'] != null
+                ? GetDeploymentResponseLambdasFlags.fromJson(json['flags'])
+                : null,
+            functions: json['functions'] == null
+                ? null
+                : Map<String, dynamic>.from(json['functions'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        GetDeploymentResponseLambdasFunctionsValue.fromJson(
+                            value as Map<String, dynamic>))),
+            gitRepo: json['gitRepo'] != null
+                ? GetDeploymentResponseLambdasGitRepo.fromJson(json['gitRepo'])
+                : null,
+            gitSource: json['gitSource'] != null
+                ? GetDeploymentResponseLambdasGitSource.fromJson(
+                    json['gitSource'])
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            images: json['images'] != null
+                ? GetDeploymentResponseLambdasImages.fromJson(
+                    json['images'] as Map<String, dynamic>)
+                : null,
+            initReadyAt: (json['initReadyAt'] as num?)?.toDouble(),
+            inspectorUrl: json['inspectorUrl'] as String?,
+            integrations: json['integrations'] != null
+                ? GetDeploymentResponseLambdasIntegrations.fromJson(
+                    json['integrations'] as Map<String, dynamic>)
+                : null,
+            isFirstBranchDeployment: json['isFirstBranchDeployment'] != null
+                ? GetDeploymentResponseLambdasIsFirstBranchDeployment.fromJson(
+                    json['isFirstBranchDeployment'] as bool)
+                : null,
+            isInConcurrentBuildsQueue: sdkRequired<
+                GetDeploymentResponseLambdasIsInConcurrentBuildsQueue>(
+              json['isInConcurrentBuildsQueue'] != null
+                  ? GetDeploymentResponseLambdasIsInConcurrentBuildsQueue
+                      .fromJson(json['isInConcurrentBuildsQueue'] as bool)
+                  : null,
+              'isInConcurrentBuildsQueue',
+            ),
+            isInstantStatic: json['isInstantStatic'] != null
+                ? GetDeploymentResponseLambdasIsInstantStatic.fromJson(
+                    json['isInstantStatic'] as bool)
+                : null,
+            isInSystemBuildsQueue:
+                sdkRequired<GetDeploymentResponseLambdasIsInSystemBuildsQueue>(
+              json['isInSystemBuildsQueue'] != null
+                  ? GetDeploymentResponseLambdasIsInSystemBuildsQueue.fromJson(
+                      json['isInSystemBuildsQueue'] as bool)
+                  : null,
+              'isInSystemBuildsQueue',
+            ),
+            lambdas: (json['lambdas'] as List?)
+                ?.map((e) => GetDeploymentResponseLambdasLambdasItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            manualProvisioning: json['manualProvisioning'] != null
+                ? GetDeploymentResponseLambdasManualProvisioning.fromJson(
+                    json['manualProvisioning'] as Map<String, dynamic>)
+                : null,
+            meta: sdkRequired<Map<String, String>>(
+              json['meta'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['meta'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'meta',
+            ),
+            microfrontends: json['microfrontends'] != null
+                ? GetDeploymentResponseLambdasMicrofrontends.fromJson(
+                    json['microfrontends'])
+                : null,
+            monorepoManager: json['monorepoManager'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nodeVersion: json['nodeVersion'] != null
+                ? GetDeploymentResponseLambdasNodeVersion.fromJson(
+                    json['nodeVersion'] as String)
+                : null,
+            oidcTokenClaims: json['oidcTokenClaims'] != null
+                ? GetDeploymentResponseLambdasOidcTokenClaims.fromJson(
+                    json['oidcTokenClaims'] as Map<String, dynamic>)
+                : null,
+            oomReport: json['oomReport'] != null
+                ? GetDeploymentResponseLambdasOomReport.fromJson(
+                    json['oomReport'] as String)
+                : null,
+            originCacheRegion: json['originCacheRegion'] as String?,
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            passiveConnectConfigurationId:
+                json['passiveConnectConfigurationId'] as String?,
+            passiveRegions: (json['passiveRegions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            plan: sdkRequired<GetDeploymentResponseLambdasPlan>(
+              json['plan'] != null
+                  ? GetDeploymentResponseLambdasPlan.fromJson(
+                      json['plan'] as String)
+                  : null,
+              'plan',
+            ),
+            platform: json['platform'] != null
+                ? GetDeploymentResponseLambdasPlatform.fromJson(
+                    json['platform'] as Map<String, dynamic>)
+                : null,
+            prebuilt: json['prebuilt'] != null
+                ? GetDeploymentResponseLambdasPrebuilt.fromJson(
+                    json['prebuilt'] as bool)
+                : null,
+            previewCommentsEnabled: json['previewCommentsEnabled'] != null
+                ? GetDeploymentResponseLambdasPreviewCommentsEnabled.fromJson(
+                    json['previewCommentsEnabled'] as bool)
+                : null,
+            project: json['project'] != null
+                ? GetDeploymentResponseLambdasProject.fromJson(
+                    json['project'] as Map<String, dynamic>)
+                : null,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectSettings:
+                sdkRequired<GetDeploymentResponseLambdasProjectSettings>(
+              json['projectSettings'] != null
+                  ? GetDeploymentResponseLambdasProjectSettings.fromJson(
+                      json['projectSettings'] as Map<String, dynamic>)
+                  : null,
+              'projectSettings',
+            ),
+            public: sdkRequired<GetDeploymentResponseLambdasPublic>(
+              json['public'] != null
+                  ? GetDeploymentResponseLambdasPublic.fromJson(
+                      json['public'] as bool)
+                  : null,
+              'public',
+            ),
+            ready: (json['ready'] as num?)?.toDouble(),
+            readyState: sdkRequired<GetDeploymentResponseLambdasReadyState>(
+              json['readyState'] != null
+                  ? GetDeploymentResponseLambdasReadyState.fromJson(
+                      json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readyStateReason: json['readyStateReason'] as String?,
+            readySubstate: json['readySubstate'] != null
+                ? GetDeploymentResponseLambdasReadySubstate.fromJson(
+                    json['readySubstate'] as String)
+                : null,
+            regions: sdkRequired<List<String>>(
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+                'regions'),
+            resourceConfig: json['resourceConfig'] != null
+                ? GetDeploymentResponseLambdasResourceConfig.fromJson(
+                    json['resourceConfig'] as Map<String, dynamic>)
+                : null,
+            routes: (json['routes'] as List?)
+                ?.map((e) => GetDeploymentResponseLambdasRoutesItem.fromJson(e))
+                .toList(),
+            seatBlock: json['seatBlock'] != null
+                ? GetDeploymentResponseLambdasSeatBlock.fromJson(
+                    json['seatBlock'] as Map<String, dynamic>)
+                : null,
+            services: (json['services'] as List?)
+                ?.map(
+                    (e) => GetDeploymentResponseLambdasServicesItem.fromJson(e))
+                .toList(),
+            softDeletedByRetention: json['softDeletedByRetention'] != null
+                ? GetDeploymentResponseLambdasSoftDeletedByRetention.fromJson(
+                    json['softDeletedByRetention'] as bool)
+                : null,
+            source: json['source'] != null
+                ? GetDeploymentResponseLambdasSource.fromJson(
+                    json['source'] as String)
+                : null,
+            status: sdkRequired<GetDeploymentResponseLambdasStatus>(
+              json['status'] != null
+                  ? GetDeploymentResponseLambdasStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+            target: json['target'] != null
+                ? GetDeploymentResponseLambdasTarget.fromJson(
+                    json['target'] as String)
+                : null,
+            team: json['team'] != null
+                ? GetDeploymentResponseLambdasTeam.fromJson(
+                    json['team'] as Map<String, dynamic>)
+                : null,
+            ttyBuildLogs: json['ttyBuildLogs'] != null
+                ? GetDeploymentResponseLambdasTtyBuildLogs.fromJson(
+                    json['ttyBuildLogs'] as bool)
+                : null,
+            type: sdkRequired<GetDeploymentResponseLambdasType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            undeletedAt: (json['undeletedAt'] as num?)?.toDouble(),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            userAliases: (json['userAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            userConfiguredDeploymentId:
+                json['userConfiguredDeploymentId'] as String?,
+            version: sdkRequired<GetDeploymentResponseLambdasVersion>(
+              json['version'] != null
+                  ? GetDeploymentResponseLambdasVersion.fromJson(
+                      (json['version'] as num).toInt())
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'aliasAssigned': aliasAssigned.toJson(),
-    if (aliasAssignedAt case final value?) 'aliasAssignedAt': value.toJson(),
-    if (aliasError case final value?) 'aliasError': value.toJson(),
-    if (aliasFinal case final value?) 'aliasFinal': value,
-    if (aliasWarning case final value?) 'aliasWarning': value.toJson(),
-    if (alwaysRefuseToBuild case final value?) 'alwaysRefuseToBuild': value.toJson(),
-    if (atproto case final value?) 'atproto': value.toJson(),
-    if (attribution case final value?) 'attribution': value.toJson(),
-    if (autoAssignCustomDomains case final value?) 'autoAssignCustomDomains': value.toJson(),
-    if (automaticAliases case final value?) 'automaticAliases': value,
-    'bootedAt': bootedAt,
-    'build': build.toJson(),
-    if (buildArtifactUrls case final value?) 'buildArtifactUrls': value,
-    if (buildContainerFinishedAt case final value?) 'buildContainerFinishedAt': value,
-    if (buildErrorAt case final value?) 'buildErrorAt': value,
-    'buildingAt': buildingAt,
-    if (builds case final value?) 'builds': value.map((item) => item.toJson()).toList(),
-    'buildSkipped': buildSkipped.toJson(),
-    if (canceledAt case final value?) 'canceledAt': value,
-    if (checks case final value?) 'checks': value.toJson(),
-    if (checksConclusion case final value?) 'checksConclusion': value.toJson(),
-    if (checksState case final value?) 'checksState': value.toJson(),
-    if (config case final value?) 'config': value.toJson(),
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    'createdAt': createdAt,
-    'createdIn': createdIn,
-    'creator': creator.toJson(),
-    if (crons case final value?) 'crons': value.map((item) => item.toJson()).toList(),
-    if (customEnvironment case final value?) 'customEnvironment': value.toJson(),
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    if (deletedAt case final value?) 'deletedAt': value,
-    'duration': duration.toJson(),
-    'env': env,
-    if (errorCode case final value?) 'errorCode': value,
-    if (errorLink case final value?) 'errorLink': value,
-    if (errorMessage case final value?) 'errorMessage': value,
-    if (errorStep case final value?) 'errorStep': value,
-    if (flags case final value?) 'flags': value.toJson(),
-    if (functions case final value?) 'functions': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (gitRepo case final value?) 'gitRepo': value.toJson(),
-    if (gitSource case final value?) 'gitSource': value.toJson(),
-    'id': id,
-    if (images case final value?) 'images': value.toJson(),
-    if (initReadyAt case final value?) 'initReadyAt': value,
-    'inspectorUrl': inspectorUrl,
-    if (integrations case final value?) 'integrations': value.toJson(),
-    if (isFirstBranchDeployment case final value?) 'isFirstBranchDeployment': value.toJson(),
-    'isInConcurrentBuildsQueue': isInConcurrentBuildsQueue.toJson(),
-    if (isInstantStatic case final value?) 'isInstantStatic': value.toJson(),
-    'isInSystemBuildsQueue': isInSystemBuildsQueue.toJson(),
-    if (lambdas case final value?) 'lambdas': value.map((item) => item.toJson()).toList(),
-    if (manualProvisioning case final value?) 'manualProvisioning': value.toJson(),
-    'meta': meta,
-    if (microfrontends case final value?) 'microfrontends': value.toJson(),
-    if (monorepoManager case final value?) 'monorepoManager': value,
-    'name': name,
-    if (nodeVersion case final value?) 'nodeVersion': value.toJson(),
-    if (oidcTokenClaims case final value?) 'oidcTokenClaims': value.toJson(),
-    if (oomReport case final value?) 'oomReport': value.toJson(),
-    if (originCacheRegion case final value?) 'originCacheRegion': value,
-    'ownerId': ownerId,
-    if (passiveConnectConfigurationId case final value?) 'passiveConnectConfigurationId': value,
-    if (passiveRegions case final value?) 'passiveRegions': value,
-    'plan': plan.toJson(),
-    if (platform case final value?) 'platform': value.toJson(),
-    if (prebuilt case final value?) 'prebuilt': value.toJson(),
-    if (previewCommentsEnabled case final value?) 'previewCommentsEnabled': value.toJson(),
-    if (project case final value?) 'project': value.toJson(),
-    'projectId': projectId,
-    'projectSettings': projectSettings.toJson(),
-    'public': public.toJson(),
-    if (ready case final value?) 'ready': value,
-    'readyState': readyState.toJson(),
-    if (readyStateReason case final value?) 'readyStateReason': value,
-    if (readySubstate case final value?) 'readySubstate': value.toJson(),
-    'regions': regions,
-    if (resourceConfig case final value?) 'resourceConfig': value.toJson(),
-    'routes': routes?.map((item) => item.toJson()).toList(),
-    if (seatBlock case final value?) 'seatBlock': value.toJson(),
-    if (services case final value?) 'services': value.map((item) => item.toJson()).toList(),
-    if (softDeletedByRetention case final value?) 'softDeletedByRetention': value.toJson(),
-    if (source case final value?) 'source': value.toJson(),
-    'status': status.toJson(),
-    if (target case final value?) 'target': value.toJson(),
-    if (team case final value?) 'team': value.toJson(),
-    if (ttyBuildLogs case final value?) 'ttyBuildLogs': value.toJson(),
-    'type': type.toJson(),
-    if (undeletedAt case final value?) 'undeletedAt': value,
-    'url': url,
-    if (userAliases case final value?) 'userAliases': value,
-    if (userConfiguredDeploymentId case final value?) 'userConfiguredDeploymentId': value,
-    'version': version.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        'aliasAssigned': aliasAssigned.toJson(),
+        if (aliasAssignedAt case final value?)
+          'aliasAssignedAt': value.toJson(),
+        if (aliasError case final value?) 'aliasError': value.toJson(),
+        if (aliasFinal case final value?) 'aliasFinal': value,
+        if (aliasWarning case final value?) 'aliasWarning': value.toJson(),
+        if (alwaysRefuseToBuild case final value?)
+          'alwaysRefuseToBuild': value.toJson(),
+        if (atproto case final value?) 'atproto': value.toJson(),
+        if (attribution case final value?) 'attribution': value.toJson(),
+        if (autoAssignCustomDomains case final value?)
+          'autoAssignCustomDomains': value.toJson(),
+        if (automaticAliases case final value?) 'automaticAliases': value,
+        'bootedAt': bootedAt,
+        'build': build.toJson(),
+        if (buildArtifactUrls case final value?) 'buildArtifactUrls': value,
+        if (buildContainerFinishedAt case final value?)
+          'buildContainerFinishedAt': value,
+        if (buildErrorAt case final value?) 'buildErrorAt': value,
+        'buildingAt': buildingAt,
+        if (builds case final value?)
+          'builds': value.map((item) => item.toJson()).toList(),
+        'buildSkipped': buildSkipped.toJson(),
+        if (canceledAt case final value?) 'canceledAt': value,
+        if (checks case final value?) 'checks': value.toJson(),
+        if (checksConclusion case final value?)
+          'checksConclusion': value.toJson(),
+        if (checksState case final value?) 'checksState': value.toJson(),
+        if (config case final value?) 'config': value.toJson(),
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        'createdAt': createdAt,
+        'createdIn': createdIn,
+        'creator': creator.toJson(),
+        if (crons case final value?)
+          'crons': value.map((item) => item.toJson()).toList(),
+        if (customEnvironment case final value?)
+          'customEnvironment': value.toJson(),
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        if (deletedAt case final value?) 'deletedAt': value,
+        'duration': duration.toJson(),
+        'env': env,
+        if (errorCode case final value?) 'errorCode': value,
+        if (errorLink case final value?) 'errorLink': value,
+        if (errorMessage case final value?) 'errorMessage': value,
+        if (errorStep case final value?) 'errorStep': value,
+        if (flags case final value?) 'flags': value.toJson(),
+        if (functions case final value?)
+          'functions': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (gitRepo case final value?) 'gitRepo': value.toJson(),
+        if (gitSource case final value?) 'gitSource': value.toJson(),
+        'id': id,
+        if (images case final value?) 'images': value.toJson(),
+        if (initReadyAt case final value?) 'initReadyAt': value,
+        'inspectorUrl': inspectorUrl,
+        if (integrations case final value?) 'integrations': value.toJson(),
+        if (isFirstBranchDeployment case final value?)
+          'isFirstBranchDeployment': value.toJson(),
+        'isInConcurrentBuildsQueue': isInConcurrentBuildsQueue.toJson(),
+        if (isInstantStatic case final value?)
+          'isInstantStatic': value.toJson(),
+        'isInSystemBuildsQueue': isInSystemBuildsQueue.toJson(),
+        if (lambdas case final value?)
+          'lambdas': value.map((item) => item.toJson()).toList(),
+        if (manualProvisioning case final value?)
+          'manualProvisioning': value.toJson(),
+        'meta': meta,
+        if (microfrontends case final value?) 'microfrontends': value.toJson(),
+        if (monorepoManager case final value?) 'monorepoManager': value,
+        'name': name,
+        if (nodeVersion case final value?) 'nodeVersion': value.toJson(),
+        if (oidcTokenClaims case final value?)
+          'oidcTokenClaims': value.toJson(),
+        if (oomReport case final value?) 'oomReport': value.toJson(),
+        if (originCacheRegion case final value?) 'originCacheRegion': value,
+        'ownerId': ownerId,
+        if (passiveConnectConfigurationId case final value?)
+          'passiveConnectConfigurationId': value,
+        if (passiveRegions case final value?) 'passiveRegions': value,
+        'plan': plan.toJson(),
+        if (platform case final value?) 'platform': value.toJson(),
+        if (prebuilt case final value?) 'prebuilt': value.toJson(),
+        if (previewCommentsEnabled case final value?)
+          'previewCommentsEnabled': value.toJson(),
+        if (project case final value?) 'project': value.toJson(),
+        'projectId': projectId,
+        'projectSettings': projectSettings.toJson(),
+        'public': public.toJson(),
+        if (ready case final value?) 'ready': value,
+        'readyState': readyState.toJson(),
+        if (readyStateReason case final value?) 'readyStateReason': value,
+        if (readySubstate case final value?) 'readySubstate': value.toJson(),
+        'regions': regions,
+        if (resourceConfig case final value?) 'resourceConfig': value.toJson(),
+        'routes': routes?.map((item) => item.toJson()).toList(),
+        if (seatBlock case final value?) 'seatBlock': value.toJson(),
+        if (services case final value?)
+          'services': value.map((item) => item.toJson()).toList(),
+        if (softDeletedByRetention case final value?)
+          'softDeletedByRetention': value.toJson(),
+        if (source case final value?) 'source': value.toJson(),
+        'status': status.toJson(),
+        if (target case final value?) 'target': value.toJson(),
+        if (team case final value?) 'team': value.toJson(),
+        if (ttyBuildLogs case final value?) 'ttyBuildLogs': value.toJson(),
+        'type': type.toJson(),
+        if (undeletedAt case final value?) 'undeletedAt': value,
+        'url': url,
+        if (userAliases case final value?) 'userAliases': value,
+        if (userConfiguredDeploymentId case final value?)
+          'userConfiguredDeploymentId': value,
+        'version': version.toJson(),
+      };
 }

@@ -4,11 +4,13 @@
 part of 'projects_delete.dart';
 
 // projects_delete domain models
-class DeleteProjectAvatarResponseEnvItemContentHintRedisUrl implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintRedisUrl
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintRedisUrl({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintRedisUrl(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintRedisUrl Function({
     String storeId,
@@ -18,37 +20,49 @@ class DeleteProjectAvatarResponseEnvItemContentHintRedisUrl implements SdkJsonMo
   DeleteProjectAvatarResponseEnvItemContentHintRedisUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintRedisUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintRedisUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintRedisUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintRedisUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl Function({
     String storeId,
@@ -58,37 +72,50 @@ class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl implements Sd
   DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken Function({
     String storeId,
@@ -98,80 +125,110 @@ class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken implements 
   DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+    implements SdkJsonModel {
   final String storeId;
-  final DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType type;
+  final DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+      type;
 
   const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken({
     required this.storeId,
     required this.type,
   });
 
-  DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken Function({
+  DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+      Function({
     String storeId,
-    DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType type,
+    DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+        type,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken _copyWith({
+  DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType,
-  );
+  }) =>
+          DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType,
+          );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken
+    implements SdkJsonModel {
   final String storeId;
-  final DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType type;
+  final DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+      type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken Function({
     String storeId,
@@ -181,37 +238,50 @@ class DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken implements
   DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId Function({
     String storeId,
@@ -221,37 +291,51 @@ class DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId implements SdkJso
   DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey
+    implements SdkJsonModel {
   final String storeId;
-  final DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType type;
+  final DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+      type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey Function({
     String storeId,
@@ -261,37 +345,50 @@ class DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey implemen
   DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl Function({
     String storeId,
@@ -301,37 +398,51 @@ class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl implements SdkJso
   DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling
+    implements SdkJsonModel {
   final String storeId;
-  final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType type;
+  final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType
+      type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling Function({
     String storeId,
@@ -341,37 +452,50 @@ class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling impleme
   DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl Function({
     String storeId,
@@ -381,37 +505,50 @@ class DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl implements 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintPostgresUser implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintPostgresUser
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUser({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUser(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresUser Function({
     String storeId,
@@ -421,28 +558,39 @@ class DeleteProjectAvatarResponseEnvItemContentHintPostgresUser implements SdkJs
   DeleteProjectAvatarResponseEnvItemContentHintPostgresUser _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintPostgresUser(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintPostgresUser(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintPostgresUser(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresUser(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }

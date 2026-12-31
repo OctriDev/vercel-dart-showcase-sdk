@@ -6,187 +6,219 @@ part of 'inline.dart';
 // Inline operation models
 /// Which repository visibilities get automatic reviews
 final class UserEventPayloadWithNextIncludeDraftsNextScope {
-
   final String value;
 
   const UserEventPayloadWithNextIncludeDraftsNextScope._(this.value);
 
-  factory UserEventPayloadWithNextIncludeDraftsNextScope.fromJson(String value) =>
-    UserEventPayloadWithNextIncludeDraftsNextScope._(value);
+  factory UserEventPayloadWithNextIncludeDraftsNextScope.fromJson(
+          String value) =>
+      UserEventPayloadWithNextIncludeDraftsNextScope._(value);
 
   static const all = UserEventPayloadWithNextIncludeDraftsNextScope._('all');
-  static const private = UserEventPayloadWithNextIncludeDraftsNextScope._('private');
-  static const public = UserEventPayloadWithNextIncludeDraftsNextScope._('public');
-  static const selectedRepos = UserEventPayloadWithNextIncludeDraftsNextScope._('selected_repos');
+  static const private =
+      UserEventPayloadWithNextIncludeDraftsNextScope._('private');
+  static const public =
+      UserEventPayloadWithNextIncludeDraftsNextScope._('public');
+  static const selectedRepos =
+      UserEventPayloadWithNextIncludeDraftsNextScope._('selected_repos');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithNextIncludeDraftsNextScope && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextIncludeDraftsNextScope &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether automatic code reviews are enabled
 final class UserEventPayloadWithNextIncludeDraftsPreviousEnabled {
-
   final bool value;
 
   const UserEventPayloadWithNextIncludeDraftsPreviousEnabled._(this.value);
 
-  factory UserEventPayloadWithNextIncludeDraftsPreviousEnabled.fromJson(bool value) =>
-    UserEventPayloadWithNextIncludeDraftsPreviousEnabled._(value);
+  factory UserEventPayloadWithNextIncludeDraftsPreviousEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextIncludeDraftsPreviousEnabled._(value);
 
-  static const false_ = UserEventPayloadWithNextIncludeDraftsPreviousEnabled._(false);
-  static const true_ = UserEventPayloadWithNextIncludeDraftsPreviousEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithNextIncludeDraftsPreviousEnabled._(false);
+  static const true_ =
+      UserEventPayloadWithNextIncludeDraftsPreviousEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextIncludeDraftsPreviousEnabled && other.value == value;
+      other is UserEventPayloadWithNextIncludeDraftsPreviousEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to include draft pull requests in automatic reviews
 final class UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts {
-
   final bool value;
 
-  const UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts._(this.value);
+  const UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts._(
+      this.value);
 
-  factory UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts.fromJson(bool value) =>
-    UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts._(value);
+  factory UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts._(value);
 
-  static const false_ = UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts._(false);
-  static const true_ = UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts._(true);
+  static const false_ =
+      UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts._(false);
+  static const true_ =
+      UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts && other.value == value;
+      other is UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Which repository visibilities get automatic reviews
 final class UserEventPayloadWithNextIncludeDraftsPreviousScope {
-
   final String value;
 
   const UserEventPayloadWithNextIncludeDraftsPreviousScope._(this.value);
 
-  factory UserEventPayloadWithNextIncludeDraftsPreviousScope.fromJson(String value) =>
-    UserEventPayloadWithNextIncludeDraftsPreviousScope._(value);
+  factory UserEventPayloadWithNextIncludeDraftsPreviousScope.fromJson(
+          String value) =>
+      UserEventPayloadWithNextIncludeDraftsPreviousScope._(value);
 
-  static const all = UserEventPayloadWithNextIncludeDraftsPreviousScope._('all');
-  static const private = UserEventPayloadWithNextIncludeDraftsPreviousScope._('private');
-  static const public = UserEventPayloadWithNextIncludeDraftsPreviousScope._('public');
-  static const selectedRepos = UserEventPayloadWithNextIncludeDraftsPreviousScope._('selected_repos');
+  static const all =
+      UserEventPayloadWithNextIncludeDraftsPreviousScope._('all');
+  static const private =
+      UserEventPayloadWithNextIncludeDraftsPreviousScope._('private');
+  static const public =
+      UserEventPayloadWithNextIncludeDraftsPreviousScope._('public');
+  static const selectedRepos =
+      UserEventPayloadWithNextIncludeDraftsPreviousScope._('selected_repos');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithNextIncludeDraftsPreviousScope && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextIncludeDraftsPreviousScope &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `next` wire field.
 final class UserEventPayloadWithNextAutoApprovalNext {
-
   final String value;
 
   const UserEventPayloadWithNextAutoApprovalNext._(this.value);
 
   factory UserEventPayloadWithNextAutoApprovalNext.fromJson(String value) =>
-    UserEventPayloadWithNextAutoApprovalNext._(value);
+      UserEventPayloadWithNextAutoApprovalNext._(value);
 
-  static const autoApproval = UserEventPayloadWithNextAutoApprovalNext._('auto-approval');
+  static const autoApproval =
+      UserEventPayloadWithNextAutoApprovalNext._('auto-approval');
   static const block = UserEventPayloadWithNextAutoApprovalNext._('block');
-  static const manualApproval = UserEventPayloadWithNextAutoApprovalNext._('manual-approval');
+  static const manualApproval =
+      UserEventPayloadWithNextAutoApprovalNext._('manual-approval');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithNextAutoApprovalNext && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextAutoApprovalNext && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `previous` wire field.
 final class UserEventPayloadWithNextAutoApprovalPrevious {
-
   final String value;
 
   const UserEventPayloadWithNextAutoApprovalPrevious._(this.value);
 
   factory UserEventPayloadWithNextAutoApprovalPrevious.fromJson(String value) =>
-    UserEventPayloadWithNextAutoApprovalPrevious._(value);
+      UserEventPayloadWithNextAutoApprovalPrevious._(value);
 
-  static const autoApproval = UserEventPayloadWithNextAutoApprovalPrevious._('auto-approval');
+  static const autoApproval =
+      UserEventPayloadWithNextAutoApprovalPrevious._('auto-approval');
   static const block = UserEventPayloadWithNextAutoApprovalPrevious._('block');
-  static const manualApproval = UserEventPayloadWithNextAutoApprovalPrevious._('manual-approval');
+  static const manualApproval =
+      UserEventPayloadWithNextAutoApprovalPrevious._('manual-approval');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithNextAutoApprovalPrevious && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextAutoApprovalPrevious &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `isSystemInitiated` wire field.
 final class UserEventPayloadWithNextBasicIsSystemInitiated {
-
   final bool value;
 
   const UserEventPayloadWithNextBasicIsSystemInitiated._(this.value);
 
   factory UserEventPayloadWithNextBasicIsSystemInitiated.fromJson(bool value) =>
-    UserEventPayloadWithNextBasicIsSystemInitiated._(value);
+      UserEventPayloadWithNextBasicIsSystemInitiated._(value);
 
   static const false_ = UserEventPayloadWithNextBasicIsSystemInitiated._(false);
   static const true_ = UserEventPayloadWithNextBasicIsSystemInitiated._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithNextBasicIsSystemInitiated && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextBasicIsSystemInitiated &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `next` wire field.
 final class UserEventPayloadWithNextBasicNext {
-
   final String value;
 
   const UserEventPayloadWithNextBasicNext._(this.value);
 
-  factory UserEventPayloadWithNextBasicNext.fromJson(String value) => UserEventPayloadWithNextBasicNext._(value);
+  factory UserEventPayloadWithNextBasicNext.fromJson(String value) =>
+      UserEventPayloadWithNextBasicNext._(value);
 
   static const basic = UserEventPayloadWithNextBasicNext._('basic');
   static const elastic = UserEventPayloadWithNextBasicNext._('elastic');
@@ -196,23 +228,25 @@ final class UserEventPayloadWithNextBasicNext {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithNextBasicNext && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextBasicNext && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `previous` wire field.
 final class UserEventPayloadWithNextBasicPrevious {
-
   final String value;
 
   const UserEventPayloadWithNextBasicPrevious._(this.value);
 
   factory UserEventPayloadWithNextBasicPrevious.fromJson(String value) =>
-    UserEventPayloadWithNextBasicPrevious._(value);
+      UserEventPayloadWithNextBasicPrevious._(value);
 
   static const basic = UserEventPayloadWithNextBasicPrevious._('basic');
   static const elastic = UserEventPayloadWithNextBasicPrevious._('elastic');
@@ -222,94 +256,123 @@ final class UserEventPayloadWithNextBasicPrevious {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithNextBasicPrevious && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextBasicPrevious && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `reason` wire field.
 final class UserEventPayloadWithNextBasicReason {
-
   final String value;
 
   const UserEventPayloadWithNextBasicReason._(this.value);
 
-  factory UserEventPayloadWithNextBasicReason.fromJson(String value) => UserEventPayloadWithNextBasicReason._(value);
+  factory UserEventPayloadWithNextBasicReason.fromJson(String value) =>
+      UserEventPayloadWithNextBasicReason._(value);
 
-  static const basicFloor = UserEventPayloadWithNextBasicReason._('basic-floor');
-  static const buildTimeoutFailure = UserEventPayloadWithNextBasicReason._('build-timeout-failure');
-  static const enospcFailure = UserEventPayloadWithNextBasicReason._('enospc-failure');
-  static const enterpriseFloor = UserEventPayloadWithNextBasicReason._('enterprise-floor');
-  static const highPeakDisk = UserEventPayloadWithNextBasicReason._('high-peak-disk');
-  static const highPeakMemory = UserEventPayloadWithNextBasicReason._('high-peak-memory');
-  static const longBuildDuration = UserEventPayloadWithNextBasicReason._('long-build-duration');
-  static const oomFailure = UserEventPayloadWithNextBasicReason._('oom-failure');
-  static const planChange = UserEventPayloadWithNextBasicReason._('plan-change');
-  static const projectTransfer = UserEventPayloadWithNextBasicReason._('project-transfer');
-  static const shortBuildDuration = UserEventPayloadWithNextBasicReason._('short-build-duration');
-  static const sustainedHighCpu = UserEventPayloadWithNextBasicReason._('sustained-high-cpu');
+  static const basicFloor =
+      UserEventPayloadWithNextBasicReason._('basic-floor');
+  static const buildTimeoutFailure =
+      UserEventPayloadWithNextBasicReason._('build-timeout-failure');
+  static const enospcFailure =
+      UserEventPayloadWithNextBasicReason._('enospc-failure');
+  static const enterpriseFloor =
+      UserEventPayloadWithNextBasicReason._('enterprise-floor');
+  static const highPeakDisk =
+      UserEventPayloadWithNextBasicReason._('high-peak-disk');
+  static const highPeakMemory =
+      UserEventPayloadWithNextBasicReason._('high-peak-memory');
+  static const longBuildDuration =
+      UserEventPayloadWithNextBasicReason._('long-build-duration');
+  static const oomFailure =
+      UserEventPayloadWithNextBasicReason._('oom-failure');
+  static const planChange =
+      UserEventPayloadWithNextBasicReason._('plan-change');
+  static const projectTransfer =
+      UserEventPayloadWithNextBasicReason._('project-transfer');
+  static const shortBuildDuration =
+      UserEventPayloadWithNextBasicReason._('short-build-duration');
+  static const sustainedHighCpu =
+      UserEventPayloadWithNextBasicReason._('sustained-high-cpu');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithNextBasicReason && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNextBasicReason && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithByRemovedUsersValueConfirmed {
-
   final bool value;
 
   const UserEventPayloadWithByRemovedUsersValueConfirmed._(this.value);
 
-  factory UserEventPayloadWithByRemovedUsersValueConfirmed.fromJson(bool value) =>
-    UserEventPayloadWithByRemovedUsersValueConfirmed._(value);
+  factory UserEventPayloadWithByRemovedUsersValueConfirmed.fromJson(
+          bool value) =>
+      UserEventPayloadWithByRemovedUsersValueConfirmed._(value);
 
-  static const false_ = UserEventPayloadWithByRemovedUsersValueConfirmed._(false);
+  static const false_ =
+      UserEventPayloadWithByRemovedUsersValueConfirmed._(false);
   static const true_ = UserEventPayloadWithByRemovedUsersValueConfirmed._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithByRemovedUsersValueConfirmed && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithByRemovedUsersValueConfirmed &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithByRemovedUsersValueRole {
-
   final String value;
 
   const UserEventPayloadWithByRemovedUsersValueRole._(this.value);
 
   factory UserEventPayloadWithByRemovedUsersValueRole.fromJson(String value) =>
-    UserEventPayloadWithByRemovedUsersValueRole._(value);
+      UserEventPayloadWithByRemovedUsersValueRole._(value);
 
-  static const billing = UserEventPayloadWithByRemovedUsersValueRole._('BILLING');
-  static const contributor = UserEventPayloadWithByRemovedUsersValueRole._('CONTRIBUTOR');
-  static const developer = UserEventPayloadWithByRemovedUsersValueRole._('DEVELOPER');
+  static const billing =
+      UserEventPayloadWithByRemovedUsersValueRole._('BILLING');
+  static const contributor =
+      UserEventPayloadWithByRemovedUsersValueRole._('CONTRIBUTOR');
+  static const developer =
+      UserEventPayloadWithByRemovedUsersValueRole._('DEVELOPER');
   static const member = UserEventPayloadWithByRemovedUsersValueRole._('MEMBER');
   static const owner = UserEventPayloadWithByRemovedUsersValueRole._('OWNER');
-  static const security = UserEventPayloadWithByRemovedUsersValueRole._('SECURITY');
+  static const security =
+      UserEventPayloadWithByRemovedUsersValueRole._('SECURITY');
   static const viewer = UserEventPayloadWithByRemovedUsersValueRole._('VIEWER');
-  static const viewerForPlus = UserEventPayloadWithByRemovedUsersValueRole._('VIEWER_FOR_PLUS');
+  static const viewerForPlus =
+      UserEventPayloadWithByRemovedUsersValueRole._('VIEWER_FOR_PLUS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithByRemovedUsersValueRole && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithByRemovedUsersValueRole &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

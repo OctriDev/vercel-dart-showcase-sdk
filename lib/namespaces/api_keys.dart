@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ApiKeysNamespace {
   final ClientConfig _config;
   ApiKeysNamespace(ClientConfig config) : _config = config;
+
   /// Creates an API key with a purpose that restricts how the key can be used. Set `purpose` and optionally scope the
   /// key to a project, assign a name or expiration, or configure AI Gateway quota settings. Save the returned
   /// `apiKeyString` securely because it is provided only in this response and cannot be retrieved again.
@@ -28,5 +29,4 @@ class ApiKeysNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

@@ -8,32 +8,41 @@ class DeleteProjectAvatarResponseCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
   final String? clientId;
+
   /// The internal ID of the Vercel App backing this principal.
   final String id;
 
-  const DeleteProjectAvatarResponseCreatorUserViaAppApp({this.clientId, required this.id});
+  const DeleteProjectAvatarResponseCreatorUserViaAppApp(
+      {this.clientId, required this.id});
 
-  DeleteProjectAvatarResponseCreatorUserViaAppApp Function({String? clientId, String id}) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseCreatorUserViaAppApp Function(
+      {String? clientId, String id}) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseCreatorUserViaAppApp _copyWith({
     Object? clientId = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCreatorUserViaAppApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseCreatorUserViaAppApp(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory DeleteProjectAvatarResponseCreatorUserViaAppApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCreatorUserViaAppApp(
-    clientId: json['clientId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory DeleteProjectAvatarResponseCreatorUserViaAppApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCreatorUserViaAppApp(
+            clientId: json['clientId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    'id': id,
-  };
+        if (clientId case final value?) 'clientId': value,
+        'id': id,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
@@ -43,7 +52,8 @@ class DeleteProjectAvatarResponseCreatorUserViaApp implements SdkJsonModel {
   final DeleteProjectAvatarResponseCreatorUserViaAppApp app;
   final DeleteProjectAvatarResponseCreatorUserViaAppType type;
 
-  const DeleteProjectAvatarResponseCreatorUserViaApp({required this.app, required this.type});
+  const DeleteProjectAvatarResponseCreatorUserViaApp(
+      {required this.app, required this.type});
 
   DeleteProjectAvatarResponseCreatorUserViaApp Function({
     DeleteProjectAvatarResponseCreatorUserViaAppApp app,
@@ -53,33 +63,46 @@ class DeleteProjectAvatarResponseCreatorUserViaApp implements SdkJsonModel {
   DeleteProjectAvatarResponseCreatorUserViaApp _copyWith({
     Object? app = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCreatorUserViaApp(
-    app: identical(app, sdkOmittedValue) ? this.app : app as DeleteProjectAvatarResponseCreatorUserViaAppApp,
-    type: identical(type, sdkOmittedValue) ? this.type : type as DeleteProjectAvatarResponseCreatorUserViaAppType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseCreatorUserViaApp(
+        app: identical(app, sdkOmittedValue)
+            ? this.app
+            : app as DeleteProjectAvatarResponseCreatorUserViaAppApp,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as DeleteProjectAvatarResponseCreatorUserViaAppType,
+      );
 
-  factory DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCreatorUserViaApp(
-    app: sdkRequired<DeleteProjectAvatarResponseCreatorUserViaAppApp>(
-      json['app'] != null
-        ? DeleteProjectAvatarResponseCreatorUserViaAppApp.fromJson(json['app'] as Map<String, dynamic>)
-        : null,
-      'app',
-    ),
-    type: sdkRequired<DeleteProjectAvatarResponseCreatorUserViaAppType>(
-      json['type'] != null ? DeleteProjectAvatarResponseCreatorUserViaAppType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCreatorUserViaApp(
+            app: sdkRequired<DeleteProjectAvatarResponseCreatorUserViaAppApp>(
+              json['app'] != null
+                  ? DeleteProjectAvatarResponseCreatorUserViaAppApp.fromJson(
+                      json['app'] as Map<String, dynamic>)
+                  : null,
+              'app',
+            ),
+            type: sdkRequired<DeleteProjectAvatarResponseCreatorUserViaAppType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseCreatorUserViaAppType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'app': app.toJson(),
-    'type': type.toJson(),
-  };
+        'app': app.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration implements SdkJsonModel {
+class DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration
+    implements SdkJsonModel {
   final String configurationId;
   final String integrationId;
 
@@ -96,32 +119,45 @@ class DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration implements
   DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+      );
 
-  factory DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-  ), json);
+  factory DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'integrationId': integrationId,
-  };
+        'configurationId': configurationId,
+        'integrationId': integrationId,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
 /// the ACL layer may inspect to evaluate scope restrictions. This is NOT for impersonation or token-exchange provenance
 /// — those live on `auth.token`, not on the principal.
-class DeleteProjectAvatarResponseCreatorUserViaIntegration implements SdkJsonModel {
-  final DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration integration;
+class DeleteProjectAvatarResponseCreatorUserViaIntegration
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration
+      integration;
   final DeleteProjectAvatarResponseCreatorUserViaIntegrationType type;
 
-  const DeleteProjectAvatarResponseCreatorUserViaIntegration({required this.integration, required this.type});
+  const DeleteProjectAvatarResponseCreatorUserViaIntegration(
+      {required this.integration, required this.type});
 
   DeleteProjectAvatarResponseCreatorUserViaIntegration Function({
     DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration integration,
@@ -131,38 +167,51 @@ class DeleteProjectAvatarResponseCreatorUserViaIntegration implements SdkJsonMod
   DeleteProjectAvatarResponseCreatorUserViaIntegration _copyWith({
     Object? integration = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCreatorUserViaIntegration(
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    ) ? this.integration : integration as DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseCreatorUserViaIntegrationType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseCreatorUserViaIntegration(
+        integration: identical(
+          integration,
+          sdkOmittedValue,
+        )
+            ? this.integration
+            : integration
+                as DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as DeleteProjectAvatarResponseCreatorUserViaIntegrationType,
+      );
 
-  factory DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCreatorUserViaIntegration(
-    integration: sdkRequired<DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration>(
-      json['integration'] != null ? DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    type: sdkRequired<DeleteProjectAvatarResponseCreatorUserViaIntegrationType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseCreatorUserViaIntegrationType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCreatorUserViaIntegration(
+            integration: sdkRequired<
+                DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration>(
+              json['integration'] != null
+                  ? DeleteProjectAvatarResponseCreatorUserViaIntegrationIntegration
+                      .fromJson(json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseCreatorUserViaIntegrationType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseCreatorUserViaIntegrationType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integration': integration.toJson(),
-    'type': type.toJson(),
-  };
+        'integration': integration.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 sealed class DeleteProjectAvatarResponseCreatorUserVia extends SdkUnion {
@@ -170,39 +219,48 @@ sealed class DeleteProjectAvatarResponseCreatorUserVia extends SdkUnion {
   factory DeleteProjectAvatarResponseCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseCreatorUserViaAppModel(value); }
+        final value =
+            DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return DeleteProjectAvatarResponseCreatorUserViaAppModel(value);
+        }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseCreatorUserViaIntegrationModel(value);
+          return DeleteProjectAvatarResponseCreatorUserViaIntegrationModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return DeleteProjectAvatarResponseCreatorUserViaAppModel(
-        DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseCreatorUserViaIntegrationModel(
-        DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseCreatorUserVia");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseCreatorUserVia");
   }
 }
 
-final class DeleteProjectAvatarResponseCreatorUserViaAppModel extends DeleteProjectAvatarResponseCreatorUserVia {
+final class DeleteProjectAvatarResponseCreatorUserViaAppModel
+    extends DeleteProjectAvatarResponseCreatorUserVia {
   final DeleteProjectAvatarResponseCreatorUserViaApp value;
   const DeleteProjectAvatarResponseCreatorUserViaAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseCreatorUserViaIntegrationModel
-  extends DeleteProjectAvatarResponseCreatorUserVia {
+    extends DeleteProjectAvatarResponseCreatorUserVia {
   final DeleteProjectAvatarResponseCreatorUserViaIntegration value;
   const DeleteProjectAvatarResponseCreatorUserViaIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

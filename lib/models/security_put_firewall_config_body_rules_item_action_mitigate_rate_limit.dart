@@ -4,12 +4,15 @@
 part of 'security_put.dart';
 
 // security_put domain models
-class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject implements SdkJsonModel {
+class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject
+    implements SdkJsonModel {
   final PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAlgo algo;
   final double window;
   final double limit;
   final List<String> keys;
-  final PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction? action;
+  final PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction?
+      action;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -36,63 +39,87 @@ class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject implements Sdk
     Object? limit = sdkOmittedValue,
     Object? keys = sdkOmittedValue,
     Object? action = sdkOmittedValue,
-  }) => PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject(
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    ) ? this.algo : algo as PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAlgo,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction?,
-    clear: clear,
-  );
+  }) =>
+      PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject(
+        algo: identical(
+          algo,
+          sdkOmittedValue,
+        )
+            ? this.algo
+            : algo
+                as PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAlgo,
+        window:
+            identical(window, sdkOmittedValue) ? this.window : window as double,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+        keys:
+            identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction?,
+        clear: clear,
+      );
 
-  factory PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject(
-    algo: sdkRequired<PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAlgo>(
-      json['algo'] != null
-        ? PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    action: json['action'] != null
-      ? PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction.fromJson(json['action'])
-      : null,
-  ), json);
+  factory PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject(
+            algo: sdkRequired<
+                PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAlgo>(
+              json['algo'] != null
+                  ? PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            action: json['action'] != null
+                ? PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction
+                    .fromJson(json['action'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'action'}),
-    'algo': algo.toJson(),
-    'window': window,
-    'limit': limit,
-    'keys': keys,
-    if (action case final value?) 'action': value.toJson(),
-  };
+        ...sdkClearedFields(clear, const {'action'}),
+        'algo': algo.toJson(),
+        'window': window,
+        'limit': limit,
+        'keys': keys,
+        if (action case final value?) 'action': value.toJson(),
+      };
 }
 
-sealed class PutFirewallConfigBodyRulesItemActionMitigateRateLimit extends SdkUnion {
+sealed class PutFirewallConfigBodyRulesItemActionMitigateRateLimit
+    extends SdkUnion {
   const PutFirewallConfigBodyRulesItemActionMitigateRateLimit();
-  factory PutFirewallConfigBodyRulesItemActionMitigateRateLimit.fromJson(Object? json) {
+  factory PutFirewallConfigBodyRulesItemActionMitigateRateLimit.fromJson(
+      Object? json) {
     try {
       return PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectModel(
-        PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject.fromJson(json as Map<String, dynamic>)
-      );
+          PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for PutFirewallConfigBodyRulesItemActionMitigateRateLimit");
+    throw FormatException(
+        "No variant matched for PutFirewallConfigBodyRulesItemActionMitigateRateLimit");
   }
 }
 
 final class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectModel
-  extends PutFirewallConfigBodyRulesItemActionMitigateRateLimit {
+    extends PutFirewallConfigBodyRulesItemActionMitigateRateLimit {
   final PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject value;
-  const PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

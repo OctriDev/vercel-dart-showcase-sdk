@@ -10,27 +10,34 @@ class CreateRecordResponseWithUpdated implements SdkJsonModel {
 
   const CreateRecordResponseWithUpdated({this.uid, required this.updated});
 
-  CreateRecordResponseWithUpdated Function({String? uid, double updated}) get copyWith => _copyWith;
+  CreateRecordResponseWithUpdated Function({String? uid, double updated})
+      get copyWith => _copyWith;
 
   CreateRecordResponseWithUpdated _copyWith({
     Object? uid = sdkOmittedValue,
     Object? updated = sdkOmittedValue,
-  }) => CreateRecordResponseWithUpdated(
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-    updated: identical(updated, sdkOmittedValue) ? this.updated : updated as double,
-  );
+  }) =>
+      CreateRecordResponseWithUpdated(
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+        updated: identical(updated, sdkOmittedValue)
+            ? this.updated
+            : updated as double,
+      );
 
   factory CreateRecordResponseWithUpdated.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateRecordResponseWithUpdated(
-    uid: json['uid'] as String?,
-    updated: sdkRequired<double>((json['updated'] as num?)?.toDouble(), 'updated'),
-  ), json);
+      sdkKeepRawJson(
+          CreateRecordResponseWithUpdated(
+            uid: json['uid'] as String?,
+            updated: sdkRequired<double>(
+                (json['updated'] as num?)?.toDouble(), 'updated'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (uid case final value?) 'uid': value,
-    'updated': updated,
-  };
+        if (uid case final value?) 'uid': value,
+        'updated': updated,
+      };
 }
 
 class CreateRecordResponseWithUid implements SdkJsonModel {
@@ -41,18 +48,22 @@ class CreateRecordResponseWithUid implements SdkJsonModel {
 
   CreateRecordResponseWithUid Function({String uid}) get copyWith => _copyWith;
 
-  CreateRecordResponseWithUid _copyWith({Object? uid = sdkOmittedValue}) => CreateRecordResponseWithUid(
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-  );
+  CreateRecordResponseWithUid _copyWith({Object? uid = sdkOmittedValue}) =>
+      CreateRecordResponseWithUid(
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+      );
 
-  factory CreateRecordResponseWithUid.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateRecordResponseWithUid(
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-  ), json);
+  factory CreateRecordResponseWithUid.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateRecordResponseWithUid(
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'uid': uid,
-  };
+        'uid': uid,
+      };
 }
 
 sealed class CreateRecordResponse extends SdkUnion {
@@ -61,20 +72,25 @@ sealed class CreateRecordResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = CreateRecordResponseWithUpdated.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateRecordResponseWithUpdatedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return CreateRecordResponseWithUpdatedModel(value);
+        }
       } catch (_) {}
       try {
         final value = CreateRecordResponseWithUid.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateRecordResponseWithUidModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return CreateRecordResponseWithUidModel(value);
+        }
       } catch (_) {}
     }
     try {
       return CreateRecordResponseWithUpdatedModel(
-        CreateRecordResponseWithUpdated.fromJson(json as Map<String, dynamic>)
-      );
+          CreateRecordResponseWithUpdated.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return CreateRecordResponseWithUidModel(CreateRecordResponseWithUid.fromJson(json as Map<String, dynamic>));
+      return CreateRecordResponseWithUidModel(
+          CreateRecordResponseWithUid.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for CreateRecordResponse");
   }
@@ -83,11 +99,13 @@ sealed class CreateRecordResponse extends SdkUnion {
 final class CreateRecordResponseWithUpdatedModel extends CreateRecordResponse {
   final CreateRecordResponseWithUpdated value;
   const CreateRecordResponseWithUpdatedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateRecordResponseWithUidModel extends CreateRecordResponse {
   final CreateRecordResponseWithUid value;
   const CreateRecordResponseWithUidModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

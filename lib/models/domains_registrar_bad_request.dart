@@ -8,41 +8,60 @@ part of 'domains_registrar.dart';
 class BadRequest implements SdkJsonModel {
   /// Required enumerated value serialized in the `status` wire field.
   final BadRequestStatus status;
+
   /// Required enumerated value serialized in the `code` wire field.
   final BadRequestCode code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const BadRequest({required this.status, required this.code, required this.message});
+  const BadRequest(
+      {required this.status, required this.code, required this.message});
 
-  BadRequest Function({BadRequestStatus status, BadRequestCode code, String message}) get copyWith => _copyWith;
+  BadRequest Function(
+      {BadRequestStatus status,
+      BadRequestCode code,
+      String message}) get copyWith => _copyWith;
 
   BadRequest _copyWith({
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => BadRequest(
-    status: identical(status, sdkOmittedValue) ? this.status : status as BadRequestStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as BadRequestCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      BadRequest(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as BadRequestStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as BadRequestCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory BadRequest.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(BadRequest(
-    status: sdkRequired<BadRequestStatus>(
-      json['status'] != null ? BadRequestStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<BadRequestCode>(
-      json['code'] != null ? BadRequestCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory BadRequest.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      BadRequest(
+        status: sdkRequired<BadRequestStatus>(
+          json['status'] != null
+              ? BadRequestStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<BadRequestCode>(
+          json['code'] != null
+              ? BadRequestCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

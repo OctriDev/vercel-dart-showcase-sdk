@@ -6,12 +6,12 @@ part of 'vercel_ci_list_vercel_ci.dart';
 // vercel_ci_list_vercel_ci domain models
 /// Repository provider (e.g., \"github\").
 final class ListVercelCiInvocationsProvider {
-
   final String value;
 
   const ListVercelCiInvocationsProvider._(this.value);
 
-  factory ListVercelCiInvocationsProvider.fromJson(String value) => ListVercelCiInvocationsProvider._(value);
+  factory ListVercelCiInvocationsProvider.fromJson(String value) =>
+      ListVercelCiInvocationsProvider._(value);
 
   static const github = ListVercelCiInvocationsProvider._('github');
   static const gitlab = ListVercelCiInvocationsProvider._('gitlab');
@@ -20,10 +20,13 @@ final class ListVercelCiInvocationsProvider {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListVercelCiInvocationsProvider && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListVercelCiInvocationsProvider && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

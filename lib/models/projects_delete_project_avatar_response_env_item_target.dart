@@ -8,27 +8,33 @@ sealed class DeleteProjectAvatarResponseEnvItemTarget extends SdkUnion {
   const DeleteProjectAvatarResponseEnvItemTarget();
   factory DeleteProjectAvatarResponseEnvItemTarget.fromJson(Object? json) {
     if (json is List) {
-      return DeleteProjectAvatarResponseEnvItemTargetList(
-        json.map((item) => DeleteProjectAvatarResponseEnvItemTargetItem.fromJson(item as String)).toList()
-      );
+      return DeleteProjectAvatarResponseEnvItemTargetList(json
+          .map((item) => DeleteProjectAvatarResponseEnvItemTargetItem.fromJson(
+              item as String))
+          .toList());
     }
     try {
       return DeleteProjectAvatarResponseEnvItemTargetPresetModel(
-        DeleteProjectAvatarResponseEnvItemTargetPreset.fromJson(json as String)
-      );
+          DeleteProjectAvatarResponseEnvItemTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseEnvItemTarget");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseEnvItemTarget");
   }
 }
 
-final class DeleteProjectAvatarResponseEnvItemTargetList extends DeleteProjectAvatarResponseEnvItemTarget {
+final class DeleteProjectAvatarResponseEnvItemTargetList
+    extends DeleteProjectAvatarResponseEnvItemTarget {
   final List<DeleteProjectAvatarResponseEnvItemTargetItem> value;
   const DeleteProjectAvatarResponseEnvItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class DeleteProjectAvatarResponseEnvItemTargetPresetModel extends DeleteProjectAvatarResponseEnvItemTarget {
+final class DeleteProjectAvatarResponseEnvItemTargetPresetModel
+    extends DeleteProjectAvatarResponseEnvItemTarget {
   final DeleteProjectAvatarResponseEnvItemTargetPreset value;
   const DeleteProjectAvatarResponseEnvItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

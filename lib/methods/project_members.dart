@@ -49,7 +49,6 @@ Future<GetProjectMembersResponse> getProjectMembers(ClientConfig config,
       .data;
 }
 
-
 /// Adds a member to a project with a specified project role. Identify the member by `uid`, `username`, or `email`, and
 /// choose one of the supported roles.
 ///
@@ -93,11 +92,11 @@ Future<AddProjectMemberResponse> addProjectMember(ClientConfig config,
             'email': SdkUtils.optional(email)
           },
           operationId: 'addProjectMember',
-          fromJsonRaw: (value) => AddProjectMemberResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AddProjectMemberResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Removes a member from a specific project. Use `idOrName` to identify the project and `uid` to identify the member to
 /// remove. The response includes the project identifier.
@@ -114,13 +113,15 @@ Future<RemoveProjectMemberResponse> removeProjectMember(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<RemoveProjectMemberResponse>('DELETE',
+  return (await sdkRequest<RemoveProjectMemberResponse>(
+          'DELETE',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/members'
-'/${SdkUtils.pathSegment('uid', uid)}',
+              '/${SdkUtils.pathSegment('uid', uid)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'removeProjectMember',
-          fromJsonRaw: (value) => RemoveProjectMemberResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RemoveProjectMemberResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

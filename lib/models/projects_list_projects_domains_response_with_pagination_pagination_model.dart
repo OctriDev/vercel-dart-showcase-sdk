@@ -4,8 +4,10 @@
 part of 'projects_list_projects_domains.dart';
 
 // projects_list_projects_domains domain models
-final class ListProjectsDomainsResponseWithPaginationPaginationModel extends ListProjectsDomainsResponse {
+final class ListProjectsDomainsResponseWithPaginationPaginationModel
+    extends ListProjectsDomainsResponse {
   final ListProjectsDomainsResponseWithPaginationPagination value;
   const ListProjectsDomainsResponseWithPaginationPaginationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

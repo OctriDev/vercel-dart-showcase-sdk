@@ -10,123 +10,155 @@ sealed class UpdateProjectResponseLink extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = UpdateProjectResponseLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseLinkGithubModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateProjectResponseLinkGithubModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateProjectResponseLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseLinkGithubLimitedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateProjectResponseLinkGithubLimitedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateProjectResponseLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseLinkGithubCustomHostModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateProjectResponseLinkGithubCustomHostModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateProjectResponseLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseLinkGitlabModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateProjectResponseLinkGitlabModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateProjectResponseLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseLinkBitbucketModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateProjectResponseLinkBitbucketModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateProjectResponseLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseLinkVercelModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateProjectResponseLinkVercelModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateProjectResponseLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseLinkV0Model(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateProjectResponseLinkV0Model(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateProjectResponseLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseLinkCursorOriginModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateProjectResponseLinkCursorOriginModel(value);
+        }
       } catch (_) {}
     }
     try {
       return UpdateProjectResponseLinkGithubModel(
-        UpdateProjectResponseLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseLinkGithub.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseLinkGithubLimitedModel(
-        UpdateProjectResponseLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseLinkGithubLimited.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseLinkGithubCustomHostModel(
-        UpdateProjectResponseLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseLinkGithubCustomHost.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseLinkGitlabModel(
-        UpdateProjectResponseLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseLinkGitlab.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseLinkBitbucketModel(
-        UpdateProjectResponseLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseLinkBitbucket.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseLinkVercelModel(
-        UpdateProjectResponseLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseLinkVercel.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UpdateProjectResponseLinkV0Model(UpdateProjectResponseLinkV0.fromJson(json as Map<String, dynamic>));
+      return UpdateProjectResponseLinkV0Model(
+          UpdateProjectResponseLinkV0.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseLinkCursorOriginModel(
-        UpdateProjectResponseLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseLinkCursorOrigin.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectResponseLink");
   }
 }
 
-final class UpdateProjectResponseLinkGithubModel extends UpdateProjectResponseLink {
+final class UpdateProjectResponseLinkGithubModel
+    extends UpdateProjectResponseLink {
   final UpdateProjectResponseLinkGithub value;
   const UpdateProjectResponseLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseLinkGithubLimitedModel extends UpdateProjectResponseLink {
+final class UpdateProjectResponseLinkGithubLimitedModel
+    extends UpdateProjectResponseLink {
   final UpdateProjectResponseLinkGithubLimited value;
   const UpdateProjectResponseLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseLinkGithubCustomHostModel extends UpdateProjectResponseLink {
+final class UpdateProjectResponseLinkGithubCustomHostModel
+    extends UpdateProjectResponseLink {
   final UpdateProjectResponseLinkGithubCustomHost value;
   const UpdateProjectResponseLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseLinkGitlabModel extends UpdateProjectResponseLink {
+final class UpdateProjectResponseLinkGitlabModel
+    extends UpdateProjectResponseLink {
   final UpdateProjectResponseLinkGitlab value;
   const UpdateProjectResponseLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseLinkBitbucketModel extends UpdateProjectResponseLink {
+final class UpdateProjectResponseLinkBitbucketModel
+    extends UpdateProjectResponseLink {
   final UpdateProjectResponseLinkBitbucket value;
   const UpdateProjectResponseLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseLinkVercelModel extends UpdateProjectResponseLink {
+final class UpdateProjectResponseLinkVercelModel
+    extends UpdateProjectResponseLink {
   final UpdateProjectResponseLinkVercel value;
   const UpdateProjectResponseLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseLinkV0Model extends UpdateProjectResponseLink {
   final UpdateProjectResponseLinkV0 value;
   const UpdateProjectResponseLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseLinkCursorOriginModel extends UpdateProjectResponseLink {
+final class UpdateProjectResponseLinkCursorOriginModel
+    extends UpdateProjectResponseLink {
   final UpdateProjectResponseLinkCursorOrigin value;
   const UpdateProjectResponseLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

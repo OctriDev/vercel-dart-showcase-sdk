@@ -8,44 +8,64 @@ part of 'feature_flags_flag.dart';
 class Flag implements SdkJsonModel {
   /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
+
   /// Required `string` value serialized in the `createdBy` wire field.
   final String createdBy;
+
   /// Optional `string` value serialized in the `description` wire field.
   final String? description;
+
   /// Required object value serialized in the `environments` wire field.
   final Map<String, FlagEnvironmentsValue> environments;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required enumerated value serialized in the `kind` wire field.
   final FlagKind kind;
+
   /// Optional array value serialized in the `maintainerIds` wire field.
   final List<String>? maintainerIds;
+
   /// Required `string` value serialized in the `ownerId` wire field.
   final String ownerId;
+
   /// Optional enumerated value serialized in the `permanent` wire field.
   final FlagPermanent? permanent;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `number` value serialized in the `revision` wire field.
   final double revision;
+
   /// Required `number` value serialized in the `seed` wire field.
   final double seed;
+
   /// Optional enumerated value serialized in the `seenInProduction` wire field.
   final FlagSeenInProduction? seenInProduction;
+
   /// Required `string` value serialized in the `slug` wire field.
   final String slug;
+
   /// Required enumerated value serialized in the `state` wire field.
   final FlagState state;
+
   /// Optional array value serialized in the `tags` wire field.
   final List<String>? tags;
+
   /// Required enumerated value serialized in the `typeName` wire field.
   final FlagTypeName typeName;
+
   /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
+
   /// Optional `string` value serialized in the `updatedBy` wire field.
   final String? updatedBy;
+
   /// Required array value serialized in the `variants` wire field.
   final List<FlagVariantsItem> variants;
+
   /// Optional object value serialized in the `metadata` wire field.
   final FlagMetadata? metadata;
 
@@ -119,95 +139,159 @@ class Flag implements SdkJsonModel {
     Object? updatedBy = sdkOmittedValue,
     Object? variants = sdkOmittedValue,
     Object? metadata = sdkOmittedValue,
-  }) => Flag(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    ) ? this.environments : environments as Map<String, FlagEnvironmentsValue>,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as FlagKind,
-    maintainerIds: identical(maintainerIds, sdkOmittedValue) ? this.maintainerIds : maintainerIds as List<String>?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    permanent: identical(permanent, sdkOmittedValue) ? this.permanent : permanent as FlagPermanent?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    revision: identical(revision, sdkOmittedValue) ? this.revision : revision as double,
-    seed: identical(seed, sdkOmittedValue) ? this.seed : seed as double,
-    seenInProduction: identical(
-      seenInProduction,
-      sdkOmittedValue,
-    ) ? this.seenInProduction : seenInProduction as FlagSeenInProduction?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    state: identical(state, sdkOmittedValue) ? this.state : state as FlagState,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>?,
-    typeName: identical(typeName, sdkOmittedValue) ? this.typeName : typeName as FlagTypeName,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    variants: identical(variants, sdkOmittedValue) ? this.variants : variants as List<FlagVariantsItem>,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as FlagMetadata?,
-  );
+  }) =>
+      Flag(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as Map<String, FlagEnvironmentsValue>,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as FlagKind,
+        maintainerIds: identical(maintainerIds, sdkOmittedValue)
+            ? this.maintainerIds
+            : maintainerIds as List<String>?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        permanent: identical(permanent, sdkOmittedValue)
+            ? this.permanent
+            : permanent as FlagPermanent?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        revision: identical(revision, sdkOmittedValue)
+            ? this.revision
+            : revision as double,
+        seed: identical(seed, sdkOmittedValue) ? this.seed : seed as double,
+        seenInProduction: identical(
+          seenInProduction,
+          sdkOmittedValue,
+        )
+            ? this.seenInProduction
+            : seenInProduction as FlagSeenInProduction?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        state:
+            identical(state, sdkOmittedValue) ? this.state : state as FlagState,
+        tags: identical(tags, sdkOmittedValue)
+            ? this.tags
+            : tags as List<String>?,
+        typeName: identical(typeName, sdkOmittedValue)
+            ? this.typeName
+            : typeName as FlagTypeName,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        variants: identical(variants, sdkOmittedValue)
+            ? this.variants
+            : variants as List<FlagVariantsItem>,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as FlagMetadata?,
+      );
 
-  factory Flag.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Flag(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    description: json['description'] as String?,
-    environments: sdkRequired<Map<String, FlagEnvironmentsValue>>(
-      json['environments'] == null ? null : Map<String, dynamic>.from(json['environments'] as Map).map(
-        (key, value) => MapEntry(key, FlagEnvironmentsValue.fromJson(value as Map<String, dynamic>))
+  factory Flag.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Flag(
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        createdBy:
+            sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+        description: json['description'] as String?,
+        environments: sdkRequired<Map<String, FlagEnvironmentsValue>>(
+          json['environments'] == null
+              ? null
+              : Map<String, dynamic>.from(json['environments'] as Map).map(
+                  (key, value) => MapEntry(
+                      key,
+                      FlagEnvironmentsValue.fromJson(
+                          value as Map<String, dynamic>))),
+          'environments',
+        ),
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        kind: sdkRequired<FlagKind>(
+            json['kind'] != null
+                ? FlagKind.fromJson(json['kind'] as String)
+                : null,
+            'kind'),
+        maintainerIds:
+            (json['maintainerIds'] as List?)?.map((e) => e as String).toList(),
+        ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+        permanent: json['permanent'] != null
+            ? FlagPermanent.fromJson(json['permanent'] as bool)
+            : null,
+        projectId:
+            sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+        revision: sdkRequired<double>(
+            (json['revision'] as num?)?.toDouble(), 'revision'),
+        seed: sdkRequired<double>((json['seed'] as num?)?.toDouble(), 'seed'),
+        seenInProduction: json['seenInProduction'] != null
+            ? FlagSeenInProduction.fromJson(json['seenInProduction'] as bool)
+            : null,
+        slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+        state: sdkRequired<FlagState>(
+            json['state'] != null
+                ? FlagState.fromJson(json['state'] as String)
+                : null,
+            'state'),
+        tags: (json['tags'] as List?)?.map((e) => e as String).toList(),
+        typeName: sdkRequired<FlagTypeName>(
+          json['typeName'] != null
+              ? FlagTypeName.fromJson(json['typeName'] as String)
+              : null,
+          'typeName',
+        ),
+        updatedAt: sdkRequired<double>(
+            (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+        updatedBy: json['updatedBy'] as String?,
+        variants: sdkRequired<List<FlagVariantsItem>>(
+          (json['variants'] as List?)
+              ?.map((e) => FlagVariantsItem.fromJson(e as Map<String, dynamic>))
+              .toList(),
+          'variants',
+        ),
+        metadata: json['metadata'] != null
+            ? FlagMetadata.fromJson(json['metadata'] as Map<String, dynamic>)
+            : null,
       ),
-      'environments',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    kind: sdkRequired<FlagKind>(json['kind'] != null ? FlagKind.fromJson(json['kind'] as String) : null, 'kind'),
-    maintainerIds: (json['maintainerIds'] as List?)?.map((e) => e as String).toList(),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    permanent: json['permanent'] != null ? FlagPermanent.fromJson(json['permanent'] as bool) : null,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    revision: sdkRequired<double>((json['revision'] as num?)?.toDouble(), 'revision'),
-    seed: sdkRequired<double>((json['seed'] as num?)?.toDouble(), 'seed'),
-    seenInProduction: json['seenInProduction'] != null
-      ? FlagSeenInProduction.fromJson(json['seenInProduction'] as bool)
-      : null,
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    state: sdkRequired<FlagState>(json['state'] != null ? FlagState.fromJson(json['state'] as String) : null, 'state'),
-    tags: (json['tags'] as List?)?.map((e) => e as String).toList(),
-    typeName: sdkRequired<FlagTypeName>(
-      json['typeName'] != null ? FlagTypeName.fromJson(json['typeName'] as String) : null,
-      'typeName',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    updatedBy: json['updatedBy'] as String?,
-    variants: sdkRequired<List<FlagVariantsItem>>(
-      (json['variants'] as List?)?.map((e) => FlagVariantsItem.fromJson(e as Map<String, dynamic>)).toList(),
-      'variants',
-    ),
-    metadata: json['metadata'] != null ? FlagMetadata.fromJson(json['metadata'] as Map<String, dynamic>) : null,
-  ), json);
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    if (description case final value?) 'description': value,
-    'environments': environments.map((key, value) => MapEntry(key, value.toJson())),
-    'id': id,
-    'kind': kind.toJson(),
-    if (maintainerIds case final value?) 'maintainerIds': value,
-    'ownerId': ownerId,
-    if (permanent case final value?) 'permanent': value.toJson(),
-    'projectId': projectId,
-    'revision': revision,
-    'seed': seed,
-    if (seenInProduction case final value?) 'seenInProduction': value.toJson(),
-    'slug': slug,
-    'state': state.toJson(),
-    if (tags case final value?) 'tags': value,
-    'typeName': typeName.toJson(),
-    'updatedAt': updatedAt,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'variants': variants.map((item) => item.toJson()).toList(),
-    if (metadata case final value?) 'metadata': value.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        if (description case final value?) 'description': value,
+        'environments':
+            environments.map((key, value) => MapEntry(key, value.toJson())),
+        'id': id,
+        'kind': kind.toJson(),
+        if (maintainerIds case final value?) 'maintainerIds': value,
+        'ownerId': ownerId,
+        if (permanent case final value?) 'permanent': value.toJson(),
+        'projectId': projectId,
+        'revision': revision,
+        'seed': seed,
+        if (seenInProduction case final value?)
+          'seenInProduction': value.toJson(),
+        'slug': slug,
+        'state': state.toJson(),
+        if (tags case final value?) 'tags': value,
+        'typeName': typeName.toJson(),
+        'updatedAt': updatedAt,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'variants': variants.map((item) => item.toJson()).toList(),
+        if (metadata case final value?) 'metadata': value.toJson(),
+      };
 }

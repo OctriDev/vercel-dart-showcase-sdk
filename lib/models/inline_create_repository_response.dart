@@ -10,23 +10,33 @@ class CreateRepositoryResponse implements SdkJsonModel {
 
   const CreateRepositoryResponse({required this.repository});
 
-  CreateRepositoryResponse Function({VcrRepository repository}) get copyWith => _copyWith;
+  CreateRepositoryResponse Function({VcrRepository repository}) get copyWith =>
+      _copyWith;
 
-  CreateRepositoryResponse _copyWith({Object? repository = sdkOmittedValue}) => CreateRepositoryResponse(
-    repository: identical(repository, sdkOmittedValue) ? this.repository : repository as VcrRepository,
-  );
+  CreateRepositoryResponse _copyWith({Object? repository = sdkOmittedValue}) =>
+      CreateRepositoryResponse(
+        repository: identical(repository, sdkOmittedValue)
+            ? this.repository
+            : repository as VcrRepository,
+      );
 
-  factory CreateRepositoryResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateRepositoryResponse(
-    repository: sdkRequired<VcrRepository>(
-      json['repository'] != null ? VcrRepository.fromJson(json['repository'] as Map<String, dynamic>) : null,
-      'repository',
-    ),
-  ), json);
+  factory CreateRepositoryResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateRepositoryResponse(
+            repository: sdkRequired<VcrRepository>(
+              json['repository'] != null
+                  ? VcrRepository.fromJson(
+                      json['repository'] as Map<String, dynamic>)
+                  : null,
+              'repository',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'repository': repository.toJson(),
-  };
+        'repository': repository.toJson(),
+      };
 }
 
 class GetRepositoryResponse implements SdkJsonModel {
@@ -35,54 +45,74 @@ class GetRepositoryResponse implements SdkJsonModel {
 
   const GetRepositoryResponse({required this.repository});
 
-  GetRepositoryResponse Function({VcrRepository repository}) get copyWith => _copyWith;
+  GetRepositoryResponse Function({VcrRepository repository}) get copyWith =>
+      _copyWith;
 
-  GetRepositoryResponse _copyWith({Object? repository = sdkOmittedValue}) => GetRepositoryResponse(
-    repository: identical(repository, sdkOmittedValue) ? this.repository : repository as VcrRepository,
-  );
+  GetRepositoryResponse _copyWith({Object? repository = sdkOmittedValue}) =>
+      GetRepositoryResponse(
+        repository: identical(repository, sdkOmittedValue)
+            ? this.repository
+            : repository as VcrRepository,
+      );
 
-  factory GetRepositoryResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetRepositoryResponse(
-    repository: sdkRequired<VcrRepository>(
-      json['repository'] != null ? VcrRepository.fromJson(json['repository'] as Map<String, dynamic>) : null,
-      'repository',
-    ),
-  ), json);
+  factory GetRepositoryResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRepositoryResponse(
+            repository: sdkRequired<VcrRepository>(
+              json['repository'] != null
+                  ? VcrRepository.fromJson(
+                      json['repository'] as Map<String, dynamic>)
+                  : null,
+              'repository',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'repository': repository.toJson(),
-  };
+        'repository': repository.toJson(),
+      };
 }
 
 class AddRepositoryPermissionRequestBody implements SdkJsonModel {
   /// ID of a team that is granted access to a repository.
   final String? teamId;
+
   /// Slug of a team that is granted access to a repository.
   final String? teamSlug;
 
   const AddRepositoryPermissionRequestBody({this.teamId, this.teamSlug});
 
-  AddRepositoryPermissionRequestBody Function({String? teamId, String? teamSlug}) get copyWith => _copyWith;
+  AddRepositoryPermissionRequestBody Function(
+      {String? teamId, String? teamSlug}) get copyWith => _copyWith;
 
   AddRepositoryPermissionRequestBody _copyWith({
     Object? teamId = sdkOmittedValue,
     Object? teamSlug = sdkOmittedValue,
-  }) => AddRepositoryPermissionRequestBody(
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String?,
-  );
+  }) =>
+      AddRepositoryPermissionRequestBody(
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String?,
+      );
 
-  factory AddRepositoryPermissionRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddRepositoryPermissionRequestBody(
-    teamId: json['teamId'] as String?,
-    teamSlug: json['teamSlug'] as String?,
-  ), json);
+  factory AddRepositoryPermissionRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddRepositoryPermissionRequestBody(
+            teamId: json['teamId'] as String?,
+            teamSlug: json['teamSlug'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (teamId case final value?) 'teamId': value,
-    if (teamSlug case final value?) 'teamSlug': value,
-  };
+        if (teamId case final value?) 'teamId': value,
+        if (teamSlug case final value?) 'teamSlug': value,
+      };
 }
 
 class AddRepositoryPermissionResponse implements SdkJsonModel {
@@ -91,55 +121,75 @@ class AddRepositoryPermissionResponse implements SdkJsonModel {
 
   const AddRepositoryPermissionResponse({required this.permission});
 
-  AddRepositoryPermissionResponse Function({VcrRepositoryPermission permission}) get copyWith => _copyWith;
+  AddRepositoryPermissionResponse Function({VcrRepositoryPermission permission})
+      get copyWith => _copyWith;
 
-  AddRepositoryPermissionResponse _copyWith({Object? permission = sdkOmittedValue}) => AddRepositoryPermissionResponse(
-    permission: identical(permission, sdkOmittedValue) ? this.permission : permission as VcrRepositoryPermission,
-  );
+  AddRepositoryPermissionResponse _copyWith(
+          {Object? permission = sdkOmittedValue}) =>
+      AddRepositoryPermissionResponse(
+        permission: identical(permission, sdkOmittedValue)
+            ? this.permission
+            : permission as VcrRepositoryPermission,
+      );
 
   factory AddRepositoryPermissionResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddRepositoryPermissionResponse(
-    permission: sdkRequired<VcrRepositoryPermission>(
-      json['permission'] != null ? VcrRepositoryPermission.fromJson(json['permission'] as Map<String, dynamic>) : null,
-      'permission',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          AddRepositoryPermissionResponse(
+            permission: sdkRequired<VcrRepositoryPermission>(
+              json['permission'] != null
+                  ? VcrRepositoryPermission.fromJson(
+                      json['permission'] as Map<String, dynamic>)
+                  : null,
+              'permission',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'permission': permission.toJson(),
-  };
+        'permission': permission.toJson(),
+      };
 }
 
 class RemoveRepositoryPermissionRequestBody implements SdkJsonModel {
   /// ID of a team that is granted access to a repository.
   final String? teamId;
+
   /// Slug of a team that is granted access to a repository.
   final String? teamSlug;
 
   const RemoveRepositoryPermissionRequestBody({this.teamId, this.teamSlug});
 
-  RemoveRepositoryPermissionRequestBody Function({String? teamId, String? teamSlug}) get copyWith => _copyWith;
+  RemoveRepositoryPermissionRequestBody Function(
+      {String? teamId, String? teamSlug}) get copyWith => _copyWith;
 
   RemoveRepositoryPermissionRequestBody _copyWith({
     Object? teamId = sdkOmittedValue,
     Object? teamSlug = sdkOmittedValue,
-  }) => RemoveRepositoryPermissionRequestBody(
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String?,
-  );
+  }) =>
+      RemoveRepositoryPermissionRequestBody(
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String?,
+      );
 
-  factory RemoveRepositoryPermissionRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RemoveRepositoryPermissionRequestBody(
-    teamId: json['teamId'] as String?,
-    teamSlug: json['teamSlug'] as String?,
-  ), json);
+  factory RemoveRepositoryPermissionRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RemoveRepositoryPermissionRequestBody(
+            teamId: json['teamId'] as String?,
+            teamSlug: json['teamSlug'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (teamId case final value?) 'teamId': value,
-    if (teamSlug case final value?) 'teamSlug': value,
-  };
+        if (teamId case final value?) 'teamId': value,
+        if (teamSlug case final value?) 'teamSlug': value,
+      };
 }
 
 class ListRepositoryTagsResponseTagsItem implements SdkJsonModel {
@@ -195,52 +245,84 @@ class ListRepositoryTagsResponseTagsItem implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? tag = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListRepositoryTagsResponseTagsItem(
-    arch: identical(arch, sdkOmittedValue) ? this.arch : arch as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    imageId: identical(imageId, sdkOmittedValue) ? this.imageId : imageId as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as ListRepositoryTagsResponseTagsItemKind,
-    manifestDigest: identical(manifestDigest, sdkOmittedValue) ? this.manifestDigest : manifestDigest as String,
-    platform: identical(platform, sdkOmittedValue) ? this.platform : platform as String?,
-    pushedBy: identical(pushedBy, sdkOmittedValue) ? this.pushedBy : pushedBy as String?,
-    sizeInBytes: identical(sizeInBytes, sdkOmittedValue) ? this.sizeInBytes : sizeInBytes as double,
-    status: identical(status, sdkOmittedValue) ? this.status : status as ListRepositoryTagsResponseTagsItemStatus?,
-    tag: identical(tag, sdkOmittedValue) ? this.tag : tag as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      ListRepositoryTagsResponseTagsItem(
+        arch: identical(arch, sdkOmittedValue) ? this.arch : arch as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        imageId: identical(imageId, sdkOmittedValue)
+            ? this.imageId
+            : imageId as String,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as ListRepositoryTagsResponseTagsItemKind,
+        manifestDigest: identical(manifestDigest, sdkOmittedValue)
+            ? this.manifestDigest
+            : manifestDigest as String,
+        platform: identical(platform, sdkOmittedValue)
+            ? this.platform
+            : platform as String?,
+        pushedBy: identical(pushedBy, sdkOmittedValue)
+            ? this.pushedBy
+            : pushedBy as String?,
+        sizeInBytes: identical(sizeInBytes, sdkOmittedValue)
+            ? this.sizeInBytes
+            : sizeInBytes as double,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as ListRepositoryTagsResponseTagsItemStatus?,
+        tag: identical(tag, sdkOmittedValue) ? this.tag : tag as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory ListRepositoryTagsResponseTagsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListRepositoryTagsResponseTagsItem(
-    arch: json['arch'] as String?,
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    imageId: sdkRequired<String>(json['imageId'] as String?, 'imageId'),
-    kind: sdkRequired<ListRepositoryTagsResponseTagsItemKind>(
-      json['kind'] != null ? ListRepositoryTagsResponseTagsItemKind.fromJson(json['kind'] as String) : null,
-      'kind',
-    ),
-    manifestDigest: sdkRequired<String>(json['manifestDigest'] as String?, 'manifestDigest'),
-    platform: json['platform'] as String?,
-    pushedBy: json['pushedBy'] as String?,
-    sizeInBytes: sdkRequired<double>((json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
-    status: json['status'] != null ? ListRepositoryTagsResponseTagsItemStatus.fromJson(json['status'] as String) : null,
-    tag: sdkRequired<String>(json['tag'] as String?, 'tag'),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory ListRepositoryTagsResponseTagsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListRepositoryTagsResponseTagsItem(
+            arch: json['arch'] as String?,
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            imageId: sdkRequired<String>(json['imageId'] as String?, 'imageId'),
+            kind: sdkRequired<ListRepositoryTagsResponseTagsItemKind>(
+              json['kind'] != null
+                  ? ListRepositoryTagsResponseTagsItemKind.fromJson(
+                      json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            manifestDigest: sdkRequired<String>(
+                json['manifestDigest'] as String?, 'manifestDigest'),
+            platform: json['platform'] as String?,
+            pushedBy: json['pushedBy'] as String?,
+            sizeInBytes: sdkRequired<double>(
+                (json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
+            status: json['status'] != null
+                ? ListRepositoryTagsResponseTagsItemStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            tag: sdkRequired<String>(json['tag'] as String?, 'tag'),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (arch case final value?) 'arch': value,
-    'createdAt': createdAt,
-    'imageId': imageId,
-    'kind': kind.toJson(),
-    'manifestDigest': manifestDigest,
-    if (platform case final value?) 'platform': value,
-    if (pushedBy case final value?) 'pushedBy': value,
-    'sizeInBytes': sizeInBytes,
-    'status': status?.toJson(),
-    'tag': tag,
-    'updatedAt': updatedAt,
-  };
+        if (arch case final value?) 'arch': value,
+        'createdAt': createdAt,
+        'imageId': imageId,
+        'kind': kind.toJson(),
+        'manifestDigest': manifestDigest,
+        if (platform case final value?) 'platform': value,
+        if (pushedBy case final value?) 'pushedBy': value,
+        'sizeInBytes': sizeInBytes,
+        'status': status?.toJson(),
+        'tag': tag,
+        'updatedAt': updatedAt,
+      };
 }
 
 class ListRepositoryTagsResponse implements SdkJsonModel {
@@ -257,26 +339,35 @@ class ListRepositoryTagsResponse implements SdkJsonModel {
   ListRepositoryTagsResponse _copyWith({
     Object? nextCursor = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
-  }) => ListRepositoryTagsResponse(
-    nextCursor: identical(nextCursor, sdkOmittedValue) ? this.nextCursor : nextCursor as String?,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as List<ListRepositoryTagsResponseTagsItem>,
-  );
+  }) =>
+      ListRepositoryTagsResponse(
+        nextCursor: identical(nextCursor, sdkOmittedValue)
+            ? this.nextCursor
+            : nextCursor as String?,
+        tags: identical(tags, sdkOmittedValue)
+            ? this.tags
+            : tags as List<ListRepositoryTagsResponseTagsItem>,
+      );
 
-  factory ListRepositoryTagsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListRepositoryTagsResponse(
-    nextCursor: json['nextCursor'] as String?,
-    tags: sdkRequired<List<ListRepositoryTagsResponseTagsItem>>(
-      (json['tags'] as List?)?.map(
-        (e) => ListRepositoryTagsResponseTagsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'tags',
-    ),
-  ), json);
+  factory ListRepositoryTagsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListRepositoryTagsResponse(
+            nextCursor: json['nextCursor'] as String?,
+            tags: sdkRequired<List<ListRepositoryTagsResponseTagsItem>>(
+              (json['tags'] as List?)
+                  ?.map((e) => ListRepositoryTagsResponseTagsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'tags',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (nextCursor case final value?) 'nextCursor': value,
-    'tags': tags.map((item) => item.toJson()).toList(),
-  };
+        if (nextCursor case final value?) 'nextCursor': value,
+        'tags': tags.map((item) => item.toJson()).toList(),
+      };
 }
 
 class GetRepositoryTagResponse implements SdkJsonModel {
@@ -288,18 +379,26 @@ class GetRepositoryTagResponse implements SdkJsonModel {
 
   GetRepositoryTagResponse Function({VcrTag tag}) get copyWith => _copyWith;
 
-  GetRepositoryTagResponse _copyWith({Object? tag = sdkOmittedValue}) => GetRepositoryTagResponse(
-    tag: identical(tag, sdkOmittedValue) ? this.tag : tag as VcrTag,
-  );
+  GetRepositoryTagResponse _copyWith({Object? tag = sdkOmittedValue}) =>
+      GetRepositoryTagResponse(
+        tag: identical(tag, sdkOmittedValue) ? this.tag : tag as VcrTag,
+      );
 
-  factory GetRepositoryTagResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetRepositoryTagResponse(
-    tag: sdkRequired<VcrTag>(json['tag'] != null ? VcrTag.fromJson(json['tag'] as Map<String, dynamic>) : null, 'tag'),
-  ), json);
+  factory GetRepositoryTagResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRepositoryTagResponse(
+            tag: sdkRequired<VcrTag>(
+                json['tag'] != null
+                    ? VcrTag.fromJson(json['tag'] as Map<String, dynamic>)
+                    : null,
+                'tag'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'tag': tag.toJson(),
-  };
+        'tag': tag.toJson(),
+      };
 }
 
 class GetRepositoryImageResponse implements SdkJsonModel {
@@ -308,30 +407,42 @@ class GetRepositoryImageResponse implements SdkJsonModel {
 
   const GetRepositoryImageResponse({required this.image});
 
-  GetRepositoryImageResponse Function({VcrImageDetail image}) get copyWith => _copyWith;
+  GetRepositoryImageResponse Function({VcrImageDetail image}) get copyWith =>
+      _copyWith;
 
-  GetRepositoryImageResponse _copyWith({Object? image = sdkOmittedValue}) => GetRepositoryImageResponse(
-    image: identical(image, sdkOmittedValue) ? this.image : image as VcrImageDetail,
-  );
+  GetRepositoryImageResponse _copyWith({Object? image = sdkOmittedValue}) =>
+      GetRepositoryImageResponse(
+        image: identical(image, sdkOmittedValue)
+            ? this.image
+            : image as VcrImageDetail,
+      );
 
-  factory GetRepositoryImageResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetRepositoryImageResponse(
-    image: sdkRequired<VcrImageDetail>(
-      json['image'] != null ? VcrImageDetail.fromJson(json['image'] as Map<String, dynamic>) : null,
-      'image',
-    ),
-  ), json);
+  factory GetRepositoryImageResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRepositoryImageResponse(
+            image: sdkRequired<VcrImageDetail>(
+              json['image'] != null
+                  ? VcrImageDetail.fromJson(
+                      json['image'] as Map<String, dynamic>)
+                  : null,
+              'image',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'image': image.toJson(),
-  };
+        'image': image.toJson(),
+      };
 }
 
-class GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse implements SdkJsonModel {
+class GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse
+    implements SdkJsonModel {
   final String name;
   final List<String> tags;
 
-  const GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse({required this.name, required this.tags});
+  const GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse(
+      {required this.name, required this.tags});
 
   GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse Function({
     String name,
@@ -341,20 +452,27 @@ class GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse implements SdkJ
   GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse _copyWith({
     Object? name = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
-  }) => GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
-  );
+  }) =>
+      GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        tags:
+            identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
+      );
 
-  factory GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    tags: sdkRequired<List<String>>((json['tags'] as List?)?.map((e) => e as String).toList(), 'tags'),
-  ), json);
+  factory GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            tags: sdkRequired<List<String>>(
+                (json['tags'] as List?)?.map((e) => e as String).toList(),
+                'tags'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'tags': tags,
-  };
+        'name': name,
+        'tags': tags,
+      };
 }

@@ -33,69 +33,103 @@ class GetCertsResponseCertsItem implements SdkJsonModel {
     Object? createdAt = sdkOmittedValue,
     Object? expiresAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => GetCertsResponseCertsItem(
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as GetCertsResponseCertsItemAutoRenew,
-    cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      GetCertsResponseCertsItem(
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as GetCertsResponseCertsItemAutoRenew,
+        cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory GetCertsResponseCertsItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetCertsResponseCertsItem(
-    autoRenew: sdkRequired<GetCertsResponseCertsItemAutoRenew>(
-      json['autoRenew'] != null ? GetCertsResponseCertsItemAutoRenew.fromJson(json['autoRenew'] as bool) : null,
-      'autoRenew',
-    ),
-    cns: sdkRequired<List<String>>((json['cns'] as List?)?.map((e) => e as String).toList(), 'cns'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory GetCertsResponseCertsItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetCertsResponseCertsItem(
+            autoRenew: sdkRequired<GetCertsResponseCertsItemAutoRenew>(
+              json['autoRenew'] != null
+                  ? GetCertsResponseCertsItemAutoRenew.fromJson(
+                      json['autoRenew'] as bool)
+                  : null,
+              'autoRenew',
+            ),
+            cns: sdkRequired<List<String>>(
+                (json['cns'] as List?)?.map((e) => e as String).toList(),
+                'cns'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'autoRenew': autoRenew.toJson(),
-    'cns': cns,
-    'createdAt': createdAt,
-    'expiresAt': expiresAt,
-    'id': id,
-  };
+        'autoRenew': autoRenew.toJson(),
+        'cns': cns,
+        'createdAt': createdAt,
+        'expiresAt': expiresAt,
+        'id': id,
+      };
 }
 
 class GetCertsResponse implements SdkJsonModel {
   final List<GetCertsResponseCertsItem> certs;
+
   /// This object contains information related to the pagination of the current request, including the necessary
   /// parameters to get the next or previous page of data.
   final Pagination pagination;
 
   const GetCertsResponse({required this.certs, required this.pagination});
 
-  GetCertsResponse Function({List<GetCertsResponseCertsItem> certs, Pagination pagination}) get copyWith => _copyWith;
+  GetCertsResponse Function(
+      {List<GetCertsResponseCertsItem> certs,
+      Pagination pagination}) get copyWith => _copyWith;
 
   GetCertsResponse _copyWith({
     Object? certs = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => GetCertsResponse(
-    certs: identical(certs, sdkOmittedValue) ? this.certs : certs as List<GetCertsResponseCertsItem>,
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as Pagination,
-  );
+  }) =>
+      GetCertsResponse(
+        certs: identical(certs, sdkOmittedValue)
+            ? this.certs
+            : certs as List<GetCertsResponseCertsItem>,
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as Pagination,
+      );
 
-  factory GetCertsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetCertsResponse(
-    certs: sdkRequired<List<GetCertsResponseCertsItem>>(
-      (json['certs'] as List?)?.map((e) => GetCertsResponseCertsItem.fromJson(e as Map<String, dynamic>)).toList(),
-      'certs',
-    ),
-    pagination: sdkRequired<Pagination>(
-      json['pagination'] != null ? Pagination.fromJson(json['pagination'] as Map<String, dynamic>) : null,
-      'pagination',
-    ),
-  ), json);
+  factory GetCertsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetCertsResponse(
+            certs: sdkRequired<List<GetCertsResponseCertsItem>>(
+              (json['certs'] as List?)
+                  ?.map((e) => GetCertsResponseCertsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'certs',
+            ),
+            pagination: sdkRequired<Pagination>(
+              json['pagination'] != null
+                  ? Pagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'certs': certs.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'certs': certs.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 class IssueCertRequestBody implements SdkJsonModel {
@@ -106,18 +140,22 @@ class IssueCertRequestBody implements SdkJsonModel {
 
   IssueCertRequestBody Function({List<String>? cns}) get copyWith => _copyWith;
 
-  IssueCertRequestBody _copyWith({Object? cns = sdkOmittedValue}) => IssueCertRequestBody(
-    cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>?,
-  );
+  IssueCertRequestBody _copyWith({Object? cns = sdkOmittedValue}) =>
+      IssueCertRequestBody(
+        cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>?,
+      );
 
-  factory IssueCertRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(IssueCertRequestBody(
-    cns: (json['cns'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory IssueCertRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          IssueCertRequestBody(
+            cns: (json['cns'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cns case final value?) 'cns': value,
-  };
+        if (cns case final value?) 'cns': value,
+      };
 }
 
 class IssueCertResponse implements SdkJsonModel {
@@ -149,75 +187,109 @@ class IssueCertResponse implements SdkJsonModel {
     Object? createdAt = sdkOmittedValue,
     Object? expiresAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => IssueCertResponse(
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as IssueCertResponseAutoRenew,
-    cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      IssueCertResponse(
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as IssueCertResponseAutoRenew,
+        cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory IssueCertResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(IssueCertResponse(
-    autoRenew: sdkRequired<IssueCertResponseAutoRenew>(
-      json['autoRenew'] != null ? IssueCertResponseAutoRenew.fromJson(json['autoRenew'] as bool) : null,
-      'autoRenew',
-    ),
-    cns: sdkRequired<List<String>>((json['cns'] as List?)?.map((e) => e as String).toList(), 'cns'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory IssueCertResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          IssueCertResponse(
+            autoRenew: sdkRequired<IssueCertResponseAutoRenew>(
+              json['autoRenew'] != null
+                  ? IssueCertResponseAutoRenew.fromJson(
+                      json['autoRenew'] as bool)
+                  : null,
+              'autoRenew',
+            ),
+            cns: sdkRequired<List<String>>(
+                (json['cns'] as List?)?.map((e) => e as String).toList(),
+                'cns'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'autoRenew': autoRenew.toJson(),
-    'cns': cns,
-    'createdAt': createdAt,
-    'expiresAt': expiresAt,
-    'id': id,
-  };
+        'autoRenew': autoRenew.toJson(),
+        'cns': cns,
+        'createdAt': createdAt,
+        'expiresAt': expiresAt,
+        'id': id,
+      };
 }
 
 class UploadCertRequestBody implements SdkJsonModel {
   /// The certificate authority
   final String ca;
+
   /// The certificate key
   final String key;
+
   /// The certificate
   final String cert;
+
   /// Skip validation of the certificate
   final bool? skipValidation;
 
-  const UploadCertRequestBody({required this.ca, required this.key, required this.cert, this.skipValidation});
+  const UploadCertRequestBody(
+      {required this.ca,
+      required this.key,
+      required this.cert,
+      this.skipValidation});
 
-  UploadCertRequestBody Function({String ca, String key, String cert, bool? skipValidation}) get copyWith => _copyWith;
+  UploadCertRequestBody Function(
+      {String ca,
+      String key,
+      String cert,
+      bool? skipValidation}) get copyWith => _copyWith;
 
   UploadCertRequestBody _copyWith({
     Object? ca = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? cert = sdkOmittedValue,
     Object? skipValidation = sdkOmittedValue,
-  }) => UploadCertRequestBody(
-    ca: identical(ca, sdkOmittedValue) ? this.ca : ca as String,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    cert: identical(cert, sdkOmittedValue) ? this.cert : cert as String,
-    skipValidation: identical(skipValidation, sdkOmittedValue) ? this.skipValidation : skipValidation as bool?,
-  );
+  }) =>
+      UploadCertRequestBody(
+        ca: identical(ca, sdkOmittedValue) ? this.ca : ca as String,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        cert: identical(cert, sdkOmittedValue) ? this.cert : cert as String,
+        skipValidation: identical(skipValidation, sdkOmittedValue)
+            ? this.skipValidation
+            : skipValidation as bool?,
+      );
 
-  factory UploadCertRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UploadCertRequestBody(
-    ca: sdkRequired<String>(json['ca'] as String?, 'ca'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    cert: sdkRequired<String>(json['cert'] as String?, 'cert'),
-    skipValidation: json['skipValidation'] as bool?,
-  ), json);
+  factory UploadCertRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadCertRequestBody(
+            ca: sdkRequired<String>(json['ca'] as String?, 'ca'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            cert: sdkRequired<String>(json['cert'] as String?, 'cert'),
+            skipValidation: json['skipValidation'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ca': ca,
-    'key': key,
-    'cert': cert,
-    if (skipValidation case final value?) 'skipValidation': value,
-  };
+        'ca': ca,
+        'key': key,
+        'cert': cert,
+        if (skipValidation case final value?) 'skipValidation': value,
+      };
 }
 
 class UploadCertResponse implements SdkJsonModel {
@@ -249,31 +321,48 @@ class UploadCertResponse implements SdkJsonModel {
     Object? createdAt = sdkOmittedValue,
     Object? expiresAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => UploadCertResponse(
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as UploadCertResponseAutoRenew,
-    cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      UploadCertResponse(
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as UploadCertResponseAutoRenew,
+        cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UploadCertResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UploadCertResponse(
-    autoRenew: sdkRequired<UploadCertResponseAutoRenew>(
-      json['autoRenew'] != null ? UploadCertResponseAutoRenew.fromJson(json['autoRenew'] as bool) : null,
-      'autoRenew',
-    ),
-    cns: sdkRequired<List<String>>((json['cns'] as List?)?.map((e) => e as String).toList(), 'cns'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UploadCertResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadCertResponse(
+            autoRenew: sdkRequired<UploadCertResponseAutoRenew>(
+              json['autoRenew'] != null
+                  ? UploadCertResponseAutoRenew.fromJson(
+                      json['autoRenew'] as bool)
+                  : null,
+              'autoRenew',
+            ),
+            cns: sdkRequired<List<String>>(
+                (json['cns'] as List?)?.map((e) => e as String).toList(),
+                'cns'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'autoRenew': autoRenew.toJson(),
-    'cns': cns,
-    'createdAt': createdAt,
-    'expiresAt': expiresAt,
-    'id': id,
-  };
+        'autoRenew': autoRenew.toJson(),
+        'cns': cns,
+        'createdAt': createdAt,
+        'expiresAt': expiresAt,
+        'id': id,
+      };
 }

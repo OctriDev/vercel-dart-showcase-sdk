@@ -7,10 +7,13 @@ part of 'sandboxes_update.dart';
 class UpdateSandboxRequestKeepLastSnapshotsObject implements SdkJsonModel {
   /// Number of most recent snapshots to keep.
   final int count;
+
   /// Expiration time in milliseconds for kept snapshots. Falls back to snapshotExpiration.
   final UpdateSandboxRequestKeepLastSnapshotsObjectExpiration? expiration;
+
   /// Whether to immediately delete evicted snapshots. Defaults to true.
   final bool? deleteEvicted;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -31,55 +34,72 @@ class UpdateSandboxRequestKeepLastSnapshotsObject implements SdkJsonModel {
     Object? count = sdkOmittedValue,
     Object? expiration = sdkOmittedValue,
     Object? deleteEvicted = sdkOmittedValue,
-  }) => UpdateSandboxRequestKeepLastSnapshotsObject(
-    count: identical(count, sdkOmittedValue) ? this.count : count as int,
-    expiration: identical(
-      expiration,
-      sdkOmittedValue,
-    ) ? this.expiration : expiration as UpdateSandboxRequestKeepLastSnapshotsObjectExpiration?,
-    deleteEvicted: identical(deleteEvicted, sdkOmittedValue) ? this.deleteEvicted : deleteEvicted as bool?,
-    clear: clear,
-  );
+  }) =>
+      UpdateSandboxRequestKeepLastSnapshotsObject(
+        count: identical(count, sdkOmittedValue) ? this.count : count as int,
+        expiration: identical(
+          expiration,
+          sdkOmittedValue,
+        )
+            ? this.expiration
+            : expiration
+                as UpdateSandboxRequestKeepLastSnapshotsObjectExpiration?,
+        deleteEvicted: identical(deleteEvicted, sdkOmittedValue)
+            ? this.deleteEvicted
+            : deleteEvicted as bool?,
+        clear: clear,
+      );
 
-  factory UpdateSandboxRequestKeepLastSnapshotsObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSandboxRequestKeepLastSnapshotsObject(
-    count: sdkRequired<int>((json['count'] as num?)?.toInt(), 'count'),
-    expiration: json['expiration'] != null
-      ? UpdateSandboxRequestKeepLastSnapshotsObjectExpiration.fromJson(json['expiration'])
-      : null,
-    deleteEvicted: json['deleteEvicted'] as bool?,
-  ), json);
+  factory UpdateSandboxRequestKeepLastSnapshotsObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSandboxRequestKeepLastSnapshotsObject(
+            count: sdkRequired<int>((json['count'] as num?)?.toInt(), 'count'),
+            expiration: json['expiration'] != null
+                ? UpdateSandboxRequestKeepLastSnapshotsObjectExpiration
+                    .fromJson(json['expiration'])
+                : null,
+            deleteEvicted: json['deleteEvicted'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'expiration'}),
-    'count': count,
-    if (expiration case final value?) 'expiration': value.toJson(),
-    if (deleteEvicted case final value?) 'deleteEvicted': value,
-  };
+        ...sdkClearedFields(clear, const {'expiration'}),
+        'count': count,
+        if (expiration case final value?) 'expiration': value.toJson(),
+        if (deleteEvicted case final value?) 'deleteEvicted': value,
+      };
 }
 
 sealed class UpdateSandboxRequestKeepLastSnapshots extends SdkUnion {
   const UpdateSandboxRequestKeepLastSnapshots();
   factory UpdateSandboxRequestKeepLastSnapshots.fromJson(Object? json) {
-    if (json is String) { return UpdateSandboxRequestKeepLastSnapshotsString(json); }
+    if (json is String) {
+      return UpdateSandboxRequestKeepLastSnapshotsString(json);
+    }
     try {
       return UpdateSandboxRequestKeepLastSnapshotsObjectModel(
-        UpdateSandboxRequestKeepLastSnapshotsObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateSandboxRequestKeepLastSnapshotsObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateSandboxRequestKeepLastSnapshots");
+    throw FormatException(
+        "No variant matched for UpdateSandboxRequestKeepLastSnapshots");
   }
 }
 
-final class UpdateSandboxRequestKeepLastSnapshotsString extends UpdateSandboxRequestKeepLastSnapshots {
+final class UpdateSandboxRequestKeepLastSnapshotsString
+    extends UpdateSandboxRequestKeepLastSnapshots {
   final String value;
   const UpdateSandboxRequestKeepLastSnapshotsString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateSandboxRequestKeepLastSnapshotsObjectModel extends UpdateSandboxRequestKeepLastSnapshots {
+final class UpdateSandboxRequestKeepLastSnapshotsObjectModel
+    extends UpdateSandboxRequestKeepLastSnapshots {
   final UpdateSandboxRequestKeepLastSnapshotsObject value;
   const UpdateSandboxRequestKeepLastSnapshotsObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

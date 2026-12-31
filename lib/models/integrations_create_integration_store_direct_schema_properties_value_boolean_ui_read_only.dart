@@ -5,76 +5,86 @@ part of 'integrations_create_integration_store.dart';
 
 // integrations_create_integration_store domain models
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 sealed class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly();
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly.fromJson(
+      Object? json) {
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObjectModel(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithFalseModel(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithFalse.fromJson(json as bool)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithFalse
+              .fromJson(json as bool));
     } catch (_) {}
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWith(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithCreate.fromJson(json as String)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithCreate
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly"
-    );
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObjectModel
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObject
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithFalseModel
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithFalse value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithFalse
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithFalseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWith
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithCreate value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWith(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnly {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWithCreate
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanUiReadOnlyPresetWith(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,179 +5,207 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateMicrofrontendsResponseEnablePreviewFeedback {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseEnablePreviewFeedback._(this.value);
 
-  factory UpdateMicrofrontendsResponseEnablePreviewFeedback.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseEnablePreviewFeedback._(value);
+  factory UpdateMicrofrontendsResponseEnablePreviewFeedback.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseEnablePreviewFeedback._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseEnablePreviewFeedback._(false);
-  static const true_ = UpdateMicrofrontendsResponseEnablePreviewFeedback._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseEnablePreviewFeedback._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseEnablePreviewFeedback._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseEnablePreviewFeedback && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseEnablePreviewFeedback &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseEnableProductionFeedback {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseEnableProductionFeedback._(this.value);
 
-  factory UpdateMicrofrontendsResponseEnableProductionFeedback.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseEnableProductionFeedback._(value);
+  factory UpdateMicrofrontendsResponseEnableProductionFeedback.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseEnableProductionFeedback._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseEnableProductionFeedback._(false);
-  static const true_ = UpdateMicrofrontendsResponseEnableProductionFeedback._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseEnableProductionFeedback._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseEnableProductionFeedback._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseEnableProductionFeedback && other.value == value;
+      other is UpdateMicrofrontendsResponseEnableProductionFeedback &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseEnvItemDecrypted {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseEnvItemDecrypted._(this.value);
 
   factory UpdateMicrofrontendsResponseEnvItemDecrypted.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseEnvItemDecrypted._(value);
+      UpdateMicrofrontendsResponseEnvItemDecrypted._(value);
 
   static const false_ = UpdateMicrofrontendsResponseEnvItemDecrypted._(false);
   static const true_ = UpdateMicrofrontendsResponseEnvItemDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseEnvItemDecrypted && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class UpdateMicrofrontendsResponseEnvItemInternalContentHintType {
-
-  final String value;
-
-  const UpdateMicrofrontendsResponseEnvItemInternalContentHintType._(this.value);
-
-  factory UpdateMicrofrontendsResponseEnvItemInternalContentHintType.fromJson(String value) =>
-    UpdateMicrofrontendsResponseEnvItemInternalContentHintType._(value);
-
-  static const flagsSecret = UpdateMicrofrontendsResponseEnvItemInternalContentHintType._('flags-secret');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseEnvItemInternalContentHintType && other.value == value;
+      other is UpdateMicrofrontendsResponseEnvItemDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class UpdateMicrofrontendsResponseEnvItemInternalContentHintType {
+  final String value;
+
+  const UpdateMicrofrontendsResponseEnvItemInternalContentHintType._(
+      this.value);
+
+  factory UpdateMicrofrontendsResponseEnvItemInternalContentHintType.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseEnvItemInternalContentHintType._(value);
+
+  static const flagsSecret =
+      UpdateMicrofrontendsResponseEnvItemInternalContentHintType._(
+          'flags-secret');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseEnvItemInternalContentHintType &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseEnvItemType {
-
   final String value;
 
   const UpdateMicrofrontendsResponseEnvItemType._(this.value);
 
   factory UpdateMicrofrontendsResponseEnvItemType.fromJson(String value) =>
-    UpdateMicrofrontendsResponseEnvItemType._(value);
+      UpdateMicrofrontendsResponseEnvItemType._(value);
 
-  static const encrypted = UpdateMicrofrontendsResponseEnvItemType._('encrypted');
+  static const encrypted =
+      UpdateMicrofrontendsResponseEnvItemType._('encrypted');
   static const plain = UpdateMicrofrontendsResponseEnvItemType._('plain');
   static const secret = UpdateMicrofrontendsResponseEnvItemType._('secret');
-  static const sensitive = UpdateMicrofrontendsResponseEnvItemType._('sensitive');
+  static const sensitive =
+      UpdateMicrofrontendsResponseEnvItemType._('sensitive');
   static const system = UpdateMicrofrontendsResponseEnvItemType._('system');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateMicrofrontendsResponseEnvItemType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseEnvItemType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class UpdateMicrofrontendsResponseEnvItemVisibility {
-
   final String value;
 
   const UpdateMicrofrontendsResponseEnvItemVisibility._(this.value);
 
-  factory UpdateMicrofrontendsResponseEnvItemVisibility.fromJson(String value) =>
-    UpdateMicrofrontendsResponseEnvItemVisibility._(value);
+  factory UpdateMicrofrontendsResponseEnvItemVisibility.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseEnvItemVisibility._(value);
 
-  static const config = UpdateMicrofrontendsResponseEnvItemVisibility._('config');
-  static const secret = UpdateMicrofrontendsResponseEnvItemVisibility._('secret');
+  static const config =
+      UpdateMicrofrontendsResponseEnvItemVisibility._('config');
+  static const secret =
+      UpdateMicrofrontendsResponseEnvItemVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseEnvItemVisibility && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseEnvItemVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseFeaturesWebAnalytics {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseFeaturesWebAnalytics._(this.value);
 
-  factory UpdateMicrofrontendsResponseFeaturesWebAnalytics.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseFeaturesWebAnalytics._(value);
+  factory UpdateMicrofrontendsResponseFeaturesWebAnalytics.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseFeaturesWebAnalytics._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseFeaturesWebAnalytics._(false);
+  static const false_ =
+      UpdateMicrofrontendsResponseFeaturesWebAnalytics._(false);
   static const true_ = UpdateMicrofrontendsResponseFeaturesWebAnalytics._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseFeaturesWebAnalytics && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseFeaturesWebAnalytics &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseFramework {
-
   final String value;
 
   const UpdateMicrofrontendsResponseFramework._(this.value);
 
   factory UpdateMicrofrontendsResponseFramework.fromJson(String value) =>
-    UpdateMicrofrontendsResponseFramework._(value);
+      UpdateMicrofrontendsResponseFramework._(value);
 
   static const actixWeb = UpdateMicrofrontendsResponseFramework._('actix-web');
   static const angular = UpdateMicrofrontendsResponseFramework._('angular');
@@ -188,17 +216,21 @@ final class UpdateMicrofrontendsResponseFramework {
   static const brunch = UpdateMicrofrontendsResponseFramework._('brunch');
   static const bun = UpdateMicrofrontendsResponseFramework._('bun');
   static const container = UpdateMicrofrontendsResponseFramework._('container');
-  static const createReactApp = UpdateMicrofrontendsResponseFramework._('create-react-app');
+  static const createReactApp =
+      UpdateMicrofrontendsResponseFramework._('create-react-app');
   static const django = UpdateMicrofrontendsResponseFramework._('django');
-  static const docusaurus = UpdateMicrofrontendsResponseFramework._('docusaurus');
-  static const docusaurus2 = UpdateMicrofrontendsResponseFramework._('docusaurus-2');
+  static const docusaurus =
+      UpdateMicrofrontendsResponseFramework._('docusaurus');
+  static const docusaurus2 =
+      UpdateMicrofrontendsResponseFramework._('docusaurus-2');
   static const dojo = UpdateMicrofrontendsResponseFramework._('dojo');
   static const eleventy = UpdateMicrofrontendsResponseFramework._('eleventy');
   static const elysia = UpdateMicrofrontendsResponseFramework._('elysia');
   static const ember = UpdateMicrofrontendsResponseFramework._('ember');
   static const eve = UpdateMicrofrontendsResponseFramework._('eve');
   static const express = UpdateMicrofrontendsResponseFramework._('express');
-  static const factoryEve = UpdateMicrofrontendsResponseFramework._('factory-eve');
+  static const factoryEve =
+      UpdateMicrofrontendsResponseFramework._('factory-eve');
   static const fastapi = UpdateMicrofrontendsResponseFramework._('fastapi');
   static const fasthtml = UpdateMicrofrontendsResponseFramework._('fasthtml');
   static const fastify = UpdateMicrofrontendsResponseFramework._('fastify');
@@ -211,8 +243,10 @@ final class UpdateMicrofrontendsResponseFramework {
   static const hono = UpdateMicrofrontendsResponseFramework._('hono');
   static const hugo = UpdateMicrofrontendsResponseFramework._('hugo');
   static const hydrogen = UpdateMicrofrontendsResponseFramework._('hydrogen');
-  static const ionicAngular = UpdateMicrofrontendsResponseFramework._('ionic-angular');
-  static const ionicReact = UpdateMicrofrontendsResponseFramework._('ionic-react');
+  static const ionicAngular =
+      UpdateMicrofrontendsResponseFramework._('ionic-angular');
+  static const ionicReact =
+      UpdateMicrofrontendsResponseFramework._('ionic-react');
   static const jekyll = UpdateMicrofrontendsResponseFramework._('jekyll');
   static const koa = UpdateMicrofrontendsResponseFramework._('koa');
   static const mastra = UpdateMicrofrontendsResponseFramework._('mastra');
@@ -226,7 +260,8 @@ final class UpdateMicrofrontendsResponseFramework {
   static const polymer = UpdateMicrofrontendsResponseFramework._('polymer');
   static const preact = UpdateMicrofrontendsResponseFramework._('preact');
   static const python = UpdateMicrofrontendsResponseFramework._('python');
-  static const reactRouter = UpdateMicrofrontendsResponseFramework._('react-router');
+  static const reactRouter =
+      UpdateMicrofrontendsResponseFramework._('react-router');
   static const redwoodjs = UpdateMicrofrontendsResponseFramework._('redwoodjs');
   static const remix = UpdateMicrofrontendsResponseFramework._('remix');
   static const ruby = UpdateMicrofrontendsResponseFramework._('ruby');
@@ -237,15 +272,20 @@ final class UpdateMicrofrontendsResponseFramework {
   static const sapper = UpdateMicrofrontendsResponseFramework._('sapper');
   static const scully = UpdateMicrofrontendsResponseFramework._('scully');
   static const services = UpdateMicrofrontendsResponseFramework._('services');
-  static const solidstart = UpdateMicrofrontendsResponseFramework._('solidstart');
-  static const solidstart1 = UpdateMicrofrontendsResponseFramework._('solidstart-1');
+  static const solidstart =
+      UpdateMicrofrontendsResponseFramework._('solidstart');
+  static const solidstart1 =
+      UpdateMicrofrontendsResponseFramework._('solidstart-1');
   static const stencil = UpdateMicrofrontendsResponseFramework._('stencil');
   static const storybook = UpdateMicrofrontendsResponseFramework._('storybook');
   static const svelte = UpdateMicrofrontendsResponseFramework._('svelte');
   static const sveltekit = UpdateMicrofrontendsResponseFramework._('sveltekit');
-  static const sveltekit1 = UpdateMicrofrontendsResponseFramework._('sveltekit-1');
-  static const tanstackStart = UpdateMicrofrontendsResponseFramework._('tanstack-start');
-  static const tanstackStartLovable = UpdateMicrofrontendsResponseFramework._('tanstack-start-lovable');
+  static const sveltekit1 =
+      UpdateMicrofrontendsResponseFramework._('sveltekit-1');
+  static const tanstackStart =
+      UpdateMicrofrontendsResponseFramework._('tanstack-start');
+  static const tanstackStartLovable =
+      UpdateMicrofrontendsResponseFramework._('tanstack-start-lovable');
   static const umijs = UpdateMicrofrontendsResponseFramework._('umijs');
   static const vite = UpdateMicrofrontendsResponseFramework._('vite');
   static const vitepress = UpdateMicrofrontendsResponseFramework._('vitepress');
@@ -256,59 +296,70 @@ final class UpdateMicrofrontendsResponseFramework {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateMicrofrontendsResponseFramework && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseFramework && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should comment on commits
 final class UpdateMicrofrontendsResponseGitCommentsOnCommit {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseGitCommentsOnCommit._(this.value);
 
-  factory UpdateMicrofrontendsResponseGitCommentsOnCommit.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseGitCommentsOnCommit._(value);
+  factory UpdateMicrofrontendsResponseGitCommentsOnCommit.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseGitCommentsOnCommit._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseGitCommentsOnCommit._(false);
+  static const false_ =
+      UpdateMicrofrontendsResponseGitCommentsOnCommit._(false);
   static const true_ = UpdateMicrofrontendsResponseGitCommentsOnCommit._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseGitCommentsOnCommit && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should comment on PRs
 final class UpdateMicrofrontendsResponseGitCommentsOnPullRequest {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseGitCommentsOnPullRequest._(this.value);
 
-  factory UpdateMicrofrontendsResponseGitCommentsOnPullRequest.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseGitCommentsOnPullRequest._(value);
+  factory UpdateMicrofrontendsResponseGitCommentsOnPullRequest.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseGitCommentsOnPullRequest._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseGitCommentsOnPullRequest._(false);
-  static const true_ = UpdateMicrofrontendsResponseGitCommentsOnPullRequest._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseGitCommentsOnPullRequest._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseGitCommentsOnPullRequest._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseGitCommentsOnPullRequest && other.value == value;
+      other is UpdateMicrofrontendsResponseGitCommentsOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

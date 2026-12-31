@@ -11,21 +11,31 @@ class AiGatewayBudgetDefaultList implements SdkJsonModel {
 
   const AiGatewayBudgetDefaultList({required this.defaults});
 
-  AiGatewayBudgetDefaultList Function({List<AiGatewayBudgetDefault> defaults}) get copyWith => _copyWith;
+  AiGatewayBudgetDefaultList Function({List<AiGatewayBudgetDefault> defaults})
+      get copyWith => _copyWith;
 
-  AiGatewayBudgetDefaultList _copyWith({Object? defaults = sdkOmittedValue}) => AiGatewayBudgetDefaultList(
-    defaults: identical(defaults, sdkOmittedValue) ? this.defaults : defaults as List<AiGatewayBudgetDefault>,
-  );
+  AiGatewayBudgetDefaultList _copyWith({Object? defaults = sdkOmittedValue}) =>
+      AiGatewayBudgetDefaultList(
+        defaults: identical(defaults, sdkOmittedValue)
+            ? this.defaults
+            : defaults as List<AiGatewayBudgetDefault>,
+      );
 
-  factory AiGatewayBudgetDefaultList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayBudgetDefaultList(
-    defaults: sdkRequired<List<AiGatewayBudgetDefault>>(
-      (json['defaults'] as List?)?.map((e) => AiGatewayBudgetDefault.fromJson(e as Map<String, dynamic>)).toList(),
-      'defaults',
-    ),
-  ), json);
+  factory AiGatewayBudgetDefaultList.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayBudgetDefaultList(
+            defaults: sdkRequired<List<AiGatewayBudgetDefault>>(
+              (json['defaults'] as List?)
+                  ?.map((e) => AiGatewayBudgetDefault.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'defaults',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaults': defaults.map((item) => item.toJson()).toList(),
-  };
+        'defaults': defaults.map((item) => item.toJson()).toList(),
+      };
 }

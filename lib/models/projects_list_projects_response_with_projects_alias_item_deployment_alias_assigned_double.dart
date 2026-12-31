@@ -5,33 +5,39 @@ part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
 sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned
-  extends SdkUnion {
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned.fromJson(
+      Object? json) {
     if (json is num) {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedDouble(json.toDouble());
+      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedDouble(
+          json.toDouble());
     }
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedPresetModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedPreset.fromJson(json as bool)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedPreset
+              .fromJson(json as bool));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedDouble
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned {
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned {
   final double value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedPresetModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedPreset value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssigned {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedPreset
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

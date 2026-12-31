@@ -5,67 +5,88 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType {
-
   final String value;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType._(this.value);
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType._(
+      this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType.fromJson(String value) =>
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType.fromJson(
+          String value) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType
+          ._(value);
 
-  static const regex = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType._('regex');
+  static const regex =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType
+          ._('regex');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType && other.value == value;
+      other
+          is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset {
-
   final bool value;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(this.value);
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(
+      this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset.fromJson(bool value) =>
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset.fromJson(
+          bool value) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset
+          ._(value);
 
-  static const false_ = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(false);
-  static const true_ = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(true);
+  static const false_ =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset
+          ._(false);
+  static const true_ =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset && other.value == value;
+      other
+          is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType {
   all;
 
-  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType fromJson(String value) {
+  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+      fromJson(String value) {
     switch (value) {
-      case 'all': return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType.all;
-      default: throw ArgumentError(
-        'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType: $value'
-      );
+      case 'all':
+        return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+            .all;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType.all: return 'all';
+      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+            .all:
+        return 'all';
     }
   }
 
@@ -74,43 +95,55 @@ enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType {
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType {
-
   final String value;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType._(this.value);
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType._(
+      this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType.fromJson(String value) =>
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType.fromJson(
+          String value) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType
+          ._(value);
 
-  static const entity = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType._('entity');
+  static const entity =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType
+          ._('entity');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType && other.value == value;
+      other
+          is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitBaseType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType {
   split;
 
-  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType fromJson(String value) {
+  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType
+      fromJson(String value) {
     switch (value) {
-      case 'split': return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType.split;
-      default: throw ArgumentError(
-        'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType: $value'
-      );
+      case 'split':
+        return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType
+            .split;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType.split: return 'split';
+      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType
+            .split:
+        return 'split';
     }
   }
 
@@ -119,27 +152,33 @@ enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitType {
 }
 
 final class UpdateInstallationRequestNotificationObjectLevel {
-
   final String value;
 
   const UpdateInstallationRequestNotificationObjectLevel._(this.value);
 
-  factory UpdateInstallationRequestNotificationObjectLevel.fromJson(String value) =>
-    UpdateInstallationRequestNotificationObjectLevel._(value);
+  factory UpdateInstallationRequestNotificationObjectLevel.fromJson(
+          String value) =>
+      UpdateInstallationRequestNotificationObjectLevel._(value);
 
-  static const info = UpdateInstallationRequestNotificationObjectLevel._('info');
-  static const warn = UpdateInstallationRequestNotificationObjectLevel._('warn');
-  static const error = UpdateInstallationRequestNotificationObjectLevel._('error');
+  static const info =
+      UpdateInstallationRequestNotificationObjectLevel._('info');
+  static const warn =
+      UpdateInstallationRequestNotificationObjectLevel._('warn');
+  static const error =
+      UpdateInstallationRequestNotificationObjectLevel._('error');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateInstallationRequestNotificationObjectLevel && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateInstallationRequestNotificationObjectLevel &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateKmsIssuerPolicyResponseProjectGrantKind {
@@ -147,14 +186,18 @@ enum UpdateKmsIssuerPolicyResponseProjectGrantKind {
 
   static UpdateKmsIssuerPolicyResponseProjectGrantKind fromJson(String value) {
     switch (value) {
-      case 'project-grant': return UpdateKmsIssuerPolicyResponseProjectGrantKind.projectGrant;
-      default: throw ArgumentError('Unknown UpdateKmsIssuerPolicyResponseProjectGrantKind: $value');
+      case 'project-grant':
+        return UpdateKmsIssuerPolicyResponseProjectGrantKind.projectGrant;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateKmsIssuerPolicyResponseProjectGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateKmsIssuerPolicyResponseProjectGrantKind.projectGrant: return 'project-grant';
+      case UpdateKmsIssuerPolicyResponseProjectGrantKind.projectGrant:
+        return 'project-grant';
     }
   }
 
@@ -167,14 +210,18 @@ enum UpdateKmsIssuerPolicyResponseConnexGrantKind {
 
   static UpdateKmsIssuerPolicyResponseConnexGrantKind fromJson(String value) {
     switch (value) {
-      case 'connex-grant': return UpdateKmsIssuerPolicyResponseConnexGrantKind.connexGrant;
-      default: throw ArgumentError('Unknown UpdateKmsIssuerPolicyResponseConnexGrantKind: $value');
+      case 'connex-grant':
+        return UpdateKmsIssuerPolicyResponseConnexGrantKind.connexGrant;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateKmsIssuerPolicyResponseConnexGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateKmsIssuerPolicyResponseConnexGrantKind.connexGrant: return 'connex-grant';
+      case UpdateKmsIssuerPolicyResponseConnexGrantKind.connexGrant:
+        return 'connex-grant';
     }
   }
 
@@ -185,16 +232,21 @@ enum UpdateKmsIssuerPolicyResponseConnexGrantKind {
 enum UpdateKmsIssuerResponsePoliciesItemProjectGrantKind {
   projectGrant;
 
-  static UpdateKmsIssuerResponsePoliciesItemProjectGrantKind fromJson(String value) {
+  static UpdateKmsIssuerResponsePoliciesItemProjectGrantKind fromJson(
+      String value) {
     switch (value) {
-      case 'project-grant': return UpdateKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant;
-      default: throw ArgumentError('Unknown UpdateKmsIssuerResponsePoliciesItemProjectGrantKind: $value');
+      case 'project-grant':
+        return UpdateKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateKmsIssuerResponsePoliciesItemProjectGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant: return 'project-grant';
+      case UpdateKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant:
+        return 'project-grant';
     }
   }
 
@@ -205,16 +257,21 @@ enum UpdateKmsIssuerResponsePoliciesItemProjectGrantKind {
 enum UpdateKmsIssuerResponsePoliciesItemConnexGrantKind {
   connexGrant;
 
-  static UpdateKmsIssuerResponsePoliciesItemConnexGrantKind fromJson(String value) {
+  static UpdateKmsIssuerResponsePoliciesItemConnexGrantKind fromJson(
+      String value) {
     switch (value) {
-      case 'connex-grant': return UpdateKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant;
-      default: throw ArgumentError('Unknown UpdateKmsIssuerResponsePoliciesItemConnexGrantKind: $value');
+      case 'connex-grant':
+        return UpdateKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateKmsIssuerResponsePoliciesItemConnexGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant: return 'connex-grant';
+      case UpdateKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant:
+        return 'connex-grant';
     }
   }
 
@@ -223,27 +280,36 @@ enum UpdateKmsIssuerResponsePoliciesItemConnexGrantKind {
 }
 
 final class UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset._(this.value);
+  const UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset._(value);
+  factory UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset._(
+          value);
 
-  static const false_ = UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset._(false);
-  static const true_ = UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset._(
+          false);
+  static const true_ =
+      UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseAliasItemDeploymentAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseCreatorUserType {
@@ -251,14 +317,18 @@ enum UpdateMicrofrontendsResponseCreatorUserType {
 
   static UpdateMicrofrontendsResponseCreatorUserType fromJson(String value) {
     switch (value) {
-      case 'user': return UpdateMicrofrontendsResponseCreatorUserType.user;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseCreatorUserType: $value');
+      case 'user':
+        return UpdateMicrofrontendsResponseCreatorUserType.user;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseCreatorUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseCreatorUserType.user: return 'user';
+      case UpdateMicrofrontendsResponseCreatorUserType.user:
+        return 'user';
     }
   }
 
@@ -271,14 +341,18 @@ enum UpdateMicrofrontendsResponseCreatorAppType {
 
   static UpdateMicrofrontendsResponseCreatorAppType fromJson(String value) {
     switch (value) {
-      case 'app': return UpdateMicrofrontendsResponseCreatorAppType.app;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseCreatorAppType: $value');
+      case 'app':
+        return UpdateMicrofrontendsResponseCreatorAppType.app;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseCreatorAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseCreatorAppType.app: return 'app';
+      case UpdateMicrofrontendsResponseCreatorAppType.app:
+        return 'app';
     }
   }
 
@@ -289,16 +363,21 @@ enum UpdateMicrofrontendsResponseCreatorAppType {
 enum UpdateMicrofrontendsResponseCreatorIntegrationType {
   integration;
 
-  static UpdateMicrofrontendsResponseCreatorIntegrationType fromJson(String value) {
+  static UpdateMicrofrontendsResponseCreatorIntegrationType fromJson(
+      String value) {
     switch (value) {
-      case 'integration': return UpdateMicrofrontendsResponseCreatorIntegrationType.integration;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseCreatorIntegrationType: $value');
+      case 'integration':
+        return UpdateMicrofrontendsResponseCreatorIntegrationType.integration;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseCreatorIntegrationType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseCreatorIntegrationType.integration: return 'integration';
+      case UpdateMicrofrontendsResponseCreatorIntegrationType.integration:
+        return 'integration';
     }
   }
 

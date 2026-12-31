@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class EdgeCacheNamespace {
   final ClientConfig _config;
   EdgeCacheNamespace(ClientConfig config) : _config = config;
+
   /// Invalidates cache entries associated with the specified tags, marking them stale for background revalidation on
   /// the next request. Supply `projectIdOrName` to scope the operation and `tags` in the body. You can target
   /// `production` or `preview` with the optional `target` field.
@@ -107,5 +108,4 @@ class EdgeCacheNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

@@ -4,33 +4,44 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem
+    implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint? contentHint;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint?
+      contentHint;
   final double? createdAt;
   final String? createdBy;
   final List<String>? customEnvironmentIds;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted? decrypted;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted?
+      decrypted;
   final String? edgeConfigId;
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHint? internalContentHint;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHint?
+      internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget? target;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget?
+      target;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+      type;
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility? visibility;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility?
+      visibility;
   final String? vsmValue;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem({
@@ -58,32 +69,40 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEn
     this.vsmValue,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem
+      Function({
     String? comment,
     String? configurationId,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint? contentHint,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint?
+        contentHint,
     double? createdAt,
     String? createdBy,
     List<String>? customEnvironmentIds,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted? decrypted,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted?
+        decrypted,
     String? edgeConfigId,
     String? edgeConfigTokenId,
     String? gitBranch,
     String? id,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHint? internalContentHint,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHint?
+        internalContentHint,
     String key,
     String? legacyValue,
     String? sunsetSecretId,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget? target,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget?
+        target,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+        type,
     double? updatedAt,
     String? updatedBy,
     String value,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility? visibility,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility?
+        visibility,
     String? vsmValue,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem
+      _copyWith({
     Object? comment = sdkOmittedValue,
     Object? configurationId = sdkOmittedValue,
     Object? contentHint = sdkOmittedValue,
@@ -106,135 +125,190 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEn
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
     Object? vsmValue = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    )
-      ? this.contentHint
-      : contentHint as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    )
-      ? this.decrypted
-      : decrypted as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    )
-      ? this.internalContentHint
-      : internalContentHint as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    )
-      ? this.visibility
-      : visibility as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility?,
-    vsmValue: identical(vsmValue, sdkOmittedValue) ? this.vsmValue : vsmValue as String?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem(
+            comment: identical(comment, sdkOmittedValue)
+                ? this.comment
+                : comment as String?,
+            configurationId: identical(configurationId, sdkOmittedValue)
+                ? this.configurationId
+                : configurationId as String?,
+            contentHint: identical(
+              contentHint,
+              sdkOmittedValue,
+            )
+                ? this.contentHint
+                : contentHint
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint?,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            createdBy: identical(createdBy, sdkOmittedValue)
+                ? this.createdBy
+                : createdBy as String?,
+            customEnvironmentIds: identical(
+              customEnvironmentIds,
+              sdkOmittedValue,
+            )
+                ? this.customEnvironmentIds
+                : customEnvironmentIds as List<String>?,
+            decrypted: identical(
+              decrypted,
+              sdkOmittedValue,
+            )
+                ? this.decrypted
+                : decrypted
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted?,
+            edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+                ? this.edgeConfigId
+                : edgeConfigId as String?,
+            edgeConfigTokenId: identical(
+              edgeConfigTokenId,
+              sdkOmittedValue,
+            )
+                ? this.edgeConfigTokenId
+                : edgeConfigTokenId as String?,
+            gitBranch: identical(gitBranch, sdkOmittedValue)
+                ? this.gitBranch
+                : gitBranch as String?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+            internalContentHint: identical(
+              internalContentHint,
+              sdkOmittedValue,
+            )
+                ? this.internalContentHint
+                : internalContentHint
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHint?,
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+            legacyValue: identical(legacyValue, sdkOmittedValue)
+                ? this.legacyValue
+                : legacyValue as String?,
+            sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+                ? this.sunsetSecretId
+                : sunsetSecretId as String?,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double?,
+            updatedBy: identical(updatedBy, sdkOmittedValue)
+                ? this.updatedBy
+                : updatedBy as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+            visibility: identical(
+              visibility,
+              sdkOmittedValue,
+            )
+                ? this.visibility
+                : visibility
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility?,
+            vsmValue: identical(vsmValue, sdkOmittedValue)
+                ? this.vsmValue
+                : vsmValue as String?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget.fromJson(json['target'])
-      : null,
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility.fromJson(json['visibility'] as String)
-      : null,
-    vsmValue: json['vsmValue'] as String?,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint
+                    .fromJson(json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted
+                    .fromJson(json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHint
+                    .fromJson(
+                        json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget
+                    .fromJson(json['target'])
+                : null,
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility
+                    .fromJson(json['visibility'] as String)
+                : null,
+            vsmValue: json['vsmValue'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-    if (vsmValue case final value?) 'vsmValue': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+        if (vsmValue case final value?) 'vsmValue': value,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem
+    implements SdkJsonModel {
   final String bucket;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItemDefault? default_;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItemDefault?
+      default_;
   final double? supportUntil;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem({
@@ -243,46 +317,59 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIp
     this.supportUntil,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem
+      Function({
     String bucket,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItemDefault? default_,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItemDefault?
+        default_,
     double? supportUntil,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem
+      _copyWith({
     Object? bucket = sdkOmittedValue,
     Object? default_ = sdkOmittedValue,
     Object? supportUntil = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem(
-    bucket: identical(bucket, sdkOmittedValue) ? this.bucket : bucket as String,
-    default_: identical(
-      default_,
-      sdkOmittedValue,
-    )
-      ? this.default_
-      : default_ as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItemDefault?,
-    supportUntil: identical(supportUntil, sdkOmittedValue) ? this.supportUntil : supportUntil as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem(
+            bucket: identical(bucket, sdkOmittedValue)
+                ? this.bucket
+                : bucket as String,
+            default_: identical(
+              default_,
+              sdkOmittedValue,
+            )
+                ? this.default_
+                : default_
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItemDefault?,
+            supportUntil: identical(supportUntil, sdkOmittedValue)
+                ? this.supportUntil
+                : supportUntil as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem(
-    bucket: sdkRequired<String>(json['bucket'] as String?, 'bucket'),
-    default_: json['default'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItemDefault.fromJson(json['default'] as bool)
-      : null,
-    supportUntil: (json['supportUntil'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItem(
+            bucket: sdkRequired<String>(json['bucket'] as String?, 'bucket'),
+            default_: json['default'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIpBucketsItemDefault
+                    .fromJson(json['default'] as bool)
+                : null,
+            supportUntil: (json['supportUntil'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bucket': bucket,
-    if (default_ case final value?) 'default': value.toJson(),
-    if (supportUntil case final value?) 'supportUntil': value,
-  };
+        'bucket': bucket,
+        if (default_ case final value?) 'default': value.toJson(),
+        if (supportUntil case final value?) 'supportUntil': value,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String code;
   final String message;
 
@@ -291,82 +378,104 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLa
     required this.message,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError
+      Function({
     String code,
     String message,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError
+      _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError(
+            code: identical(code, sdkOmittedValue) ? this.code : code as String,
+            message: identical(message, sdkOmittedValue)
+                ? this.message
+                : message as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType
+      type;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher({
     required this.pattern,
     required this.type,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher
+      Function({
     String pattern,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType
+        type,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher
+      _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher(
+            pattern: identical(pattern, sdkOmittedValue)
+                ? this.pattern
+                : pattern as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String email;
   final String? githubLogin;
   final String? gitlabLogin;
@@ -381,7 +490,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLa
     required this.username,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator
+      Function({
     String email,
     String? githubLogin,
     String? gitlabLogin,
@@ -389,41 +499,55 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLa
     String username,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator
+      _copyWith({
     Object? email = sdkOmittedValue,
     Object? githubLogin = sdkOmittedValue,
     Object? gitlabLogin = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String?,
-    gitlabLogin: identical(gitlabLogin, sdkOmittedValue) ? this.gitlabLogin : gitlabLogin as String?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator(
+            email: identical(email, sdkOmittedValue)
+                ? this.email
+                : email as String,
+            githubLogin: identical(githubLogin, sdkOmittedValue)
+                ? this.githubLogin
+                : githubLogin as String?,
+            gitlabLogin: identical(gitlabLogin, sdkOmittedValue)
+                ? this.gitlabLogin
+                : gitlabLogin as String?,
+            uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+            username: identical(username, sdkOmittedValue)
+                ? this.username
+                : username as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    githubLogin: json['githubLogin'] as String?,
-    gitlabLogin: json['gitlabLogin'] as String?,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemCreator(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            githubLogin: json['githubLogin'] as String?,
+            gitlabLogin: json['gitlabLogin'] as String?,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    if (githubLogin case final value?) 'githubLogin': value,
-    if (gitlabLogin case final value?) 'gitlabLogin': value,
-    'uid': uid,
-    'username': username,
-  };
+        'email': email,
+        if (githubLogin case final value?) 'githubLogin': value,
+        if (gitlabLogin case final value?) 'gitlabLogin': value,
+        'uid': uid,
+        'username': username,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String aud;
   final String? customEnvironmentId;
   final String? deploymentId;
@@ -454,7 +578,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLa
     required this.sub,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims
+      Function({
     String aud,
     String? customEnvironmentId,
     String? deploymentId,
@@ -470,7 +595,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLa
     String sub,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims
+      _copyWith({
     Object? aud = sdkOmittedValue,
     Object? customEnvironmentId = sdkOmittedValue,
     Object? deploymentId = sdkOmittedValue,
@@ -484,56 +610,85 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLa
     Object? projectId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? sub = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims(
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
-    mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue) ? this.mfeGroupIds : mfeGroupIds as List<String>?,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims(
+            aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
+            customEnvironmentId: identical(
+              customEnvironmentId,
+              sdkOmittedValue,
+            )
+                ? this.customEnvironmentId
+                : customEnvironmentId as String?,
+            deploymentId: identical(deploymentId, sdkOmittedValue)
+                ? this.deploymentId
+                : deploymentId as String?,
+            environment: identical(environment, sdkOmittedValue)
+                ? this.environment
+                : environment as String,
+            iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
+            mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue)
+                ? this.mfeGroupIds
+                : mfeGroupIds as List<String>?,
+            owner: identical(owner, sdkOmittedValue)
+                ? this.owner
+                : owner as String,
+            ownerId: identical(ownerId, sdkOmittedValue)
+                ? this.ownerId
+                : ownerId as String,
+            plan:
+                identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
+            project: identical(project, sdkOmittedValue)
+                ? this.project
+                : project as String,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            scope: identical(scope, sdkOmittedValue)
+                ? this.scope
+                : scope as String,
+            sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims(
-    aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
-    customEnvironmentId: json['custom_environment_id'] as String?,
-    deploymentId: json['deployment_id'] as String?,
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
-    mfeGroupIds: (json['mfe_group_ids'] as List?)?.map((e) => e as String).toList(),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerId: sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
-    plan: json['plan'] as String?,
-    project: sdkRequired<String>(json['project'] as String?, 'project'),
-    projectId: sdkRequired<String>(json['project_id'] as String?, 'project_id'),
-    scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
-    sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLatestDeploymentsItemOidcTokenClaims(
+            aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
+            customEnvironmentId: json['custom_environment_id'] as String?,
+            deploymentId: json['deployment_id'] as String?,
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
+            mfeGroupIds: (json['mfe_group_ids'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerId:
+                sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
+            plan: json['plan'] as String?,
+            project: sdkRequired<String>(json['project'] as String?, 'project'),
+            projectId: sdkRequired<String>(
+                json['project_id'] as String?, 'project_id'),
+            scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
+            sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aud': aud,
-    if (customEnvironmentId case final value?) 'custom_environment_id': value,
-    if (deploymentId case final value?) 'deployment_id': value,
-    'environment': environment,
-    'iss': iss,
-    if (mfeGroupIds case final value?) 'mfe_group_ids': value,
-    'owner': owner,
-    'owner_id': ownerId,
-    if (plan case final value?) 'plan': value,
-    'project': project,
-    'project_id': projectId,
-    'scope': scope,
-    'sub': sub,
-  };
+        'aud': aud,
+        if (customEnvironmentId case final value?)
+          'custom_environment_id': value,
+        if (deploymentId case final value?) 'deployment_id': value,
+        'environment': environment,
+        'iss': iss,
+        if (mfeGroupIds case final value?) 'mfe_group_ids': value,
+        'owner': owner,
+        'owner_id': ownerId,
+        if (plan case final value?) 'plan': value,
+        'project': project,
+        'project_id': projectId,
+        'scope': scope,
+        'sub': sub,
+      };
 }

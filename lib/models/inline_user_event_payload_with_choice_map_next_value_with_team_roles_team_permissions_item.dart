@@ -5,347 +5,494 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem {
-
   final String value;
 
-  const UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._(this.value);
+  const UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem.fromJson(String value) =>
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._(value);
+  factory UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._(value);
 
   static const aigatewaybudgetmanager =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('AiGatewayBudgetManager');
-  static const aigatewaycredits = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('AiGatewayCredits');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayBudgetManager');
+  static const aigatewaycredits =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayCredits');
   static const aigatewaysettings =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('AiGatewaySettings');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewaySettings');
   static const aigatewaytranscriptsmanager =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('AiGatewayTranscriptsManager');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayTranscriptsManager');
   static const aigatewaytranscriptsviewer =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('AiGatewayTranscriptsViewer');
-  static const aigatewayuser = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('AiGatewayUser');
-  static const connectormanager = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('ConnectorManager');
-  static const createproject = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('CreateProject');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayTranscriptsViewer');
+  static const aigatewayuser =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayUser');
+  static const connectormanager =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('ConnectorManager');
+  static const createproject =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('CreateProject');
   static const envvariablemanager =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('EnvVariableManager');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('EnvVariableManager');
   static const environmentmanager =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('EnvironmentManager');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('EnvironmentManager');
   static const fullproductiondeployment =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('FullProductionDeployment');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('FullProductionDeployment');
   static const integrationmanager =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('IntegrationManager');
-  static const orgadmin = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('OrgAdmin');
-  static const orgviewer = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('OrgViewer');
-  static const usageviewer = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('UsageViewer');
-  static const v0builder = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('V0Builder');
-  static const v0chatter = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('V0Chatter');
-  static const v0viewer = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('V0Viewer');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('IntegrationManager');
+  static const orgadmin =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('OrgAdmin');
+  static const orgviewer =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('OrgViewer');
+  static const usageviewer =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('UsageViewer');
+  static const v0builder =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('V0Builder');
+  static const v0chatter =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('V0Chatter');
+  static const v0viewer =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('V0Viewer');
   static const workflowdecryptor =
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem._('WorkflowDecryptor');
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem
+          ._('WorkflowDecryptor');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem && other.value == value;
+      other
+          is UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamPermissionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem {
-
   final String value;
 
-  const UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._(this.value);
+  const UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem.fromJson(String value) =>
-    UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._(value);
+  factory UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._(value);
 
-  static const billing = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._('BILLING');
-  static const contributor = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._('CONTRIBUTOR');
-  static const developer = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._('DEVELOPER');
-  static const member = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._('MEMBER');
-  static const owner = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._('OWNER');
-  static const security = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._('SECURITY');
-  static const viewer = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._('VIEWER');
-  static const viewerForPlus = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem._('VIEWER_FOR_PLUS');
+  static const billing =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._('BILLING');
+  static const contributor =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._('CONTRIBUTOR');
+  static const developer =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._('DEVELOPER');
+  static const member =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._('MEMBER');
+  static const owner =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._('OWNER');
+  static const security =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._('SECURITY');
+  static const viewer =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._('VIEWER');
+  static const viewerForPlus =
+      UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem
+          ._('VIEWER_FOR_PLUS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem && other.value == value;
+      other
+          is UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRolesTeamRolesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceMapNextPreviousValuePreset {
-
   final String value;
 
   const UserEventPayloadWithChoiceMapNextPreviousValuePreset._(this.value);
 
-  factory UserEventPayloadWithChoiceMapNextPreviousValuePreset.fromJson(String value) =>
-    UserEventPayloadWithChoiceMapNextPreviousValuePreset._(value);
+  factory UserEventPayloadWithChoiceMapNextPreviousValuePreset.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._(value);
 
-  static const billing = UserEventPayloadWithChoiceMapNextPreviousValuePreset._('BILLING');
-  static const contributor = UserEventPayloadWithChoiceMapNextPreviousValuePreset._('CONTRIBUTOR');
-  static const developer = UserEventPayloadWithChoiceMapNextPreviousValuePreset._('DEVELOPER');
-  static const member = UserEventPayloadWithChoiceMapNextPreviousValuePreset._('MEMBER');
-  static const owner = UserEventPayloadWithChoiceMapNextPreviousValuePreset._('OWNER');
-  static const security = UserEventPayloadWithChoiceMapNextPreviousValuePreset._('SECURITY');
-  static const viewer = UserEventPayloadWithChoiceMapNextPreviousValuePreset._('VIEWER');
-  static const viewerForPlus = UserEventPayloadWithChoiceMapNextPreviousValuePreset._('VIEWER_FOR_PLUS');
+  static const billing =
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._('BILLING');
+  static const contributor =
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._('CONTRIBUTOR');
+  static const developer =
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._('DEVELOPER');
+  static const member =
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._('MEMBER');
+  static const owner =
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._('OWNER');
+  static const security =
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._('SECURITY');
+  static const viewer =
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._('VIEWER');
+  static const viewerForPlus =
+      UserEventPayloadWithChoiceMapNextPreviousValuePreset._('VIEWER_FOR_PLUS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceMapNextPreviousValuePreset && other.value == value;
+      other is UserEventPayloadWithChoiceMapNextPreviousValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `deploymentType` wire field.
 final class UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType._(this.value);
+  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType._(value);
+  factory UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType._('preview');
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
-      && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `oldPasswordProtection` wire field.
 final class UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset._(this.value);
+  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset._(value);
+  factory UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset._('preview');
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `deploymentType` wire field.
 final class UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType._(this.value);
+  const UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType._(value);
+  factory UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType._('preview');
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType
-      && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `passwordProtection` wire field.
 final class UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._(this.value);
+  const UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._(value);
+  factory UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._(
+          value);
 
-  static const all = UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._(
+          'all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._('preview');
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._(
+          'all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `april2026SecurityIncidentMigrationAppliedFrom` wire field.
 final class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._(this.value);
+  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._(value);
+  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._('preview');
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
-      && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `cve55182MigrationAppliedFrom` wire field.
 final class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom._(this.value);
+  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom._(value);
+  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom._('preview');
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom
-      && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `deploymentType` wire field.
 final class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType._(this.value);
+  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType._(value);
+  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType._('preview');
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `oldSsoProtection` wire field.
 final class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._(this.value);
+  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._(value);
+  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._(value);
 
-  static const all = UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._('preview');
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._(
+          'all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

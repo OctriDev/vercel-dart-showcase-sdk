@@ -8,12 +8,16 @@ part of 'user.dart';
 class ListEventType implements SdkJsonModel {
   /// Categories that group this event type with related event types.
   final List<ListEventTypeCategoriesItem> categories;
+
   /// Present only when this event type is deprecated.
   final ListEventTypeDeprecated? deprecated;
+
   /// Description of the event, visible to users in the Activity dashboard and docs.
   final String description;
+
   /// The name of the event type.
   final ListEventTypeName name;
+
   /// Event type names that supersede this deprecated event type.
   final List<ListEventTypeReplacedByItem>? replacedBy;
 
@@ -39,52 +43,77 @@ class ListEventType implements SdkJsonModel {
     Object? description = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? replacedBy = sdkOmittedValue,
-  }) => ListEventType(
-    categories: identical(
-      categories,
-      sdkOmittedValue,
-    ) ? this.categories : categories as List<ListEventTypeCategoriesItem>,
-    deprecated: identical(deprecated, sdkOmittedValue) ? this.deprecated : deprecated as ListEventTypeDeprecated?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as ListEventTypeName,
-    replacedBy: identical(
-      replacedBy,
-      sdkOmittedValue,
-    ) ? this.replacedBy : replacedBy as List<ListEventTypeReplacedByItem>?,
-  );
+  }) =>
+      ListEventType(
+        categories: identical(
+          categories,
+          sdkOmittedValue,
+        )
+            ? this.categories
+            : categories as List<ListEventTypeCategoriesItem>,
+        deprecated: identical(deprecated, sdkOmittedValue)
+            ? this.deprecated
+            : deprecated as ListEventTypeDeprecated?,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        name: identical(name, sdkOmittedValue)
+            ? this.name
+            : name as ListEventTypeName,
+        replacedBy: identical(
+          replacedBy,
+          sdkOmittedValue,
+        )
+            ? this.replacedBy
+            : replacedBy as List<ListEventTypeReplacedByItem>?,
+      );
 
-  factory ListEventType.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListEventType(
-    categories: sdkRequired<List<ListEventTypeCategoriesItem>>(
-      (json['categories'] as List?)?.map((e) => ListEventTypeCategoriesItem.fromJson(e as String)).toList(),
-      'categories',
-    ),
-    deprecated: json['deprecated'] != null ? ListEventTypeDeprecated.fromJson(json['deprecated'] as bool) : null,
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    name: sdkRequired<ListEventTypeName>(
-      json['name'] != null ? ListEventTypeName.fromJson(json['name'] as String) : null,
-      'name',
-    ),
-    replacedBy: (json['replacedBy'] as List?)?.map((e) => ListEventTypeReplacedByItem.fromJson(e as String)).toList(),
-  ), json);
+  factory ListEventType.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      ListEventType(
+        categories: sdkRequired<List<ListEventTypeCategoriesItem>>(
+          (json['categories'] as List?)
+              ?.map((e) => ListEventTypeCategoriesItem.fromJson(e as String))
+              .toList(),
+          'categories',
+        ),
+        deprecated: json['deprecated'] != null
+            ? ListEventTypeDeprecated.fromJson(json['deprecated'] as bool)
+            : null,
+        description:
+            sdkRequired<String>(json['description'] as String?, 'description'),
+        name: sdkRequired<ListEventTypeName>(
+          json['name'] != null
+              ? ListEventTypeName.fromJson(json['name'] as String)
+              : null,
+          'name',
+        ),
+        replacedBy: (json['replacedBy'] as List?)
+            ?.map((e) => ListEventTypeReplacedByItem.fromJson(e as String))
+            .toList(),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'categories': categories.map((item) => item.toJson()).toList(),
-    if (deprecated case final value?) 'deprecated': value.toJson(),
-    'description': description,
-    'name': name.toJson(),
-    if (replacedBy case final value?) 'replacedBy': value.map((item) => item.toJson()).toList(),
-  };
+        'categories': categories.map((item) => item.toJson()).toList(),
+        if (deprecated case final value?) 'deprecated': value.toJson(),
+        'description': description,
+        'name': name.toJson(),
+        if (replacedBy case final value?)
+          'replacedBy': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Required object value serialized in the `categories[]` wire field.
 class ListEventTypesResponseCategoriesItem implements SdkJsonModel {
   /// Required `string` value serialized in the `label` wire field.
   final String label;
+
   /// Required enumerated value serialized in the `name` wire field.
   final ListEventTypesResponseCategoriesItemName name;
 
-  const ListEventTypesResponseCategoriesItem({required this.label, required this.name});
+  const ListEventTypesResponseCategoriesItem(
+      {required this.label, required this.name});
 
   ListEventTypesResponseCategoriesItem Function({
     String label,
@@ -94,31 +123,41 @@ class ListEventTypesResponseCategoriesItem implements SdkJsonModel {
   ListEventTypesResponseCategoriesItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => ListEventTypesResponseCategoriesItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as ListEventTypesResponseCategoriesItemName,
-  );
+  }) =>
+      ListEventTypesResponseCategoriesItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        name: identical(name, sdkOmittedValue)
+            ? this.name
+            : name as ListEventTypesResponseCategoriesItemName,
+      );
 
-  factory ListEventTypesResponseCategoriesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListEventTypesResponseCategoriesItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    name: sdkRequired<ListEventTypesResponseCategoriesItemName>(
-      json['name'] != null ? ListEventTypesResponseCategoriesItemName.fromJson(json['name'] as String) : null,
-      'name',
-    ),
-  ), json);
+  factory ListEventTypesResponseCategoriesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListEventTypesResponseCategoriesItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            name: sdkRequired<ListEventTypesResponseCategoriesItemName>(
+              json['name'] != null
+                  ? ListEventTypesResponseCategoriesItemName.fromJson(
+                      json['name'] as String)
+                  : null,
+              'name',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    'name': name.toJson(),
-  };
+        'label': label,
+        'name': name.toJson(),
+      };
 }
 
 /// Response returned by the List Event Types endpoint.
 class ListEventTypesResponse implements SdkJsonModel {
   /// Required array value serialized in the `categories` wire field.
   final List<ListEventTypesResponseCategoriesItem> categories;
+
   /// Required array value serialized in the `types` wire field.
   final List<ListEventType> types;
 
@@ -132,30 +171,42 @@ class ListEventTypesResponse implements SdkJsonModel {
   ListEventTypesResponse _copyWith({
     Object? categories = sdkOmittedValue,
     Object? types = sdkOmittedValue,
-  }) => ListEventTypesResponse(
-    categories: identical(
-      categories,
-      sdkOmittedValue,
-    ) ? this.categories : categories as List<ListEventTypesResponseCategoriesItem>,
-    types: identical(types, sdkOmittedValue) ? this.types : types as List<ListEventType>,
-  );
+  }) =>
+      ListEventTypesResponse(
+        categories: identical(
+          categories,
+          sdkOmittedValue,
+        )
+            ? this.categories
+            : categories as List<ListEventTypesResponseCategoriesItem>,
+        types: identical(types, sdkOmittedValue)
+            ? this.types
+            : types as List<ListEventType>,
+      );
 
-  factory ListEventTypesResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListEventTypesResponse(
-    categories: sdkRequired<List<ListEventTypesResponseCategoriesItem>>(
-      (json['categories'] as List?)?.map(
-        (e) => ListEventTypesResponseCategoriesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'categories',
-    ),
-    types: sdkRequired<List<ListEventType>>(
-      (json['types'] as List?)?.map((e) => ListEventType.fromJson(e as Map<String, dynamic>)).toList(),
-      'types',
-    ),
-  ), json);
+  factory ListEventTypesResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListEventTypesResponse(
+            categories: sdkRequired<List<ListEventTypesResponseCategoriesItem>>(
+              (json['categories'] as List?)
+                  ?.map((e) => ListEventTypesResponseCategoriesItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'categories',
+            ),
+            types: sdkRequired<List<ListEventType>>(
+              (json['types'] as List?)
+                  ?.map(
+                      (e) => ListEventType.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'types',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'categories': categories.map((item) => item.toJson()).toList(),
-    'types': types.map((item) => item.toJson()).toList(),
-  };
+        'categories': categories.map((item) => item.toJson()).toList(),
+        'types': types.map((item) => item.toJson()).toList(),
+      };
 }

@@ -4,15 +4,24 @@
 part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
-class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem implements SdkJsonModel {
-  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination destination;
+class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem
+    implements SdkJsonModel {
+  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination
+      destination;
   final List<String>? env;
-  final List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem>? has;
-  final List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemMissingItem>? missing;
-  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl? respectOriginCacheControl;
+  final List<
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem>?
+      has;
+  final List<
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemMissingItem>?
+      missing;
+  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl?
+      respectOriginCacheControl;
   final String source;
   final double? statusCode;
-  final List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItem>? transforms;
+  final List<
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItem>?
+      transforms;
 
   const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem({
     required this.destination,
@@ -25,18 +34,25 @@ class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesI
     this.transforms,
   });
 
-  CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem Function({
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination destination,
+  CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem
+      Function({
+    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination
+        destination,
     List<String>? env,
-    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem>? has,
-    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemMissingItem>? missing,
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl? respectOriginCacheControl,
+    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem>?
+        has,
+    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemMissingItem>?
+        missing,
+    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl?
+        respectOriginCacheControl,
     String source,
     double? statusCode,
-    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItem>? transforms,
+    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItem>?
+        transforms,
   }) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem _copyWith({
+  CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem
+      _copyWith({
     Object? destination = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? has = sdkOmittedValue,
@@ -45,109 +61,160 @@ class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesI
     Object? source = sdkOmittedValue,
     Object? statusCode = sdkOmittedValue,
     Object? transforms = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem(
-    destination: identical(
-      destination,
-      sdkOmittedValue,
-    )
-      ? this.destination
-      : destination as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    has: identical(
-      has,
-      sdkOmittedValue,
-    ) ? this.has : has as List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem>?,
-    missing: identical(
-      missing,
-      sdkOmittedValue,
-    )
-      ? this.missing
-      : missing as List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemMissingItem>?,
-    respectOriginCacheControl: identical(
-      respectOriginCacheControl,
-      sdkOmittedValue,
-    )
-      ? this.respectOriginCacheControl
-      : respectOriginCacheControl as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-    statusCode: identical(statusCode, sdkOmittedValue) ? this.statusCode : statusCode as double?,
-    transforms: identical(
-      transforms,
-      sdkOmittedValue,
-    )
-      ? this.transforms
-      : transforms as List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItem>?,
-  );
+  }) =>
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem(
+            destination: identical(
+              destination,
+              sdkOmittedValue,
+            )
+                ? this.destination
+                : destination
+                    as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            has: identical(
+              has,
+              sdkOmittedValue,
+            )
+                ? this.has
+                : has as List<
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem>?,
+            missing: identical(
+              missing,
+              sdkOmittedValue,
+            )
+                ? this.missing
+                : missing as List<
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemMissingItem>?,
+            respectOriginCacheControl: identical(
+              respectOriginCacheControl,
+              sdkOmittedValue,
+            )
+                ? this.respectOriginCacheControl
+                : respectOriginCacheControl
+                    as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl?,
+            source: identical(source, sdkOmittedValue)
+                ? this.source
+                : source as String,
+            statusCode: identical(statusCode, sdkOmittedValue)
+                ? this.statusCode
+                : statusCode as double?,
+            transforms: identical(
+              transforms,
+              sdkOmittedValue,
+            )
+                ? this.transforms
+                : transforms as List<
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItem>?,
+          );
 
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem(
-    destination: sdkRequired<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination>(
-      json['destination'] != null
-        ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination.fromJson(json['destination'])
-        : null,
-      'destination',
-    ),
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    has: (json['has'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem.fromJson(e)
-    ).toList(),
-    missing: (json['missing'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemMissingItem.fromJson(e)
-    ).toList(),
-    respectOriginCacheControl: json['respectOriginCacheControl'] != null
-      ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl.fromJson(
-      json['respectOriginCacheControl'] as bool
-    ) : null,
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-    statusCode: (json['statusCode'] as num?)?.toDouble(),
-    transforms: (json['transforms'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem(
+            destination: sdkRequired<
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination>(
+              json['destination'] != null
+                  ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination
+                      .fromJson(json['destination'])
+                  : null,
+              'destination',
+            ),
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            has: (json['has'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem
+                        .fromJson(e))
+                .toList(),
+            missing: (json['missing'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemMissingItem
+                        .fromJson(e))
+                .toList(),
+            respectOriginCacheControl: json['respectOriginCacheControl'] != null
+                ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl
+                    .fromJson(json['respectOriginCacheControl'] as bool)
+                : null,
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+            statusCode: (json['statusCode'] as num?)?.toDouble(),
+            transforms: (json['transforms'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'destination': destination.toJson(),
-    if (env case final value?) 'env': value,
-    if (has case final value?) 'has': value.map((item) => item.toJson()).toList(),
-    if (missing case final value?) 'missing': value.map((item) => item.toJson()).toList(),
-    if (respectOriginCacheControl case final value?) 'respectOriginCacheControl': value.toJson(),
-    'source': source,
-    if (statusCode case final value?) 'statusCode': value,
-    if (transforms case final value?) 'transforms': value.map((item) => item.toJson()).toList(),
-  };
+        'destination': destination.toJson(),
+        if (env case final value?) 'env': value,
+        if (has case final value?)
+          'has': value.map((item) => item.toJson()).toList(),
+        if (missing case final value?)
+          'missing': value.map((item) => item.toJson()).toList(),
+        if (respectOriginCacheControl case final value?)
+          'respectOriginCacheControl': value.toJson(),
+        'source': source,
+        if (statusCode case final value?) 'statusCode': value,
+        if (transforms case final value?)
+          'transforms': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Services detected during build from vercel.json experimentalServices or auto-detected from project structure. Used
 /// to inject service URLs as environment variables at runtime.
-class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2 implements SdkJsonModel {
+class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2
+    implements SdkJsonModel {
   /// Caller-side bindings to other services.
-  final List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem>? bindings;
+  final List<
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem>?
+      bindings;
   final String? buildCommand;
+
   /// Builder selected by the resolver.
-  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder builder;
-  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls? cleanUrls;
+  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder
+      builder;
+  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls?
+      cleanUrls;
+
   /// Command override for `runtime: "container"` services.
   final List<String>? command;
   final String? devCommand;
+
   /// Resolved entrypoint, relative to the service root.
   final String? entrypoint;
   final String? framework;
+
   /// Function configuration scoped to this service.
-  final Map<String, CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValue>? functions;
-  final List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItem>? headers;
+  final Map<String,
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValue>?
+      functions;
+  final List<
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItem>?
+      headers;
   final String? ignoreCommand;
   final String? installCommand;
   final String name;
   final String? outputDirectory;
-  final List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItem>? redirects;
-  final List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem>? rewrites;
+  final List<
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItem>?
+      redirects;
+  final List<
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem>?
+      rewrites;
+
   /// Path to the service root, relative to the project root.
   final String root;
-  final List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>? routes;
+  final List<
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>?
+      routes;
   final String? runtime;
-  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema schema;
-  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash? trailingSlash;
+  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema
+      schema;
+  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash?
+      trailingSlash;
 
   const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2({
     this.bindings,
@@ -174,27 +241,38 @@ class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2 implemen
   });
 
   CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2 Function({
-    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem>? bindings,
+    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem>?
+        bindings,
     String? buildCommand,
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder builder,
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls? cleanUrls,
+    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder
+        builder,
+    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls?
+        cleanUrls,
     List<String>? command,
     String? devCommand,
     String? entrypoint,
     String? framework,
-    Map<String, CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValue>? functions,
-    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItem>? headers,
+    Map<String,
+            CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValue>?
+        functions,
+    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItem>?
+        headers,
     String? ignoreCommand,
     String? installCommand,
     String name,
     String? outputDirectory,
-    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItem>? redirects,
-    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem>? rewrites,
+    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItem>?
+        redirects,
+    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem>?
+        rewrites,
     String root,
-    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>? routes,
+    List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>?
+        routes,
     String? runtime,
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema schema,
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash? trailingSlash,
+    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema
+        schema,
+    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash?
+        trailingSlash,
   }) get copyWith => _copyWith;
 
   CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2 _copyWith({
@@ -219,148 +297,215 @@ class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2 implemen
     Object? runtime = sdkOmittedValue,
     Object? schema = sdkOmittedValue,
     Object? trailingSlash = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2(
-    bindings: identical(
-      bindings,
-      sdkOmittedValue,
-    )
-      ? this.bindings
-      : bindings as List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem>?,
-    buildCommand: identical(buildCommand, sdkOmittedValue) ? this.buildCommand : buildCommand as String?,
-    builder: identical(
-      builder,
-      sdkOmittedValue,
-    ) ? this.builder : builder as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder,
-    cleanUrls: identical(
-      cleanUrls,
-      sdkOmittedValue,
-    ) ? this.cleanUrls : cleanUrls as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls?,
-    command: identical(command, sdkOmittedValue) ? this.command : command as List<String>?,
-    devCommand: identical(devCommand, sdkOmittedValue) ? this.devCommand : devCommand as String?,
-    entrypoint: identical(entrypoint, sdkOmittedValue) ? this.entrypoint : entrypoint as String?,
-    framework: identical(framework, sdkOmittedValue) ? this.framework : framework as String?,
-    functions: identical(
-      functions,
-      sdkOmittedValue,
-    )
-      ? this.functions
-      : functions as Map<String, CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValue>?,
-    headers: identical(
-      headers,
-      sdkOmittedValue,
-    ) ? this.headers : headers as List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItem>?,
-    ignoreCommand: identical(ignoreCommand, sdkOmittedValue) ? this.ignoreCommand : ignoreCommand as String?,
-    installCommand: identical(installCommand, sdkOmittedValue) ? this.installCommand : installCommand as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    outputDirectory: identical(outputDirectory, sdkOmittedValue) ? this.outputDirectory : outputDirectory as String?,
-    redirects: identical(
-      redirects,
-      sdkOmittedValue,
-    )
-      ? this.redirects
-      : redirects as List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItem>?,
-    rewrites: identical(
-      rewrites,
-      sdkOmittedValue,
-    )
-      ? this.rewrites
-      : rewrites as List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem>?,
-    root: identical(root, sdkOmittedValue) ? this.root : root as String,
-    routes: identical(
-      routes,
-      sdkOmittedValue,
-    ) ? this.routes : routes as List<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>?,
-    runtime: identical(runtime, sdkOmittedValue) ? this.runtime : runtime as String?,
-    schema: identical(
-      schema,
-      sdkOmittedValue,
-    ) ? this.schema : schema as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema,
-    trailingSlash: identical(
-      trailingSlash,
-      sdkOmittedValue,
-    )
-      ? this.trailingSlash
-      : trailingSlash as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash?,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2(
+        bindings: identical(
+          bindings,
+          sdkOmittedValue,
+        )
+            ? this.bindings
+            : bindings as List<
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem>?,
+        buildCommand: identical(buildCommand, sdkOmittedValue)
+            ? this.buildCommand
+            : buildCommand as String?,
+        builder: identical(
+          builder,
+          sdkOmittedValue,
+        )
+            ? this.builder
+            : builder
+                as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder,
+        cleanUrls: identical(
+          cleanUrls,
+          sdkOmittedValue,
+        )
+            ? this.cleanUrls
+            : cleanUrls
+                as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls?,
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as List<String>?,
+        devCommand: identical(devCommand, sdkOmittedValue)
+            ? this.devCommand
+            : devCommand as String?,
+        entrypoint: identical(entrypoint, sdkOmittedValue)
+            ? this.entrypoint
+            : entrypoint as String?,
+        framework: identical(framework, sdkOmittedValue)
+            ? this.framework
+            : framework as String?,
+        functions: identical(
+          functions,
+          sdkOmittedValue,
+        )
+            ? this.functions
+            : functions as Map<String,
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValue>?,
+        headers: identical(
+          headers,
+          sdkOmittedValue,
+        )
+            ? this.headers
+            : headers as List<
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItem>?,
+        ignoreCommand: identical(ignoreCommand, sdkOmittedValue)
+            ? this.ignoreCommand
+            : ignoreCommand as String?,
+        installCommand: identical(installCommand, sdkOmittedValue)
+            ? this.installCommand
+            : installCommand as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        outputDirectory: identical(outputDirectory, sdkOmittedValue)
+            ? this.outputDirectory
+            : outputDirectory as String?,
+        redirects: identical(
+          redirects,
+          sdkOmittedValue,
+        )
+            ? this.redirects
+            : redirects as List<
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItem>?,
+        rewrites: identical(
+          rewrites,
+          sdkOmittedValue,
+        )
+            ? this.rewrites
+            : rewrites as List<
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem>?,
+        root: identical(root, sdkOmittedValue) ? this.root : root as String,
+        routes: identical(
+          routes,
+          sdkOmittedValue,
+        )
+            ? this.routes
+            : routes as List<
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>?,
+        runtime: identical(runtime, sdkOmittedValue)
+            ? this.runtime
+            : runtime as String?,
+        schema: identical(
+          schema,
+          sdkOmittedValue,
+        )
+            ? this.schema
+            : schema
+                as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema,
+        trailingSlash: identical(
+          trailingSlash,
+          sdkOmittedValue,
+        )
+            ? this.trailingSlash
+            : trailingSlash
+                as CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash?,
+      );
 
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2(
-    bindings: (json['bindings'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    buildCommand: json['buildCommand'] as String?,
-    builder: sdkRequired<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder>(
-      json['builder'] != null
-        ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder.fromJson(json['builder'] as Map<String, dynamic>)
-        : null,
-      'builder',
-    ),
-    cleanUrls: json['cleanUrls'] != null
-      ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls.fromJson(json['cleanUrls'] as bool)
-      : null,
-    command: (json['command'] as List?)?.map((e) => e as String).toList(),
-    devCommand: json['devCommand'] as String?,
-    entrypoint: json['entrypoint'] as String?,
-    framework: json['framework'] as String?,
-    functions: json['functions'] == null ? null : Map<String, dynamic>.from(json['functions'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    headers: (json['headers'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    ignoreCommand: json['ignoreCommand'] as String?,
-    installCommand: json['installCommand'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    outputDirectory: json['outputDirectory'] as String?,
-    redirects: (json['redirects'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    rewrites: (json['rewrites'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    root: sdkRequired<String>(json['root'] as String?, 'root'),
-    routes: (json['routes'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem.fromJson(e)
-    ).toList(),
-    runtime: json['runtime'] as String?,
-    schema: sdkRequired<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema>(
-      json['schema'] != null
-        ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema.fromJson(json['schema'] as String)
-        : null,
-      'schema',
-    ),
-    trailingSlash: json['trailingSlash'] != null
-      ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash.fromJson(json['trailingSlash'] as bool)
-      : null,
-  ), json);
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2(
+            bindings: (json['bindings'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            buildCommand: json['buildCommand'] as String?,
+            builder: sdkRequired<
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder>(
+              json['builder'] != null
+                  ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Builder
+                      .fromJson(json['builder'] as Map<String, dynamic>)
+                  : null,
+              'builder',
+            ),
+            cleanUrls: json['cleanUrls'] != null
+                ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls
+                    .fromJson(json['cleanUrls'] as bool)
+                : null,
+            command:
+                (json['command'] as List?)?.map((e) => e as String).toList(),
+            devCommand: json['devCommand'] as String?,
+            entrypoint: json['entrypoint'] as String?,
+            framework: json['framework'] as String?,
+            functions: json['functions'] == null
+                ? null
+                : Map<String, dynamic>.from(json['functions'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+            headers: (json['headers'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            ignoreCommand: json['ignoreCommand'] as String?,
+            installCommand: json['installCommand'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            outputDirectory: json['outputDirectory'] as String?,
+            redirects: (json['redirects'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            rewrites: (json['rewrites'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            root: sdkRequired<String>(json['root'] as String?, 'root'),
+            routes: (json['routes'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem
+                        .fromJson(e))
+                .toList(),
+            runtime: json['runtime'] as String?,
+            schema: sdkRequired<
+                CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema>(
+              json['schema'] != null
+                  ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema
+                      .fromJson(json['schema'] as String)
+                  : null,
+              'schema',
+            ),
+            trailingSlash: json['trailingSlash'] != null
+                ? CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash
+                    .fromJson(json['trailingSlash'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (bindings case final value?) 'bindings': value.map((item) => item.toJson()).toList(),
-    if (buildCommand case final value?) 'buildCommand': value,
-    'builder': builder.toJson(),
-    if (cleanUrls case final value?) 'cleanUrls': value.toJson(),
-    if (command case final value?) 'command': value,
-    if (devCommand case final value?) 'devCommand': value,
-    if (entrypoint case final value?) 'entrypoint': value,
-    if (framework case final value?) 'framework': value,
-    if (functions case final value?) 'functions': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (headers case final value?) 'headers': value.map((item) => item.toJson()).toList(),
-    if (ignoreCommand case final value?) 'ignoreCommand': value,
-    if (installCommand case final value?) 'installCommand': value,
-    'name': name,
-    if (outputDirectory case final value?) 'outputDirectory': value,
-    if (redirects case final value?) 'redirects': value.map((item) => item.toJson()).toList(),
-    if (rewrites case final value?) 'rewrites': value.map((item) => item.toJson()).toList(),
-    'root': root,
-    if (routes case final value?) 'routes': value.map((item) => item.toJson()).toList(),
-    if (runtime case final value?) 'runtime': value,
-    'schema': schema.toJson(),
-    if (trailingSlash case final value?) 'trailingSlash': value.toJson(),
-  };
+        if (bindings case final value?)
+          'bindings': value.map((item) => item.toJson()).toList(),
+        if (buildCommand case final value?) 'buildCommand': value,
+        'builder': builder.toJson(),
+        if (cleanUrls case final value?) 'cleanUrls': value.toJson(),
+        if (command case final value?) 'command': value,
+        if (devCommand case final value?) 'devCommand': value,
+        if (entrypoint case final value?) 'entrypoint': value,
+        if (framework case final value?) 'framework': value,
+        if (functions case final value?)
+          'functions': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (headers case final value?)
+          'headers': value.map((item) => item.toJson()).toList(),
+        if (ignoreCommand case final value?) 'ignoreCommand': value,
+        if (installCommand case final value?) 'installCommand': value,
+        'name': name,
+        if (outputDirectory case final value?) 'outputDirectory': value,
+        if (redirects case final value?)
+          'redirects': value.map((item) => item.toJson()).toList(),
+        if (rewrites case final value?)
+          'rewrites': value.map((item) => item.toJson()).toList(),
+        'root': root,
+        if (routes case final value?)
+          'routes': value.map((item) => item.toJson()).toList(),
+        if (runtime case final value?) 'runtime': value,
+        'schema': schema.toJson(),
+        if (trailingSlash case final value?) 'trailingSlash': value.toJson(),
+      };
 }
 
 sealed class CreateDeploymentResponseLambdasServicesItem extends SdkUnion {
@@ -368,42 +513,50 @@ sealed class CreateDeploymentResponseLambdasServicesItem extends SdkUnion {
   factory CreateDeploymentResponseLambdasServicesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CreateDeploymentResponseLambdasServicesItemExperimentalServices.fromJson(json);
+        final value =
+            CreateDeploymentResponseLambdasServicesItemExperimentalServices
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return CreateDeploymentResponseLambdasServicesItemExperimental(value);
         }
       } catch (_) {}
       try {
-        final value = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(json);
+        final value =
+            CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasServicesItemExperimentalV2(value);
+          return CreateDeploymentResponseLambdasServicesItemExperimentalV2(
+              value);
         }
       } catch (_) {}
     }
     try {
       return CreateDeploymentResponseLambdasServicesItemExperimental(
-        CreateDeploymentResponseLambdasServicesItemExperimentalServices.fromJson(json as Map<String, dynamic>)
-      );
+          CreateDeploymentResponseLambdasServicesItemExperimentalServices
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateDeploymentResponseLambdasServicesItemExperimentalV2(
-        CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(json as Map<String, dynamic>)
-      );
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateDeploymentResponseLambdasServicesItem");
+    throw FormatException(
+        "No variant matched for CreateDeploymentResponseLambdasServicesItem");
   }
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimental
-  extends CreateDeploymentResponseLambdasServicesItem {
+    extends CreateDeploymentResponseLambdasServicesItem {
   final CreateDeploymentResponseLambdasServicesItemExperimentalServices value;
   const CreateDeploymentResponseLambdasServicesItemExperimental(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalV2
-  extends CreateDeploymentResponseLambdasServicesItem {
+    extends CreateDeploymentResponseLambdasServicesItem {
   final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2 value;
   const CreateDeploymentResponseLambdasServicesItemExperimentalV2(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

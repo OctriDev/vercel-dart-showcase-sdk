@@ -13,16 +13,20 @@ class ConnectPagination implements SdkJsonModel {
 
   ConnectPagination Function({String? next}) get copyWith => _copyWith;
 
-  ConnectPagination _copyWith({Object? next = sdkOmittedValue}) => ConnectPagination(
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  ConnectPagination _copyWith({Object? next = sdkOmittedValue}) =>
+      ConnectPagination(
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
-  factory ConnectPagination.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectPagination(
-    next: json['next'] as String?,
-  ), json);
+  factory ConnectPagination.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectPagination(
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next,
-  };
+        'next': next,
+      };
 }

@@ -5,7 +5,7 @@ part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final double? expiry;
   final String src;
   final double status;
@@ -16,80 +16,100 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIn
     required this.status,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus
+      Function({
     double? expiry,
     String src,
     double status,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus
+      _copyWith({
     Object? expiry = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus(
-    expiry: identical(expiry, sdkOmittedValue) ? this.expiry : expiry as double?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus(
+            expiry: identical(expiry, sdkOmittedValue)
+                ? this.expiry
+                : expiry as double?,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String,
+            status: identical(status, sdkOmittedValue)
+                ? this.status
+                : status as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus(
-    expiry: (json['expiry'] as num?)?.toDouble(),
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    status: sdkRequired<double>((json['status'] as num?)?.toDouble(), 'status'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus(
+            expiry: (json['expiry'] as num?)?.toDouble(),
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            status: sdkRequired<double>(
+                (json['status'] as num?)?.toDouble(), 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (expiry case final value?) 'expiry': value,
-    'src': src,
-    'status': status,
-  };
+        if (expiry case final value?) 'expiry': value,
+        'src': src,
+        'status': status,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction action;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction
+      action;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate(
-    {required this.action}
-  );
+      {required this.action});
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction action
-  }) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate Function(
+      {ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction
+          action}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction,
-  );
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate
+      _copyWith({Object? action = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate(
-    action: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction>(
-      json['action'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate(
+            action: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction>(
+              json['action'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas
-  implements SdkJsonModel {
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem> has;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate mitigate;
+    implements SdkJsonModel {
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem>
+      has;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate
+      mitigate;
   final String? src;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas({
@@ -98,102 +118,129 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemIn
     this.src,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas Function({
-    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem> has,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate mitigate,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas
+      Function({
+    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem>
+        has,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate
+        mitigate,
     String? src,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas
+      _copyWith({
     Object? has = sdkOmittedValue,
     Object? mitigate = sdkOmittedValue,
     Object? src = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas(
-    has: identical(
-      has,
-      sdkOmittedValue,
-    )
-      ? this.has
-      : has as List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem>,
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    )
-      ? this.mitigate
-      : mitigate as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas(
+            has: identical(
+              has,
+              sdkOmittedValue,
+            )
+                ? this.has
+                : has as List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem>,
+            mitigate: identical(
+              mitigate,
+              sdkOmittedValue,
+            )
+                ? this.mitigate
+                : mitigate
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas(
-    has: sdkRequired<List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem>>(
-      (json['has'] as List?)?.map(
-        (e) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem.fromJson(e)
-      ).toList(),
-      'has',
-    ),
-    mitigate: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate>(
-      json['mitigate'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate.fromJson(
-        json['mitigate'] as Map<String, dynamic>
-      ) : null,
-      'mitigate',
-    ),
-    src: json['src'] as String?,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas(
+            has: sdkRequired<
+                List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem>>(
+              (json['has'] as List?)
+                  ?.map((e) =>
+                      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasHasItem
+                          .fromJson(e))
+                  .toList(),
+              'has',
+            ),
+            mitigate: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate>(
+              json['mitigate'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHasMitigate
+                      .fromJson(json['mitigate'] as Map<String, dynamic>)
+                  : null,
+              'mitigate',
+            ),
+            src: json['src'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'has': has.map((item) => item.toJson()).toList(),
-    'mitigate': mitigate.toJson(),
-    if (src case final value?) 'src': value,
-  };
+        'has': has.map((item) => item.toJson()).toList(),
+        'mitigate': mitigate.toJson(),
+        if (src case final value?) 'src': value,
+      };
 }
 
 sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem
-  extends SdkUnion {
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,49 +5,54 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CancelDeploymentResponseGitRepoGitlabOwnerType {
-
   final String value;
 
   const CancelDeploymentResponseGitRepoGitlabOwnerType._(this.value);
 
-  factory CancelDeploymentResponseGitRepoGitlabOwnerType.fromJson(String value) =>
-    CancelDeploymentResponseGitRepoGitlabOwnerType._(value);
+  factory CancelDeploymentResponseGitRepoGitlabOwnerType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitRepoGitlabOwnerType._(value);
 
   static const team = CancelDeploymentResponseGitRepoGitlabOwnerType._('team');
   static const user = CancelDeploymentResponseGitRepoGitlabOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoGitlabOwnerType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoGitlabOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitRepoGitlabPrivate {
-
   final bool value;
 
   const CancelDeploymentResponseGitRepoGitlabPrivate._(this.value);
 
   factory CancelDeploymentResponseGitRepoGitlabPrivate.fromJson(bool value) =>
-    CancelDeploymentResponseGitRepoGitlabPrivate._(value);
+      CancelDeploymentResponseGitRepoGitlabPrivate._(value);
 
   static const false_ = CancelDeploymentResponseGitRepoGitlabPrivate._(false);
   static const true_ = CancelDeploymentResponseGitRepoGitlabPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoGitlabPrivate && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoGitlabPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CancelDeploymentResponseGitRepoGitlabType {
@@ -55,14 +60,18 @@ enum CancelDeploymentResponseGitRepoGitlabType {
 
   static CancelDeploymentResponseGitRepoGitlabType fromJson(String value) {
     switch (value) {
-      case 'gitlab': return CancelDeploymentResponseGitRepoGitlabType.gitlab;
-      default: throw ArgumentError('Unknown CancelDeploymentResponseGitRepoGitlabType: $value');
+      case 'gitlab':
+        return CancelDeploymentResponseGitRepoGitlabType.gitlab;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseGitRepoGitlabType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseGitRepoGitlabType.gitlab: return 'gitlab';
+      case CancelDeploymentResponseGitRepoGitlabType.gitlab:
+        return 'gitlab';
     }
   }
 
@@ -71,49 +80,54 @@ enum CancelDeploymentResponseGitRepoGitlabType {
 }
 
 final class CancelDeploymentResponseGitRepoGithubOwnerType {
-
   final String value;
 
   const CancelDeploymentResponseGitRepoGithubOwnerType._(this.value);
 
-  factory CancelDeploymentResponseGitRepoGithubOwnerType.fromJson(String value) =>
-    CancelDeploymentResponseGitRepoGithubOwnerType._(value);
+  factory CancelDeploymentResponseGitRepoGithubOwnerType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitRepoGithubOwnerType._(value);
 
   static const team = CancelDeploymentResponseGitRepoGithubOwnerType._('team');
   static const user = CancelDeploymentResponseGitRepoGithubOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoGithubOwnerType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoGithubOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitRepoGithubPrivate {
-
   final bool value;
 
   const CancelDeploymentResponseGitRepoGithubPrivate._(this.value);
 
   factory CancelDeploymentResponseGitRepoGithubPrivate.fromJson(bool value) =>
-    CancelDeploymentResponseGitRepoGithubPrivate._(value);
+      CancelDeploymentResponseGitRepoGithubPrivate._(value);
 
   static const false_ = CancelDeploymentResponseGitRepoGithubPrivate._(false);
   static const true_ = CancelDeploymentResponseGitRepoGithubPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoGithubPrivate && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoGithubPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CancelDeploymentResponseGitRepoGithubType {
@@ -121,14 +135,18 @@ enum CancelDeploymentResponseGitRepoGithubType {
 
   static CancelDeploymentResponseGitRepoGithubType fromJson(String value) {
     switch (value) {
-      case 'github': return CancelDeploymentResponseGitRepoGithubType.github;
-      default: throw ArgumentError('Unknown CancelDeploymentResponseGitRepoGithubType: $value');
+      case 'github':
+        return CancelDeploymentResponseGitRepoGithubType.github;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseGitRepoGithubType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseGitRepoGithubType.github: return 'github';
+      case CancelDeploymentResponseGitRepoGithubType.github:
+        return 'github';
     }
   }
 
@@ -137,49 +155,58 @@ enum CancelDeploymentResponseGitRepoGithubType {
 }
 
 final class CancelDeploymentResponseGitRepoBitbucketOwnerType {
-
   final String value;
 
   const CancelDeploymentResponseGitRepoBitbucketOwnerType._(this.value);
 
-  factory CancelDeploymentResponseGitRepoBitbucketOwnerType.fromJson(String value) =>
-    CancelDeploymentResponseGitRepoBitbucketOwnerType._(value);
+  factory CancelDeploymentResponseGitRepoBitbucketOwnerType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitRepoBitbucketOwnerType._(value);
 
-  static const team = CancelDeploymentResponseGitRepoBitbucketOwnerType._('team');
-  static const user = CancelDeploymentResponseGitRepoBitbucketOwnerType._('user');
+  static const team =
+      CancelDeploymentResponseGitRepoBitbucketOwnerType._('team');
+  static const user =
+      CancelDeploymentResponseGitRepoBitbucketOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoBitbucketOwnerType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoBitbucketOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitRepoBitbucketPrivate {
-
   final bool value;
 
   const CancelDeploymentResponseGitRepoBitbucketPrivate._(this.value);
 
-  factory CancelDeploymentResponseGitRepoBitbucketPrivate.fromJson(bool value) =>
-    CancelDeploymentResponseGitRepoBitbucketPrivate._(value);
+  factory CancelDeploymentResponseGitRepoBitbucketPrivate.fromJson(
+          bool value) =>
+      CancelDeploymentResponseGitRepoBitbucketPrivate._(value);
 
-  static const false_ = CancelDeploymentResponseGitRepoBitbucketPrivate._(false);
+  static const false_ =
+      CancelDeploymentResponseGitRepoBitbucketPrivate._(false);
   static const true_ = CancelDeploymentResponseGitRepoBitbucketPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoBitbucketPrivate && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoBitbucketPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CancelDeploymentResponseGitRepoBitbucketType {
@@ -187,14 +214,18 @@ enum CancelDeploymentResponseGitRepoBitbucketType {
 
   static CancelDeploymentResponseGitRepoBitbucketType fromJson(String value) {
     switch (value) {
-      case 'bitbucket': return CancelDeploymentResponseGitRepoBitbucketType.bitbucket;
-      default: throw ArgumentError('Unknown CancelDeploymentResponseGitRepoBitbucketType: $value');
+      case 'bitbucket':
+        return CancelDeploymentResponseGitRepoBitbucketType.bitbucket;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseGitRepoBitbucketType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseGitRepoBitbucketType.bitbucket: return 'bitbucket';
+      case CancelDeploymentResponseGitRepoBitbucketType.bitbucket:
+        return 'bitbucket';
     }
   }
 
@@ -203,49 +234,54 @@ enum CancelDeploymentResponseGitRepoBitbucketType {
 }
 
 final class CancelDeploymentResponseGitRepoVercelOwnerType {
-
   final String value;
 
   const CancelDeploymentResponseGitRepoVercelOwnerType._(this.value);
 
-  factory CancelDeploymentResponseGitRepoVercelOwnerType.fromJson(String value) =>
-    CancelDeploymentResponseGitRepoVercelOwnerType._(value);
+  factory CancelDeploymentResponseGitRepoVercelOwnerType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitRepoVercelOwnerType._(value);
 
   static const team = CancelDeploymentResponseGitRepoVercelOwnerType._('team');
   static const user = CancelDeploymentResponseGitRepoVercelOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoVercelOwnerType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoVercelOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitRepoVercelPrivate {
-
   final bool value;
 
   const CancelDeploymentResponseGitRepoVercelPrivate._(this.value);
 
   factory CancelDeploymentResponseGitRepoVercelPrivate.fromJson(bool value) =>
-    CancelDeploymentResponseGitRepoVercelPrivate._(value);
+      CancelDeploymentResponseGitRepoVercelPrivate._(value);
 
   static const false_ = CancelDeploymentResponseGitRepoVercelPrivate._(false);
   static const true_ = CancelDeploymentResponseGitRepoVercelPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoVercelPrivate && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoVercelPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CancelDeploymentResponseGitRepoVercelType {
@@ -253,14 +289,18 @@ enum CancelDeploymentResponseGitRepoVercelType {
 
   static CancelDeploymentResponseGitRepoVercelType fromJson(String value) {
     switch (value) {
-      case 'vercel': return CancelDeploymentResponseGitRepoVercelType.vercel;
-      default: throw ArgumentError('Unknown CancelDeploymentResponseGitRepoVercelType: $value');
+      case 'vercel':
+        return CancelDeploymentResponseGitRepoVercelType.vercel;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseGitRepoVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseGitRepoVercelType.vercel: return 'vercel';
+      case CancelDeploymentResponseGitRepoVercelType.vercel:
+        return 'vercel';
     }
   }
 
@@ -269,25 +309,29 @@ enum CancelDeploymentResponseGitRepoVercelType {
 }
 
 final class CancelDeploymentResponseGitRepoCursorOriginOwnerType {
-
   final String value;
 
   const CancelDeploymentResponseGitRepoCursorOriginOwnerType._(this.value);
 
-  factory CancelDeploymentResponseGitRepoCursorOriginOwnerType.fromJson(String value) =>
-    CancelDeploymentResponseGitRepoCursorOriginOwnerType._(value);
+  factory CancelDeploymentResponseGitRepoCursorOriginOwnerType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitRepoCursorOriginOwnerType._(value);
 
-  static const team = CancelDeploymentResponseGitRepoCursorOriginOwnerType._('team');
-  static const user = CancelDeploymentResponseGitRepoCursorOriginOwnerType._('user');
+  static const team =
+      CancelDeploymentResponseGitRepoCursorOriginOwnerType._('team');
+  static const user =
+      CancelDeploymentResponseGitRepoCursorOriginOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitRepoCursorOriginOwnerType && other.value == value;
+      other is CancelDeploymentResponseGitRepoCursorOriginOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

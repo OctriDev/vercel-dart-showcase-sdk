@@ -4,157 +4,206 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0 value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

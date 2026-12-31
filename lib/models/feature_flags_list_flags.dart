@@ -6,7 +6,6 @@ part of 'feature_flags_list.dart';
 // feature_flags_list domain models
 /// The state of the flags to retrieve. Defaults to `active`.
 final class ListFlagsState {
-
   final String value;
 
   const ListFlagsState._(this.value);
@@ -18,10 +17,13 @@ final class ListFlagsState {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListFlagsState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListFlagsState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

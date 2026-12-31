@@ -6,13 +6,12 @@ part of 'inline.dart';
 // Inline operation models
 /// Default build machine type for new builds
 final class TeamResourceConfigBuildMachineDefault {
-
   final String value;
 
   const TeamResourceConfigBuildMachineDefault._(this.value);
 
   factory TeamResourceConfigBuildMachineDefault.fromJson(String value) =>
-    TeamResourceConfigBuildMachineDefault._(value);
+      TeamResourceConfigBuildMachineDefault._(value);
 
   static const basic = TeamResourceConfigBuildMachineDefault._('basic');
   static const elastic = TeamResourceConfigBuildMachineDefault._('elastic');
@@ -22,70 +21,78 @@ final class TeamResourceConfigBuildMachineDefault {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamResourceConfigBuildMachineDefault && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamResourceConfigBuildMachineDefault && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether every build for this team / user has elastic concurrency enabled automatically.
 final class TeamResourceConfigElasticConcurrencyEnabled {
-
   final bool value;
 
   const TeamResourceConfigElasticConcurrencyEnabled._(this.value);
 
   factory TeamResourceConfigElasticConcurrencyEnabled.fromJson(bool value) =>
-    TeamResourceConfigElasticConcurrencyEnabled._(value);
+      TeamResourceConfigElasticConcurrencyEnabled._(value);
 
   static const false_ = TeamResourceConfigElasticConcurrencyEnabled._(false);
   static const true_ = TeamResourceConfigElasticConcurrencyEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is TeamResourceConfigElasticConcurrencyEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is TeamResourceConfigElasticConcurrencyEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Controls whether directory sync events are processed. - 'SETUP': Directory connected but role mappings not yet
 /// configured. Events are acknowledged but not processed. - 'ACTIVE': Fully configured. Events are processed normally. -
 /// undefined: Legacy directory (pre-feature), treat as 'ACTIVE' for backwards compatibility.
 final class TeamSamlConnectionSyncState {
-
   final String value;
 
   const TeamSamlConnectionSyncState._(this.value);
 
-  factory TeamSamlConnectionSyncState.fromJson(String value) => TeamSamlConnectionSyncState._(value);
+  factory TeamSamlConnectionSyncState.fromJson(String value) =>
+      TeamSamlConnectionSyncState._(value);
 
   static const active = TeamSamlConnectionSyncState._('ACTIVE');
   static const setup = TeamSamlConnectionSyncState._('SETUP');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamSamlConnectionSyncState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamSamlConnectionSyncState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The default redirect URI to use after successful SAML authentication.
 final class TeamSamlDefaultRedirectUri {
-
   final String value;
 
   const TeamSamlDefaultRedirectUri._(this.value);
 
-  factory TeamSamlDefaultRedirectUri.fromJson(String value) => TeamSamlDefaultRedirectUri._(value);
+  factory TeamSamlDefaultRedirectUri.fromJson(String value) =>
+      TeamSamlDefaultRedirectUri._(value);
 
   static const v0App = TeamSamlDefaultRedirectUri._('v0.app');
   static const v0Dev = TeamSamlDefaultRedirectUri._('v0.dev');
@@ -93,42 +100,47 @@ final class TeamSamlDefaultRedirectUri {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamSamlDefaultRedirectUri && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamSamlDefaultRedirectUri && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Controls whether directory sync events are processed. - 'SETUP': Directory connected but role mappings not yet
 /// configured. Events are acknowledged but not processed. - 'ACTIVE': Fully configured. Events are processed normally. -
 /// undefined: Legacy directory (pre-feature), treat as 'ACTIVE' for backwards compatibility.
 final class TeamSamlDirectorySyncState {
-
   final String value;
 
   const TeamSamlDirectorySyncState._(this.value);
 
-  factory TeamSamlDirectorySyncState.fromJson(String value) => TeamSamlDirectorySyncState._(value);
+  factory TeamSamlDirectorySyncState.fromJson(String value) =>
+      TeamSamlDirectorySyncState._(value);
 
   static const active = TeamSamlDirectorySyncState._('ACTIVE');
   static const setup = TeamSamlDirectorySyncState._('SETUP');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamSamlDirectorySyncState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamSamlDirectorySyncState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// When `true`, interactions with the Team **must** be done with an authentication token that has been authenticated
 /// with the Team's SAML Single Sign-On provider.
 final class TeamSamlEnforced {
-
   final bool value;
 
   const TeamSamlEnforced._(this.value);
@@ -140,23 +152,25 @@ final class TeamSamlEnforced {
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamSamlEnforced && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamSamlEnforced && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Sensitive environment variable policy for this team
 final class TeamSensitiveEnvironmentVariablePolicy {
-
   final String value;
 
   const TeamSensitiveEnvironmentVariablePolicy._(this.value);
 
   factory TeamSensitiveEnvironmentVariablePolicy.fromJson(String value) =>
-    TeamSensitiveEnvironmentVariablePolicy._(value);
+      TeamSensitiveEnvironmentVariablePolicy._(value);
 
   static const default_ = TeamSensitiveEnvironmentVariablePolicy._('default');
   static const off = TeamSensitiveEnvironmentVariablePolicy._('off');
@@ -164,127 +178,149 @@ final class TeamSensitiveEnvironmentVariablePolicy {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamSensitiveEnvironmentVariablePolicy && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamSensitiveEnvironmentVariablePolicy && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class TeamStrictConnectorsEnabled {
-
   final bool value;
 
   const TeamStrictConnectorsEnabled._(this.value);
 
-  factory TeamStrictConnectorsEnabled.fromJson(bool value) => TeamStrictConnectorsEnabled._(value);
+  factory TeamStrictConnectorsEnabled.fromJson(bool value) =>
+      TeamStrictConnectorsEnabled._(value);
 
   static const false_ = TeamStrictConnectorsEnabled._(false);
   static const true_ = TeamStrictConnectorsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamStrictConnectorsEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamStrictConnectorsEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class TeamStrictDeploymentProtectionSettingsEnabled {
-
   final bool value;
 
   const TeamStrictDeploymentProtectionSettingsEnabled._(this.value);
 
   factory TeamStrictDeploymentProtectionSettingsEnabled.fromJson(bool value) =>
-    TeamStrictDeploymentProtectionSettingsEnabled._(value);
+      TeamStrictDeploymentProtectionSettingsEnabled._(value);
 
   static const false_ = TeamStrictDeploymentProtectionSettingsEnabled._(false);
   static const true_ = TeamStrictDeploymentProtectionSettingsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is TeamStrictDeploymentProtectionSettingsEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is TeamStrictDeploymentProtectionSettingsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class TeamStrictPasswordProtectionSettingsEnabled {
-
   final bool value;
 
   const TeamStrictPasswordProtectionSettingsEnabled._(this.value);
 
   factory TeamStrictPasswordProtectionSettingsEnabled.fromJson(bool value) =>
-    TeamStrictPasswordProtectionSettingsEnabled._(value);
+      TeamStrictPasswordProtectionSettingsEnabled._(value);
 
   static const false_ = TeamStrictPasswordProtectionSettingsEnabled._(false);
   static const true_ = TeamStrictPasswordProtectionSettingsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is TeamStrictPasswordProtectionSettingsEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is TeamStrictPasswordProtectionSettingsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class TeamStrictShareableLinksEnabled {
-
   final bool value;
 
   const TeamStrictShareableLinksEnabled._(this.value);
 
-  factory TeamStrictShareableLinksEnabled.fromJson(bool value) => TeamStrictShareableLinksEnabled._(value);
+  factory TeamStrictShareableLinksEnabled.fromJson(bool value) =>
+      TeamStrictShareableLinksEnabled._(value);
 
   static const false_ = TeamStrictShareableLinksEnabled._(false);
   static const true_ = TeamStrictShareableLinksEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamStrictShareableLinksEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamStrictShareableLinksEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `target` wire field.
 final class TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(
+          value);
 
-  static const preview = TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(
+          'preview');
+  static const production =
+      TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget && other.value == value;
+      other
+          is TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

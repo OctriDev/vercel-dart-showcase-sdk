@@ -14,18 +14,21 @@ import '../types.dart';
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfig> createAiGatewayVirtualModelConfig(ClientConfig config,
-    {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+Future<AiGatewayVirtualModelConfig> createAiGatewayVirtualModelConfig(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<AiGatewayVirtualModelConfig>(
           'POST', '/ai-gateway/virtual-model-configs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'createAiGatewayVirtualModelConfig',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a virtual model configuration or a page of configurations for a team. Use `ownerId` or `virtualModelSlug`
 /// to identify configurations, and `limit` and `cursor` to request a page. The response contains either a configuration
@@ -35,15 +38,15 @@ Future<AiGatewayVirtualModelConfig> createAiGatewayVirtualModelConfig(ClientConf
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetAiGatewayVirtualModelConfigResponse>
-    getAiGatewayVirtualModelConfig(ClientConfig config,
-        {String? ownerId,
-        String? virtualModelSlug,
-        int? limit,
-        String? cursor,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetAiGatewayVirtualModelConfigResponse> getAiGatewayVirtualModelConfig(
+    ClientConfig config,
+    {String? ownerId,
+    String? virtualModelSlug,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1);
   }
@@ -60,11 +63,11 @@ Future<GetAiGatewayVirtualModelConfigResponse>
             'slug': slug
           },
           operationId: 'getAiGatewayVirtualModelConfig',
-          fromJsonRaw: (value) => GetAiGatewayVirtualModelConfigResponse.fromJson(value),
+          fromJsonRaw: (value) =>
+              GetAiGatewayVirtualModelConfigResponse.fromJson(value),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a virtual model configuration. Use `teamId` or `slug` to select the team on whose behalf to make the
 /// request. A 200 response returns the configuration after the update.
@@ -73,18 +76,21 @@ Future<GetAiGatewayVirtualModelConfigResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfig> updateAiGatewayVirtualModelConfig(ClientConfig config,
-    {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+Future<AiGatewayVirtualModelConfig> updateAiGatewayVirtualModelConfig(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<AiGatewayVirtualModelConfig>(
           'PATCH', '/ai-gateway/virtual-model-configs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'updateAiGatewayVirtualModelConfig',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a virtual model configuration by its slug using a soft delete. Specify `virtualModelSlug` to identify the
 /// configuration and optionally use `ownerId`, `teamId`, or `slug` to select the owner context.
@@ -119,7 +125,6 @@ Future<void> deleteAiGatewayVirtualModelConfig(ClientConfig config,
       .data;
 }
 
-
 /// Lists virtual model configurations for a team or across teams. Use `limit` and `cursor` to retrieve a page; team
 /// results are ordered by `virtualModelSlug`, while cross-team results are ordered newest first. Set `includeArchived`
 /// to `false` to omit archived configurations.
@@ -129,15 +134,15 @@ Future<void> deleteAiGatewayVirtualModelConfig(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfigList>
-    listAiGatewayVirtualModelConfigs(ClientConfig config,
-        {String? ownerId,
-        int? limit,
-        String? cursor,
-        ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<AiGatewayVirtualModelConfigList> listAiGatewayVirtualModelConfigs(
+    ClientConfig config,
+    {String? ownerId,
+    int? limit,
+    String? cursor,
+    ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1);
   }
@@ -154,12 +159,11 @@ Future<AiGatewayVirtualModelConfigList>
             'slug': slug
           },
           operationId: 'listAiGatewayVirtualModelConfigs',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfigList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfigList.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists virtual model configurations for a team or across teams. Use `limit` and `cursor` to retrieve a page; team
 /// results are ordered by `virtualModelSlug`, while cross-team results are ordered newest first. Set `includeArchived`
@@ -171,46 +175,41 @@ Future<AiGatewayVirtualModelConfigList>
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<AiGatewayVirtualModelConfig> listAiGatewayVirtualModelConfigsPaginated(
-  ClientConfig config,
-  {
-    String? ownerId,
-    int? limit,
-    String? cursor,
-    ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listAiGatewayVirtualModelConfigsPages(
-      config,
-      ownerId: ownerId,
-      limit: limit,
-      cursor: cursor,
-      includeArchived: includeArchived,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  String? ownerId,
+  int? limit,
+  String? cursor,
+  ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listAiGatewayVirtualModelConfigsPages(
+    config,
+    ownerId: ownerId,
+    limit: limit,
+    cursor: cursor,
+    includeArchived: includeArchived,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listAiGatewayVirtualModelConfigsPaginated], each with the answer it came in.
-Stream<SdkPage<AiGatewayVirtualModelConfigList, AiGatewayVirtualModelConfig>> listAiGatewayVirtualModelConfigsPages(
-  ClientConfig config,
-  {
-    String? ownerId,
-    int? limit,
-    String? cursor,
-    ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+Stream<SdkPage<AiGatewayVirtualModelConfigList, AiGatewayVirtualModelConfig>>
+    listAiGatewayVirtualModelConfigsPages(
+  ClientConfig config, {
+  String? ownerId,
+  int? limit,
+  String? cursor,
+  ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listAiGatewayVirtualModelConfigs(
@@ -233,7 +232,6 @@ Stream<SdkPage<AiGatewayVirtualModelConfigList, AiGatewayVirtualModelConfig>> li
   }
 }
 
-
 /// Retrieves a virtual model configuration by its path slug. Use `ownerId` to scope the lookup to an owner, and
 /// `teamId` or `slug` to select the team on whose behalf to make the request. The response contains the matching VMC.
 ///
@@ -241,24 +239,25 @@ Stream<SdkPage<AiGatewayVirtualModelConfigList, AiGatewayVirtualModelConfig>> li
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfig>
-    getAiGatewayVirtualModelConfigBySlug(ClientConfig config,
-        {required String vmcSlug,
-        String? ownerId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<AiGatewayVirtualModelConfig>('GET',
+Future<AiGatewayVirtualModelConfig> getAiGatewayVirtualModelConfigBySlug(
+    ClientConfig config,
+    {required String vmcSlug,
+    String? ownerId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<AiGatewayVirtualModelConfig>(
+          'GET',
           '/ai-gateway/virtual-model-configs'
-'/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
+              '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
           query: {'ownerId': ownerId, 'teamId': teamId, 'slug': slug},
           operationId: 'getAiGatewayVirtualModelConfigBySlug',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a virtual model configuration identified by its path slug. Use `teamId` or `slug` to select the team on
 /// whose behalf to make the request. A 200 response returns the updated VMC.
@@ -267,23 +266,24 @@ Future<AiGatewayVirtualModelConfig>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfig>
-    updateAiGatewayVirtualModelConfigBySlug(ClientConfig config,
-        {required String vmcSlug,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<AiGatewayVirtualModelConfig>('PATCH',
+Future<AiGatewayVirtualModelConfig> updateAiGatewayVirtualModelConfigBySlug(
+    ClientConfig config,
+    {required String vmcSlug,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<AiGatewayVirtualModelConfig>(
+          'PATCH',
           '/ai-gateway/virtual-model-configs'
-'/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
+              '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'updateAiGatewayVirtualModelConfigBySlug',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a virtual model configuration identified by its path slug using a soft delete. Specify `vmcSlug` to select
 /// the configuration, and optionally use `ownerId`, `teamId`, or `slug` to scope the operation.
@@ -301,9 +301,10 @@ Future<void> deleteAiGatewayVirtualModelConfigBySlug(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/ai-gateway/virtual-model-configs'
-'/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
+              '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
           query: {
             'ownerId': ownerId,
@@ -318,7 +319,6 @@ Future<void> deleteAiGatewayVirtualModelConfigBySlug(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the authenticated team's active and archived AI Gateway routers. Use `ownerId` only for trusted-origin
 /// requests; public callers select their team with `teamId` or `slug`. The response contains the team's router
@@ -340,11 +340,11 @@ Future<AiGatewayRouterList> listAiGatewayRouters(ClientConfig config,
           config: config,
           query: {'ownerId': ownerId, 'teamId': teamId, 'slug': slug},
           operationId: 'listAiGatewayRouters',
-          fromJsonRaw: (value) => AiGatewayRouterList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayRouterList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a routing rule for the authenticated team. Use `teamId` or `slug` to select the team context when needed. A
 /// 201 response returns the created rule, including its identifier and configuration.
@@ -359,11 +359,11 @@ Future<AiGatewayRule> createAiGatewayRule(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'createAiGatewayRule',
-          fromJsonRaw: (value) => AiGatewayRule.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayRule.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the authenticated team's AI Gateway routing rules, ordered from oldest to newest. Use `includeDisabled` to
 /// control whether disabled rules are included, and use `limit` and `cursor` to retrieve a page of results. Paged
@@ -399,12 +399,11 @@ Future<AiGatewayRuleList> listAiGatewayRules(ClientConfig config,
             'slug': slug
           },
           operationId: 'listAiGatewayRules',
-          fromJsonRaw: (value) => AiGatewayRuleList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayRuleList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists the authenticated team's AI Gateway routing rules, ordered from oldest to newest. Use `includeDisabled` to
 /// control whether disabled rules are included, and use `limit` and `cursor` to retrieve a page of results. Paged
@@ -420,43 +419,37 @@ Future<AiGatewayRuleList> listAiGatewayRules(ClientConfig config,
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<AiGatewayRule> listAiGatewayRulesPaginated(
-  ClientConfig config,
-  {
-    ListAiGatewayRulesIncludeDisabled? includeDisabled,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listAiGatewayRulesPages(
-      config,
-      includeDisabled: includeDisabled,
-      limit: limit,
-      cursor: cursor,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  ListAiGatewayRulesIncludeDisabled? includeDisabled,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listAiGatewayRulesPages(
+    config,
+    includeDisabled: includeDisabled,
+    limit: limit,
+    cursor: cursor,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listAiGatewayRulesPaginated], each with the answer it came in.
 Stream<SdkPage<AiGatewayRuleList, AiGatewayRule>> listAiGatewayRulesPages(
-  ClientConfig config,
-  {
-    ListAiGatewayRulesIncludeDisabled? includeDisabled,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+  ClientConfig config, {
+  ListAiGatewayRulesIncludeDisabled? includeDisabled,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listAiGatewayRules(
@@ -478,7 +471,6 @@ Stream<SdkPage<AiGatewayRuleList, AiGatewayRule>> listAiGatewayRulesPages(
   }
 }
 
-
 /// Updates a routing rule's enabled state, action, or description for the authenticated team. Use `teamId` or `slug` to
 /// select the team context when needed. A 200 response returns the updated rule and its current configuration.
 ///
@@ -492,11 +484,11 @@ Future<AiGatewayRule> updateAiGatewayRule(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'updateAiGatewayRule',
-          fromJsonRaw: (value) => AiGatewayRule.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayRule.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a routing rule from the authenticated team's active rules; deletion is soft, so the rule is not necessarily
 /// permanently removed. Supply the rule's `ruleId` and use `teamId` or `slug` to select the team context when needed.
@@ -518,7 +510,6 @@ Future<void> deleteAiGatewayRule(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the authenticated team's AI Gateway budgets as a flat list, with optional filtering by scope. Use `scopeType`
 /// to filter by team, project, user, or API key, and use `limit` and `cursor` to paginate results. Paged responses
@@ -561,12 +552,11 @@ Future<AiGatewayBudgetList> listAiGatewayBudgets(ClientConfig config,
             'slug': slug
           },
           operationId: 'listAiGatewayBudgets',
-          fromJsonRaw: (value) => AiGatewayBudgetList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayBudgetList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists the authenticated team's AI Gateway budgets as a flat list, with optional filtering by scope. Use `scopeType`
 /// to filter by team, project, user, or API key, and use `limit` and `cursor` to paginate results. Paged responses
@@ -586,46 +576,40 @@ Future<AiGatewayBudgetList> listAiGatewayBudgets(ClientConfig config,
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<AiGatewayBudget> listAiGatewayBudgetsPaginated(
-  ClientConfig config,
-  {
-    ListAiGatewayBudgetsScopeType? scopeType,
-    ListAiGatewayBudgetsIncludeDefaultCovered? includeDefaultCovered,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listAiGatewayBudgetsPages(
-      config,
-      scopeType: scopeType,
-      includeDefaultCovered: includeDefaultCovered,
-      limit: limit,
-      cursor: cursor,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  ListAiGatewayBudgetsScopeType? scopeType,
+  ListAiGatewayBudgetsIncludeDefaultCovered? includeDefaultCovered,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listAiGatewayBudgetsPages(
+    config,
+    scopeType: scopeType,
+    includeDefaultCovered: includeDefaultCovered,
+    limit: limit,
+    cursor: cursor,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listAiGatewayBudgetsPaginated], each with the answer it came in.
 Stream<SdkPage<AiGatewayBudgetList, AiGatewayBudget>> listAiGatewayBudgetsPages(
-  ClientConfig config,
-  {
-    ListAiGatewayBudgetsScopeType? scopeType,
-    ListAiGatewayBudgetsIncludeDefaultCovered? includeDefaultCovered,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+  ClientConfig config, {
+  ListAiGatewayBudgetsScopeType? scopeType,
+  ListAiGatewayBudgetsIncludeDefaultCovered? includeDefaultCovered,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listAiGatewayBudgets(
@@ -647,7 +631,6 @@ Stream<SdkPage<AiGatewayBudgetList, AiGatewayBudget>> listAiGatewayBudgetsPages(
     sdkCursor = sdkNext;
   }
 }
-
 
 /// Creates or updates an AI Gateway budget for a team, project, or user scope. Supply `scopeType` and `limitAmount`,
 /// and include `projectId` or `userId` when the selected scope requires it. The response contains the saved budget and
@@ -687,11 +670,11 @@ Future<AiGatewayBudget> upsertAiGatewayBudget(ClientConfig config,
             'alertThresholds': SdkUtils.optional(alertThresholds)
           },
           operationId: 'upsertAiGatewayBudget',
-          fromJsonRaw: (value) => AiGatewayBudget.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayBudget.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Archives an AI Gateway budget for a team, project, or user scope. Set `scopeType` and include `projectId` or
 /// `userId` when the selected scope requires it. The response returns the archived budget and its current
@@ -721,11 +704,11 @@ Future<AiGatewayBudget> archiveAiGatewayBudget(ClientConfig config,
             'slug': slug
           },
           operationId: 'archiveAiGatewayBudget',
-          fromJsonRaw: (value) => AiGatewayBudget.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayBudget.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the authenticated team's AI Gateway budget defaults as a flat list, with one entry for each scope that has a
 /// default. An empty `defaults` array is a normal result when no defaults are configured. Use `teamId` or `slug` to
@@ -736,18 +719,21 @@ Future<AiGatewayBudget> archiveAiGatewayBudget(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayBudgetDefaultList> listAiGatewayBudgetDefaults(ClientConfig config,
-    {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+Future<AiGatewayBudgetDefaultList> listAiGatewayBudgetDefaults(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<AiGatewayBudgetDefaultList>(
           'GET', '/ai-gateway/budgets/defaults/list',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listAiGatewayBudgetDefaults',
-          fromJsonRaw: (value) => AiGatewayBudgetDefaultList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayBudgetDefaultList.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates or updates an AI Gateway budget default for one scope. Supply `scopeType` and `limitAmount`; only team
 /// owners and admins have authority to manage these defaults. The response returns the saved default configuration.
@@ -763,7 +749,8 @@ Future<AiGatewayBudgetDefault> upsertAiGatewayBudgetDefault(ClientConfig config,
     String? teamId,
     String? slug,
     UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod? refreshPeriod,
-    List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>? alertThresholds,
+    List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>?
+        alertThresholds,
     RequestOptions? requestOptions}) async {
   validateRange('limitAmount', limitAmount, min: 1);
 
@@ -778,11 +765,11 @@ Future<AiGatewayBudgetDefault> upsertAiGatewayBudgetDefault(ClientConfig config,
             'alertThresholds': SdkUtils.optional(alertThresholds)
           },
           operationId: 'upsertAiGatewayBudgetDefault',
-          fromJsonRaw: (value) => AiGatewayBudgetDefault.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayBudgetDefault.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an AI Gateway budget default for one scope by archiving it. Set `scopeType` to identify the scope; only team
 /// owners and admins have authority to manage budget defaults. A 204 response confirms the default was archived.

@@ -7,41 +7,52 @@ part of 'deployments_cancel_deployment_response.dart';
 class CancelDeploymentResponseAtprotoWithEnabledFalse implements SdkJsonModel {
   final CancelDeploymentResponseAtprotoWithEnabledFalseEnabled enabled;
 
-  const CancelDeploymentResponseAtprotoWithEnabledFalse({required this.enabled});
+  const CancelDeploymentResponseAtprotoWithEnabledFalse(
+      {required this.enabled});
 
-  CancelDeploymentResponseAtprotoWithEnabledFalse Function({
-    CancelDeploymentResponseAtprotoWithEnabledFalseEnabled enabled
-  }) get copyWith => _copyWith;
+  CancelDeploymentResponseAtprotoWithEnabledFalse Function(
+          {CancelDeploymentResponseAtprotoWithEnabledFalseEnabled enabled})
+      get copyWith => _copyWith;
 
   CancelDeploymentResponseAtprotoWithEnabledFalse _copyWith(
-    {Object? enabled = sdkOmittedValue}
-  ) => CancelDeploymentResponseAtprotoWithEnabledFalse(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as CancelDeploymentResponseAtprotoWithEnabledFalseEnabled,
-  );
+          {Object? enabled = sdkOmittedValue}) =>
+      CancelDeploymentResponseAtprotoWithEnabledFalse(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as CancelDeploymentResponseAtprotoWithEnabledFalseEnabled,
+      );
 
-  factory CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseAtprotoWithEnabledFalse(
-    enabled: sdkRequired<CancelDeploymentResponseAtprotoWithEnabledFalseEnabled>(
-      json['enabled'] != null
-        ? CancelDeploymentResponseAtprotoWithEnabledFalseEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-  ), json);
+  factory CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseAtprotoWithEnabledFalse(
+            enabled: sdkRequired<
+                CancelDeploymentResponseAtprotoWithEnabledFalseEnabled>(
+              json['enabled'] != null
+                  ? CancelDeploymentResponseAtprotoWithEnabledFalseEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-  };
+        'enabled': enabled.toJson(),
+      };
 }
 
-class CancelDeploymentResponseAtprotoWithSubscriptionSubscription implements SdkJsonModel {
+class CancelDeploymentResponseAtprotoWithSubscriptionSubscription
+    implements SdkJsonModel {
   final List<String> collections;
   final List<String>? dids;
-  final List<CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem>? kinds;
+  final List<
+          CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem>?
+      kinds;
   final String path;
 
   const CancelDeploymentResponseAtprotoWithSubscriptionSubscription({
@@ -54,7 +65,8 @@ class CancelDeploymentResponseAtprotoWithSubscriptionSubscription implements Sdk
   CancelDeploymentResponseAtprotoWithSubscriptionSubscription Function({
     List<String> collections,
     List<String>? dids,
-    List<CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem>? kinds,
+    List<CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem>?
+        kinds,
     String path,
   }) get copyWith => _copyWith;
 
@@ -63,43 +75,59 @@ class CancelDeploymentResponseAtprotoWithSubscriptionSubscription implements Sdk
     Object? dids = sdkOmittedValue,
     Object? kinds = sdkOmittedValue,
     Object? path = sdkOmittedValue,
-  }) => CancelDeploymentResponseAtprotoWithSubscriptionSubscription(
-    collections: identical(collections, sdkOmittedValue) ? this.collections : collections as List<String>,
-    dids: identical(dids, sdkOmittedValue) ? this.dids : dids as List<String>?,
-    kinds: identical(
-      kinds,
-      sdkOmittedValue,
-    ) ? this.kinds : kinds as List<CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem>?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-  );
+  }) =>
+      CancelDeploymentResponseAtprotoWithSubscriptionSubscription(
+        collections: identical(collections, sdkOmittedValue)
+            ? this.collections
+            : collections as List<String>,
+        dids: identical(dids, sdkOmittedValue)
+            ? this.dids
+            : dids as List<String>?,
+        kinds: identical(
+          kinds,
+          sdkOmittedValue,
+        )
+            ? this.kinds
+            : kinds as List<
+                CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem>?,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+      );
 
-  factory CancelDeploymentResponseAtprotoWithSubscriptionSubscription.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseAtprotoWithSubscriptionSubscription(
-    collections: sdkRequired<List<String>>(
-      (json['collections'] as List?)?.map((e) => e as String).toList(),
-      'collections',
-    ),
-    dids: (json['dids'] as List?)?.map((e) => e as String).toList(),
-    kinds: (json['kinds'] as List?)?.map(
-      (e) => CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem.fromJson(e as String)
-    ).toList(),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-  ), json);
+  factory CancelDeploymentResponseAtprotoWithSubscriptionSubscription.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseAtprotoWithSubscriptionSubscription(
+            collections: sdkRequired<List<String>>(
+              (json['collections'] as List?)?.map((e) => e as String).toList(),
+              'collections',
+            ),
+            dids: (json['dids'] as List?)?.map((e) => e as String).toList(),
+            kinds: (json['kinds'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem
+                        .fromJson(e as String))
+                .toList(),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'collections': collections,
-    if (dids case final value?) 'dids': value,
-    if (kinds case final value?) 'kinds': value.map((item) => item.toJson()).toList(),
-    'path': path,
-  };
+        'collections': collections,
+        if (dids case final value?) 'dids': value,
+        if (kinds case final value?)
+          'kinds': value.map((item) => item.toJson()).toList(),
+        'path': path,
+      };
 }
 
 class CancelDeploymentResponseAtprotoWithSubscription implements SdkJsonModel {
   final CancelDeploymentResponseAtprotoWithSubscriptionEnabled enabled;
-  final CancelDeploymentResponseAtprotoWithSubscriptionSubscription subscription;
+  final CancelDeploymentResponseAtprotoWithSubscriptionSubscription
+      subscription;
 
-  const CancelDeploymentResponseAtprotoWithSubscription({required this.enabled, required this.subscription});
+  const CancelDeploymentResponseAtprotoWithSubscription(
+      {required this.enabled, required this.subscription});
 
   CancelDeploymentResponseAtprotoWithSubscription Function({
     CancelDeploymentResponseAtprotoWithSubscriptionEnabled enabled,
@@ -109,38 +137,51 @@ class CancelDeploymentResponseAtprotoWithSubscription implements SdkJsonModel {
   CancelDeploymentResponseAtprotoWithSubscription _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? subscription = sdkOmittedValue,
-  }) => CancelDeploymentResponseAtprotoWithSubscription(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as CancelDeploymentResponseAtprotoWithSubscriptionEnabled,
-    subscription: identical(
-      subscription,
-      sdkOmittedValue,
-    ) ? this.subscription : subscription as CancelDeploymentResponseAtprotoWithSubscriptionSubscription,
-  );
+  }) =>
+      CancelDeploymentResponseAtprotoWithSubscription(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as CancelDeploymentResponseAtprotoWithSubscriptionEnabled,
+        subscription: identical(
+          subscription,
+          sdkOmittedValue,
+        )
+            ? this.subscription
+            : subscription
+                as CancelDeploymentResponseAtprotoWithSubscriptionSubscription,
+      );
 
-  factory CancelDeploymentResponseAtprotoWithSubscription.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseAtprotoWithSubscription(
-    enabled: sdkRequired<CancelDeploymentResponseAtprotoWithSubscriptionEnabled>(
-      json['enabled'] != null
-        ? CancelDeploymentResponseAtprotoWithSubscriptionEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    subscription: sdkRequired<CancelDeploymentResponseAtprotoWithSubscriptionSubscription>(
-      json['subscription'] != null ? CancelDeploymentResponseAtprotoWithSubscriptionSubscription.fromJson(
-        json['subscription'] as Map<String, dynamic>
-      ) : null,
-      'subscription',
-    ),
-  ), json);
+  factory CancelDeploymentResponseAtprotoWithSubscription.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseAtprotoWithSubscription(
+            enabled: sdkRequired<
+                CancelDeploymentResponseAtprotoWithSubscriptionEnabled>(
+              json['enabled'] != null
+                  ? CancelDeploymentResponseAtprotoWithSubscriptionEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            subscription: sdkRequired<
+                CancelDeploymentResponseAtprotoWithSubscriptionSubscription>(
+              json['subscription'] != null
+                  ? CancelDeploymentResponseAtprotoWithSubscriptionSubscription
+                      .fromJson(json['subscription'] as Map<String, dynamic>)
+                  : null,
+              'subscription',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'subscription': subscription.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'subscription': subscription.toJson(),
+      };
 }
 
 sealed class CancelDeploymentResponseAtproto extends SdkUnion {
@@ -148,13 +189,15 @@ sealed class CancelDeploymentResponseAtproto extends SdkUnion {
   factory CancelDeploymentResponseAtproto.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(json);
+        final value =
+            CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return CancelDeploymentResponseAtprotoWithEnabledFalseModel(value);
         }
       } catch (_) {}
       try {
-        final value = CancelDeploymentResponseAtprotoWithSubscription.fromJson(json);
+        final value =
+            CancelDeploymentResponseAtprotoWithSubscription.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return CancelDeploymentResponseAtprotoWithSubscriptionModel(value);
         }
@@ -162,26 +205,31 @@ sealed class CancelDeploymentResponseAtproto extends SdkUnion {
     }
     try {
       return CancelDeploymentResponseAtprotoWithEnabledFalseModel(
-        CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CancelDeploymentResponseAtprotoWithSubscriptionModel(
-        CancelDeploymentResponseAtprotoWithSubscription.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseAtprotoWithSubscription.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CancelDeploymentResponseAtproto");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseAtproto");
   }
 }
 
-final class CancelDeploymentResponseAtprotoWithEnabledFalseModel extends CancelDeploymentResponseAtproto {
+final class CancelDeploymentResponseAtprotoWithEnabledFalseModel
+    extends CancelDeploymentResponseAtproto {
   final CancelDeploymentResponseAtprotoWithEnabledFalse value;
   const CancelDeploymentResponseAtprotoWithEnabledFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseAtprotoWithSubscriptionModel extends CancelDeploymentResponseAtproto {
+final class CancelDeploymentResponseAtprotoWithSubscriptionModel
+    extends CancelDeploymentResponseAtproto {
   final CancelDeploymentResponseAtprotoWithSubscription value;
   const CancelDeploymentResponseAtprotoWithSubscriptionModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

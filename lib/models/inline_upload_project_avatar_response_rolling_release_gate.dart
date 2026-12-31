@@ -9,14 +9,19 @@ part of 'inline.dart';
 class UploadProjectAvatarResponseRollingReleaseGate implements SdkJsonModel {
   /// What to do when the gate trips: pause the rollout, or roll it back.
   final UploadProjectAvatarResponseRollingReleaseGateAction action;
+
   /// The checks to evaluate. An empty array means nothing is evaluated.
   final List<UploadProjectAvatarResponseRollingReleaseGateChecksItem> checks;
+
   /// When true, a tripped gate is only reported — {@link action} is not taken.
   final UploadProjectAvatarResponseRollingReleaseGateDryRun dryRun;
+
   /// Whether automated gating is enabled for this project's rollouts.
   final UploadProjectAvatarResponseRollingReleaseGateEnabled enabled;
+
   /// How many failing evaluations within {@link windowSize} trip the gate. Defaults to `3` when omitted.
   final double? failureThreshold;
+
   /// How many of the most recent evaluations {@link failureThreshold} is counted against. Defaults to `5` when omitted.
   final double? windowSize;
 
@@ -45,80 +50,112 @@ class UploadProjectAvatarResponseRollingReleaseGate implements SdkJsonModel {
     Object? enabled = sdkOmittedValue,
     Object? failureThreshold = sdkOmittedValue,
     Object? windowSize = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseRollingReleaseGate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UploadProjectAvatarResponseRollingReleaseGateAction,
-    checks: identical(
-      checks,
-      sdkOmittedValue,
-    ) ? this.checks : checks as List<UploadProjectAvatarResponseRollingReleaseGateChecksItem>,
-    dryRun: identical(
-      dryRun,
-      sdkOmittedValue,
-    ) ? this.dryRun : dryRun as UploadProjectAvatarResponseRollingReleaseGateDryRun,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UploadProjectAvatarResponseRollingReleaseGateEnabled,
-    failureThreshold: identical(
-      failureThreshold,
-      sdkOmittedValue,
-    ) ? this.failureThreshold : failureThreshold as double?,
-    windowSize: identical(windowSize, sdkOmittedValue) ? this.windowSize : windowSize as double?,
-  );
+  }) =>
+      UploadProjectAvatarResponseRollingReleaseGate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as UploadProjectAvatarResponseRollingReleaseGateAction,
+        checks: identical(
+          checks,
+          sdkOmittedValue,
+        )
+            ? this.checks
+            : checks as List<
+                UploadProjectAvatarResponseRollingReleaseGateChecksItem>,
+        dryRun: identical(
+          dryRun,
+          sdkOmittedValue,
+        )
+            ? this.dryRun
+            : dryRun as UploadProjectAvatarResponseRollingReleaseGateDryRun,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UploadProjectAvatarResponseRollingReleaseGateEnabled,
+        failureThreshold: identical(
+          failureThreshold,
+          sdkOmittedValue,
+        )
+            ? this.failureThreshold
+            : failureThreshold as double?,
+        windowSize: identical(windowSize, sdkOmittedValue)
+            ? this.windowSize
+            : windowSize as double?,
+      );
 
-  factory UploadProjectAvatarResponseRollingReleaseGate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseRollingReleaseGate(
-    action: sdkRequired<UploadProjectAvatarResponseRollingReleaseGateAction>(
-      json['action'] != null
-        ? UploadProjectAvatarResponseRollingReleaseGateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    checks: sdkRequired<List<UploadProjectAvatarResponseRollingReleaseGateChecksItem>>(
-      (json['checks'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseRollingReleaseGateChecksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'checks',
-    ),
-    dryRun: sdkRequired<UploadProjectAvatarResponseRollingReleaseGateDryRun>(
-      json['dryRun'] != null
-        ? UploadProjectAvatarResponseRollingReleaseGateDryRun.fromJson(json['dryRun'] as bool)
-        : null,
-      'dryRun',
-    ),
-    enabled: sdkRequired<UploadProjectAvatarResponseRollingReleaseGateEnabled>(
-      json['enabled'] != null
-        ? UploadProjectAvatarResponseRollingReleaseGateEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
-    windowSize: (json['windowSize'] as num?)?.toDouble(),
-  ), json);
+  factory UploadProjectAvatarResponseRollingReleaseGate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseRollingReleaseGate(
+            action: sdkRequired<
+                UploadProjectAvatarResponseRollingReleaseGateAction>(
+              json['action'] != null
+                  ? UploadProjectAvatarResponseRollingReleaseGateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            checks: sdkRequired<
+                List<UploadProjectAvatarResponseRollingReleaseGateChecksItem>>(
+              (json['checks'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseRollingReleaseGateChecksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'checks',
+            ),
+            dryRun: sdkRequired<
+                UploadProjectAvatarResponseRollingReleaseGateDryRun>(
+              json['dryRun'] != null
+                  ? UploadProjectAvatarResponseRollingReleaseGateDryRun
+                      .fromJson(json['dryRun'] as bool)
+                  : null,
+              'dryRun',
+            ),
+            enabled: sdkRequired<
+                UploadProjectAvatarResponseRollingReleaseGateEnabled>(
+              json['enabled'] != null
+                  ? UploadProjectAvatarResponseRollingReleaseGateEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
+            windowSize: (json['windowSize'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'checks': checks.map((item) => item.toJson()).toList(),
-    'dryRun': dryRun.toJson(),
-    'enabled': enabled.toJson(),
-    if (failureThreshold case final value?) 'failureThreshold': value,
-    if (windowSize case final value?) 'windowSize': value,
-  };
+        'action': action.toJson(),
+        'checks': checks.map((item) => item.toJson()).toList(),
+        'dryRun': dryRun.toJson(),
+        'enabled': enabled.toJson(),
+        if (failureThreshold case final value?) 'failureThreshold': value,
+        if (windowSize case final value?) 'windowSize': value,
+      };
 }
 
 /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
 /// advancement rules. The final stage must always have targetPercentage: 100.
-class UploadProjectAvatarResponseRollingReleaseStagesItem implements SdkJsonModel {
+class UploadProjectAvatarResponseRollingReleaseStagesItem
+    implements SdkJsonModel {
   /// Duration in minutes for automatic advancement to the next stage
   final double? duration;
+
   /// Whether to linearly shift traffic over the duration of this stage
-  final UploadProjectAvatarResponseRollingReleaseStagesItemLinearShift? linearShift;
+  final UploadProjectAvatarResponseRollingReleaseStagesItemLinearShift?
+      linearShift;
+
   /// Whether or not this stage requires manual approval to proceed
-  final UploadProjectAvatarResponseRollingReleaseStagesItemRequireApproval? requireApproval;
+  final UploadProjectAvatarResponseRollingReleaseStagesItemRequireApproval?
+      requireApproval;
+
   /// The percentage of traffic to serve to the canary deployment (0-100)
   final double targetPercentage;
 
@@ -132,7 +169,8 @@ class UploadProjectAvatarResponseRollingReleaseStagesItem implements SdkJsonMode
   UploadProjectAvatarResponseRollingReleaseStagesItem Function({
     double? duration,
     UploadProjectAvatarResponseRollingReleaseStagesItemLinearShift? linearShift,
-    UploadProjectAvatarResponseRollingReleaseStagesItemRequireApproval? requireApproval,
+    UploadProjectAvatarResponseRollingReleaseStagesItemRequireApproval?
+        requireApproval,
     double targetPercentage,
   }) get copyWith => _copyWith;
 
@@ -141,51 +179,74 @@ class UploadProjectAvatarResponseRollingReleaseStagesItem implements SdkJsonMode
     Object? linearShift = sdkOmittedValue,
     Object? requireApproval = sdkOmittedValue,
     Object? targetPercentage = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseRollingReleaseStagesItem(
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-    linearShift: identical(
-      linearShift,
-      sdkOmittedValue,
-    ) ? this.linearShift : linearShift as UploadProjectAvatarResponseRollingReleaseStagesItemLinearShift?,
-    requireApproval: identical(
-      requireApproval,
-      sdkOmittedValue,
-    ) ? this.requireApproval : requireApproval as UploadProjectAvatarResponseRollingReleaseStagesItemRequireApproval?,
-    targetPercentage: identical(targetPercentage, sdkOmittedValue) ? this.targetPercentage : targetPercentage as double,
-  );
+  }) =>
+      UploadProjectAvatarResponseRollingReleaseStagesItem(
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as double?,
+        linearShift: identical(
+          linearShift,
+          sdkOmittedValue,
+        )
+            ? this.linearShift
+            : linearShift
+                as UploadProjectAvatarResponseRollingReleaseStagesItemLinearShift?,
+        requireApproval: identical(
+          requireApproval,
+          sdkOmittedValue,
+        )
+            ? this.requireApproval
+            : requireApproval
+                as UploadProjectAvatarResponseRollingReleaseStagesItemRequireApproval?,
+        targetPercentage: identical(targetPercentage, sdkOmittedValue)
+            ? this.targetPercentage
+            : targetPercentage as double,
+      );
 
-  factory UploadProjectAvatarResponseRollingReleaseStagesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseRollingReleaseStagesItem(
-    duration: (json['duration'] as num?)?.toDouble(),
-    linearShift: json['linearShift'] != null
-      ? UploadProjectAvatarResponseRollingReleaseStagesItemLinearShift.fromJson(json['linearShift'] as bool)
-      : null,
-    requireApproval: json['requireApproval'] != null
-      ? UploadProjectAvatarResponseRollingReleaseStagesItemRequireApproval.fromJson(json['requireApproval'] as bool)
-      : null,
-    targetPercentage: sdkRequired<double>((json['targetPercentage'] as num?)?.toDouble(), 'targetPercentage'),
-  ), json);
+  factory UploadProjectAvatarResponseRollingReleaseStagesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseRollingReleaseStagesItem(
+            duration: (json['duration'] as num?)?.toDouble(),
+            linearShift: json['linearShift'] != null
+                ? UploadProjectAvatarResponseRollingReleaseStagesItemLinearShift
+                    .fromJson(json['linearShift'] as bool)
+                : null,
+            requireApproval: json['requireApproval'] != null
+                ? UploadProjectAvatarResponseRollingReleaseStagesItemRequireApproval
+                    .fromJson(json['requireApproval'] as bool)
+                : null,
+            targetPercentage: sdkRequired<double>(
+                (json['targetPercentage'] as num?)?.toDouble(),
+                'targetPercentage'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (duration case final value?) 'duration': value,
-    if (linearShift case final value?) 'linearShift': value.toJson(),
-    if (requireApproval case final value?) 'requireApproval': value.toJson(),
-    'targetPercentage': targetPercentage,
-  };
+        if (duration case final value?) 'duration': value,
+        if (linearShift case final value?) 'linearShift': value.toJson(),
+        if (requireApproval case final value?)
+          'requireApproval': value.toJson(),
+        'targetPercentage': targetPercentage,
+      };
 }
 
 /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
 class UploadProjectAvatarResponseRollingRelease implements SdkJsonModel {
   /// Whether the request served by a canary deployment should return a header indicating a canary was served. Defaults
   /// to `false` when omitted.
-  final UploadProjectAvatarResponseRollingReleaseCanaryResponseHeader? canaryResponseHeader;
+  final UploadProjectAvatarResponseRollingReleaseCanaryResponseHeader?
+      canaryResponseHeader;
+
   /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
   /// `enabled: false`.
   final UploadProjectAvatarResponseRollingReleaseGate? gate;
+
   /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
   /// advancement rules. The final stage must always have targetPercentage: 100.
   final List<UploadProjectAvatarResponseRollingReleaseStagesItem>? stages;
+
   /// The environment that the release targets, currently only supports production. Adding in case we want to configure
   /// with alias groups or custom environments.
   final String target;
@@ -198,7 +259,8 @@ class UploadProjectAvatarResponseRollingRelease implements SdkJsonModel {
   });
 
   UploadProjectAvatarResponseRollingRelease Function({
-    UploadProjectAvatarResponseRollingReleaseCanaryResponseHeader? canaryResponseHeader,
+    UploadProjectAvatarResponseRollingReleaseCanaryResponseHeader?
+        canaryResponseHeader,
     UploadProjectAvatarResponseRollingReleaseGate? gate,
     List<UploadProjectAvatarResponseRollingReleaseStagesItem>? stages,
     String target,
@@ -209,86 +271,121 @@ class UploadProjectAvatarResponseRollingRelease implements SdkJsonModel {
     Object? gate = sdkOmittedValue,
     Object? stages = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseRollingRelease(
-    canaryResponseHeader: identical(
-      canaryResponseHeader,
-      sdkOmittedValue,
-    )
-      ? this.canaryResponseHeader
-      : canaryResponseHeader as UploadProjectAvatarResponseRollingReleaseCanaryResponseHeader?,
-    gate: identical(gate, sdkOmittedValue) ? this.gate : gate as UploadProjectAvatarResponseRollingReleaseGate?,
-    stages: identical(
-      stages,
-      sdkOmittedValue,
-    ) ? this.stages : stages as List<UploadProjectAvatarResponseRollingReleaseStagesItem>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-  );
+  }) =>
+      UploadProjectAvatarResponseRollingRelease(
+        canaryResponseHeader: identical(
+          canaryResponseHeader,
+          sdkOmittedValue,
+        )
+            ? this.canaryResponseHeader
+            : canaryResponseHeader
+                as UploadProjectAvatarResponseRollingReleaseCanaryResponseHeader?,
+        gate: identical(gate, sdkOmittedValue)
+            ? this.gate
+            : gate as UploadProjectAvatarResponseRollingReleaseGate?,
+        stages: identical(
+          stages,
+          sdkOmittedValue,
+        )
+            ? this.stages
+            : stages
+                as List<UploadProjectAvatarResponseRollingReleaseStagesItem>?,
+        target:
+            identical(target, sdkOmittedValue) ? this.target : target as String,
+      );
 
-  factory UploadProjectAvatarResponseRollingRelease.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseRollingRelease(
-    canaryResponseHeader: json['canaryResponseHeader'] != null
-      ? UploadProjectAvatarResponseRollingReleaseCanaryResponseHeader.fromJson(json['canaryResponseHeader'] as bool)
-      : null,
-    gate: json['gate'] != null
-      ? UploadProjectAvatarResponseRollingReleaseGate.fromJson(json['gate'] as Map<String, dynamic>)
-      : null,
-    stages: (json['stages'] as List?)?.map(
-      (e) => UploadProjectAvatarResponseRollingReleaseStagesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-  ), json);
+  factory UploadProjectAvatarResponseRollingRelease.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseRollingRelease(
+            canaryResponseHeader: json['canaryResponseHeader'] != null
+                ? UploadProjectAvatarResponseRollingReleaseCanaryResponseHeader
+                    .fromJson(json['canaryResponseHeader'] as bool)
+                : null,
+            gate: json['gate'] != null
+                ? UploadProjectAvatarResponseRollingReleaseGate.fromJson(
+                    json['gate'] as Map<String, dynamic>)
+                : null,
+            stages: (json['stages'] as List?)
+                ?.map((e) => UploadProjectAvatarResponseRollingReleaseStagesItem
+                    .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canaryResponseHeader case final value?) 'canaryResponseHeader': value.toJson(),
-    if (gate case final value?) 'gate': value.toJson(),
-    if (stages case final value?) 'stages': value.map((item) => item.toJson()).toList(),
-    'target': target,
-  };
+        if (canaryResponseHeader case final value?)
+          'canaryResponseHeader': value.toJson(),
+        if (gate case final value?) 'gate': value.toJson(),
+        if (stages case final value?)
+          'stages': value.map((item) => item.toJson()).toList(),
+        'target': target,
+      };
 }
 
 class UploadProjectAvatarResponseSandbox implements SdkJsonModel {
-  final List<UploadProjectAvatarResponseSandboxFailoverRegionsItem>? failoverRegions;
+  final List<UploadProjectAvatarResponseSandboxFailoverRegionsItem>?
+      failoverRegions;
   final UploadProjectAvatarResponseSandboxRegion? region;
 
   const UploadProjectAvatarResponseSandbox({this.failoverRegions, this.region});
 
   UploadProjectAvatarResponseSandbox Function({
-    List<UploadProjectAvatarResponseSandboxFailoverRegionsItem>? failoverRegions,
+    List<UploadProjectAvatarResponseSandboxFailoverRegionsItem>?
+        failoverRegions,
     UploadProjectAvatarResponseSandboxRegion? region,
   }) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseSandbox _copyWith({
     Object? failoverRegions = sdkOmittedValue,
     Object? region = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseSandbox(
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    ) ? this.failoverRegions : failoverRegions as List<UploadProjectAvatarResponseSandboxFailoverRegionsItem>?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as UploadProjectAvatarResponseSandboxRegion?,
-  );
+  }) =>
+      UploadProjectAvatarResponseSandbox(
+        failoverRegions: identical(
+          failoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.failoverRegions
+            : failoverRegions
+                as List<UploadProjectAvatarResponseSandboxFailoverRegionsItem>?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as UploadProjectAvatarResponseSandboxRegion?,
+      );
 
-  factory UploadProjectAvatarResponseSandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseSandbox(
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => UploadProjectAvatarResponseSandboxFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-    region: json['region'] != null ? UploadProjectAvatarResponseSandboxRegion.fromJson(json['region'] as String) : null,
-  ), json);
+  factory UploadProjectAvatarResponseSandbox.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseSandbox(
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    UploadProjectAvatarResponseSandboxFailoverRegionsItem
+                        .fromJson(e as String))
+                .toList(),
+            region: json['region'] != null
+                ? UploadProjectAvatarResponseSandboxRegion.fromJson(
+                    json['region'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-    if (region case final value?) 'region': value.toJson(),
-  };
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+        if (region case final value?) 'region': value.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseSecurityManagedRulesAiBots implements SdkJsonModel {
+class UploadProjectAvatarResponseSecurityManagedRulesAiBots
+    implements SdkJsonModel {
   final UploadProjectAvatarResponseSecurityManagedRulesAiBotsAction? action;
   final UploadProjectAvatarResponseSecurityManagedRulesAiBotsActive active;
 
-  const UploadProjectAvatarResponseSecurityManagedRulesAiBots({this.action, required this.active});
+  const UploadProjectAvatarResponseSecurityManagedRulesAiBots(
+      {this.action, required this.active});
 
   UploadProjectAvatarResponseSecurityManagedRulesAiBots Function({
     UploadProjectAvatarResponseSecurityManagedRulesAiBotsAction? action,
@@ -298,42 +395,57 @@ class UploadProjectAvatarResponseSecurityManagedRulesAiBots implements SdkJsonMo
   UploadProjectAvatarResponseSecurityManagedRulesAiBots _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseSecurityManagedRulesAiBots(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UploadProjectAvatarResponseSecurityManagedRulesAiBotsAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UploadProjectAvatarResponseSecurityManagedRulesAiBotsActive,
-  );
+  }) =>
+      UploadProjectAvatarResponseSecurityManagedRulesAiBots(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UploadProjectAvatarResponseSecurityManagedRulesAiBotsAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UploadProjectAvatarResponseSecurityManagedRulesAiBotsActive,
+      );
 
-  factory UploadProjectAvatarResponseSecurityManagedRulesAiBots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseSecurityManagedRulesAiBots(
-    action: json['action'] != null
-      ? UploadProjectAvatarResponseSecurityManagedRulesAiBotsAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UploadProjectAvatarResponseSecurityManagedRulesAiBotsActive>(
-      json['active'] != null
-        ? UploadProjectAvatarResponseSecurityManagedRulesAiBotsActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseSecurityManagedRulesAiBots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseSecurityManagedRulesAiBots(
+            action: json['action'] != null
+                ? UploadProjectAvatarResponseSecurityManagedRulesAiBotsAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UploadProjectAvatarResponseSecurityManagedRulesAiBotsActive>(
+              json['active'] != null
+                  ? UploadProjectAvatarResponseSecurityManagedRulesAiBotsActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseSecurityManagedRulesBotFilter implements SdkJsonModel {
+class UploadProjectAvatarResponseSecurityManagedRulesBotFilter
+    implements SdkJsonModel {
   final UploadProjectAvatarResponseSecurityManagedRulesBotFilterAction? action;
   final UploadProjectAvatarResponseSecurityManagedRulesBotFilterActive active;
 
-  const UploadProjectAvatarResponseSecurityManagedRulesBotFilter({this.action, required this.active});
+  const UploadProjectAvatarResponseSecurityManagedRulesBotFilter(
+      {this.action, required this.active});
 
   UploadProjectAvatarResponseSecurityManagedRulesBotFilter Function({
     UploadProjectAvatarResponseSecurityManagedRulesBotFilterAction? action,
@@ -343,42 +455,57 @@ class UploadProjectAvatarResponseSecurityManagedRulesBotFilter implements SdkJso
   UploadProjectAvatarResponseSecurityManagedRulesBotFilter _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseSecurityManagedRulesBotFilter(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UploadProjectAvatarResponseSecurityManagedRulesBotFilterAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UploadProjectAvatarResponseSecurityManagedRulesBotFilterActive,
-  );
+  }) =>
+      UploadProjectAvatarResponseSecurityManagedRulesBotFilter(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UploadProjectAvatarResponseSecurityManagedRulesBotFilterAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UploadProjectAvatarResponseSecurityManagedRulesBotFilterActive,
+      );
 
-  factory UploadProjectAvatarResponseSecurityManagedRulesBotFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseSecurityManagedRulesBotFilter(
-    action: json['action'] != null
-      ? UploadProjectAvatarResponseSecurityManagedRulesBotFilterAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UploadProjectAvatarResponseSecurityManagedRulesBotFilterActive>(
-      json['active'] != null
-        ? UploadProjectAvatarResponseSecurityManagedRulesBotFilterActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseSecurityManagedRulesBotFilter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseSecurityManagedRulesBotFilter(
+            action: json['action'] != null
+                ? UploadProjectAvatarResponseSecurityManagedRulesBotFilterAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UploadProjectAvatarResponseSecurityManagedRulesBotFilterActive>(
+              json['active'] != null
+                  ? UploadProjectAvatarResponseSecurityManagedRulesBotFilterActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseSecurityManagedRulesOwasp implements SdkJsonModel {
+class UploadProjectAvatarResponseSecurityManagedRulesOwasp
+    implements SdkJsonModel {
   final UploadProjectAvatarResponseSecurityManagedRulesOwaspAction? action;
   final UploadProjectAvatarResponseSecurityManagedRulesOwaspActive active;
 
-  const UploadProjectAvatarResponseSecurityManagedRulesOwasp({this.action, required this.active});
+  const UploadProjectAvatarResponseSecurityManagedRulesOwasp(
+      {this.action, required this.active});
 
   UploadProjectAvatarResponseSecurityManagedRulesOwasp Function({
     UploadProjectAvatarResponseSecurityManagedRulesOwaspAction? action,
@@ -388,42 +515,59 @@ class UploadProjectAvatarResponseSecurityManagedRulesOwasp implements SdkJsonMod
   UploadProjectAvatarResponseSecurityManagedRulesOwasp _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseSecurityManagedRulesOwasp(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UploadProjectAvatarResponseSecurityManagedRulesOwaspAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UploadProjectAvatarResponseSecurityManagedRulesOwaspActive,
-  );
+  }) =>
+      UploadProjectAvatarResponseSecurityManagedRulesOwasp(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UploadProjectAvatarResponseSecurityManagedRulesOwaspAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UploadProjectAvatarResponseSecurityManagedRulesOwaspActive,
+      );
 
-  factory UploadProjectAvatarResponseSecurityManagedRulesOwasp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseSecurityManagedRulesOwasp(
-    action: json['action'] != null
-      ? UploadProjectAvatarResponseSecurityManagedRulesOwaspAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UploadProjectAvatarResponseSecurityManagedRulesOwaspActive>(
-      json['active'] != null
-        ? UploadProjectAvatarResponseSecurityManagedRulesOwaspActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseSecurityManagedRulesOwasp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseSecurityManagedRulesOwasp(
+            action: json['action'] != null
+                ? UploadProjectAvatarResponseSecurityManagedRulesOwaspAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UploadProjectAvatarResponseSecurityManagedRulesOwaspActive>(
+              json['active'] != null
+                  ? UploadProjectAvatarResponseSecurityManagedRulesOwaspActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseSecurityManagedRulesTrafficSources implements SdkJsonModel {
-  final UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction? action;
-  final UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive active;
+class UploadProjectAvatarResponseSecurityManagedRulesTrafficSources
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction?
+      action;
+  final UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive
+      active;
 
-  const UploadProjectAvatarResponseSecurityManagedRulesTrafficSources({this.action, required this.active});
+  const UploadProjectAvatarResponseSecurityManagedRulesTrafficSources(
+      {this.action, required this.active});
 
   UploadProjectAvatarResponseSecurityManagedRulesTrafficSources Function({
     UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction? action,
@@ -433,42 +577,59 @@ class UploadProjectAvatarResponseSecurityManagedRulesTrafficSources implements S
   UploadProjectAvatarResponseSecurityManagedRulesTrafficSources _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseSecurityManagedRulesTrafficSources(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive,
-  );
+  }) =>
+      UploadProjectAvatarResponseSecurityManagedRulesTrafficSources(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive,
+      );
 
-  factory UploadProjectAvatarResponseSecurityManagedRulesTrafficSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseSecurityManagedRulesTrafficSources(
-    action: json['action'] != null
-      ? UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive>(
-      json['active'] != null
-        ? UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseSecurityManagedRulesTrafficSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseSecurityManagedRulesTrafficSources(
+            action: json['action'] != null
+                ? UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive>(
+              json['active'] != null
+                  ? UploadProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset implements SdkJsonModel {
-  final UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction? action;
-  final UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActive active;
+class UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction?
+      action;
+  final UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActive
+      active;
 
-  const UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset({this.action, required this.active});
+  const UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset(
+      {this.action, required this.active});
 
   UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset Function({
     UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction? action,
@@ -478,33 +639,46 @@ class UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset implements Sd
   UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActive,
-  );
+  }) =>
+      UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActive,
+      );
 
-  factory UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset(
-    action: json['action'] != null
-      ? UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActive>(
-      json['active'] != null
-        ? UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseSecurityManagedRulesVercelRuleset(
+            action: json['action'] != null
+                ? UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActive>(
+              json['active'] != null
+                  ? UploadProjectAvatarResponseSecurityManagedRulesVercelRulesetActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }

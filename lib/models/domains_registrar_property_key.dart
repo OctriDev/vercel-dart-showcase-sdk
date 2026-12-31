@@ -8,39 +8,57 @@ part of 'domains_registrar.dart';
 class PropertyKeySymbol implements SdkJsonModel {
   /// Required enumerated value serialized in the `_tag` wire field.
   final PropertyKeySymbolTag tag;
+
   /// Required `string` value serialized in the `key` wire field.
   final String key;
 
   const PropertyKeySymbol({required this.tag, required this.key});
 
-  PropertyKeySymbol Function({PropertyKeySymbolTag tag, String key}) get copyWith => _copyWith;
+  PropertyKeySymbol Function({PropertyKeySymbolTag tag, String key})
+      get copyWith => _copyWith;
 
-  PropertyKeySymbol _copyWith({Object? tag = sdkOmittedValue, Object? key = sdkOmittedValue}) => PropertyKeySymbol(
-    tag: identical(tag, sdkOmittedValue) ? this.tag : tag as PropertyKeySymbolTag,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-  );
+  PropertyKeySymbol _copyWith(
+          {Object? tag = sdkOmittedValue, Object? key = sdkOmittedValue}) =>
+      PropertyKeySymbol(
+        tag: identical(tag, sdkOmittedValue)
+            ? this.tag
+            : tag as PropertyKeySymbolTag,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+      );
 
-  factory PropertyKeySymbol.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(PropertyKeySymbol(
-    tag: sdkRequired<PropertyKeySymbolTag>(
-      json['_tag'] != null ? PropertyKeySymbolTag.fromJson(json['_tag'] as String) : null,
-      '_tag',
-    ),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-  ), json);
+  factory PropertyKeySymbol.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PropertyKeySymbol(
+            tag: sdkRequired<PropertyKeySymbolTag>(
+              json['_tag'] != null
+                  ? PropertyKeySymbolTag.fromJson(json['_tag'] as String)
+                  : null,
+              '_tag',
+            ),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    '_tag': tag.toJson(),
-    'key': key,
-  };
+        '_tag': tag.toJson(),
+        'key': key,
+      };
 }
 
 sealed class PropertyKey extends SdkUnion {
   const PropertyKey();
   factory PropertyKey.fromJson(Object? json) {
-    if (json is String) { return PropertyKeyString(json); }
-    if (json is num) { return PropertyKeyDouble(json.toDouble()); }
-    try { return PropertyKeySymbolModel(PropertyKeySymbol.fromJson(json as Map<String, dynamic>)); } catch (_) {}
+    if (json is String) {
+      return PropertyKeyString(json);
+    }
+    if (json is num) {
+      return PropertyKeyDouble(json.toDouble());
+    }
+    try {
+      return PropertyKeySymbolModel(
+          PropertyKeySymbol.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
     throw FormatException("No variant matched for PropertyKey");
   }
 }
@@ -48,17 +66,20 @@ sealed class PropertyKey extends SdkUnion {
 final class PropertyKeyString extends PropertyKey {
   final String value;
   const PropertyKeyString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class PropertyKeyDouble extends PropertyKey {
   final double value;
   const PropertyKeyDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class PropertyKeySymbolModel extends PropertyKey {
   final PropertyKeySymbol value;
   const PropertyKeySymbolModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

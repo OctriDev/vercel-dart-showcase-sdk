@@ -6,94 +6,120 @@ part of 'inline.dart';
 // Inline operation models
 /// Since 28 Feb 2024 If set to true, identifies that the git job was created for a manual git deployment
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy._(
+          value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy._(
+          false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobCursorOriginPushIsManualGitDeploy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `action` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction._(
+          value);
 
   static const autoApprovedMember =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction._('auto-approved-member');
+      UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction._(
+          'auto-approved-member');
   static const autoApprovedPendingInvite =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction._('auto-approved-pending-invite');
+      UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction._(
+          'auto-approved-pending-invite');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `provider` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushProvider {
-
   final String value;
 
   const UserEventPayloadWithChoiceJobJobCursorOriginPushProvider._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushProvider.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushProvider._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushProvider.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushProvider._(value);
 
-  static const cursorOrigin = UserEventPayloadWithChoiceJobJobCursorOriginPushProvider._('cursor-origin');
+  static const cursorOrigin =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushProvider._(
+          'cursor-origin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushProvider && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobCursorOriginPushProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 enum UserEventPayloadWithChoiceJobJobCursorOriginPushType {
   cursorOriginPush;
 
-  static UserEventPayloadWithChoiceJobJobCursorOriginPushType fromJson(String value) {
+  static UserEventPayloadWithChoiceJobJobCursorOriginPushType fromJson(
+      String value) {
     switch (value) {
-      case 'cursor-origin-push': return UserEventPayloadWithChoiceJobJobCursorOriginPushType.cursorOriginPush;
-      default: throw ArgumentError('Unknown UserEventPayloadWithChoiceJobJobCursorOriginPushType: $value');
+      case 'cursor-origin-push':
+        return UserEventPayloadWithChoiceJobJobCursorOriginPushType
+            .cursorOriginPush;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithChoiceJobJobCursorOriginPushType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithChoiceJobJobCursorOriginPushType.cursorOriginPush: return 'cursor-origin-push';
+      case UserEventPayloadWithChoiceJobJobCursorOriginPushType
+            .cursorOriginPush:
+        return 'cursor-origin-push';
     }
   }
 
@@ -103,117 +129,152 @@ enum UserEventPayloadWithChoiceJobJobCursorOriginPushType {
 
 /// Optional enumerated value serialized in the `eventful` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `onCommit` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit
+          ._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `onPullRequest` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest
+          ._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitCommentsOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `provider` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider._(value);
 
-  static const cursorOrigin = UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider._('cursor-origin');
+  static const cursorOrigin =
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider._(
+          'cursor-origin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 enum UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType {
   cursorOriginNowComment;
 
-  static UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType fromJson(String value) {
+  static UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType fromJson(
+      String value) {
     switch (value) {
-      case 'cursor-origin-now-comment': return UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType.cursorOriginNowComment;
-      default: throw ArgumentError('Unknown UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType: $value');
+      case 'cursor-origin-now-comment':
+        return UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType
+            .cursorOriginNowComment;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType.cursorOriginNowComment: return 'cursor-origin-now-comment';
+      case UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType
+            .cursorOriginNowComment:
+        return 'cursor-origin-now-comment';
     }
   }
 
@@ -222,110 +283,176 @@ enum UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType {
 }
 
 final class UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem {
-
   final String value;
 
-  const UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._(this.value);
+  const UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem.fromJson(String value) =>
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._(value);
+  factory UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._(value);
 
   static const aigatewaybudgetmanager =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('AiGatewayBudgetManager');
-  static const aigatewaycredits = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('AiGatewayCredits');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayBudgetManager');
+  static const aigatewaycredits =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayCredits');
   static const aigatewaysettings =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('AiGatewaySettings');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewaySettings');
   static const aigatewaytranscriptsmanager =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('AiGatewayTranscriptsManager');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayTranscriptsManager');
   static const aigatewaytranscriptsviewer =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('AiGatewayTranscriptsViewer');
-  static const aigatewayuser = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('AiGatewayUser');
-  static const connectormanager = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('ConnectorManager');
-  static const createproject = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('CreateProject');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayTranscriptsViewer');
+  static const aigatewayuser =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('AiGatewayUser');
+  static const connectormanager =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('ConnectorManager');
+  static const createproject =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('CreateProject');
   static const envvariablemanager =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('EnvVariableManager');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('EnvVariableManager');
   static const environmentmanager =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('EnvironmentManager');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('EnvironmentManager');
   static const fullproductiondeployment =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('FullProductionDeployment');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('FullProductionDeployment');
   static const integrationmanager =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('IntegrationManager');
-  static const orgadmin = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('OrgAdmin');
-  static const orgviewer = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('OrgViewer');
-  static const usageviewer = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('UsageViewer');
-  static const v0builder = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('V0Builder');
-  static const v0chatter = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('V0Chatter');
-  static const v0viewer = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('V0Viewer');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('IntegrationManager');
+  static const orgadmin =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('OrgAdmin');
+  static const orgviewer =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('OrgViewer');
+  static const usageviewer =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('UsageViewer');
+  static const v0builder =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('V0Builder');
+  static const v0chatter =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('V0Chatter');
+  static const v0viewer =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('V0Viewer');
   static const workflowdecryptor =
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem._('WorkflowDecryptor');
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+          ._('WorkflowDecryptor');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem && other.value == value;
+      other
+          is UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem {
-
   final String value;
 
-  const UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(this.value);
+  const UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem.fromJson(String value) =>
-    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(value);
+  factory UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          value);
 
-  static const billing = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._('BILLING');
-  static const contributor = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._('CONTRIBUTOR');
-  static const developer = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._('DEVELOPER');
-  static const member = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._('MEMBER');
-  static const owner = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._('OWNER');
-  static const security = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._('SECURITY');
-  static const viewer = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._('VIEWER');
-  static const viewerForPlus = UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._('VIEWER_FOR_PLUS');
+  static const billing =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          'BILLING');
+  static const contributor =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          'CONTRIBUTOR');
+  static const developer =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          'DEVELOPER');
+  static const member =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          'MEMBER');
+  static const owner =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          'OWNER');
+  static const security =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          'SECURITY');
+  static const viewer =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          'VIEWER');
+  static const viewerForPlus =
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem._(
+          'VIEWER_FOR_PLUS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem && other.value == value;
+      other
+          is UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceMapNextNextValuePreset {
-
   final String value;
 
   const UserEventPayloadWithChoiceMapNextNextValuePreset._(this.value);
 
-  factory UserEventPayloadWithChoiceMapNextNextValuePreset.fromJson(String value) =>
-    UserEventPayloadWithChoiceMapNextNextValuePreset._(value);
+  factory UserEventPayloadWithChoiceMapNextNextValuePreset.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceMapNextNextValuePreset._(value);
 
-  static const billing = UserEventPayloadWithChoiceMapNextNextValuePreset._('BILLING');
-  static const contributor = UserEventPayloadWithChoiceMapNextNextValuePreset._('CONTRIBUTOR');
-  static const developer = UserEventPayloadWithChoiceMapNextNextValuePreset._('DEVELOPER');
-  static const member = UserEventPayloadWithChoiceMapNextNextValuePreset._('MEMBER');
-  static const owner = UserEventPayloadWithChoiceMapNextNextValuePreset._('OWNER');
-  static const security = UserEventPayloadWithChoiceMapNextNextValuePreset._('SECURITY');
-  static const viewer = UserEventPayloadWithChoiceMapNextNextValuePreset._('VIEWER');
-  static const viewerForPlus = UserEventPayloadWithChoiceMapNextNextValuePreset._('VIEWER_FOR_PLUS');
+  static const billing =
+      UserEventPayloadWithChoiceMapNextNextValuePreset._('BILLING');
+  static const contributor =
+      UserEventPayloadWithChoiceMapNextNextValuePreset._('CONTRIBUTOR');
+  static const developer =
+      UserEventPayloadWithChoiceMapNextNextValuePreset._('DEVELOPER');
+  static const member =
+      UserEventPayloadWithChoiceMapNextNextValuePreset._('MEMBER');
+  static const owner =
+      UserEventPayloadWithChoiceMapNextNextValuePreset._('OWNER');
+  static const security =
+      UserEventPayloadWithChoiceMapNextNextValuePreset._('SECURITY');
+  static const viewer =
+      UserEventPayloadWithChoiceMapNextNextValuePreset._('VIEWER');
+  static const viewerForPlus =
+      UserEventPayloadWithChoiceMapNextNextValuePreset._('VIEWER_FOR_PLUS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithChoiceMapNextNextValuePreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithChoiceMapNextNextValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

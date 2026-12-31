@@ -5,13 +5,16 @@ part of 'inline.dart';
 
 // Inline operation models
 /// Configuration for matching git branches to this environment
-class UpdateProjectResponseCustomEnvironmentsItemBranchMatcher implements SdkJsonModel {
+class UpdateProjectResponseCustomEnvironmentsItemBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
   final UpdateProjectResponseCustomEnvironmentsItemBranchMatcherType type;
 
-  const UpdateProjectResponseCustomEnvironmentsItemBranchMatcher({required this.pattern, required this.type});
+  const UpdateProjectResponseCustomEnvironmentsItemBranchMatcher(
+      {required this.pattern, required this.type});
 
   UpdateProjectResponseCustomEnvironmentsItemBranchMatcher Function({
     String pattern,
@@ -21,37 +24,49 @@ class UpdateProjectResponseCustomEnvironmentsItemBranchMatcher implements SdkJso
   UpdateProjectResponseCustomEnvironmentsItemBranchMatcher _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseCustomEnvironmentsItemBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectResponseCustomEnvironmentsItemBranchMatcherType,
-  );
+  }) =>
+      UpdateProjectResponseCustomEnvironmentsItemBranchMatcher(
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateProjectResponseCustomEnvironmentsItemBranchMatcherType,
+      );
 
-  factory UpdateProjectResponseCustomEnvironmentsItemBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCustomEnvironmentsItemBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<UpdateProjectResponseCustomEnvironmentsItemBranchMatcherType>(
-      json['type'] != null
-        ? UpdateProjectResponseCustomEnvironmentsItemBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseCustomEnvironmentsItemBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCustomEnvironmentsItemBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                UpdateProjectResponseCustomEnvironmentsItemBranchMatcherType>(
+              json['type'] != null
+                  ? UpdateProjectResponseCustomEnvironmentsItemBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
 /// the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
-class UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem implements SdkJsonModel {
+class UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -64,44 +79,57 @@ class UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem imp
     required this.value,
   });
 
-  UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem Function({
+  UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem
+      Function({
     String domain,
     String reason,
     String type,
     String value,
   }) get copyWith => _copyWith;
 
-  UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem _copyWith({
+  UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem
+      _copyWith({
     Object? domain = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem(
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String,
+            type: identical(type, sdkOmittedValue) ? this.type : type as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
 /// List of domains associated with this environment
-class UpdateProjectResponseCustomEnvironmentsItemDomainsItem implements SdkJsonModel {
+class UpdateProjectResponseCustomEnvironmentsItemDomainsItem
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -109,13 +137,18 @@ class UpdateProjectResponseCustomEnvironmentsItemDomainsItem implements SdkJsonM
   final String name;
   final String projectId;
   final String? redirect;
-  final UpdateProjectResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode? redirectStatusCode;
+  final UpdateProjectResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem>? verification;
+  final List<
+          UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
   final UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerified verified;
@@ -142,9 +175,11 @@ class UpdateProjectResponseCustomEnvironmentsItemDomainsItem implements SdkJsonM
     String name,
     String projectId,
     String? redirect,
-    UpdateProjectResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode? redirectStatusCode,
+    UpdateProjectResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem>? verification,
+    List<UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem>?
+        verification,
     UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerified verified,
   }) get copyWith => _copyWith;
 
@@ -160,95 +195,134 @@ class UpdateProjectResponseCustomEnvironmentsItemDomainsItem implements SdkJsonM
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => UpdateProjectResponseCustomEnvironmentsItemDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as UpdateProjectResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    )
-      ? this.verification
-      : verification as List<UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerified,
-  );
+  }) =>
+      UpdateProjectResponseCustomEnvironmentsItemDomainsItem(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as UpdateProjectResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification as List<
+                UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem>?,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified
+                as UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerified,
+      );
 
-  factory UpdateProjectResponseCustomEnvironmentsItemDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCustomEnvironmentsItemDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? UpdateProjectResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerified>(
-      json['verified'] != null
-        ? UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory UpdateProjectResponseCustomEnvironmentsItemDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCustomEnvironmentsItemDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? UpdateProjectResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerified>(
+              json['verified'] != null
+                  ? UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }
 
 /// Internal representation of a custom environment with all required properties
 class UpdateProjectResponseCustomEnvironmentsItem implements SdkJsonModel {
   /// Configuration for matching git branches to this environment
   final UpdateProjectResponseCustomEnvironmentsItemBranchMatcher? branchMatcher;
+
   /// Timestamp when the environment was created
   final double createdAt;
+
   /// List of aliases for the current deployment
   final List<String>? currentDeploymentAliases;
+
   /// Optional description of the environment's purpose
   final String? description;
+
   /// List of domains associated with this environment
   final List<UpdateProjectResponseCustomEnvironmentsItemDomainsItem>? domains;
+
   /// Unique identifier for the custom environment (format: env_*)
   final String id;
+
   /// URL-friendly name of the environment
   final String slug;
+
   /// The type of environment (production, preview, or development)
   final UpdateProjectResponseCustomEnvironmentsItemType type;
+
   /// Timestamp when the environment was last updated
   final double updatedAt;
 
@@ -286,59 +360,92 @@ class UpdateProjectResponseCustomEnvironmentsItem implements SdkJsonModel {
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateProjectResponseCustomEnvironmentsItem(
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as UpdateProjectResponseCustomEnvironmentsItemBranchMatcher?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    currentDeploymentAliases: identical(
-      currentDeploymentAliases,
-      sdkOmittedValue,
-    ) ? this.currentDeploymentAliases : currentDeploymentAliases as List<String>?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    domains: identical(
-      domains,
-      sdkOmittedValue,
-    ) ? this.domains : domains as List<UpdateProjectResponseCustomEnvironmentsItemDomainsItem>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateProjectResponseCustomEnvironmentsItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UpdateProjectResponseCustomEnvironmentsItem(
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as UpdateProjectResponseCustomEnvironmentsItemBranchMatcher?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        currentDeploymentAliases: identical(
+          currentDeploymentAliases,
+          sdkOmittedValue,
+        )
+            ? this.currentDeploymentAliases
+            : currentDeploymentAliases as List<String>?,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        domains: identical(
+          domains,
+          sdkOmittedValue,
+        )
+            ? this.domains
+            : domains as List<
+                UpdateProjectResponseCustomEnvironmentsItemDomainsItem>?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateProjectResponseCustomEnvironmentsItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UpdateProjectResponseCustomEnvironmentsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCustomEnvironmentsItem(
-    branchMatcher: json['branchMatcher'] != null ? UpdateProjectResponseCustomEnvironmentsItemBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    currentDeploymentAliases: (json['currentDeploymentAliases'] as List?)?.map((e) => e as String).toList(),
-    description: json['description'] as String?,
-    domains: (json['domains'] as List?)?.map(
-      (e) => UpdateProjectResponseCustomEnvironmentsItemDomainsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<UpdateProjectResponseCustomEnvironmentsItemType>(
-      json['type'] != null ? UpdateProjectResponseCustomEnvironmentsItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UpdateProjectResponseCustomEnvironmentsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCustomEnvironmentsItem(
+            branchMatcher: json['branchMatcher'] != null
+                ? UpdateProjectResponseCustomEnvironmentsItemBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            currentDeploymentAliases:
+                (json['currentDeploymentAliases'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+            description: json['description'] as String?,
+            domains: (json['domains'] as List?)
+                ?.map((e) =>
+                    UpdateProjectResponseCustomEnvironmentsItemDomainsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<UpdateProjectResponseCustomEnvironmentsItemType>(
+              json['type'] != null
+                  ? UpdateProjectResponseCustomEnvironmentsItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    'createdAt': createdAt,
-    if (currentDeploymentAliases case final value?) 'currentDeploymentAliases': value,
-    if (description case final value?) 'description': value,
-    if (domains case final value?) 'domains': value.map((item) => item.toJson()).toList(),
-    'id': id,
-    'slug': slug,
-    'type': type.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        'createdAt': createdAt,
+        if (currentDeploymentAliases case final value?)
+          'currentDeploymentAliases': value,
+        if (description case final value?) 'description': value,
+        if (domains case final value?)
+          'domains': value.map((item) => item.toJson()).toList(),
+        'id': id,
+        'slug': slug,
+        'type': type.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class UpdateProjectResponseDataCache implements SdkJsonModel {
@@ -346,7 +453,8 @@ class UpdateProjectResponseDataCache implements SdkJsonModel {
   final UpdateProjectResponseDataCacheUnlimited? unlimited;
   final UpdateProjectResponseDataCacheUserDisabled userDisabled;
 
-  const UpdateProjectResponseDataCache({this.storageSizeBytes, this.unlimited, required this.userDisabled});
+  const UpdateProjectResponseDataCache(
+      {this.storageSizeBytes, this.unlimited, required this.userDisabled});
 
   UpdateProjectResponseDataCache Function({
     double? storageSizeBytes,
@@ -358,47 +466,61 @@ class UpdateProjectResponseDataCache implements SdkJsonModel {
     Object? storageSizeBytes = sdkOmittedValue,
     Object? unlimited = sdkOmittedValue,
     Object? userDisabled = sdkOmittedValue,
-  }) => UpdateProjectResponseDataCache(
-    storageSizeBytes: identical(
-      storageSizeBytes,
-      sdkOmittedValue,
-    ) ? this.storageSizeBytes : storageSizeBytes as double?,
-    unlimited: identical(
-      unlimited,
-      sdkOmittedValue,
-    ) ? this.unlimited : unlimited as UpdateProjectResponseDataCacheUnlimited?,
-    userDisabled: identical(
-      userDisabled,
-      sdkOmittedValue,
-    ) ? this.userDisabled : userDisabled as UpdateProjectResponseDataCacheUserDisabled,
-  );
+  }) =>
+      UpdateProjectResponseDataCache(
+        storageSizeBytes: identical(
+          storageSizeBytes,
+          sdkOmittedValue,
+        )
+            ? this.storageSizeBytes
+            : storageSizeBytes as double?,
+        unlimited: identical(
+          unlimited,
+          sdkOmittedValue,
+        )
+            ? this.unlimited
+            : unlimited as UpdateProjectResponseDataCacheUnlimited?,
+        userDisabled: identical(
+          userDisabled,
+          sdkOmittedValue,
+        )
+            ? this.userDisabled
+            : userDisabled as UpdateProjectResponseDataCacheUserDisabled,
+      );
 
   factory UpdateProjectResponseDataCache.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDataCache(
-    storageSizeBytes: (json['storageSizeBytes'] as num?)?.toDouble(),
-    unlimited: json['unlimited'] != null
-      ? UpdateProjectResponseDataCacheUnlimited.fromJson(json['unlimited'] as bool)
-      : null,
-    userDisabled: sdkRequired<UpdateProjectResponseDataCacheUserDisabled>(
-      json['userDisabled'] != null
-        ? UpdateProjectResponseDataCacheUserDisabled.fromJson(json['userDisabled'] as bool)
-        : null,
-      'userDisabled',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectResponseDataCache(
+            storageSizeBytes: (json['storageSizeBytes'] as num?)?.toDouble(),
+            unlimited: json['unlimited'] != null
+                ? UpdateProjectResponseDataCacheUnlimited.fromJson(
+                    json['unlimited'] as bool)
+                : null,
+            userDisabled:
+                sdkRequired<UpdateProjectResponseDataCacheUserDisabled>(
+              json['userDisabled'] != null
+                  ? UpdateProjectResponseDataCacheUserDisabled.fromJson(
+                      json['userDisabled'] as bool)
+                  : null,
+              'userDisabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (storageSizeBytes case final value?) 'storageSizeBytes': value,
-    if (unlimited case final value?) 'unlimited': value.toJson(),
-    'userDisabled': userDisabled.toJson(),
-  };
+        if (storageSizeBytes case final value?) 'storageSizeBytes': value,
+        if (unlimited case final value?) 'unlimited': value.toJson(),
+        'userDisabled': userDisabled.toJson(),
+      };
 }
 
-class UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition implements SdkJsonModel {
+class UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition
+    implements SdkJsonModel {
   final String algorithmVersion;
   final double at;
-  final UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection direction;
+  final UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection
+      direction;
 
   const UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition({
     required this.algorithmVersion,
@@ -406,72 +528,97 @@ class UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition im
     required this.direction,
   });
 
-  UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition Function({
+  UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition
+      Function({
     String algorithmVersion,
     double at,
-    UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection direction,
+    UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection
+        direction,
   }) get copyWith => _copyWith;
 
-  UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition _copyWith({
+  UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition
+      _copyWith({
     Object? algorithmVersion = sdkOmittedValue,
     Object? at = sdkOmittedValue,
     Object? direction = sdkOmittedValue,
-  }) => UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: identical(algorithmVersion, sdkOmittedValue) ? this.algorithmVersion : algorithmVersion as String,
-    at: identical(at, sdkOmittedValue) ? this.at : at as double,
-    direction: identical(
-      direction,
-      sdkOmittedValue,
-    ) ? this.direction : direction as UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection,
-  );
+  }) =>
+          UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: identical(algorithmVersion, sdkOmittedValue)
+                ? this.algorithmVersion
+                : algorithmVersion as String,
+            at: identical(at, sdkOmittedValue) ? this.at : at as double,
+            direction: identical(
+              direction,
+              sdkOmittedValue,
+            )
+                ? this.direction
+                : direction
+                    as UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection,
+          );
 
-  factory UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: sdkRequired<String>(json['algorithmVersion'] as String?, 'algorithmVersion'),
-    at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
-    direction: sdkRequired<UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection>(
-      json['direction'] != null
-        ? UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection.fromJson(json['direction'] as String)
-        : null,
-      'direction',
-    ),
-  ), json);
+  factory UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: sdkRequired<String>(
+                json['algorithmVersion'] as String?, 'algorithmVersion'),
+            at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
+            direction: sdkRequired<
+                UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection>(
+              json['direction'] != null
+                  ? UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransitionDirection
+                      .fromJson(json['direction'] as String)
+                  : null,
+              'direction',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithmVersion': algorithmVersion,
-    'at': at,
-    'direction': direction.toJson(),
-  };
+        'algorithmVersion': algorithmVersion,
+        'at': at,
+        'direction': direction.toJson(),
+      };
 }
 
-class UpdateProjectResponseDefaultResourceConfigBuildQueue implements SdkJsonModel {
-  final UpdateProjectResponseDefaultResourceConfigBuildQueueConfiguration? configuration;
+class UpdateProjectResponseDefaultResourceConfigBuildQueue
+    implements SdkJsonModel {
+  final UpdateProjectResponseDefaultResourceConfigBuildQueueConfiguration?
+      configuration;
 
-  const UpdateProjectResponseDefaultResourceConfigBuildQueue({this.configuration});
+  const UpdateProjectResponseDefaultResourceConfigBuildQueue(
+      {this.configuration});
 
-  UpdateProjectResponseDefaultResourceConfigBuildQueue Function({
-    UpdateProjectResponseDefaultResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  UpdateProjectResponseDefaultResourceConfigBuildQueue Function(
+      {UpdateProjectResponseDefaultResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
   UpdateProjectResponseDefaultResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => UpdateProjectResponseDefaultResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as UpdateProjectResponseDefaultResourceConfigBuildQueueConfiguration?,
-  );
+          {Object? configuration = sdkOmittedValue}) =>
+      UpdateProjectResponseDefaultResourceConfigBuildQueue(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as UpdateProjectResponseDefaultResourceConfigBuildQueueConfiguration?,
+      );
 
-  factory UpdateProjectResponseDefaultResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDefaultResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? UpdateProjectResponseDefaultResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory UpdateProjectResponseDefaultResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDefaultResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? UpdateProjectResponseDefaultResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }

@@ -5,13 +5,17 @@ part of 'log_drains.dart';
 
 // log_drains domain models
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp
-  implements SdkJsonModel {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression? compression;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding encoding;
+    implements SdkJsonModel {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression?
+      compression;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding
+      encoding;
   final String endpoint;
   final Map<String, String> headers;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpSecret? secret;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType type;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpSecret?
+      secret;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType
+      type;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp({
     this.compression,
@@ -22,127 +26,160 @@ class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigura
     required this.type,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp Function({
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression? compression,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding encoding,
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp
+      Function({
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression?
+        compression,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding
+        encoding,
     String endpoint,
     Map<String, String> headers,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpSecret? secret,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType type,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpSecret?
+        secret,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType
+        type,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp
+      _copyWith({
     Object? compression = sdkOmittedValue,
     Object? encoding = sdkOmittedValue,
     Object? endpoint = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? secret = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp(
-    compression: identical(
-      compression,
-      sdkOmittedValue,
-    )
-      ? this.compression
-      : compression as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression?,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    )
-      ? this.encoding
-      : encoding as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    secret: identical(
-      secret,
-      sdkOmittedValue,
-    )
-      ? this.secret
-      : secret as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpSecret?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp(
+            compression: identical(
+              compression,
+              sdkOmittedValue,
+            )
+                ? this.compression
+                : compression
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression?,
+            encoding: identical(
+              encoding,
+              sdkOmittedValue,
+            )
+                ? this.encoding
+                : encoding
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding,
+            endpoint: identical(endpoint, sdkOmittedValue)
+                ? this.endpoint
+                : endpoint as String,
+            headers: identical(headers, sdkOmittedValue)
+                ? this.headers
+                : headers as Map<String, String>,
+            secret: identical(
+              secret,
+              sdkOmittedValue,
+            )
+                ? this.secret
+                : secret
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpSecret?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp(
-    compression: json['compression'] != null
-      ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression.fromJson(json['compression'] as String)
-      : null,
-    encoding: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding>(
-      json['encoding'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    secret: json['secret'] != null
-      ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpSecret.fromJson(json['secret'])
-      : null,
-    type: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType>(
-      json['type'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp(
+            compression: json['compression'] != null
+                ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression
+                    .fromJson(json['compression'] as String)
+                : null,
+            encoding: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding>(
+              json['encoding'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            secret: json['secret'] != null
+                ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpSecret
+                    .fromJson(json['secret'])
+                : null,
+            type: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType>(
+              json['type'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (compression case final value?) 'compression': value.toJson(),
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint,
-    'headers': headers,
-    if (secret case final value?) 'secret': value.toJson(),
-    'type': type.toJson(),
-  };
+        if (compression case final value?) 'compression': value.toJson(),
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint,
+        'headers': headers,
+        if (secret case final value?) 'secret': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String traces;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint(
-    {required this.traces}
-  );
+      {required this.traces});
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint Function(
-    {String traces}
-  ) get copyWith => _copyWith;
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint
+      Function({String traces}) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint _copyWith(
-    {Object? traces = sdkOmittedValue}
-  ) => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint(
-    traces: identical(traces, sdkOmittedValue) ? this.traces : traces as String,
-  );
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint
+      _copyWith({Object? traces = sdkOmittedValue}) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint(
+            traces: identical(traces, sdkOmittedValue)
+                ? this.traces
+                : traces as String,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint(
-    traces: sdkRequired<String>(json['traces'] as String?, 'traces'),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint(
+            traces: sdkRequired<String>(json['traces'] as String?, 'traces'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'traces': traces,
-  };
+        'traces': traces,
+      };
 }
 
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp
-  implements SdkJsonModel {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding encoding;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint endpoint;
+    implements SdkJsonModel {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding
+      encoding;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint
+      endpoint;
   final Map<String, String> headers;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret? secret;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType type;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret?
+      secret;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType
+      type;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp({
     required this.encoding,
@@ -152,95 +189,119 @@ class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigura
     required this.type,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp Function({
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding encoding,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint endpoint,
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp
+      Function({
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding
+        encoding,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint
+        endpoint,
     Map<String, String> headers,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret? secret,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType type,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret?
+        secret,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType
+        type,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp
+      _copyWith({
     Object? encoding = sdkOmittedValue,
     Object? endpoint = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? secret = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp(
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    )
-      ? this.encoding
-      : encoding as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding,
-    endpoint: identical(
-      endpoint,
-      sdkOmittedValue,
-    )
-      ? this.endpoint
-      : endpoint as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    secret: identical(
-      secret,
-      sdkOmittedValue,
-    )
-      ? this.secret
-      : secret as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp(
+            encoding: identical(
+              encoding,
+              sdkOmittedValue,
+            )
+                ? this.encoding
+                : encoding
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding,
+            endpoint: identical(
+              endpoint,
+              sdkOmittedValue,
+            )
+                ? this.endpoint
+                : endpoint
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint,
+            headers: identical(headers, sdkOmittedValue)
+                ? this.headers
+                : headers as Map<String, String>,
+            secret: identical(
+              secret,
+              sdkOmittedValue,
+            )
+                ? this.secret
+                : secret
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp(
-    encoding: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding>(
-      json['encoding'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint>(
-      json['endpoint'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint.fromJson(
-        json['endpoint'] as Map<String, dynamic>
-      ) : null,
-      'endpoint',
-    ),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    secret: json['secret'] != null
-      ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret.fromJson(json['secret'])
-      : null,
-    type: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType>(
-      json['type'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp(
+            encoding: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding>(
+              json['encoding'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint>(
+              json['endpoint'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEndpoint
+                      .fromJson(json['endpoint'] as Map<String, dynamic>)
+                  : null,
+              'endpoint',
+            ),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            secret: json['secret'] != null
+                ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecret
+                    .fromJson(json['secret'])
+                : null,
+            type: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType>(
+              json['type'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint.toJson(),
-    'headers': headers,
-    if (secret case final value?) 'secret': value.toJson(),
-    'type': type.toJson(),
-  };
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint.toJson(),
+        'headers': headers,
+        if (secret case final value?) 'secret': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String endpoint;
   final String table;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType type;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType
+      type;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse({
     required this.endpoint,
@@ -248,58 +309,79 @@ class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigura
     required this.type,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse Function({
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse
+      Function({
     String endpoint,
     String table,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType type,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType
+        type,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse
+      _copyWith({
     Object? endpoint = sdkOmittedValue,
     Object? table = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse(
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    table: identical(table, sdkOmittedValue) ? this.table : table as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse(
+            endpoint: identical(endpoint, sdkOmittedValue)
+                ? this.endpoint
+                : endpoint as String,
+            table: identical(table, sdkOmittedValue)
+                ? this.table
+                : table as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse(
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    table: sdkRequired<String>(json['table'] as String?, 'table'),
-    type: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType>(
-      json['type'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse(
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            table: sdkRequired<String>(json['table'] as String?, 'table'),
+            type: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType>(
+              json['type'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'endpoint': endpoint,
-    'table': table,
-    'type': type.toJson(),
-  };
+        'endpoint': endpoint,
+        'table': table,
+        'type': type.toJson(),
+      };
 }
 
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3
-  implements SdkJsonModel {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression compression;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding encoding;
+    implements SdkJsonModel {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression
+      compression;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding
+      encoding;
   final String endpoint;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure fileStructure;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ObjectAcl? objectAcl;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure
+      fileStructure;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ObjectAcl?
+      objectAcl;
   final String region;
   final String roleArn;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ServerSideEncryption? serverSideEncryption;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type type;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ServerSideEncryption?
+      serverSideEncryption;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type
+      type;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3({
     required this.compression,
@@ -313,19 +395,27 @@ class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigura
     required this.type,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3 Function({
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression compression,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding encoding,
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3
+      Function({
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression
+        compression,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding
+        encoding,
     String endpoint,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure fileStructure,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ObjectAcl? objectAcl,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure
+        fileStructure,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ObjectAcl?
+        objectAcl,
     String region,
     String roleArn,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ServerSideEncryption? serverSideEncryption,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type type,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ServerSideEncryption?
+        serverSideEncryption,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type
+        type,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3 _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3
+      _copyWith({
     Object? compression = sdkOmittedValue,
     Object? encoding = sdkOmittedValue,
     Object? endpoint = sdkOmittedValue,
@@ -335,253 +425,327 @@ class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigura
     Object? roleArn = sdkOmittedValue,
     Object? serverSideEncryption = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3(
-    compression: identical(
-      compression,
-      sdkOmittedValue,
-    )
-      ? this.compression
-      : compression as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    )
-      ? this.encoding
-      : encoding as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    fileStructure: identical(
-      fileStructure,
-      sdkOmittedValue,
-    )
-      ? this.fileStructure
-      : fileStructure as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure,
-    objectAcl: identical(
-      objectAcl,
-      sdkOmittedValue,
-    )
-      ? this.objectAcl
-      : objectAcl as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ObjectAcl?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String,
-    roleArn: identical(roleArn, sdkOmittedValue) ? this.roleArn : roleArn as String,
-    serverSideEncryption: identical(
-      serverSideEncryption,
-      sdkOmittedValue,
-    )
-      ? this.serverSideEncryption
-      : serverSideEncryption as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ServerSideEncryption?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3(
+            compression: identical(
+              compression,
+              sdkOmittedValue,
+            )
+                ? this.compression
+                : compression
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression,
+            encoding: identical(
+              encoding,
+              sdkOmittedValue,
+            )
+                ? this.encoding
+                : encoding
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding,
+            endpoint: identical(endpoint, sdkOmittedValue)
+                ? this.endpoint
+                : endpoint as String,
+            fileStructure: identical(
+              fileStructure,
+              sdkOmittedValue,
+            )
+                ? this.fileStructure
+                : fileStructure
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure,
+            objectAcl: identical(
+              objectAcl,
+              sdkOmittedValue,
+            )
+                ? this.objectAcl
+                : objectAcl
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ObjectAcl?,
+            region: identical(region, sdkOmittedValue)
+                ? this.region
+                : region as String,
+            roleArn: identical(roleArn, sdkOmittedValue)
+                ? this.roleArn
+                : roleArn as String,
+            serverSideEncryption: identical(
+              serverSideEncryption,
+              sdkOmittedValue,
+            )
+                ? this.serverSideEncryption
+                : serverSideEncryption
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ServerSideEncryption?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3(
-    compression: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression>(
-      json['compression'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression.fromJson(json['compression'] as String)
-        : null,
-      'compression',
-    ),
-    encoding: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding>(
-      json['encoding'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    fileStructure: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure>(
-      json['fileStructure'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure.fromJson(json['fileStructure'] as String)
-        : null,
-      'fileStructure',
-    ),
-    objectAcl: json['objectAcl'] != null
-      ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ObjectAcl.fromJson(json['objectAcl'] as String)
-      : null,
-    region: sdkRequired<String>(json['region'] as String?, 'region'),
-    roleArn: sdkRequired<String>(json['roleArn'] as String?, 'roleArn'),
-    serverSideEncryption: json['serverSideEncryption'] != null
-      ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ServerSideEncryption.fromJson(json['serverSideEncryption'] as String)
-      : null,
-    type: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type>(
-      json['type'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3(
+            compression: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression>(
+              json['compression'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Compression
+                      .fromJson(json['compression'] as String)
+                  : null,
+              'compression',
+            ),
+            encoding: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding>(
+              json['encoding'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            fileStructure: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure>(
+              json['fileStructure'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3FileStructure
+                      .fromJson(json['fileStructure'] as String)
+                  : null,
+              'fileStructure',
+            ),
+            objectAcl: json['objectAcl'] != null
+                ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ObjectAcl
+                    .fromJson(json['objectAcl'] as String)
+                : null,
+            region: sdkRequired<String>(json['region'] as String?, 'region'),
+            roleArn: sdkRequired<String>(json['roleArn'] as String?, 'roleArn'),
+            serverSideEncryption: json['serverSideEncryption'] != null
+                ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3ServerSideEncryption
+                    .fromJson(json['serverSideEncryption'] as String)
+                : null,
+            type: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type>(
+              json['type'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Type
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'compression': compression.toJson(),
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint,
-    'fileStructure': fileStructure.toJson(),
-    if (objectAcl case final value?) 'objectAcl': value.toJson(),
-    'region': region,
-    'roleArn': roleArn,
-    if (serverSideEncryption case final value?) 'serverSideEncryption': value.toJson(),
-    'type': type.toJson(),
-  };
+        'compression': compression.toJson(),
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint,
+        'fileStructure': fileStructure.toJson(),
+        if (objectAcl case final value?) 'objectAcl': value.toJson(),
+        'region': region,
+        'roleArn': roleArn,
+        if (serverSideEncryption case final value?)
+          'serverSideEncryption': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal
-  implements SdkJsonModel {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget target;
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType type;
+    implements SdkJsonModel {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget
+      target;
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType
+      type;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal({
     required this.target,
     required this.type,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal Function({
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget target,
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType type,
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal
+      Function({
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget
+        target,
+    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType
+        type,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal
+      _copyWith({
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal(
-    target: identical(
-      target,
-      sdkOmittedValue,
-    )
-      ? this.target
-      : target as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal(
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal(
-    target: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget>(
-      json['target'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType>(
-      json['type'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal(
+            target: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget>(
+              json['target'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType>(
+              json['type'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 sealed class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery
-  extends SdkUnion {
+    extends SdkUnion {
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery();
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery.fromJson(Object? json) {
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp.fromJson(json);
+        final value =
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel(value);
+          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp.fromJson(json);
+        final value =
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel(value);
+          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse.fromJson(json);
+        final value =
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel(value);
+          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3.fromJson(json);
+        final value =
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model(value);
+          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal.fromJson(json);
+        final value =
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel(value);
+          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp.fromJson(json as Map<String, dynamic>)
-      );
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp.fromJson(json as Map<String, dynamic>)
-      );
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse.fromJson(json as Map<String, dynamic>)
-      );
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3.fromJson(json as Map<String, dynamic>)
-      );
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal.fromJson(json as Map<String, dynamic>)
-      );
+          ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery"
-    );
+        "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery");
   }
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel
-  extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel
-  extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel
-  extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model
-  extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3 value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel
-  extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
-  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery {
+  final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

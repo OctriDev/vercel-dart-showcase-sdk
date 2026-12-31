@@ -4,33 +4,38 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
-sealed class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles extends SdkUnion {
+sealed class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles.fromJson(
+      Object? json) {
     if (json is String) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesString(json);
+      return CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesString(
+          json);
     }
     if (json is List) {
       return CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesString
-  extends CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles {
   final String value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesList
-  extends CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles {
   final List<String> value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesList(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFilesList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

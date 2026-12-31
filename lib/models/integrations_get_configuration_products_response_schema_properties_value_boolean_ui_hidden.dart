@@ -5,75 +5,86 @@ part of 'integrations_get_configuration_products.dart';
 
 // integrations_get_configuration_products domain models
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
-sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden extends SdkUnion {
+sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden
+    extends SdkUnion {
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden();
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden.fromJson(Object? json) {
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden.fromJson(
+      Object? json) {
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObjectModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithFalseModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithFalse.fromJson(json as bool)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithFalse
+              .fromJson(json as bool));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreateModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreate.fromJson(json as String)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreate
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden"
-    );
+        "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden");
   }
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObjectModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObject
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithFalseModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithFalse value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithFalse
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithFalseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreateModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreate value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreateModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreate
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreateModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

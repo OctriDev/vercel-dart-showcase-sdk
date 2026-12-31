@@ -5,39 +5,44 @@ part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Unix ms timestamp when the project is scheduled to expire.
   final double expiresAt;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt(
-    {required this.expiresAt}
-  );
+      {required this.expiresAt});
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt Function(
-    {double expiresAt}
-  ) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt
+      Function({double expiresAt}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt _copyWith(
-    {Object? expiresAt = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt(
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-  );
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt
+      _copyWith({Object? expiresAt = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt(
+            expiresAt: identical(expiresAt, sdkOmittedValue)
+                ? this.expiresAt
+                : expiresAt as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt(
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt(
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expiresAt': expiresAt,
-  };
+        'expiresAt': expiresAt,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Unix ms timestamp when the project was locked.
   final double lockedAt;
+
   /// userId of the actor that triggered the lock (system or admin).
   final String lockedBy;
 
@@ -46,75 +51,100 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpir
     required this.lockedBy,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt
+      Function({
     double lockedAt,
     String lockedBy,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt
+      _copyWith({
     Object? lockedAt = sdkOmittedValue,
     Object? lockedBy = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt(
-    lockedAt: identical(lockedAt, sdkOmittedValue) ? this.lockedAt : lockedAt as double,
-    lockedBy: identical(lockedBy, sdkOmittedValue) ? this.lockedBy : lockedBy as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt(
+            lockedAt: identical(lockedAt, sdkOmittedValue)
+                ? this.lockedAt
+                : lockedAt as double,
+            lockedBy: identical(lockedBy, sdkOmittedValue)
+                ? this.lockedBy
+                : lockedBy as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt(
-    lockedAt: sdkRequired<double>((json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
-    lockedBy: sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt(
+            lockedAt: sdkRequired<double>(
+                (json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
+            lockedBy:
+                sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'lockedAt': lockedAt,
-    'lockedBy': lockedBy,
-  };
+        'lockedAt': lockedAt,
+        'lockedBy': lockedBy,
+      };
 }
 
-sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationExpiresAt(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationExpiresAt(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationLockedAt(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationLockedAt(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationExpiresAt(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationLockedAt(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationExpiresAt
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationExpiresAt(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithExpiresAt
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationExpiresAt(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationLockedAt
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationLockedAt(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpiration {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationWithLockedAt
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemExpirationLockedAt(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

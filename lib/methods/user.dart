@@ -59,11 +59,11 @@ Future<ListUserEventsResponse> listUserEvents(ClientConfig config,
             'slug': slug
           },
           operationId: 'listUserEvents',
-          fromJsonRaw: (value) => ListUserEventsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListUserEventsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists user-facing event types and their descriptions, along with the event categories. Use `teamId` or `slug` to
 /// select the team context for the request. Refer to the returned types and categories when filtering or presenting
@@ -79,11 +79,11 @@ Future<ListEventTypesResponse> listEventTypes(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listEventTypes',
-          fromJsonRaw: (value) => ListEventTypesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListEventTypesResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves information about the authenticated user. Use this endpoint to obtain the user information associated with
 /// the request's authentication context.
@@ -94,11 +94,11 @@ Future<GetAuthUserResponse> getAuthUser(ClientConfig config,
   return (await sdkRequest<GetAuthUserResponse>('GET', '/v2/user',
           config: config,
           operationId: 'getAuthUser',
-          fromJsonRaw: (value) => GetAuthUserResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetAuthUserResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Starts the authenticated user's account deletion process by sending a confirmation email. You must follow the link
 /// in that email to proceed with deletion; you can optionally include `reasons` to describe why the account is being
@@ -116,7 +116,8 @@ Future<RequestDeleteResponse> requestDelete(ClientConfig config,
           config: config,
           body: {'reasons': SdkUtils.optional(reasons)},
           operationId: 'requestDelete',
-          fromJsonRaw: (value) => RequestDeleteResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              RequestDeleteResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

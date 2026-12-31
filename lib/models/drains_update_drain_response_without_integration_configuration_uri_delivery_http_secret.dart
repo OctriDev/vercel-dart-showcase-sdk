@@ -4,67 +4,85 @@
 part of 'drains_update.dart';
 
 // drains_update domain models
-class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret implements SdkJsonModel {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind kind;
+class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret
+    implements SdkJsonModel {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind
+      kind;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret({required this.kind});
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret(
+      {required this.kind});
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret Function({
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind kind
-  }) get copyWith => _copyWith;
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret Function(
+      {UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind
+          kind}) get copyWith => _copyWith;
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret _copyWith(
-    {Object? kind = sdkOmittedValue}
-  ) => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    )
-      ? this.kind
-      : kind as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind,
-  );
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret
+      _copyWith({Object? kind = sdkOmittedValue}) =>
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind,
+          );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret(
-    kind: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind>(
-      json['kind'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret(
+            kind: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind>(
+              json['kind'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-  };
+        'kind': kind.toJson(),
+      };
 }
 
-sealed class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret extends SdkUnion {
+sealed class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret
+    extends SdkUnion {
   const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret();
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret.fromJson(Object? json) {
-    if (json is String) { return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretString(json); }
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretString(
+          json);
+    }
     try {
       return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretUpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret(
-        UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret"
-    );
+        "No variant matched for UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret");
   }
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretString
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret {
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret {
   final String value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretString(this.value);
-  @override Object? toJson() => value;
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretUpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretUpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret
+      value;
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretUpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

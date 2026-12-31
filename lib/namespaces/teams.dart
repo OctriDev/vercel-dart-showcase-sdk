@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class TeamsNamespace {
   final ClientConfig _config;
   TeamsNamespace(ClientConfig config) : _config = config;
+
   /// Lists team members and pending email invitations for the specified team. Use the query filters to search members,
   /// select a team role, or restrict results by membership timestamps or project eligibility. The response includes
   /// pagination metadata for navigating the results.
@@ -84,7 +85,8 @@ class TeamsNamespace {
       {required String userId,
       required String teamId,
       RequestOptions? requestOptions}) async {
-    return teams_methods.getTeamAccessRequest(_config, userId: userId, teamId: teamId, requestOptions: requestOptions);
+    return teams_methods.getTeamAccessRequest(_config,
+        userId: userId, teamId: teamId, requestOptions: requestOptions);
   }
 
   /// Joins the authenticated user to a team using the team identifier and, when applicable, an invite code. Include
@@ -96,7 +98,8 @@ class TeamsNamespace {
       {required String teamId,
       String? inviteCode,
       RequestOptions? requestOptions}) async {
-    return teams_methods.joinTeam(_config, teamId: teamId, inviteCode: inviteCode, requestOptions: requestOptions);
+    return teams_methods.joinTeam(_config,
+        teamId: teamId, inviteCode: inviteCode, requestOptions: requestOptions);
   }
 
   /// Updates a member's membership on the specified team, including their team role, permissions, or project roles. You
@@ -157,7 +160,8 @@ class TeamsNamespace {
       {required String teamId,
       String? slug,
       RequestOptions? requestOptions}) async {
-    return teams_methods.getTeams(_config, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return teams_methods.getTeams(_config,
+        teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Updates the specified team's information using the fields supplied in the request body. Include only the team
@@ -187,13 +191,16 @@ class TeamsNamespace {
       UpdateTeamRequestBodyDpAccessRequestsMode? dpAccessRequestsMode,
       bool? requireVerifiedCommits,
       bool? disableRepositoryDispatchEvents,
-      UpdateTeamRequestBodyDefaultDeploymentProtection? defaultDeploymentProtection,
+      UpdateTeamRequestBodyDefaultDeploymentProtection?
+          defaultDeploymentProtection,
       UpdateTeamRequestBodyDefaultPassport? defaultPassport,
       UpdateTeamRequestBodyDefaultExpirationSettings? defaultExpirationSettings,
       UpdateTeamRequestDeploymentPolicy? deploymentPolicy,
-      UpdateTeamRequestBodyStrictDeploymentProtectionSettings? strictDeploymentProtectionSettings,
+      UpdateTeamRequestBodyStrictDeploymentProtectionSettings?
+          strictDeploymentProtectionSettings,
       UpdateTeamRequestBodyStrictShareableLinks? strictShareableLinks,
-      UpdateTeamRequestBodyStrictPasswordProtectionSettings? strictPasswordProtectionSettings,
+      UpdateTeamRequestBodyStrictPasswordProtectionSettings?
+          strictPasswordProtectionSettings,
       UpdateTeamRequestBodyStrictConnectors? strictConnectors,
       UpdateTeamRequestNsnbConfig? nsnbConfig,
       UpdateTeamRequestDefaultProjectJobs? defaultProjectJobs,
@@ -245,7 +252,11 @@ class TeamsNamespace {
       double? since,
       double? until,
       RequestOptions? requestOptions}) async {
-    return teams_methods.listTeams(_config, limit: limit, since: since, until: until, requestOptions: requestOptions);
+    return teams_methods.listTeams(_config,
+        limit: limit,
+        since: since,
+        until: until,
+        requestOptions: requestOptions);
   }
 
   /// Creates a new team under the authenticated user's account. Supply `slug` and optionally `name`; the team name is
@@ -366,5 +377,4 @@ class TeamsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

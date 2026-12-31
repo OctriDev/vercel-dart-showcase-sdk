@@ -7,46 +7,65 @@ part of 'inline.dart';
 class CreateSandboxesV2RequestBody implements SdkJsonModel {
   /// Typed representation of the `CreateSandboxesV2RequestNetworkPolicy` API schema.
   final CreateSandboxesV2RequestNetworkPolicy? networkPolicy;
+
   /// The runtime environment for the sandbox. Determines the pre-installed language runtimes and tools available.
   final CreateSandboxesV2RequestBodyRuntime? runtime;
+
   /// CPU architecture. Inherits a snapshot or single image manifest when omitted. Image indexes default to amd64. Must
   /// match the source. ARM64 creation requires API v3 or v4 without runtime and team access.
   final CreateSandboxesV2RequestBodyArchitecture? architecture;
+
   /// Resources to define the VM
   final CreateSandboxesV2RequestBodyResources? resources;
+
   /// The source from which to initialize the sandbox filesystem. Can be a Git repository, a tarball URL, or an existing
   /// snapshot.
   final CreateSandboxesV2RequestSource? source;
+
   /// The target project slug or ID in which the sandbox will be assigned to.
   final String? projectId;
+
   /// List of ports to expose from the sandbox. Each port will be accessible via a unique URL. Maximum of 15 ports can
   /// be exposed.
   final List<int>? ports;
+
   /// Image to use for the sandbox.
   final String? image;
+
   /// Maximum duration in milliseconds that the sandbox can run before being automatically stopped.
   final int? timeout;
+
   /// Default environment variables for the sandbox. These are inherited by all commands unless overridden.
   final Map<String, String>? env;
+
   /// List of drives to mount to the sandbox at the provided path.
   final Map<String, CreateSandboxesV2RequestBodyMountsValue>? mounts;
+
   /// The Vercel region in which to create the sandbox.
   final CreateSandboxesV2RequestBodyRegion? region;
+
   /// The regions the sandbox falls back to when it cannot be created in `region`.
   final List<CreateSandboxesV2RequestBodyFailoverRegionsItem>? failoverRegions;
+
   /// The Connect network id for the target Secure Compute private network.
   final String? networkId;
+
   /// Name for the sandbox. Must be unique per project and URL-safe (alphanumeric, hyphens, underscores).
   final String? name;
+
   /// Whether the sandbox persists its state across restarts via automatic snapshots. Defaults to true.
   final bool? persistent;
+
   /// Default snapshot expiration time in milliseconds. Set to 0 to disable expiration. When set, this value is used as
   /// the default expiration for all snapshots created for this sandbox.
   final CreateSandboxesV2BodySnapshotExpiration? snapshotExpiration;
+
   /// Protect the N most recent snapshots with different expiration/deletion behavior.
   final CreateSandboxesV2RequestBodyKeepLastSnapshots? keepLastSnapshots;
+
   /// Key-value tags to associate with the sandbox. Maximum 5 tags.
   final Map<String, String>? tags;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -115,125 +134,195 @@ class CreateSandboxesV2RequestBody implements SdkJsonModel {
     Object? snapshotExpiration = sdkOmittedValue,
     Object? keepLastSnapshots = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
-  }) => CreateSandboxesV2RequestBody(
-    networkPolicy: identical(
-      networkPolicy,
-      sdkOmittedValue,
-    ) ? this.networkPolicy : networkPolicy as CreateSandboxesV2RequestNetworkPolicy?,
-    runtime: identical(runtime, sdkOmittedValue) ? this.runtime : runtime as CreateSandboxesV2RequestBodyRuntime?,
-    architecture: identical(
-      architecture,
-      sdkOmittedValue,
-    ) ? this.architecture : architecture as CreateSandboxesV2RequestBodyArchitecture?,
-    resources: identical(
-      resources,
-      sdkOmittedValue,
-    ) ? this.resources : resources as CreateSandboxesV2RequestBodyResources?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateSandboxesV2RequestSource?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    ports: identical(ports, sdkOmittedValue) ? this.ports : ports as List<int>?,
-    image: identical(image, sdkOmittedValue) ? this.image : image as String?,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as int?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as Map<String, String>?,
-    mounts: identical(
-      mounts,
-      sdkOmittedValue,
-    ) ? this.mounts : mounts as Map<String, CreateSandboxesV2RequestBodyMountsValue>?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as CreateSandboxesV2RequestBodyRegion?,
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    ) ? this.failoverRegions : failoverRegions as List<CreateSandboxesV2RequestBodyFailoverRegionsItem>?,
-    networkId: identical(networkId, sdkOmittedValue) ? this.networkId : networkId as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    persistent: identical(persistent, sdkOmittedValue) ? this.persistent : persistent as bool?,
-    snapshotExpiration: identical(
-      snapshotExpiration,
-      sdkOmittedValue,
-    ) ? this.snapshotExpiration : snapshotExpiration as CreateSandboxesV2BodySnapshotExpiration?,
-    keepLastSnapshots: identical(
-      keepLastSnapshots,
-      sdkOmittedValue,
-    ) ? this.keepLastSnapshots : keepLastSnapshots as CreateSandboxesV2RequestBodyKeepLastSnapshots?,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as Map<String, String>?,
-    clear: clear,
-  );
+  }) =>
+      CreateSandboxesV2RequestBody(
+        networkPolicy: identical(
+          networkPolicy,
+          sdkOmittedValue,
+        )
+            ? this.networkPolicy
+            : networkPolicy as CreateSandboxesV2RequestNetworkPolicy?,
+        runtime: identical(runtime, sdkOmittedValue)
+            ? this.runtime
+            : runtime as CreateSandboxesV2RequestBodyRuntime?,
+        architecture: identical(
+          architecture,
+          sdkOmittedValue,
+        )
+            ? this.architecture
+            : architecture as CreateSandboxesV2RequestBodyArchitecture?,
+        resources: identical(
+          resources,
+          sdkOmittedValue,
+        )
+            ? this.resources
+            : resources as CreateSandboxesV2RequestBodyResources?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateSandboxesV2RequestSource?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        ports: identical(ports, sdkOmittedValue)
+            ? this.ports
+            : ports as List<int>?,
+        image:
+            identical(image, sdkOmittedValue) ? this.image : image as String?,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as int?,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as Map<String, String>?,
+        mounts: identical(
+          mounts,
+          sdkOmittedValue,
+        )
+            ? this.mounts
+            : mounts as Map<String, CreateSandboxesV2RequestBodyMountsValue>?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as CreateSandboxesV2RequestBodyRegion?,
+        failoverRegions: identical(
+          failoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.failoverRegions
+            : failoverRegions
+                as List<CreateSandboxesV2RequestBodyFailoverRegionsItem>?,
+        networkId: identical(networkId, sdkOmittedValue)
+            ? this.networkId
+            : networkId as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        persistent: identical(persistent, sdkOmittedValue)
+            ? this.persistent
+            : persistent as bool?,
+        snapshotExpiration: identical(
+          snapshotExpiration,
+          sdkOmittedValue,
+        )
+            ? this.snapshotExpiration
+            : snapshotExpiration as CreateSandboxesV2BodySnapshotExpiration?,
+        keepLastSnapshots: identical(
+          keepLastSnapshots,
+          sdkOmittedValue,
+        )
+            ? this.keepLastSnapshots
+            : keepLastSnapshots
+                as CreateSandboxesV2RequestBodyKeepLastSnapshots?,
+        tags: identical(tags, sdkOmittedValue)
+            ? this.tags
+            : tags as Map<String, String>?,
+        clear: clear,
+      );
 
   factory CreateSandboxesV2RequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV2RequestBody(
-    networkPolicy: json['networkPolicy'] != null
-      ? CreateSandboxesV2RequestNetworkPolicy.fromJson(json['networkPolicy'])
-      : null,
-    runtime: json['runtime'] != null ? CreateSandboxesV2RequestBodyRuntime.fromJson(json['runtime'] as String) : null,
-    architecture: json['architecture'] != null
-      ? CreateSandboxesV2RequestBodyArchitecture.fromJson(json['architecture'] as String)
-      : null,
-    resources: json['resources'] != null ? CreateSandboxesV2RequestBodyResources.fromJson(
-      json['resources'] as Map<String, dynamic>
-    ) : null,
-    source: json['source'] != null ? CreateSandboxesV2RequestSource.fromJson(json['source']) : null,
-    projectId: json['projectId'] as String?,
-    ports: (json['ports'] as List?)?.map((e) => (e as num).toInt()).toList(),
-    image: json['image'] as String?,
-    timeout: (json['timeout'] as num?)?.toInt(),
-    env: json['env'] == null ? null : Map<String, dynamic>.from(json['env'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    mounts: json['mounts'] == null ? null : Map<String, dynamic>.from(json['mounts'] as Map).map(
-      (key, value) => MapEntry(key, CreateSandboxesV2RequestBodyMountsValue.fromJson(value as Map<String, dynamic>))
-    ),
-    region: json['region'] != null ? CreateSandboxesV2RequestBodyRegion.fromJson(json['region'] as String) : null,
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => CreateSandboxesV2RequestBodyFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-    networkId: json['networkId'] as String?,
-    name: json['name'] as String?,
-    persistent: json['persistent'] as bool?,
-    snapshotExpiration: json['snapshotExpiration'] != null
-      ? CreateSandboxesV2BodySnapshotExpiration.fromJson(json['snapshotExpiration'])
-      : null,
-    keepLastSnapshots: json['keepLastSnapshots'] != null ? CreateSandboxesV2RequestBodyKeepLastSnapshots.fromJson(
-      json['keepLastSnapshots'] as Map<String, dynamic>
-    ) : null,
-    tags: json['tags'] == null ? null : Map<String, dynamic>.from(json['tags'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-  ), json);
+      sdkKeepRawJson(
+          CreateSandboxesV2RequestBody(
+            networkPolicy: json['networkPolicy'] != null
+                ? CreateSandboxesV2RequestNetworkPolicy.fromJson(
+                    json['networkPolicy'])
+                : null,
+            runtime: json['runtime'] != null
+                ? CreateSandboxesV2RequestBodyRuntime.fromJson(
+                    json['runtime'] as String)
+                : null,
+            architecture: json['architecture'] != null
+                ? CreateSandboxesV2RequestBodyArchitecture.fromJson(
+                    json['architecture'] as String)
+                : null,
+            resources: json['resources'] != null
+                ? CreateSandboxesV2RequestBodyResources.fromJson(
+                    json['resources'] as Map<String, dynamic>)
+                : null,
+            source: json['source'] != null
+                ? CreateSandboxesV2RequestSource.fromJson(json['source'])
+                : null,
+            projectId: json['projectId'] as String?,
+            ports: (json['ports'] as List?)
+                ?.map((e) => (e as num).toInt())
+                .toList(),
+            image: json['image'] as String?,
+            timeout: (json['timeout'] as num?)?.toInt(),
+            env: json['env'] == null
+                ? null
+                : Map<String, dynamic>.from(json['env'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            mounts: json['mounts'] == null
+                ? null
+                : Map<String, dynamic>.from(json['mounts'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        CreateSandboxesV2RequestBodyMountsValue.fromJson(
+                            value as Map<String, dynamic>))),
+            region: json['region'] != null
+                ? CreateSandboxesV2RequestBodyRegion.fromJson(
+                    json['region'] as String)
+                : null,
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    CreateSandboxesV2RequestBodyFailoverRegionsItem.fromJson(
+                        e as String))
+                .toList(),
+            networkId: json['networkId'] as String?,
+            name: json['name'] as String?,
+            persistent: json['persistent'] as bool?,
+            snapshotExpiration: json['snapshotExpiration'] != null
+                ? CreateSandboxesV2BodySnapshotExpiration.fromJson(
+                    json['snapshotExpiration'])
+                : null,
+            keepLastSnapshots: json['keepLastSnapshots'] != null
+                ? CreateSandboxesV2RequestBodyKeepLastSnapshots.fromJson(
+                    json['keepLastSnapshots'] as Map<String, dynamic>)
+                : null,
+            tags: json['tags'] == null
+                ? null
+                : Map<String, dynamic>.from(json['tags'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'snapshotExpiration'}),
-    if (networkPolicy case final value?) 'networkPolicy': value.toJson(),
-    if (runtime case final value?) 'runtime': value.toJson(),
-    if (architecture case final value?) 'architecture': value.toJson(),
-    if (resources case final value?) 'resources': value.toJson(),
-    if (source case final value?) 'source': value.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    if (ports case final value?) 'ports': value,
-    if (image case final value?) 'image': value,
-    if (timeout case final value?) 'timeout': value,
-    if (env case final value?) 'env': value,
-    if (mounts case final value?) 'mounts': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (region case final value?) 'region': value.toJson(),
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-    if (networkId case final value?) 'networkId': value,
-    if (name case final value?) 'name': value,
-    if (persistent case final value?) 'persistent': value,
-    if (snapshotExpiration case final value?) 'snapshotExpiration': value.toJson(),
-    if (keepLastSnapshots case final value?) 'keepLastSnapshots': value.toJson(),
-    if (tags case final value?) 'tags': value,
-  };
+        ...sdkClearedFields(clear, const {'snapshotExpiration'}),
+        if (networkPolicy case final value?) 'networkPolicy': value.toJson(),
+        if (runtime case final value?) 'runtime': value.toJson(),
+        if (architecture case final value?) 'architecture': value.toJson(),
+        if (resources case final value?) 'resources': value.toJson(),
+        if (source case final value?) 'source': value.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        if (ports case final value?) 'ports': value,
+        if (image case final value?) 'image': value,
+        if (timeout case final value?) 'timeout': value,
+        if (env case final value?) 'env': value,
+        if (mounts case final value?)
+          'mounts': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (region case final value?) 'region': value.toJson(),
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+        if (networkId case final value?) 'networkId': value,
+        if (name case final value?) 'name': value,
+        if (persistent case final value?) 'persistent': value,
+        if (snapshotExpiration case final value?)
+          'snapshotExpiration': value.toJson(),
+        if (keepLastSnapshots case final value?)
+          'keepLastSnapshots': value.toJson(),
+        if (tags case final value?) 'tags': value,
+      };
 }
 
 class CreateSandboxesV2Response implements SdkJsonModel {
   final List<SandboxPublicRoute> routes;
+
   /// This object contains information related to a Vercel NamedSandbox.
   final NamedSandbox sandbox;
+
   /// This object contains information related to a Vercel Sandbox Session. v2 endpoints return "session" instead of
   /// "sandbox" as the response wrapper key.
   final Session session;
 
-  const CreateSandboxesV2Response({required this.routes, required this.sandbox, required this.session});
+  const CreateSandboxesV2Response(
+      {required this.routes, required this.sandbox, required this.session});
 
   CreateSandboxesV2Response Function({
     List<SandboxPublicRoute> routes,
@@ -245,33 +334,51 @@ class CreateSandboxesV2Response implements SdkJsonModel {
     Object? routes = sdkOmittedValue,
     Object? sandbox = sdkOmittedValue,
     Object? session = sdkOmittedValue,
-  }) => CreateSandboxesV2Response(
-    routes: identical(routes, sdkOmittedValue) ? this.routes : routes as List<SandboxPublicRoute>,
-    sandbox: identical(sandbox, sdkOmittedValue) ? this.sandbox : sandbox as NamedSandbox,
-    session: identical(session, sdkOmittedValue) ? this.session : session as Session,
-  );
+  }) =>
+      CreateSandboxesV2Response(
+        routes: identical(routes, sdkOmittedValue)
+            ? this.routes
+            : routes as List<SandboxPublicRoute>,
+        sandbox: identical(sandbox, sdkOmittedValue)
+            ? this.sandbox
+            : sandbox as NamedSandbox,
+        session: identical(session, sdkOmittedValue)
+            ? this.session
+            : session as Session,
+      );
 
-  factory CreateSandboxesV2Response.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateSandboxesV2Response(
-    routes: sdkRequired<List<SandboxPublicRoute>>(
-      (json['routes'] as List?)?.map((e) => SandboxPublicRoute.fromJson(e as Map<String, dynamic>)).toList(),
-      'routes',
-    ),
-    sandbox: sdkRequired<NamedSandbox>(
-      json['sandbox'] != null ? NamedSandbox.fromJson(json['sandbox'] as Map<String, dynamic>) : null,
-      'sandbox',
-    ),
-    session: sdkRequired<Session>(
-      json['session'] != null ? Session.fromJson(json['session'] as Map<String, dynamic>) : null,
-      'session',
-    ),
-  ), json);
+  factory CreateSandboxesV2Response.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV2Response(
+            routes: sdkRequired<List<SandboxPublicRoute>>(
+              (json['routes'] as List?)
+                  ?.map((e) =>
+                      SandboxPublicRoute.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'routes',
+            ),
+            sandbox: sdkRequired<NamedSandbox>(
+              json['sandbox'] != null
+                  ? NamedSandbox.fromJson(
+                      json['sandbox'] as Map<String, dynamic>)
+                  : null,
+              'sandbox',
+            ),
+            session: sdkRequired<Session>(
+              json['session'] != null
+                  ? Session.fromJson(json['session'] as Map<String, dynamic>)
+                  : null,
+              'session',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'routes': routes.map((item) => item.toJson()).toList(),
-    'sandbox': sandbox.toJson(),
-    'session': session.toJson(),
-  };
+        'routes': routes.map((item) => item.toJson()).toList(),
+        'sandbox': sandbox.toJson(),
+        'session': session.toJson(),
+      };
 }
 
 class ListDrivesResponsePagination implements SdkJsonModel {
@@ -280,27 +387,32 @@ class ListDrivesResponsePagination implements SdkJsonModel {
 
   const ListDrivesResponsePagination({required this.count, required this.next});
 
-  ListDrivesResponsePagination Function({double count, String? next}) get copyWith => _copyWith;
+  ListDrivesResponsePagination Function({double count, String? next})
+      get copyWith => _copyWith;
 
   ListDrivesResponsePagination _copyWith({
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => ListDrivesResponsePagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+      ListDrivesResponsePagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
   factory ListDrivesResponsePagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListDrivesResponsePagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: json['next'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          ListDrivesResponsePagination(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-  };
+        'count': count,
+        'next': next,
+      };
 }
 
 class ListDrivesResponse implements SdkJsonModel {
@@ -309,34 +421,47 @@ class ListDrivesResponse implements SdkJsonModel {
 
   const ListDrivesResponse({required this.drives, required this.pagination});
 
-  ListDrivesResponse Function({List<Drive> drives, ListDrivesResponsePagination pagination}) get copyWith => _copyWith;
+  ListDrivesResponse Function(
+      {List<Drive> drives,
+      ListDrivesResponsePagination pagination}) get copyWith => _copyWith;
 
   ListDrivesResponse _copyWith({
     Object? drives = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => ListDrivesResponse(
-    drives: identical(drives, sdkOmittedValue) ? this.drives : drives as List<Drive>,
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as ListDrivesResponsePagination,
-  );
+  }) =>
+      ListDrivesResponse(
+        drives: identical(drives, sdkOmittedValue)
+            ? this.drives
+            : drives as List<Drive>,
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as ListDrivesResponsePagination,
+      );
 
-  factory ListDrivesResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListDrivesResponse(
-    drives: sdkRequired<List<Drive>>(
-      (json['drives'] as List?)?.map((e) => Drive.fromJson(e as Map<String, dynamic>)).toList(),
-      'drives',
-    ),
-    pagination: sdkRequired<ListDrivesResponsePagination>(
-      json['pagination'] != null ? ListDrivesResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-  ), json);
+  factory ListDrivesResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListDrivesResponse(
+            drives: sdkRequired<List<Drive>>(
+              (json['drives'] as List?)
+                  ?.map((e) => Drive.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'drives',
+            ),
+            pagination: sdkRequired<ListDrivesResponsePagination>(
+              json['pagination'] != null
+                  ? ListDrivesResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'drives': drives.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'drives': drives.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 class GetDriveResponse implements SdkJsonModel {
@@ -347,33 +472,42 @@ class GetDriveResponse implements SdkJsonModel {
 
   GetDriveResponse Function({Drive drive}) get copyWith => _copyWith;
 
-  GetDriveResponse _copyWith({Object? drive = sdkOmittedValue}) => GetDriveResponse(
-    drive: identical(drive, sdkOmittedValue) ? this.drive : drive as Drive,
-  );
+  GetDriveResponse _copyWith({Object? drive = sdkOmittedValue}) =>
+      GetDriveResponse(
+        drive: identical(drive, sdkOmittedValue) ? this.drive : drive as Drive,
+      );
 
-  factory GetDriveResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetDriveResponse(
-    drive: sdkRequired<Drive>(
-      json['drive'] != null ? Drive.fromJson(json['drive'] as Map<String, dynamic>) : null,
-      'drive',
-    ),
-  ), json);
+  factory GetDriveResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDriveResponse(
+            drive: sdkRequired<Drive>(
+              json['drive'] != null
+                  ? Drive.fromJson(json['drive'] as Map<String, dynamic>)
+                  : null,
+              'drive',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'drive': drive.toJson(),
-  };
+        'drive': drive.toJson(),
+      };
 }
 
 class GetOrCreateDriveRequestBody implements SdkJsonModel {
   /// The project ID or name to associate the drive with. Required unless using a Vercel OIDC token scoped to a project.
   final String? projectId;
+
   /// Maximum drive size in bytes. Must be a multiple of 4096 bytes. Defaults to 1 TiB when omitted (1 GiB for Hobby).
   /// The maximum quota is 16 TiB. Request a quota above 16 TiB at https://vercel.com/help.
   final int? maxSizeBytes;
+
   /// Region where the drive is stored. Defaults to iad1.
   final GetOrCreateDriveRequestBodyRegion? region;
 
-  const GetOrCreateDriveRequestBody({this.projectId, this.maxSizeBytes, this.region});
+  const GetOrCreateDriveRequestBody(
+      {this.projectId, this.maxSizeBytes, this.region});
 
   GetOrCreateDriveRequestBody Function({
     String? projectId,
@@ -385,24 +519,37 @@ class GetOrCreateDriveRequestBody implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? maxSizeBytes = sdkOmittedValue,
     Object? region = sdkOmittedValue,
-  }) => GetOrCreateDriveRequestBody(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    maxSizeBytes: identical(maxSizeBytes, sdkOmittedValue) ? this.maxSizeBytes : maxSizeBytes as int?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as GetOrCreateDriveRequestBodyRegion?,
-  );
+  }) =>
+      GetOrCreateDriveRequestBody(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        maxSizeBytes: identical(maxSizeBytes, sdkOmittedValue)
+            ? this.maxSizeBytes
+            : maxSizeBytes as int?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as GetOrCreateDriveRequestBodyRegion?,
+      );
 
-  factory GetOrCreateDriveRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetOrCreateDriveRequestBody(
-    projectId: json['projectId'] as String?,
-    maxSizeBytes: (json['maxSizeBytes'] as num?)?.toInt(),
-    region: json['region'] != null ? GetOrCreateDriveRequestBodyRegion.fromJson(json['region'] as String) : null,
-  ), json);
+  factory GetOrCreateDriveRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrCreateDriveRequestBody(
+            projectId: json['projectId'] as String?,
+            maxSizeBytes: (json['maxSizeBytes'] as num?)?.toInt(),
+            region: json['region'] != null
+                ? GetOrCreateDriveRequestBodyRegion.fromJson(
+                    json['region'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (projectId case final value?) 'projectId': value,
-    if (maxSizeBytes case final value?) 'maxSizeBytes': value,
-    if (region case final value?) 'region': value.toJson(),
-  };
+        if (projectId case final value?) 'projectId': value,
+        if (maxSizeBytes case final value?) 'maxSizeBytes': value,
+        if (region case final value?) 'region': value.toJson(),
+      };
 }
 
 class GetOrCreateDriveResponse implements SdkJsonModel {
@@ -413,19 +560,25 @@ class GetOrCreateDriveResponse implements SdkJsonModel {
 
   GetOrCreateDriveResponse Function({Drive drive}) get copyWith => _copyWith;
 
-  GetOrCreateDriveResponse _copyWith({Object? drive = sdkOmittedValue}) => GetOrCreateDriveResponse(
-    drive: identical(drive, sdkOmittedValue) ? this.drive : drive as Drive,
-  );
+  GetOrCreateDriveResponse _copyWith({Object? drive = sdkOmittedValue}) =>
+      GetOrCreateDriveResponse(
+        drive: identical(drive, sdkOmittedValue) ? this.drive : drive as Drive,
+      );
 
-  factory GetOrCreateDriveResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetOrCreateDriveResponse(
-    drive: sdkRequired<Drive>(
-      json['drive'] != null ? Drive.fromJson(json['drive'] as Map<String, dynamic>) : null,
-      'drive',
-    ),
-  ), json);
+  factory GetOrCreateDriveResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrCreateDriveResponse(
+            drive: sdkRequired<Drive>(
+              json['drive'] != null
+                  ? Drive.fromJson(json['drive'] as Map<String, dynamic>)
+                  : null,
+              'drive',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'drive': drive.toJson(),
-  };
+        'drive': drive.toJson(),
+      };
 }

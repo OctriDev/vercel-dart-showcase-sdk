@@ -5,162 +5,205 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind {
-
   final String value;
 
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind._(this.value);
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind._(
+      this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind._(value);
 
-  static const gitProvider = ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind._('git-provider');
+  static const gitProvider =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind._(
+          'git-provider');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind && other.value == value;
+      other is ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider {
-
   final String value;
 
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._(this.value);
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._(
+      this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._(
+          value);
 
-  static const bitbucket = ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._('bitbucket');
-  static const github = ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._('github');
-  static const gitlab = ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._('gitlab');
+  static const bitbucket =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._(
+          'bitbucket');
+  static const github =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._(
+          'github');
+  static const gitlab =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider._(
+          'gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider && other.value == value;
+      other
+          is ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin {
-
   final String value;
 
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin._(this.value);
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin._(
+      this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin._(
+          value);
 
-  static const api = ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin._('api');
-  static const platform = ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin._('platform');
+  static const api =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin._(
+          'api');
+  static const platform =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin._(
+          'platform');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin && other.value == value;
+      other
+          is ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind {
-
   final String value;
 
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind._(this.value);
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind._(
+      this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind._(
+          value);
 
   static const vercelNativeCheck =
-    ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind._('vercel-native-check');
+      ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind._(
+          'vercel-native-check');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind && other.value == value;
+      other
+          is ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin._(value);
 
-  static const api = ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin._('api');
+  static const api =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin._('api');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin && other.value == value;
+      other is ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind._(value);
 
-  static const vercelCiCheck = ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind._('vercel-ci-check');
+  static const vercelCiCheck =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind._(
+          'vercel-ci-check');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind && other.value == value;
+      other is ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind {
   invocation;
 
-  static ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind fromJson(String value) {
+  static ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind
+      fromJson(String value) {
     switch (value) {
-      case 'invocation': return ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind.invocation;
-      default: throw ArgumentError(
-        'Unknown ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind: $value'
-      );
+      case 'invocation':
+        return ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind
+            .invocation;
+      default:
+        throw ArgumentError(
+            'Unknown ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind.invocation: return 'invocation';
+      case ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind
+            .invocation:
+        return 'invocation';
     }
   }
 
@@ -171,18 +214,23 @@ enum ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind {
 enum ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind {
   deployment;
 
-  static ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind fromJson(String value) {
+  static ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind
+      fromJson(String value) {
     switch (value) {
-      case 'deployment': return ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind.deployment;
-      default: throw ArgumentError(
-        'Unknown ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind: $value'
-      );
+      case 'deployment':
+        return ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind
+            .deployment;
+      default:
+        throw ArgumentError(
+            'Unknown ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind.deployment: return 'deployment';
+      case ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind
+            .deployment:
+        return 'deployment';
     }
   }
 
@@ -193,16 +241,23 @@ enum ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeploymentKind {
 enum ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind {
   job;
 
-  static ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind fromJson(String value) {
+  static ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind
+      fromJson(String value) {
     switch (value) {
-      case 'job': return ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind.job;
-      default: throw ArgumentError('Unknown ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind: $value');
+      case 'job':
+        return ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind
+            .job;
+      default:
+        throw ArgumentError(
+            'Unknown ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind.job: return 'job';
+      case ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind
+            .job:
+        return 'job';
     }
   }
 
@@ -211,67 +266,88 @@ enum ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobKind {
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch {
-
   final bool value;
 
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(this.value);
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(
+      this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch.fromJson(bool value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch.fromJson(
+          bool value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch
+          ._(value);
 
-  static const false_ = ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(false);
-  static const true_ = ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(true);
+  static const false_ =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch
+          ._(false);
+  static const true_ =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch && other.value == value;
+      other
+          is ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob {
-
   final String value;
 
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob._(this.value);
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob._(
+      this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob._(
+          value);
 
-  static const turborepo = ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob._('Turborepo');
+  static const turborepo =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob._(
+          'Turborepo');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob && other.value == value;
+      other
+          is ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoJob &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind {
   turborepo;
 
-  static ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind fromJson(String value) {
+  static ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind
+      fromJson(String value) {
     switch (value) {
-      case 'turborepo': return ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind.turborepo;
-      default: throw ArgumentError(
-        'Unknown ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind: $value'
-      );
+      case 'turborepo':
+        return ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind
+            .turborepo;
+      default:
+        throw ArgumentError(
+            'Unknown ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind.turborepo: return 'turborepo';
+      case ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind
+            .turborepo:
+        return 'turborepo';
     }
   }
 
@@ -282,16 +358,22 @@ enum ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoKind {
 enum ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin {
   config;
 
-  static ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin fromJson(String value) {
+  static ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin fromJson(
+      String value) {
     switch (value) {
-      case 'config': return ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin.config;
-      default: throw ArgumentError('Unknown ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin: $value');
+      case 'config':
+        return ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin
+            .config;
+      default:
+        throw ArgumentError(
+            'Unknown ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin.config: return 'config';
+      case ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin.config:
+        return 'config';
     }
   }
 
@@ -300,24 +382,29 @@ enum ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin {
 }
 
 final class ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind {
-
   final String value;
 
-  const ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind._(this.value);
+  const ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind._(
+      this.value);
 
-  factory ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind._(value);
+  factory ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind._(value);
 
-  static const vercelCi = ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind._('vercel-ci');
+  static const vercelCi =
+      ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind._(
+          'vercel-ci');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind && other.value == value;
+      other is ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

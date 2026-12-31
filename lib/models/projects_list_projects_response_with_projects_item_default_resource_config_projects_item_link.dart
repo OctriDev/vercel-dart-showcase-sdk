@@ -4,157 +4,206 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithub.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithub
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimited.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimited
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHost.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHost
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlab.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlab
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucket.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucket
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercel.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercel
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Model(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Model(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOrigin.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOrigin
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithub
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimited
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHost
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlab
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucket
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercel
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Model(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOrigin
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithub value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithub
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimited value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimited
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHost value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHost
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlab value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlab
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucket value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucket
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercel value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercel
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Model
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0 value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Model(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOrigin value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLink {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOrigin
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

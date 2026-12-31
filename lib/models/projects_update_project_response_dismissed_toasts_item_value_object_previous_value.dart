@@ -4,37 +4,53 @@
 part of 'projects_update_project.dart';
 
 // projects_update_project domain models
-sealed class UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue extends SdkUnion {
+sealed class UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue
+    extends SdkUnion {
   const UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue();
-  factory UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue.fromJson(Object? json) {
-    if (json is String) { return UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueString(json); }
-    if (json is num) { return UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueDouble(json.toDouble()); }
+  factory UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueString(
+          json);
+    }
+    if (json is num) {
+      return UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueDouble(
+          json.toDouble());
+    }
     try {
       return UpdateProjectResponseDismissedToastsItemValueObjectPreviousValuePresetModel(
-        UpdateProjectResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(json as bool)
-      );
+          UpdateProjectResponseDismissedToastsItemValueObjectPreviousValuePreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue");
+    throw FormatException(
+        "No variant matched for UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue");
   }
 }
 
 final class UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueString
-  extends UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue {
+    extends UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue {
   final String value;
-  const UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueString(this.value);
-  @override Object? toJson() => value;
+  const UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueDouble
-  extends UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue {
+    extends UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue {
   final double value;
-  const UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueDouble(this.value);
-  @override Object? toJson() => value;
+  const UpdateProjectResponseDismissedToastsItemValueObjectPreviousValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateProjectResponseDismissedToastsItemValueObjectPreviousValuePresetModel
-  extends UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue {
-  final UpdateProjectResponseDismissedToastsItemValueObjectPreviousValuePreset value;
-  const UpdateProjectResponseDismissedToastsItemValueObjectPreviousValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateProjectResponseDismissedToastsItemValueObjectPreviousValue {
+  final UpdateProjectResponseDismissedToastsItemValueObjectPreviousValuePreset
+      value;
+  const UpdateProjectResponseDismissedToastsItemValueObjectPreviousValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

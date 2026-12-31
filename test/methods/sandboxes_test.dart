@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/sandboxes.dart' as sandboxes_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -18,25 +19,35 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         networkPolicy: CreateSandboxesByNameForkV2RequestNetworkPolicy.fromJson(
-          (example.argument('networkPolicy') as Map).cast<String, dynamic>()
-        ),
-        resources: CreateSandboxesByNameForkV2RequestBodyResources.fromJson({'vcpus': 2, 'memory': 4096}),
-        ports: (example.argument('ports') as List).map((element) => (element as num).toInt()).toList(),
+            (example.argument('networkPolicy') as Map).cast<String, dynamic>()),
+        resources: CreateSandboxesByNameForkV2RequestBodyResources.fromJson(
+            {'vcpus': 2, 'memory': 4096}),
+        ports: (example.argument('ports') as List)
+            .map((element) => (element as num).toInt())
+            .toList(),
         image: 'image',
         timeout: 300000,
         env: {'NODE_ENV': 'production', 'HELLO': 'world'},
-        mounts: {'key': CreateSandboxesByNameForkV2RequestBodyMountsValue.fromJson({'drive': 'a', 'mode': 'snapshot'})},
+        mounts: {
+          'key': CreateSandboxesByNameForkV2RequestBodyMountsValue.fromJson(
+              {'drive': 'a', 'mode': 'snapshot'})
+        },
         region: CreateSandboxesByNameForkV2RequestBodyRegion.fromJson('iad1'),
-        failoverRegions: (example.argument('failoverRegions') as List).map(
-          (element) => CreateSandboxesByNameForkV2RequestBodyFailoverRegionsItem.fromJson(element as String)
-        ).toList(),
+        failoverRegions: (example.argument('failoverRegions') as List)
+            .map((element) =>
+                CreateSandboxesByNameForkV2RequestBodyFailoverRegionsItem
+                    .fromJson(element as String))
+            .toList(),
         networkId: 'network-1',
         name_2: 'my-sandbox-fork',
         persistent: false,
-        snapshotExpiration: CreateSandboxesByNameForkV2BodySnapshotExpiration.fromJson(604800000),
-        keepLastSnapshots: CreateSandboxesByNameForkV2RequestBodyKeepLastSnapshots.fromJson(
-          (example.argument('keepLastSnapshots') as Map).cast<String, dynamic>()
-        ),
+        snapshotExpiration:
+            CreateSandboxesByNameForkV2BodySnapshotExpiration.fromJson(
+                604800000),
+        keepLastSnapshots:
+            CreateSandboxesByNameForkV2RequestBodyKeepLastSnapshots.fromJson(
+                (example.argument('keepLastSnapshots') as Map)
+                    .cast<String, dynamic>()),
         tags: {'env': 'staging', 'team': 'platform'},
       );
       example.expectAnswer(actual);
@@ -51,31 +62,44 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         networkPolicy: CreateSandboxesByNameForkV3RequestNetworkPolicy.fromJson(
-          (example.argument('networkPolicy') as Map).cast<String, dynamic>()
-        ),
-        resources: CreateSandboxesByNameForkV3RequestBodyResources.fromJson({'vcpus': 2, 'memory': 4096}),
-        ports: (example.argument('ports') as List).map((element) => (element as num).toInt()).toList(),
+            (example.argument('networkPolicy') as Map).cast<String, dynamic>()),
+        resources: CreateSandboxesByNameForkV3RequestBodyResources.fromJson(
+            {'vcpus': 2, 'memory': 4096}),
+        ports: (example.argument('ports') as List)
+            .map((element) => (element as num).toInt())
+            .toList(),
         image: 'image',
         timeout: 300000,
         env: {'NODE_ENV': 'production', 'HELLO': 'world'},
-        mounts: {'key': CreateSandboxesByNameForkV3RequestBodyMountsValue.fromJson({'drive': 'a', 'mode': 'snapshot'})},
+        mounts: {
+          'key': CreateSandboxesByNameForkV3RequestBodyMountsValue.fromJson(
+              {'drive': 'a', 'mode': 'snapshot'})
+        },
         region: CreateSandboxesByNameForkV3RequestBodyRegion.fromJson('iad1'),
-        failoverRegions: (example.argument('failoverRegions') as List).map(
-          (element) => CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem.fromJson(element as String)
-        ).toList(),
+        failoverRegions: (example.argument('failoverRegions') as List)
+            .map((element) =>
+                CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem
+                    .fromJson(element as String))
+            .toList(),
         networkId: 'network-1',
         name_2: 'my-sandbox-fork',
         persistent: false,
-        snapshotExpiration: CreateSandboxesByNameForkV3BodySnapshotExpiration.fromJson(604800000),
-        keepLastSnapshots: CreateSandboxesByNameForkV3RequestKeepLastSnapshots.fromJson('keepLastSnapshots'),
+        snapshotExpiration:
+            CreateSandboxesByNameForkV3BodySnapshotExpiration.fromJson(
+                604800000),
+        keepLastSnapshots:
+            CreateSandboxesByNameForkV3RequestKeepLastSnapshots.fromJson(
+                'keepLastSnapshots'),
         tags: {'env': 'staging', 'team': 'platform'},
       );
       example.expectAnswer(actual);
     });
 
     test('createSandboxesSessionsBySessionIdSnapshotV2', () async {
-      final example = MethodExample('createSandboxesSessionsBySessionIdSnapshotV2');
-      final actual = await sandboxes_methods.createSandboxesSessionsBySessionIdSnapshotV2(
+      final example =
+          MethodExample('createSandboxesSessionsBySessionIdSnapshotV2');
+      final actual =
+          await sandboxes_methods.createSandboxesSessionsBySessionIdSnapshotV2(
         config,
         sessionId: 'sbx_abc123',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
@@ -86,8 +110,10 @@ void main() {
     });
 
     test('createSandboxesSessionsBySessionIdSnapshotV3', () async {
-      final example = MethodExample('createSandboxesSessionsBySessionIdSnapshotV3');
-      final actual = await sandboxes_methods.createSandboxesSessionsBySessionIdSnapshotV3(
+      final example =
+          MethodExample('createSandboxesSessionsBySessionIdSnapshotV3');
+      final actual =
+          await sandboxes_methods.createSandboxesSessionsBySessionIdSnapshotV3(
         config,
         sessionId: 'sbx_abc123',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
@@ -104,27 +130,38 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         networkPolicy: CreateSandboxesV2RequestNetworkPolicy.fromJson(
-          (example.argument('networkPolicy') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('networkPolicy') as Map).cast<String, dynamic>()),
         runtime: CreateSandboxesV2RequestBodyRuntime.fromJson('node24'),
-        architecture: CreateSandboxesV2RequestBodyArchitecture.fromJson('arm64'),
-        resources: CreateSandboxesV2RequestBodyResources.fromJson({'vcpus': 2, 'memory': 4096}),
-        source: CreateSandboxesV2RequestSource.fromJson((example.argument('source') as Map).cast<String, dynamic>()),
+        architecture:
+            CreateSandboxesV2RequestBodyArchitecture.fromJson('arm64'),
+        resources: CreateSandboxesV2RequestBodyResources.fromJson(
+            {'vcpus': 2, 'memory': 4096}),
+        source: CreateSandboxesV2RequestSource.fromJson(
+            (example.argument('source') as Map).cast<String, dynamic>()),
         projectId: 'prj_abc123',
-        ports: (example.argument('ports') as List).map((element) => (element as num).toInt()).toList(),
+        ports: (example.argument('ports') as List)
+            .map((element) => (element as num).toInt())
+            .toList(),
         image: 'image',
         timeout: 300000,
         env: {'NODE_ENV': 'production', 'HELLO': 'world'},
-        mounts: {'key': CreateSandboxesV2RequestBodyMountsValue.fromJson({'drive': 'a', 'mode': 'snapshot'})},
+        mounts: {
+          'key': CreateSandboxesV2RequestBodyMountsValue.fromJson(
+              {'drive': 'a', 'mode': 'snapshot'})
+        },
         region: CreateSandboxesV2RequestBodyRegion.fromJson('iad1'),
-        failoverRegions: (example.argument('failoverRegions') as List).map(
-          (element) => CreateSandboxesV2RequestBodyFailoverRegionsItem.fromJson(element as String)
-        ).toList(),
+        failoverRegions: (example.argument('failoverRegions') as List)
+            .map((element) =>
+                CreateSandboxesV2RequestBodyFailoverRegionsItem.fromJson(
+                    element as String))
+            .toList(),
         networkId: 'network-1',
         name: 'my-sandbox',
         persistent: true,
-        snapshotExpiration: CreateSandboxesV2BodySnapshotExpiration.fromJson(604800000),
-        keepLastSnapshots: CreateSandboxesV2RequestBodyKeepLastSnapshots.fromJson({
+        snapshotExpiration:
+            CreateSandboxesV2BodySnapshotExpiration.fromJson(604800000),
+        keepLastSnapshots:
+            CreateSandboxesV2RequestBodyKeepLastSnapshots.fromJson({
           'count': 1,
           'expiration': null,
           'deleteEvicted': false,
@@ -141,26 +178,37 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         networkPolicy: CreateSandboxesV3RequestNetworkPolicy.fromJson(
-          (example.argument('networkPolicy') as Map).cast<String, dynamic>()
-        ),
-        architecture: CreateSandboxesV3RequestBodyArchitecture.fromJson('arm64'),
-        resources: CreateSandboxesV3RequestBodyResources.fromJson({'vcpus': 2, 'memory': 4096}),
-        source: CreateSandboxesV3RequestSource.fromJson((example.argument('source') as Map).cast<String, dynamic>()),
+            (example.argument('networkPolicy') as Map).cast<String, dynamic>()),
+        architecture:
+            CreateSandboxesV3RequestBodyArchitecture.fromJson('arm64'),
+        resources: CreateSandboxesV3RequestBodyResources.fromJson(
+            {'vcpus': 2, 'memory': 4096}),
+        source: CreateSandboxesV3RequestSource.fromJson(
+            (example.argument('source') as Map).cast<String, dynamic>()),
         projectId: 'prj_abc123',
-        ports: (example.argument('ports') as List).map((element) => (element as num).toInt()).toList(),
+        ports: (example.argument('ports') as List)
+            .map((element) => (element as num).toInt())
+            .toList(),
         image: 'image',
         timeout: 300000,
         env: {'NODE_ENV': 'production', 'HELLO': 'world'},
-        mounts: {'key': CreateSandboxesV3RequestBodyMountsValue.fromJson({'drive': 'a', 'mode': 'snapshot'})},
+        mounts: {
+          'key': CreateSandboxesV3RequestBodyMountsValue.fromJson(
+              {'drive': 'a', 'mode': 'snapshot'})
+        },
         region: CreateSandboxesV3RequestBodyRegion.fromJson('iad1'),
-        failoverRegions: (example.argument('failoverRegions') as List).map(
-          (element) => CreateSandboxesV3RequestBodyFailoverRegionsItem.fromJson(element as String)
-        ).toList(),
+        failoverRegions: (example.argument('failoverRegions') as List)
+            .map((element) =>
+                CreateSandboxesV3RequestBodyFailoverRegionsItem.fromJson(
+                    element as String))
+            .toList(),
         networkId: 'network-1',
         name: 'my-sandbox',
         persistent: true,
-        snapshotExpiration: CreateSandboxesV3BodySnapshotExpiration.fromJson(604800000),
-        keepLastSnapshots: CreateSandboxesV3RequestBodyKeepLastSnapshots.fromJson({
+        snapshotExpiration:
+            CreateSandboxesV3BodySnapshotExpiration.fromJson(604800000),
+        keepLastSnapshots:
+            CreateSandboxesV3RequestBodyKeepLastSnapshots.fromJson({
           'count': 1,
           'expiration': null,
           'deleteEvicted': false,
@@ -177,26 +225,37 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         networkPolicy: CreateSandboxesV4RequestNetworkPolicy.fromJson(
-          (example.argument('networkPolicy') as Map).cast<String, dynamic>()
-        ),
-        architecture: CreateSandboxesV4RequestBodyArchitecture.fromJson('arm64'),
-        resources: CreateSandboxesV4RequestBodyResources.fromJson({'vcpus': 2, 'memory': 4096}),
-        source: CreateSandboxesV4RequestSource.fromJson((example.argument('source') as Map).cast<String, dynamic>()),
+            (example.argument('networkPolicy') as Map).cast<String, dynamic>()),
+        architecture:
+            CreateSandboxesV4RequestBodyArchitecture.fromJson('arm64'),
+        resources: CreateSandboxesV4RequestBodyResources.fromJson(
+            {'vcpus': 2, 'memory': 4096}),
+        source: CreateSandboxesV4RequestSource.fromJson(
+            (example.argument('source') as Map).cast<String, dynamic>()),
         projectId: 'prj_abc123',
-        ports: (example.argument('ports') as List).map((element) => (element as num).toInt()).toList(),
+        ports: (example.argument('ports') as List)
+            .map((element) => (element as num).toInt())
+            .toList(),
         image: 'image',
         timeout: 300000,
         env: {'NODE_ENV': 'production', 'HELLO': 'world'},
-        mounts: {'key': CreateSandboxesV4RequestBodyMountsValue.fromJson({'drive': 'a', 'mode': 'snapshot'})},
+        mounts: {
+          'key': CreateSandboxesV4RequestBodyMountsValue.fromJson(
+              {'drive': 'a', 'mode': 'snapshot'})
+        },
         region: CreateSandboxesV4RequestBodyRegion.fromJson('iad1'),
-        failoverRegions: (example.argument('failoverRegions') as List).map(
-          (element) => CreateSandboxesV4RequestBodyFailoverRegionsItem.fromJson(element as String)
-        ).toList(),
+        failoverRegions: (example.argument('failoverRegions') as List)
+            .map((element) =>
+                CreateSandboxesV4RequestBodyFailoverRegionsItem.fromJson(
+                    element as String))
+            .toList(),
         networkId: 'network-1',
         name: 'my-sandbox',
         persistent: true,
-        snapshotExpiration: CreateSandboxesV4BodySnapshotExpiration.fromJson(604800000),
-        keepLastSnapshots: CreateSandboxesV4RequestKeepLastSnapshots.fromJson('keepLastSnapshots'),
+        snapshotExpiration:
+            CreateSandboxesV4BodySnapshotExpiration.fromJson(604800000),
+        keepLastSnapshots: CreateSandboxesV4RequestKeepLastSnapshots.fromJson(
+            'keepLastSnapshots'),
         tags: {'env': 'staging', 'team': 'platform'},
       );
       example.expectAnswer(actual);
@@ -342,13 +401,15 @@ void main() {
 
     test('getSessionCommandLogs', () async {
       final example = MethodExample('getSessionCommandLogs');
-      final actual = await sandboxes_methods.getSessionCommandLogs(
-        config,
-        sessionId: 'sbx_abc123',
-        cmdId: 'cmd_abc123',
-        teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
-        slug: 'my-team-url-slug',
-      ).first;
+      final actual = await sandboxes_methods
+          .getSessionCommandLogs(
+            config,
+            sessionId: 'sbx_abc123',
+            cmdId: 'cmd_abc123',
+            teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
+            slug: 'my-team-url-slug',
+          )
+          .first;
       example.expectAnswer(actual);
     });
 
@@ -485,23 +546,26 @@ void main() {
     });
 
     test('runSessionCommandStream', () async {
-      final example = MethodExample('runSessionCommand', 'runSessionCommandStream');
-      final actual = await sandboxes_methods.runSessionCommandStream(
-        config,
-        sessionId: 'sbx_abc123',
-        cmdId: 'cmd_abc123',
-        command: 'npm',
-        teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
-        slug: 'my-team-url-slug',
-        args: ['install', '--save', 'lodash'],
-        cwd: '/home/vercel-sandbox',
-        env: {'NODE_ENV': 'production', 'DEBUG': 'true'},
-        sudo: false,
-        wait: false,
-        logs: false,
-        timeout: 30000,
-        attachStdin: false,
-      ).first;
+      final example =
+          MethodExample('runSessionCommand', 'runSessionCommandStream');
+      final actual = await sandboxes_methods
+          .runSessionCommandStream(
+            config,
+            sessionId: 'sbx_abc123',
+            cmdId: 'cmd_abc123',
+            command: 'npm',
+            teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
+            slug: 'my-team-url-slug',
+            args: ['install', '--save', 'lodash'],
+            cwd: '/home/vercel-sandbox',
+            env: {'NODE_ENV': 'production', 'DEBUG': 'true'},
+            sudo: false,
+            wait: false,
+            logs: false,
+            timeout: 30000,
+            attachStdin: false,
+          )
+          .first;
       example.expectAnswer(actual);
     });
 
@@ -525,23 +589,32 @@ void main() {
         resume: false,
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        resources: UpdateSandboxRequestBodyResources.fromJson({'vcpus': 2, 'memory': 4096}),
+        resources: UpdateSandboxRequestBodyResources.fromJson(
+            {'vcpus': 2, 'memory': 4096}),
         runtime: UpdateSandboxRequestBodyRuntime.fromJson('node24'),
         timeout: 300000,
         persistent: false,
-        snapshotExpiration: UpdateSandboxBodySnapshotExpiration.fromJson(604800000),
-        keepLastSnapshots: UpdateSandboxRequestKeepLastSnapshots.fromJson('keepLastSnapshots'),
+        snapshotExpiration:
+            UpdateSandboxBodySnapshotExpiration.fromJson(604800000),
+        keepLastSnapshots:
+            UpdateSandboxRequestKeepLastSnapshots.fromJson('keepLastSnapshots'),
         networkPolicy: UpdateSandboxRequestNetworkPolicy.fromJson(
-          (example.argument('networkPolicy') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('networkPolicy') as Map).cast<String, dynamic>()),
         region: UpdateSandboxRequestBodyRegion.fromJson('iad1'),
-        failoverRegions: (example.argument('failoverRegions') as List).map(
-          (element) => UpdateSandboxRequestBodyFailoverRegionsItem.fromJson(element as String)
-        ).toList(),
-        mounts: {'key': UpdateSandboxRequestBodyMountsValue.fromJson({'drive': 'a', 'mode': 'snapshot'})},
+        failoverRegions: (example.argument('failoverRegions') as List)
+            .map((element) =>
+                UpdateSandboxRequestBodyFailoverRegionsItem.fromJson(
+                    element as String))
+            .toList(),
+        mounts: {
+          'key': UpdateSandboxRequestBodyMountsValue.fromJson(
+              {'drive': 'a', 'mode': 'snapshot'})
+        },
         networkId: UpdateSandboxBodyNetworkId.fromJson('network-1'),
         env: {'NODE_ENV': 'production', 'HELLO': 'world'},
-        ports: (example.argument('ports') as List).map((element) => (element as num).toInt()).toList(),
+        ports: (example.argument('ports') as List)
+            .map((element) => (element as num).toInt())
+            .toList(),
         currentSnapshotId: 'currentSnapshot-1',
         tags: {'env': 'staging', 'team': 'platform'},
       );
@@ -555,7 +628,8 @@ void main() {
         sessionId: 'sbx_abc123',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        body: UpdateSessionNetworkPolicyBody.fromJson((example.argument('body') as Map).cast<String, dynamic>()),
+        body: UpdateSessionNetworkPolicyBody.fromJson(
+            (example.argument('body') as Map).cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });

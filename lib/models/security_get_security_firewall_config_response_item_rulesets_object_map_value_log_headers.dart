@@ -4,35 +4,40 @@
 part of 'security_get_security.dart';
 
 // security_get_security domain models
-sealed class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders extends SdkUnion {
+sealed class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders();
-  factory GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersPresetModel(
-        GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersPreset.fromJson(json as String)
-      );
+          GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders"
-    );
+        "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders");
   }
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersList
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders {
   final List<String> value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersPresetModel
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders {
-  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersPreset value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders {
+  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersPreset
+      value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

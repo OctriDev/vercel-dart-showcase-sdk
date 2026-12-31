@@ -4,63 +4,85 @@
 part of 'deployments_get_deployment_response.dart';
 
 // deployments_get_deployment_response domain models
-class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost implements SdkJsonModel {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType type;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue value;
+class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost
+    implements SdkJsonModel {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType
+      type;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue
+      value;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost({
     required this.type,
     required this.value,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost Function({
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType type,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue value,
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost
+      Function({
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType
+        type,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue
+        value,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost(
-    type: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue>(
-      json['value'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue.fromJson(json['value'])
-        : null,
-      'value',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost(
+            type: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue>(
+              json['value'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostValue
+                      .fromJson(json['value'])
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey implements SdkJsonModel {
+class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+    implements SdkJsonModel {
   final String key;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType type;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue? value;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType
+      type;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue?
+      value;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey({
     required this.key,
@@ -68,97 +90,123 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem
     this.value,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey Function({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+      Function({
     String key,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType type,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue? value,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType
+        type,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue?
+        value,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue?,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    type: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        'key': key,
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
-sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem extends SdkUnion {
+sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem
+    extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem();
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost.fromJson(json);
+        final value =
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(value);
+          return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey.fromJson(json);
+        final value =
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(value);
+          return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem"
-    );
+        "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem");
   }
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostModel
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHost
+      value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItem {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+      value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

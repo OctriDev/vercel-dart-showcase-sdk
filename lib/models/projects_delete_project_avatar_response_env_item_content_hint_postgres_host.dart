@@ -4,11 +4,13 @@
 part of 'projects_delete.dart';
 
 // projects_delete domain models
-class DeleteProjectAvatarResponseEnvItemContentHintPostgresHost implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintPostgresHost
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresHost({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresHost(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresHost Function({
     String storeId,
@@ -18,37 +20,50 @@ class DeleteProjectAvatarResponseEnvItemContentHintPostgresHost implements SdkJs
   DeleteProjectAvatarResponseEnvItemContentHintPostgresHost _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintPostgresHost(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintPostgresHost(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintPostgresHost(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresHost(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword Function({
     String storeId,
@@ -58,37 +73,50 @@ class DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword implements S
   DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase Function({
     String storeId,
@@ -98,37 +126,50 @@ class DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase implements S
   DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl
+    implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType type;
 
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl({required this.storeId, required this.type});
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl(
+      {required this.storeId, required this.type});
 
   DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl Function({
     String storeId,
@@ -138,38 +179,51 @@ class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl implements S
   DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret
+    implements SdkJsonModel {
   final String integrationConfigurationId;
   final String integrationId;
   final String integrationProductId;
   final String storeId;
-  final DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType type;
+  final DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+      type;
 
   const DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret({
     required this.integrationConfigurationId,
@@ -184,62 +238,86 @@ class DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret implem
     String integrationId,
     String integrationProductId,
     String storeId,
-    DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType type,
+    DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+        type,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret _copyWith({
+  DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret
+      _copyWith({
     Object? integrationConfigurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? integrationProductId = sdkOmittedValue,
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret(
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductId: identical(
-      integrationProductId,
-      sdkOmittedValue,
-    ) ? this.integrationProductId : integrationProductId as String,
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType,
-  );
+  }) =>
+          DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret(
+            integrationConfigurationId: identical(
+              integrationConfigurationId,
+              sdkOmittedValue,
+            )
+                ? this.integrationConfigurationId
+                : integrationConfigurationId as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            integrationProductId: identical(
+              integrationProductId,
+              sdkOmittedValue,
+            )
+                ? this.integrationProductId
+                : integrationProductId as String,
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType,
+          );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret(
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductId: sdkRequired<String>(json['integrationProductId'] as String?, 'integrationProductId'),
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret(
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductId: sdkRequired<String>(
+                json['integrationProductId'] as String?,
+                'integrationProductId'),
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'integrationProductId': integrationProductId,
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'integrationProductId': integrationProductId,
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString
+    implements SdkJsonModel {
   final String projectId;
-  final DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType type;
+  final DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType
+      type;
 
   const DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString({
     required this.projectId,
@@ -254,30 +332,42 @@ class DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString impleme
   DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class DeleteProjectAvatarResponseEnvItemContentHint extends SdkUnion {
@@ -285,277 +375,354 @@ sealed class DeleteProjectAvatarResponseEnvItemContentHint extends SdkUnion {
   factory DeleteProjectAvatarResponseEnvItemContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintRedisUrlModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintRedisUrlModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintPostgresUserModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintPostgresUserModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintPostgresHostModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintPostgresHostModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(value);
+          return DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintRedisUrlModel(
-        DeleteProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel(
-        DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel(
-        DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
-        DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel(
-        DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdModel(
-        DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel(
-        DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlModel(
-        DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel(
-        DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel(
-        DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintPostgresUserModel(
-        DeleteProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintPostgresHostModel(
-        DeleteProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(
-        DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(
-        DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(
-        DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(
-        DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(
-        DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseEnvItemContentHint");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseEnvItemContentHint");
   }
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintRedisUrlModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintRedisUrl value;
   const DeleteProjectAvatarResponseEnvItemContentHintRedisUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrl value;
-  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiToken value;
-  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
-  final DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken value;
-  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
+  final DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+      value;
+  const DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteToken value;
-  const DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintBlobStoreId value;
-  const DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey value;
-  const DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrl value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
-  final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
+  final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling
+      value;
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresUserModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresUser value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresHostModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresHost value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

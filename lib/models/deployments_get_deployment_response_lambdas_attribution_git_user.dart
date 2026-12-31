@@ -7,10 +7,13 @@ part of 'deployments_get_deployment_response.dart';
 /// Git provider user associated with the commit author email (only set if resolved)
 class GetDeploymentResponseLambdasAttributionGitUser implements SdkJsonModel {
   final GetDeploymentResponseLambdasAttributionGitUserId id;
+
   /// Git provider username/login
   final String login;
+
   /// The git provider (github, gitlab, bitbucket)
   final String? provider;
+
   /// User type
   final String? type;
 
@@ -33,43 +36,58 @@ class GetDeploymentResponseLambdasAttributionGitUser implements SdkJsonModel {
     Object? login = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasAttributionGitUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as GetDeploymentResponseLambdasAttributionGitUserId,
-    login: identical(login, sdkOmittedValue) ? this.login : login as String,
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasAttributionGitUser(
+        id: identical(id, sdkOmittedValue)
+            ? this.id
+            : id as GetDeploymentResponseLambdasAttributionGitUserId,
+        login: identical(login, sdkOmittedValue) ? this.login : login as String,
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String?,
+      );
 
-  factory GetDeploymentResponseLambdasAttributionGitUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasAttributionGitUser(
-    id: sdkRequired<GetDeploymentResponseLambdasAttributionGitUserId>(
-      json['id'] != null ? GetDeploymentResponseLambdasAttributionGitUserId.fromJson(json['id']) : null,
-      'id',
-    ),
-    login: sdkRequired<String>(json['login'] as String?, 'login'),
-    provider: json['provider'] as String?,
-    type: json['type'] as String?,
-  ), json);
+  factory GetDeploymentResponseLambdasAttributionGitUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasAttributionGitUser(
+            id: sdkRequired<GetDeploymentResponseLambdasAttributionGitUserId>(
+              json['id'] != null
+                  ? GetDeploymentResponseLambdasAttributionGitUserId.fromJson(
+                      json['id'])
+                  : null,
+              'id',
+            ),
+            login: sdkRequired<String>(json['login'] as String?, 'login'),
+            provider: json['provider'] as String?,
+            type: json['type'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id.toJson(),
-    'login': login,
-    if (provider case final value?) 'provider': value,
-    if (type case final value?) 'type': value,
-  };
+        'id': id.toJson(),
+        'login': login,
+        if (provider case final value?) 'provider': value,
+        if (type case final value?) 'type': value,
+      };
 }
 
 /// Vercel user linked to the git provider account (only set if resolved)
-class GetDeploymentResponseLambdasAttributionVercelUser implements SdkJsonModel {
+class GetDeploymentResponseLambdasAttributionVercelUser
+    implements SdkJsonModel {
   /// Vercel user ID
   final String id;
+
   /// Team roles at time of deployment
   final List<String>? teamRoles;
+
   /// Vercel username
   final String username;
 
-  const GetDeploymentResponseLambdasAttributionVercelUser({required this.id, this.teamRoles, required this.username});
+  const GetDeploymentResponseLambdasAttributionVercelUser(
+      {required this.id, this.teamRoles, required this.username});
 
   GetDeploymentResponseLambdasAttributionVercelUser Function({
     String id,
@@ -81,25 +99,35 @@ class GetDeploymentResponseLambdasAttributionVercelUser implements SdkJsonModel 
     Object? id = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasAttributionVercelUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    teamRoles: identical(teamRoles, sdkOmittedValue) ? this.teamRoles : teamRoles as List<String>?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasAttributionVercelUser(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        teamRoles: identical(teamRoles, sdkOmittedValue)
+            ? this.teamRoles
+            : teamRoles as List<String>?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory GetDeploymentResponseLambdasAttributionVercelUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasAttributionVercelUser(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory GetDeploymentResponseLambdasAttributionVercelUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasAttributionVercelUser(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            teamRoles:
+                (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (teamRoles case final value?) 'teamRoles': value,
-    'username': username,
-  };
+        'id': id,
+        if (teamRoles case final value?) 'teamRoles': value,
+        'username': username,
+      };
 }
 
 /// Attribution metadata for the deployment, linking commit author to git and Vercel users. Only populated when the
@@ -107,12 +135,15 @@ class GetDeploymentResponseLambdasAttributionVercelUser implements SdkJsonModel 
 class GetDeploymentResponseLambdasAttribution implements SdkJsonModel {
   /// Commit metadata from the git commit author
   final GetDeploymentResponseLambdasAttributionCommitMeta? commitMeta;
+
   /// Git provider user associated with the commit author email (only set if resolved)
   final GetDeploymentResponseLambdasAttributionGitUser? gitUser;
+
   /// Vercel user linked to the git provider account (only set if resolved)
   final GetDeploymentResponseLambdasAttributionVercelUser? vercelUser;
 
-  const GetDeploymentResponseLambdasAttribution({this.commitMeta, this.gitUser, this.vercelUser});
+  const GetDeploymentResponseLambdasAttribution(
+      {this.commitMeta, this.gitUser, this.vercelUser});
 
   GetDeploymentResponseLambdasAttribution Function({
     GetDeploymentResponseLambdasAttributionCommitMeta? commitMeta,
@@ -124,40 +155,53 @@ class GetDeploymentResponseLambdasAttribution implements SdkJsonModel {
     Object? commitMeta = sdkOmittedValue,
     Object? gitUser = sdkOmittedValue,
     Object? vercelUser = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasAttribution(
-    commitMeta: identical(
-      commitMeta,
-      sdkOmittedValue,
-    ) ? this.commitMeta : commitMeta as GetDeploymentResponseLambdasAttributionCommitMeta?,
-    gitUser: identical(
-      gitUser,
-      sdkOmittedValue,
-    ) ? this.gitUser : gitUser as GetDeploymentResponseLambdasAttributionGitUser?,
-    vercelUser: identical(
-      vercelUser,
-      sdkOmittedValue,
-    ) ? this.vercelUser : vercelUser as GetDeploymentResponseLambdasAttributionVercelUser?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasAttribution(
+        commitMeta: identical(
+          commitMeta,
+          sdkOmittedValue,
+        )
+            ? this.commitMeta
+            : commitMeta as GetDeploymentResponseLambdasAttributionCommitMeta?,
+        gitUser: identical(
+          gitUser,
+          sdkOmittedValue,
+        )
+            ? this.gitUser
+            : gitUser as GetDeploymentResponseLambdasAttributionGitUser?,
+        vercelUser: identical(
+          vercelUser,
+          sdkOmittedValue,
+        )
+            ? this.vercelUser
+            : vercelUser as GetDeploymentResponseLambdasAttributionVercelUser?,
+      );
 
-  factory GetDeploymentResponseLambdasAttribution.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasAttribution(
-    commitMeta: json['commitMeta'] != null ? GetDeploymentResponseLambdasAttributionCommitMeta.fromJson(
-      json['commitMeta'] as Map<String, dynamic>
-    ) : null,
-    gitUser: json['gitUser'] != null
-      ? GetDeploymentResponseLambdasAttributionGitUser.fromJson(json['gitUser'] as Map<String, dynamic>)
-      : null,
-    vercelUser: json['vercelUser'] != null ? GetDeploymentResponseLambdasAttributionVercelUser.fromJson(
-      json['vercelUser'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetDeploymentResponseLambdasAttribution.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasAttribution(
+            commitMeta: json['commitMeta'] != null
+                ? GetDeploymentResponseLambdasAttributionCommitMeta.fromJson(
+                    json['commitMeta'] as Map<String, dynamic>)
+                : null,
+            gitUser: json['gitUser'] != null
+                ? GetDeploymentResponseLambdasAttributionGitUser.fromJson(
+                    json['gitUser'] as Map<String, dynamic>)
+                : null,
+            vercelUser: json['vercelUser'] != null
+                ? GetDeploymentResponseLambdasAttributionVercelUser.fromJson(
+                    json['vercelUser'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitMeta case final value?) 'commitMeta': value.toJson(),
-    if (gitUser case final value?) 'gitUser': value.toJson(),
-    if (vercelUser case final value?) 'vercelUser': value.toJson(),
-  };
+        if (commitMeta case final value?) 'commitMeta': value.toJson(),
+        if (gitUser case final value?) 'gitUser': value.toJson(),
+        if (vercelUser case final value?) 'vercelUser': value.toJson(),
+      };
 }
 
 class GetDeploymentResponseLambdasBuild implements SdkJsonModel {
@@ -165,25 +209,34 @@ class GetDeploymentResponseLambdasBuild implements SdkJsonModel {
 
   const GetDeploymentResponseLambdasBuild({required this.env});
 
-  GetDeploymentResponseLambdasBuild Function({List<String> env}) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasBuild Function({List<String> env}) get copyWith =>
+      _copyWith;
 
-  GetDeploymentResponseLambdasBuild _copyWith({Object? env = sdkOmittedValue}) => GetDeploymentResponseLambdasBuild(
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>,
-  );
+  GetDeploymentResponseLambdasBuild _copyWith(
+          {Object? env = sdkOmittedValue}) =>
+      GetDeploymentResponseLambdasBuild(
+        env: identical(env, sdkOmittedValue) ? this.env : env as List<String>,
+      );
 
-  factory GetDeploymentResponseLambdasBuild.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasBuild(
-    env: sdkRequired<List<String>>((json['env'] as List?)?.map((e) => e as String).toList(), 'env'),
-  ), json);
+  factory GetDeploymentResponseLambdasBuild.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasBuild(
+            env: sdkRequired<List<String>>(
+                (json['env'] as List?)?.map((e) => e as String).toList(),
+                'env'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'env': env,
-  };
+        'env': env,
+      };
 }
 
 /// Condensed check data. Retrieve individual check and check run data using api-checks v2 routes.
-class GetDeploymentResponseLambdasChecksDeploymentAlias implements SdkJsonModel {
+class GetDeploymentResponseLambdasChecksDeploymentAlias
+    implements SdkJsonModel {
   final double? completedAt;
   final double startedAt;
   final GetDeploymentResponseLambdasChecksDeploymentAliasState state;
@@ -204,33 +257,46 @@ class GetDeploymentResponseLambdasChecksDeploymentAlias implements SdkJsonModel 
     Object? completedAt = sdkOmittedValue,
     Object? startedAt = sdkOmittedValue,
     Object? state = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasChecksDeploymentAlias(
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    startedAt: identical(startedAt, sdkOmittedValue) ? this.startedAt : startedAt as double,
-    state: identical(
-      state,
-      sdkOmittedValue,
-    ) ? this.state : state as GetDeploymentResponseLambdasChecksDeploymentAliasState,
-  );
+  }) =>
+      GetDeploymentResponseLambdasChecksDeploymentAlias(
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        startedAt: identical(startedAt, sdkOmittedValue)
+            ? this.startedAt
+            : startedAt as double,
+        state: identical(
+          state,
+          sdkOmittedValue,
+        )
+            ? this.state
+            : state as GetDeploymentResponseLambdasChecksDeploymentAliasState,
+      );
 
-  factory GetDeploymentResponseLambdasChecksDeploymentAlias.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasChecksDeploymentAlias(
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    startedAt: sdkRequired<double>((json['startedAt'] as num?)?.toDouble(), 'startedAt'),
-    state: sdkRequired<GetDeploymentResponseLambdasChecksDeploymentAliasState>(
-      json['state'] != null
-        ? GetDeploymentResponseLambdasChecksDeploymentAliasState.fromJson(json['state'] as String)
-        : null,
-      'state',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasChecksDeploymentAlias.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasChecksDeploymentAlias(
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            startedAt: sdkRequired<double>(
+                (json['startedAt'] as num?)?.toDouble(), 'startedAt'),
+            state: sdkRequired<
+                GetDeploymentResponseLambdasChecksDeploymentAliasState>(
+              json['state'] != null
+                  ? GetDeploymentResponseLambdasChecksDeploymentAliasState
+                      .fromJson(json['state'] as String)
+                  : null,
+              'state',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (completedAt case final value?) 'completedAt': value,
-    'startedAt': startedAt,
-    'state': state.toJson(),
-  };
+        if (completedAt case final value?) 'completedAt': value,
+        'startedAt': startedAt,
+        'state': state.toJson(),
+      };
 }
 
 class GetDeploymentResponseLambdasChecks implements SdkJsonModel {
@@ -239,115 +305,148 @@ class GetDeploymentResponseLambdasChecks implements SdkJsonModel {
 
   const GetDeploymentResponseLambdasChecks({required this.deploymentAlias});
 
-  GetDeploymentResponseLambdasChecks Function({
-    GetDeploymentResponseLambdasChecksDeploymentAlias deploymentAlias
-  }) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasChecks Function(
+          {GetDeploymentResponseLambdasChecksDeploymentAlias deploymentAlias})
+      get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasChecks _copyWith({
-    Object? deploymentAlias = sdkOmittedValue
-  }) => GetDeploymentResponseLambdasChecks(
-    deploymentAlias: identical(
-      deploymentAlias,
-      sdkOmittedValue,
-    ) ? this.deploymentAlias : deploymentAlias as GetDeploymentResponseLambdasChecksDeploymentAlias,
-  );
+  GetDeploymentResponseLambdasChecks _copyWith(
+          {Object? deploymentAlias = sdkOmittedValue}) =>
+      GetDeploymentResponseLambdasChecks(
+        deploymentAlias: identical(
+          deploymentAlias,
+          sdkOmittedValue,
+        )
+            ? this.deploymentAlias
+            : deploymentAlias
+                as GetDeploymentResponseLambdasChecksDeploymentAlias,
+      );
 
-  factory GetDeploymentResponseLambdasChecks.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasChecks(
-    deploymentAlias: sdkRequired<GetDeploymentResponseLambdasChecksDeploymentAlias>(
-      json['deployment-alias'] != null ? GetDeploymentResponseLambdasChecksDeploymentAlias.fromJson(
-        json['deployment-alias'] as Map<String, dynamic>
-      ) : null,
-      'deployment-alias',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasChecks.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasChecks(
+            deploymentAlias:
+                sdkRequired<GetDeploymentResponseLambdasChecksDeploymentAlias>(
+              json['deployment-alias'] != null
+                  ? GetDeploymentResponseLambdasChecksDeploymentAlias.fromJson(
+                      json['deployment-alias'] as Map<String, dynamic>)
+                  : null,
+              'deployment-alias',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deployment-alias': deploymentAlias.toJson(),
-  };
+        'deployment-alias': deploymentAlias.toJson(),
+      };
 }
 
 /// Build resource configuration snapshot for this deployment.
-class GetDeploymentResponseLambdasConfigResourceConfigBuildQueue implements SdkJsonModel {
+class GetDeploymentResponseLambdasConfigResourceConfigBuildQueue
+    implements SdkJsonModel {
   /// Build resource configuration snapshot for this deployment.
-  final GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration? configuration;
+  final GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration?
+      configuration;
 
-  const GetDeploymentResponseLambdasConfigResourceConfigBuildQueue({this.configuration});
+  const GetDeploymentResponseLambdasConfigResourceConfigBuildQueue(
+      {this.configuration});
 
-  GetDeploymentResponseLambdasConfigResourceConfigBuildQueue Function({
-    GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasConfigResourceConfigBuildQueue Function(
+      {GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasConfigResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => GetDeploymentResponseLambdasConfigResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration?,
-  );
+          {Object? configuration = sdkOmittedValue}) =>
+      GetDeploymentResponseLambdasConfigResourceConfigBuildQueue(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration?,
+      );
 
-  factory GetDeploymentResponseLambdasConfigResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasConfigResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasConfigResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasConfigResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasConfigResourceConfigBuildMachine implements SdkJsonModel {
+class GetDeploymentResponseLambdasConfigResourceConfigBuildMachine
+    implements SdkJsonModel {
   /// Machine type that was used for the build.
-  final GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType? purchaseType;
+  final GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType?
+      purchaseType;
 
-  const GetDeploymentResponseLambdasConfigResourceConfigBuildMachine({this.purchaseType});
+  const GetDeploymentResponseLambdasConfigResourceConfigBuildMachine(
+      {this.purchaseType});
 
-  GetDeploymentResponseLambdasConfigResourceConfigBuildMachine Function({
-    GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType? purchaseType
-  }) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasConfigResourceConfigBuildMachine Function(
+      {GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType?
+          purchaseType}) get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasConfigResourceConfigBuildMachine _copyWith(
-    {Object? purchaseType = sdkOmittedValue}
-  ) => GetDeploymentResponseLambdasConfigResourceConfigBuildMachine(
-    purchaseType: identical(
-      purchaseType,
-      sdkOmittedValue,
-    ) ? this.purchaseType : purchaseType as GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType?,
-  );
+          {Object? purchaseType = sdkOmittedValue}) =>
+      GetDeploymentResponseLambdasConfigResourceConfigBuildMachine(
+        purchaseType: identical(
+          purchaseType,
+          sdkOmittedValue,
+        )
+            ? this.purchaseType
+            : purchaseType
+                as GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType?,
+      );
 
-  factory GetDeploymentResponseLambdasConfigResourceConfigBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasConfigResourceConfigBuildMachine(
-    purchaseType: json['purchaseType'] != null
-      ? GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType.fromJson(json['purchaseType'] as String)
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasConfigResourceConfigBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasConfigResourceConfigBuildMachine(
+            purchaseType: json['purchaseType'] != null
+                ? GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType
+                    .fromJson(json['purchaseType'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (purchaseType case final value?) 'purchaseType': value.toJson(),
-  };
+        if (purchaseType case final value?) 'purchaseType': value.toJson(),
+      };
 }
 
 /// Build resource configuration snapshot for this deployment.
 class GetDeploymentResponseLambdasConfigResourceConfig implements SdkJsonModel {
   /// Build resource configuration snapshot for this deployment.
   final GetDeploymentResponseLambdasConfigResourceConfigBuildQueue? buildQueue;
+
   /// When elastic concurrency is used for this deployment, a value is set. The value tells the reason where the setting
   /// was coming from. - TEAM_SETTING: Inherited from team settings - PROJECT_SETTING: Inherited from project settings -
   /// SKIP_QUEUE: Manually triggered by user to skip the queues
-  final GetDeploymentResponseLambdasConfigResourceConfigElasticConcurrency? elasticConcurrency;
-  final GetDeploymentResponseLambdasConfigResourceConfigBuildMachine? buildMachine;
+  final GetDeploymentResponseLambdasConfigResourceConfigElasticConcurrency?
+      elasticConcurrency;
+  final GetDeploymentResponseLambdasConfigResourceConfigBuildMachine?
+      buildMachine;
 
-  const GetDeploymentResponseLambdasConfigResourceConfig({this.buildQueue, this.elasticConcurrency, this.buildMachine});
+  const GetDeploymentResponseLambdasConfigResourceConfig(
+      {this.buildQueue, this.elasticConcurrency, this.buildMachine});
 
   GetDeploymentResponseLambdasConfigResourceConfig Function({
     GetDeploymentResponseLambdasConfigResourceConfigBuildQueue? buildQueue,
-    GetDeploymentResponseLambdasConfigResourceConfigElasticConcurrency? elasticConcurrency,
+    GetDeploymentResponseLambdasConfigResourceConfigElasticConcurrency?
+        elasticConcurrency,
     GetDeploymentResponseLambdasConfigResourceConfigBuildMachine? buildMachine,
   }) get copyWith => _copyWith;
 
@@ -355,40 +454,55 @@ class GetDeploymentResponseLambdasConfigResourceConfig implements SdkJsonModel {
     Object? buildQueue = sdkOmittedValue,
     Object? elasticConcurrency = sdkOmittedValue,
     Object? buildMachine = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasConfigResourceConfig(
-    buildQueue: identical(
-      buildQueue,
-      sdkOmittedValue,
-    ) ? this.buildQueue : buildQueue as GetDeploymentResponseLambdasConfigResourceConfigBuildQueue?,
-    elasticConcurrency: identical(
-      elasticConcurrency,
-      sdkOmittedValue,
-    )
-      ? this.elasticConcurrency
-      : elasticConcurrency as GetDeploymentResponseLambdasConfigResourceConfigElasticConcurrency?,
-    buildMachine: identical(
-      buildMachine,
-      sdkOmittedValue,
-    ) ? this.buildMachine : buildMachine as GetDeploymentResponseLambdasConfigResourceConfigBuildMachine?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasConfigResourceConfig(
+        buildQueue: identical(
+          buildQueue,
+          sdkOmittedValue,
+        )
+            ? this.buildQueue
+            : buildQueue
+                as GetDeploymentResponseLambdasConfigResourceConfigBuildQueue?,
+        elasticConcurrency: identical(
+          elasticConcurrency,
+          sdkOmittedValue,
+        )
+            ? this.elasticConcurrency
+            : elasticConcurrency
+                as GetDeploymentResponseLambdasConfigResourceConfigElasticConcurrency?,
+        buildMachine: identical(
+          buildMachine,
+          sdkOmittedValue,
+        )
+            ? this.buildMachine
+            : buildMachine
+                as GetDeploymentResponseLambdasConfigResourceConfigBuildMachine?,
+      );
 
-  factory GetDeploymentResponseLambdasConfigResourceConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasConfigResourceConfig(
-    buildQueue: json['buildQueue'] != null ? GetDeploymentResponseLambdasConfigResourceConfigBuildQueue.fromJson(
-      json['buildQueue'] as Map<String, dynamic>
-    ) : null,
-    elasticConcurrency: json['elasticConcurrency'] != null
-      ? GetDeploymentResponseLambdasConfigResourceConfigElasticConcurrency.fromJson(json['elasticConcurrency'] as String)
-      : null,
-    buildMachine: json['buildMachine'] != null ? GetDeploymentResponseLambdasConfigResourceConfigBuildMachine.fromJson(
-      json['buildMachine'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetDeploymentResponseLambdasConfigResourceConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasConfigResourceConfig(
+            buildQueue: json['buildQueue'] != null
+                ? GetDeploymentResponseLambdasConfigResourceConfigBuildQueue
+                    .fromJson(json['buildQueue'] as Map<String, dynamic>)
+                : null,
+            elasticConcurrency: json['elasticConcurrency'] != null
+                ? GetDeploymentResponseLambdasConfigResourceConfigElasticConcurrency
+                    .fromJson(json['elasticConcurrency'] as String)
+                : null,
+            buildMachine: json['buildMachine'] != null
+                ? GetDeploymentResponseLambdasConfigResourceConfigBuildMachine
+                    .fromJson(json['buildMachine'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildQueue case final value?) 'buildQueue': value.toJson(),
-    if (elasticConcurrency case final value?) 'elasticConcurrency': value.toJson(),
-    if (buildMachine case final value?) 'buildMachine': value.toJson(),
-  };
+        if (buildQueue case final value?) 'buildQueue': value.toJson(),
+        if (elasticConcurrency case final value?)
+          'elasticConcurrency': value.toJson(),
+        if (buildMachine case final value?) 'buildMachine': value.toJson(),
+      };
 }

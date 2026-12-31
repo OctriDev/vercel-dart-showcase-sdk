@@ -4,7 +4,8 @@
 part of 'project_routes_add.dart';
 
 // project_routes_add domain models
-class AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject implements SdkJsonModel {
+class AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject
+    implements SdkJsonModel {
   final AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq? eq;
   final double? gt;
   final double? gte;
@@ -53,76 +54,96 @@ class AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject implemen
     Object? ninc = sdkOmittedValue,
     Object? pre = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject(
-    eq: identical(
-      eq,
-      sdkOmittedValue,
-    ) ? this.eq : eq as AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+      AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject(
+        eq: identical(
+          eq,
+          sdkOmittedValue,
+        )
+            ? this.eq
+            : eq
+                as AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq?,
+        gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+        gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+        inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
+        lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+        lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+        neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+        ninc: identical(ninc, sdkOmittedValue)
+            ? this.ninc
+            : ninc as List<String>?,
+        pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+        suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+      );
 
-  factory AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject(
-    eq: json['eq'] != null
-      ? AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq.fromJson(json['eq'])
-      : null,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject(
+            eq: json['eq'] != null
+                ? AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq
+                    .fromJson(json['eq'])
+                : null,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value.toJson(),
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value.toJson(),
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
-sealed class AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey extends SdkUnion {
+sealed class AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey
+    extends SdkUnion {
   const AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey();
-  factory AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey.fromJson(Object? json) {
-    if (json is String) { return AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyString(json); }
+  factory AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey.fromJson(
+      Object? json) {
+    if (json is String) {
+      return AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyString(
+          json);
+    }
     try {
       return AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectModel(
-        AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject.fromJson(json as Map<String, dynamic>)
-      );
+          AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey");
+    throw FormatException(
+        "No variant matched for AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey");
   }
 }
 
 final class AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyString
-  extends AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey {
+    extends AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey {
   final String value;
-  const AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyString(this.value);
-  @override Object? toJson() => value;
+  const AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectModel
-  extends AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey {
+    extends AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey {
   final AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject value;
-  const AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -8,40 +8,48 @@ part of 'domains.dart';
 /// there are no nameservers assigned directly to the specified domain, the response will include the nameservers of the
 /// domain's parent zone.
 final class GetDomainConfigStrict {
-
   final String value;
 
   const GetDomainConfigStrict._(this.value);
 
-  factory GetDomainConfigStrict.fromJson(String value) => GetDomainConfigStrict._(value);
+  factory GetDomainConfigStrict.fromJson(String value) =>
+      GetDomainConfigStrict._(value);
 
   static const true_ = GetDomainConfigStrict._('true');
   static const false_ = GetDomainConfigStrict._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetDomainConfigStrict && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetDomainConfigStrict && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// update
 class UpdateDomainsBodyWithRenew implements SdkJsonModel {
   final String? op;
+
   /// This field is deprecated. Please use PATCH /v1/registrar/domains/{domainName}/auto-renew instead.
   final bool? renew;
+
   /// This field is deprecated. Please use PATCH /v1/registrar/domains/{domainName}/nameservers instead.
   final List<String>? customNameservers;
+
   /// Specifies whether this is a DNS zone that intends to use Vercel's nameservers.
   final bool? zone;
+
   /// Encrypted Client Hello enrollment. 'auto' leaves it to Vercel, 'disabled' never enrolls and opts out of automatic
   /// enrollment.
   final UpdateDomainsBodyWithRenewEchMode? echMode;
 
-  const UpdateDomainsBodyWithRenew({this.op, this.renew, this.customNameservers, this.zone, this.echMode});
+  const UpdateDomainsBodyWithRenew(
+      {this.op, this.renew, this.customNameservers, this.zone, this.echMode});
 
   UpdateDomainsBodyWithRenew Function({
     String? op,
@@ -57,64 +65,85 @@ class UpdateDomainsBodyWithRenew implements SdkJsonModel {
     Object? customNameservers = sdkOmittedValue,
     Object? zone = sdkOmittedValue,
     Object? echMode = sdkOmittedValue,
-  }) => UpdateDomainsBodyWithRenew(
-    op: identical(op, sdkOmittedValue) ? this.op : op as String?,
-    renew: identical(renew, sdkOmittedValue) ? this.renew : renew as bool?,
-    customNameservers: identical(
-      customNameservers,
-      sdkOmittedValue,
-    ) ? this.customNameservers : customNameservers as List<String>?,
-    zone: identical(zone, sdkOmittedValue) ? this.zone : zone as bool?,
-    echMode: identical(echMode, sdkOmittedValue) ? this.echMode : echMode as UpdateDomainsBodyWithRenewEchMode?,
-  );
+  }) =>
+      UpdateDomainsBodyWithRenew(
+        op: identical(op, sdkOmittedValue) ? this.op : op as String?,
+        renew: identical(renew, sdkOmittedValue) ? this.renew : renew as bool?,
+        customNameservers: identical(
+          customNameservers,
+          sdkOmittedValue,
+        )
+            ? this.customNameservers
+            : customNameservers as List<String>?,
+        zone: identical(zone, sdkOmittedValue) ? this.zone : zone as bool?,
+        echMode: identical(echMode, sdkOmittedValue)
+            ? this.echMode
+            : echMode as UpdateDomainsBodyWithRenewEchMode?,
+      );
 
-  factory UpdateDomainsBodyWithRenew.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateDomainsBodyWithRenew(
-    op: json['op'] as String?,
-    renew: json['renew'] as bool?,
-    customNameservers: (json['customNameservers'] as List?)?.map((e) => e as String).toList(),
-    zone: json['zone'] as bool?,
-    echMode: json['echMode'] != null ? UpdateDomainsBodyWithRenewEchMode.fromJson(json['echMode'] as String) : null,
-  ), json);
+  factory UpdateDomainsBodyWithRenew.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDomainsBodyWithRenew(
+            op: json['op'] as String?,
+            renew: json['renew'] as bool?,
+            customNameservers: (json['customNameservers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            zone: json['zone'] as bool?,
+            echMode: json['echMode'] != null
+                ? UpdateDomainsBodyWithRenewEchMode.fromJson(
+                    json['echMode'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (op case final value?) 'op': value,
-    if (renew case final value?) 'renew': value,
-    if (customNameservers case final value?) 'customNameservers': value,
-    if (zone case final value?) 'zone': value,
-    if (echMode case final value?) 'echMode': value.toJson(),
-  };
+        if (op case final value?) 'op': value,
+        if (renew case final value?) 'renew': value,
+        if (customNameservers case final value?) 'customNameservers': value,
+        if (zone case final value?) 'zone': value,
+        if (echMode case final value?) 'echMode': value.toJson(),
+      };
 }
 
 /// move-out
 class UpdateDomainsBodyWithDestination implements SdkJsonModel {
   final String? op;
+
   /// User or team to move domain to
   final String? destination;
 
   const UpdateDomainsBodyWithDestination({this.op, this.destination});
 
-  UpdateDomainsBodyWithDestination Function({String? op, String? destination}) get copyWith => _copyWith;
+  UpdateDomainsBodyWithDestination Function({String? op, String? destination})
+      get copyWith => _copyWith;
 
   UpdateDomainsBodyWithDestination _copyWith({
     Object? op = sdkOmittedValue,
     Object? destination = sdkOmittedValue,
-  }) => UpdateDomainsBodyWithDestination(
-    op: identical(op, sdkOmittedValue) ? this.op : op as String?,
-    destination: identical(destination, sdkOmittedValue) ? this.destination : destination as String?,
-  );
+  }) =>
+      UpdateDomainsBodyWithDestination(
+        op: identical(op, sdkOmittedValue) ? this.op : op as String?,
+        destination: identical(destination, sdkOmittedValue)
+            ? this.destination
+            : destination as String?,
+      );
 
-  factory UpdateDomainsBodyWithDestination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDomainsBodyWithDestination(
-    op: json['op'] as String?,
-    destination: json['destination'] as String?,
-  ), json);
+  factory UpdateDomainsBodyWithDestination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDomainsBodyWithDestination(
+            op: json['op'] as String?,
+            destination: json['destination'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (op case final value?) 'op': value,
-    if (destination case final value?) 'destination': value,
-  };
+        if (op case final value?) 'op': value,
+        if (destination case final value?) 'destination': value,
+      };
 }
 
 sealed class UpdateDomainsBody extends SdkUnion {
@@ -123,20 +152,25 @@ sealed class UpdateDomainsBody extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = UpdateDomainsBodyWithRenew.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsBodyWithRenewModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDomainsBodyWithRenewModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateDomainsBodyWithDestination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsBodyWithDestinationModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDomainsBodyWithDestinationModel(value);
+        }
       } catch (_) {}
     }
     try {
-      return UpdateDomainsBodyWithRenewModel(UpdateDomainsBodyWithRenew.fromJson(json as Map<String, dynamic>));
+      return UpdateDomainsBodyWithRenewModel(
+          UpdateDomainsBodyWithRenew.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDomainsBodyWithDestinationModel(
-        UpdateDomainsBodyWithDestination.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDomainsBodyWithDestination.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UpdateDomainsBody");
   }
@@ -145,13 +179,15 @@ sealed class UpdateDomainsBody extends SdkUnion {
 final class UpdateDomainsBodyWithRenewModel extends UpdateDomainsBody {
   final UpdateDomainsBodyWithRenew value;
   const UpdateDomainsBodyWithRenewModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDomainsBodyWithDestinationModel extends UpdateDomainsBody {
   final UpdateDomainsBodyWithDestination value;
   const UpdateDomainsBodyWithDestinationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 class UpdateDomainsResponseWithOnlyMoved implements SdkJsonModel {
@@ -159,33 +195,44 @@ class UpdateDomainsResponseWithOnlyMoved implements SdkJsonModel {
 
   const UpdateDomainsResponseWithOnlyMoved({required this.moved});
 
-  UpdateDomainsResponseWithOnlyMoved Function({
-    UpdateDomainsResponseWithOnlyMovedMoved moved
-  }) get copyWith => _copyWith;
+  UpdateDomainsResponseWithOnlyMoved Function(
+          {UpdateDomainsResponseWithOnlyMovedMoved moved})
+      get copyWith => _copyWith;
 
-  UpdateDomainsResponseWithOnlyMoved _copyWith({Object? moved = sdkOmittedValue}) => UpdateDomainsResponseWithOnlyMoved(
-    moved: identical(moved, sdkOmittedValue) ? this.moved : moved as UpdateDomainsResponseWithOnlyMovedMoved,
-  );
+  UpdateDomainsResponseWithOnlyMoved _copyWith(
+          {Object? moved = sdkOmittedValue}) =>
+      UpdateDomainsResponseWithOnlyMoved(
+        moved: identical(moved, sdkOmittedValue)
+            ? this.moved
+            : moved as UpdateDomainsResponseWithOnlyMovedMoved,
+      );
 
-  factory UpdateDomainsResponseWithOnlyMoved.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDomainsResponseWithOnlyMoved(
-    moved: sdkRequired<UpdateDomainsResponseWithOnlyMovedMoved>(
-      json['moved'] != null ? UpdateDomainsResponseWithOnlyMovedMoved.fromJson(json['moved'] as bool) : null,
-      'moved',
-    ),
-  ), json);
+  factory UpdateDomainsResponseWithOnlyMoved.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDomainsResponseWithOnlyMoved(
+            moved: sdkRequired<UpdateDomainsResponseWithOnlyMovedMoved>(
+              json['moved'] != null
+                  ? UpdateDomainsResponseWithOnlyMovedMoved.fromJson(
+                      json['moved'] as bool)
+                  : null,
+              'moved',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'moved': moved.toJson(),
-  };
+        'moved': moved.toJson(),
+      };
 }
 
 class UpdateDomainsResponseWithToken implements SdkJsonModel {
   final UpdateDomainsResponseWithTokenMoved moved;
   final String token;
 
-  const UpdateDomainsResponseWithToken({required this.moved, required this.token});
+  const UpdateDomainsResponseWithToken(
+      {required this.moved, required this.token});
 
   UpdateDomainsResponseWithToken Function({
     UpdateDomainsResponseWithTokenMoved moved,
@@ -195,25 +242,33 @@ class UpdateDomainsResponseWithToken implements SdkJsonModel {
   UpdateDomainsResponseWithToken _copyWith({
     Object? moved = sdkOmittedValue,
     Object? token = sdkOmittedValue,
-  }) => UpdateDomainsResponseWithToken(
-    moved: identical(moved, sdkOmittedValue) ? this.moved : moved as UpdateDomainsResponseWithTokenMoved,
-    token: identical(token, sdkOmittedValue) ? this.token : token as String,
-  );
+  }) =>
+      UpdateDomainsResponseWithToken(
+        moved: identical(moved, sdkOmittedValue)
+            ? this.moved
+            : moved as UpdateDomainsResponseWithTokenMoved,
+        token: identical(token, sdkOmittedValue) ? this.token : token as String,
+      );
 
   factory UpdateDomainsResponseWithToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDomainsResponseWithToken(
-    moved: sdkRequired<UpdateDomainsResponseWithTokenMoved>(
-      json['moved'] != null ? UpdateDomainsResponseWithTokenMoved.fromJson(json['moved'] as bool) : null,
-      'moved',
-    ),
-    token: sdkRequired<String>(json['token'] as String?, 'token'),
-  ), json);
+      sdkKeepRawJson(
+          UpdateDomainsResponseWithToken(
+            moved: sdkRequired<UpdateDomainsResponseWithTokenMoved>(
+              json['moved'] != null
+                  ? UpdateDomainsResponseWithTokenMoved.fromJson(
+                      json['moved'] as bool)
+                  : null,
+              'moved',
+            ),
+            token: sdkRequired<String>(json['token'] as String?, 'token'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'moved': moved.toJson(),
-    'token': token,
-  };
+        'moved': moved.toJson(),
+        'token': token,
+      };
 }
 
 class UpdateDomainsResponseWithEchMode implements SdkJsonModel {
@@ -222,7 +277,8 @@ class UpdateDomainsResponseWithEchMode implements SdkJsonModel {
   final UpdateDomainsResponseWithEchModeRenew? renew;
   final UpdateDomainsResponseWithEchModeZone? zone;
 
-  const UpdateDomainsResponseWithEchMode({this.customNameservers, required this.echMode, this.renew, this.zone});
+  const UpdateDomainsResponseWithEchMode(
+      {this.customNameservers, required this.echMode, this.renew, this.zone});
 
   UpdateDomainsResponseWithEchMode Function({
     List<String>? customNameservers,
@@ -236,34 +292,57 @@ class UpdateDomainsResponseWithEchMode implements SdkJsonModel {
     Object? echMode = sdkOmittedValue,
     Object? renew = sdkOmittedValue,
     Object? zone = sdkOmittedValue,
-  }) => UpdateDomainsResponseWithEchMode(
-    customNameservers: identical(
-      customNameservers,
-      sdkOmittedValue,
-    ) ? this.customNameservers : customNameservers as List<String>?,
-    echMode: identical(echMode, sdkOmittedValue) ? this.echMode : echMode as UpdateDomainsResponseWithEchModeEchMode,
-    renew: identical(renew, sdkOmittedValue) ? this.renew : renew as UpdateDomainsResponseWithEchModeRenew?,
-    zone: identical(zone, sdkOmittedValue) ? this.zone : zone as UpdateDomainsResponseWithEchModeZone?,
-  );
+  }) =>
+      UpdateDomainsResponseWithEchMode(
+        customNameservers: identical(
+          customNameservers,
+          sdkOmittedValue,
+        )
+            ? this.customNameservers
+            : customNameservers as List<String>?,
+        echMode: identical(echMode, sdkOmittedValue)
+            ? this.echMode
+            : echMode as UpdateDomainsResponseWithEchModeEchMode,
+        renew: identical(renew, sdkOmittedValue)
+            ? this.renew
+            : renew as UpdateDomainsResponseWithEchModeRenew?,
+        zone: identical(zone, sdkOmittedValue)
+            ? this.zone
+            : zone as UpdateDomainsResponseWithEchModeZone?,
+      );
 
-  factory UpdateDomainsResponseWithEchMode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDomainsResponseWithEchMode(
-    customNameservers: (json['customNameservers'] as List?)?.map((e) => e as String).toList(),
-    echMode: sdkRequired<UpdateDomainsResponseWithEchModeEchMode>(
-      json['echMode'] != null ? UpdateDomainsResponseWithEchModeEchMode.fromJson(json['echMode'] as String) : null,
-      'echMode',
-    ),
-    renew: json['renew'] != null ? UpdateDomainsResponseWithEchModeRenew.fromJson(json['renew'] as bool) : null,
-    zone: json['zone'] != null ? UpdateDomainsResponseWithEchModeZone.fromJson(json['zone'] as bool) : null,
-  ), json);
+  factory UpdateDomainsResponseWithEchMode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDomainsResponseWithEchMode(
+            customNameservers: (json['customNameservers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            echMode: sdkRequired<UpdateDomainsResponseWithEchModeEchMode>(
+              json['echMode'] != null
+                  ? UpdateDomainsResponseWithEchModeEchMode.fromJson(
+                      json['echMode'] as String)
+                  : null,
+              'echMode',
+            ),
+            renew: json['renew'] != null
+                ? UpdateDomainsResponseWithEchModeRenew.fromJson(
+                    json['renew'] as bool)
+                : null,
+            zone: json['zone'] != null
+                ? UpdateDomainsResponseWithEchModeZone.fromJson(
+                    json['zone'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customNameservers case final value?) 'customNameservers': value,
-    'echMode': echMode.toJson(),
-    if (renew case final value?) 'renew': value.toJson(),
-    if (zone case final value?) 'zone': value.toJson(),
-  };
+        if (customNameservers case final value?) 'customNameservers': value,
+        'echMode': echMode.toJson(),
+        if (renew case final value?) 'renew': value.toJson(),
+        if (zone case final value?) 'zone': value.toJson(),
+      };
 }
 
 sealed class UpdateDomainsResponse extends SdkUnion {
@@ -272,48 +351,61 @@ sealed class UpdateDomainsResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = UpdateDomainsResponseWithOnlyMoved.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsResponseWithOnlyMovedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDomainsResponseWithOnlyMovedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateDomainsResponseWithToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsResponseWithTokenModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDomainsResponseWithTokenModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateDomainsResponseWithEchMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsResponseWithEchModeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDomainsResponseWithEchModeModel(value);
+        }
       } catch (_) {}
     }
     try {
       return UpdateDomainsResponseWithOnlyMovedModel(
-        UpdateDomainsResponseWithOnlyMoved.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDomainsResponseWithOnlyMoved.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UpdateDomainsResponseWithTokenModel(UpdateDomainsResponseWithToken.fromJson(json as Map<String, dynamic>));
+      return UpdateDomainsResponseWithTokenModel(
+          UpdateDomainsResponseWithToken.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDomainsResponseWithEchModeModel(
-        UpdateDomainsResponseWithEchMode.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDomainsResponseWithEchMode.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UpdateDomainsResponse");
   }
 }
 
-final class UpdateDomainsResponseWithOnlyMovedModel extends UpdateDomainsResponse {
+final class UpdateDomainsResponseWithOnlyMovedModel
+    extends UpdateDomainsResponse {
   final UpdateDomainsResponseWithOnlyMoved value;
   const UpdateDomainsResponseWithOnlyMovedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDomainsResponseWithTokenModel extends UpdateDomainsResponse {
   final UpdateDomainsResponseWithToken value;
   const UpdateDomainsResponseWithTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDomainsResponseWithEchModeModel extends UpdateDomainsResponse {
+final class UpdateDomainsResponseWithEchModeModel
+    extends UpdateDomainsResponse {
   final UpdateDomainsResponseWithEchMode value;
   const UpdateDomainsResponseWithEchModeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

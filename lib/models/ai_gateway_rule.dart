@@ -8,31 +8,41 @@ part of 'ai_gateway.dart';
 class AiGatewayRuleAction implements SdkJsonModel {
   /// Optional `string` value serialized in the `reason` wire field.
   final String? reason;
+
   /// Optional `string` value serialized in the `rewriteModel` wire field.
   final String? rewriteModel;
 
   const AiGatewayRuleAction({this.reason, this.rewriteModel});
 
-  AiGatewayRuleAction Function({String? reason, String? rewriteModel}) get copyWith => _copyWith;
+  AiGatewayRuleAction Function({String? reason, String? rewriteModel})
+      get copyWith => _copyWith;
 
   AiGatewayRuleAction _copyWith({
     Object? reason = sdkOmittedValue,
     Object? rewriteModel = sdkOmittedValue,
-  }) => AiGatewayRuleAction(
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-    rewriteModel: identical(rewriteModel, sdkOmittedValue) ? this.rewriteModel : rewriteModel as String?,
-  );
+  }) =>
+      AiGatewayRuleAction(
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+        rewriteModel: identical(rewriteModel, sdkOmittedValue)
+            ? this.rewriteModel
+            : rewriteModel as String?,
+      );
 
-  factory AiGatewayRuleAction.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayRuleAction(
-    reason: json['reason'] as String?,
-    rewriteModel: json['rewriteModel'] as String?,
-  ), json);
+  factory AiGatewayRuleAction.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayRuleAction(
+            reason: json['reason'] as String?,
+            rewriteModel: json['rewriteModel'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (reason case final value?) 'reason': value,
-    if (rewriteModel case final value?) 'rewriteModel': value,
-  };
+        if (reason case final value?) 'reason': value,
+        if (rewriteModel case final value?) 'rewriteModel': value,
+      };
 }
 
 /// Optional object value serialized in the `match` wire field.
@@ -44,18 +54,23 @@ class AiGatewayRuleMatch implements SdkJsonModel {
 
   AiGatewayRuleMatch Function({String? model}) get copyWith => _copyWith;
 
-  AiGatewayRuleMatch _copyWith({Object? model = sdkOmittedValue}) => AiGatewayRuleMatch(
-    model: identical(model, sdkOmittedValue) ? this.model : model as String?,
-  );
+  AiGatewayRuleMatch _copyWith({Object? model = sdkOmittedValue}) =>
+      AiGatewayRuleMatch(
+        model:
+            identical(model, sdkOmittedValue) ? this.model : model as String?,
+      );
 
-  factory AiGatewayRuleMatch.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayRuleMatch(
-    model: json['model'] as String?,
-  ), json);
+  factory AiGatewayRuleMatch.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayRuleMatch(
+            model: json['model'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (model case final value?) 'model': value,
-  };
+        if (model case final value?) 'model': value,
+      };
 }
 
 /// Public response shape for AI Gateway routing rules. Used so OpenAPI generation can avoid ElectroDB's recursive
@@ -63,26 +78,37 @@ class AiGatewayRuleMatch implements SdkJsonModel {
 class AiGatewayRule implements SdkJsonModel {
   /// Optional object value serialized in the `action` wire field.
   final AiGatewayRuleAction? action;
+
   /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
+
   /// Optional `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
+
   /// Optional enumerated value serialized in the `deleted` wire field.
   final AiGatewayRuleDeleted? deleted;
+
   /// Optional `string` value serialized in the `description` wire field.
   final String? description;
+
   /// Required enumerated value serialized in the `enabled` wire field.
   final AiGatewayRuleEnabled enabled;
+
   /// Optional object value serialized in the `match` wire field.
   final AiGatewayRuleMatch? match;
+
   /// Required `string` value serialized in the `ownerId` wire field.
   final String ownerId;
+
   /// Required `string` value serialized in the `ruleId` wire field.
   final String ruleId;
+
   /// Required enumerated value serialized in the `type` wire field.
   final AiGatewayRuleType type;
+
   /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
+
   /// Optional `string` value serialized in the `updatedBy` wire field.
   final String? updatedBy;
 
@@ -129,55 +155,94 @@ class AiGatewayRule implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? updatedBy = sdkOmittedValue,
-  }) => AiGatewayRule(
-    action: identical(action, sdkOmittedValue) ? this.action : action as AiGatewayRuleAction?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    deleted: identical(deleted, sdkOmittedValue) ? this.deleted : deleted as AiGatewayRuleDeleted?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as AiGatewayRuleEnabled,
-    match: identical(match, sdkOmittedValue) ? this.match : match as AiGatewayRuleMatch?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    ruleId: identical(ruleId, sdkOmittedValue) ? this.ruleId : ruleId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as AiGatewayRuleType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-  );
+  }) =>
+      AiGatewayRule(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as AiGatewayRuleAction?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        deleted: identical(deleted, sdkOmittedValue)
+            ? this.deleted
+            : deleted as AiGatewayRuleDeleted?,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as AiGatewayRuleEnabled,
+        match: identical(match, sdkOmittedValue)
+            ? this.match
+            : match as AiGatewayRuleMatch?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        ruleId:
+            identical(ruleId, sdkOmittedValue) ? this.ruleId : ruleId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as AiGatewayRuleType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+      );
 
-  factory AiGatewayRule.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayRule(
-    action: json['action'] != null ? AiGatewayRuleAction.fromJson(json['action'] as Map<String, dynamic>) : null,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: json['createdBy'] as String?,
-    deleted: json['deleted'] != null ? AiGatewayRuleDeleted.fromJson(json['deleted'] as bool) : null,
-    description: json['description'] as String?,
-    enabled: sdkRequired<AiGatewayRuleEnabled>(
-      json['enabled'] != null ? AiGatewayRuleEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    match: json['match'] != null ? AiGatewayRuleMatch.fromJson(json['match'] as Map<String, dynamic>) : null,
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    ruleId: sdkRequired<String>(json['ruleId'] as String?, 'ruleId'),
-    type: sdkRequired<AiGatewayRuleType>(
-      json['type'] != null ? AiGatewayRuleType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    updatedBy: json['updatedBy'] as String?,
-  ), json);
+  factory AiGatewayRule.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      AiGatewayRule(
+        action: json['action'] != null
+            ? AiGatewayRuleAction.fromJson(
+                json['action'] as Map<String, dynamic>)
+            : null,
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        createdBy: json['createdBy'] as String?,
+        deleted: json['deleted'] != null
+            ? AiGatewayRuleDeleted.fromJson(json['deleted'] as bool)
+            : null,
+        description: json['description'] as String?,
+        enabled: sdkRequired<AiGatewayRuleEnabled>(
+          json['enabled'] != null
+              ? AiGatewayRuleEnabled.fromJson(json['enabled'] as bool)
+              : null,
+          'enabled',
+        ),
+        match: json['match'] != null
+            ? AiGatewayRuleMatch.fromJson(json['match'] as Map<String, dynamic>)
+            : null,
+        ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+        ruleId: sdkRequired<String>(json['ruleId'] as String?, 'ruleId'),
+        type: sdkRequired<AiGatewayRuleType>(
+          json['type'] != null
+              ? AiGatewayRuleType.fromJson(json['type'] as String)
+              : null,
+          'type',
+        ),
+        updatedAt: sdkRequired<double>(
+            (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+        updatedBy: json['updatedBy'] as String?,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'createdAt': createdAt,
-    if (createdBy case final value?) 'createdBy': value,
-    if (deleted case final value?) 'deleted': value.toJson(),
-    if (description case final value?) 'description': value,
-    'enabled': enabled.toJson(),
-    if (match case final value?) 'match': value.toJson(),
-    'ownerId': ownerId,
-    'ruleId': ruleId,
-    'type': type.toJson(),
-    'updatedAt': updatedAt,
-    if (updatedBy case final value?) 'updatedBy': value,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'createdAt': createdAt,
+        if (createdBy case final value?) 'createdBy': value,
+        if (deleted case final value?) 'deleted': value.toJson(),
+        if (description case final value?) 'description': value,
+        'enabled': enabled.toJson(),
+        if (match case final value?) 'match': value.toJson(),
+        'ownerId': ownerId,
+        'ruleId': ruleId,
+        'type': type.toJson(),
+        'updatedAt': updatedAt,
+        if (updatedBy case final value?) 'updatedBy': value,
+      };
 }

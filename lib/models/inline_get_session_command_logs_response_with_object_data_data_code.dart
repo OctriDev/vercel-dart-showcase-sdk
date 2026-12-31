@@ -5,67 +5,77 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetSessionCommandLogsResponseWithObjectDataDataCode {
-
   final String value;
 
   const GetSessionCommandLogsResponseWithObjectDataDataCode._(this.value);
 
-  factory GetSessionCommandLogsResponseWithObjectDataDataCode.fromJson(String value) =>
-    GetSessionCommandLogsResponseWithObjectDataDataCode._(value);
+  factory GetSessionCommandLogsResponseWithObjectDataDataCode.fromJson(
+          String value) =>
+      GetSessionCommandLogsResponseWithObjectDataDataCode._(value);
 
-  static const sandboxStreamClosed = GetSessionCommandLogsResponseWithObjectDataDataCode._('sandbox_stream_closed');
+  static const sandboxStreamClosed =
+      GetSessionCommandLogsResponseWithObjectDataDataCode._(
+          'sandbox_stream_closed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSessionCommandLogsResponseWithObjectDataDataCode && other.value == value;
+      other is GetSessionCommandLogsResponseWithObjectDataDataCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSessionCommandLogsResponseWithObjectDataDataMessage {
-
   final String value;
 
   const GetSessionCommandLogsResponseWithObjectDataDataMessage._(this.value);
 
-  factory GetSessionCommandLogsResponseWithObjectDataDataMessage.fromJson(String value) =>
-    GetSessionCommandLogsResponseWithObjectDataDataMessage._(value);
+  factory GetSessionCommandLogsResponseWithObjectDataDataMessage.fromJson(
+          String value) =>
+      GetSessionCommandLogsResponseWithObjectDataDataMessage._(value);
 
   static const sandboxStreamWasClosedAndIsNotAcceptingCommands =
-    GetSessionCommandLogsResponseWithObjectDataDataMessage._(
-    'Sandbox stream was closed and is not accepting commands.'
-  );
+      GetSessionCommandLogsResponseWithObjectDataDataMessage._(
+          'Sandbox stream was closed and is not accepting commands.');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSessionCommandLogsResponseWithObjectDataDataMessage && other.value == value;
+      other is GetSessionCommandLogsResponseWithObjectDataDataMessage &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetSharedEnvVarResponseLastEditedByPrincipalUserType {
   user;
 
-  static GetSharedEnvVarResponseLastEditedByPrincipalUserType fromJson(String value) {
+  static GetSharedEnvVarResponseLastEditedByPrincipalUserType fromJson(
+      String value) {
     switch (value) {
-      case 'user': return GetSharedEnvVarResponseLastEditedByPrincipalUserType.user;
-      default: throw ArgumentError('Unknown GetSharedEnvVarResponseLastEditedByPrincipalUserType: $value');
+      case 'user':
+        return GetSharedEnvVarResponseLastEditedByPrincipalUserType.user;
+      default:
+        throw ArgumentError(
+            'Unknown GetSharedEnvVarResponseLastEditedByPrincipalUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetSharedEnvVarResponseLastEditedByPrincipalUserType.user: return 'user';
+      case GetSharedEnvVarResponseLastEditedByPrincipalUserType.user:
+        return 'user';
     }
   }
 
@@ -76,16 +86,21 @@ enum GetSharedEnvVarResponseLastEditedByPrincipalUserType {
 enum GetSharedEnvVarResponseLastEditedByPrincipalAppType {
   app;
 
-  static GetSharedEnvVarResponseLastEditedByPrincipalAppType fromJson(String value) {
+  static GetSharedEnvVarResponseLastEditedByPrincipalAppType fromJson(
+      String value) {
     switch (value) {
-      case 'app': return GetSharedEnvVarResponseLastEditedByPrincipalAppType.app;
-      default: throw ArgumentError('Unknown GetSharedEnvVarResponseLastEditedByPrincipalAppType: $value');
+      case 'app':
+        return GetSharedEnvVarResponseLastEditedByPrincipalAppType.app;
+      default:
+        throw ArgumentError(
+            'Unknown GetSharedEnvVarResponseLastEditedByPrincipalAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetSharedEnvVarResponseLastEditedByPrincipalAppType.app: return 'app';
+      case GetSharedEnvVarResponseLastEditedByPrincipalAppType.app:
+        return 'app';
     }
   }
 
@@ -94,66 +109,86 @@ enum GetSharedEnvVarResponseLastEditedByPrincipalAppType {
 }
 
 final class GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem {
-
   final String value;
 
-  const GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._(this.value);
+  const GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._(
+      this.value);
 
-  factory GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem.fromJson(String value) =>
-    GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._(value);
+  factory GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem.fromJson(
+          String value) =>
+      GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._(value);
 
-  static const bitbucket = GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._('bitbucket');
-  static const github = GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._('github');
-  static const gitlab = GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._('gitlab');
+  static const bitbucket =
+      GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._(
+          'bitbucket');
+  static const github =
+      GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._(
+          'github');
+  static const gitlab =
+      GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem._(
+          'gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem && other.value == value;
+      other is GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset {
-
   final String value;
 
-  const GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset._(this.value);
+  const GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset._(
+      this.value);
 
-  factory GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset.fromJson(String value) =>
-    GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset._(value);
+  factory GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset.fromJson(
+          String value) =>
+      GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset._(value);
 
-  static const unknown = GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset._('*');
+  static const unknown =
+      GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset && other.value == value;
+      other
+          is GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetVercelCiInvocationResponseInvocationSourceVercelCiType {
   vercelCi;
 
-  static GetVercelCiInvocationResponseInvocationSourceVercelCiType fromJson(String value) {
+  static GetVercelCiInvocationResponseInvocationSourceVercelCiType fromJson(
+      String value) {
     switch (value) {
-      case 'vercel-ci': return GetVercelCiInvocationResponseInvocationSourceVercelCiType.vercelCi;
-      default: throw ArgumentError('Unknown GetVercelCiInvocationResponseInvocationSourceVercelCiType: $value');
+      case 'vercel-ci':
+        return GetVercelCiInvocationResponseInvocationSourceVercelCiType
+            .vercelCi;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationResponseInvocationSourceVercelCiType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationResponseInvocationSourceVercelCiType.vercelCi: return 'vercel-ci';
+      case GetVercelCiInvocationResponseInvocationSourceVercelCiType.vercelCi:
+        return 'vercel-ci';
     }
   }
 
@@ -164,18 +199,23 @@ enum GetVercelCiInvocationResponseInvocationSourceVercelCiType {
 enum GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType {
   vercelNativeChecks;
 
-  static GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType fromJson(String value) {
+  static GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType
+      fromJson(String value) {
     switch (value) {
-      case 'vercel-native-checks': return GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType.vercelNativeChecks;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType: $value'
-      );
+      case 'vercel-native-checks':
+        return GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType
+            .vercelNativeChecks;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType.vercelNativeChecks: return 'vercel-native-checks';
+      case GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType
+            .vercelNativeChecks:
+        return 'vercel-native-checks';
     }
   }
 
@@ -186,16 +226,23 @@ enum GetVercelCiInvocationResponseInvocationSourceVercelNativeChecksType {
 enum GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType {
   vercelCi;
 
-  static GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType fromJson(
+      String value) {
     switch (value) {
-      case 'vercel-ci': return GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType.vercelCi;
-      default: throw ArgumentError('Unknown GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType: $value');
+      case 'vercel-ci':
+        return GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType
+            .vercelCi;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType.vercelCi: return 'vercel-ci';
+      case GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType
+            .vercelCi:
+        return 'vercel-ci';
     }
   }
 
@@ -206,18 +253,23 @@ enum GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType {
 enum GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType {
   vercelNativeChecks;
 
-  static GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType
+      fromJson(String value) {
     switch (value) {
-      case 'vercel-native-checks': return GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType.vercelNativeChecks;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType: $value'
-      );
+      case 'vercel-native-checks':
+        return GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType
+            .vercelNativeChecks;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType.vercelNativeChecks: return 'vercel-native-checks';
+      case GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType
+            .vercelNativeChecks:
+        return 'vercel-native-checks';
     }
   }
 
@@ -228,18 +280,23 @@ enum GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType {
 enum GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult {
   succeeded;
 
-  static GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult
+      fromJson(String value) {
     switch (value) {
-      case 'succeeded': return GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult.succeeded;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult: $value'
-      );
+      case 'succeeded':
+        return GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult
+            .succeeded;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult.succeeded: return 'succeeded';
+      case GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededResult
+            .succeeded:
+        return 'succeeded';
     }
   }
 
@@ -250,18 +307,23 @@ enum GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSucceededRes
 enum GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult {
   failed;
 
-  static GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult
+      fromJson(String value) {
     switch (value) {
-      case 'failed': return GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult.failed;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult: $value'
-      );
+      case 'failed':
+        return GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult
+            .failed;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult.failed: return 'failed';
+      case GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult
+            .failed:
+        return 'failed';
     }
   }
 
@@ -272,18 +334,23 @@ enum GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionFailedResult
 enum GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult {
   skipped;
 
-  static GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult
+      fromJson(String value) {
     switch (value) {
-      case 'skipped': return GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult.skipped;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult: $value'
-      );
+      case 'skipped':
+        return GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult
+            .skipped;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult.skipped: return 'skipped';
+      case GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResult
+            .skipped:
+        return 'skipped';
     }
   }
 
@@ -294,18 +361,23 @@ enum GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusionSkippedResul
 enum GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind {
   command;
 
-  static GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind
+      fromJson(String value) {
     switch (value) {
-      case 'command': return GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind.command;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind: $value'
-      );
+      case 'command':
+        return GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind
+            .command;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind.command: return 'command';
+      case GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind
+            .command:
+        return 'command';
     }
   }
 

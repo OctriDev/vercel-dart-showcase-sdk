@@ -9,35 +9,45 @@ class UpdateDrainRequestBodySchemasValue implements SdkJsonModel {
 
   const UpdateDrainRequestBodySchemasValue({required this.version});
 
-  UpdateDrainRequestBodySchemasValue Function({String version}) get copyWith => _copyWith;
+  UpdateDrainRequestBodySchemasValue Function({String version}) get copyWith =>
+      _copyWith;
 
   UpdateDrainRequestBodySchemasValue _copyWith(
-    {Object? version = sdkOmittedValue}
-  ) => UpdateDrainRequestBodySchemasValue(
-    version: identical(version, sdkOmittedValue) ? this.version : version as String,
-  );
+          {Object? version = sdkOmittedValue}) =>
+      UpdateDrainRequestBodySchemasValue(
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as String,
+      );
 
-  factory UpdateDrainRequestBodySchemasValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestBodySchemasValue(
-    version: sdkRequired<String>(json['version'] as String?, 'version'),
-  ), json);
+  factory UpdateDrainRequestBodySchemasValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestBodySchemasValue(
+            version: sdkRequired<String>(json['version'] as String?, 'version'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'version': version,
-  };
+        'version': version,
+      };
 }
 
 class UpdateDrainRequestBodySamplingItem implements SdkJsonModel {
   final String type;
+
   /// Sampling rate from 0 to 1 (e.g., 0.1 for 10%)
   final double rate;
+
   /// Environment to apply sampling to
   final UpdateDrainRequestBodySamplingItemEnv? env;
+
   /// Request path prefix to apply the sampling rule to
   final String? requestPath;
 
-  const UpdateDrainRequestBodySamplingItem({required this.type, required this.rate, this.env, this.requestPath});
+  const UpdateDrainRequestBodySamplingItem(
+      {required this.type, required this.rate, this.env, this.requestPath});
 
   UpdateDrainRequestBodySamplingItem Function({
     String type,
@@ -51,28 +61,40 @@ class UpdateDrainRequestBodySamplingItem implements SdkJsonModel {
     Object? rate = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? requestPath = sdkOmittedValue,
-  }) => UpdateDrainRequestBodySamplingItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
-    env: identical(env, sdkOmittedValue) ? this.env : env as UpdateDrainRequestBodySamplingItemEnv?,
-    requestPath: identical(requestPath, sdkOmittedValue) ? this.requestPath : requestPath as String?,
-  );
+  }) =>
+      UpdateDrainRequestBodySamplingItem(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as UpdateDrainRequestBodySamplingItemEnv?,
+        requestPath: identical(requestPath, sdkOmittedValue)
+            ? this.requestPath
+            : requestPath as String?,
+      );
 
-  factory UpdateDrainRequestBodySamplingItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestBodySamplingItem(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    rate: sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
-    env: json['env'] != null ? UpdateDrainRequestBodySamplingItemEnv.fromJson(json['env'] as String) : null,
-    requestPath: json['requestPath'] as String?,
-  ), json);
+  factory UpdateDrainRequestBodySamplingItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestBodySamplingItem(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            rate:
+                sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
+            env: json['env'] != null
+                ? UpdateDrainRequestBodySamplingItemEnv.fromJson(
+                    json['env'] as String)
+                : null,
+            requestPath: json['requestPath'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'rate': rate,
-    if (env case final value?) 'env': value.toJson(),
-    if (requestPath case final value?) 'requestPath': value,
-  };
+        'type': type,
+        'rate': rate,
+        if (env case final value?) 'env': value.toJson(),
+        if (requestPath case final value?) 'requestPath': value,
+      };
 }
 
 class UpdateDrainRequestBodyTransformsItem implements SdkJsonModel {
@@ -80,39 +102,47 @@ class UpdateDrainRequestBodyTransformsItem implements SdkJsonModel {
 
   const UpdateDrainRequestBodyTransformsItem({required this.id});
 
-  UpdateDrainRequestBodyTransformsItem Function({String id}) get copyWith => _copyWith;
+  UpdateDrainRequestBodyTransformsItem Function({String id}) get copyWith =>
+      _copyWith;
 
   UpdateDrainRequestBodyTransformsItem _copyWith(
-    {Object? id = sdkOmittedValue}
-  ) => UpdateDrainRequestBodyTransformsItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+          {Object? id = sdkOmittedValue}) =>
+      UpdateDrainRequestBodyTransformsItem(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UpdateDrainRequestBodyTransformsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestBodyTransformsItem(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UpdateDrainRequestBodyTransformsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestBodyTransformsItem(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 class UpdateDrainRequestBody implements SdkJsonModel {
   final String? name;
   final UpdateDrainRequestBodyProjects? projects;
   final List<String>? projectIds;
+
   /// Typed representation of the `UpdateDrainRequestFilter` API schema.
   final UpdateDrainRequestFilter? filter;
   final Map<String, UpdateDrainRequestBodySchemasValue>? schemas;
+
   /// Typed representation of the `UpdateDrainRequestDelivery` API schema.
   final UpdateDrainRequestDelivery? delivery;
   final List<UpdateDrainRequestBodySamplingItem>? sampling;
   final List<UpdateDrainRequestBodyTransformsItem>? transforms;
   final UpdateDrainRequestBodyStatus? status;
+
   /// Typed representation of the `UpdateDrainRequestSource` API schema.
   final UpdateDrainRequestSource? source;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -154,62 +184,107 @@ class UpdateDrainRequestBody implements SdkJsonModel {
     Object? transforms = sdkOmittedValue,
     Object? status = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UpdateDrainRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    projects: identical(projects, sdkOmittedValue) ? this.projects : projects as UpdateDrainRequestBodyProjects?,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>?,
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as UpdateDrainRequestFilter?,
-    schemas: identical(
-      schemas,
-      sdkOmittedValue,
-    ) ? this.schemas : schemas as Map<String, UpdateDrainRequestBodySchemasValue>?,
-    delivery: identical(delivery, sdkOmittedValue) ? this.delivery : delivery as UpdateDrainRequestDelivery?,
-    sampling: identical(
-      sampling,
-      sdkOmittedValue,
-    ) ? this.sampling : sampling as List<UpdateDrainRequestBodySamplingItem>?,
-    transforms: identical(
-      transforms,
-      sdkOmittedValue,
-    ) ? this.transforms : transforms as List<UpdateDrainRequestBodyTransformsItem>?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as UpdateDrainRequestBodyStatus?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as UpdateDrainRequestSource?,
-    clear: clear,
-  );
+  }) =>
+      UpdateDrainRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        projects: identical(projects, sdkOmittedValue)
+            ? this.projects
+            : projects as UpdateDrainRequestBodyProjects?,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>?,
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as UpdateDrainRequestFilter?,
+        schemas: identical(
+          schemas,
+          sdkOmittedValue,
+        )
+            ? this.schemas
+            : schemas as Map<String, UpdateDrainRequestBodySchemasValue>?,
+        delivery: identical(delivery, sdkOmittedValue)
+            ? this.delivery
+            : delivery as UpdateDrainRequestDelivery?,
+        sampling: identical(
+          sampling,
+          sdkOmittedValue,
+        )
+            ? this.sampling
+            : sampling as List<UpdateDrainRequestBodySamplingItem>?,
+        transforms: identical(
+          transforms,
+          sdkOmittedValue,
+        )
+            ? this.transforms
+            : transforms as List<UpdateDrainRequestBodyTransformsItem>?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as UpdateDrainRequestBodyStatus?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as UpdateDrainRequestSource?,
+        clear: clear,
+      );
 
-  factory UpdateDrainRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateDrainRequestBody(
-    name: json['name'] as String?,
-    projects: json['projects'] != null ? UpdateDrainRequestBodyProjects.fromJson(json['projects'] as String) : null,
-    projectIds: (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-    filter: json['filter'] != null ? UpdateDrainRequestFilter.fromJson(json['filter']) : null,
-    schemas: json['schemas'] == null ? null : Map<String, dynamic>.from(json['schemas'] as Map).map(
-      (key, value) => MapEntry(key, UpdateDrainRequestBodySchemasValue.fromJson(value as Map<String, dynamic>))
-    ),
-    delivery: json['delivery'] != null ? UpdateDrainRequestDelivery.fromJson(json['delivery']) : null,
-    sampling: (json['sampling'] as List?)?.map(
-      (e) => UpdateDrainRequestBodySamplingItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    transforms: (json['transforms'] as List?)?.map(
-      (e) => UpdateDrainRequestBodyTransformsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    status: json['status'] != null ? UpdateDrainRequestBodyStatus.fromJson(json['status'] as String) : null,
-    source: json['source'] != null ? UpdateDrainRequestSource.fromJson(json['source']) : null,
-  ), json);
+  factory UpdateDrainRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestBody(
+            name: json['name'] as String?,
+            projects: json['projects'] != null
+                ? UpdateDrainRequestBodyProjects.fromJson(
+                    json['projects'] as String)
+                : null,
+            projectIds:
+                (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+            filter: json['filter'] != null
+                ? UpdateDrainRequestFilter.fromJson(json['filter'])
+                : null,
+            schemas: json['schemas'] == null
+                ? null
+                : Map<String, dynamic>.from(json['schemas'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        UpdateDrainRequestBodySchemasValue.fromJson(
+                            value as Map<String, dynamic>))),
+            delivery: json['delivery'] != null
+                ? UpdateDrainRequestDelivery.fromJson(json['delivery'])
+                : null,
+            sampling: (json['sampling'] as List?)
+                ?.map((e) => UpdateDrainRequestBodySamplingItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            transforms: (json['transforms'] as List?)
+                ?.map((e) => UpdateDrainRequestBodyTransformsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            status: json['status'] != null
+                ? UpdateDrainRequestBodyStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            source: json['source'] != null
+                ? UpdateDrainRequestSource.fromJson(json['source'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'projectIds', 'sampling', 'transforms'}),
-    if (name case final value?) 'name': value,
-    if (projects case final value?) 'projects': value.toJson(),
-    if (projectIds case final value?) 'projectIds': value,
-    if (filter case final value?) 'filter': value.toJson(),
-    if (schemas case final value?) 'schemas': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (delivery case final value?) 'delivery': value.toJson(),
-    if (sampling case final value?) 'sampling': value.map((item) => item.toJson()).toList(),
-    if (transforms case final value?) 'transforms': value.map((item) => item.toJson()).toList(),
-    if (status case final value?) 'status': value.toJson(),
-    if (source case final value?) 'source': value.toJson(),
-  };
+        ...sdkClearedFields(
+            clear, const {'projectIds', 'sampling', 'transforms'}),
+        if (name case final value?) 'name': value,
+        if (projects case final value?) 'projects': value.toJson(),
+        if (projectIds case final value?) 'projectIds': value,
+        if (filter case final value?) 'filter': value.toJson(),
+        if (schemas case final value?)
+          'schemas': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (delivery case final value?) 'delivery': value.toJson(),
+        if (sampling case final value?)
+          'sampling': value.map((item) => item.toJson()).toList(),
+        if (transforms case final value?)
+          'transforms': value.map((item) => item.toJson()).toList(),
+        if (status case final value?) 'status': value.toJson(),
+        if (source case final value?) 'source': value.toJson(),
+      };
 }
 
 class TestDrainRequestBodySchemasValue implements SdkJsonModel {
@@ -217,25 +292,34 @@ class TestDrainRequestBodySchemasValue implements SdkJsonModel {
 
   const TestDrainRequestBodySchemasValue({required this.version});
 
-  TestDrainRequestBodySchemasValue Function({String version}) get copyWith => _copyWith;
+  TestDrainRequestBodySchemasValue Function({String version}) get copyWith =>
+      _copyWith;
 
-  TestDrainRequestBodySchemasValue _copyWith({Object? version = sdkOmittedValue}) => TestDrainRequestBodySchemasValue(
-    version: identical(version, sdkOmittedValue) ? this.version : version as String,
-  );
+  TestDrainRequestBodySchemasValue _copyWith(
+          {Object? version = sdkOmittedValue}) =>
+      TestDrainRequestBodySchemasValue(
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as String,
+      );
 
-  factory TestDrainRequestBodySchemasValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TestDrainRequestBodySchemasValue(
-    version: sdkRequired<String>(json['version'] as String?, 'version'),
-  ), json);
+  factory TestDrainRequestBodySchemasValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TestDrainRequestBodySchemasValue(
+            version: sdkRequired<String>(json['version'] as String?, 'version'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'version': version,
-  };
+        'version': version,
+      };
 }
 
 class TestDrainRequestBody implements SdkJsonModel {
   final Map<String, TestDrainRequestBodySchemasValue> schemas;
+
   /// Typed representation of the `TestDrainRequestDelivery` API schema.
   final TestDrainRequestDelivery delivery;
 
@@ -249,32 +333,46 @@ class TestDrainRequestBody implements SdkJsonModel {
   TestDrainRequestBody _copyWith({
     Object? schemas = sdkOmittedValue,
     Object? delivery = sdkOmittedValue,
-  }) => TestDrainRequestBody(
-    schemas: identical(
-      schemas,
-      sdkOmittedValue,
-    ) ? this.schemas : schemas as Map<String, TestDrainRequestBodySchemasValue>,
-    delivery: identical(delivery, sdkOmittedValue) ? this.delivery : delivery as TestDrainRequestDelivery,
-  );
+  }) =>
+      TestDrainRequestBody(
+        schemas: identical(
+          schemas,
+          sdkOmittedValue,
+        )
+            ? this.schemas
+            : schemas as Map<String, TestDrainRequestBodySchemasValue>,
+        delivery: identical(delivery, sdkOmittedValue)
+            ? this.delivery
+            : delivery as TestDrainRequestDelivery,
+      );
 
-  factory TestDrainRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TestDrainRequestBody(
-    schemas: sdkRequired<Map<String, TestDrainRequestBodySchemasValue>>(
-      json['schemas'] == null ? null : Map<String, dynamic>.from(json['schemas'] as Map).map(
-        (key, value) => MapEntry(key, TestDrainRequestBodySchemasValue.fromJson(value as Map<String, dynamic>))
-      ),
-      'schemas',
-    ),
-    delivery: sdkRequired<TestDrainRequestDelivery>(
-      json['delivery'] != null ? TestDrainRequestDelivery.fromJson(json['delivery']) : null,
-      'delivery',
-    ),
-  ), json);
+  factory TestDrainRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TestDrainRequestBody(
+            schemas: sdkRequired<Map<String, TestDrainRequestBodySchemasValue>>(
+              json['schemas'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['schemas'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          TestDrainRequestBodySchemasValue.fromJson(
+                              value as Map<String, dynamic>))),
+              'schemas',
+            ),
+            delivery: sdkRequired<TestDrainRequestDelivery>(
+              json['delivery'] != null
+                  ? TestDrainRequestDelivery.fromJson(json['delivery'])
+                  : null,
+              'delivery',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'schemas': schemas.map((key, value) => MapEntry(key, value.toJson())),
-    'delivery': delivery.toJson(),
-  };
+        'schemas': schemas.map((key, value) => MapEntry(key, value.toJson())),
+        'delivery': delivery.toJson(),
+      };
 }
 
 class InvalidateByTagsRequestBody implements SdkJsonModel {
@@ -291,21 +389,33 @@ class InvalidateByTagsRequestBody implements SdkJsonModel {
   InvalidateByTagsRequestBody _copyWith({
     Object? tags = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => InvalidateByTagsRequestBody(
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
-    target: identical(target, sdkOmittedValue) ? this.target : target as InvalidateByTagsRequestBodyTarget?,
-  );
+  }) =>
+      InvalidateByTagsRequestBody(
+        tags:
+            identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as InvalidateByTagsRequestBodyTarget?,
+      );
 
-  factory InvalidateByTagsRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(InvalidateByTagsRequestBody(
-    tags: sdkRequired<List<String>>((json['tags'] as List?)?.map((e) => e as String).toList(), 'tags'),
-    target: json['target'] != null ? InvalidateByTagsRequestBodyTarget.fromJson(json['target'] as String) : null,
-  ), json);
+  factory InvalidateByTagsRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          InvalidateByTagsRequestBody(
+            tags: sdkRequired<List<String>>(
+                (json['tags'] as List?)?.map((e) => e as String).toList(),
+                'tags'),
+            target: json['target'] != null
+                ? InvalidateByTagsRequestBodyTarget.fromJson(
+                    json['target'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'tags': tags,
-    if (target case final value?) 'target': value.toJson(),
-  };
+        'tags': tags,
+        if (target case final value?) 'target': value.toJson(),
+      };
 }
 
 class DangerouslyDeleteByTagsRequestBody implements SdkJsonModel {
@@ -313,7 +423,8 @@ class DangerouslyDeleteByTagsRequestBody implements SdkJsonModel {
   final List<String> tags;
   final DangerouslyDeleteByTagsRequestBodyTarget? target;
 
-  const DangerouslyDeleteByTagsRequestBody({this.revalidationDeadlineSeconds, required this.tags, this.target});
+  const DangerouslyDeleteByTagsRequestBody(
+      {this.revalidationDeadlineSeconds, required this.tags, this.target});
 
   DangerouslyDeleteByTagsRequestBody Function({
     int? revalidationDeadlineSeconds,
@@ -325,28 +436,44 @@ class DangerouslyDeleteByTagsRequestBody implements SdkJsonModel {
     Object? revalidationDeadlineSeconds = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => DangerouslyDeleteByTagsRequestBody(
-    revalidationDeadlineSeconds: identical(
-      revalidationDeadlineSeconds,
-      sdkOmittedValue,
-    ) ? this.revalidationDeadlineSeconds : revalidationDeadlineSeconds as int?,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
-    target: identical(target, sdkOmittedValue) ? this.target : target as DangerouslyDeleteByTagsRequestBodyTarget?,
-  );
+  }) =>
+      DangerouslyDeleteByTagsRequestBody(
+        revalidationDeadlineSeconds: identical(
+          revalidationDeadlineSeconds,
+          sdkOmittedValue,
+        )
+            ? this.revalidationDeadlineSeconds
+            : revalidationDeadlineSeconds as int?,
+        tags:
+            identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as DangerouslyDeleteByTagsRequestBodyTarget?,
+      );
 
-  factory DangerouslyDeleteByTagsRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DangerouslyDeleteByTagsRequestBody(
-    revalidationDeadlineSeconds: (json['revalidationDeadlineSeconds'] as num?)?.toInt(),
-    tags: sdkRequired<List<String>>((json['tags'] as List?)?.map((e) => e as String).toList(), 'tags'),
-    target: json['target'] != null ? DangerouslyDeleteByTagsRequestBodyTarget.fromJson(json['target'] as String) : null,
-  ), json);
+  factory DangerouslyDeleteByTagsRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DangerouslyDeleteByTagsRequestBody(
+            revalidationDeadlineSeconds:
+                (json['revalidationDeadlineSeconds'] as num?)?.toInt(),
+            tags: sdkRequired<List<String>>(
+                (json['tags'] as List?)?.map((e) => e as String).toList(),
+                'tags'),
+            target: json['target'] != null
+                ? DangerouslyDeleteByTagsRequestBodyTarget.fromJson(
+                    json['target'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (revalidationDeadlineSeconds case final value?) 'revalidationDeadlineSeconds': value,
-    'tags': tags,
-    if (target case final value?) 'target': value.toJson(),
-  };
+        if (revalidationDeadlineSeconds case final value?)
+          'revalidationDeadlineSeconds': value,
+        'tags': tags,
+        if (target case final value?) 'target': value.toJson(),
+      };
 }
 
 class InvalidateBySrcImagesRequestBody implements SdkJsonModel {
@@ -354,28 +481,39 @@ class InvalidateBySrcImagesRequestBody implements SdkJsonModel {
 
   const InvalidateBySrcImagesRequestBody({required this.srcImages});
 
-  InvalidateBySrcImagesRequestBody Function({List<String> srcImages}) get copyWith => _copyWith;
+  InvalidateBySrcImagesRequestBody Function({List<String> srcImages})
+      get copyWith => _copyWith;
 
-  InvalidateBySrcImagesRequestBody _copyWith({Object? srcImages = sdkOmittedValue}) => InvalidateBySrcImagesRequestBody(
-    srcImages: identical(srcImages, sdkOmittedValue) ? this.srcImages : srcImages as List<String>,
-  );
+  InvalidateBySrcImagesRequestBody _copyWith(
+          {Object? srcImages = sdkOmittedValue}) =>
+      InvalidateBySrcImagesRequestBody(
+        srcImages: identical(srcImages, sdkOmittedValue)
+            ? this.srcImages
+            : srcImages as List<String>,
+      );
 
-  factory InvalidateBySrcImagesRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(InvalidateBySrcImagesRequestBody(
-    srcImages: sdkRequired<List<String>>((json['srcImages'] as List?)?.map((e) => e as String).toList(), 'srcImages'),
-  ), json);
+  factory InvalidateBySrcImagesRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          InvalidateBySrcImagesRequestBody(
+            srcImages: sdkRequired<List<String>>(
+                (json['srcImages'] as List?)?.map((e) => e as String).toList(),
+                'srcImages'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'srcImages': srcImages,
-  };
+        'srcImages': srcImages,
+      };
 }
 
 class DangerouslyDeleteBySrcImagesRequestBody implements SdkJsonModel {
   final int? revalidationDeadlineSeconds;
   final List<String> srcImages;
 
-  const DangerouslyDeleteBySrcImagesRequestBody({this.revalidationDeadlineSeconds, required this.srcImages});
+  const DangerouslyDeleteBySrcImagesRequestBody(
+      {this.revalidationDeadlineSeconds, required this.srcImages});
 
   DangerouslyDeleteBySrcImagesRequestBody Function({
     int? revalidationDeadlineSeconds,
@@ -385,23 +523,35 @@ class DangerouslyDeleteBySrcImagesRequestBody implements SdkJsonModel {
   DangerouslyDeleteBySrcImagesRequestBody _copyWith({
     Object? revalidationDeadlineSeconds = sdkOmittedValue,
     Object? srcImages = sdkOmittedValue,
-  }) => DangerouslyDeleteBySrcImagesRequestBody(
-    revalidationDeadlineSeconds: identical(
-      revalidationDeadlineSeconds,
-      sdkOmittedValue,
-    ) ? this.revalidationDeadlineSeconds : revalidationDeadlineSeconds as int?,
-    srcImages: identical(srcImages, sdkOmittedValue) ? this.srcImages : srcImages as List<String>,
-  );
+  }) =>
+      DangerouslyDeleteBySrcImagesRequestBody(
+        revalidationDeadlineSeconds: identical(
+          revalidationDeadlineSeconds,
+          sdkOmittedValue,
+        )
+            ? this.revalidationDeadlineSeconds
+            : revalidationDeadlineSeconds as int?,
+        srcImages: identical(srcImages, sdkOmittedValue)
+            ? this.srcImages
+            : srcImages as List<String>,
+      );
 
-  factory DangerouslyDeleteBySrcImagesRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DangerouslyDeleteBySrcImagesRequestBody(
-    revalidationDeadlineSeconds: (json['revalidationDeadlineSeconds'] as num?)?.toInt(),
-    srcImages: sdkRequired<List<String>>((json['srcImages'] as List?)?.map((e) => e as String).toList(), 'srcImages'),
-  ), json);
+  factory DangerouslyDeleteBySrcImagesRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DangerouslyDeleteBySrcImagesRequestBody(
+            revalidationDeadlineSeconds:
+                (json['revalidationDeadlineSeconds'] as num?)?.toInt(),
+            srcImages: sdkRequired<List<String>>(
+                (json['srcImages'] as List?)?.map((e) => e as String).toList(),
+                'srcImages'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (revalidationDeadlineSeconds case final value?) 'revalidationDeadlineSeconds': value,
-    'srcImages': srcImages,
-  };
+        if (revalidationDeadlineSeconds case final value?)
+          'revalidationDeadlineSeconds': value,
+        'srcImages': srcImages,
+      };
 }

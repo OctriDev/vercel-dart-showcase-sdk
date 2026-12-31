@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class WebNamespace {
   final ClientConfig _config;
   WebNamespace(ClientConfig config) : _config = config;
+
   /// Updates the Web Insights setting for a project. Supply `projectId` and the `value` to set the toggle to true or
   /// false. The response returns the resulting toggle value.
   Future<CreateWebInsightsToggleResponse> createInsightsToggle(
@@ -19,5 +20,4 @@ class WebNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

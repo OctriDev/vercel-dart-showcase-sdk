@@ -4,43 +4,61 @@
 part of 'marketplace.dart';
 
 // marketplace domain models
-sealed class ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue extends SdkUnion {
+sealed class ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue
+    extends SdkUnion {
   const ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue();
-  factory ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue.fromJson(Object? json) {
-    if (json is String) { return ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueString(json); }
-    if (json is num) { return ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble(json.toDouble()); }
-    if (json is bool) { return ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueBool(json); }
-    if (json is List) {
-      return ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueList(json.map((item) => item as String).toList());
+  factory ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueString(
+          json);
     }
-    throw FormatException("No variant matched for ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue");
+    if (json is num) {
+      return ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble(
+          json.toDouble());
+    }
+    if (json is bool) {
+      return ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueBool(json);
+    }
+    if (json is List) {
+      return ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueList(
+          json.map((item) => item as String).toList());
+    }
+    throw FormatException(
+        "No variant matched for ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue");
   }
 }
 
 final class ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueString
-  extends ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue {
+    extends ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue {
   final String value;
-  const ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueString(this.value);
-  @override Object? toJson() => value;
+  const ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble
-  extends ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue {
+    extends ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue {
   final double value;
-  const ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble(this.value);
-  @override Object? toJson() => value;
+  const ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueBool
-  extends ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue {
+    extends ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue {
   final bool value;
   const ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueBool(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueList
-  extends ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue {
+    extends ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue {
   final List<String> value;
   const ImportResourceBodyCustomClaimsClaimRulesItemClaimsValueList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

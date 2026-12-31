@@ -20,17 +20,18 @@ Future<ListProjectChecksResponse> listProjectChecks(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListProjectChecksResponse>('GET',
+  return (await sdkRequest<ListProjectChecksResponse>(
+          'GET',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks',
           config: config,
           query: {'blocks': blocks, 'teamId': teamId, 'slug': slug},
           operationId: 'listProjectChecks',
-          fromJsonRaw: (value) => ListProjectChecksResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListProjectChecksResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a check for a project. Provide `name` and `requires`, and configure its targets, source, blocking behavior,
 /// and timeout as needed. The check uses `deployment-url` for `requires`, `deployment-alias` for `blocks`, and 300
@@ -54,9 +55,10 @@ Future<CreateProjectCheckResponse> createProjectCheck(ClientConfig config,
     CreateProjectCheckRequestSource? source,
     double? timeout,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<CreateProjectCheckResponse>('POST',
+  return (await sdkRequest<CreateProjectCheckResponse>(
+          'POST',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -69,11 +71,11 @@ Future<CreateProjectCheckResponse> createProjectCheck(ClientConfig config,
             'timeout': SdkUtils.optional(timeout)
           },
           operationId: 'createProjectCheck',
-          fromJsonRaw: (value) => CreateProjectCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateProjectCheckResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the details of a single check configured for a project. Provide the project identifier or name and the
 /// check identifier to select the check you want to inspect.
@@ -89,18 +91,19 @@ Future<GetProjectCheckResponse> getProjectCheck(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetProjectCheckResponse>('GET',
+  return (await sdkRequest<GetProjectCheckResponse>(
+          'GET',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getProjectCheck',
-          fromJsonRaw: (value) => GetProjectCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetProjectCheckResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a project check's configuration, including its name, targets, and deployment behavior. Supply only the
 /// properties you want to change; `requires`, `blocks`, and `timeout` have defaults when omitted. Use the project and
@@ -122,10 +125,11 @@ Future<UpdateProjectCheckResponse> updateProjectCheck(ClientConfig config,
     UpdateProjectCheckRequestBodyBlocks? blocks,
     double? timeout,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateProjectCheckResponse>('PATCH',
+  return (await sdkRequest<UpdateProjectCheckResponse>(
+          'PATCH',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -137,11 +141,11 @@ Future<UpdateProjectCheckResponse> updateProjectCheck(ClientConfig config,
             'timeout': SdkUtils.optional(timeout)
           },
           operationId: 'updateProjectCheck',
-          fromJsonRaw: (value) => UpdateProjectCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateProjectCheckResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a project check and all of its runs. Use the project and check identifiers to select the check to remove.
 /// The response confirms whether the deletion succeeded.
@@ -156,18 +160,19 @@ Future<DeleteProjectCheckResponse> deleteProjectCheck(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<DeleteProjectCheckResponse>('DELETE',
+  return (await sdkRequest<DeleteProjectCheckResponse>(
+          'DELETE',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteProjectCheck',
-          fromJsonRaw: (value) => DeleteProjectCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => DeleteProjectCheckResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists all runs associated with a project check. Use the project and check identifiers to select the check whose run
 /// history you need. The response groups the results in a `runs` array.
@@ -183,18 +188,19 @@ Future<ListCheckRunsResponse> listCheckRuns(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListCheckRunsResponse>('GET',
+  return (await sdkRequest<ListCheckRunsResponse>(
+          'GET',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}/runs',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}/runs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listCheckRuns',
-          fromJsonRaw: (value) => ListCheckRunsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListCheckRunsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists all check runs associated with a deployment. Use `deploymentId` to select the deployment whose check runs you
 /// want to inspect. The response groups the results in a `runs` array.
@@ -203,23 +209,24 @@ Future<ListCheckRunsResponse> listCheckRuns(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListDeploymentCheckRunsResponse>
-    listDeploymentCheckRuns(ClientConfig config,
-        {required String deploymentId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListDeploymentCheckRunsResponse>('GET',
+Future<ListDeploymentCheckRunsResponse> listDeploymentCheckRuns(
+    ClientConfig config,
+    {required String deploymentId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<ListDeploymentCheckRunsResponse>(
+          'GET',
           '/v2/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listDeploymentCheckRuns',
-          fromJsonRaw: (value) => ListDeploymentCheckRunsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListDeploymentCheckRunsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a check run for a deployment. Supply `checkId` to associate the run with a project-level check; the request
 /// body is optional in the operation definition, but `checkId` is required when you provide a body. Use the deployment
@@ -229,25 +236,26 @@ Future<ListDeploymentCheckRunsResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<CreateDeploymentCheckRunResponse>
-    createDeploymentCheckRun(ClientConfig config,
-        {required String deploymentId,
-        required String checkId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<CreateDeploymentCheckRunResponse>('POST',
+Future<CreateDeploymentCheckRunResponse> createDeploymentCheckRun(
+    ClientConfig config,
+    {required String deploymentId,
+    required String checkId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<CreateDeploymentCheckRunResponse>(
+          'POST',
           '/v2/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'checkId': checkId},
           operationId: 'createDeploymentCheckRun',
-          fromJsonRaw: (value) => CreateDeploymentCheckRunResponse.fromJson(value),
+          fromJsonRaw: (value) =>
+              CreateDeploymentCheckRunResponse.fromJson(value),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a single check run for a deployment. Use the deployment and check run identifiers to select the record.
 /// The response includes the run details and supports both runs backed by a project-level check and Vercel CI runs
@@ -264,10 +272,11 @@ Future<GetDeploymentCheckRunResponse> getDeploymentCheckRun(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDeploymentCheckRunResponse>('GET',
+  return (await sdkRequest<GetDeploymentCheckRunResponse>(
+          'GET',
           '/v2/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs'
-'/${SdkUtils.pathSegment('checkRunId', checkRunId)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs'
+              '/${SdkUtils.pathSegment('checkRunId', checkRunId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getDeploymentCheckRun',
@@ -275,7 +284,6 @@ Future<GetDeploymentCheckRunResponse> getDeploymentCheckRun(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a check run's status and related metadata for a deployment. Supply only the fields you want to change;
 /// `status` and `conclusion` are limited to their documented values, and `externalUrl` accepts the specified URL
@@ -285,29 +293,30 @@ Future<GetDeploymentCheckRunResponse> getDeploymentCheckRun(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<UpdateDeploymentCheckRunResponse>
-    updateDeploymentCheckRun(ClientConfig config,
-        {required String deploymentId,
-        required String checkRunId,
-        String? teamId,
-        String? slug,
-        String? externalId,
-        String? externalUrl,
-        UpdateDeploymentCheckRunRequestBodyStatus? status,
-        Map<String, dynamic>? output,
-        double? completedAt,
-        UpdateDeploymentCheckRunRequestBodyConclusion? conclusion,
-        String? conclusionText,
-        RequestOptions? requestOptions}) async {
+Future<UpdateDeploymentCheckRunResponse> updateDeploymentCheckRun(
+    ClientConfig config,
+    {required String deploymentId,
+    required String checkRunId,
+    String? teamId,
+    String? slug,
+    String? externalId,
+    String? externalUrl,
+    UpdateDeploymentCheckRunRequestBodyStatus? status,
+    Map<String, dynamic>? output,
+    double? completedAt,
+    UpdateDeploymentCheckRunRequestBodyConclusion? conclusion,
+    String? conclusionText,
+    RequestOptions? requestOptions}) async {
   if (externalUrl != null) {
     sdkValidatePattern('externalUrl', externalUrl, '^https?://|^sso:');
     sdkValidateUri('externalUrl', externalUrl);
   }
 
-  return (await sdkRequest<UpdateDeploymentCheckRunResponse>('PATCH',
+  return (await sdkRequest<UpdateDeploymentCheckRunResponse>(
+          'PATCH',
           '/v2/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs'
-'/${SdkUtils.pathSegment('checkRunId', checkRunId)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs'
+              '/${SdkUtils.pathSegment('checkRunId', checkRunId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -320,7 +329,8 @@ Future<UpdateDeploymentCheckRunResponse>
             'conclusionText': SdkUtils.optional(conclusionText)
           },
           operationId: 'updateDeploymentCheckRun',
-          fromJsonRaw: (value) => UpdateDeploymentCheckRunResponse.fromJson(value),
+          fromJsonRaw: (value) =>
+              UpdateDeploymentCheckRunResponse.fromJson(value),
           options: requestOptions))
       .data;
 }

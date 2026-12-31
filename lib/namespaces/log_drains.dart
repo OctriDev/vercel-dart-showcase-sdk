@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class LogDrainsNamespace {
   final ClientConfig _config;
   LogDrainsNamespace(ClientConfig config) : _config = config;
+
   /// Retrieves a configurable log drain owned by the authenticated team. Call this deprecated operation with a team
   /// AccessToken; integration OAuth2 clients are not allowed.
   ///
@@ -76,7 +77,8 @@ class LogDrainsNamespace {
   /// Creates a configurable log drain. This endpoint must be called with a team AccessToken (integration OAuth2 clients
   /// are not allowed)
   Future<Map<String, dynamic>> createConfigurable(
-      {required CreateConfigurableLogDrainRequestBodyDeliveryFormat deliveryFormat,
+      {required CreateConfigurableLogDrainRequestBodyDeliveryFormat
+          deliveryFormat,
       required String url,
       required List<CreateConfigurableLogDrainRequestBodySourcesItem> sources,
       String? teamId,
@@ -173,5 +175,4 @@ class LogDrainsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

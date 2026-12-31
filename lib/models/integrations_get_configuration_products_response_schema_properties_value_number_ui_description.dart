@@ -5,62 +5,69 @@ part of 'integrations_get_configuration_products.dart';
 
 // integrations_get_configuration_products domain models
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription
-  extends SdkUnion {
+    extends SdkUnion {
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription();
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription.fromJson(Object? json) {
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionString(json);
+      return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionString(
+          json);
     }
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObjectModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription"
-    );
+        "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription");
   }
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionString
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription {
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription {
   final String value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionString(this.value);
-  @override Object? toJson() => value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObjectModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescription {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObject
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiDescriptionObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

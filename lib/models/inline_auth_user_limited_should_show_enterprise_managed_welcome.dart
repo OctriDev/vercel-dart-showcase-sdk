@@ -7,31 +7,35 @@ part of 'inline.dart';
 /// Whether the Enterprise Managed User joined the current team through the Update Account flow and should see its
 /// welcome experience.
 final class AuthUserLimitedShouldShowEnterpriseManagedWelcome {
-
   final bool value;
 
   const AuthUserLimitedShouldShowEnterpriseManagedWelcome._(this.value);
 
-  factory AuthUserLimitedShouldShowEnterpriseManagedWelcome.fromJson(bool value) =>
-    AuthUserLimitedShouldShowEnterpriseManagedWelcome._(value);
+  factory AuthUserLimitedShouldShowEnterpriseManagedWelcome.fromJson(
+          bool value) =>
+      AuthUserLimitedShouldShowEnterpriseManagedWelcome._(value);
 
-  static const false_ = AuthUserLimitedShouldShowEnterpriseManagedWelcome._(false);
-  static const true_ = AuthUserLimitedShouldShowEnterpriseManagedWelcome._(true);
+  static const false_ =
+      AuthUserLimitedShouldShowEnterpriseManagedWelcome._(false);
+  static const true_ =
+      AuthUserLimitedShouldShowEnterpriseManagedWelcome._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AuthUserLimitedShouldShowEnterpriseManagedWelcome && other.value == value;
+  bool operator ==(Object other) =>
+      other is AuthUserLimitedShouldShowEnterpriseManagedWelcome &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `code` wire field.
 final class BadRequestCode {
-
   final String value;
 
   const BadRequestCode._(this.value);
@@ -42,17 +46,19 @@ final class BadRequestCode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is BadRequestCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is BadRequestCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `status` wire field.
 final class BadRequestStatus {
-
   final int value;
 
   const BadRequestStatus._(this.value);
@@ -63,264 +69,337 @@ final class BadRequestStatus {
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is BadRequestStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is BadRequestStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `code` wire field.
 final class BoughtTooRecentlyCode {
-
   final String value;
 
   const BoughtTooRecentlyCode._(this.value);
 
-  factory BoughtTooRecentlyCode.fromJson(String value) => BoughtTooRecentlyCode._(value);
+  factory BoughtTooRecentlyCode.fromJson(String value) =>
+      BoughtTooRecentlyCode._(value);
 
-  static const boughtTooRecently = BoughtTooRecentlyCode._('bought_too_recently');
+  static const boughtTooRecently =
+      BoughtTooRecentlyCode._('bought_too_recently');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is BoughtTooRecentlyCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is BoughtTooRecentlyCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `status` wire field.
 final class BoughtTooRecentlyStatus {
-
   final int value;
 
   const BoughtTooRecentlyStatus._(this.value);
 
-  factory BoughtTooRecentlyStatus.fromJson(int value) => BoughtTooRecentlyStatus._(value);
+  factory BoughtTooRecentlyStatus.fromJson(int value) =>
+      BoughtTooRecentlyStatus._(value);
 
   static const v400 = BoughtTooRecentlyStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is BoughtTooRecentlyStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is BoughtTooRecentlyStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The currency for the purchase intent
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency {
-
   final String value;
 
-  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency._(this.value);
+  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency._(
+      this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency.fromJson(String value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency.fromJson(
+          String value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency._(value);
 
-  static const miu = BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency._('miu');
-  static const usd = BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency._('usd');
+  static const miu =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency._('miu');
+  static const usd =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency._('usd');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency && other.value == value;
+      other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether a Stripe Shared Payment Token was used for this purchase. Only applicable when type is
 /// stripe_invoice_immediate.
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed {
-
   final bool value;
 
-  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed._(this.value);
+  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed._(
+      this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed.fromJson(bool value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed.fromJson(
+          bool value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed
+          ._(value);
 
-  static const false_ = BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed._(false);
-  static const true_ = BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed._(true);
+  static const false_ =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed
+          ._(false);
+  static const true_ =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed
-      && other.value == value;
+      other
+          is BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of the purchase provider
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType {
-
   final String value;
 
-  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(this.value);
+  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+      this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType.fromJson(String value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType.fromJson(
+          String value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(value);
 
   static const appleInAppPurchase =
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._('apple_in_app_purchase');
-  static const orbLedger = BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._('orb_ledger');
-  static const stripeElements = BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._('stripe_elements');
-  static const stripeHosted = BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._('stripe_hosted');
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+          'apple_in_app_purchase');
+  static const orbLedger =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+          'orb_ledger');
+  static const stripeElements =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+          'stripe_elements');
+  static const stripeHosted =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+          'stripe_hosted');
   static const stripeInvoiceDeferred =
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._('stripe_invoice_deferred');
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+          'stripe_invoice_deferred');
   static const stripeInvoiceElements =
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._('stripe_invoice_elements');
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+          'stripe_invoice_elements');
   static const stripeInvoiceImmediate =
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._('stripe_invoice_immediate');
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+          'stripe_invoice_immediate');
   static const tackleAwsMarketplace =
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._('tackle_aws_marketplace');
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType._(
+          'tackle_aws_marketplace');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType && other.value == value;
+      other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The status of the Purchase Intent.
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus {
-
   final String value;
 
   const BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._(this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus.fromJson(String value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus.fromJson(
+          String value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._(value);
 
-  static const failed = BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._('failed');
-  static const pending = BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._('pending');
-  static const succeeded = BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._('succeeded');
+  static const failed =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._('failed');
+  static const pending =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._('pending');
+  static const succeeded =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus && other.value == value;
+      other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The status of the Orb subscription intent.
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus {
-
   final String value;
 
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._(this.value);
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._(
+      this.value);
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus.fromJson(String value) =>
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._(value);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus.fromJson(
+          String value) =>
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._(
+          value);
 
-  static const failed = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._('failed');
-  static const pending = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._('pending');
-  static const succeeded = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._('succeeded');
+  static const failed =
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._(
+          'failed');
+  static const pending =
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._(
+          'pending');
+  static const succeeded =
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus._(
+          'succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus && other.value == value;
+      other
+          is BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// When the subscription change should take effect.
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior {
-
   final String value;
 
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior._(this.value);
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior._(
+      this.value);
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior.fromJson(String value) =>
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior._(value);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior.fromJson(
+          String value) =>
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior
+          ._(value);
 
-  static const endOfTerm = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior._('end_of_term');
-  static const immediate = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior._('immediate');
+  static const endOfTerm =
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior
+          ._('end_of_term');
+  static const immediate =
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior
+          ._('immediate');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior
-      && other.value == value;
+      other
+          is BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The source used as the authoritative price for this intent.
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource {
-
   final String value;
 
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource._(this.value);
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource._(
+      this.value);
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource.fromJson(String value) =>
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource._(value);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource.fromJson(
+          String value) =>
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource
+          ._(value);
 
-  static const copper = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource._('copper');
-  static const orb = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource._('orb');
+  static const copper =
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource
+          ._('copper');
+  static const orb =
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource
+          ._('orb');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource
-      && other.value == value;
+      other
+          is BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityType {
   setPlanItemQuantity;
 
   static BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'set_plan_item_quantity': return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityType.setPlanItemQuantity;
-      default: throw ArgumentError(
-        'Unknown BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityType: $value'
-      );
+      case 'set_plan_item_quantity':
+        return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityType
+            .setPlanItemQuantity;
+      default:
+        throw ArgumentError(
+            'Unknown BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityType.setPlanItemQuantity: return 'set_plan_item_quantity';
+      case BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityType
+            .setPlanItemQuantity:
+        return 'set_plan_item_quantity';
     }
   }
 

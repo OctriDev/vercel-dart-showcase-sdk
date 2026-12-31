@@ -5,66 +5,84 @@ part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost
-  implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType type;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue value;
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType
+      type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue
+      value;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost({
     required this.type,
     required this.value,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType type,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue value,
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost
+      Function({
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType
+        type,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue
+        value,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost(
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue>(
-      json['value'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue.fromJson(json['value'])
-        : null,
-      'value',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost(
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue>(
+              json['value'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValue
+                      .fromJson(json['value'])
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String key;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType type;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyValue? value;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType
+      type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyValue?
+      value;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey({
     required this.key,
@@ -72,98 +90,123 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCa
     this.value,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey
+      Function({
     String key,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType type,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyValue? value,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType
+        type,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyValue?
+        value,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyValue?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyValue?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKeyValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        'key': key,
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem
-  extends SdkUnion {
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost.fromJson(json);
+        final value =
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel(value);
+          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey.fromJson(json);
+        final value =
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey(value);
+          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey(
+              value);
         }
       } catch (_) {}
     }
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

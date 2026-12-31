@@ -7,49 +7,71 @@ part of 'connect.dart';
 class ConnectConnectorCreateDataRequestTypeOauth implements SdkJsonModel {
   /// Authorization server base URL used for discovery.
   final String? serverUrl;
+
   /// Authorization server metadata. Values override discovered metadata. Empty known string fields remove their stored
   /// overrides.
   final ConnectConnectorCreateDataRequestTypeOauthServerConfig? serverConfig;
+
   /// OAuth client ID assigned by the provider.
   final String clientId;
+
   /// OAuth client name.
   final String? clientName;
+
   /// OAuth client secret.
   final String? clientSecret;
+
   /// OAuth token endpoint authentication method. Common values are client_secret_post, client_secret_basic, none, and
   /// private_key_jwt. If omitted, Vercel selects a supported method from serverConfig and otherwise uses
   /// client_secret_post.
   final String? tokenEndpointAuthMethod;
+
   /// OAuth authorization response type. Defaults to code. Other provider-supported values are accepted. An empty string
   /// clears the configured type.
   final String? responseType;
+
   /// Whether user authorization must use PKCE.
   final bool? pkceRequired;
+
   /// PKCE code challenge method. Supported values are S256 and plain. Vercel prefers S256 when the provider supports
   /// it. An empty string clears the configured method.
   final String? codeChallengeMethod;
+
   /// User authorization grant settings.
-  final ConnectConnectorCreateDataRequestTypeOauthUserAuthorization? userAuthorization;
+  final ConnectConnectorCreateDataRequestTypeOauthUserAuthorization?
+      userAuthorization;
+
   /// Refresh token settings.
   final ConnectConnectorCreateDataRequestTypeOauthRefreshTokens? refreshTokens;
+
   /// Client credentials grant settings.
-  final ConnectConnectorCreateDataRequestTypeOauthClientCredentials? clientCredentials;
+  final ConnectConnectorCreateDataRequestTypeOauthClientCredentials?
+      clientCredentials;
+
   /// Allow-list of extra claims to propagate, keyed by source (idToken). Only claims named here and present in that
   /// source are exposed.
-  final ConnectConnectorCreateDataRequestTypeOauthForwardedClaims? forwardedClaims;
+  final ConnectConnectorCreateDataRequestTypeOauthForwardedClaims?
+      forwardedClaims;
+
   /// Default audience used when a token request omits one. An empty string clears the default.
   final String? defaultAudience;
+
   /// Default RFC 8707 resource sent on authorization and token requests when a token request omits one. An empty string
   /// clears the default.
   final String? defaultResource;
+
   /// Default token lifetime in seconds to use when the token response omits expires_in.
   final double? defaultTokenExpiresIn;
+
   /// Extra query parameters added to authorization URLs.
   final Map<String, String>? authorizationUrlParams;
+
   /// JWT bearer grant settings.
   final ConnectConnectorCreateDataRequestTypeOauthJwtBearer? jwtBearer;
+
   /// `private_key_jwt` client assertion settings.
-  final ConnectConnectorCreateDataRequestTypeOauthClientAssertion? clientAssertion;
+  final ConnectConnectorCreateDataRequestTypeOauthClientAssertion?
+      clientAssertion;
 
   const ConnectConnectorCreateDataRequestTypeOauth({
     this.serverUrl,
@@ -83,9 +105,11 @@ class ConnectConnectorCreateDataRequestTypeOauth implements SdkJsonModel {
     String? responseType,
     bool? pkceRequired,
     String? codeChallengeMethod,
-    ConnectConnectorCreateDataRequestTypeOauthUserAuthorization? userAuthorization,
+    ConnectConnectorCreateDataRequestTypeOauthUserAuthorization?
+        userAuthorization,
     ConnectConnectorCreateDataRequestTypeOauthRefreshTokens? refreshTokens,
-    ConnectConnectorCreateDataRequestTypeOauthClientCredentials? clientCredentials,
+    ConnectConnectorCreateDataRequestTypeOauthClientCredentials?
+        clientCredentials,
     ConnectConnectorCreateDataRequestTypeOauthForwardedClaims? forwardedClaims,
     String? defaultAudience,
     String? defaultResource,
@@ -115,139 +139,203 @@ class ConnectConnectorCreateDataRequestTypeOauth implements SdkJsonModel {
     Object? authorizationUrlParams = sdkOmittedValue,
     Object? jwtBearer = sdkOmittedValue,
     Object? clientAssertion = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeOauth(
-    serverUrl: identical(serverUrl, sdkOmittedValue) ? this.serverUrl : serverUrl as String?,
-    serverConfig: identical(
-      serverConfig,
-      sdkOmittedValue,
-    ) ? this.serverConfig : serverConfig as ConnectConnectorCreateDataRequestTypeOauthServerConfig?,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    clientName: identical(clientName, sdkOmittedValue) ? this.clientName : clientName as String?,
-    clientSecret: identical(clientSecret, sdkOmittedValue) ? this.clientSecret : clientSecret as String?,
-    tokenEndpointAuthMethod: identical(
-      tokenEndpointAuthMethod,
-      sdkOmittedValue,
-    ) ? this.tokenEndpointAuthMethod : tokenEndpointAuthMethod as String?,
-    responseType: identical(responseType, sdkOmittedValue) ? this.responseType : responseType as String?,
-    pkceRequired: identical(pkceRequired, sdkOmittedValue) ? this.pkceRequired : pkceRequired as bool?,
-    codeChallengeMethod: identical(
-      codeChallengeMethod,
-      sdkOmittedValue,
-    ) ? this.codeChallengeMethod : codeChallengeMethod as String?,
-    userAuthorization: identical(
-      userAuthorization,
-      sdkOmittedValue,
-    ) ? this.userAuthorization : userAuthorization as ConnectConnectorCreateDataRequestTypeOauthUserAuthorization?,
-    refreshTokens: identical(
-      refreshTokens,
-      sdkOmittedValue,
-    ) ? this.refreshTokens : refreshTokens as ConnectConnectorCreateDataRequestTypeOauthRefreshTokens?,
-    clientCredentials: identical(
-      clientCredentials,
-      sdkOmittedValue,
-    ) ? this.clientCredentials : clientCredentials as ConnectConnectorCreateDataRequestTypeOauthClientCredentials?,
-    forwardedClaims: identical(
-      forwardedClaims,
-      sdkOmittedValue,
-    ) ? this.forwardedClaims : forwardedClaims as ConnectConnectorCreateDataRequestTypeOauthForwardedClaims?,
-    defaultAudience: identical(defaultAudience, sdkOmittedValue) ? this.defaultAudience : defaultAudience as String?,
-    defaultResource: identical(defaultResource, sdkOmittedValue) ? this.defaultResource : defaultResource as String?,
-    defaultTokenExpiresIn: identical(
-      defaultTokenExpiresIn,
-      sdkOmittedValue,
-    ) ? this.defaultTokenExpiresIn : defaultTokenExpiresIn as double?,
-    authorizationUrlParams: identical(
-      authorizationUrlParams,
-      sdkOmittedValue,
-    ) ? this.authorizationUrlParams : authorizationUrlParams as Map<String, String>?,
-    jwtBearer: identical(
-      jwtBearer,
-      sdkOmittedValue,
-    ) ? this.jwtBearer : jwtBearer as ConnectConnectorCreateDataRequestTypeOauthJwtBearer?,
-    clientAssertion: identical(
-      clientAssertion,
-      sdkOmittedValue,
-    ) ? this.clientAssertion : clientAssertion as ConnectConnectorCreateDataRequestTypeOauthClientAssertion?,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeOauth(
+        serverUrl: identical(serverUrl, sdkOmittedValue)
+            ? this.serverUrl
+            : serverUrl as String?,
+        serverConfig: identical(
+          serverConfig,
+          sdkOmittedValue,
+        )
+            ? this.serverConfig
+            : serverConfig
+                as ConnectConnectorCreateDataRequestTypeOauthServerConfig?,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        clientName: identical(clientName, sdkOmittedValue)
+            ? this.clientName
+            : clientName as String?,
+        clientSecret: identical(clientSecret, sdkOmittedValue)
+            ? this.clientSecret
+            : clientSecret as String?,
+        tokenEndpointAuthMethod: identical(
+          tokenEndpointAuthMethod,
+          sdkOmittedValue,
+        )
+            ? this.tokenEndpointAuthMethod
+            : tokenEndpointAuthMethod as String?,
+        responseType: identical(responseType, sdkOmittedValue)
+            ? this.responseType
+            : responseType as String?,
+        pkceRequired: identical(pkceRequired, sdkOmittedValue)
+            ? this.pkceRequired
+            : pkceRequired as bool?,
+        codeChallengeMethod: identical(
+          codeChallengeMethod,
+          sdkOmittedValue,
+        )
+            ? this.codeChallengeMethod
+            : codeChallengeMethod as String?,
+        userAuthorization: identical(
+          userAuthorization,
+          sdkOmittedValue,
+        )
+            ? this.userAuthorization
+            : userAuthorization
+                as ConnectConnectorCreateDataRequestTypeOauthUserAuthorization?,
+        refreshTokens: identical(
+          refreshTokens,
+          sdkOmittedValue,
+        )
+            ? this.refreshTokens
+            : refreshTokens
+                as ConnectConnectorCreateDataRequestTypeOauthRefreshTokens?,
+        clientCredentials: identical(
+          clientCredentials,
+          sdkOmittedValue,
+        )
+            ? this.clientCredentials
+            : clientCredentials
+                as ConnectConnectorCreateDataRequestTypeOauthClientCredentials?,
+        forwardedClaims: identical(
+          forwardedClaims,
+          sdkOmittedValue,
+        )
+            ? this.forwardedClaims
+            : forwardedClaims
+                as ConnectConnectorCreateDataRequestTypeOauthForwardedClaims?,
+        defaultAudience: identical(defaultAudience, sdkOmittedValue)
+            ? this.defaultAudience
+            : defaultAudience as String?,
+        defaultResource: identical(defaultResource, sdkOmittedValue)
+            ? this.defaultResource
+            : defaultResource as String?,
+        defaultTokenExpiresIn: identical(
+          defaultTokenExpiresIn,
+          sdkOmittedValue,
+        )
+            ? this.defaultTokenExpiresIn
+            : defaultTokenExpiresIn as double?,
+        authorizationUrlParams: identical(
+          authorizationUrlParams,
+          sdkOmittedValue,
+        )
+            ? this.authorizationUrlParams
+            : authorizationUrlParams as Map<String, String>?,
+        jwtBearer: identical(
+          jwtBearer,
+          sdkOmittedValue,
+        )
+            ? this.jwtBearer
+            : jwtBearer as ConnectConnectorCreateDataRequestTypeOauthJwtBearer?,
+        clientAssertion: identical(
+          clientAssertion,
+          sdkOmittedValue,
+        )
+            ? this.clientAssertion
+            : clientAssertion
+                as ConnectConnectorCreateDataRequestTypeOauthClientAssertion?,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeOauth.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeOauth(
-    serverUrl: json['serverUrl'] as String?,
-    serverConfig: json['serverConfig'] != null ? ConnectConnectorCreateDataRequestTypeOauthServerConfig.fromJson(
-      json['serverConfig'] as Map<String, dynamic>
-    ) : null,
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    clientName: json['clientName'] as String?,
-    clientSecret: json['clientSecret'] as String?,
-    tokenEndpointAuthMethod: json['tokenEndpointAuthMethod'] as String?,
-    responseType: json['responseType'] as String?,
-    pkceRequired: json['pkceRequired'] as bool?,
-    codeChallengeMethod: json['codeChallengeMethod'] as String?,
-    userAuthorization: json['userAuthorization'] != null
-      ? ConnectConnectorCreateDataRequestTypeOauthUserAuthorization.fromJson(
-      json['userAuthorization'] as Map<String, dynamic>
-    ) : null,
-    refreshTokens: json['refreshTokens'] != null ? ConnectConnectorCreateDataRequestTypeOauthRefreshTokens.fromJson(
-      json['refreshTokens'] as Map<String, dynamic>
-    ) : null,
-    clientCredentials: json['clientCredentials'] != null
-      ? ConnectConnectorCreateDataRequestTypeOauthClientCredentials.fromJson(
-      json['clientCredentials'] as Map<String, dynamic>
-    ) : null,
-    forwardedClaims: json['forwardedClaims'] != null
-      ? ConnectConnectorCreateDataRequestTypeOauthForwardedClaims.fromJson(
-      json['forwardedClaims'] as Map<String, dynamic>
-    ) : null,
-    defaultAudience: json['defaultAudience'] as String?,
-    defaultResource: json['defaultResource'] as String?,
-    defaultTokenExpiresIn: (json['defaultTokenExpiresIn'] as num?)?.toDouble(),
-    authorizationUrlParams: json['authorizationUrlParams'] == null
-      ? null
-      : Map<String, dynamic>.from(json['authorizationUrlParams'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    jwtBearer: json['jwtBearer'] != null ? ConnectConnectorCreateDataRequestTypeOauthJwtBearer.fromJson(
-      json['jwtBearer'] as Map<String, dynamic>
-    ) : null,
-    clientAssertion: json['clientAssertion'] != null
-      ? ConnectConnectorCreateDataRequestTypeOauthClientAssertion.fromJson(
-      json['clientAssertion'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeOauth.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeOauth(
+            serverUrl: json['serverUrl'] as String?,
+            serverConfig: json['serverConfig'] != null
+                ? ConnectConnectorCreateDataRequestTypeOauthServerConfig
+                    .fromJson(json['serverConfig'] as Map<String, dynamic>)
+                : null,
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            clientName: json['clientName'] as String?,
+            clientSecret: json['clientSecret'] as String?,
+            tokenEndpointAuthMethod: json['tokenEndpointAuthMethod'] as String?,
+            responseType: json['responseType'] as String?,
+            pkceRequired: json['pkceRequired'] as bool?,
+            codeChallengeMethod: json['codeChallengeMethod'] as String?,
+            userAuthorization: json['userAuthorization'] != null
+                ? ConnectConnectorCreateDataRequestTypeOauthUserAuthorization
+                    .fromJson(json['userAuthorization'] as Map<String, dynamic>)
+                : null,
+            refreshTokens: json['refreshTokens'] != null
+                ? ConnectConnectorCreateDataRequestTypeOauthRefreshTokens
+                    .fromJson(json['refreshTokens'] as Map<String, dynamic>)
+                : null,
+            clientCredentials: json['clientCredentials'] != null
+                ? ConnectConnectorCreateDataRequestTypeOauthClientCredentials
+                    .fromJson(json['clientCredentials'] as Map<String, dynamic>)
+                : null,
+            forwardedClaims: json['forwardedClaims'] != null
+                ? ConnectConnectorCreateDataRequestTypeOauthForwardedClaims
+                    .fromJson(json['forwardedClaims'] as Map<String, dynamic>)
+                : null,
+            defaultAudience: json['defaultAudience'] as String?,
+            defaultResource: json['defaultResource'] as String?,
+            defaultTokenExpiresIn:
+                (json['defaultTokenExpiresIn'] as num?)?.toDouble(),
+            authorizationUrlParams: json['authorizationUrlParams'] == null
+                ? null
+                : Map<String, dynamic>.from(
+                        json['authorizationUrlParams'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            jwtBearer: json['jwtBearer'] != null
+                ? ConnectConnectorCreateDataRequestTypeOauthJwtBearer.fromJson(
+                    json['jwtBearer'] as Map<String, dynamic>)
+                : null,
+            clientAssertion: json['clientAssertion'] != null
+                ? ConnectConnectorCreateDataRequestTypeOauthClientAssertion
+                    .fromJson(json['clientAssertion'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (serverUrl case final value?) 'serverUrl': value,
-    if (serverConfig case final value?) 'serverConfig': value.toJson(),
-    'clientId': clientId,
-    if (clientName case final value?) 'clientName': value,
-    if (clientSecret case final value?) 'clientSecret': value,
-    if (tokenEndpointAuthMethod case final value?) 'tokenEndpointAuthMethod': value,
-    if (responseType case final value?) 'responseType': value,
-    if (pkceRequired case final value?) 'pkceRequired': value,
-    if (codeChallengeMethod case final value?) 'codeChallengeMethod': value,
-    if (userAuthorization case final value?) 'userAuthorization': value.toJson(),
-    if (refreshTokens case final value?) 'refreshTokens': value.toJson(),
-    if (clientCredentials case final value?) 'clientCredentials': value.toJson(),
-    if (forwardedClaims case final value?) 'forwardedClaims': value.toJson(),
-    if (defaultAudience case final value?) 'defaultAudience': value,
-    if (defaultResource case final value?) 'defaultResource': value,
-    if (defaultTokenExpiresIn case final value?) 'defaultTokenExpiresIn': value,
-    if (authorizationUrlParams case final value?) 'authorizationUrlParams': value,
-    if (jwtBearer case final value?) 'jwtBearer': value.toJson(),
-    if (clientAssertion case final value?) 'clientAssertion': value.toJson(),
-  };
+        if (serverUrl case final value?) 'serverUrl': value,
+        if (serverConfig case final value?) 'serverConfig': value.toJson(),
+        'clientId': clientId,
+        if (clientName case final value?) 'clientName': value,
+        if (clientSecret case final value?) 'clientSecret': value,
+        if (tokenEndpointAuthMethod case final value?)
+          'tokenEndpointAuthMethod': value,
+        if (responseType case final value?) 'responseType': value,
+        if (pkceRequired case final value?) 'pkceRequired': value,
+        if (codeChallengeMethod case final value?) 'codeChallengeMethod': value,
+        if (userAuthorization case final value?)
+          'userAuthorization': value.toJson(),
+        if (refreshTokens case final value?) 'refreshTokens': value.toJson(),
+        if (clientCredentials case final value?)
+          'clientCredentials': value.toJson(),
+        if (forwardedClaims case final value?)
+          'forwardedClaims': value.toJson(),
+        if (defaultAudience case final value?) 'defaultAudience': value,
+        if (defaultResource case final value?) 'defaultResource': value,
+        if (defaultTokenExpiresIn case final value?)
+          'defaultTokenExpiresIn': value,
+        if (authorizationUrlParams case final value?)
+          'authorizationUrlParams': value,
+        if (jwtBearer case final value?) 'jwtBearer': value.toJson(),
+        if (clientAssertion case final value?)
+          'clientAssertion': value.toJson(),
+      };
 }
 
-class ConnectConnectorCreateDataRequestTypeApiKeyValuesItem implements SdkJsonModel {
+class ConnectConnectorCreateDataRequestTypeApiKeyValuesItem
+    implements SdkJsonModel {
   /// API key value.
   final String value;
+
   /// Optional scope associated with the API key value.
   final String? scope;
+
   /// The timestamp when the API key value expires in milliseconds.
   final int? expiresAt;
 
-  const ConnectConnectorCreateDataRequestTypeApiKeyValuesItem({required this.value, this.scope, this.expiresAt});
+  const ConnectConnectorCreateDataRequestTypeApiKeyValuesItem(
+      {required this.value, this.scope, this.expiresAt});
 
   ConnectConnectorCreateDataRequestTypeApiKeyValuesItem Function({
     String value,
@@ -259,35 +347,45 @@ class ConnectConnectorCreateDataRequestTypeApiKeyValuesItem implements SdkJsonMo
     Object? value = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? expiresAt = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeApiKeyValuesItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String?,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as int?,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeApiKeyValuesItem(
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        scope:
+            identical(scope, sdkOmittedValue) ? this.scope : scope as String?,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as int?,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeApiKeyValuesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeApiKeyValuesItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    scope: json['scope'] as String?,
-    expiresAt: (json['expiresAt'] as num?)?.toInt(),
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeApiKeyValuesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeApiKeyValuesItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            scope: json['scope'] as String?,
+            expiresAt: (json['expiresAt'] as num?)?.toInt(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-    if (scope case final value?) 'scope': value,
-    if (expiresAt case final value?) 'expiresAt': value,
-  };
+        'value': value,
+        if (scope case final value?) 'scope': value,
+        if (expiresAt case final value?) 'expiresAt': value,
+      };
 }
 
 class ConnectConnectorCreateDataRequestTypeApiKey implements SdkJsonModel {
   /// Which subject the connector issues tokens for. Defaults to \"app\" (connector-level keys). \"user\" connectors
   /// store no connector-level values; each user supplies their own key during authorization.
   final ConnectConnectorCreateDataRequestTypeApiKeySubjectType? subjectType;
+
   /// Initial API key values stored by the connector.
   final List<ConnectConnectorCreateDataRequestTypeApiKeyValuesItem>? values;
+
   /// The HTTPS resources the API key authenticates against.
   final List<String>? serviceUrls;
+
   /// Markdown instructions shown to each user on the authorization screen, explaining how to obtain the key they should
   /// paste.
   final String? instructions;
@@ -311,48 +409,71 @@ class ConnectConnectorCreateDataRequestTypeApiKey implements SdkJsonModel {
     Object? values = sdkOmittedValue,
     Object? serviceUrls = sdkOmittedValue,
     Object? instructions = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeApiKey(
-    subjectType: identical(
-      subjectType,
-      sdkOmittedValue,
-    ) ? this.subjectType : subjectType as ConnectConnectorCreateDataRequestTypeApiKeySubjectType?,
-    values: identical(
-      values,
-      sdkOmittedValue,
-    ) ? this.values : values as List<ConnectConnectorCreateDataRequestTypeApiKeyValuesItem>?,
-    serviceUrls: identical(serviceUrls, sdkOmittedValue) ? this.serviceUrls : serviceUrls as List<String>?,
-    instructions: identical(instructions, sdkOmittedValue) ? this.instructions : instructions as String?,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeApiKey(
+        subjectType: identical(
+          subjectType,
+          sdkOmittedValue,
+        )
+            ? this.subjectType
+            : subjectType
+                as ConnectConnectorCreateDataRequestTypeApiKeySubjectType?,
+        values: identical(
+          values,
+          sdkOmittedValue,
+        )
+            ? this.values
+            : values
+                as List<ConnectConnectorCreateDataRequestTypeApiKeyValuesItem>?,
+        serviceUrls: identical(serviceUrls, sdkOmittedValue)
+            ? this.serviceUrls
+            : serviceUrls as List<String>?,
+        instructions: identical(instructions, sdkOmittedValue)
+            ? this.instructions
+            : instructions as String?,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeApiKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeApiKey(
-    subjectType: json['subjectType'] != null
-      ? ConnectConnectorCreateDataRequestTypeApiKeySubjectType.fromJson(json['subjectType'] as String)
-      : null,
-    values: (json['values'] as List?)?.map(
-      (e) => ConnectConnectorCreateDataRequestTypeApiKeyValuesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    serviceUrls: (json['serviceUrls'] as List?)?.map((e) => e as String).toList(),
-    instructions: json['instructions'] as String?,
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeApiKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeApiKey(
+            subjectType: json['subjectType'] != null
+                ? ConnectConnectorCreateDataRequestTypeApiKeySubjectType
+                    .fromJson(json['subjectType'] as String)
+                : null,
+            values: (json['values'] as List?)
+                ?.map((e) =>
+                    ConnectConnectorCreateDataRequestTypeApiKeyValuesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            serviceUrls: (json['serviceUrls'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            instructions: json['instructions'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (subjectType case final value?) 'subjectType': value.toJson(),
-    if (values case final value?) 'values': value.map((item) => item.toJson()).toList(),
-    if (serviceUrls case final value?) 'serviceUrls': value,
-    if (instructions case final value?) 'instructions': value,
-  };
+        if (subjectType case final value?) 'subjectType': value.toJson(),
+        if (values case final value?)
+          'values': value.map((item) => item.toJson()).toList(),
+        if (serviceUrls case final value?) 'serviceUrls': value,
+        if (instructions case final value?) 'instructions': value,
+      };
 }
 
 /// GitHub App owner.
 class ConnectConnectorCreateDataRequestTypeGithubOwner implements SdkJsonModel {
   /// GitHub App owner type.
   final ConnectConnectorCreateDataRequestTypeGithubOwnerType type;
+
   /// GitHub App owner numeric ID.
   final int id;
+
   /// GitHub App owner login.
   final String slug;
+
   /// GitHub App owner display name.
   final String? name;
 
@@ -375,52 +496,68 @@ class ConnectConnectorCreateDataRequestTypeGithubOwner implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeGithubOwner(
-    type: identical(type, sdkOmittedValue) ? this.type : type as ConnectConnectorCreateDataRequestTypeGithubOwnerType,
-    id: identical(id, sdkOmittedValue) ? this.id : id as int,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeGithubOwner(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as ConnectConnectorCreateDataRequestTypeGithubOwnerType,
+        id: identical(id, sdkOmittedValue) ? this.id : id as int,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeGithubOwner.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeGithubOwner(
-    type: sdkRequired<ConnectConnectorCreateDataRequestTypeGithubOwnerType>(
-      json['type'] != null
-        ? ConnectConnectorCreateDataRequestTypeGithubOwnerType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    id: sdkRequired<int>((json['id'] as num?)?.toInt(), 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    name: json['name'] as String?,
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeGithubOwner.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeGithubOwner(
+            type: sdkRequired<
+                ConnectConnectorCreateDataRequestTypeGithubOwnerType>(
+              json['type'] != null
+                  ? ConnectConnectorCreateDataRequestTypeGithubOwnerType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            id: sdkRequired<int>((json['id'] as num?)?.toInt(), 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'id': id,
-    'slug': slug,
-    if (name case final value?) 'name': value,
-  };
+        'type': type.toJson(),
+        'id': id,
+        'slug': slug,
+        if (name case final value?) 'name': value,
+      };
 }
 
 class ConnectConnectorCreateDataRequestTypeGithub implements SdkJsonModel {
   /// GitHub App numeric ID.
   final int appId;
+
   /// GitHub App slug.
   final String appSlug;
+
   /// GitHub App display name.
   final String appName;
+
   /// OAuth client ID assigned by GitHub.
   final String clientId;
+
   /// GitHub App owner.
   final ConnectConnectorCreateDataRequestTypeGithubOwner? owner;
+
   /// GitHub App OAuth client secret.
   final String? clientSecret;
+
   /// GitHub App private key in PEM format.
   final String? privateKeyPem;
+
   /// GitHub App webhook secret.
   final String? webhookSecret;
+
   /// Additional provider metadata stored with the connector.
   final Map<String, dynamic>? extras;
 
@@ -458,43 +595,67 @@ class ConnectConnectorCreateDataRequestTypeGithub implements SdkJsonModel {
     Object? privateKeyPem = sdkOmittedValue,
     Object? webhookSecret = sdkOmittedValue,
     Object? extras = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeGithub(
-    appId: identical(appId, sdkOmittedValue) ? this.appId : appId as int,
-    appSlug: identical(appSlug, sdkOmittedValue) ? this.appSlug : appSlug as String,
-    appName: identical(appName, sdkOmittedValue) ? this.appName : appName as String,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as ConnectConnectorCreateDataRequestTypeGithubOwner?,
-    clientSecret: identical(clientSecret, sdkOmittedValue) ? this.clientSecret : clientSecret as String?,
-    privateKeyPem: identical(privateKeyPem, sdkOmittedValue) ? this.privateKeyPem : privateKeyPem as String?,
-    webhookSecret: identical(webhookSecret, sdkOmittedValue) ? this.webhookSecret : webhookSecret as String?,
-    extras: identical(extras, sdkOmittedValue) ? this.extras : extras as Map<String, dynamic>?,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeGithub(
+        appId: identical(appId, sdkOmittedValue) ? this.appId : appId as int,
+        appSlug: identical(appSlug, sdkOmittedValue)
+            ? this.appSlug
+            : appSlug as String,
+        appName: identical(appName, sdkOmittedValue)
+            ? this.appName
+            : appName as String,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        owner: identical(owner, sdkOmittedValue)
+            ? this.owner
+            : owner as ConnectConnectorCreateDataRequestTypeGithubOwner?,
+        clientSecret: identical(clientSecret, sdkOmittedValue)
+            ? this.clientSecret
+            : clientSecret as String?,
+        privateKeyPem: identical(privateKeyPem, sdkOmittedValue)
+            ? this.privateKeyPem
+            : privateKeyPem as String?,
+        webhookSecret: identical(webhookSecret, sdkOmittedValue)
+            ? this.webhookSecret
+            : webhookSecret as String?,
+        extras: identical(extras, sdkOmittedValue)
+            ? this.extras
+            : extras as Map<String, dynamic>?,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeGithub.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeGithub(
-    appId: sdkRequired<int>((json['appId'] as num?)?.toInt(), 'appId'),
-    appSlug: sdkRequired<String>(json['appSlug'] as String?, 'appSlug'),
-    appName: sdkRequired<String>(json['appName'] as String?, 'appName'),
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    owner: json['owner'] != null
-      ? ConnectConnectorCreateDataRequestTypeGithubOwner.fromJson(json['owner'] as Map<String, dynamic>)
-      : null,
-    clientSecret: json['clientSecret'] as String?,
-    privateKeyPem: json['privateKeyPem'] as String?,
-    webhookSecret: json['webhookSecret'] as String?,
-    extras: json['extras'] == null ? null : json['extras'] as Map<String, dynamic>,
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeGithub.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeGithub(
+            appId: sdkRequired<int>((json['appId'] as num?)?.toInt(), 'appId'),
+            appSlug: sdkRequired<String>(json['appSlug'] as String?, 'appSlug'),
+            appName: sdkRequired<String>(json['appName'] as String?, 'appName'),
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            owner: json['owner'] != null
+                ? ConnectConnectorCreateDataRequestTypeGithubOwner.fromJson(
+                    json['owner'] as Map<String, dynamic>)
+                : null,
+            clientSecret: json['clientSecret'] as String?,
+            privateKeyPem: json['privateKeyPem'] as String?,
+            webhookSecret: json['webhookSecret'] as String?,
+            extras: json['extras'] == null
+                ? null
+                : json['extras'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'appId': appId,
-    'appSlug': appSlug,
-    'appName': appName,
-    'clientId': clientId,
-    if (owner case final value?) 'owner': value.toJson(),
-    if (clientSecret case final value?) 'clientSecret': value,
-    if (privateKeyPem case final value?) 'privateKeyPem': value,
-    if (webhookSecret case final value?) 'webhookSecret': value,
-    if (extras case final value?) 'extras': value,
-  };
+        'appId': appId,
+        'appSlug': appSlug,
+        'appName': appName,
+        'clientId': clientId,
+        if (owner case final value?) 'owner': value.toJson(),
+        if (clientSecret case final value?) 'clientSecret': value,
+        if (privateKeyPem case final value?) 'privateKeyPem': value,
+        if (webhookSecret case final value?) 'webhookSecret': value,
+        if (extras case final value?) 'extras': value,
+      };
 }

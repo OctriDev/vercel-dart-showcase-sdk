@@ -5,7 +5,7 @@ part of 'feature_flags_create.dart';
 
 // feature_flags_create domain models
 class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? label;
   final String? note;
   final double value;
@@ -16,39 +16,51 @@ class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsIte
     required this.value,
   });
 
-  CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue Function({
+  CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      Function({
     String? label,
     String? note,
     double value,
   }) get copyWith => _copyWith;
 
-  CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue _copyWith({
+  CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      _copyWith({
     Object? label = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double,
-  );
+  }) =>
+          CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String?,
+            note:
+                identical(note, sdkOmittedValue) ? this.note : note as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as double,
+          );
 
-  factory CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
-    label: json['label'] as String?,
-    note: json['note'] as String?,
-    value: sdkRequired<double>((json['value'] as num?)?.toDouble(), 'value'),
-  ), json);
+  factory CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
+            label: json['label'] as String?,
+            note: json['note'] as String?,
+            value: sdkRequired<double>(
+                (json['value'] as num?)?.toDouble(), 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (label case final value?) 'label': value,
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
 class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? label;
   final String? note;
   final String value;
@@ -59,80 +71,104 @@ class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsIte
     required this.value,
   });
 
-  CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue Function({
+  CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      Function({
     String? label,
     String? note,
     String value,
   }) get copyWith => _copyWith;
 
-  CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue _copyWith({
+  CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      _copyWith({
     Object? label = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String?,
+            note:
+                identical(note, sdkOmittedValue) ? this.note : note as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
-    label: json['label'] as String?,
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
+            label: json['label'] as String?,
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (label case final value?) 'label': value,
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-sealed class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem extends SdkUnion {
+sealed class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem
+    extends SdkUnion {
   const CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem();
-  factory CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(Object? json) {
+  factory CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json);
+        final value =
+            CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(value);
+          return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json);
+        final value =
+            CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(value);
+          return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(
+              value);
         }
       } catch (_) {}
     }
     try {
       return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(
-        CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json as Map<String, dynamic>)
-      );
+          CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(
-        CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json as Map<String, dynamic>)
-      );
+          CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem"
-    );
+        "No variant matched for CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem");
   }
 }
 
 final class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber
-  extends CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem {
-  final CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue value;
-  const CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem {
+  final CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      value;
+  const CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString
-  extends CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem {
-  final CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue value;
-  const CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem {
+  final CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      value;
+  const CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

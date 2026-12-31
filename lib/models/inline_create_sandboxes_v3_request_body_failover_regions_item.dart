@@ -5,13 +5,13 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateSandboxesV3RequestBodyFailoverRegionsItem {
-
   final String value;
 
   const CreateSandboxesV3RequestBodyFailoverRegionsItem._(this.value);
 
-  factory CreateSandboxesV3RequestBodyFailoverRegionsItem.fromJson(String value) =>
-    CreateSandboxesV3RequestBodyFailoverRegionsItem._(value);
+  factory CreateSandboxesV3RequestBodyFailoverRegionsItem.fromJson(
+          String value) =>
+      CreateSandboxesV3RequestBodyFailoverRegionsItem._(value);
 
   static const iad1 = CreateSandboxesV3RequestBodyFailoverRegionsItem._('iad1');
   static const sfo1 = CreateSandboxesV3RequestBodyFailoverRegionsItem._('sfo1');
@@ -35,68 +35,77 @@ final class CreateSandboxesV3RequestBodyFailoverRegionsItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateSandboxesV3RequestBodyFailoverRegionsItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV3RequestBodyFailoverRegionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Mount the drive as read-write, or as a read-only snapshot. One writer is permitted at a time.
 final class CreateSandboxesV3RequestBodyMountsValueMode {
-
   final String value;
 
   const CreateSandboxesV3RequestBodyMountsValueMode._(this.value);
 
   factory CreateSandboxesV3RequestBodyMountsValueMode.fromJson(String value) =>
-    CreateSandboxesV3RequestBodyMountsValueMode._(value);
+      CreateSandboxesV3RequestBodyMountsValueMode._(value);
 
-  static const snapshot = CreateSandboxesV3RequestBodyMountsValueMode._('snapshot');
-  static const readWrite = CreateSandboxesV3RequestBodyMountsValueMode._('read-write');
+  static const snapshot =
+      CreateSandboxesV3RequestBodyMountsValueMode._('snapshot');
+  static const readWrite =
+      CreateSandboxesV3RequestBodyMountsValueMode._('read-write');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateSandboxesV3RequestBodyMountsValueMode && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV3RequestBodyMountsValueMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateSandboxesV3RequestBodyPortsItem {
-
   final double value;
 
   const CreateSandboxesV3RequestBodyPortsItem._(this.value);
 
   factory CreateSandboxesV3RequestBodyPortsItem.fromJson(double value) =>
-    CreateSandboxesV3RequestBodyPortsItem._(value);
+      CreateSandboxesV3RequestBodyPortsItem._(value);
 
   static const v23456 = CreateSandboxesV3RequestBodyPortsItem._(23456);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV3RequestBodyPortsItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV3RequestBodyPortsItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The Vercel region in which to create the sandbox.
 final class CreateSandboxesV3RequestBodyRegion {
-
   final String value;
 
   const CreateSandboxesV3RequestBodyRegion._(this.value);
 
-  factory CreateSandboxesV3RequestBodyRegion.fromJson(String value) => CreateSandboxesV3RequestBodyRegion._(value);
+  factory CreateSandboxesV3RequestBodyRegion.fromJson(String value) =>
+      CreateSandboxesV3RequestBodyRegion._(value);
 
   static const iad1 = CreateSandboxesV3RequestBodyRegion._('iad1');
   static const sfo1 = CreateSandboxesV3RequestBodyRegion._('sfo1');
@@ -120,111 +129,142 @@ final class CreateSandboxesV3RequestBodyRegion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV3RequestBodyRegion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV3RequestBodyRegion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem {
-
   final String value;
 
   const CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._(this.value);
 
-  factory CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem.fromJson(String value) =>
-    CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._(value);
+  factory CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem.fromJson(
+          String value) =>
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._(value);
 
-  static const iad1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('iad1');
-  static const sfo1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('sfo1');
-  static const cle1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('cle1');
-  static const cdg1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('cdg1');
-  static const fra1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('fra1');
-  static const arn1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('arn1');
-  static const sin1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('sin1');
-  static const pdx1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('pdx1');
-  static const lhr1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('lhr1');
-  static const icn1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('icn1');
-  static const bom1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('bom1');
-  static const cpt1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('cpt1');
-  static const dub1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('dub1');
-  static const gru1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('gru1');
-  static const hkg1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('hkg1');
-  static const syd1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('syd1');
-  static const yul1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('yul1');
-  static const hnd1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('hnd1');
-  static const kix1 = CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('kix1');
+  static const iad1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('iad1');
+  static const sfo1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('sfo1');
+  static const cle1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('cle1');
+  static const cdg1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('cdg1');
+  static const fra1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('fra1');
+  static const arn1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('arn1');
+  static const sin1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('sin1');
+  static const pdx1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('pdx1');
+  static const lhr1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('lhr1');
+  static const icn1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('icn1');
+  static const bom1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('bom1');
+  static const cpt1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('cpt1');
+  static const dub1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('dub1');
+  static const gru1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('gru1');
+  static const hkg1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('hkg1');
+  static const syd1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('syd1');
+  static const yul1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('yul1');
+  static const hnd1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('hnd1');
+  static const kix1 =
+      CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem._('kix1');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem && other.value == value;
+      other is CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Mount the drive as read-write, or as a read-only snapshot. One writer is permitted at a time.
 final class CreateSandboxesByNameForkV3RequestBodyMountsValueMode {
-
   final String value;
 
   const CreateSandboxesByNameForkV3RequestBodyMountsValueMode._(this.value);
 
-  factory CreateSandboxesByNameForkV3RequestBodyMountsValueMode.fromJson(String value) =>
-    CreateSandboxesByNameForkV3RequestBodyMountsValueMode._(value);
+  factory CreateSandboxesByNameForkV3RequestBodyMountsValueMode.fromJson(
+          String value) =>
+      CreateSandboxesByNameForkV3RequestBodyMountsValueMode._(value);
 
-  static const snapshot = CreateSandboxesByNameForkV3RequestBodyMountsValueMode._('snapshot');
-  static const readWrite = CreateSandboxesByNameForkV3RequestBodyMountsValueMode._('read-write');
+  static const snapshot =
+      CreateSandboxesByNameForkV3RequestBodyMountsValueMode._('snapshot');
+  static const readWrite =
+      CreateSandboxesByNameForkV3RequestBodyMountsValueMode._('read-write');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateSandboxesByNameForkV3RequestBodyMountsValueMode && other.value == value;
+      other is CreateSandboxesByNameForkV3RequestBodyMountsValueMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateSandboxesByNameForkV3RequestBodyPortsItem {
-
   final double value;
 
   const CreateSandboxesByNameForkV3RequestBodyPortsItem._(this.value);
 
-  factory CreateSandboxesByNameForkV3RequestBodyPortsItem.fromJson(double value) =>
-    CreateSandboxesByNameForkV3RequestBodyPortsItem._(value);
+  factory CreateSandboxesByNameForkV3RequestBodyPortsItem.fromJson(
+          double value) =>
+      CreateSandboxesByNameForkV3RequestBodyPortsItem._(value);
 
-  static const v23456 = CreateSandboxesByNameForkV3RequestBodyPortsItem._(23456);
+  static const v23456 =
+      CreateSandboxesByNameForkV3RequestBodyPortsItem._(23456);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateSandboxesByNameForkV3RequestBodyPortsItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateSandboxesByNameForkV3RequestBodyPortsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The Vercel region in which to create the sandbox.
 final class CreateSandboxesByNameForkV3RequestBodyRegion {
-
   final String value;
 
   const CreateSandboxesByNameForkV3RequestBodyRegion._(this.value);
 
   factory CreateSandboxesByNameForkV3RequestBodyRegion.fromJson(String value) =>
-    CreateSandboxesByNameForkV3RequestBodyRegion._(value);
+      CreateSandboxesByNameForkV3RequestBodyRegion._(value);
 
   static const iad1 = CreateSandboxesByNameForkV3RequestBodyRegion._('iad1');
   static const sfo1 = CreateSandboxesByNameForkV3RequestBodyRegion._('sfo1');
@@ -248,57 +288,68 @@ final class CreateSandboxesByNameForkV3RequestBodyRegion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateSandboxesByNameForkV3RequestBodyRegion && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateSandboxesByNameForkV3RequestBodyRegion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetTeamMembersResponseEmailInviteCodesItemExpired {
-
   final bool value;
 
   const GetTeamMembersResponseEmailInviteCodesItemExpired._(this.value);
 
-  factory GetTeamMembersResponseEmailInviteCodesItemExpired.fromJson(bool value) =>
-    GetTeamMembersResponseEmailInviteCodesItemExpired._(value);
+  factory GetTeamMembersResponseEmailInviteCodesItemExpired.fromJson(
+          bool value) =>
+      GetTeamMembersResponseEmailInviteCodesItemExpired._(value);
 
-  static const true_ = GetTeamMembersResponseEmailInviteCodesItemExpired._(true);
+  static const true_ =
+      GetTeamMembersResponseEmailInviteCodesItemExpired._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetTeamMembersResponseEmailInviteCodesItemExpired && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetTeamMembersResponseEmailInviteCodesItemExpired &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser {
-
   final bool value;
 
   const GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser._(this.value);
 
-  factory GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser.fromJson(bool value) =>
-    GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser._(value);
+  factory GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser.fromJson(
+          bool value) =>
+      GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser._(value);
 
-  static const false_ = GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser._(false);
-  static const true_ = GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser._(true);
+  static const false_ =
+      GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser._(false);
+  static const true_ =
+      GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser && other.value == value;
+      other is GetTeamMembersResponseEmailInviteCodesItemIsDSyncUser &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

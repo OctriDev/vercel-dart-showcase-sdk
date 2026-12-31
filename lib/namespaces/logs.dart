@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class LogsNamespace {
   final ClientConfig _config;
   LogsNamespace(ClientConfig config) : _config = config;
+
   /// Retrieves a stream of runtime logs for a deployment in a project. Use `projectId` and `deploymentId` to identify
   /// the deployment, and optionally set `teamId` or `slug` to specify the team context.
   ///
@@ -25,5 +26,4 @@ class LogsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

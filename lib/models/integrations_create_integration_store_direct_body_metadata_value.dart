@@ -7,53 +7,69 @@ part of 'integrations_create_integration_store.dart';
 sealed class CreateIntegrationStoreDirectBodyMetadataValue extends SdkUnion {
   const CreateIntegrationStoreDirectBodyMetadataValue();
   factory CreateIntegrationStoreDirectBodyMetadataValue.fromJson(Object? json) {
-    if (json is String) { return CreateIntegrationStoreDirectBodyMetadataValueString(json); }
-    if (json is num) { return CreateIntegrationStoreDirectBodyMetadataValueDouble(json.toDouble()); }
-    if (json is bool) { return CreateIntegrationStoreDirectBodyMetadataValueBool(json); }
+    if (json is String) {
+      return CreateIntegrationStoreDirectBodyMetadataValueString(json);
+    }
+    if (json is num) {
+      return CreateIntegrationStoreDirectBodyMetadataValueDouble(
+          json.toDouble());
+    }
+    if (json is bool) {
+      return CreateIntegrationStoreDirectBodyMetadataValueBool(json);
+    }
     if (json is List) {
       try {
-        return CreateIntegrationStoreDirectBodyMetadataValueListString(json.map((item) => item as String).toList());
+        return CreateIntegrationStoreDirectBodyMetadataValueListString(
+            json.map((item) => item as String).toList());
       } catch (_) {}
     }
     if (json is List) {
       try {
         return CreateIntegrationStoreDirectBodyMetadataValueListdouble(
-          json.map((item) => (item as num).toDouble()).toList()
-        );
+            json.map((item) => (item as num).toDouble()).toList());
       } catch (_) {}
     }
-    throw FormatException("No variant matched for CreateIntegrationStoreDirectBodyMetadataValue");
+    throw FormatException(
+        "No variant matched for CreateIntegrationStoreDirectBodyMetadataValue");
   }
 }
 
-final class CreateIntegrationStoreDirectBodyMetadataValueString extends CreateIntegrationStoreDirectBodyMetadataValue {
+final class CreateIntegrationStoreDirectBodyMetadataValueString
+    extends CreateIntegrationStoreDirectBodyMetadataValue {
   final String value;
   const CreateIntegrationStoreDirectBodyMetadataValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class CreateIntegrationStoreDirectBodyMetadataValueDouble extends CreateIntegrationStoreDirectBodyMetadataValue {
+final class CreateIntegrationStoreDirectBodyMetadataValueDouble
+    extends CreateIntegrationStoreDirectBodyMetadataValue {
   final double value;
   const CreateIntegrationStoreDirectBodyMetadataValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class CreateIntegrationStoreDirectBodyMetadataValueBool extends CreateIntegrationStoreDirectBodyMetadataValue {
+final class CreateIntegrationStoreDirectBodyMetadataValueBool
+    extends CreateIntegrationStoreDirectBodyMetadataValue {
   final bool value;
   const CreateIntegrationStoreDirectBodyMetadataValueBool(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateIntegrationStoreDirectBodyMetadataValueListString
-  extends CreateIntegrationStoreDirectBodyMetadataValue {
+    extends CreateIntegrationStoreDirectBodyMetadataValue {
   final List<String> value;
   const CreateIntegrationStoreDirectBodyMetadataValueListString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateIntegrationStoreDirectBodyMetadataValueListdouble
-  extends CreateIntegrationStoreDirectBodyMetadataValue {
+    extends CreateIntegrationStoreDirectBodyMetadataValue {
   final List<double> value;
   const CreateIntegrationStoreDirectBodyMetadataValueListdouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

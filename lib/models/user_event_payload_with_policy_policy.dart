@@ -9,22 +9,31 @@ part of 'user.dart';
 class UserEventPayloadWithPolicyPolicy implements SdkJsonModel {
   /// Claim matchers an OIDC token must satisfy to use the policy.
   final List<UserEventPayloadWithPolicyPolicyClaimsItem> claims;
+
   /// Required `string` value serialized in the `clientId` wire field.
   final String clientId;
+
   /// Creation time (epoch ms).
   final double createdAt;
+
   /// Required `string` value serialized in the `issuerUrl` wire field.
   final String issuerUrl;
+
   /// Human-readable policy name, or `null` when unnamed.
   final String? name;
+
   /// Permission boundary (`['*']` = the app's full declared permissions).
   final List<String> permissions;
+
   /// Required `string` value serialized in the `policyId` wire field.
   final String policyId;
+
   /// Resource boundary, or `null` when the policy has none.
   final UserEventPayloadWithPolicyPolicyResources? resources;
+
   /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
+
   /// Last-update time (epoch ms).
   final double updatedAt;
 
@@ -65,62 +74,92 @@ class UserEventPayloadWithPolicyPolicy implements SdkJsonModel {
     Object? resources = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UserEventPayloadWithPolicyPolicy(
-    claims: identical(
-      claims,
-      sdkOmittedValue,
-    ) ? this.claims : claims as List<UserEventPayloadWithPolicyPolicyClaimsItem>,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    issuerUrl: identical(issuerUrl, sdkOmittedValue) ? this.issuerUrl : issuerUrl as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    permissions: identical(permissions, sdkOmittedValue) ? this.permissions : permissions as List<String>,
-    policyId: identical(policyId, sdkOmittedValue) ? this.policyId : policyId as String,
-    resources: identical(
-      resources,
-      sdkOmittedValue,
-    ) ? this.resources : resources as UserEventPayloadWithPolicyPolicyResources?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UserEventPayloadWithPolicyPolicy(
+        claims: identical(
+          claims,
+          sdkOmittedValue,
+        )
+            ? this.claims
+            : claims as List<UserEventPayloadWithPolicyPolicyClaimsItem>,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        issuerUrl: identical(issuerUrl, sdkOmittedValue)
+            ? this.issuerUrl
+            : issuerUrl as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        permissions: identical(permissions, sdkOmittedValue)
+            ? this.permissions
+            : permissions as List<String>,
+        policyId: identical(policyId, sdkOmittedValue)
+            ? this.policyId
+            : policyId as String,
+        resources: identical(
+          resources,
+          sdkOmittedValue,
+        )
+            ? this.resources
+            : resources as UserEventPayloadWithPolicyPolicyResources?,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UserEventPayloadWithPolicyPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPolicyPolicy(
-    claims: sdkRequired<List<UserEventPayloadWithPolicyPolicyClaimsItem>>(
-      (json['claims'] as List?)?.map(
-        (e) => UserEventPayloadWithPolicyPolicyClaimsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'claims',
-    ),
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    issuerUrl: sdkRequired<String>(json['issuerUrl'] as String?, 'issuerUrl'),
-    name: json['name'] as String?,
-    permissions: sdkRequired<List<String>>(
-      (json['permissions'] as List?)?.map((e) => e as String).toList(),
-      'permissions',
-    ),
-    policyId: sdkRequired<String>(json['policyId'] as String?, 'policyId'),
-    resources: json['resources'] != null ? UserEventPayloadWithPolicyPolicyResources.fromJson(
-      json['resources'] as Map<String, dynamic>
-    ) : null,
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UserEventPayloadWithPolicyPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPolicyPolicy(
+            claims:
+                sdkRequired<List<UserEventPayloadWithPolicyPolicyClaimsItem>>(
+              (json['claims'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithPolicyPolicyClaimsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'claims',
+            ),
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            issuerUrl:
+                sdkRequired<String>(json['issuerUrl'] as String?, 'issuerUrl'),
+            name: json['name'] as String?,
+            permissions: sdkRequired<List<String>>(
+              (json['permissions'] as List?)?.map((e) => e as String).toList(),
+              'permissions',
+            ),
+            policyId:
+                sdkRequired<String>(json['policyId'] as String?, 'policyId'),
+            resources: json['resources'] != null
+                ? UserEventPayloadWithPolicyPolicyResources.fromJson(
+                    json['resources'] as Map<String, dynamic>)
+                : null,
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'claims': claims.map((item) => item.toJson()).toList(),
-    'clientId': clientId,
-    'createdAt': createdAt,
-    'issuerUrl': issuerUrl,
-    'name': name,
-    'permissions': permissions,
-    'policyId': policyId,
-    'resources': resources?.toJson(),
-    'teamId': teamId,
-    'updatedAt': updatedAt,
-  };
+        'claims': claims.map((item) => item.toJson()).toList(),
+        'clientId': clientId,
+        'createdAt': createdAt,
+        'issuerUrl': issuerUrl,
+        'name': name,
+        'permissions': permissions,
+        'policyId': policyId,
+        'resources': resources?.toJson(),
+        'teamId': teamId,
+        'updatedAt': updatedAt,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -128,6 +167,7 @@ class UserEventPayloadWithPolicy implements SdkJsonModel {
   /// A full point-in-time snapshot of an OIDC exchange policy, captured on every lifecycle event so the audit trail
   /// records exactly what the policy looked like. Mirrors the management endpoints' public response shape.
   final UserEventPayloadWithPolicyPolicy policy;
+
   /// Optional `string` value serialized in the `appName` wire field.
   final String? appName;
 
@@ -141,24 +181,35 @@ class UserEventPayloadWithPolicy implements SdkJsonModel {
   UserEventPayloadWithPolicy _copyWith({
     Object? policy = sdkOmittedValue,
     Object? appName = sdkOmittedValue,
-  }) => UserEventPayloadWithPolicy(
-    policy: identical(policy, sdkOmittedValue) ? this.policy : policy as UserEventPayloadWithPolicyPolicy,
-    appName: identical(appName, sdkOmittedValue) ? this.appName : appName as String?,
-  );
+  }) =>
+      UserEventPayloadWithPolicy(
+        policy: identical(policy, sdkOmittedValue)
+            ? this.policy
+            : policy as UserEventPayloadWithPolicyPolicy,
+        appName: identical(appName, sdkOmittedValue)
+            ? this.appName
+            : appName as String?,
+      );
 
-  factory UserEventPayloadWithPolicy.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithPolicy(
-    policy: sdkRequired<UserEventPayloadWithPolicyPolicy>(
-      json['policy'] != null ? UserEventPayloadWithPolicyPolicy.fromJson(json['policy'] as Map<String, dynamic>) : null,
-      'policy',
-    ),
-    appName: json['appName'] as String?,
-  ), json);
+  factory UserEventPayloadWithPolicy.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPolicy(
+            policy: sdkRequired<UserEventPayloadWithPolicyPolicy>(
+              json['policy'] != null
+                  ? UserEventPayloadWithPolicyPolicy.fromJson(
+                      json['policy'] as Map<String, dynamic>)
+                  : null,
+              'policy',
+            ),
+            appName: json['appName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'policy': policy.toJson(),
-    if (appName case final value?) 'appName': value,
-  };
+        'policy': policy.toJson(),
+        if (appName case final value?) 'appName': value,
+      };
 }
 
 /// Resource boundary, or `null` when the policy has none.
@@ -168,36 +219,45 @@ class UserEventPayloadWithAfterAfterResources implements SdkJsonModel {
 
   const UserEventPayloadWithAfterAfterResources({required this.projectIds});
 
-  UserEventPayloadWithAfterAfterResources Function({List<String> projectIds}) get copyWith => _copyWith;
+  UserEventPayloadWithAfterAfterResources Function({List<String> projectIds})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithAfterAfterResources _copyWith(
-    {Object? projectIds = sdkOmittedValue}
-  ) => UserEventPayloadWithAfterAfterResources(
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>,
-  );
+          {Object? projectIds = sdkOmittedValue}) =>
+      UserEventPayloadWithAfterAfterResources(
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>,
+      );
 
-  factory UserEventPayloadWithAfterAfterResources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAfterAfterResources(
-    projectIds: sdkRequired<List<String>>(
-      (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-      'projectIds',
-    ),
-  ), json);
+  factory UserEventPayloadWithAfterAfterResources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAfterAfterResources(
+            projectIds: sdkRequired<List<String>>(
+              (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+              'projectIds',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectIds': projectIds,
-  };
+        'projectIds': projectIds,
+      };
 }
 
 /// Required object value serialized in the `values[]` wire field.
-class UserEventPayloadWithAfterAfterClaimsItemValuesItem implements SdkJsonModel {
+class UserEventPayloadWithAfterAfterClaimsItemValuesItem
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `value` wire field.
   final String value;
+
   /// Required enumerated value serialized in the `wildcards` wire field.
   final UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards wildcards;
 
-  const UserEventPayloadWithAfterAfterClaimsItemValuesItem({required this.value, required this.wildcards});
+  const UserEventPayloadWithAfterAfterClaimsItemValuesItem(
+      {required this.value, required this.wildcards});
 
   UserEventPayloadWithAfterAfterClaimsItemValuesItem Function({
     String value,
@@ -207,40 +267,51 @@ class UserEventPayloadWithAfterAfterClaimsItemValuesItem implements SdkJsonModel
   UserEventPayloadWithAfterAfterClaimsItemValuesItem _copyWith({
     Object? value = sdkOmittedValue,
     Object? wildcards = sdkOmittedValue,
-  }) => UserEventPayloadWithAfterAfterClaimsItemValuesItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    wildcards: identical(
-      wildcards,
-      sdkOmittedValue,
-    ) ? this.wildcards : wildcards as UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards,
-  );
+  }) =>
+      UserEventPayloadWithAfterAfterClaimsItemValuesItem(
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        wildcards: identical(
+          wildcards,
+          sdkOmittedValue,
+        )
+            ? this.wildcards
+            : wildcards
+                as UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards,
+      );
 
-  factory UserEventPayloadWithAfterAfterClaimsItemValuesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAfterAfterClaimsItemValuesItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    wildcards: sdkRequired<UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards>(
-      json['wildcards'] != null
-        ? UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards.fromJson(json['wildcards'] as bool)
-        : null,
-      'wildcards',
-    ),
-  ), json);
+  factory UserEventPayloadWithAfterAfterClaimsItemValuesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAfterAfterClaimsItemValuesItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            wildcards: sdkRequired<
+                UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards>(
+              json['wildcards'] != null
+                  ? UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards
+                      .fromJson(json['wildcards'] as bool)
+                  : null,
+              'wildcards',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-    'wildcards': wildcards.toJson(),
-  };
+        'value': value,
+        'wildcards': wildcards.toJson(),
+      };
 }
 
 /// Claim matchers an OIDC token must satisfy to use the policy.
 class UserEventPayloadWithAfterAfterClaimsItem implements SdkJsonModel {
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Required array value serialized in the `values` wire field.
   final List<UserEventPayloadWithAfterAfterClaimsItemValuesItem> values;
 
-  const UserEventPayloadWithAfterAfterClaimsItem({required this.name, required this.values});
+  const UserEventPayloadWithAfterAfterClaimsItem(
+      {required this.name, required this.values});
 
   UserEventPayloadWithAfterAfterClaimsItem Function({
     String name,
@@ -250,30 +321,40 @@ class UserEventPayloadWithAfterAfterClaimsItem implements SdkJsonModel {
   UserEventPayloadWithAfterAfterClaimsItem _copyWith({
     Object? name = sdkOmittedValue,
     Object? values = sdkOmittedValue,
-  }) => UserEventPayloadWithAfterAfterClaimsItem(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    values: identical(
-      values,
-      sdkOmittedValue,
-    ) ? this.values : values as List<UserEventPayloadWithAfterAfterClaimsItemValuesItem>,
-  );
+  }) =>
+      UserEventPayloadWithAfterAfterClaimsItem(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        values: identical(
+          values,
+          sdkOmittedValue,
+        )
+            ? this.values
+            : values
+                as List<UserEventPayloadWithAfterAfterClaimsItemValuesItem>,
+      );
 
-  factory UserEventPayloadWithAfterAfterClaimsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAfterAfterClaimsItem(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    values: sdkRequired<List<UserEventPayloadWithAfterAfterClaimsItemValuesItem>>(
-      (json['values'] as List?)?.map(
-        (e) => UserEventPayloadWithAfterAfterClaimsItemValuesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'values',
-    ),
-  ), json);
+  factory UserEventPayloadWithAfterAfterClaimsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAfterAfterClaimsItem(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            values: sdkRequired<
+                List<UserEventPayloadWithAfterAfterClaimsItemValuesItem>>(
+              (json['values'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithAfterAfterClaimsItemValuesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'values',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'values': values.map((item) => item.toJson()).toList(),
-  };
+        'name': name,
+        'values': values.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// A full point-in-time snapshot of an OIDC exchange policy, captured on every lifecycle event so the audit trail
@@ -281,22 +362,31 @@ class UserEventPayloadWithAfterAfterClaimsItem implements SdkJsonModel {
 class UserEventPayloadWithAfterAfter implements SdkJsonModel {
   /// Claim matchers an OIDC token must satisfy to use the policy.
   final List<UserEventPayloadWithAfterAfterClaimsItem> claims;
+
   /// Required `string` value serialized in the `clientId` wire field.
   final String clientId;
+
   /// Creation time (epoch ms).
   final double createdAt;
+
   /// Required `string` value serialized in the `issuerUrl` wire field.
   final String issuerUrl;
+
   /// Human-readable policy name, or `null` when unnamed.
   final String? name;
+
   /// Permission boundary (`['*']` = the app's full declared permissions).
   final List<String> permissions;
+
   /// Required `string` value serialized in the `policyId` wire field.
   final String policyId;
+
   /// Resource boundary, or `null` when the policy has none.
   final UserEventPayloadWithAfterAfterResources? resources;
+
   /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
+
   /// Last-update time (epoch ms).
   final double updatedAt;
 
@@ -337,59 +427,87 @@ class UserEventPayloadWithAfterAfter implements SdkJsonModel {
     Object? resources = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UserEventPayloadWithAfterAfter(
-    claims: identical(claims, sdkOmittedValue) ? this.claims : claims as List<UserEventPayloadWithAfterAfterClaimsItem>,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    issuerUrl: identical(issuerUrl, sdkOmittedValue) ? this.issuerUrl : issuerUrl as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    permissions: identical(permissions, sdkOmittedValue) ? this.permissions : permissions as List<String>,
-    policyId: identical(policyId, sdkOmittedValue) ? this.policyId : policyId as String,
-    resources: identical(
-      resources,
-      sdkOmittedValue,
-    ) ? this.resources : resources as UserEventPayloadWithAfterAfterResources?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UserEventPayloadWithAfterAfter(
+        claims: identical(claims, sdkOmittedValue)
+            ? this.claims
+            : claims as List<UserEventPayloadWithAfterAfterClaimsItem>,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        issuerUrl: identical(issuerUrl, sdkOmittedValue)
+            ? this.issuerUrl
+            : issuerUrl as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        permissions: identical(permissions, sdkOmittedValue)
+            ? this.permissions
+            : permissions as List<String>,
+        policyId: identical(policyId, sdkOmittedValue)
+            ? this.policyId
+            : policyId as String,
+        resources: identical(
+          resources,
+          sdkOmittedValue,
+        )
+            ? this.resources
+            : resources as UserEventPayloadWithAfterAfterResources?,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
   factory UserEventPayloadWithAfterAfter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAfterAfter(
-    claims: sdkRequired<List<UserEventPayloadWithAfterAfterClaimsItem>>(
-      (json['claims'] as List?)?.map(
-        (e) => UserEventPayloadWithAfterAfterClaimsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'claims',
-    ),
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    issuerUrl: sdkRequired<String>(json['issuerUrl'] as String?, 'issuerUrl'),
-    name: json['name'] as String?,
-    permissions: sdkRequired<List<String>>(
-      (json['permissions'] as List?)?.map((e) => e as String).toList(),
-      'permissions',
-    ),
-    policyId: sdkRequired<String>(json['policyId'] as String?, 'policyId'),
-    resources: json['resources'] != null ? UserEventPayloadWithAfterAfterResources.fromJson(
-      json['resources'] as Map<String, dynamic>
-    ) : null,
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithAfterAfter(
+            claims: sdkRequired<List<UserEventPayloadWithAfterAfterClaimsItem>>(
+              (json['claims'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithAfterAfterClaimsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'claims',
+            ),
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            issuerUrl:
+                sdkRequired<String>(json['issuerUrl'] as String?, 'issuerUrl'),
+            name: json['name'] as String?,
+            permissions: sdkRequired<List<String>>(
+              (json['permissions'] as List?)?.map((e) => e as String).toList(),
+              'permissions',
+            ),
+            policyId:
+                sdkRequired<String>(json['policyId'] as String?, 'policyId'),
+            resources: json['resources'] != null
+                ? UserEventPayloadWithAfterAfterResources.fromJson(
+                    json['resources'] as Map<String, dynamic>)
+                : null,
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'claims': claims.map((item) => item.toJson()).toList(),
-    'clientId': clientId,
-    'createdAt': createdAt,
-    'issuerUrl': issuerUrl,
-    'name': name,
-    'permissions': permissions,
-    'policyId': policyId,
-    'resources': resources?.toJson(),
-    'teamId': teamId,
-    'updatedAt': updatedAt,
-  };
+        'claims': claims.map((item) => item.toJson()).toList(),
+        'clientId': clientId,
+        'createdAt': createdAt,
+        'issuerUrl': issuerUrl,
+        'name': name,
+        'permissions': permissions,
+        'policyId': policyId,
+        'resources': resources?.toJson(),
+        'teamId': teamId,
+        'updatedAt': updatedAt,
+      };
 }
 
 /// Resource boundary, or `null` when the policy has none.
@@ -399,36 +517,45 @@ class UserEventPayloadWithAfterBeforeResources implements SdkJsonModel {
 
   const UserEventPayloadWithAfterBeforeResources({required this.projectIds});
 
-  UserEventPayloadWithAfterBeforeResources Function({List<String> projectIds}) get copyWith => _copyWith;
+  UserEventPayloadWithAfterBeforeResources Function({List<String> projectIds})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithAfterBeforeResources _copyWith(
-    {Object? projectIds = sdkOmittedValue}
-  ) => UserEventPayloadWithAfterBeforeResources(
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>,
-  );
+          {Object? projectIds = sdkOmittedValue}) =>
+      UserEventPayloadWithAfterBeforeResources(
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>,
+      );
 
-  factory UserEventPayloadWithAfterBeforeResources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAfterBeforeResources(
-    projectIds: sdkRequired<List<String>>(
-      (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-      'projectIds',
-    ),
-  ), json);
+  factory UserEventPayloadWithAfterBeforeResources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAfterBeforeResources(
+            projectIds: sdkRequired<List<String>>(
+              (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+              'projectIds',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectIds': projectIds,
-  };
+        'projectIds': projectIds,
+      };
 }
 
 /// Required object value serialized in the `values[]` wire field.
-class UserEventPayloadWithAfterBeforeClaimsItemValuesItem implements SdkJsonModel {
+class UserEventPayloadWithAfterBeforeClaimsItemValuesItem
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `value` wire field.
   final String value;
+
   /// Required enumerated value serialized in the `wildcards` wire field.
   final UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards wildcards;
 
-  const UserEventPayloadWithAfterBeforeClaimsItemValuesItem({required this.value, required this.wildcards});
+  const UserEventPayloadWithAfterBeforeClaimsItemValuesItem(
+      {required this.value, required this.wildcards});
 
   UserEventPayloadWithAfterBeforeClaimsItemValuesItem Function({
     String value,
@@ -438,28 +565,37 @@ class UserEventPayloadWithAfterBeforeClaimsItemValuesItem implements SdkJsonMode
   UserEventPayloadWithAfterBeforeClaimsItemValuesItem _copyWith({
     Object? value = sdkOmittedValue,
     Object? wildcards = sdkOmittedValue,
-  }) => UserEventPayloadWithAfterBeforeClaimsItemValuesItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    wildcards: identical(
-      wildcards,
-      sdkOmittedValue,
-    ) ? this.wildcards : wildcards as UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards,
-  );
+  }) =>
+      UserEventPayloadWithAfterBeforeClaimsItemValuesItem(
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        wildcards: identical(
+          wildcards,
+          sdkOmittedValue,
+        )
+            ? this.wildcards
+            : wildcards
+                as UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards,
+      );
 
-  factory UserEventPayloadWithAfterBeforeClaimsItemValuesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAfterBeforeClaimsItemValuesItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    wildcards: sdkRequired<UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards>(
-      json['wildcards'] != null
-        ? UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards.fromJson(json['wildcards'] as bool)
-        : null,
-      'wildcards',
-    ),
-  ), json);
+  factory UserEventPayloadWithAfterBeforeClaimsItemValuesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAfterBeforeClaimsItemValuesItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            wildcards: sdkRequired<
+                UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards>(
+              json['wildcards'] != null
+                  ? UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards
+                      .fromJson(json['wildcards'] as bool)
+                  : null,
+              'wildcards',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-    'wildcards': wildcards.toJson(),
-  };
+        'value': value,
+        'wildcards': wildcards.toJson(),
+      };
 }

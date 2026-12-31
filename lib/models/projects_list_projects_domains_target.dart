@@ -6,22 +6,25 @@ part of 'projects_list_projects_domains.dart';
 // projects_list_projects_domains domain models
 /// Filters on the target of the domain. Can be either "production", "preview"
 final class ListProjectsDomainsTarget {
-
   final String value;
 
   const ListProjectsDomainsTarget._(this.value);
 
-  factory ListProjectsDomainsTarget.fromJson(String value) => ListProjectsDomainsTarget._(value);
+  factory ListProjectsDomainsTarget.fromJson(String value) =>
+      ListProjectsDomainsTarget._(value);
 
   static const production = ListProjectsDomainsTarget._('production');
   static const preview = ListProjectsDomainsTarget._('preview');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsDomainsTarget && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsDomainsTarget && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

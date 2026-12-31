@@ -37,76 +37,103 @@ class TestDrainRequestDeliveryWithCompressionGzip implements SdkJsonModel {
     Object? encoding = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? secret = sdkOmittedValue,
-  }) => TestDrainRequestDeliveryWithCompressionGzip(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    compression: identical(
-      compression,
-      sdkOmittedValue,
-    ) ? this.compression : compression as TestDrainRequestDeliveryWithCompressionGzipCompression?,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as TestDrainRequestDeliveryWithCompressionGzipEncoding,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    secret: identical(secret, sdkOmittedValue) ? this.secret : secret as String?,
-  );
+  }) =>
+      TestDrainRequestDeliveryWithCompressionGzip(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        compression: identical(
+          compression,
+          sdkOmittedValue,
+        )
+            ? this.compression
+            : compression
+                as TestDrainRequestDeliveryWithCompressionGzipCompression?,
+        encoding: identical(
+          encoding,
+          sdkOmittedValue,
+        )
+            ? this.encoding
+            : encoding as TestDrainRequestDeliveryWithCompressionGzipEncoding,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>,
+        secret: identical(secret, sdkOmittedValue)
+            ? this.secret
+            : secret as String?,
+      );
 
-  factory TestDrainRequestDeliveryWithCompressionGzip.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TestDrainRequestDeliveryWithCompressionGzip(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    compression: json['compression'] != null
-      ? TestDrainRequestDeliveryWithCompressionGzipCompression.fromJson(json['compression'] as String)
-      : null,
-    encoding: sdkRequired<TestDrainRequestDeliveryWithCompressionGzipEncoding>(
-      json['encoding'] != null
-        ? TestDrainRequestDeliveryWithCompressionGzipEncoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    secret: json['secret'] as String?,
-  ), json);
+  factory TestDrainRequestDeliveryWithCompressionGzip.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TestDrainRequestDeliveryWithCompressionGzip(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            compression: json['compression'] != null
+                ? TestDrainRequestDeliveryWithCompressionGzipCompression
+                    .fromJson(json['compression'] as String)
+                : null,
+            encoding: sdkRequired<
+                TestDrainRequestDeliveryWithCompressionGzipEncoding>(
+              json['encoding'] != null
+                  ? TestDrainRequestDeliveryWithCompressionGzipEncoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            secret: json['secret'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'endpoint': endpoint,
-    if (compression case final value?) 'compression': value.toJson(),
-    'encoding': encoding.toJson(),
-    'headers': headers,
-    if (secret case final value?) 'secret': value,
-  };
+        'type': type,
+        'endpoint': endpoint,
+        if (compression case final value?) 'compression': value.toJson(),
+        'encoding': encoding.toJson(),
+        'headers': headers,
+        if (secret case final value?) 'secret': value,
+      };
 }
 
-class TestDrainRequestDeliveryWithEncodingProtoEndpoint implements SdkJsonModel {
+class TestDrainRequestDeliveryWithEncodingProtoEndpoint
+    implements SdkJsonModel {
   final String traces;
 
-  const TestDrainRequestDeliveryWithEncodingProtoEndpoint({required this.traces});
+  const TestDrainRequestDeliveryWithEncodingProtoEndpoint(
+      {required this.traces});
 
-  TestDrainRequestDeliveryWithEncodingProtoEndpoint Function({String traces}) get copyWith => _copyWith;
+  TestDrainRequestDeliveryWithEncodingProtoEndpoint Function({String traces})
+      get copyWith => _copyWith;
 
   TestDrainRequestDeliveryWithEncodingProtoEndpoint _copyWith(
-    {Object? traces = sdkOmittedValue}
-  ) => TestDrainRequestDeliveryWithEncodingProtoEndpoint(
-    traces: identical(traces, sdkOmittedValue) ? this.traces : traces as String,
-  );
+          {Object? traces = sdkOmittedValue}) =>
+      TestDrainRequestDeliveryWithEncodingProtoEndpoint(
+        traces:
+            identical(traces, sdkOmittedValue) ? this.traces : traces as String,
+      );
 
-  factory TestDrainRequestDeliveryWithEncodingProtoEndpoint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TestDrainRequestDeliveryWithEncodingProtoEndpoint(
-    traces: sdkRequired<String>(json['traces'] as String?, 'traces'),
-  ), json);
+  factory TestDrainRequestDeliveryWithEncodingProtoEndpoint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TestDrainRequestDeliveryWithEncodingProtoEndpoint(
+            traces: sdkRequired<String>(json['traces'] as String?, 'traces'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'traces': traces,
-  };
+        'traces': traces,
+      };
 }
 
 class TestDrainRequestDeliveryWithEncodingProto implements SdkJsonModel {
@@ -138,52 +165,69 @@ class TestDrainRequestDeliveryWithEncodingProto implements SdkJsonModel {
     Object? encoding = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? secret = sdkOmittedValue,
-  }) => TestDrainRequestDeliveryWithEncodingProto(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    endpoint: identical(
-      endpoint,
-      sdkOmittedValue,
-    ) ? this.endpoint : endpoint as TestDrainRequestDeliveryWithEncodingProtoEndpoint,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as TestDrainRequestDeliveryWithEncodingProtoEncoding,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    secret: identical(secret, sdkOmittedValue) ? this.secret : secret as String?,
-  );
+  }) =>
+      TestDrainRequestDeliveryWithEncodingProto(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        endpoint: identical(
+          endpoint,
+          sdkOmittedValue,
+        )
+            ? this.endpoint
+            : endpoint as TestDrainRequestDeliveryWithEncodingProtoEndpoint,
+        encoding: identical(
+          encoding,
+          sdkOmittedValue,
+        )
+            ? this.encoding
+            : encoding as TestDrainRequestDeliveryWithEncodingProtoEncoding,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>,
+        secret: identical(secret, sdkOmittedValue)
+            ? this.secret
+            : secret as String?,
+      );
 
-  factory TestDrainRequestDeliveryWithEncodingProto.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TestDrainRequestDeliveryWithEncodingProto(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    endpoint: sdkRequired<TestDrainRequestDeliveryWithEncodingProtoEndpoint>(
-      json['endpoint'] != null ? TestDrainRequestDeliveryWithEncodingProtoEndpoint.fromJson(
-        json['endpoint'] as Map<String, dynamic>
-      ) : null,
-      'endpoint',
-    ),
-    encoding: sdkRequired<TestDrainRequestDeliveryWithEncodingProtoEncoding>(
-      json['encoding'] != null
-        ? TestDrainRequestDeliveryWithEncodingProtoEncoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    secret: json['secret'] as String?,
-  ), json);
+  factory TestDrainRequestDeliveryWithEncodingProto.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TestDrainRequestDeliveryWithEncodingProto(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            endpoint:
+                sdkRequired<TestDrainRequestDeliveryWithEncodingProtoEndpoint>(
+              json['endpoint'] != null
+                  ? TestDrainRequestDeliveryWithEncodingProtoEndpoint.fromJson(
+                      json['endpoint'] as Map<String, dynamic>)
+                  : null,
+              'endpoint',
+            ),
+            encoding:
+                sdkRequired<TestDrainRequestDeliveryWithEncodingProtoEncoding>(
+              json['encoding'] != null
+                  ? TestDrainRequestDeliveryWithEncodingProtoEncoding.fromJson(
+                      json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            secret: json['secret'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'endpoint': endpoint.toJson(),
-    'encoding': encoding.toJson(),
-    'headers': headers,
-    if (secret case final value?) 'secret': value,
-  };
+        'type': type,
+        'endpoint': endpoint.toJson(),
+        'encoding': encoding.toJson(),
+        'headers': headers,
+        if (secret case final value?) 'secret': value,
+      };
 }
 
 class TestDrainRequestDeliveryNone implements SdkJsonModel {
@@ -231,72 +275,101 @@ class TestDrainRequestDeliveryNone implements SdkJsonModel {
     Object? region = sdkOmittedValue,
     Object? serverSideEncryption = sdkOmittedValue,
     Object? objectAcl = sdkOmittedValue,
-  }) => TestDrainRequestDeliveryNone(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    encoding: identical(encoding, sdkOmittedValue) ? this.encoding : encoding as TestDrainRequestDeliveryNoneEncoding,
-    compression: identical(
-      compression,
-      sdkOmittedValue,
-    ) ? this.compression : compression as TestDrainRequestDeliveryNoneCompression,
-    fileStructure: identical(
-      fileStructure,
-      sdkOmittedValue,
-    ) ? this.fileStructure : fileStructure as TestDrainRequestDeliveryNoneFileStructure,
-    roleArn: identical(roleArn, sdkOmittedValue) ? this.roleArn : roleArn as String,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String,
-    serverSideEncryption: identical(
-      serverSideEncryption,
-      sdkOmittedValue,
-    ) ? this.serverSideEncryption : serverSideEncryption as TestDrainRequestDeliveryNoneServerSideEncryption?,
-    objectAcl: identical(
-      objectAcl,
-      sdkOmittedValue,
-    ) ? this.objectAcl : objectAcl as TestDrainRequestDeliveryNoneObjectAcl?,
-  );
+  }) =>
+      TestDrainRequestDeliveryNone(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        encoding: identical(encoding, sdkOmittedValue)
+            ? this.encoding
+            : encoding as TestDrainRequestDeliveryNoneEncoding,
+        compression: identical(
+          compression,
+          sdkOmittedValue,
+        )
+            ? this.compression
+            : compression as TestDrainRequestDeliveryNoneCompression,
+        fileStructure: identical(
+          fileStructure,
+          sdkOmittedValue,
+        )
+            ? this.fileStructure
+            : fileStructure as TestDrainRequestDeliveryNoneFileStructure,
+        roleArn: identical(roleArn, sdkOmittedValue)
+            ? this.roleArn
+            : roleArn as String,
+        region:
+            identical(region, sdkOmittedValue) ? this.region : region as String,
+        serverSideEncryption: identical(
+          serverSideEncryption,
+          sdkOmittedValue,
+        )
+            ? this.serverSideEncryption
+            : serverSideEncryption
+                as TestDrainRequestDeliveryNoneServerSideEncryption?,
+        objectAcl: identical(
+          objectAcl,
+          sdkOmittedValue,
+        )
+            ? this.objectAcl
+            : objectAcl as TestDrainRequestDeliveryNoneObjectAcl?,
+      );
 
   factory TestDrainRequestDeliveryNone.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TestDrainRequestDeliveryNone(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    encoding: sdkRequired<TestDrainRequestDeliveryNoneEncoding>(
-      json['encoding'] != null ? TestDrainRequestDeliveryNoneEncoding.fromJson(json['encoding'] as String) : null,
-      'encoding',
-    ),
-    compression: sdkRequired<TestDrainRequestDeliveryNoneCompression>(
-      json['compression'] != null
-        ? TestDrainRequestDeliveryNoneCompression.fromJson(json['compression'] as String)
-        : null,
-      'compression',
-    ),
-    fileStructure: sdkRequired<TestDrainRequestDeliveryNoneFileStructure>(
-      json['fileStructure'] != null
-        ? TestDrainRequestDeliveryNoneFileStructure.fromJson(json['fileStructure'] as String)
-        : null,
-      'fileStructure',
-    ),
-    roleArn: sdkRequired<String>(json['roleArn'] as String?, 'roleArn'),
-    region: sdkRequired<String>(json['region'] as String?, 'region'),
-    serverSideEncryption: json['serverSideEncryption'] != null
-      ? TestDrainRequestDeliveryNoneServerSideEncryption.fromJson(json['serverSideEncryption'] as String)
-      : null,
-    objectAcl: json['objectAcl'] != null
-      ? TestDrainRequestDeliveryNoneObjectAcl.fromJson(json['objectAcl'] as String)
-      : null,
-  ), json);
+      sdkKeepRawJson(
+          TestDrainRequestDeliveryNone(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            encoding: sdkRequired<TestDrainRequestDeliveryNoneEncoding>(
+              json['encoding'] != null
+                  ? TestDrainRequestDeliveryNoneEncoding.fromJson(
+                      json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            compression: sdkRequired<TestDrainRequestDeliveryNoneCompression>(
+              json['compression'] != null
+                  ? TestDrainRequestDeliveryNoneCompression.fromJson(
+                      json['compression'] as String)
+                  : null,
+              'compression',
+            ),
+            fileStructure:
+                sdkRequired<TestDrainRequestDeliveryNoneFileStructure>(
+              json['fileStructure'] != null
+                  ? TestDrainRequestDeliveryNoneFileStructure.fromJson(
+                      json['fileStructure'] as String)
+                  : null,
+              'fileStructure',
+            ),
+            roleArn: sdkRequired<String>(json['roleArn'] as String?, 'roleArn'),
+            region: sdkRequired<String>(json['region'] as String?, 'region'),
+            serverSideEncryption: json['serverSideEncryption'] != null
+                ? TestDrainRequestDeliveryNoneServerSideEncryption.fromJson(
+                    json['serverSideEncryption'] as String)
+                : null,
+            objectAcl: json['objectAcl'] != null
+                ? TestDrainRequestDeliveryNoneObjectAcl.fromJson(
+                    json['objectAcl'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'endpoint': endpoint,
-    'encoding': encoding.toJson(),
-    'compression': compression.toJson(),
-    'fileStructure': fileStructure.toJson(),
-    'roleArn': roleArn,
-    'region': region,
-    if (serverSideEncryption case final value?) 'serverSideEncryption': value.toJson(),
-    if (objectAcl case final value?) 'objectAcl': value.toJson(),
-  };
+        'type': type,
+        'endpoint': endpoint,
+        'encoding': encoding.toJson(),
+        'compression': compression.toJson(),
+        'fileStructure': fileStructure.toJson(),
+        'roleArn': roleArn,
+        'region': region,
+        if (serverSideEncryption case final value?)
+          'serverSideEncryption': value.toJson(),
+        if (objectAcl case final value?) 'objectAcl': value.toJson(),
+      };
 }
 
 sealed class TestDrainRequestDelivery extends SdkUnion {
@@ -304,51 +377,64 @@ sealed class TestDrainRequestDelivery extends SdkUnion {
   factory TestDrainRequestDelivery.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = TestDrainRequestDeliveryWithCompressionGzip.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TestDrainRequestDeliveryWithCompressionGzipModel(value); }
+        final value =
+            TestDrainRequestDeliveryWithCompressionGzip.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TestDrainRequestDeliveryWithCompressionGzipModel(value);
+        }
       } catch (_) {}
       try {
         final value = TestDrainRequestDeliveryWithEncodingProto.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TestDrainRequestDeliveryWithEncodingProtoModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TestDrainRequestDeliveryWithEncodingProtoModel(value);
+        }
       } catch (_) {}
       try {
         final value = TestDrainRequestDeliveryNone.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TestDrainRequestDeliveryNoneModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TestDrainRequestDeliveryNoneModel(value);
+        }
       } catch (_) {}
     }
     try {
       return TestDrainRequestDeliveryWithCompressionGzipModel(
-        TestDrainRequestDeliveryWithCompressionGzip.fromJson(json as Map<String, dynamic>)
-      );
+          TestDrainRequestDeliveryWithCompressionGzip.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return TestDrainRequestDeliveryWithEncodingProtoModel(
-        TestDrainRequestDeliveryWithEncodingProto.fromJson(json as Map<String, dynamic>)
-      );
+          TestDrainRequestDeliveryWithEncodingProto.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return TestDrainRequestDeliveryNoneModel(TestDrainRequestDeliveryNone.fromJson(json as Map<String, dynamic>));
+      return TestDrainRequestDeliveryNoneModel(
+          TestDrainRequestDeliveryNone.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for TestDrainRequestDelivery");
   }
 }
 
-final class TestDrainRequestDeliveryWithCompressionGzipModel extends TestDrainRequestDelivery {
+final class TestDrainRequestDeliveryWithCompressionGzipModel
+    extends TestDrainRequestDelivery {
   final TestDrainRequestDeliveryWithCompressionGzip value;
   const TestDrainRequestDeliveryWithCompressionGzipModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TestDrainRequestDeliveryWithEncodingProtoModel extends TestDrainRequestDelivery {
+final class TestDrainRequestDeliveryWithEncodingProtoModel
+    extends TestDrainRequestDelivery {
   final TestDrainRequestDeliveryWithEncodingProto value;
   const TestDrainRequestDeliveryWithEncodingProtoModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class TestDrainRequestDeliveryNoneModel extends TestDrainRequestDelivery {
   final TestDrainRequestDeliveryNone value;
   const TestDrainRequestDeliveryNoneModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 class TestDrainResponseObject implements SdkJsonModel {
@@ -356,32 +442,42 @@ class TestDrainResponseObject implements SdkJsonModel {
   final String error;
   final String status;
 
-  const TestDrainResponseObject({required this.endpoint, required this.error, required this.status});
+  const TestDrainResponseObject(
+      {required this.endpoint, required this.error, required this.status});
 
-  TestDrainResponseObject Function({String endpoint, String error, String status}) get copyWith => _copyWith;
+  TestDrainResponseObject Function(
+      {String endpoint, String error, String status}) get copyWith => _copyWith;
 
   TestDrainResponseObject _copyWith({
     Object? endpoint = sdkOmittedValue,
     Object? error = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => TestDrainResponseObject(
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    error: identical(error, sdkOmittedValue) ? this.error : error as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as String,
-  );
+  }) =>
+      TestDrainResponseObject(
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        error: identical(error, sdkOmittedValue) ? this.error : error as String,
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as String,
+      );
 
-  factory TestDrainResponseObject.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TestDrainResponseObject(
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    error: sdkRequired<String>(json['error'] as String?, 'error'),
-    status: sdkRequired<String>(json['status'] as String?, 'status'),
-  ), json);
+  factory TestDrainResponseObject.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TestDrainResponseObject(
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            error: sdkRequired<String>(json['error'] as String?, 'error'),
+            status: sdkRequired<String>(json['status'] as String?, 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'endpoint': endpoint,
-    'error': error,
-    'status': status,
-  };
+        'endpoint': endpoint,
+        'error': error,
+        'status': status,
+      };
 }
 
 sealed class TestDrainResponse extends SdkUnion {
@@ -390,12 +486,17 @@ sealed class TestDrainResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = TestDrainResponseObject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TestDrainResponseObjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TestDrainResponseObjectModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return TestDrainResponseMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return TestDrainResponseMap(Map<String, Object?>.from(json));
+    }
     try {
-      return TestDrainResponseObjectModel(TestDrainResponseObject.fromJson(json as Map<String, dynamic>));
+      return TestDrainResponseObjectModel(
+          TestDrainResponseObject.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for TestDrainResponse");
   }
@@ -404,11 +505,13 @@ sealed class TestDrainResponse extends SdkUnion {
 final class TestDrainResponseMap extends TestDrainResponse {
   final Map<String, Object?> value;
   const TestDrainResponseMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class TestDrainResponseObjectModel extends TestDrainResponse {
   final TestDrainResponseObject value;
   const TestDrainResponseObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

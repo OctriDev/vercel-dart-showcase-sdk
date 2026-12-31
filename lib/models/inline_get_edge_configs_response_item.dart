@@ -7,6 +7,7 @@ part of 'inline.dart';
 /// A Global Config
 class GetEdgeConfigsResponseItem implements SdkJsonModel {
   final double createdAt;
+
   /// The ID of the user who created the Global Config, optional because it is not always set.
   final String? createdBy;
   final String digest;
@@ -14,6 +15,7 @@ class GetEdgeConfigsResponseItem implements SdkJsonModel {
   final double itemCount;
   final String ownerId;
   final double sizeInBytes;
+
   /// Name for the Global Config Names are not unique. Must start with an alphabetic character and can contain only
   /// alphanumeric characters and underscores).
   final String slug;
@@ -53,42 +55,63 @@ class GetEdgeConfigsResponseItem implements SdkJsonModel {
     Object? sizeInBytes = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetEdgeConfigsResponseItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    itemCount: identical(itemCount, sdkOmittedValue) ? this.itemCount : itemCount as double,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    sizeInBytes: identical(sizeInBytes, sdkOmittedValue) ? this.sizeInBytes : sizeInBytes as double,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      GetEdgeConfigsResponseItem(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        digest:
+            identical(digest, sdkOmittedValue) ? this.digest : digest as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        itemCount: identical(itemCount, sdkOmittedValue)
+            ? this.itemCount
+            : itemCount as double,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        sizeInBytes: identical(sizeInBytes, sdkOmittedValue)
+            ? this.sizeInBytes
+            : sizeInBytes as double,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory GetEdgeConfigsResponseItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetEdgeConfigsResponseItem(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: json['createdBy'] as String?,
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    itemCount: sdkRequired<double>((json['itemCount'] as num?)?.toDouble(), 'itemCount'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    sizeInBytes: sdkRequired<double>((json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory GetEdgeConfigsResponseItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigsResponseItem(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy: json['createdBy'] as String?,
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            itemCount: sdkRequired<double>(
+                (json['itemCount'] as num?)?.toDouble(), 'itemCount'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            sizeInBytes: sdkRequired<double>(
+                (json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (createdBy case final value?) 'createdBy': value,
-    'digest': digest,
-    'id': id,
-    'itemCount': itemCount,
-    'ownerId': ownerId,
-    'sizeInBytes': sizeInBytes,
-    'slug': slug,
-    'updatedAt': updatedAt,
-  };
+        'createdAt': createdAt,
+        if (createdBy case final value?) 'createdBy': value,
+        'digest': digest,
+        'id': id,
+        'itemCount': itemCount,
+        'ownerId': ownerId,
+        'sizeInBytes': sizeInBytes,
+        'slug': slug,
+        'updatedAt': updatedAt,
+      };
 }
 
 class CreateEdgeConfigRequestBody implements SdkJsonModel {
@@ -97,31 +120,41 @@ class CreateEdgeConfigRequestBody implements SdkJsonModel {
 
   const CreateEdgeConfigRequestBody({required this.slug, this.items});
 
-  CreateEdgeConfigRequestBody Function({String slug, Map<String, dynamic>? items}) get copyWith => _copyWith;
+  CreateEdgeConfigRequestBody Function(
+      {String slug, Map<String, dynamic>? items}) get copyWith => _copyWith;
 
   CreateEdgeConfigRequestBody _copyWith({
     Object? slug = sdkOmittedValue,
     Object? items = sdkOmittedValue,
-  }) => CreateEdgeConfigRequestBody(
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    items: identical(items, sdkOmittedValue) ? this.items : items as Map<String, dynamic>?,
-  );
+  }) =>
+      CreateEdgeConfigRequestBody(
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        items: identical(items, sdkOmittedValue)
+            ? this.items
+            : items as Map<String, dynamic>?,
+      );
 
-  factory CreateEdgeConfigRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateEdgeConfigRequestBody(
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    items: json['items'] == null ? null : json['items'] as Map<String, dynamic>,
-  ), json);
+  factory CreateEdgeConfigRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateEdgeConfigRequestBody(
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            items: json['items'] == null
+                ? null
+                : json['items'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'slug': slug,
-    if (items case final value?) 'items': value,
-  };
+        'slug': slug,
+        if (items case final value?) 'items': value,
+      };
 }
 
 /// A Global Config
 class CreateEdgeConfigResponse implements SdkJsonModel {
   final double createdAt;
+
   /// The ID of the user who created the Global Config, optional because it is not always set.
   final String? createdBy;
   final String digest;
@@ -129,6 +162,7 @@ class CreateEdgeConfigResponse implements SdkJsonModel {
   final double itemCount;
   final String ownerId;
   final double sizeInBytes;
+
   /// Name for the Global Config Names are not unique. Must start with an alphabetic character and can contain only
   /// alphanumeric characters and underscores).
   final String slug;
@@ -168,47 +202,69 @@ class CreateEdgeConfigResponse implements SdkJsonModel {
     Object? sizeInBytes = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateEdgeConfigResponse(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    itemCount: identical(itemCount, sdkOmittedValue) ? this.itemCount : itemCount as double,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    sizeInBytes: identical(sizeInBytes, sdkOmittedValue) ? this.sizeInBytes : sizeInBytes as double,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      CreateEdgeConfigResponse(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        digest:
+            identical(digest, sdkOmittedValue) ? this.digest : digest as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        itemCount: identical(itemCount, sdkOmittedValue)
+            ? this.itemCount
+            : itemCount as double,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        sizeInBytes: identical(sizeInBytes, sdkOmittedValue)
+            ? this.sizeInBytes
+            : sizeInBytes as double,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory CreateEdgeConfigResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateEdgeConfigResponse(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: json['createdBy'] as String?,
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    itemCount: sdkRequired<double>((json['itemCount'] as num?)?.toDouble(), 'itemCount'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    sizeInBytes: sdkRequired<double>((json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory CreateEdgeConfigResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateEdgeConfigResponse(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy: json['createdBy'] as String?,
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            itemCount: sdkRequired<double>(
+                (json['itemCount'] as num?)?.toDouble(), 'itemCount'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            sizeInBytes: sdkRequired<double>(
+                (json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (createdBy case final value?) 'createdBy': value,
-    'digest': digest,
-    'id': id,
-    'itemCount': itemCount,
-    'ownerId': ownerId,
-    'sizeInBytes': sizeInBytes,
-    'slug': slug,
-    'updatedAt': updatedAt,
-  };
+        'createdAt': createdAt,
+        if (createdBy case final value?) 'createdBy': value,
+        'digest': digest,
+        'id': id,
+        'itemCount': itemCount,
+        'ownerId': ownerId,
+        'sizeInBytes': sizeInBytes,
+        'slug': slug,
+        'updatedAt': updatedAt,
+      };
 }
 
 /// The Global Config.
 class GetEdgeConfigResponse implements SdkJsonModel {
   final double createdAt;
+
   /// The ID of the user who created the Global Config, optional because it is not always set.
   final String? createdBy;
   final String digest;
@@ -216,6 +272,7 @@ class GetEdgeConfigResponse implements SdkJsonModel {
   final double itemCount;
   final String ownerId;
   final double sizeInBytes;
+
   /// Name for the Global Config Names are not unique. Must start with an alphabetic character and can contain only
   /// alphanumeric characters and underscores).
   final String slug;
@@ -255,42 +312,63 @@ class GetEdgeConfigResponse implements SdkJsonModel {
     Object? sizeInBytes = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetEdgeConfigResponse(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    itemCount: identical(itemCount, sdkOmittedValue) ? this.itemCount : itemCount as double,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    sizeInBytes: identical(sizeInBytes, sdkOmittedValue) ? this.sizeInBytes : sizeInBytes as double,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      GetEdgeConfigResponse(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        digest:
+            identical(digest, sdkOmittedValue) ? this.digest : digest as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        itemCount: identical(itemCount, sdkOmittedValue)
+            ? this.itemCount
+            : itemCount as double,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        sizeInBytes: identical(sizeInBytes, sdkOmittedValue)
+            ? this.sizeInBytes
+            : sizeInBytes as double,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory GetEdgeConfigResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetEdgeConfigResponse(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: json['createdBy'] as String?,
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    itemCount: sdkRequired<double>((json['itemCount'] as num?)?.toDouble(), 'itemCount'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    sizeInBytes: sdkRequired<double>((json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory GetEdgeConfigResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigResponse(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy: json['createdBy'] as String?,
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            itemCount: sdkRequired<double>(
+                (json['itemCount'] as num?)?.toDouble(), 'itemCount'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            sizeInBytes: sdkRequired<double>(
+                (json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (createdBy case final value?) 'createdBy': value,
-    'digest': digest,
-    'id': id,
-    'itemCount': itemCount,
-    'ownerId': ownerId,
-    'sizeInBytes': sizeInBytes,
-    'slug': slug,
-    'updatedAt': updatedAt,
-  };
+        'createdAt': createdAt,
+        if (createdBy case final value?) 'createdBy': value,
+        'digest': digest,
+        'id': id,
+        'itemCount': itemCount,
+        'ownerId': ownerId,
+        'sizeInBytes': sizeInBytes,
+        'slug': slug,
+        'updatedAt': updatedAt,
+      };
 }
 
 class UpdateEdgeConfigRequestBody implements SdkJsonModel {
@@ -300,23 +378,28 @@ class UpdateEdgeConfigRequestBody implements SdkJsonModel {
 
   UpdateEdgeConfigRequestBody Function({String slug}) get copyWith => _copyWith;
 
-  UpdateEdgeConfigRequestBody _copyWith({Object? slug = sdkOmittedValue}) => UpdateEdgeConfigRequestBody(
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  UpdateEdgeConfigRequestBody _copyWith({Object? slug = sdkOmittedValue}) =>
+      UpdateEdgeConfigRequestBody(
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory UpdateEdgeConfigRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateEdgeConfigRequestBody(
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory UpdateEdgeConfigRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateEdgeConfigRequestBody(
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'slug': slug,
-  };
+        'slug': slug,
+      };
 }
 
 /// A Global Config
 class UpdateEdgeConfigResponse implements SdkJsonModel {
   final double createdAt;
+
   /// The ID of the user who created the Global Config, optional because it is not always set.
   final String? createdBy;
   final String digest;
@@ -324,6 +407,7 @@ class UpdateEdgeConfigResponse implements SdkJsonModel {
   final double itemCount;
   final String ownerId;
   final double sizeInBytes;
+
   /// Name for the Global Config Names are not unique. Must start with an alphabetic character and can contain only
   /// alphanumeric characters and underscores).
   final String slug;
@@ -363,42 +447,63 @@ class UpdateEdgeConfigResponse implements SdkJsonModel {
     Object? sizeInBytes = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateEdgeConfigResponse(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    itemCount: identical(itemCount, sdkOmittedValue) ? this.itemCount : itemCount as double,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    sizeInBytes: identical(sizeInBytes, sdkOmittedValue) ? this.sizeInBytes : sizeInBytes as double,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UpdateEdgeConfigResponse(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        digest:
+            identical(digest, sdkOmittedValue) ? this.digest : digest as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        itemCount: identical(itemCount, sdkOmittedValue)
+            ? this.itemCount
+            : itemCount as double,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        sizeInBytes: identical(sizeInBytes, sdkOmittedValue)
+            ? this.sizeInBytes
+            : sizeInBytes as double,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UpdateEdgeConfigResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateEdgeConfigResponse(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: json['createdBy'] as String?,
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    itemCount: sdkRequired<double>((json['itemCount'] as num?)?.toDouble(), 'itemCount'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    sizeInBytes: sdkRequired<double>((json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UpdateEdgeConfigResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateEdgeConfigResponse(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy: json['createdBy'] as String?,
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            itemCount: sdkRequired<double>(
+                (json['itemCount'] as num?)?.toDouble(), 'itemCount'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            sizeInBytes: sdkRequired<double>(
+                (json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (createdBy case final value?) 'createdBy': value,
-    'digest': digest,
-    'id': id,
-    'itemCount': itemCount,
-    'ownerId': ownerId,
-    'sizeInBytes': sizeInBytes,
-    'slug': slug,
-    'updatedAt': updatedAt,
-  };
+        'createdAt': createdAt,
+        if (createdBy case final value?) 'createdBy': value,
+        'digest': digest,
+        'id': id,
+        'itemCount': itemCount,
+        'ownerId': ownerId,
+        'sizeInBytes': sizeInBytes,
+        'slug': slug,
+        'updatedAt': updatedAt,
+      };
 }
 
 class PatchEdgeConfigItemsRequestBody implements SdkJsonModel {
@@ -406,24 +511,32 @@ class PatchEdgeConfigItemsRequestBody implements SdkJsonModel {
 
   const PatchEdgeConfigItemsRequestBody({required this.items});
 
-  PatchEdgeConfigItemsRequestBody Function({
-    List<PatchEdgeConfigItemsRequestItemsItem> items
-  }) get copyWith => _copyWith;
+  PatchEdgeConfigItemsRequestBody Function(
+          {List<PatchEdgeConfigItemsRequestItemsItem> items})
+      get copyWith => _copyWith;
 
-  PatchEdgeConfigItemsRequestBody _copyWith({Object? items = sdkOmittedValue}) => PatchEdgeConfigItemsRequestBody(
-    items: identical(items, sdkOmittedValue) ? this.items : items as List<PatchEdgeConfigItemsRequestItemsItem>,
-  );
+  PatchEdgeConfigItemsRequestBody _copyWith(
+          {Object? items = sdkOmittedValue}) =>
+      PatchEdgeConfigItemsRequestBody(
+        items: identical(items, sdkOmittedValue)
+            ? this.items
+            : items as List<PatchEdgeConfigItemsRequestItemsItem>,
+      );
 
   factory PatchEdgeConfigItemsRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchEdgeConfigItemsRequestBody(
-    items: sdkRequired<List<PatchEdgeConfigItemsRequestItemsItem>>(
-      (json['items'] as List?)?.map((e) => PatchEdgeConfigItemsRequestItemsItem.fromJson(e)).toList(),
-      'items',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          PatchEdgeConfigItemsRequestBody(
+            items: sdkRequired<List<PatchEdgeConfigItemsRequestItemsItem>>(
+              (json['items'] as List?)
+                  ?.map((e) => PatchEdgeConfigItemsRequestItemsItem.fromJson(e))
+                  .toList(),
+              'items',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'items': items.map((item) => item.toJson()).toList(),
-  };
+        'items': items.map((item) => item.toJson()).toList(),
+      };
 }

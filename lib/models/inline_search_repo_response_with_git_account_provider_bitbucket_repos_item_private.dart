@@ -5,73 +5,105 @@ part of 'inline.dart';
 
 // Inline operation models
 final class SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate {
-
   final bool value;
 
-  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate._(this.value);
+  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate._(
+      this.value);
 
-  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate.fromJson(bool value) =>
-    SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate._(value);
+  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate.fromJson(
+          bool value) =>
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate._(
+          value);
 
-  static const false_ = SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate._(false);
-  static const true_ = SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate._(true);
+  static const false_ =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate._(
+          false);
+  static const true_ =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate && other.value == value;
+      other
+          is SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider {
-
   final String value;
 
-  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(this.value);
+  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+      this.value);
 
-  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider.fromJson(String value) =>
-    SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(value);
+  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider.fromJson(
+          String value) =>
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+          value);
 
-  static const bitbucket = SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._('bitbucket');
-  static const cursorOrigin = SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._('cursor-origin');
-  static const github = SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._('github');
-  static const githubCustomHost = SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._('github-custom-host');
-  static const githubLimited = SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._('github-limited');
-  static const gitlab = SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._('gitlab');
-  static const vercel = SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._('vercel');
+  static const bitbucket =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+          'bitbucket');
+  static const cursorOrigin =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+          'cursor-origin');
+  static const github =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+          'github');
+  static const githubCustomHost =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+          'github-custom-host');
+  static const githubLimited =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+          'github-limited');
+  static const gitlab =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+          'gitlab');
+  static const vercel =
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider._(
+          'vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider && other.value == value;
+      other
+          is SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult {
   succeeded;
 
-  static SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult fromJson(String value) {
+  static SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult
+      fromJson(String value) {
     switch (value) {
-      case 'succeeded': return SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult.succeeded;
-      default: throw ArgumentError(
-        'Unknown SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult: $value'
-      );
+      case 'succeeded':
+        return SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult
+            .succeeded;
+      default:
+        throw ArgumentError(
+            'Unknown SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult.succeeded: return 'succeeded';
+      case SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult
+            .succeeded:
+        return 'succeeded';
     }
   }
 
@@ -82,18 +114,23 @@ enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSucceededResult
 enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult {
   cached;
 
-  static SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult fromJson(String value) {
+  static SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult
+      fromJson(String value) {
     switch (value) {
-      case 'cached': return SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult.cached;
-      default: throw ArgumentError(
-        'Unknown SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult: $value'
-      );
+      case 'cached':
+        return SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult
+            .cached;
+      default:
+        throw ArgumentError(
+            'Unknown SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult.cached: return 'cached';
+      case SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult
+            .cached:
+        return 'cached';
     }
   }
 
@@ -104,18 +141,23 @@ enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionCachedResult {
 enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult {
   failed;
 
-  static SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult fromJson(String value) {
+  static SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult
+      fromJson(String value) {
     switch (value) {
-      case 'failed': return SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult.failed;
-      default: throw ArgumentError(
-        'Unknown SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult: $value'
-      );
+      case 'failed':
+        return SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult
+            .failed;
+      default:
+        throw ArgumentError(
+            'Unknown SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult.failed: return 'failed';
+      case SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult
+            .failed:
+        return 'failed';
     }
   }
 
@@ -126,18 +168,23 @@ enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionFailedResult {
 enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult {
   skipped;
 
-  static SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult fromJson(String value) {
+  static SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult
+      fromJson(String value) {
     switch (value) {
-      case 'skipped': return SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult.skipped;
-      default: throw ArgumentError(
-        'Unknown SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult: $value'
-      );
+      case 'skipped':
+        return SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult
+            .skipped;
+      default:
+        throw ArgumentError(
+            'Unknown SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult.skipped: return 'skipped';
+      case SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult
+            .skipped:
+        return 'skipped';
     }
   }
 
@@ -147,13 +194,12 @@ enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult {
 
 /// Required enumerated value serialized in the `cmp` wire field.
 final class SegmentDataRulesItemConditionsItemCmp {
-
   final String value;
 
   const SegmentDataRulesItemConditionsItemCmp._(this.value);
 
   factory SegmentDataRulesItemConditionsItemCmp.fromJson(String value) =>
-    SegmentDataRulesItemConditionsItemCmp._(value);
+      SegmentDataRulesItemConditionsItemCmp._(value);
 
   static const contains = SegmentDataRulesItemConditionsItemCmp._('!contains');
   static const endswith = SegmentDataRulesItemConditionsItemCmp._('!endsWith');
@@ -161,13 +207,17 @@ final class SegmentDataRulesItemConditionsItemCmp {
   static const ex = SegmentDataRulesItemConditionsItemCmp._('!ex');
   static const oneof = SegmentDataRulesItemConditionsItemCmp._('!oneOf');
   static const regex = SegmentDataRulesItemConditionsItemCmp._('!regex');
-  static const startswith = SegmentDataRulesItemConditionsItemCmp._('!startsWith');
+  static const startswith =
+      SegmentDataRulesItemConditionsItemCmp._('!startsWith');
   static const after = SegmentDataRulesItemConditionsItemCmp._('after');
   static const before = SegmentDataRulesItemConditionsItemCmp._('before');
   static const contains2 = SegmentDataRulesItemConditionsItemCmp._('contains');
-  static const containsallof = SegmentDataRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = SegmentDataRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = SegmentDataRulesItemConditionsItemCmp._('containsNoneOf');
+  static const containsallof =
+      SegmentDataRulesItemConditionsItemCmp._('containsAllOf');
+  static const containsanyof =
+      SegmentDataRulesItemConditionsItemCmp._('containsAnyOf');
+  static const containsnoneof =
+      SegmentDataRulesItemConditionsItemCmp._('containsNoneOf');
   static const endswith2 = SegmentDataRulesItemConditionsItemCmp._('endsWith');
   static const eq2 = SegmentDataRulesItemConditionsItemCmp._('eq');
   static const ex2 = SegmentDataRulesItemConditionsItemCmp._('ex');
@@ -177,46 +227,53 @@ final class SegmentDataRulesItemConditionsItemCmp {
   static const lte = SegmentDataRulesItemConditionsItemCmp._('lte');
   static const oneof2 = SegmentDataRulesItemConditionsItemCmp._('oneOf');
   static const regex2 = SegmentDataRulesItemConditionsItemCmp._('regex');
-  static const startswith2 = SegmentDataRulesItemConditionsItemCmp._('startsWith');
+  static const startswith2 =
+      SegmentDataRulesItemConditionsItemCmp._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SegmentDataRulesItemConditionsItemCmp && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SegmentDataRulesItemConditionsItemCmp && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `ignoreCase` wire field.
 final class SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase {
-
   final bool value;
 
   const SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase._(this.value);
 
-  factory SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(bool value) =>
-    SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
+  factory SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(
+          bool value) =>
+      SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
 
-  static const false_ = SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
-  static const true_ = SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
+  static const false_ =
+      SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
+  static const true_ =
+      SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase && other.value == value;
+      other is SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `typeName` wire field.
 final class SegmentTypeName {
-
   final String value;
 
   const SegmentTypeName._(this.value);
@@ -227,28 +284,36 @@ final class SegmentTypeName {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SegmentTypeName && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SegmentTypeName && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 enum SegmentDataRulesItemConditionsItemLhsSegmentType {
   segment;
 
-  static SegmentDataRulesItemConditionsItemLhsSegmentType fromJson(String value) {
+  static SegmentDataRulesItemConditionsItemLhsSegmentType fromJson(
+      String value) {
     switch (value) {
-      case 'segment': return SegmentDataRulesItemConditionsItemLhsSegmentType.segment;
-      default: throw ArgumentError('Unknown SegmentDataRulesItemConditionsItemLhsSegmentType: $value');
+      case 'segment':
+        return SegmentDataRulesItemConditionsItemLhsSegmentType.segment;
+      default:
+        throw ArgumentError(
+            'Unknown SegmentDataRulesItemConditionsItemLhsSegmentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case SegmentDataRulesItemConditionsItemLhsSegmentType.segment: return 'segment';
+      case SegmentDataRulesItemConditionsItemLhsSegmentType.segment:
+        return 'segment';
     }
   }
 
@@ -260,16 +325,21 @@ enum SegmentDataRulesItemConditionsItemLhsSegmentType {
 enum SegmentDataRulesItemConditionsItemLhsEntityType {
   entity;
 
-  static SegmentDataRulesItemConditionsItemLhsEntityType fromJson(String value) {
+  static SegmentDataRulesItemConditionsItemLhsEntityType fromJson(
+      String value) {
     switch (value) {
-      case 'entity': return SegmentDataRulesItemConditionsItemLhsEntityType.entity;
-      default: throw ArgumentError('Unknown SegmentDataRulesItemConditionsItemLhsEntityType: $value');
+      case 'entity':
+        return SegmentDataRulesItemConditionsItemLhsEntityType.entity;
+      default:
+        throw ArgumentError(
+            'Unknown SegmentDataRulesItemConditionsItemLhsEntityType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case SegmentDataRulesItemConditionsItemLhsEntityType.entity: return 'entity';
+      case SegmentDataRulesItemConditionsItemLhsEntityType.entity:
+        return 'entity';
     }
   }
 
@@ -279,24 +349,29 @@ enum SegmentDataRulesItemConditionsItemLhsEntityType {
 
 /// Required enumerated value serialized in the `type` wire field.
 final class SegmentDataRulesItemConditionsItemRhsWithItemsType {
-
   final String value;
 
   const SegmentDataRulesItemConditionsItemRhsWithItemsType._(this.value);
 
-  factory SegmentDataRulesItemConditionsItemRhsWithItemsType.fromJson(String value) =>
-    SegmentDataRulesItemConditionsItemRhsWithItemsType._(value);
+  factory SegmentDataRulesItemConditionsItemRhsWithItemsType.fromJson(
+          String value) =>
+      SegmentDataRulesItemConditionsItemRhsWithItemsType._(value);
 
-  static const list = SegmentDataRulesItemConditionsItemRhsWithItemsType._('list');
-  static const listInline = SegmentDataRulesItemConditionsItemRhsWithItemsType._('list/inline');
+  static const list =
+      SegmentDataRulesItemConditionsItemRhsWithItemsType._('list');
+  static const listInline =
+      SegmentDataRulesItemConditionsItemRhsWithItemsType._('list/inline');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is SegmentDataRulesItemConditionsItemRhsWithItemsType && other.value == value;
+  bool operator ==(Object other) =>
+      other is SegmentDataRulesItemConditionsItemRhsWithItemsType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

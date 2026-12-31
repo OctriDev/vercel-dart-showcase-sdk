@@ -9,14 +9,19 @@ part of 'inline.dart';
 class DeleteProjectAvatarResponseRollingReleaseGate implements SdkJsonModel {
   /// What to do when the gate trips: pause the rollout, or roll it back.
   final DeleteProjectAvatarResponseRollingReleaseGateAction action;
+
   /// The checks to evaluate. An empty array means nothing is evaluated.
   final List<DeleteProjectAvatarResponseRollingReleaseGateChecksItem> checks;
+
   /// When true, a tripped gate is only reported — {@link action} is not taken.
   final DeleteProjectAvatarResponseRollingReleaseGateDryRun dryRun;
+
   /// Whether automated gating is enabled for this project's rollouts.
   final DeleteProjectAvatarResponseRollingReleaseGateEnabled enabled;
+
   /// How many failing evaluations within {@link windowSize} trip the gate. Defaults to `3` when omitted.
   final double? failureThreshold;
+
   /// How many of the most recent evaluations {@link failureThreshold} is counted against. Defaults to `5` when omitted.
   final double? windowSize;
 
@@ -45,80 +50,112 @@ class DeleteProjectAvatarResponseRollingReleaseGate implements SdkJsonModel {
     Object? enabled = sdkOmittedValue,
     Object? failureThreshold = sdkOmittedValue,
     Object? windowSize = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseRollingReleaseGate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as DeleteProjectAvatarResponseRollingReleaseGateAction,
-    checks: identical(
-      checks,
-      sdkOmittedValue,
-    ) ? this.checks : checks as List<DeleteProjectAvatarResponseRollingReleaseGateChecksItem>,
-    dryRun: identical(
-      dryRun,
-      sdkOmittedValue,
-    ) ? this.dryRun : dryRun as DeleteProjectAvatarResponseRollingReleaseGateDryRun,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as DeleteProjectAvatarResponseRollingReleaseGateEnabled,
-    failureThreshold: identical(
-      failureThreshold,
-      sdkOmittedValue,
-    ) ? this.failureThreshold : failureThreshold as double?,
-    windowSize: identical(windowSize, sdkOmittedValue) ? this.windowSize : windowSize as double?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseRollingReleaseGate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as DeleteProjectAvatarResponseRollingReleaseGateAction,
+        checks: identical(
+          checks,
+          sdkOmittedValue,
+        )
+            ? this.checks
+            : checks as List<
+                DeleteProjectAvatarResponseRollingReleaseGateChecksItem>,
+        dryRun: identical(
+          dryRun,
+          sdkOmittedValue,
+        )
+            ? this.dryRun
+            : dryRun as DeleteProjectAvatarResponseRollingReleaseGateDryRun,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as DeleteProjectAvatarResponseRollingReleaseGateEnabled,
+        failureThreshold: identical(
+          failureThreshold,
+          sdkOmittedValue,
+        )
+            ? this.failureThreshold
+            : failureThreshold as double?,
+        windowSize: identical(windowSize, sdkOmittedValue)
+            ? this.windowSize
+            : windowSize as double?,
+      );
 
-  factory DeleteProjectAvatarResponseRollingReleaseGate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseRollingReleaseGate(
-    action: sdkRequired<DeleteProjectAvatarResponseRollingReleaseGateAction>(
-      json['action'] != null
-        ? DeleteProjectAvatarResponseRollingReleaseGateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    checks: sdkRequired<List<DeleteProjectAvatarResponseRollingReleaseGateChecksItem>>(
-      (json['checks'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseRollingReleaseGateChecksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'checks',
-    ),
-    dryRun: sdkRequired<DeleteProjectAvatarResponseRollingReleaseGateDryRun>(
-      json['dryRun'] != null
-        ? DeleteProjectAvatarResponseRollingReleaseGateDryRun.fromJson(json['dryRun'] as bool)
-        : null,
-      'dryRun',
-    ),
-    enabled: sdkRequired<DeleteProjectAvatarResponseRollingReleaseGateEnabled>(
-      json['enabled'] != null
-        ? DeleteProjectAvatarResponseRollingReleaseGateEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
-    windowSize: (json['windowSize'] as num?)?.toDouble(),
-  ), json);
+  factory DeleteProjectAvatarResponseRollingReleaseGate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseRollingReleaseGate(
+            action: sdkRequired<
+                DeleteProjectAvatarResponseRollingReleaseGateAction>(
+              json['action'] != null
+                  ? DeleteProjectAvatarResponseRollingReleaseGateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            checks: sdkRequired<
+                List<DeleteProjectAvatarResponseRollingReleaseGateChecksItem>>(
+              (json['checks'] as List?)
+                  ?.map((e) =>
+                      DeleteProjectAvatarResponseRollingReleaseGateChecksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'checks',
+            ),
+            dryRun: sdkRequired<
+                DeleteProjectAvatarResponseRollingReleaseGateDryRun>(
+              json['dryRun'] != null
+                  ? DeleteProjectAvatarResponseRollingReleaseGateDryRun
+                      .fromJson(json['dryRun'] as bool)
+                  : null,
+              'dryRun',
+            ),
+            enabled: sdkRequired<
+                DeleteProjectAvatarResponseRollingReleaseGateEnabled>(
+              json['enabled'] != null
+                  ? DeleteProjectAvatarResponseRollingReleaseGateEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
+            windowSize: (json['windowSize'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'checks': checks.map((item) => item.toJson()).toList(),
-    'dryRun': dryRun.toJson(),
-    'enabled': enabled.toJson(),
-    if (failureThreshold case final value?) 'failureThreshold': value,
-    if (windowSize case final value?) 'windowSize': value,
-  };
+        'action': action.toJson(),
+        'checks': checks.map((item) => item.toJson()).toList(),
+        'dryRun': dryRun.toJson(),
+        'enabled': enabled.toJson(),
+        if (failureThreshold case final value?) 'failureThreshold': value,
+        if (windowSize case final value?) 'windowSize': value,
+      };
 }
 
 /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
 /// advancement rules. The final stage must always have targetPercentage: 100.
-class DeleteProjectAvatarResponseRollingReleaseStagesItem implements SdkJsonModel {
+class DeleteProjectAvatarResponseRollingReleaseStagesItem
+    implements SdkJsonModel {
   /// Duration in minutes for automatic advancement to the next stage
   final double? duration;
+
   /// Whether to linearly shift traffic over the duration of this stage
-  final DeleteProjectAvatarResponseRollingReleaseStagesItemLinearShift? linearShift;
+  final DeleteProjectAvatarResponseRollingReleaseStagesItemLinearShift?
+      linearShift;
+
   /// Whether or not this stage requires manual approval to proceed
-  final DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval? requireApproval;
+  final DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval?
+      requireApproval;
+
   /// The percentage of traffic to serve to the canary deployment (0-100)
   final double targetPercentage;
 
@@ -132,7 +169,8 @@ class DeleteProjectAvatarResponseRollingReleaseStagesItem implements SdkJsonMode
   DeleteProjectAvatarResponseRollingReleaseStagesItem Function({
     double? duration,
     DeleteProjectAvatarResponseRollingReleaseStagesItemLinearShift? linearShift,
-    DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval? requireApproval,
+    DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval?
+        requireApproval,
     double targetPercentage,
   }) get copyWith => _copyWith;
 
@@ -141,51 +179,74 @@ class DeleteProjectAvatarResponseRollingReleaseStagesItem implements SdkJsonMode
     Object? linearShift = sdkOmittedValue,
     Object? requireApproval = sdkOmittedValue,
     Object? targetPercentage = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseRollingReleaseStagesItem(
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-    linearShift: identical(
-      linearShift,
-      sdkOmittedValue,
-    ) ? this.linearShift : linearShift as DeleteProjectAvatarResponseRollingReleaseStagesItemLinearShift?,
-    requireApproval: identical(
-      requireApproval,
-      sdkOmittedValue,
-    ) ? this.requireApproval : requireApproval as DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval?,
-    targetPercentage: identical(targetPercentage, sdkOmittedValue) ? this.targetPercentage : targetPercentage as double,
-  );
+  }) =>
+      DeleteProjectAvatarResponseRollingReleaseStagesItem(
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as double?,
+        linearShift: identical(
+          linearShift,
+          sdkOmittedValue,
+        )
+            ? this.linearShift
+            : linearShift
+                as DeleteProjectAvatarResponseRollingReleaseStagesItemLinearShift?,
+        requireApproval: identical(
+          requireApproval,
+          sdkOmittedValue,
+        )
+            ? this.requireApproval
+            : requireApproval
+                as DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval?,
+        targetPercentage: identical(targetPercentage, sdkOmittedValue)
+            ? this.targetPercentage
+            : targetPercentage as double,
+      );
 
-  factory DeleteProjectAvatarResponseRollingReleaseStagesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseRollingReleaseStagesItem(
-    duration: (json['duration'] as num?)?.toDouble(),
-    linearShift: json['linearShift'] != null
-      ? DeleteProjectAvatarResponseRollingReleaseStagesItemLinearShift.fromJson(json['linearShift'] as bool)
-      : null,
-    requireApproval: json['requireApproval'] != null
-      ? DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval.fromJson(json['requireApproval'] as bool)
-      : null,
-    targetPercentage: sdkRequired<double>((json['targetPercentage'] as num?)?.toDouble(), 'targetPercentage'),
-  ), json);
+  factory DeleteProjectAvatarResponseRollingReleaseStagesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseRollingReleaseStagesItem(
+            duration: (json['duration'] as num?)?.toDouble(),
+            linearShift: json['linearShift'] != null
+                ? DeleteProjectAvatarResponseRollingReleaseStagesItemLinearShift
+                    .fromJson(json['linearShift'] as bool)
+                : null,
+            requireApproval: json['requireApproval'] != null
+                ? DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval
+                    .fromJson(json['requireApproval'] as bool)
+                : null,
+            targetPercentage: sdkRequired<double>(
+                (json['targetPercentage'] as num?)?.toDouble(),
+                'targetPercentage'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (duration case final value?) 'duration': value,
-    if (linearShift case final value?) 'linearShift': value.toJson(),
-    if (requireApproval case final value?) 'requireApproval': value.toJson(),
-    'targetPercentage': targetPercentage,
-  };
+        if (duration case final value?) 'duration': value,
+        if (linearShift case final value?) 'linearShift': value.toJson(),
+        if (requireApproval case final value?)
+          'requireApproval': value.toJson(),
+        'targetPercentage': targetPercentage,
+      };
 }
 
 /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
 class DeleteProjectAvatarResponseRollingRelease implements SdkJsonModel {
   /// Whether the request served by a canary deployment should return a header indicating a canary was served. Defaults
   /// to `false` when omitted.
-  final DeleteProjectAvatarResponseRollingReleaseCanaryResponseHeader? canaryResponseHeader;
+  final DeleteProjectAvatarResponseRollingReleaseCanaryResponseHeader?
+      canaryResponseHeader;
+
   /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
   /// `enabled: false`.
   final DeleteProjectAvatarResponseRollingReleaseGate? gate;
+
   /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
   /// advancement rules. The final stage must always have targetPercentage: 100.
   final List<DeleteProjectAvatarResponseRollingReleaseStagesItem>? stages;
+
   /// The environment that the release targets, currently only supports production. Adding in case we want to configure
   /// with alias groups or custom environments.
   final String target;
@@ -198,7 +259,8 @@ class DeleteProjectAvatarResponseRollingRelease implements SdkJsonModel {
   });
 
   DeleteProjectAvatarResponseRollingRelease Function({
-    DeleteProjectAvatarResponseRollingReleaseCanaryResponseHeader? canaryResponseHeader,
+    DeleteProjectAvatarResponseRollingReleaseCanaryResponseHeader?
+        canaryResponseHeader,
     DeleteProjectAvatarResponseRollingReleaseGate? gate,
     List<DeleteProjectAvatarResponseRollingReleaseStagesItem>? stages,
     String target,
@@ -209,86 +271,121 @@ class DeleteProjectAvatarResponseRollingRelease implements SdkJsonModel {
     Object? gate = sdkOmittedValue,
     Object? stages = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseRollingRelease(
-    canaryResponseHeader: identical(
-      canaryResponseHeader,
-      sdkOmittedValue,
-    )
-      ? this.canaryResponseHeader
-      : canaryResponseHeader as DeleteProjectAvatarResponseRollingReleaseCanaryResponseHeader?,
-    gate: identical(gate, sdkOmittedValue) ? this.gate : gate as DeleteProjectAvatarResponseRollingReleaseGate?,
-    stages: identical(
-      stages,
-      sdkOmittedValue,
-    ) ? this.stages : stages as List<DeleteProjectAvatarResponseRollingReleaseStagesItem>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseRollingRelease(
+        canaryResponseHeader: identical(
+          canaryResponseHeader,
+          sdkOmittedValue,
+        )
+            ? this.canaryResponseHeader
+            : canaryResponseHeader
+                as DeleteProjectAvatarResponseRollingReleaseCanaryResponseHeader?,
+        gate: identical(gate, sdkOmittedValue)
+            ? this.gate
+            : gate as DeleteProjectAvatarResponseRollingReleaseGate?,
+        stages: identical(
+          stages,
+          sdkOmittedValue,
+        )
+            ? this.stages
+            : stages
+                as List<DeleteProjectAvatarResponseRollingReleaseStagesItem>?,
+        target:
+            identical(target, sdkOmittedValue) ? this.target : target as String,
+      );
 
-  factory DeleteProjectAvatarResponseRollingRelease.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseRollingRelease(
-    canaryResponseHeader: json['canaryResponseHeader'] != null
-      ? DeleteProjectAvatarResponseRollingReleaseCanaryResponseHeader.fromJson(json['canaryResponseHeader'] as bool)
-      : null,
-    gate: json['gate'] != null
-      ? DeleteProjectAvatarResponseRollingReleaseGate.fromJson(json['gate'] as Map<String, dynamic>)
-      : null,
-    stages: (json['stages'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseRollingReleaseStagesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-  ), json);
+  factory DeleteProjectAvatarResponseRollingRelease.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseRollingRelease(
+            canaryResponseHeader: json['canaryResponseHeader'] != null
+                ? DeleteProjectAvatarResponseRollingReleaseCanaryResponseHeader
+                    .fromJson(json['canaryResponseHeader'] as bool)
+                : null,
+            gate: json['gate'] != null
+                ? DeleteProjectAvatarResponseRollingReleaseGate.fromJson(
+                    json['gate'] as Map<String, dynamic>)
+                : null,
+            stages: (json['stages'] as List?)
+                ?.map((e) => DeleteProjectAvatarResponseRollingReleaseStagesItem
+                    .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canaryResponseHeader case final value?) 'canaryResponseHeader': value.toJson(),
-    if (gate case final value?) 'gate': value.toJson(),
-    if (stages case final value?) 'stages': value.map((item) => item.toJson()).toList(),
-    'target': target,
-  };
+        if (canaryResponseHeader case final value?)
+          'canaryResponseHeader': value.toJson(),
+        if (gate case final value?) 'gate': value.toJson(),
+        if (stages case final value?)
+          'stages': value.map((item) => item.toJson()).toList(),
+        'target': target,
+      };
 }
 
 class DeleteProjectAvatarResponseSandbox implements SdkJsonModel {
-  final List<DeleteProjectAvatarResponseSandboxFailoverRegionsItem>? failoverRegions;
+  final List<DeleteProjectAvatarResponseSandboxFailoverRegionsItem>?
+      failoverRegions;
   final DeleteProjectAvatarResponseSandboxRegion? region;
 
   const DeleteProjectAvatarResponseSandbox({this.failoverRegions, this.region});
 
   DeleteProjectAvatarResponseSandbox Function({
-    List<DeleteProjectAvatarResponseSandboxFailoverRegionsItem>? failoverRegions,
+    List<DeleteProjectAvatarResponseSandboxFailoverRegionsItem>?
+        failoverRegions,
     DeleteProjectAvatarResponseSandboxRegion? region,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseSandbox _copyWith({
     Object? failoverRegions = sdkOmittedValue,
     Object? region = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseSandbox(
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    ) ? this.failoverRegions : failoverRegions as List<DeleteProjectAvatarResponseSandboxFailoverRegionsItem>?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as DeleteProjectAvatarResponseSandboxRegion?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseSandbox(
+        failoverRegions: identical(
+          failoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.failoverRegions
+            : failoverRegions
+                as List<DeleteProjectAvatarResponseSandboxFailoverRegionsItem>?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as DeleteProjectAvatarResponseSandboxRegion?,
+      );
 
-  factory DeleteProjectAvatarResponseSandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseSandbox(
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseSandboxFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-    region: json['region'] != null ? DeleteProjectAvatarResponseSandboxRegion.fromJson(json['region'] as String) : null,
-  ), json);
+  factory DeleteProjectAvatarResponseSandbox.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseSandbox(
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseSandboxFailoverRegionsItem
+                        .fromJson(e as String))
+                .toList(),
+            region: json['region'] != null
+                ? DeleteProjectAvatarResponseSandboxRegion.fromJson(
+                    json['region'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-    if (region case final value?) 'region': value.toJson(),
-  };
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+        if (region case final value?) 'region': value.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseSecurityManagedRulesAiBots implements SdkJsonModel {
+class DeleteProjectAvatarResponseSecurityManagedRulesAiBots
+    implements SdkJsonModel {
   final DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction? action;
   final DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive active;
 
-  const DeleteProjectAvatarResponseSecurityManagedRulesAiBots({this.action, required this.active});
+  const DeleteProjectAvatarResponseSecurityManagedRulesAiBots(
+      {this.action, required this.active});
 
   DeleteProjectAvatarResponseSecurityManagedRulesAiBots Function({
     DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction? action,
@@ -298,42 +395,57 @@ class DeleteProjectAvatarResponseSecurityManagedRulesAiBots implements SdkJsonMo
   DeleteProjectAvatarResponseSecurityManagedRulesAiBots _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseSecurityManagedRulesAiBots(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive,
-  );
+  }) =>
+      DeleteProjectAvatarResponseSecurityManagedRulesAiBots(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive,
+      );
 
-  factory DeleteProjectAvatarResponseSecurityManagedRulesAiBots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseSecurityManagedRulesAiBots(
-    action: json['action'] != null
-      ? DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive>(
-      json['active'] != null
-        ? DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseSecurityManagedRulesAiBots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseSecurityManagedRulesAiBots(
+            action: json['action'] != null
+                ? DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive>(
+              json['active'] != null
+                  ? DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseSecurityManagedRulesBotFilter implements SdkJsonModel {
+class DeleteProjectAvatarResponseSecurityManagedRulesBotFilter
+    implements SdkJsonModel {
   final DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction? action;
   final DeleteProjectAvatarResponseSecurityManagedRulesBotFilterActive active;
 
-  const DeleteProjectAvatarResponseSecurityManagedRulesBotFilter({this.action, required this.active});
+  const DeleteProjectAvatarResponseSecurityManagedRulesBotFilter(
+      {this.action, required this.active});
 
   DeleteProjectAvatarResponseSecurityManagedRulesBotFilter Function({
     DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction? action,
@@ -343,42 +455,57 @@ class DeleteProjectAvatarResponseSecurityManagedRulesBotFilter implements SdkJso
   DeleteProjectAvatarResponseSecurityManagedRulesBotFilter _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseSecurityManagedRulesBotFilter(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as DeleteProjectAvatarResponseSecurityManagedRulesBotFilterActive,
-  );
+  }) =>
+      DeleteProjectAvatarResponseSecurityManagedRulesBotFilter(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as DeleteProjectAvatarResponseSecurityManagedRulesBotFilterActive,
+      );
 
-  factory DeleteProjectAvatarResponseSecurityManagedRulesBotFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseSecurityManagedRulesBotFilter(
-    action: json['action'] != null
-      ? DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<DeleteProjectAvatarResponseSecurityManagedRulesBotFilterActive>(
-      json['active'] != null
-        ? DeleteProjectAvatarResponseSecurityManagedRulesBotFilterActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseSecurityManagedRulesBotFilter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseSecurityManagedRulesBotFilter(
+            action: json['action'] != null
+                ? DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                DeleteProjectAvatarResponseSecurityManagedRulesBotFilterActive>(
+              json['active'] != null
+                  ? DeleteProjectAvatarResponseSecurityManagedRulesBotFilterActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseSecurityManagedRulesOwasp implements SdkJsonModel {
+class DeleteProjectAvatarResponseSecurityManagedRulesOwasp
+    implements SdkJsonModel {
   final DeleteProjectAvatarResponseSecurityManagedRulesOwaspAction? action;
   final DeleteProjectAvatarResponseSecurityManagedRulesOwaspActive active;
 
-  const DeleteProjectAvatarResponseSecurityManagedRulesOwasp({this.action, required this.active});
+  const DeleteProjectAvatarResponseSecurityManagedRulesOwasp(
+      {this.action, required this.active});
 
   DeleteProjectAvatarResponseSecurityManagedRulesOwasp Function({
     DeleteProjectAvatarResponseSecurityManagedRulesOwaspAction? action,
@@ -388,42 +515,59 @@ class DeleteProjectAvatarResponseSecurityManagedRulesOwasp implements SdkJsonMod
   DeleteProjectAvatarResponseSecurityManagedRulesOwasp _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseSecurityManagedRulesOwasp(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as DeleteProjectAvatarResponseSecurityManagedRulesOwaspAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as DeleteProjectAvatarResponseSecurityManagedRulesOwaspActive,
-  );
+  }) =>
+      DeleteProjectAvatarResponseSecurityManagedRulesOwasp(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as DeleteProjectAvatarResponseSecurityManagedRulesOwaspAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as DeleteProjectAvatarResponseSecurityManagedRulesOwaspActive,
+      );
 
-  factory DeleteProjectAvatarResponseSecurityManagedRulesOwasp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseSecurityManagedRulesOwasp(
-    action: json['action'] != null
-      ? DeleteProjectAvatarResponseSecurityManagedRulesOwaspAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<DeleteProjectAvatarResponseSecurityManagedRulesOwaspActive>(
-      json['active'] != null
-        ? DeleteProjectAvatarResponseSecurityManagedRulesOwaspActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseSecurityManagedRulesOwasp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseSecurityManagedRulesOwasp(
+            action: json['action'] != null
+                ? DeleteProjectAvatarResponseSecurityManagedRulesOwaspAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                DeleteProjectAvatarResponseSecurityManagedRulesOwaspActive>(
+              json['active'] != null
+                  ? DeleteProjectAvatarResponseSecurityManagedRulesOwaspActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources implements SdkJsonModel {
-  final DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction? action;
-  final DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive active;
+class DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction?
+      action;
+  final DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive
+      active;
 
-  const DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources({this.action, required this.active});
+  const DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources(
+      {this.action, required this.active});
 
   DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources Function({
     DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction? action,
@@ -433,42 +577,59 @@ class DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources implements S
   DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive,
-  );
+  }) =>
+      DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive,
+      );
 
-  factory DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources(
-    action: json['action'] != null
-      ? DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive>(
-      json['active'] != null
-        ? DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseSecurityManagedRulesTrafficSources(
+            action: json['action'] != null
+                ? DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive>(
+              json['active'] != null
+                  ? DeleteProjectAvatarResponseSecurityManagedRulesTrafficSourcesActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset implements SdkJsonModel {
-  final DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetAction? action;
-  final DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetActive active;
+class DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetAction?
+      action;
+  final DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetActive
+      active;
 
-  const DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset({this.action, required this.active});
+  const DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset(
+      {this.action, required this.active});
 
   DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset Function({
     DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetAction? action,
@@ -478,33 +639,46 @@ class DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset implements Sd
   DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetActive,
-  );
+  }) =>
+      DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetActive,
+      );
 
-  factory DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset(
-    action: json['action'] != null
-      ? DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetActive>(
-      json['active'] != null
-        ? DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseSecurityManagedRulesVercelRuleset(
+            action: json['action'] != null
+                ? DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetActive>(
+              json['active'] != null
+                  ? DeleteProjectAvatarResponseSecurityManagedRulesVercelRulesetActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }

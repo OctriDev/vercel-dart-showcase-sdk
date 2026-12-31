@@ -8,27 +8,34 @@ sealed class UpdateSessionNetworkPolicyBodyWithAllowAllow extends SdkUnion {
   const UpdateSessionNetworkPolicyBodyWithAllowAllow();
   factory UpdateSessionNetworkPolicyBodyWithAllowAllow.fromJson(Object? json) {
     if (json is List) {
-      return UpdateSessionNetworkPolicyBodyWithAllowAllowList(json.map((item) => item as String).toList());
+      return UpdateSessionNetworkPolicyBodyWithAllowAllowList(
+          json.map((item) => item as String).toList());
     }
     if (json is Map) {
-      return UpdateSessionNetworkPolicyBodyWithAllowAllowMap(
-        json.map(
-          (key, value) => MapEntry(key as String, (value as List).map((item) => item as Map<String, dynamic>).toList())
-        )
-      );
+      return UpdateSessionNetworkPolicyBodyWithAllowAllowMap(json.map(
+          (key, value) => MapEntry(
+              key as String,
+              (value as List)
+                  .map((item) => item as Map<String, dynamic>)
+                  .toList())));
     }
-    throw FormatException("No variant matched for UpdateSessionNetworkPolicyBodyWithAllowAllow");
+    throw FormatException(
+        "No variant matched for UpdateSessionNetworkPolicyBodyWithAllowAllow");
   }
 }
 
-final class UpdateSessionNetworkPolicyBodyWithAllowAllowList extends UpdateSessionNetworkPolicyBodyWithAllowAllow {
+final class UpdateSessionNetworkPolicyBodyWithAllowAllowList
+    extends UpdateSessionNetworkPolicyBodyWithAllowAllow {
   final List<String> value;
   const UpdateSessionNetworkPolicyBodyWithAllowAllowList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateSessionNetworkPolicyBodyWithAllowAllowMap extends UpdateSessionNetworkPolicyBodyWithAllowAllow {
+final class UpdateSessionNetworkPolicyBodyWithAllowAllowMap
+    extends UpdateSessionNetworkPolicyBodyWithAllowAllow {
   final Map<String, List<Map<String, dynamic>>> value;
   const UpdateSessionNetworkPolicyBodyWithAllowAllowMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

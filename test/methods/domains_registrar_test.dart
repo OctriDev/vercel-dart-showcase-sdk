@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/domains_registrar.dart' as domains_registrar_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/domains_registrar.dart'
+    as domains_registrar_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -13,12 +15,13 @@ void main() {
       final example = MethodExample('buyDomains');
       final actual = await domains_registrar_methods.buyDomains(
         config,
-        domains: (example.argument('domains') as List).map(
-          (element) => BuyDomainsRequestBodyDomainsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        domains: (example.argument('domains') as List)
+            .map((element) => BuyDomainsRequestBodyDomainsItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
         contactInformation: BuyDomainsRequestBodyContactInformation.fromJson(
-          (example.argument('contactInformation') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('contactInformation') as Map)
+                .cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
       );
       example.expectAnswer(actual);
@@ -30,12 +33,13 @@ void main() {
         400,
         () => domains_registrar_methods.buyDomains(
           config,
-          domains: (example.argument('domains') as List).map(
-            (element) => BuyDomainsRequestBodyDomainsItem.fromJson((element as Map).cast<String, dynamic>())
-          ).toList(),
+          domains: (example.argument('domains') as List)
+              .map((element) => BuyDomainsRequestBodyDomainsItem.fromJson(
+                  (element as Map).cast<String, dynamic>()))
+              .toList(),
           contactInformation: BuyDomainsRequestBodyContactInformation.fromJson(
-            (example.argument('contactInformation') as Map).cast<String, dynamic>()
-          ),
+              (example.argument('contactInformation') as Map)
+                  .cast<String, dynamic>()),
           teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         ),
       );
@@ -49,9 +53,10 @@ void main() {
         autoRenew: false,
         years: 1,
         expectedPrice: 0.01,
-        contactInformation: BuySingleDomainRequestBodyContactInformation.fromJson(
-          (example.argument('contactInformation') as Map).cast<String, dynamic>()
-        ),
+        contactInformation:
+            BuySingleDomainRequestBodyContactInformation.fromJson(
+                (example.argument('contactInformation') as Map)
+                    .cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         languageCode: 'languageCode',
       );
@@ -68,9 +73,10 @@ void main() {
           autoRenew: false,
           years: 1,
           expectedPrice: 0.01,
-          contactInformation: BuySingleDomainRequestBodyContactInformation.fromJson(
-            (example.argument('contactInformation') as Map).cast<String, dynamic>()
-          ),
+          contactInformation:
+              BuySingleDomainRequestBodyContactInformation.fromJson(
+                  (example.argument('contactInformation') as Map)
+                      .cast<String, dynamic>()),
           teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
           languageCode: 'languageCode',
         ),
@@ -87,7 +93,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getBulkAvailability answers 400 with its declared error body', () async {
+    test('getBulkAvailability answers 400 with its declared error body',
+        () async {
       final example = MethodExample('getBulkAvailability', '400');
       await example.expectError(
         400,
@@ -133,7 +140,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getContactInfoSchema answers 400 with its declared error body', () async {
+    test('getContactInfoSchema answers 400 with its declared error body',
+        () async {
       final example = MethodExample('getContactInfoSchema', '400');
       await example.expectError(
         400,
@@ -155,7 +163,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getDomainAuthCode answers 400 with its declared error body', () async {
+    test('getDomainAuthCode answers 400 with its declared error body',
+        () async {
       final example = MethodExample('getDomainAuthCode', '400');
       await example.expectError(
         400,
@@ -177,7 +186,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getDomainAvailability answers 400 with its declared error body', () async {
+    test('getDomainAvailability answers 400 with its declared error body',
+        () async {
       final example = MethodExample('getDomainAvailability', '400');
       await example.expectError(
         400,
@@ -191,7 +201,8 @@ void main() {
 
     test('getDomainContactVerification', () async {
       final example = MethodExample('getDomainContactVerification');
-      final actual = await domains_registrar_methods.getDomainContactVerification(
+      final actual =
+          await domains_registrar_methods.getDomainContactVerification(
         config,
         domain: 'domain',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
@@ -199,7 +210,9 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getDomainContactVerification answers 400 with its declared error body', () async {
+    test(
+        'getDomainContactVerification answers 400 with its declared error body',
+        () async {
       final example = MethodExample('getDomainContactVerification', '400');
       await example.expectError(
         400,
@@ -245,7 +258,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getDomainTransferIn answers 400 with its declared error body', () async {
+    test('getDomainTransferIn answers 400 with its declared error body',
+        () async {
       final example = MethodExample('getDomainTransferIn', '400');
       await example.expectError(
         400,
@@ -271,13 +285,15 @@ void main() {
       final example = MethodExample('getOrder', '400');
       await example.expectError(
         400,
-        () => domains_registrar_methods.getOrder(config, orderId: 'order-1', teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l'),
+        () => domains_registrar_methods.getOrder(config,
+            orderId: 'order-1', teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l'),
       );
     });
 
     test('getSupportedTlds', () async {
       final example = MethodExample('getSupportedTlds');
-      final actual = await domains_registrar_methods.getSupportedTlds(config, teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l');
+      final actual = await domains_registrar_methods.getSupportedTlds(config,
+          teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l');
       example.expectAnswer(actual);
     });
 
@@ -285,7 +301,8 @@ void main() {
       final example = MethodExample('getSupportedTlds', '400');
       await example.expectError(
         400,
-        () => domains_registrar_methods.getSupportedTlds(config, teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l'),
+        () => domains_registrar_methods.getSupportedTlds(config,
+            teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l'),
       );
     });
 
@@ -303,7 +320,8 @@ void main() {
       final example = MethodExample('getTld', '400');
       await example.expectError(
         400,
-        () => domains_registrar_methods.getTld(config, tld: 'tld', teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l'),
+        () => domains_registrar_methods.getTld(config,
+            tld: 'tld', teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l'),
       );
     });
 
@@ -340,8 +358,8 @@ void main() {
         expectedPrice: 0.01,
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         contactInformation: RenewDomainRequestBodyContactInformation.fromJson(
-          (example.argument('contactInformation') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('contactInformation') as Map)
+                .cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });
@@ -357,8 +375,8 @@ void main() {
           expectedPrice: 0.01,
           teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
           contactInformation: RenewDomainRequestBodyContactInformation.fromJson(
-            (example.argument('contactInformation') as Map).cast<String, dynamic>()
-          ),
+              (example.argument('contactInformation') as Map)
+                  .cast<String, dynamic>()),
         ),
       );
     });
@@ -394,9 +412,10 @@ void main() {
         autoRenew: false,
         years: 1,
         expectedPrice: 0.01,
-        contactInformation: TransferInDomainRequestBodyContactInformation.fromJson(
-          (example.argument('contactInformation') as Map).cast<String, dynamic>()
-        ),
+        contactInformation:
+            TransferInDomainRequestBodyContactInformation.fromJson(
+                (example.argument('contactInformation') as Map)
+                    .cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
       );
       example.expectAnswer(actual);
@@ -413,9 +432,10 @@ void main() {
           autoRenew: false,
           years: 1,
           expectedPrice: 0.01,
-          contactInformation: TransferInDomainRequestBodyContactInformation.fromJson(
-            (example.argument('contactInformation') as Map).cast<String, dynamic>()
-          ),
+          contactInformation:
+              TransferInDomainRequestBodyContactInformation.fromJson(
+                  (example.argument('contactInformation') as Map)
+                      .cast<String, dynamic>()),
           teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         ),
       );
@@ -430,7 +450,8 @@ void main() {
       );
     });
 
-    test('updateDomainAutoRenew answers 400 with its declared error body', () async {
+    test('updateDomainAutoRenew answers 400 with its declared error body',
+        () async {
       final example = MethodExample('updateDomainAutoRenew', '400');
       await example.expectError(
         400,
@@ -452,7 +473,8 @@ void main() {
       );
     });
 
-    test('updateDomainNameservers answers 400 with its declared error body', () async {
+    test('updateDomainNameservers answers 400 with its declared error body',
+        () async {
       final example = MethodExample('updateDomainNameservers', '400');
       await example.expectError(
         400,

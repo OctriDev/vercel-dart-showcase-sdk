@@ -39,7 +39,6 @@ Future<void> invalidateByTags(ClientConfig config,
       .data;
 }
 
-
 /// Marks cache entries associated with the specified tags as deleted so they are revalidated in the foreground on the
 /// next request. Supply `projectIdOrName` and `tags`, and optionally set `revalidationDeadlineSeconds` or `target`. Use
 /// this operation cautiously: deleting cached entries can send many concurrent requests to the origin; prefer tag
@@ -62,7 +61,8 @@ Future<void> dangerouslyDeleteByTags(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateItems('tags', tags, min: 1, max: 16);
   if (revalidationDeadlineSeconds != null) {
-    validateRange('revalidationDeadlineSeconds', revalidationDeadlineSeconds, min: 0, max: 31536000);
+    validateRange('revalidationDeadlineSeconds', revalidationDeadlineSeconds,
+        min: 0, max: 31536000);
   }
 
   return (await sdkRequest<void>(
@@ -75,7 +75,8 @@ Future<void> dangerouslyDeleteByTags(ClientConfig config,
           },
           body: {
             'tags': tags,
-            'revalidationDeadlineSeconds': SdkUtils.optional(revalidationDeadlineSeconds),
+            'revalidationDeadlineSeconds':
+                SdkUtils.optional(revalidationDeadlineSeconds),
             'target': SdkUtils.optional(target)
           },
           decoder: SdkResponseDecoder.empty,
@@ -83,7 +84,6 @@ Future<void> dangerouslyDeleteByTags(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Invalidates source images, marking them stale so their transformed images are revalidated in the background on the
 /// next request. Use `projectIdOrName` to scope the operation and supply the image sources in `srcImages`. The request
@@ -117,7 +117,6 @@ Future<void> invalidateBySrcImages(ClientConfig config,
       .data;
 }
 
-
 /// Marks cache entries associated with source images as deleted so they are revalidated in the foreground on the next
 /// request. Provide `projectIdOrName` and between 1 and 8 entries in `srcImages`; you can optionally set
 /// `revalidationDeadlineSeconds`. Use this operation cautiously because foreground revalidation can send many
@@ -139,7 +138,8 @@ Future<void> dangerouslyDeleteBySrcImages(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateItems('srcImages', srcImages, min: 1, max: 8);
   if (revalidationDeadlineSeconds != null) {
-    validateRange('revalidationDeadlineSeconds', revalidationDeadlineSeconds, min: 0, max: 31536000);
+    validateRange('revalidationDeadlineSeconds', revalidationDeadlineSeconds,
+        min: 0, max: 31536000);
   }
 
   return (await sdkRequest<void>(
@@ -152,7 +152,8 @@ Future<void> dangerouslyDeleteBySrcImages(ClientConfig config,
           },
           body: {
             'srcImages': srcImages,
-            'revalidationDeadlineSeconds': SdkUtils.optional(revalidationDeadlineSeconds)
+            'revalidationDeadlineSeconds':
+                SdkUtils.optional(revalidationDeadlineSeconds)
           },
           decoder: SdkResponseDecoder.empty,
           operationId: 'dangerouslyDeleteBySrcImages',

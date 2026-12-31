@@ -5,13 +5,17 @@ part of 'user.dart';
 
 // user domain models
 /// The payload of the event, if requested.
-class UserEventPayloadWithNextSkewProtectionAllowedDomains implements SdkJsonModel {
+class UserEventPayloadWithNextSkewProtectionAllowedDomains
+    implements SdkJsonModel {
   /// Required object value serialized in the `next` wire field.
   final UserEventPayloadWithNextSkewProtectionAllowedDomainsNext next;
+
   /// Required object value serialized in the `previous` wire field.
   final UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious previous;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -34,54 +38,77 @@ class UserEventPayloadWithNextSkewProtectionAllowedDomains implements SdkJsonMod
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextSkewProtectionAllowedDomains(
-    next: identical(
-      next,
-      sdkOmittedValue,
-    ) ? this.next : next as UserEventPayloadWithNextSkewProtectionAllowedDomainsNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextSkewProtectionAllowedDomains(
+        next: identical(
+          next,
+          sdkOmittedValue,
+        )
+            ? this.next
+            : next as UserEventPayloadWithNextSkewProtectionAllowedDomainsNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous
+                as UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithNextSkewProtectionAllowedDomains.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextSkewProtectionAllowedDomains(
-    next: sdkRequired<UserEventPayloadWithNextSkewProtectionAllowedDomainsNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextSkewProtectionAllowedDomainsNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithNextSkewProtectionAllowedDomains.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextSkewProtectionAllowedDomains(
+            next: sdkRequired<
+                UserEventPayloadWithNextSkewProtectionAllowedDomainsNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextSkewProtectionAllowedDomainsNext
+                      .fromJson(json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<
+                UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious
+                      .fromJson(json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithChoiceOldSsoProtection implements SdkJsonModel {
   /// Required API value serialized in the `oldSsoProtection` wire field.
-  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection? oldSsoProtection;
+  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection?
+      oldSsoProtection;
+
   /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
+
   /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
+
   /// Required API value serialized in the `ssoProtection` wire field.
   final UserEventPayloadWithChoiceOldSsoProtectionSsoProtection? ssoProtection;
 
@@ -93,7 +120,8 @@ class UserEventPayloadWithChoiceOldSsoProtection implements SdkJsonModel {
   });
 
   UserEventPayloadWithChoiceOldSsoProtection Function({
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection? oldSsoProtection,
+    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection?
+        oldSsoProtection,
     String? projectId,
     String? projectName,
     UserEventPayloadWithChoiceOldSsoProtectionSsoProtection? ssoProtection,
@@ -104,48 +132,68 @@ class UserEventPayloadWithChoiceOldSsoProtection implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? ssoProtection = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceOldSsoProtection(
-    oldSsoProtection: identical(
-      oldSsoProtection,
-      sdkOmittedValue,
-    ) ? this.oldSsoProtection : oldSsoProtection as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    ssoProtection: identical(
-      ssoProtection,
-      sdkOmittedValue,
-    ) ? this.ssoProtection : ssoProtection as UserEventPayloadWithChoiceOldSsoProtectionSsoProtection?,
-  );
+  }) =>
+      UserEventPayloadWithChoiceOldSsoProtection(
+        oldSsoProtection: identical(
+          oldSsoProtection,
+          sdkOmittedValue,
+        )
+            ? this.oldSsoProtection
+            : oldSsoProtection
+                as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        ssoProtection: identical(
+          ssoProtection,
+          sdkOmittedValue,
+        )
+            ? this.ssoProtection
+            : ssoProtection
+                as UserEventPayloadWithChoiceOldSsoProtectionSsoProtection?,
+      );
 
-  factory UserEventPayloadWithChoiceOldSsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceOldSsoProtection(
-    oldSsoProtection: json['oldSsoProtection'] != null
-      ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection.fromJson(json['oldSsoProtection'])
-      : null,
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    ssoProtection: json['ssoProtection'] != null
-      ? UserEventPayloadWithChoiceOldSsoProtectionSsoProtection.fromJson(json['ssoProtection'])
-      : null,
-  ), json);
+  factory UserEventPayloadWithChoiceOldSsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceOldSsoProtection(
+            oldSsoProtection: json['oldSsoProtection'] != null
+                ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection
+                    .fromJson(json['oldSsoProtection'])
+                : null,
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            ssoProtection: json['ssoProtection'] != null
+                ? UserEventPayloadWithChoiceOldSsoProtectionSsoProtection
+                    .fromJson(json['ssoProtection'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'oldSsoProtection': oldSsoProtection?.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    'ssoProtection': ssoProtection?.toJson(),
-  };
+        'oldSsoProtection': oldSsoProtection?.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        'ssoProtection': ssoProtection?.toJson(),
+      };
 }
 
 /// Required object value serialized in the `staticIps` wire field.
-class UserEventPayloadWithNextProjectNextProjectStaticIps implements SdkJsonModel {
+class UserEventPayloadWithNextProjectNextProjectStaticIps
+    implements SdkJsonModel {
   /// Optional `string` value serialized in the `buildRegion` wire field.
   final String? buildRegion;
+
   /// Optional enumerated value serialized in the `builds` wire field.
   final UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds? builds;
+
   /// Required enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled enabled;
+
   /// Optional array value serialized in the `regions` wire field.
   final List<String>? regions;
 
@@ -168,51 +216,71 @@ class UserEventPayloadWithNextProjectNextProjectStaticIps implements SdkJsonMode
     Object? builds = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
     Object? regions = sdkOmittedValue,
-  }) => UserEventPayloadWithNextProjectNextProjectStaticIps(
-    buildRegion: identical(buildRegion, sdkOmittedValue) ? this.buildRegion : buildRegion as String?,
-    builds: identical(
-      builds,
-      sdkOmittedValue,
-    ) ? this.builds : builds as UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithNextProjectNextProjectStaticIps(
+        buildRegion: identical(buildRegion, sdkOmittedValue)
+            ? this.buildRegion
+            : buildRegion as String?,
+        builds: identical(
+          builds,
+          sdkOmittedValue,
+        )
+            ? this.builds
+            : builds
+                as UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds?,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>?,
+      );
 
-  factory UserEventPayloadWithNextProjectNextProjectStaticIps.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectNextProjectStaticIps(
-    buildRegion: json['buildRegion'] as String?,
-    builds: json['builds'] != null
-      ? UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds.fromJson(json['builds'] as bool)
-      : null,
-    enabled: sdkRequired<UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithNextProjectNextProjectStaticIps.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectNextProjectStaticIps(
+            buildRegion: json['buildRegion'] as String?,
+            builds: json['builds'] != null
+                ? UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds
+                    .fromJson(json['builds'] as bool)
+                : null,
+            enabled: sdkRequired<
+                UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            regions:
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildRegion case final value?) 'buildRegion': value,
-    if (builds case final value?) 'builds': value.toJson(),
-    'enabled': enabled.toJson(),
-    if (regions case final value?) 'regions': value,
-  };
+        if (buildRegion case final value?) 'buildRegion': value,
+        if (builds case final value?) 'builds': value.toJson(),
+        'enabled': enabled.toJson(),
+        if (regions case final value?) 'regions': value,
+      };
 }
 
 /// Required object value serialized in the `project` wire field.
 class UserEventPayloadWithNextProjectNextProject implements SdkJsonModel {
   /// Optional `string` value serialized in the `id` wire field.
   final String? id;
+
   /// Required object value serialized in the `staticIps` wire field.
   final UserEventPayloadWithNextProjectNextProjectStaticIps staticIps;
 
-  const UserEventPayloadWithNextProjectNextProject({this.id, required this.staticIps});
+  const UserEventPayloadWithNextProjectNextProject(
+      {this.id, required this.staticIps});
 
   UserEventPayloadWithNextProjectNextProject Function({
     String? id,
@@ -222,30 +290,38 @@ class UserEventPayloadWithNextProjectNextProject implements SdkJsonModel {
   UserEventPayloadWithNextProjectNextProject _copyWith({
     Object? id = sdkOmittedValue,
     Object? staticIps = sdkOmittedValue,
-  }) => UserEventPayloadWithNextProjectNextProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    staticIps: identical(
-      staticIps,
-      sdkOmittedValue,
-    ) ? this.staticIps : staticIps as UserEventPayloadWithNextProjectNextProjectStaticIps,
-  );
+  }) =>
+      UserEventPayloadWithNextProjectNextProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        staticIps: identical(
+          staticIps,
+          sdkOmittedValue,
+        )
+            ? this.staticIps
+            : staticIps as UserEventPayloadWithNextProjectNextProjectStaticIps,
+      );
 
-  factory UserEventPayloadWithNextProjectNextProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectNextProject(
-    id: json['id'] as String?,
-    staticIps: sdkRequired<UserEventPayloadWithNextProjectNextProjectStaticIps>(
-      json['staticIps'] != null ? UserEventPayloadWithNextProjectNextProjectStaticIps.fromJson(
-        json['staticIps'] as Map<String, dynamic>
-      ) : null,
-      'staticIps',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextProjectNextProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectNextProject(
+            id: json['id'] as String?,
+            staticIps: sdkRequired<
+                UserEventPayloadWithNextProjectNextProjectStaticIps>(
+              json['staticIps'] != null
+                  ? UserEventPayloadWithNextProjectNextProjectStaticIps
+                      .fromJson(json['staticIps'] as Map<String, dynamic>)
+                  : null,
+              'staticIps',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (id case final value?) 'id': value,
-    'staticIps': staticIps.toJson(),
-  };
+        if (id case final value?) 'id': value,
+        'staticIps': staticIps.toJson(),
+      };
 }
 
 /// Required object value serialized in the `next` wire field.
@@ -255,40 +331,50 @@ class UserEventPayloadWithNextProjectNext implements SdkJsonModel {
 
   const UserEventPayloadWithNextProjectNext({required this.project});
 
-  UserEventPayloadWithNextProjectNext Function({
-    UserEventPayloadWithNextProjectNextProject project
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithNextProjectNext Function(
+          {UserEventPayloadWithNextProjectNextProject project})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNextProjectNext _copyWith(
-    {Object? project = sdkOmittedValue}
-  ) => UserEventPayloadWithNextProjectNext(
-    project: identical(project, sdkOmittedValue) ? this.project : project as UserEventPayloadWithNextProjectNextProject,
-  );
+          {Object? project = sdkOmittedValue}) =>
+      UserEventPayloadWithNextProjectNext(
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as UserEventPayloadWithNextProjectNextProject,
+      );
 
-  factory UserEventPayloadWithNextProjectNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectNext(
-    project: sdkRequired<UserEventPayloadWithNextProjectNextProject>(
-      json['project'] != null
-        ? UserEventPayloadWithNextProjectNextProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextProjectNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectNext(
+            project: sdkRequired<UserEventPayloadWithNextProjectNextProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithNextProjectNextProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'project': project.toJson(),
-  };
+        'project': project.toJson(),
+      };
 }
 
 /// Required object value serialized in the `staticIps` wire field.
-class UserEventPayloadWithNextProjectPreviousProjectStaticIps implements SdkJsonModel {
+class UserEventPayloadWithNextProjectPreviousProjectStaticIps
+    implements SdkJsonModel {
   /// Optional `string` value serialized in the `buildRegion` wire field.
   final String? buildRegion;
+
   /// Optional enumerated value serialized in the `builds` wire field.
   final UserEventPayloadWithNextProjectPreviousProjectStaticIpsBuilds? builds;
+
   /// Required enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadWithNextProjectPreviousProjectStaticIpsEnabled enabled;
+
   /// Optional array value serialized in the `regions` wire field.
   final List<String>? regions;
 
@@ -311,51 +397,71 @@ class UserEventPayloadWithNextProjectPreviousProjectStaticIps implements SdkJson
     Object? builds = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
     Object? regions = sdkOmittedValue,
-  }) => UserEventPayloadWithNextProjectPreviousProjectStaticIps(
-    buildRegion: identical(buildRegion, sdkOmittedValue) ? this.buildRegion : buildRegion as String?,
-    builds: identical(
-      builds,
-      sdkOmittedValue,
-    ) ? this.builds : builds as UserEventPayloadWithNextProjectPreviousProjectStaticIpsBuilds?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextProjectPreviousProjectStaticIpsEnabled,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithNextProjectPreviousProjectStaticIps(
+        buildRegion: identical(buildRegion, sdkOmittedValue)
+            ? this.buildRegion
+            : buildRegion as String?,
+        builds: identical(
+          builds,
+          sdkOmittedValue,
+        )
+            ? this.builds
+            : builds
+                as UserEventPayloadWithNextProjectPreviousProjectStaticIpsBuilds?,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UserEventPayloadWithNextProjectPreviousProjectStaticIpsEnabled,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>?,
+      );
 
-  factory UserEventPayloadWithNextProjectPreviousProjectStaticIps.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectPreviousProjectStaticIps(
-    buildRegion: json['buildRegion'] as String?,
-    builds: json['builds'] != null
-      ? UserEventPayloadWithNextProjectPreviousProjectStaticIpsBuilds.fromJson(json['builds'] as bool)
-      : null,
-    enabled: sdkRequired<UserEventPayloadWithNextProjectPreviousProjectStaticIpsEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextProjectPreviousProjectStaticIpsEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithNextProjectPreviousProjectStaticIps.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectPreviousProjectStaticIps(
+            buildRegion: json['buildRegion'] as String?,
+            builds: json['builds'] != null
+                ? UserEventPayloadWithNextProjectPreviousProjectStaticIpsBuilds
+                    .fromJson(json['builds'] as bool)
+                : null,
+            enabled: sdkRequired<
+                UserEventPayloadWithNextProjectPreviousProjectStaticIpsEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextProjectPreviousProjectStaticIpsEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            regions:
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildRegion case final value?) 'buildRegion': value,
-    if (builds case final value?) 'builds': value.toJson(),
-    'enabled': enabled.toJson(),
-    if (regions case final value?) 'regions': value,
-  };
+        if (buildRegion case final value?) 'buildRegion': value,
+        if (builds case final value?) 'builds': value.toJson(),
+        'enabled': enabled.toJson(),
+        if (regions case final value?) 'regions': value,
+      };
 }
 
 /// Required object value serialized in the `project` wire field.
 class UserEventPayloadWithNextProjectPreviousProject implements SdkJsonModel {
   /// Optional `string` value serialized in the `id` wire field.
   final String? id;
+
   /// Required object value serialized in the `staticIps` wire field.
   final UserEventPayloadWithNextProjectPreviousProjectStaticIps staticIps;
 
-  const UserEventPayloadWithNextProjectPreviousProject({this.id, required this.staticIps});
+  const UserEventPayloadWithNextProjectPreviousProject(
+      {this.id, required this.staticIps});
 
   UserEventPayloadWithNextProjectPreviousProject Function({
     String? id,
@@ -365,30 +471,39 @@ class UserEventPayloadWithNextProjectPreviousProject implements SdkJsonModel {
   UserEventPayloadWithNextProjectPreviousProject _copyWith({
     Object? id = sdkOmittedValue,
     Object? staticIps = sdkOmittedValue,
-  }) => UserEventPayloadWithNextProjectPreviousProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    staticIps: identical(
-      staticIps,
-      sdkOmittedValue,
-    ) ? this.staticIps : staticIps as UserEventPayloadWithNextProjectPreviousProjectStaticIps,
-  );
+  }) =>
+      UserEventPayloadWithNextProjectPreviousProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        staticIps: identical(
+          staticIps,
+          sdkOmittedValue,
+        )
+            ? this.staticIps
+            : staticIps
+                as UserEventPayloadWithNextProjectPreviousProjectStaticIps,
+      );
 
-  factory UserEventPayloadWithNextProjectPreviousProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectPreviousProject(
-    id: json['id'] as String?,
-    staticIps: sdkRequired<UserEventPayloadWithNextProjectPreviousProjectStaticIps>(
-      json['staticIps'] != null ? UserEventPayloadWithNextProjectPreviousProjectStaticIps.fromJson(
-        json['staticIps'] as Map<String, dynamic>
-      ) : null,
-      'staticIps',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextProjectPreviousProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectPreviousProject(
+            id: json['id'] as String?,
+            staticIps: sdkRequired<
+                UserEventPayloadWithNextProjectPreviousProjectStaticIps>(
+              json['staticIps'] != null
+                  ? UserEventPayloadWithNextProjectPreviousProjectStaticIps
+                      .fromJson(json['staticIps'] as Map<String, dynamic>)
+                  : null,
+              'staticIps',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (id case final value?) 'id': value,
-    'staticIps': staticIps.toJson(),
-  };
+        if (id case final value?) 'id': value,
+        'staticIps': staticIps.toJson(),
+      };
 }
 
 /// Required object value serialized in the `previous` wire field.
@@ -398,43 +513,53 @@ class UserEventPayloadWithNextProjectPrevious implements SdkJsonModel {
 
   const UserEventPayloadWithNextProjectPrevious({required this.project});
 
-  UserEventPayloadWithNextProjectPrevious Function({
-    UserEventPayloadWithNextProjectPreviousProject project
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithNextProjectPrevious Function(
+          {UserEventPayloadWithNextProjectPreviousProject project})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNextProjectPrevious _copyWith(
-    {Object? project = sdkOmittedValue}
-  ) => UserEventPayloadWithNextProjectPrevious(
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as UserEventPayloadWithNextProjectPreviousProject,
-  );
+          {Object? project = sdkOmittedValue}) =>
+      UserEventPayloadWithNextProjectPrevious(
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project as UserEventPayloadWithNextProjectPreviousProject,
+      );
 
-  factory UserEventPayloadWithNextProjectPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectPrevious(
-    project: sdkRequired<UserEventPayloadWithNextProjectPreviousProject>(
-      json['project'] != null
-        ? UserEventPayloadWithNextProjectPreviousProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextProjectPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectPrevious(
+            project:
+                sdkRequired<UserEventPayloadWithNextProjectPreviousProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithNextProjectPreviousProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'project': project.toJson(),
-  };
+        'project': project.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithNextProject implements SdkJsonModel {
   /// Required object value serialized in the `next` wire field.
   final UserEventPayloadWithNextProjectNext next;
+
   /// Required object value serialized in the `previous` wire field.
   final UserEventPayloadWithNextProjectPrevious previous;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -457,37 +582,54 @@ class UserEventPayloadWithNextProject implements SdkJsonModel {
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextProject(
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextProjectNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextProjectPrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextProject(
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextProjectNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous as UserEventPayloadWithNextProjectPrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
   factory UserEventPayloadWithNextProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProject(
-    next: sdkRequired<UserEventPayloadWithNextProjectNext>(
-      json['next'] != null ? UserEventPayloadWithNextProjectNext.fromJson(json['next'] as Map<String, dynamic>) : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextProjectPrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextProjectPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProject(
+            next: sdkRequired<UserEventPayloadWithNextProjectNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextProjectNext.fromJson(
+                      json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<UserEventPayloadWithNextProjectPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextProjectPrevious.fromJson(
+                      json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }

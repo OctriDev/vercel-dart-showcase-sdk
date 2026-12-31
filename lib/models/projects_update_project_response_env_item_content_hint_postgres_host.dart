@@ -4,11 +4,13 @@
 part of 'projects_update_project.dart';
 
 // projects_update_project domain models
-class UpdateProjectResponseEnvItemContentHintPostgresHost implements SdkJsonModel {
+class UpdateProjectResponseEnvItemContentHintPostgresHost
+    implements SdkJsonModel {
   final String storeId;
   final UpdateProjectResponseEnvItemContentHintPostgresHostType type;
 
-  const UpdateProjectResponseEnvItemContentHintPostgresHost({required this.storeId, required this.type});
+  const UpdateProjectResponseEnvItemContentHintPostgresHost(
+      {required this.storeId, required this.type});
 
   UpdateProjectResponseEnvItemContentHintPostgresHost Function({
     String storeId,
@@ -18,37 +20,49 @@ class UpdateProjectResponseEnvItemContentHintPostgresHost implements SdkJsonMode
   UpdateProjectResponseEnvItemContentHintPostgresHost _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseEnvItemContentHintPostgresHost(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectResponseEnvItemContentHintPostgresHostType,
-  );
+  }) =>
+      UpdateProjectResponseEnvItemContentHintPostgresHost(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as UpdateProjectResponseEnvItemContentHintPostgresHostType,
+      );
 
-  factory UpdateProjectResponseEnvItemContentHintPostgresHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseEnvItemContentHintPostgresHost(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateProjectResponseEnvItemContentHintPostgresHostType>(
-      json['type'] != null
-        ? UpdateProjectResponseEnvItemContentHintPostgresHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseEnvItemContentHintPostgresHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseEnvItemContentHintPostgresHost(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateProjectResponseEnvItemContentHintPostgresHostType>(
+              json['type'] != null
+                  ? UpdateProjectResponseEnvItemContentHintPostgresHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateProjectResponseEnvItemContentHintPostgresPassword implements SdkJsonModel {
+class UpdateProjectResponseEnvItemContentHintPostgresPassword
+    implements SdkJsonModel {
   final String storeId;
   final UpdateProjectResponseEnvItemContentHintPostgresPasswordType type;
 
-  const UpdateProjectResponseEnvItemContentHintPostgresPassword({required this.storeId, required this.type});
+  const UpdateProjectResponseEnvItemContentHintPostgresPassword(
+      {required this.storeId, required this.type});
 
   UpdateProjectResponseEnvItemContentHintPostgresPassword Function({
     String storeId,
@@ -58,37 +72,50 @@ class UpdateProjectResponseEnvItemContentHintPostgresPassword implements SdkJson
   UpdateProjectResponseEnvItemContentHintPostgresPassword _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseEnvItemContentHintPostgresPassword(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectResponseEnvItemContentHintPostgresPasswordType,
-  );
+  }) =>
+      UpdateProjectResponseEnvItemContentHintPostgresPassword(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateProjectResponseEnvItemContentHintPostgresPasswordType,
+      );
 
-  factory UpdateProjectResponseEnvItemContentHintPostgresPassword.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseEnvItemContentHintPostgresPassword(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateProjectResponseEnvItemContentHintPostgresPasswordType>(
-      json['type'] != null
-        ? UpdateProjectResponseEnvItemContentHintPostgresPasswordType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseEnvItemContentHintPostgresPassword.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseEnvItemContentHintPostgresPassword(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateProjectResponseEnvItemContentHintPostgresPasswordType>(
+              json['type'] != null
+                  ? UpdateProjectResponseEnvItemContentHintPostgresPasswordType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateProjectResponseEnvItemContentHintPostgresDatabase implements SdkJsonModel {
+class UpdateProjectResponseEnvItemContentHintPostgresDatabase
+    implements SdkJsonModel {
   final String storeId;
   final UpdateProjectResponseEnvItemContentHintPostgresDatabaseType type;
 
-  const UpdateProjectResponseEnvItemContentHintPostgresDatabase({required this.storeId, required this.type});
+  const UpdateProjectResponseEnvItemContentHintPostgresDatabase(
+      {required this.storeId, required this.type});
 
   UpdateProjectResponseEnvItemContentHintPostgresDatabase Function({
     String storeId,
@@ -98,37 +125,50 @@ class UpdateProjectResponseEnvItemContentHintPostgresDatabase implements SdkJson
   UpdateProjectResponseEnvItemContentHintPostgresDatabase _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseEnvItemContentHintPostgresDatabase(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectResponseEnvItemContentHintPostgresDatabaseType,
-  );
+  }) =>
+      UpdateProjectResponseEnvItemContentHintPostgresDatabase(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateProjectResponseEnvItemContentHintPostgresDatabaseType,
+      );
 
-  factory UpdateProjectResponseEnvItemContentHintPostgresDatabase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseEnvItemContentHintPostgresDatabase(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateProjectResponseEnvItemContentHintPostgresDatabaseType>(
-      json['type'] != null
-        ? UpdateProjectResponseEnvItemContentHintPostgresDatabaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseEnvItemContentHintPostgresDatabase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseEnvItemContentHintPostgresDatabase(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateProjectResponseEnvItemContentHintPostgresDatabaseType>(
+              json['type'] != null
+                  ? UpdateProjectResponseEnvItemContentHintPostgresDatabaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl implements SdkJsonModel {
+class UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl
+    implements SdkJsonModel {
   final String storeId;
   final UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslType type;
 
-  const UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl({required this.storeId, required this.type});
+  const UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl(
+      {required this.storeId, required this.type});
 
   UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl Function({
     String storeId,
@@ -138,33 +178,45 @@ class UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl implements SdkJson
   UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslType,
-  );
+  }) =>
+      UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslType,
+      );
 
-  factory UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslType>(
-      json['type'] != null
-        ? UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslType>(
+              json['type'] != null
+                  ? UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret implements SdkJsonModel {
+class UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret
+    implements SdkJsonModel {
   final String integrationConfigurationId;
   final String integrationId;
   final String integrationProductId;
@@ -193,55 +245,77 @@ class UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret implements S
     Object? integrationProductId = sdkOmittedValue,
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret(
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductId: identical(
-      integrationProductId,
-      sdkOmittedValue,
-    ) ? this.integrationProductId : integrationProductId as String,
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretType,
-  );
+  }) =>
+      UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret(
+        integrationConfigurationId: identical(
+          integrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationId
+            : integrationConfigurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        integrationProductId: identical(
+          integrationProductId,
+          sdkOmittedValue,
+        )
+            ? this.integrationProductId
+            : integrationProductId as String,
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretType,
+      );
 
-  factory UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret(
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductId: sdkRequired<String>(json['integrationProductId'] as String?, 'integrationProductId'),
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretType>(
-      json['type'] != null
-        ? UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret(
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductId: sdkRequired<String>(
+                json['integrationProductId'] as String?,
+                'integrationProductId'),
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretType>(
+              json['type'] != null
+                  ? UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'integrationProductId': integrationProductId,
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'integrationProductId': integrationProductId,
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateProjectResponseEnvItemContentHintFlagsConnectionString implements SdkJsonModel {
+class UpdateProjectResponseEnvItemContentHintFlagsConnectionString
+    implements SdkJsonModel {
   final String projectId;
   final UpdateProjectResponseEnvItemContentHintFlagsConnectionStringType type;
 
-  const UpdateProjectResponseEnvItemContentHintFlagsConnectionString({required this.projectId, required this.type});
+  const UpdateProjectResponseEnvItemContentHintFlagsConnectionString(
+      {required this.projectId, required this.type});
 
   UpdateProjectResponseEnvItemContentHintFlagsConnectionString Function({
     String projectId,
@@ -251,30 +325,42 @@ class UpdateProjectResponseEnvItemContentHintFlagsConnectionString implements Sd
   UpdateProjectResponseEnvItemContentHintFlagsConnectionString _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseEnvItemContentHintFlagsConnectionString(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectResponseEnvItemContentHintFlagsConnectionStringType,
-  );
+  }) =>
+      UpdateProjectResponseEnvItemContentHintFlagsConnectionString(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateProjectResponseEnvItemContentHintFlagsConnectionStringType,
+      );
 
-  factory UpdateProjectResponseEnvItemContentHintFlagsConnectionString.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseEnvItemContentHintFlagsConnectionString(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    type: sdkRequired<UpdateProjectResponseEnvItemContentHintFlagsConnectionStringType>(
-      json['type'] != null
-        ? UpdateProjectResponseEnvItemContentHintFlagsConnectionStringType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseEnvItemContentHintFlagsConnectionString.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseEnvItemContentHintFlagsConnectionString(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            type: sdkRequired<
+                UpdateProjectResponseEnvItemContentHintFlagsConnectionStringType>(
+              json['type'] != null
+                  ? UpdateProjectResponseEnvItemContentHintFlagsConnectionStringType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class UpdateProjectResponseEnvItemContentHint extends SdkUnion {
@@ -282,272 +368,339 @@ sealed class UpdateProjectResponseEnvItemContentHint extends SdkUnion {
   factory UpdateProjectResponseEnvItemContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = UpdateProjectResponseEnvItemContentHintRedisUrl.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintRedisUrl.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UpdateProjectResponseEnvItemContentHintRedisUrlModel(value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintRedisRestApiUrl.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintRedisRestApiUrl.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintRedisRestApiUrlModel(value);
+          return UpdateProjectResponseEnvItemContentHintRedisRestApiUrlModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintRedisRestApiToken.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintRedisRestApiToken.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintRedisRestApiTokenModel(value);
+          return UpdateProjectResponseEnvItemContentHintRedisRestApiTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyToken
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(value);
+          return UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintBlobReadWriteToken.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintBlobReadWriteToken.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenModel(value);
+          return UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintBlobStoreId.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintBlobStoreId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UpdateProjectResponseEnvItemContentHintBlobStoreIdModel(value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKey
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyModel(value);
+          return UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintPostgresUrl.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintPostgresUrl.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UpdateProjectResponseEnvItemContentHintPostgresUrlModel(value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintPostgresUrlNonPooling
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingModel(value);
+          return UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintPostgresPrismaUrl.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlModel(value);
+          return UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintPostgresUser.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintPostgresUser.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintPostgresUserModel(value);
+          return UpdateProjectResponseEnvItemContentHintPostgresUserModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintPostgresHost.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintPostgresHost.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintPostgresHostModel(value);
+          return UpdateProjectResponseEnvItemContentHintPostgresHostModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintPostgresPassword.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintPostgresPassword.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintPostgresPasswordModel(value);
+          return UpdateProjectResponseEnvItemContentHintPostgresPasswordModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintPostgresDatabase.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintPostgresDatabase.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintPostgresDatabaseModel(value);
+          return UpdateProjectResponseEnvItemContentHintPostgresDatabaseModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslModel(value);
+          return UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretModel(value);
+          return UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectResponseEnvItemContentHintFlagsConnectionString.fromJson(json);
+        final value =
+            UpdateProjectResponseEnvItemContentHintFlagsConnectionString
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseEnvItemContentHintFlagsConnectionStringModel(value);
+          return UpdateProjectResponseEnvItemContentHintFlagsConnectionStringModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return UpdateProjectResponseEnvItemContentHintRedisUrlModel(
-        UpdateProjectResponseEnvItemContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintRedisUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintRedisRestApiUrlModel(
-        UpdateProjectResponseEnvItemContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintRedisRestApiUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintRedisRestApiTokenModel(
-        UpdateProjectResponseEnvItemContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintRedisRestApiToken.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
-        UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyToken
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenModel(
-        UpdateProjectResponseEnvItemContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintBlobReadWriteToken.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintBlobStoreIdModel(
-        UpdateProjectResponseEnvItemContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintBlobStoreId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyModel(
-        UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintPostgresUrlModel(
-        UpdateProjectResponseEnvItemContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintPostgresUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingModel(
-        UpdateProjectResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlModel(
-        UpdateProjectResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintPostgresPrismaUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintPostgresUserModel(
-        UpdateProjectResponseEnvItemContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintPostgresUser.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintPostgresHostModel(
-        UpdateProjectResponseEnvItemContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintPostgresHost.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintPostgresPasswordModel(
-        UpdateProjectResponseEnvItemContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintPostgresPassword.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintPostgresDatabaseModel(
-        UpdateProjectResponseEnvItemContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintPostgresDatabase.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintPostgresUrlNoSslModel(
-        UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintIntegrationStoreSecretModel(
-        UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintIntegrationStoreSecret
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectResponseEnvItemContentHintFlagsConnectionStringModel(
-        UpdateProjectResponseEnvItemContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectResponseEnvItemContentHintFlagsConnectionString.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateProjectResponseEnvItemContentHint");
+    throw FormatException(
+        "No variant matched for UpdateProjectResponseEnvItemContentHint");
   }
 }
 
-final class UpdateProjectResponseEnvItemContentHintRedisUrlModel extends UpdateProjectResponseEnvItemContentHint {
+final class UpdateProjectResponseEnvItemContentHintRedisUrlModel
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintRedisUrl value;
   const UpdateProjectResponseEnvItemContentHintRedisUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseEnvItemContentHintRedisRestApiUrlModel
-  extends UpdateProjectResponseEnvItemContentHint {
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintRedisRestApiUrl value;
   const UpdateProjectResponseEnvItemContentHintRedisRestApiUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseEnvItemContentHintRedisRestApiTokenModel
-  extends UpdateProjectResponseEnvItemContentHint {
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintRedisRestApiToken value;
-  const UpdateProjectResponseEnvItemContentHintRedisRestApiTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateProjectResponseEnvItemContentHintRedisRestApiTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel
-  extends UpdateProjectResponseEnvItemContentHint {
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyToken value;
-  const UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenModel
-  extends UpdateProjectResponseEnvItemContentHint {
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintBlobReadWriteToken value;
-  const UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseEnvItemContentHintBlobStoreIdModel extends UpdateProjectResponseEnvItemContentHint {
+final class UpdateProjectResponseEnvItemContentHintBlobStoreIdModel
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintBlobStoreId value;
   const UpdateProjectResponseEnvItemContentHintBlobStoreIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyModel
-  extends UpdateProjectResponseEnvItemContentHint {
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKey value;
-  const UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseEnvItemContentHintPostgresUrlModel extends UpdateProjectResponseEnvItemContentHint {
+final class UpdateProjectResponseEnvItemContentHintPostgresUrlModel
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintPostgresUrl value;
   const UpdateProjectResponseEnvItemContentHintPostgresUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingModel
-  extends UpdateProjectResponseEnvItemContentHint {
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintPostgresUrlNonPooling value;
-  const UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlModel
-  extends UpdateProjectResponseEnvItemContentHint {
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintPostgresPrismaUrl value;
-  const UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseEnvItemContentHintPostgresUserModel extends UpdateProjectResponseEnvItemContentHint {
+final class UpdateProjectResponseEnvItemContentHintPostgresUserModel
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintPostgresUser value;
   const UpdateProjectResponseEnvItemContentHintPostgresUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseEnvItemContentHintPostgresHostModel extends UpdateProjectResponseEnvItemContentHint {
+final class UpdateProjectResponseEnvItemContentHintPostgresHostModel
+    extends UpdateProjectResponseEnvItemContentHint {
   final UpdateProjectResponseEnvItemContentHintPostgresHost value;
   const UpdateProjectResponseEnvItemContentHintPostgresHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

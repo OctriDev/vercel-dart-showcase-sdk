@@ -7,47 +7,71 @@ part of 'user.dart';
 /// The payload of the event, if requested.
 class UserEventPayloadWithApplyToAllCustomEnvironments implements SdkJsonModel {
   /// whether or not this env varible applies to custom environments
-  final UserEventPayloadWithApplyToAllCustomEnvironmentsApplyToAllCustomEnvironments? applyToAllCustomEnvironments;
+  final UserEventPayloadWithApplyToAllCustomEnvironmentsApplyToAllCustomEnvironments?
+      applyToAllCustomEnvironments;
+
   /// A user provided comment that describes what this Shared Env Var is for.
   final String? comment;
+
   /// The date when the Shared Env Var was created.
   final String? created;
+
   /// Timestamp for when the Shared Env Var was created.
   final double? createdAt;
+
   /// The unique identifier of the user who created the Shared Env Var.
   final String? createdBy;
+
   /// The custom environment IDs that this Shared Env Var is scoped to.
   final List<String>? customEnvironmentIds;
+
   /// whether or not this env variable is decrypted
   final UserEventPayloadWithApplyToAllCustomEnvironmentsDecrypted? decrypted;
+
   /// Timestamp for when the Shared Env Var was (soft) deleted.
   final double? deletedAt;
+
   /// The unique identifier of the user who deleted the Shared Env Var.
   final String? deletedBy;
+
   /// The unique identifier of the Shared Env Var.
   final String? id;
+
   /// The name of the Shared Env Var.
   final String? key;
+
   /// The last editor full name or username.
   final String? lastEditedByDisplayName;
+
   /// Optional API value serialized in the `lastEditedByPrincipal` wire field.
-  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal? lastEditedByPrincipal;
+  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal?
+      lastEditedByPrincipal;
+
   /// The unique identifier of the owner (team) the Shared Env Var was created for.
   final String? ownerId;
+
   /// The unique identifiers of the projects which the Shared Env Var is linked to.
   final List<String>? projectId;
+
   /// environments this env variable targets
-  final List<UserEventPayloadWithApplyToAllCustomEnvironmentsTargetItem>? target;
+  final List<UserEventPayloadWithApplyToAllCustomEnvironmentsTargetItem>?
+      target;
+
   /// The type of this cosmos doc instance, if blank, assume secret.
   final UserEventPayloadWithApplyToAllCustomEnvironmentsType? type;
+
   /// Timestamp for when the Shared Env Var was last updated.
   final double? updatedAt;
+
   /// The unique identifier of the user who last updated the Shared Env Var.
   final String? updatedBy;
+
   /// The value of the Shared Env Var.
   final String? value;
+
   /// Optional `string` value serialized in the `ipAddress` wire field.
   final String? ipAddress;
+
   /// Optional array value serialized in the `projectNames` wire field.
   final List<String>? projectNames;
 
@@ -77,7 +101,8 @@ class UserEventPayloadWithApplyToAllCustomEnvironments implements SdkJsonModel {
   });
 
   UserEventPayloadWithApplyToAllCustomEnvironments Function({
-    UserEventPayloadWithApplyToAllCustomEnvironmentsApplyToAllCustomEnvironments? applyToAllCustomEnvironments,
+    UserEventPayloadWithApplyToAllCustomEnvironmentsApplyToAllCustomEnvironments?
+        applyToAllCustomEnvironments,
     String? comment,
     String? created,
     double? createdAt,
@@ -89,7 +114,8 @@ class UserEventPayloadWithApplyToAllCustomEnvironments implements SdkJsonModel {
     String? id,
     String? key,
     String? lastEditedByDisplayName,
-    UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal? lastEditedByPrincipal,
+    UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal?
+        lastEditedByPrincipal,
     String? ownerId,
     List<String>? projectId,
     List<UserEventPayloadWithApplyToAllCustomEnvironmentsTargetItem>? target,
@@ -124,129 +150,194 @@ class UserEventPayloadWithApplyToAllCustomEnvironments implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? ipAddress = sdkOmittedValue,
     Object? projectNames = sdkOmittedValue,
-  }) => UserEventPayloadWithApplyToAllCustomEnvironments(
-    applyToAllCustomEnvironments: identical(
-      applyToAllCustomEnvironments,
-      sdkOmittedValue,
-    )
-      ? this.applyToAllCustomEnvironments
-      : applyToAllCustomEnvironments as UserEventPayloadWithApplyToAllCustomEnvironmentsApplyToAllCustomEnvironments?,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    created: identical(created, sdkOmittedValue) ? this.created : created as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as UserEventPayloadWithApplyToAllCustomEnvironmentsDecrypted?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deletedBy: identical(deletedBy, sdkOmittedValue) ? this.deletedBy : deletedBy as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    lastEditedByDisplayName: identical(
-      lastEditedByDisplayName,
-      sdkOmittedValue,
-    ) ? this.lastEditedByDisplayName : lastEditedByDisplayName as String?,
-    lastEditedByPrincipal: identical(
-      lastEditedByPrincipal,
-      sdkOmittedValue,
-    )
-      ? this.lastEditedByPrincipal
-      : lastEditedByPrincipal as UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as List<String>?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as List<UserEventPayloadWithApplyToAllCustomEnvironmentsTargetItem>?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPayloadWithApplyToAllCustomEnvironmentsType?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-    ipAddress: identical(ipAddress, sdkOmittedValue) ? this.ipAddress : ipAddress as String?,
-    projectNames: identical(projectNames, sdkOmittedValue) ? this.projectNames : projectNames as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithApplyToAllCustomEnvironments(
+        applyToAllCustomEnvironments: identical(
+          applyToAllCustomEnvironments,
+          sdkOmittedValue,
+        )
+            ? this.applyToAllCustomEnvironments
+            : applyToAllCustomEnvironments
+                as UserEventPayloadWithApplyToAllCustomEnvironmentsApplyToAllCustomEnvironments?,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted
+                as UserEventPayloadWithApplyToAllCustomEnvironmentsDecrypted?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deletedBy: identical(deletedBy, sdkOmittedValue)
+            ? this.deletedBy
+            : deletedBy as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        lastEditedByDisplayName: identical(
+          lastEditedByDisplayName,
+          sdkOmittedValue,
+        )
+            ? this.lastEditedByDisplayName
+            : lastEditedByDisplayName as String?,
+        lastEditedByPrincipal: identical(
+          lastEditedByPrincipal,
+          sdkOmittedValue,
+        )
+            ? this.lastEditedByPrincipal
+            : lastEditedByPrincipal
+                as UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as List<String>?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target as List<
+                UserEventPayloadWithApplyToAllCustomEnvironmentsTargetItem>?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPayloadWithApplyToAllCustomEnvironmentsType?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+        ipAddress: identical(ipAddress, sdkOmittedValue)
+            ? this.ipAddress
+            : ipAddress as String?,
+        projectNames: identical(projectNames, sdkOmittedValue)
+            ? this.projectNames
+            : projectNames as List<String>?,
+      );
 
-  factory UserEventPayloadWithApplyToAllCustomEnvironments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithApplyToAllCustomEnvironments(
-    applyToAllCustomEnvironments: json['applyToAllCustomEnvironments'] != null
-      ? UserEventPayloadWithApplyToAllCustomEnvironmentsApplyToAllCustomEnvironments.fromJson(
-      json['applyToAllCustomEnvironments'] as bool
-    ) : null,
-    comment: json['comment'] as String?,
-    created: json['created'] as String?,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? UserEventPayloadWithApplyToAllCustomEnvironmentsDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deletedBy: json['deletedBy'] as String?,
-    id: json['id'] as String?,
-    key: json['key'] as String?,
-    lastEditedByDisplayName: json['lastEditedByDisplayName'] as String?,
-    lastEditedByPrincipal: json['lastEditedByPrincipal'] != null
-      ? UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal.fromJson(json['lastEditedByPrincipal'])
-      : null,
-    ownerId: json['ownerId'] as String?,
-    projectId: (json['projectId'] as List?)?.map((e) => e as String).toList(),
-    target: (json['target'] as List?)?.map(
-      (e) => UserEventPayloadWithApplyToAllCustomEnvironmentsTargetItem.fromJson(e as String)
-    ).toList(),
-    type: json['type'] != null
-      ? UserEventPayloadWithApplyToAllCustomEnvironmentsType.fromJson(json['type'] as String)
-      : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: json['value'] as String?,
-    ipAddress: json['ipAddress'] as String?,
-    projectNames: (json['projectNames'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithApplyToAllCustomEnvironments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithApplyToAllCustomEnvironments(
+            applyToAllCustomEnvironments: json[
+                        'applyToAllCustomEnvironments'] !=
+                    null
+                ? UserEventPayloadWithApplyToAllCustomEnvironmentsApplyToAllCustomEnvironments
+                    .fromJson(json['applyToAllCustomEnvironments'] as bool)
+                : null,
+            comment: json['comment'] as String?,
+            created: json['created'] as String?,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? UserEventPayloadWithApplyToAllCustomEnvironmentsDecrypted
+                    .fromJson(json['decrypted'] as bool)
+                : null,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deletedBy: json['deletedBy'] as String?,
+            id: json['id'] as String?,
+            key: json['key'] as String?,
+            lastEditedByDisplayName: json['lastEditedByDisplayName'] as String?,
+            lastEditedByPrincipal: json['lastEditedByPrincipal'] != null
+                ? UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal
+                    .fromJson(json['lastEditedByPrincipal'])
+                : null,
+            ownerId: json['ownerId'] as String?,
+            projectId:
+                (json['projectId'] as List?)?.map((e) => e as String).toList(),
+            target: (json['target'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithApplyToAllCustomEnvironmentsTargetItem
+                        .fromJson(e as String))
+                .toList(),
+            type: json['type'] != null
+                ? UserEventPayloadWithApplyToAllCustomEnvironmentsType.fromJson(
+                    json['type'] as String)
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: json['value'] as String?,
+            ipAddress: json['ipAddress'] as String?,
+            projectNames: (json['projectNames'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (applyToAllCustomEnvironments case final value?) 'applyToAllCustomEnvironments': value.toJson(),
-    if (comment case final value?) 'comment': value,
-    if (created case final value?) 'created': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (deletedAt case final value?) 'deletedAt': value,
-    if (deletedBy case final value?) 'deletedBy': value,
-    if (id case final value?) 'id': value,
-    if (key case final value?) 'key': value,
-    if (lastEditedByDisplayName case final value?) 'lastEditedByDisplayName': value,
-    if (lastEditedByPrincipal case final value?) 'lastEditedByPrincipal': value.toJson(),
-    if (ownerId case final value?) 'ownerId': value,
-    if (projectId case final value?) 'projectId': value,
-    if (target case final value?) 'target': value.map((item) => item.toJson()).toList(),
-    if (type case final value?) 'type': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    if (value case final value?) 'value': value,
-    if (ipAddress case final value?) 'ipAddress': value,
-    if (projectNames case final value?) 'projectNames': value,
-  };
+        if (applyToAllCustomEnvironments case final value?)
+          'applyToAllCustomEnvironments': value.toJson(),
+        if (comment case final value?) 'comment': value,
+        if (created case final value?) 'created': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (deletedAt case final value?) 'deletedAt': value,
+        if (deletedBy case final value?) 'deletedBy': value,
+        if (id case final value?) 'id': value,
+        if (key case final value?) 'key': value,
+        if (lastEditedByDisplayName case final value?)
+          'lastEditedByDisplayName': value,
+        if (lastEditedByPrincipal case final value?)
+          'lastEditedByPrincipal': value.toJson(),
+        if (ownerId case final value?) 'ownerId': value,
+        if (projectId case final value?) 'projectId': value,
+        if (target case final value?)
+          'target': value.map((item) => item.toJson()).toList(),
+        if (type case final value?) 'type': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        if (value case final value?) 'value': value,
+        if (ipAddress case final value?) 'ipAddress': value,
+        if (projectNames case final value?) 'projectNames': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithEnvId implements SdkJsonModel {
   /// Required `string` value serialized in the `envId` wire field.
   final String envId;
+
   /// Required `string` value serialized in the `envKey` wire field.
   final String envKey;
+
   /// Required `string` value serialized in the `organizationId` wire field.
   final String organizationId;
+
   /// Required `string` value serialized in the `provider` wire field.
   final String provider;
+
   /// Required `string` value serialized in the `repository` wire field.
   final String repository;
+
   /// Required array value serialized in the `target` wire field.
   final List<UserEventPayloadWithEnvIdTargetItem> target;
 
@@ -275,78 +366,118 @@ class UserEventPayloadWithEnvId implements SdkJsonModel {
     Object? provider = sdkOmittedValue,
     Object? repository = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UserEventPayloadWithEnvId(
-    envId: identical(envId, sdkOmittedValue) ? this.envId : envId as String,
-    envKey: identical(envKey, sdkOmittedValue) ? this.envKey : envKey as String,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as String,
-    repository: identical(repository, sdkOmittedValue) ? this.repository : repository as String,
-    target: identical(target, sdkOmittedValue) ? this.target : target as List<UserEventPayloadWithEnvIdTargetItem>,
-  );
+  }) =>
+      UserEventPayloadWithEnvId(
+        envId: identical(envId, sdkOmittedValue) ? this.envId : envId as String,
+        envKey:
+            identical(envKey, sdkOmittedValue) ? this.envKey : envKey as String,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as String,
+        repository: identical(repository, sdkOmittedValue)
+            ? this.repository
+            : repository as String,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as List<UserEventPayloadWithEnvIdTargetItem>,
+      );
 
-  factory UserEventPayloadWithEnvId.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithEnvId(
-    envId: sdkRequired<String>(json['envId'] as String?, 'envId'),
-    envKey: sdkRequired<String>(json['envKey'] as String?, 'envKey'),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    provider: sdkRequired<String>(json['provider'] as String?, 'provider'),
-    repository: sdkRequired<String>(json['repository'] as String?, 'repository'),
-    target: sdkRequired<List<UserEventPayloadWithEnvIdTargetItem>>(
-      (json['target'] as List?)?.map((e) => UserEventPayloadWithEnvIdTargetItem.fromJson(e as String)).toList(),
-      'target',
-    ),
-  ), json);
+  factory UserEventPayloadWithEnvId.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEnvId(
+            envId: sdkRequired<String>(json['envId'] as String?, 'envId'),
+            envKey: sdkRequired<String>(json['envKey'] as String?, 'envKey'),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            provider:
+                sdkRequired<String>(json['provider'] as String?, 'provider'),
+            repository: sdkRequired<String>(
+                json['repository'] as String?, 'repository'),
+            target: sdkRequired<List<UserEventPayloadWithEnvIdTargetItem>>(
+              (json['target'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithEnvIdTargetItem.fromJson(e as String))
+                  .toList(),
+              'target',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'envId': envId,
-    'envKey': envKey,
-    'organizationId': organizationId,
-    'provider': provider,
-    'repository': repository,
-    'target': target.map((item) => item.toJson()).toList(),
-  };
+        'envId': envId,
+        'envKey': envKey,
+        'organizationId': organizationId,
+        'provider': provider,
+        'repository': repository,
+        'target': target.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Optional object value serialized in the `newEnvVar` wire field.
 class UserEventPayloadWithNewEnvVarNewEnvVar implements SdkJsonModel {
   /// whether or not this env varible applies to custom environments
-  final UserEventPayloadWithNewEnvVarNewEnvVarApplyToAllCustomEnvironments? applyToAllCustomEnvironments;
+  final UserEventPayloadWithNewEnvVarNewEnvVarApplyToAllCustomEnvironments?
+      applyToAllCustomEnvironments;
+
   /// A user provided comment that describes what this Shared Env Var is for.
   final String? comment;
+
   /// The date when the Shared Env Var was created.
   final String? created;
+
   /// Timestamp for when the Shared Env Var was created.
   final double? createdAt;
+
   /// The unique identifier of the user who created the Shared Env Var.
   final String? createdBy;
+
   /// The custom environment IDs that this Shared Env Var is scoped to.
   final List<String>? customEnvironmentIds;
+
   /// whether or not this env variable is decrypted
   final UserEventPayloadWithNewEnvVarNewEnvVarDecrypted? decrypted;
+
   /// Timestamp for when the Shared Env Var was (soft) deleted.
   final double? deletedAt;
+
   /// The unique identifier of the user who deleted the Shared Env Var.
   final String? deletedBy;
+
   /// The unique identifier of the Shared Env Var.
   final String? id;
+
   /// The name of the Shared Env Var.
   final String? key;
+
   /// The last editor full name or username.
   final String? lastEditedByDisplayName;
+
   /// Optional API value serialized in the `lastEditedByPrincipal` wire field.
-  final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal? lastEditedByPrincipal;
+  final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal?
+      lastEditedByPrincipal;
+
   /// The unique identifier of the owner (team) the Shared Env Var was created for.
   final String? ownerId;
+
   /// The unique identifiers of the projects which the Shared Env Var is linked to.
   final List<String>? projectId;
+
   /// environments this env variable targets
   final List<UserEventPayloadWithNewEnvVarNewEnvVarTargetItem>? target;
+
   /// The type of this cosmos doc instance, if blank, assume secret.
   final UserEventPayloadWithNewEnvVarNewEnvVarType? type;
+
   /// Timestamp for when the Shared Env Var was last updated.
   final double? updatedAt;
+
   /// The unique identifier of the user who last updated the Shared Env Var.
   final String? updatedBy;
+
   /// The value of the Shared Env Var.
   final String? value;
 
@@ -374,7 +505,8 @@ class UserEventPayloadWithNewEnvVarNewEnvVar implements SdkJsonModel {
   });
 
   UserEventPayloadWithNewEnvVarNewEnvVar Function({
-    UserEventPayloadWithNewEnvVarNewEnvVarApplyToAllCustomEnvironments? applyToAllCustomEnvironments,
+    UserEventPayloadWithNewEnvVarNewEnvVarApplyToAllCustomEnvironments?
+        applyToAllCustomEnvironments,
     String? comment,
     String? created,
     double? createdAt,
@@ -386,7 +518,8 @@ class UserEventPayloadWithNewEnvVarNewEnvVar implements SdkJsonModel {
     String? id,
     String? key,
     String? lastEditedByDisplayName,
-    UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal? lastEditedByPrincipal,
+    UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal?
+        lastEditedByPrincipal,
     String? ownerId,
     List<String>? projectId,
     List<UserEventPayloadWithNewEnvVarNewEnvVarTargetItem>? target,
@@ -417,105 +550,159 @@ class UserEventPayloadWithNewEnvVarNewEnvVar implements SdkJsonModel {
     Object? updatedAt = sdkOmittedValue,
     Object? updatedBy = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UserEventPayloadWithNewEnvVarNewEnvVar(
-    applyToAllCustomEnvironments: identical(
-      applyToAllCustomEnvironments,
-      sdkOmittedValue,
-    )
-      ? this.applyToAllCustomEnvironments
-      : applyToAllCustomEnvironments as UserEventPayloadWithNewEnvVarNewEnvVarApplyToAllCustomEnvironments?,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    created: identical(created, sdkOmittedValue) ? this.created : created as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as UserEventPayloadWithNewEnvVarNewEnvVarDecrypted?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deletedBy: identical(deletedBy, sdkOmittedValue) ? this.deletedBy : deletedBy as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    lastEditedByDisplayName: identical(
-      lastEditedByDisplayName,
-      sdkOmittedValue,
-    ) ? this.lastEditedByDisplayName : lastEditedByDisplayName as String?,
-    lastEditedByPrincipal: identical(
-      lastEditedByPrincipal,
-      sdkOmittedValue,
-    )
-      ? this.lastEditedByPrincipal
-      : lastEditedByPrincipal as UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as List<String>?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as List<UserEventPayloadWithNewEnvVarNewEnvVarTargetItem>?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPayloadWithNewEnvVarNewEnvVarType?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      UserEventPayloadWithNewEnvVarNewEnvVar(
+        applyToAllCustomEnvironments: identical(
+          applyToAllCustomEnvironments,
+          sdkOmittedValue,
+        )
+            ? this.applyToAllCustomEnvironments
+            : applyToAllCustomEnvironments
+                as UserEventPayloadWithNewEnvVarNewEnvVarApplyToAllCustomEnvironments?,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as UserEventPayloadWithNewEnvVarNewEnvVarDecrypted?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deletedBy: identical(deletedBy, sdkOmittedValue)
+            ? this.deletedBy
+            : deletedBy as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        lastEditedByDisplayName: identical(
+          lastEditedByDisplayName,
+          sdkOmittedValue,
+        )
+            ? this.lastEditedByDisplayName
+            : lastEditedByDisplayName as String?,
+        lastEditedByPrincipal: identical(
+          lastEditedByPrincipal,
+          sdkOmittedValue,
+        )
+            ? this.lastEditedByPrincipal
+            : lastEditedByPrincipal
+                as UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as List<String>?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target as List<UserEventPayloadWithNewEnvVarNewEnvVarTargetItem>?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPayloadWithNewEnvVarNewEnvVarType?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory UserEventPayloadWithNewEnvVarNewEnvVar.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewEnvVarNewEnvVar(
-    applyToAllCustomEnvironments: json['applyToAllCustomEnvironments'] != null
-      ? UserEventPayloadWithNewEnvVarNewEnvVarApplyToAllCustomEnvironments.fromJson(
-      json['applyToAllCustomEnvironments'] as bool
-    ) : null,
-    comment: json['comment'] as String?,
-    created: json['created'] as String?,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? UserEventPayloadWithNewEnvVarNewEnvVarDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deletedBy: json['deletedBy'] as String?,
-    id: json['id'] as String?,
-    key: json['key'] as String?,
-    lastEditedByDisplayName: json['lastEditedByDisplayName'] as String?,
-    lastEditedByPrincipal: json['lastEditedByPrincipal'] != null
-      ? UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal.fromJson(json['lastEditedByPrincipal'])
-      : null,
-    ownerId: json['ownerId'] as String?,
-    projectId: (json['projectId'] as List?)?.map((e) => e as String).toList(),
-    target: (json['target'] as List?)?.map(
-      (e) => UserEventPayloadWithNewEnvVarNewEnvVarTargetItem.fromJson(e as String)
-    ).toList(),
-    type: json['type'] != null ? UserEventPayloadWithNewEnvVarNewEnvVarType.fromJson(json['type'] as String) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: json['value'] as String?,
-  ), json);
+  factory UserEventPayloadWithNewEnvVarNewEnvVar.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewEnvVarNewEnvVar(
+            applyToAllCustomEnvironments: json[
+                        'applyToAllCustomEnvironments'] !=
+                    null
+                ? UserEventPayloadWithNewEnvVarNewEnvVarApplyToAllCustomEnvironments
+                    .fromJson(json['applyToAllCustomEnvironments'] as bool)
+                : null,
+            comment: json['comment'] as String?,
+            created: json['created'] as String?,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? UserEventPayloadWithNewEnvVarNewEnvVarDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deletedBy: json['deletedBy'] as String?,
+            id: json['id'] as String?,
+            key: json['key'] as String?,
+            lastEditedByDisplayName: json['lastEditedByDisplayName'] as String?,
+            lastEditedByPrincipal: json['lastEditedByPrincipal'] != null
+                ? UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal
+                    .fromJson(json['lastEditedByPrincipal'])
+                : null,
+            ownerId: json['ownerId'] as String?,
+            projectId:
+                (json['projectId'] as List?)?.map((e) => e as String).toList(),
+            target: (json['target'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithNewEnvVarNewEnvVarTargetItem.fromJson(
+                        e as String))
+                .toList(),
+            type: json['type'] != null
+                ? UserEventPayloadWithNewEnvVarNewEnvVarType.fromJson(
+                    json['type'] as String)
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (applyToAllCustomEnvironments case final value?) 'applyToAllCustomEnvironments': value.toJson(),
-    if (comment case final value?) 'comment': value,
-    if (created case final value?) 'created': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (deletedAt case final value?) 'deletedAt': value,
-    if (deletedBy case final value?) 'deletedBy': value,
-    if (id case final value?) 'id': value,
-    if (key case final value?) 'key': value,
-    if (lastEditedByDisplayName case final value?) 'lastEditedByDisplayName': value,
-    if (lastEditedByPrincipal case final value?) 'lastEditedByPrincipal': value.toJson(),
-    if (ownerId case final value?) 'ownerId': value,
-    if (projectId case final value?) 'projectId': value,
-    if (target case final value?) 'target': value.map((item) => item.toJson()).toList(),
-    if (type case final value?) 'type': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    if (value case final value?) 'value': value,
-  };
+        if (applyToAllCustomEnvironments case final value?)
+          'applyToAllCustomEnvironments': value.toJson(),
+        if (comment case final value?) 'comment': value,
+        if (created case final value?) 'created': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (deletedAt case final value?) 'deletedAt': value,
+        if (deletedBy case final value?) 'deletedBy': value,
+        if (id case final value?) 'id': value,
+        if (key case final value?) 'key': value,
+        if (lastEditedByDisplayName case final value?)
+          'lastEditedByDisplayName': value,
+        if (lastEditedByPrincipal case final value?)
+          'lastEditedByPrincipal': value.toJson(),
+        if (ownerId case final value?) 'ownerId': value,
+        if (projectId case final value?) 'projectId': value,
+        if (target case final value?)
+          'target': value.map((item) => item.toJson()).toList(),
+        if (type case final value?) 'type': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        if (value case final value?) 'value': value,
+      };
 }

@@ -8,18 +8,25 @@ part of 'vcr.dart';
 class VcrImageLayerFrom implements SdkJsonModel {
   /// Required `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
+
   /// Required `string` value serialized in the `digest` wire field.
   final String? digest;
+
   /// Docker/OCI build instruction associated with an image layer.
   final VcrImageLayerFromOperation operation;
+
   /// Required `number` value serialized in the `sizeBytes` wire field.
   final double? sizeBytes;
+
   /// Required `string` value serialized in the `baseImage` wire field.
   final String? baseImage;
+
   /// Required array value serialized in the `collapsedDigests` wire field.
   final List<String> collapsedDigests;
+
   /// Required `number` value serialized in the `collapsedLayerCount` wire field.
   final double collapsedLayerCount;
+
   /// Required enumerated value serialized in the `type` wire field.
   final VcrImageLayerFromType type;
 
@@ -54,68 +61,102 @@ class VcrImageLayerFrom implements SdkJsonModel {
     Object? collapsedDigests = sdkOmittedValue,
     Object? collapsedLayerCount = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => VcrImageLayerFrom(
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String?,
-    operation: identical(operation, sdkOmittedValue) ? this.operation : operation as VcrImageLayerFromOperation,
-    sizeBytes: identical(sizeBytes, sdkOmittedValue) ? this.sizeBytes : sizeBytes as double?,
-    baseImage: identical(baseImage, sdkOmittedValue) ? this.baseImage : baseImage as String?,
-    collapsedDigests: identical(
-      collapsedDigests,
-      sdkOmittedValue,
-    ) ? this.collapsedDigests : collapsedDigests as List<String>,
-    collapsedLayerCount: identical(
-      collapsedLayerCount,
-      sdkOmittedValue,
-    ) ? this.collapsedLayerCount : collapsedLayerCount as double,
-    type: identical(type, sdkOmittedValue) ? this.type : type as VcrImageLayerFromType,
-  );
+  }) =>
+      VcrImageLayerFrom(
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        digest: identical(digest, sdkOmittedValue)
+            ? this.digest
+            : digest as String?,
+        operation: identical(operation, sdkOmittedValue)
+            ? this.operation
+            : operation as VcrImageLayerFromOperation,
+        sizeBytes: identical(sizeBytes, sdkOmittedValue)
+            ? this.sizeBytes
+            : sizeBytes as double?,
+        baseImage: identical(baseImage, sdkOmittedValue)
+            ? this.baseImage
+            : baseImage as String?,
+        collapsedDigests: identical(
+          collapsedDigests,
+          sdkOmittedValue,
+        )
+            ? this.collapsedDigests
+            : collapsedDigests as List<String>,
+        collapsedLayerCount: identical(
+          collapsedLayerCount,
+          sdkOmittedValue,
+        )
+            ? this.collapsedLayerCount
+            : collapsedLayerCount as double,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as VcrImageLayerFromType,
+      );
 
-  factory VcrImageLayerFrom.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrImageLayerFrom(
-    createdBy: json['createdBy'] as String?,
-    digest: json['digest'] as String?,
-    operation: sdkRequired<VcrImageLayerFromOperation>(
-      json['operation'] != null ? VcrImageLayerFromOperation.fromJson(json['operation'] as String) : null,
-      'operation',
-    ),
-    sizeBytes: (json['sizeBytes'] as num?)?.toDouble(),
-    baseImage: json['baseImage'] as String?,
-    collapsedDigests: sdkRequired<List<String>>(
-      (json['collapsedDigests'] as List?)?.map((e) => e as String).toList(),
-      'collapsedDigests',
-    ),
-    collapsedLayerCount: sdkRequired<double>((json['collapsedLayerCount'] as num?)?.toDouble(), 'collapsedLayerCount'),
-    type: sdkRequired<VcrImageLayerFromType>(
-      json['type'] != null ? VcrImageLayerFromType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory VcrImageLayerFrom.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VcrImageLayerFrom(
+            createdBy: json['createdBy'] as String?,
+            digest: json['digest'] as String?,
+            operation: sdkRequired<VcrImageLayerFromOperation>(
+              json['operation'] != null
+                  ? VcrImageLayerFromOperation.fromJson(
+                      json['operation'] as String)
+                  : null,
+              'operation',
+            ),
+            sizeBytes: (json['sizeBytes'] as num?)?.toDouble(),
+            baseImage: json['baseImage'] as String?,
+            collapsedDigests: sdkRequired<List<String>>(
+              (json['collapsedDigests'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'collapsedDigests',
+            ),
+            collapsedLayerCount: sdkRequired<double>(
+                (json['collapsedLayerCount'] as num?)?.toDouble(),
+                'collapsedLayerCount'),
+            type: sdkRequired<VcrImageLayerFromType>(
+              json['type'] != null
+                  ? VcrImageLayerFromType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdBy': createdBy,
-    'digest': digest,
-    'operation': operation.toJson(),
-    'sizeBytes': sizeBytes,
-    'baseImage': baseImage,
-    'collapsedDigests': collapsedDigests,
-    'collapsedLayerCount': collapsedLayerCount,
-    'type': type.toJson(),
-  };
+        'createdBy': createdBy,
+        'digest': digest,
+        'operation': operation.toJson(),
+        'sizeBytes': sizeBytes,
+        'baseImage': baseImage,
+        'collapsedDigests': collapsedDigests,
+        'collapsedLayerCount': collapsedLayerCount,
+        'type': type.toJson(),
+      };
 }
 
 /// Required object value serialized in the `layers[]` wire field.
 class VcrImageLayerRun implements SdkJsonModel {
   /// Required `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
+
   /// Required `string` value serialized in the `digest` wire field.
   final String? digest;
+
   /// Docker/OCI build instruction associated with an image layer.
   final VcrImageLayerRunOperation operation;
+
   /// Required `number` value serialized in the `sizeBytes` wire field.
   final double? sizeBytes;
+
   /// Required `string` value serialized in the `command` wire field.
   final String? command;
+
   /// Required enumerated value serialized in the `type` wire field.
   final VcrImageLayerRunType type;
 
@@ -144,53 +185,79 @@ class VcrImageLayerRun implements SdkJsonModel {
     Object? sizeBytes = sdkOmittedValue,
     Object? command = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => VcrImageLayerRun(
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String?,
-    operation: identical(operation, sdkOmittedValue) ? this.operation : operation as VcrImageLayerRunOperation,
-    sizeBytes: identical(sizeBytes, sdkOmittedValue) ? this.sizeBytes : sizeBytes as double?,
-    command: identical(command, sdkOmittedValue) ? this.command : command as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as VcrImageLayerRunType,
-  );
+  }) =>
+      VcrImageLayerRun(
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        digest: identical(digest, sdkOmittedValue)
+            ? this.digest
+            : digest as String?,
+        operation: identical(operation, sdkOmittedValue)
+            ? this.operation
+            : operation as VcrImageLayerRunOperation,
+        sizeBytes: identical(sizeBytes, sdkOmittedValue)
+            ? this.sizeBytes
+            : sizeBytes as double?,
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as VcrImageLayerRunType,
+      );
 
-  factory VcrImageLayerRun.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrImageLayerRun(
-    createdBy: json['createdBy'] as String?,
-    digest: json['digest'] as String?,
-    operation: sdkRequired<VcrImageLayerRunOperation>(
-      json['operation'] != null ? VcrImageLayerRunOperation.fromJson(json['operation'] as String) : null,
-      'operation',
-    ),
-    sizeBytes: (json['sizeBytes'] as num?)?.toDouble(),
-    command: json['command'] as String?,
-    type: sdkRequired<VcrImageLayerRunType>(
-      json['type'] != null ? VcrImageLayerRunType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory VcrImageLayerRun.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VcrImageLayerRun(
+            createdBy: json['createdBy'] as String?,
+            digest: json['digest'] as String?,
+            operation: sdkRequired<VcrImageLayerRunOperation>(
+              json['operation'] != null
+                  ? VcrImageLayerRunOperation.fromJson(
+                      json['operation'] as String)
+                  : null,
+              'operation',
+            ),
+            sizeBytes: (json['sizeBytes'] as num?)?.toDouble(),
+            command: json['command'] as String?,
+            type: sdkRequired<VcrImageLayerRunType>(
+              json['type'] != null
+                  ? VcrImageLayerRunType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdBy': createdBy,
-    'digest': digest,
-    'operation': operation.toJson(),
-    'sizeBytes': sizeBytes,
-    'command': command,
-    'type': type.toJson(),
-  };
+        'createdBy': createdBy,
+        'digest': digest,
+        'operation': operation.toJson(),
+        'sizeBytes': sizeBytes,
+        'command': command,
+        'type': type.toJson(),
+      };
 }
 
 /// Required object value serialized in the `layers[]` wire field.
 class VcrImageLayerEnv implements SdkJsonModel {
   /// Required `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
+
   /// Required `string` value serialized in the `digest` wire field.
   final String? digest;
+
   /// Docker/OCI build instruction associated with an image layer.
   final VcrImageLayerEnvOperation operation;
+
   /// Required `number` value serialized in the `sizeBytes` wire field.
   final double? sizeBytes;
+
   /// Required `string` value serialized in the `env` wire field.
   final String? env;
+
   /// Required enumerated value serialized in the `type` wire field.
   final VcrImageLayerEnvType type;
 
@@ -219,53 +286,77 @@ class VcrImageLayerEnv implements SdkJsonModel {
     Object? sizeBytes = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => VcrImageLayerEnv(
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String?,
-    operation: identical(operation, sdkOmittedValue) ? this.operation : operation as VcrImageLayerEnvOperation,
-    sizeBytes: identical(sizeBytes, sdkOmittedValue) ? this.sizeBytes : sizeBytes as double?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as VcrImageLayerEnvType,
-  );
+  }) =>
+      VcrImageLayerEnv(
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        digest: identical(digest, sdkOmittedValue)
+            ? this.digest
+            : digest as String?,
+        operation: identical(operation, sdkOmittedValue)
+            ? this.operation
+            : operation as VcrImageLayerEnvOperation,
+        sizeBytes: identical(sizeBytes, sdkOmittedValue)
+            ? this.sizeBytes
+            : sizeBytes as double?,
+        env: identical(env, sdkOmittedValue) ? this.env : env as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as VcrImageLayerEnvType,
+      );
 
-  factory VcrImageLayerEnv.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrImageLayerEnv(
-    createdBy: json['createdBy'] as String?,
-    digest: json['digest'] as String?,
-    operation: sdkRequired<VcrImageLayerEnvOperation>(
-      json['operation'] != null ? VcrImageLayerEnvOperation.fromJson(json['operation'] as String) : null,
-      'operation',
-    ),
-    sizeBytes: (json['sizeBytes'] as num?)?.toDouble(),
-    env: json['env'] as String?,
-    type: sdkRequired<VcrImageLayerEnvType>(
-      json['type'] != null ? VcrImageLayerEnvType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory VcrImageLayerEnv.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VcrImageLayerEnv(
+            createdBy: json['createdBy'] as String?,
+            digest: json['digest'] as String?,
+            operation: sdkRequired<VcrImageLayerEnvOperation>(
+              json['operation'] != null
+                  ? VcrImageLayerEnvOperation.fromJson(
+                      json['operation'] as String)
+                  : null,
+              'operation',
+            ),
+            sizeBytes: (json['sizeBytes'] as num?)?.toDouble(),
+            env: json['env'] as String?,
+            type: sdkRequired<VcrImageLayerEnvType>(
+              json['type'] != null
+                  ? VcrImageLayerEnvType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdBy': createdBy,
-    'digest': digest,
-    'operation': operation.toJson(),
-    'sizeBytes': sizeBytes,
-    'env': env,
-    'type': type.toJson(),
-  };
+        'createdBy': createdBy,
+        'digest': digest,
+        'operation': operation.toJson(),
+        'sizeBytes': sizeBytes,
+        'env': env,
+        'type': type.toJson(),
+      };
 }
 
 /// Required object value serialized in the `layers[]` wire field.
 class VcrImageLayerWithValue implements SdkJsonModel {
   /// Required `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
+
   /// Required `string` value serialized in the `digest` wire field.
   final String? digest;
+
   /// Docker/OCI build instruction associated with an image layer.
   final VcrImageLayerWithValueOperation operation;
+
   /// Required `number` value serialized in the `sizeBytes` wire field.
   final double? sizeBytes;
+
   /// Required enumerated value serialized in the `type` wire field.
   final VcrImageLayerWithValueType type;
+
   /// Required `string` value serialized in the `value` wire field.
   final String? value;
 
@@ -294,39 +385,59 @@ class VcrImageLayerWithValue implements SdkJsonModel {
     Object? sizeBytes = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => VcrImageLayerWithValue(
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String?,
-    operation: identical(operation, sdkOmittedValue) ? this.operation : operation as VcrImageLayerWithValueOperation,
-    sizeBytes: identical(sizeBytes, sdkOmittedValue) ? this.sizeBytes : sizeBytes as double?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as VcrImageLayerWithValueType,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      VcrImageLayerWithValue(
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        digest: identical(digest, sdkOmittedValue)
+            ? this.digest
+            : digest as String?,
+        operation: identical(operation, sdkOmittedValue)
+            ? this.operation
+            : operation as VcrImageLayerWithValueOperation,
+        sizeBytes: identical(sizeBytes, sdkOmittedValue)
+            ? this.sizeBytes
+            : sizeBytes as double?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as VcrImageLayerWithValueType,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory VcrImageLayerWithValue.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrImageLayerWithValue(
-    createdBy: json['createdBy'] as String?,
-    digest: json['digest'] as String?,
-    operation: sdkRequired<VcrImageLayerWithValueOperation>(
-      json['operation'] != null ? VcrImageLayerWithValueOperation.fromJson(json['operation'] as String) : null,
-      'operation',
-    ),
-    sizeBytes: (json['sizeBytes'] as num?)?.toDouble(),
-    type: sdkRequired<VcrImageLayerWithValueType>(
-      json['type'] != null ? VcrImageLayerWithValueType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    value: json['value'] as String?,
-  ), json);
+  factory VcrImageLayerWithValue.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VcrImageLayerWithValue(
+            createdBy: json['createdBy'] as String?,
+            digest: json['digest'] as String?,
+            operation: sdkRequired<VcrImageLayerWithValueOperation>(
+              json['operation'] != null
+                  ? VcrImageLayerWithValueOperation.fromJson(
+                      json['operation'] as String)
+                  : null,
+              'operation',
+            ),
+            sizeBytes: (json['sizeBytes'] as num?)?.toDouble(),
+            type: sdkRequired<VcrImageLayerWithValueType>(
+              json['type'] != null
+                  ? VcrImageLayerWithValueType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdBy': createdBy,
-    'digest': digest,
-    'operation': operation.toJson(),
-    'sizeBytes': sizeBytes,
-    'type': type.toJson(),
-    'value': value,
-  };
+        'createdBy': createdBy,
+        'digest': digest,
+        'operation': operation.toJson(),
+        'sizeBytes': sizeBytes,
+        'type': type.toJson(),
+        'value': value,
+      };
 }
 
 sealed class VcrImageLayer extends SdkUnion {
@@ -335,26 +446,44 @@ sealed class VcrImageLayer extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = VcrImageLayerFrom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return VcrImageLayerFromModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return VcrImageLayerFromModel(value);
+        }
       } catch (_) {}
       try {
         final value = VcrImageLayerRun.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return VcrImageLayerRunModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return VcrImageLayerRunModel(value);
+        }
       } catch (_) {}
       try {
         final value = VcrImageLayerEnv.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return VcrImageLayerEnvModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return VcrImageLayerEnvModel(value);
+        }
       } catch (_) {}
       try {
         final value = VcrImageLayerWithValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return VcrImageLayerWithValueModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return VcrImageLayerWithValueModel(value);
+        }
       } catch (_) {}
     }
-    try { return VcrImageLayerFromModel(VcrImageLayerFrom.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try { return VcrImageLayerRunModel(VcrImageLayerRun.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try { return VcrImageLayerEnvModel(VcrImageLayerEnv.fromJson(json as Map<String, dynamic>)); } catch (_) {}
     try {
-      return VcrImageLayerWithValueModel(VcrImageLayerWithValue.fromJson(json as Map<String, dynamic>));
+      return VcrImageLayerFromModel(
+          VcrImageLayerFrom.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
+    try {
+      return VcrImageLayerRunModel(
+          VcrImageLayerRun.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
+    try {
+      return VcrImageLayerEnvModel(
+          VcrImageLayerEnv.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
+    try {
+      return VcrImageLayerWithValueModel(
+          VcrImageLayerWithValue.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for VcrImageLayer");
   }
@@ -363,23 +492,27 @@ sealed class VcrImageLayer extends SdkUnion {
 final class VcrImageLayerFromModel extends VcrImageLayer {
   final VcrImageLayerFrom value;
   const VcrImageLayerFromModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class VcrImageLayerRunModel extends VcrImageLayer {
   final VcrImageLayerRun value;
   const VcrImageLayerRunModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class VcrImageLayerEnvModel extends VcrImageLayer {
   final VcrImageLayerEnv value;
   const VcrImageLayerEnvModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class VcrImageLayerWithValueModel extends VcrImageLayer {
   final VcrImageLayerWithValue value;
   const VcrImageLayerWithValueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

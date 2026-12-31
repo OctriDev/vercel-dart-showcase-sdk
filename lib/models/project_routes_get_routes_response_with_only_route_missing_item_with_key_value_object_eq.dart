@@ -4,31 +4,38 @@
 part of 'project_routes_get_routes_response.dart';
 
 // project_routes_get_routes_response domain models
-sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq extends SdkUnion {
+sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq
+    extends SdkUnion {
   const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq();
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq.fromJson(Object? json) {
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqString(json);
+      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq");
   }
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqString
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq {
   final String value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqDouble
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEq {
   final double value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

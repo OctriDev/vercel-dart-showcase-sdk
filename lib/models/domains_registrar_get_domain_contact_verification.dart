@@ -8,12 +8,15 @@ part of 'domains_registrar.dart';
 class BoughtTooRecently implements SdkJsonModel {
   /// Required enumerated value serialized in the `status` wire field.
   final BoughtTooRecentlyStatus status;
+
   /// Required enumerated value serialized in the `code` wire field.
   final BoughtTooRecentlyCode code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const BoughtTooRecently({required this.status, required this.code, required this.message});
+  const BoughtTooRecently(
+      {required this.status, required this.code, required this.message});
 
   BoughtTooRecently Function({
     BoughtTooRecentlyStatus status,
@@ -25,30 +28,45 @@ class BoughtTooRecently implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => BoughtTooRecently(
-    status: identical(status, sdkOmittedValue) ? this.status : status as BoughtTooRecentlyStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as BoughtTooRecentlyCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      BoughtTooRecently(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as BoughtTooRecentlyStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as BoughtTooRecentlyCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory BoughtTooRecently.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(BoughtTooRecently(
-    status: sdkRequired<BoughtTooRecentlyStatus>(
-      json['status'] != null ? BoughtTooRecentlyStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<BoughtTooRecentlyCode>(
-      json['code'] != null ? BoughtTooRecentlyCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory BoughtTooRecently.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BoughtTooRecently(
+            status: sdkRequired<BoughtTooRecentlyStatus>(
+              json['status'] != null
+                  ? BoughtTooRecentlyStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<BoughtTooRecentlyCode>(
+              json['code'] != null
+                  ? BoughtTooRecentlyCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 // DateFromString = String

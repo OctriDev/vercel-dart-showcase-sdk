@@ -18,15 +18,15 @@ import '../types.dart';
 /// [type] The type of environment variable
 /// [target] The target environment of the Shared Environment Variable
 /// [projectId] Associate a Shared Environment Variable to projects.
-Future<CreateSharedEnvVariableResponse>
-    createSharedEnvVariable(ClientConfig config,
-        {required List<CreateSharedEnvVariableRequestBodyEvsItem> evs,
-        String? teamId,
-        String? slug,
-        CreateSharedEnvVariableRequestBodyType? type,
-        List<CreateSharedEnvVariableRequestBodyTargetItem>? target,
-        List<String>? projectId,
-        RequestOptions? requestOptions}) async {
+Future<CreateSharedEnvVariableResponse> createSharedEnvVariable(
+    ClientConfig config,
+    {required List<CreateSharedEnvVariableRequestBodyEvsItem> evs,
+    String? teamId,
+    String? slug,
+    CreateSharedEnvVariableRequestBodyType? type,
+    List<CreateSharedEnvVariableRequestBodyTargetItem>? target,
+    List<String>? projectId,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateSharedEnvVariableResponse>('POST', '/v1/env',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
@@ -37,11 +37,11 @@ Future<CreateSharedEnvVariableResponse>
             'projectId': SdkUtils.optional(projectId)
           },
           operationId: 'createSharedEnvVariable',
-          fromJsonRaw: (value) => CreateSharedEnvVariableResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateSharedEnvVariableResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists shared environment variables for a team, with optional filters for search terms, projects, and variable IDs.
 /// Use the exclusion filters to omit specified IDs or project associations from the results. The response includes
@@ -82,11 +82,11 @@ Future<ListSharedEnvVariableResponse> listSharedEnvVariable(ClientConfig config,
             'slug': slug
           },
           operationId: 'listSharedEnvVariable',
-          fromJsonRaw: (value) => ListSharedEnvVariableResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListSharedEnvVariableResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates one or more shared environment variables for a team. Provide an `updates` object keyed by environment
 /// variable IDs, with each value containing the changes to apply. The response separates updated variables from entries
@@ -98,22 +98,23 @@ Future<ListSharedEnvVariableResponse> listSharedEnvVariable(ClientConfig config,
 ///   key name) and the value is the update to apply
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<UpdateSharedEnvVariableResponse>
-    updateSharedEnvVariable(ClientConfig config,
-        {required Map<String, UpdateSharedEnvVariableRequestBodyUpdatesValue> updates,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<UpdateSharedEnvVariableResponse> updateSharedEnvVariable(
+    ClientConfig config,
+    {required Map<String, UpdateSharedEnvVariableRequestBodyUpdatesValue>
+        updates,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateSharedEnvVariableResponse>('PATCH', '/v1/env',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'updates': updates},
           operationId: 'updateSharedEnvVariable',
-          fromJsonRaw: (value) => UpdateSharedEnvVariableResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateSharedEnvVariableResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes one or more shared environment variables for a team. Supply their identifiers in the `ids` array and use
 /// `teamId` or `slug` to select the team context. The response reports which identifiers were deleted and which failed.
@@ -123,22 +124,22 @@ Future<UpdateSharedEnvVariableResponse>
 /// [ids] IDs of the Shared Environment Variables to delete
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<DeleteSharedEnvVariableResponse>
-    deleteSharedEnvVariable(ClientConfig config,
-        {required List<String> ids,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<DeleteSharedEnvVariableResponse> deleteSharedEnvVariable(
+    ClientConfig config,
+    {required List<String> ids,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<DeleteSharedEnvVariableResponse>('DELETE', '/v1/env',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'ids': ids},
           operationId: 'deleteSharedEnvVariable',
-          fromJsonRaw: (value) => DeleteSharedEnvVariableResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => DeleteSharedEnvVariableResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the decrypted value and metadata for a shared environment variable. Supply its `id` and, when needed,
 /// `teamId` or `slug` to select the team context. The response includes whether the value is decrypted and the projects
@@ -160,11 +161,11 @@ Future<GetSharedEnvVarResponse> getSharedEnvVar(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getSharedEnvVar',
-          fromJsonRaw: (value) => GetSharedEnvVarResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetSharedEnvVarResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Disconnects a shared environment variable from a project without deleting the variable. Supply the variable's `id`
 /// and the target `projectId`, and use `teamId` or `slug` to select the team context. The response identifies the
@@ -176,24 +177,25 @@ Future<GetSharedEnvVarResponse> getSharedEnvVar(ClientConfig config,
 ///   project.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<UnlinkSharedEnvVariableResponse>
-    unlinkSharedEnvVariable(ClientConfig config,
-        {required String id,
-        required String projectId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UnlinkSharedEnvVariableResponse>('PATCH',
+Future<UnlinkSharedEnvVariableResponse> unlinkSharedEnvVariable(
+    ClientConfig config,
+    {required String id,
+    required String projectId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<UnlinkSharedEnvVariableResponse>(
+          'PATCH',
           '/v1/env/${SdkUtils.pathSegment('id', id)}/unlink'
-'/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'unlinkSharedEnvVariable',
-          fromJsonRaw: (value) => UnlinkSharedEnvVariableResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UnlinkSharedEnvVariableResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a custom environment for a project. Provide a `slug` and, if needed, a `description`, branch-matching
 /// configuration, or source for copied environment variables. The environment cannot be named Production or Preview.
@@ -209,16 +211,16 @@ Future<UnlinkSharedEnvVariableResponse>
 ///   optional.
 /// [copyEnvVarsFrom] Where to copy environment variables from. This is
 ///   optional.
-Future<CreateCustomEnvironmentResponse>
-    createCustomEnvironment(ClientConfig config,
-        {required String idOrName,
-        String? teamId,
-        String? slug,
-        String? slug_2,
-        String? description,
-        CreateCustomEnvironmentRequestBodyBranchMatcher? branchMatcher,
-        String? copyEnvVarsFrom,
-        RequestOptions? requestOptions}) async {
+Future<CreateCustomEnvironmentResponse> createCustomEnvironment(
+    ClientConfig config,
+    {required String idOrName,
+    String? teamId,
+    String? slug,
+    String? slug_2,
+    String? description,
+    CreateCustomEnvironmentRequestBodyBranchMatcher? branchMatcher,
+    String? copyEnvVarsFrom,
+    RequestOptions? requestOptions}) async {
   if (slug_2 != null) {
     validateLength('slug', slug_2, max: 32);
   }
@@ -226,9 +228,10 @@ Future<CreateCustomEnvironmentResponse>
     validateLength('description', description, max: 256);
   }
 
-  return (await sdkRequest<CreateCustomEnvironmentResponse>('POST',
+  return (await sdkRequest<CreateCustomEnvironmentResponse>(
+          'POST',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments',
+              '/custom-environments',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -238,11 +241,11 @@ Future<CreateCustomEnvironmentResponse>
             'copyEnvVarsFrom': SdkUtils.optional(copyEnvVarsFrom)
           },
           operationId: 'createCustomEnvironment',
-          fromJsonRaw: (value) => CreateCustomEnvironmentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateCustomEnvironmentResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists custom environments configured for a project. Use `gitBranch` to filter the results to environments associated
 /// with a specific Git branch.
@@ -259,17 +262,18 @@ Future<ListEnvironmentCustomResponse> listEnvironmentCustom(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListEnvironmentCustomResponse>('GET',
+  return (await sdkRequest<ListEnvironmentCustomResponse>(
+          'GET',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments',
+              '/custom-environments',
           config: config,
           query: {'gitBranch': gitBranch, 'teamId': teamId, 'slug': slug},
           operationId: 'listEnvironmentCustom',
-          fromJsonRaw: (value) => ListEnvironmentCustomResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListEnvironmentCustomResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a custom environment from a project by its identifier or slug. Use the project identifier or name together
 /// with `environmentSlugOrId` to select the environment.
@@ -287,18 +291,19 @@ Future<GetCustomEnvironmentResponse> getCustomEnvironment(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetCustomEnvironmentResponse>('GET',
+  return (await sdkRequest<GetCustomEnvironmentResponse>(
+          'GET',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments'
-'/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
+              '/custom-environments'
+              '/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCustomEnvironment',
-          fromJsonRaw: (value) => GetCustomEnvironmentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetCustomEnvironmentResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a custom environment’s slug, description, or branch-matching configuration. Supply only the properties you
 /// want to change; the environment cannot be named Production or Preview.
@@ -314,16 +319,16 @@ Future<GetCustomEnvironmentResponse> getCustomEnvironment(ClientConfig config,
 /// [description] Description of the custom environment. This is optional.
 /// [branchMatcher] How we want to determine a matching branch. This is
 ///   optional.
-Future<UpdateCustomEnvironmentResponse>
-    updateCustomEnvironment(ClientConfig config,
-        {required String idOrName,
-        required String environmentSlugOrId,
-        String? teamId,
-        String? slug,
-        String? slug_2,
-        String? description,
-        UpdateCustomEnvironmentRequestBodyBranchMatcher? branchMatcher,
-        RequestOptions? requestOptions}) async {
+Future<UpdateCustomEnvironmentResponse> updateCustomEnvironment(
+    ClientConfig config,
+    {required String idOrName,
+    required String environmentSlugOrId,
+    String? teamId,
+    String? slug,
+    String? slug_2,
+    String? description,
+    UpdateCustomEnvironmentRequestBodyBranchMatcher? branchMatcher,
+    RequestOptions? requestOptions}) async {
   if (slug_2 != null) {
     validateLength('slug', slug_2, max: 32);
   }
@@ -331,10 +336,11 @@ Future<UpdateCustomEnvironmentResponse>
     validateLength('description', description, max: 256);
   }
 
-  return (await sdkRequest<UpdateCustomEnvironmentResponse>('PATCH',
+  return (await sdkRequest<UpdateCustomEnvironmentResponse>(
+          'PATCH',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments'
-'/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
+              '/custom-environments'
+              '/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -343,11 +349,11 @@ Future<UpdateCustomEnvironmentResponse>
             'branchMatcher': SdkUtils.optional(branchMatcher)
           },
           operationId: 'updateCustomEnvironment',
-          fromJsonRaw: (value) => UpdateCustomEnvironmentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateCustomEnvironmentResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a custom environment from a project. You can set `deleteUnassignedEnvironmentVariables` in the request body
 /// to also delete environment variables that are not assigned to any environments.
@@ -361,25 +367,28 @@ Future<UpdateCustomEnvironmentResponse>
 /// [slug] The Team slug to perform the request on behalf of.
 /// [deleteUnassignedEnvironmentVariables] Delete Environment Variables that are
 ///   not assigned to any environments.
-Future<RemoveCustomEnvironmentResponse>
-    removeCustomEnvironment(ClientConfig config,
-        {required String idOrName,
-        required String environmentSlugOrId,
-        String? teamId,
-        String? slug,
-        bool? deleteUnassignedEnvironmentVariables,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<RemoveCustomEnvironmentResponse>('DELETE',
+Future<RemoveCustomEnvironmentResponse> removeCustomEnvironment(
+    ClientConfig config,
+    {required String idOrName,
+    required String environmentSlugOrId,
+    String? teamId,
+    String? slug,
+    bool? deleteUnassignedEnvironmentVariables,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<RemoveCustomEnvironmentResponse>(
+          'DELETE',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments'
-'/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
+              '/custom-environments'
+              '/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
-            'deleteUnassignedEnvironmentVariables': SdkUtils.optional(deleteUnassignedEnvironmentVariables)
+            'deleteUnassignedEnvironmentVariables':
+                SdkUtils.optional(deleteUnassignedEnvironmentVariables)
           },
           operationId: 'removeCustomEnvironment',
-          fromJsonRaw: (value) => RemoveCustomEnvironmentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RemoveCustomEnvironmentResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

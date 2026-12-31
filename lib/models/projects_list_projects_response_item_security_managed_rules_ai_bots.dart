@@ -4,11 +4,13 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-class ListProjectsResponseItemSecurityManagedRulesAiBots implements SdkJsonModel {
+class ListProjectsResponseItemSecurityManagedRulesAiBots
+    implements SdkJsonModel {
   final ListProjectsResponseItemSecurityManagedRulesAiBotsAction? action;
   final ListProjectsResponseItemSecurityManagedRulesAiBotsActive active;
 
-  const ListProjectsResponseItemSecurityManagedRulesAiBots({this.action, required this.active});
+  const ListProjectsResponseItemSecurityManagedRulesAiBots(
+      {this.action, required this.active});
 
   ListProjectsResponseItemSecurityManagedRulesAiBots Function({
     ListProjectsResponseItemSecurityManagedRulesAiBotsAction? action,
@@ -18,42 +20,57 @@ class ListProjectsResponseItemSecurityManagedRulesAiBots implements SdkJsonModel
   ListProjectsResponseItemSecurityManagedRulesAiBots _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityManagedRulesAiBots(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as ListProjectsResponseItemSecurityManagedRulesAiBotsAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as ListProjectsResponseItemSecurityManagedRulesAiBotsActive,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityManagedRulesAiBots(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as ListProjectsResponseItemSecurityManagedRulesAiBotsAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as ListProjectsResponseItemSecurityManagedRulesAiBotsActive,
+      );
 
-  factory ListProjectsResponseItemSecurityManagedRulesAiBots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityManagedRulesAiBots(
-    action: json['action'] != null
-      ? ListProjectsResponseItemSecurityManagedRulesAiBotsAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseItemSecurityManagedRulesAiBotsActive>(
-      json['active'] != null
-        ? ListProjectsResponseItemSecurityManagedRulesAiBotsActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseItemSecurityManagedRulesAiBots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityManagedRulesAiBots(
+            action: json['action'] != null
+                ? ListProjectsResponseItemSecurityManagedRulesAiBotsAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseItemSecurityManagedRulesAiBotsActive>(
+              json['active'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesAiBotsActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class ListProjectsResponseItemSecurityManagedRulesBotFilter implements SdkJsonModel {
+class ListProjectsResponseItemSecurityManagedRulesBotFilter
+    implements SdkJsonModel {
   final ListProjectsResponseItemSecurityManagedRulesBotFilterAction? action;
   final ListProjectsResponseItemSecurityManagedRulesBotFilterActive active;
 
-  const ListProjectsResponseItemSecurityManagedRulesBotFilter({this.action, required this.active});
+  const ListProjectsResponseItemSecurityManagedRulesBotFilter(
+      {this.action, required this.active});
 
   ListProjectsResponseItemSecurityManagedRulesBotFilter Function({
     ListProjectsResponseItemSecurityManagedRulesBotFilterAction? action,
@@ -63,42 +80,57 @@ class ListProjectsResponseItemSecurityManagedRulesBotFilter implements SdkJsonMo
   ListProjectsResponseItemSecurityManagedRulesBotFilter _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityManagedRulesBotFilter(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as ListProjectsResponseItemSecurityManagedRulesBotFilterAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as ListProjectsResponseItemSecurityManagedRulesBotFilterActive,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityManagedRulesBotFilter(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as ListProjectsResponseItemSecurityManagedRulesBotFilterAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as ListProjectsResponseItemSecurityManagedRulesBotFilterActive,
+      );
 
-  factory ListProjectsResponseItemSecurityManagedRulesBotFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityManagedRulesBotFilter(
-    action: json['action'] != null
-      ? ListProjectsResponseItemSecurityManagedRulesBotFilterAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseItemSecurityManagedRulesBotFilterActive>(
-      json['active'] != null
-        ? ListProjectsResponseItemSecurityManagedRulesBotFilterActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseItemSecurityManagedRulesBotFilter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityManagedRulesBotFilter(
+            action: json['action'] != null
+                ? ListProjectsResponseItemSecurityManagedRulesBotFilterAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseItemSecurityManagedRulesBotFilterActive>(
+              json['active'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesBotFilterActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class ListProjectsResponseItemSecurityManagedRulesOwasp implements SdkJsonModel {
+class ListProjectsResponseItemSecurityManagedRulesOwasp
+    implements SdkJsonModel {
   final ListProjectsResponseItemSecurityManagedRulesOwaspAction? action;
   final ListProjectsResponseItemSecurityManagedRulesOwaspActive active;
 
-  const ListProjectsResponseItemSecurityManagedRulesOwasp({this.action, required this.active});
+  const ListProjectsResponseItemSecurityManagedRulesOwasp(
+      {this.action, required this.active});
 
   ListProjectsResponseItemSecurityManagedRulesOwasp Function({
     ListProjectsResponseItemSecurityManagedRulesOwaspAction? action,
@@ -108,42 +140,57 @@ class ListProjectsResponseItemSecurityManagedRulesOwasp implements SdkJsonModel 
   ListProjectsResponseItemSecurityManagedRulesOwasp _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityManagedRulesOwasp(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as ListProjectsResponseItemSecurityManagedRulesOwaspAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as ListProjectsResponseItemSecurityManagedRulesOwaspActive,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityManagedRulesOwasp(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as ListProjectsResponseItemSecurityManagedRulesOwaspAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as ListProjectsResponseItemSecurityManagedRulesOwaspActive,
+      );
 
-  factory ListProjectsResponseItemSecurityManagedRulesOwasp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityManagedRulesOwasp(
-    action: json['action'] != null
-      ? ListProjectsResponseItemSecurityManagedRulesOwaspAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseItemSecurityManagedRulesOwaspActive>(
-      json['active'] != null
-        ? ListProjectsResponseItemSecurityManagedRulesOwaspActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseItemSecurityManagedRulesOwasp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityManagedRulesOwasp(
+            action: json['action'] != null
+                ? ListProjectsResponseItemSecurityManagedRulesOwaspAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseItemSecurityManagedRulesOwaspActive>(
+              json['active'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesOwaspActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class ListProjectsResponseItemSecurityManagedRulesTrafficSources implements SdkJsonModel {
-  final ListProjectsResponseItemSecurityManagedRulesTrafficSourcesAction? action;
+class ListProjectsResponseItemSecurityManagedRulesTrafficSources
+    implements SdkJsonModel {
+  final ListProjectsResponseItemSecurityManagedRulesTrafficSourcesAction?
+      action;
   final ListProjectsResponseItemSecurityManagedRulesTrafficSourcesActive active;
 
-  const ListProjectsResponseItemSecurityManagedRulesTrafficSources({this.action, required this.active});
+  const ListProjectsResponseItemSecurityManagedRulesTrafficSources(
+      {this.action, required this.active});
 
   ListProjectsResponseItemSecurityManagedRulesTrafficSources Function({
     ListProjectsResponseItemSecurityManagedRulesTrafficSourcesAction? action,
@@ -153,42 +200,57 @@ class ListProjectsResponseItemSecurityManagedRulesTrafficSources implements SdkJ
   ListProjectsResponseItemSecurityManagedRulesTrafficSources _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityManagedRulesTrafficSources(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as ListProjectsResponseItemSecurityManagedRulesTrafficSourcesAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as ListProjectsResponseItemSecurityManagedRulesTrafficSourcesActive,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityManagedRulesTrafficSources(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as ListProjectsResponseItemSecurityManagedRulesTrafficSourcesAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as ListProjectsResponseItemSecurityManagedRulesTrafficSourcesActive,
+      );
 
-  factory ListProjectsResponseItemSecurityManagedRulesTrafficSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityManagedRulesTrafficSources(
-    action: json['action'] != null
-      ? ListProjectsResponseItemSecurityManagedRulesTrafficSourcesAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseItemSecurityManagedRulesTrafficSourcesActive>(
-      json['active'] != null
-        ? ListProjectsResponseItemSecurityManagedRulesTrafficSourcesActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseItemSecurityManagedRulesTrafficSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityManagedRulesTrafficSources(
+            action: json['action'] != null
+                ? ListProjectsResponseItemSecurityManagedRulesTrafficSourcesAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseItemSecurityManagedRulesTrafficSourcesActive>(
+              json['active'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesTrafficSourcesActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class ListProjectsResponseItemSecurityManagedRulesVercelRuleset implements SdkJsonModel {
+class ListProjectsResponseItemSecurityManagedRulesVercelRuleset
+    implements SdkJsonModel {
   final ListProjectsResponseItemSecurityManagedRulesVercelRulesetAction? action;
   final ListProjectsResponseItemSecurityManagedRulesVercelRulesetActive active;
 
-  const ListProjectsResponseItemSecurityManagedRulesVercelRuleset({this.action, required this.active});
+  const ListProjectsResponseItemSecurityManagedRulesVercelRuleset(
+      {this.action, required this.active});
 
   ListProjectsResponseItemSecurityManagedRulesVercelRuleset Function({
     ListProjectsResponseItemSecurityManagedRulesVercelRulesetAction? action,
@@ -198,42 +260,56 @@ class ListProjectsResponseItemSecurityManagedRulesVercelRuleset implements SdkJs
   ListProjectsResponseItemSecurityManagedRulesVercelRuleset _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityManagedRulesVercelRuleset(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as ListProjectsResponseItemSecurityManagedRulesVercelRulesetAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as ListProjectsResponseItemSecurityManagedRulesVercelRulesetActive,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityManagedRulesVercelRuleset(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as ListProjectsResponseItemSecurityManagedRulesVercelRulesetAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as ListProjectsResponseItemSecurityManagedRulesVercelRulesetActive,
+      );
 
-  factory ListProjectsResponseItemSecurityManagedRulesVercelRuleset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityManagedRulesVercelRuleset(
-    action: json['action'] != null
-      ? ListProjectsResponseItemSecurityManagedRulesVercelRulesetAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseItemSecurityManagedRulesVercelRulesetActive>(
-      json['active'] != null
-        ? ListProjectsResponseItemSecurityManagedRulesVercelRulesetActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseItemSecurityManagedRulesVercelRuleset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityManagedRulesVercelRuleset(
+            action: json['action'] != null
+                ? ListProjectsResponseItemSecurityManagedRulesVercelRulesetAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseItemSecurityManagedRulesVercelRulesetActive>(
+              json['active'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesVercelRulesetActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class ListProjectsResponseItemSecurityManagedRules implements SdkJsonModel {
   final ListProjectsResponseItemSecurityManagedRulesAiBots aiBots;
   final ListProjectsResponseItemSecurityManagedRulesBotFilter botFilter;
   final ListProjectsResponseItemSecurityManagedRulesOwasp owasp;
-  final ListProjectsResponseItemSecurityManagedRulesTrafficSources trafficSources;
+  final ListProjectsResponseItemSecurityManagedRulesTrafficSources
+      trafficSources;
   final ListProjectsResponseItemSecurityManagedRulesVercelRuleset vercelRuleset;
 
   const ListProjectsResponseItemSecurityManagedRules({
@@ -258,71 +334,99 @@ class ListProjectsResponseItemSecurityManagedRules implements SdkJsonModel {
     Object? owasp = sdkOmittedValue,
     Object? trafficSources = sdkOmittedValue,
     Object? vercelRuleset = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityManagedRules(
-    aiBots: identical(
-      aiBots,
-      sdkOmittedValue,
-    ) ? this.aiBots : aiBots as ListProjectsResponseItemSecurityManagedRulesAiBots,
-    botFilter: identical(
-      botFilter,
-      sdkOmittedValue,
-    ) ? this.botFilter : botFilter as ListProjectsResponseItemSecurityManagedRulesBotFilter,
-    owasp: identical(owasp, sdkOmittedValue) ? this.owasp : owasp as ListProjectsResponseItemSecurityManagedRulesOwasp,
-    trafficSources: identical(
-      trafficSources,
-      sdkOmittedValue,
-    ) ? this.trafficSources : trafficSources as ListProjectsResponseItemSecurityManagedRulesTrafficSources,
-    vercelRuleset: identical(
-      vercelRuleset,
-      sdkOmittedValue,
-    ) ? this.vercelRuleset : vercelRuleset as ListProjectsResponseItemSecurityManagedRulesVercelRuleset,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityManagedRules(
+        aiBots: identical(
+          aiBots,
+          sdkOmittedValue,
+        )
+            ? this.aiBots
+            : aiBots as ListProjectsResponseItemSecurityManagedRulesAiBots,
+        botFilter: identical(
+          botFilter,
+          sdkOmittedValue,
+        )
+            ? this.botFilter
+            : botFilter
+                as ListProjectsResponseItemSecurityManagedRulesBotFilter,
+        owasp: identical(owasp, sdkOmittedValue)
+            ? this.owasp
+            : owasp as ListProjectsResponseItemSecurityManagedRulesOwasp,
+        trafficSources: identical(
+          trafficSources,
+          sdkOmittedValue,
+        )
+            ? this.trafficSources
+            : trafficSources
+                as ListProjectsResponseItemSecurityManagedRulesTrafficSources,
+        vercelRuleset: identical(
+          vercelRuleset,
+          sdkOmittedValue,
+        )
+            ? this.vercelRuleset
+            : vercelRuleset
+                as ListProjectsResponseItemSecurityManagedRulesVercelRuleset,
+      );
 
-  factory ListProjectsResponseItemSecurityManagedRules.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityManagedRules(
-    aiBots: sdkRequired<ListProjectsResponseItemSecurityManagedRulesAiBots>(
-      json['ai_bots'] != null
-        ? ListProjectsResponseItemSecurityManagedRulesAiBots.fromJson(json['ai_bots'] as Map<String, dynamic>)
-        : null,
-      'ai_bots',
-    ),
-    botFilter: sdkRequired<ListProjectsResponseItemSecurityManagedRulesBotFilter>(
-      json['bot_filter'] != null ? ListProjectsResponseItemSecurityManagedRulesBotFilter.fromJson(
-        json['bot_filter'] as Map<String, dynamic>
-      ) : null,
-      'bot_filter',
-    ),
-    owasp: sdkRequired<ListProjectsResponseItemSecurityManagedRulesOwasp>(
-      json['owasp'] != null
-        ? ListProjectsResponseItemSecurityManagedRulesOwasp.fromJson(json['owasp'] as Map<String, dynamic>)
-        : null,
-      'owasp',
-    ),
-    trafficSources: sdkRequired<ListProjectsResponseItemSecurityManagedRulesTrafficSources>(
-      json['traffic_sources'] != null ? ListProjectsResponseItemSecurityManagedRulesTrafficSources.fromJson(
-        json['traffic_sources'] as Map<String, dynamic>
-      ) : null,
-      'traffic_sources',
-    ),
-    vercelRuleset: sdkRequired<ListProjectsResponseItemSecurityManagedRulesVercelRuleset>(
-      json['vercel_ruleset'] != null ? ListProjectsResponseItemSecurityManagedRulesVercelRuleset.fromJson(
-        json['vercel_ruleset'] as Map<String, dynamic>
-      ) : null,
-      'vercel_ruleset',
-    ),
-  ), json);
+  factory ListProjectsResponseItemSecurityManagedRules.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityManagedRules(
+            aiBots:
+                sdkRequired<ListProjectsResponseItemSecurityManagedRulesAiBots>(
+              json['ai_bots'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesAiBots.fromJson(
+                      json['ai_bots'] as Map<String, dynamic>)
+                  : null,
+              'ai_bots',
+            ),
+            botFilter: sdkRequired<
+                ListProjectsResponseItemSecurityManagedRulesBotFilter>(
+              json['bot_filter'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesBotFilter
+                      .fromJson(json['bot_filter'] as Map<String, dynamic>)
+                  : null,
+              'bot_filter',
+            ),
+            owasp:
+                sdkRequired<ListProjectsResponseItemSecurityManagedRulesOwasp>(
+              json['owasp'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesOwasp.fromJson(
+                      json['owasp'] as Map<String, dynamic>)
+                  : null,
+              'owasp',
+            ),
+            trafficSources: sdkRequired<
+                ListProjectsResponseItemSecurityManagedRulesTrafficSources>(
+              json['traffic_sources'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesTrafficSources
+                      .fromJson(json['traffic_sources'] as Map<String, dynamic>)
+                  : null,
+              'traffic_sources',
+            ),
+            vercelRuleset: sdkRequired<
+                ListProjectsResponseItemSecurityManagedRulesVercelRuleset>(
+              json['vercel_ruleset'] != null
+                  ? ListProjectsResponseItemSecurityManagedRulesVercelRuleset
+                      .fromJson(json['vercel_ruleset'] as Map<String, dynamic>)
+                  : null,
+              'vercel_ruleset',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ai_bots': aiBots.toJson(),
-    'bot_filter': botFilter.toJson(),
-    'owasp': owasp.toJson(),
-    'traffic_sources': trafficSources.toJson(),
-    'vercel_ruleset': vercelRuleset.toJson(),
-  };
+        'ai_bots': aiBots.toJson(),
+        'bot_filter': botFilter.toJson(),
+        'owasp': owasp.toJson(),
+        'traffic_sources': trafficSources.toJson(),
+        'vercel_ruleset': vercelRuleset.toJson(),
+      };
 }
 
-class ListProjectsResponseItemSecurityRulesetsValueRateLimit implements SdkJsonModel {
+class ListProjectsResponseItemSecurityRulesetsValueRateLimit
+    implements SdkJsonModel {
   final ListProjectsResponseItemSecurityRulesetsValueRateLimitAlgo algo;
   final List<String> keys;
   final double limit;
@@ -347,43 +451,61 @@ class ListProjectsResponseItemSecurityRulesetsValueRateLimit implements SdkJsonM
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityRulesetsValueRateLimit(
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    ) ? this.algo : algo as ListProjectsResponseItemSecurityRulesetsValueRateLimitAlgo,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityRulesetsValueRateLimit(
+        algo: identical(
+          algo,
+          sdkOmittedValue,
+        )
+            ? this.algo
+            : algo
+                as ListProjectsResponseItemSecurityRulesetsValueRateLimitAlgo,
+        keys:
+            identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+        window:
+            identical(window, sdkOmittedValue) ? this.window : window as double,
+      );
 
-  factory ListProjectsResponseItemSecurityRulesetsValueRateLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityRulesetsValueRateLimit(
-    algo: sdkRequired<ListProjectsResponseItemSecurityRulesetsValueRateLimitAlgo>(
-      json['algo'] != null
-        ? ListProjectsResponseItemSecurityRulesetsValueRateLimitAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory ListProjectsResponseItemSecurityRulesetsValueRateLimit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityRulesetsValueRateLimit(
+            algo: sdkRequired<
+                ListProjectsResponseItemSecurityRulesetsValueRateLimitAlgo>(
+              json['algo'] != null
+                  ? ListProjectsResponseItemSecurityRulesetsValueRateLimitAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algo': algo.toJson(),
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        'algo': algo.toJson(),
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
-class ListProjectsResponseItemSecurityRulesetsValueRedirect implements SdkJsonModel {
+class ListProjectsResponseItemSecurityRulesetsValueRedirect
+    implements SdkJsonModel {
   final String location;
-  final ListProjectsResponseItemSecurityRulesetsValueRedirectPermanent permanent;
+  final ListProjectsResponseItemSecurityRulesetsValueRedirectPermanent
+      permanent;
 
-  const ListProjectsResponseItemSecurityRulesetsValueRedirect({required this.location, required this.permanent});
+  const ListProjectsResponseItemSecurityRulesetsValueRedirect(
+      {required this.location, required this.permanent});
 
   ListProjectsResponseItemSecurityRulesetsValueRedirect Function({
     String location,
@@ -393,30 +515,42 @@ class ListProjectsResponseItemSecurityRulesetsValueRedirect implements SdkJsonMo
   ListProjectsResponseItemSecurityRulesetsValueRedirect _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityRulesetsValueRedirect(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    ) ? this.permanent : permanent as ListProjectsResponseItemSecurityRulesetsValueRedirectPermanent,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityRulesetsValueRedirect(
+        location: identical(location, sdkOmittedValue)
+            ? this.location
+            : location as String,
+        permanent: identical(
+          permanent,
+          sdkOmittedValue,
+        )
+            ? this.permanent
+            : permanent
+                as ListProjectsResponseItemSecurityRulesetsValueRedirectPermanent,
+      );
 
-  factory ListProjectsResponseItemSecurityRulesetsValueRedirect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityRulesetsValueRedirect(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<ListProjectsResponseItemSecurityRulesetsValueRedirectPermanent>(
-      json['permanent'] != null
-        ? ListProjectsResponseItemSecurityRulesetsValueRedirectPermanent.fromJson(json['permanent'] as bool)
-        : null,
-      'permanent',
-    ),
-  ), json);
+  factory ListProjectsResponseItemSecurityRulesetsValueRedirect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityRulesetsValueRedirect(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent: sdkRequired<
+                ListProjectsResponseItemSecurityRulesetsValueRedirectPermanent>(
+              json['permanent'] != null
+                  ? ListProjectsResponseItemSecurityRulesetsValueRedirectPermanent
+                      .fromJson(json['permanent'] as bool)
+                  : null,
+              'permanent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent.toJson(),
-  };
+        'location': location,
+        'permanent': permanent.toJson(),
+      };
 }
 
 class ListProjectsResponseItemSecurityRulesetsValue implements SdkJsonModel {
@@ -452,60 +586,86 @@ class ListProjectsResponseItemSecurityRulesetsValue implements SdkJsonModel {
     Object? logHeaders = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => ListProjectsResponseItemSecurityRulesetsValue(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as ListProjectsResponseItemSecurityRulesetsValueAction,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    bypassSystem: identical(
-      bypassSystem,
-      sdkOmittedValue,
-    ) ? this.bypassSystem : bypassSystem as ListProjectsResponseItemSecurityRulesetsValueBypassSystem?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    ) ? this.logHeaders : logHeaders as ListProjectsResponseItemSecurityRulesetsValueLogHeaders?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    ) ? this.rateLimit : rateLimit as ListProjectsResponseItemSecurityRulesetsValueRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    ) ? this.redirect : redirect as ListProjectsResponseItemSecurityRulesetsValueRedirect?,
-  );
+  }) =>
+      ListProjectsResponseItemSecurityRulesetsValue(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as ListProjectsResponseItemSecurityRulesetsValueAction,
+        actionDuration: identical(actionDuration, sdkOmittedValue)
+            ? this.actionDuration
+            : actionDuration as String?,
+        bypassSystem: identical(
+          bypassSystem,
+          sdkOmittedValue,
+        )
+            ? this.bypassSystem
+            : bypassSystem
+                as ListProjectsResponseItemSecurityRulesetsValueBypassSystem?,
+        logHeaders: identical(
+          logHeaders,
+          sdkOmittedValue,
+        )
+            ? this.logHeaders
+            : logHeaders
+                as ListProjectsResponseItemSecurityRulesetsValueLogHeaders?,
+        rateLimit: identical(
+          rateLimit,
+          sdkOmittedValue,
+        )
+            ? this.rateLimit
+            : rateLimit
+                as ListProjectsResponseItemSecurityRulesetsValueRateLimit?,
+        redirect: identical(
+          redirect,
+          sdkOmittedValue,
+        )
+            ? this.redirect
+            : redirect
+                as ListProjectsResponseItemSecurityRulesetsValueRedirect?,
+      );
 
-  factory ListProjectsResponseItemSecurityRulesetsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemSecurityRulesetsValue(
-    action: sdkRequired<ListProjectsResponseItemSecurityRulesetsValueAction>(
-      json['action'] != null
-        ? ListProjectsResponseItemSecurityRulesetsValueAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    actionDuration: json['actionDuration'] as String?,
-    bypassSystem: json['bypassSystem'] != null
-      ? ListProjectsResponseItemSecurityRulesetsValueBypassSystem.fromJson(json['bypassSystem'] as bool)
-      : null,
-    logHeaders: json['logHeaders'] != null
-      ? ListProjectsResponseItemSecurityRulesetsValueLogHeaders.fromJson(json['logHeaders'])
-      : null,
-    rateLimit: json['rateLimit'] != null ? ListProjectsResponseItemSecurityRulesetsValueRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null ? ListProjectsResponseItemSecurityRulesetsValueRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ListProjectsResponseItemSecurityRulesetsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemSecurityRulesetsValue(
+            action: sdkRequired<
+                ListProjectsResponseItemSecurityRulesetsValueAction>(
+              json['action'] != null
+                  ? ListProjectsResponseItemSecurityRulesetsValueAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            actionDuration: json['actionDuration'] as String?,
+            bypassSystem: json['bypassSystem'] != null
+                ? ListProjectsResponseItemSecurityRulesetsValueBypassSystem
+                    .fromJson(json['bypassSystem'] as bool)
+                : null,
+            logHeaders: json['logHeaders'] != null
+                ? ListProjectsResponseItemSecurityRulesetsValueLogHeaders
+                    .fromJson(json['logHeaders'])
+                : null,
+            rateLimit: json['rateLimit'] != null
+                ? ListProjectsResponseItemSecurityRulesetsValueRateLimit
+                    .fromJson(json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? ListProjectsResponseItemSecurityRulesetsValueRedirect
+                    .fromJson(json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
-    if (logHeaders case final value?) 'logHeaders': value.toJson(),
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action.toJson(),
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
+        if (logHeaders case final value?) 'logHeaders': value.toJson(),
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }

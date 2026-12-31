@@ -5,67 +5,84 @@ part of 'drains_update.dart';
 
 // drains_update domain models
 class UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret
-  implements SdkJsonModel {
-  final UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind kind;
+    implements SdkJsonModel {
+  final UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind
+      kind;
 
-  const UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret({required this.kind});
+  const UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret(
+      {required this.kind});
 
-  UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret Function({
-    UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind kind
-  }) get copyWith => _copyWith;
+  UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret Function(
+      {UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind
+          kind}) get copyWith => _copyWith;
 
-  UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret _copyWith(
-    {Object? kind = sdkOmittedValue}
-  ) => UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    )
-      ? this.kind
-      : kind as UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind,
-  );
+  UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret
+      _copyWith({Object? kind = sdkOmittedValue}) =>
+          UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind,
+          );
 
-  factory UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret(
-    kind: sdkRequired<UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind>(
-      json['kind'] != null
-        ? UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret(
+            kind: sdkRequired<
+                UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind>(
+              json['kind'] != null
+                  ? UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-  };
+        'kind': kind.toJson(),
+      };
 }
 
-sealed class UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret extends SdkUnion {
+sealed class UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret
+    extends SdkUnion {
   const UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret();
-  factory UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret.fromJson(Object? json) {
-    if (json is String) { return UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretString(json); }
+  factory UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretString(
+          json);
+    }
     try {
       return UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretUpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret(
-        UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret"
-    );
+        "No variant matched for UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret");
   }
 }
 
 final class UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretString
-  extends UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret {
+    extends UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret {
   final String value;
-  const UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretString(this.value);
-  @override Object? toJson() => value;
+  const UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretUpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret
-  extends UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret {
-  final UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret value;
-  const UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretUpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecret {
+  final UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret
+      value;
+  const UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretUpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecret(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

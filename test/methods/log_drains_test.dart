@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/log_drains.dart' as log_drains_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -13,14 +14,21 @@ void main() {
       final example = MethodExample('createConfigurableLogDrain');
       final actual = await log_drains_methods.createConfigurableLogDrain(
         config,
-        deliveryFormat: CreateConfigurableLogDrainRequestBodyDeliveryFormat.fromJson('json'),
+        deliveryFormat:
+            CreateConfigurableLogDrainRequestBodyDeliveryFormat.fromJson(
+                'json'),
         url: 'https://example.com',
-        sources: [CreateConfigurableLogDrainRequestBodySourcesItem.fromJson('static')],
+        sources: [
+          CreateConfigurableLogDrainRequestBodySourcesItem.fromJson('static')
+        ],
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         headers: {'key': 'key'},
         projectIds: ['a'],
-        environments: [CreateConfigurableLogDrainRequestBodyEnvironmentsItem.fromJson('preview')],
+        environments: [
+          CreateConfigurableLogDrainRequestBodyEnvironmentsItem.fromJson(
+              'preview')
+        ],
         secret: 'secret',
         samplingRate: 0.01,
         name: 'Example Name',
@@ -38,10 +46,13 @@ void main() {
         slug: 'my-team-url-slug',
         projectIds: ['a'],
         secret: 'a1Xsfd325fXcs',
-        deliveryFormat: CreateLogDrainRequestBodyDeliveryFormat.fromJson('json'),
+        deliveryFormat:
+            CreateLogDrainRequestBodyDeliveryFormat.fromJson('json'),
         sources: [CreateLogDrainRequestBodySourcesItem.fromJson('static')],
         headers: {'key': 'key'},
-        environments: [CreateLogDrainRequestBodyEnvironmentsItem.fromJson('preview')],
+        environments: [
+          CreateLogDrainRequestBodyEnvironmentsItem.fromJson('preview')
+        ],
       );
       example.expectAnswer(actual);
     });

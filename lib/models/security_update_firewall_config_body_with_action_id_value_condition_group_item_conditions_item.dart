@@ -5,12 +5,15 @@ part of 'security_update.dart';
 
 // security_update domain models
 class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem
-  implements SdkJsonModel {
-  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType type;
-  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp op;
+    implements SdkJsonModel {
+  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType
+      type;
+  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp
+      op;
   final bool? neg;
   final String? key;
-  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemValue? value;
+  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemValue?
+      value;
 
   const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem({
     required this.type,
@@ -20,114 +23,149 @@ class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGrou
     this.value,
   });
 
-  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem Function({
-    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType type,
-    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp op,
+  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem
+      Function({
+    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType
+        type,
+    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp
+        op,
     bool? neg,
     String? key,
-    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemValue? value,
+    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem _copyWith({
+  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? neg = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp,
-    neg: identical(neg, sdkOmittedValue) ? this.neg : neg as bool?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemValue?,
-  );
+  }) =>
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp,
+            neg: identical(neg, sdkOmittedValue) ? this.neg : neg as bool?,
+            key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemValue?,
+          );
 
-  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem(
-    type: sdkRequired<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType>(
-      json['type'] != null
-        ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    op: sdkRequired<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp>(
-      json['op'] != null
-        ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    neg: json['neg'] as bool?,
-    key: json['key'] as String?,
-    value: json['value'] != null
-      ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemValue.fromJson(json['value'])
-      : null,
-  ), json);
-
-  @override
-  Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'op': op.toJson(),
-    if (neg case final value?) 'neg': value,
-    if (key case final value?) 'key': value,
-    if (value case final value?) 'value': value.toJson(),
-  };
-}
-
-class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem implements SdkJsonModel {
-  final List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem> conditions;
-
-  const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem({required this.conditions});
-
-  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem Function({
-    List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem> conditions
-  }) get copyWith => _copyWith;
-
-  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem _copyWith(
-    {Object? conditions = sdkOmittedValue}
-  ) => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem(
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    )
-      ? this.conditions
-      : conditions as List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem>,
-  );
-
-  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem(
-    conditions: sdkRequired<List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem>>(
-      (json['conditions'] as List?)?.map(
-        (e) => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditions',
-    ),
-  ), json);
+  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem(
+            type: sdkRequired<
+                UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType>(
+              json['type'] != null
+                  ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            op: sdkRequired<
+                UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp>(
+              json['op'] != null
+                  ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            neg: json['neg'] as bool?,
+            key: json['key'] as String?,
+            value: json['value'] != null
+                ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-  };
+        'type': type.toJson(),
+        'op': op.toJson(),
+        if (neg case final value?) 'neg': value,
+        if (key case final value?) 'key': value,
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
-class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue implements SdkJsonModel {
+class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem
+    implements SdkJsonModel {
+  final List<
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem>
+      conditions;
+
+  const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem(
+      {required this.conditions});
+
+  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem Function(
+      {List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem>
+          conditions}) get copyWith => _copyWith;
+
+  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem
+      _copyWith({Object? conditions = sdkOmittedValue}) =>
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem(
+            conditions: identical(
+              conditions,
+              sdkOmittedValue,
+            )
+                ? this.conditions
+                : conditions as List<
+                    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem>,
+          );
+
+  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem(
+            conditions: sdkRequired<
+                List<
+                    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem>>(
+              (json['conditions'] as List?)
+                  ?.map((e) =>
+                      UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItemConditionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditions',
+            ),
+          ),
+          json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+      };
+}
+
+class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue
+    implements SdkJsonModel {
   final String name;
   final String? description;
   final bool active;
-  final List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem> conditionGroup;
-  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction action;
+  final List<
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem>
+      conditionGroup;
+  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction
+      action;
   final bool? valid;
   final List<String>? validationErrors;
 
@@ -145,7 +183,8 @@ class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue implements S
     String name,
     String? description,
     bool active,
-    List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem> conditionGroup,
+    List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem>
+        conditionGroup,
     UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction action,
     bool? valid,
     List<String>? validationErrors,
@@ -159,62 +198,84 @@ class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue implements S
     Object? action = sdkOmittedValue,
     Object? valid = sdkOmittedValue,
     Object? validationErrors = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    active: identical(active, sdkOmittedValue) ? this.active : active as bool,
-    conditionGroup: identical(
-      conditionGroup,
-      sdkOmittedValue,
-    )
-      ? this.conditionGroup
-      : conditionGroup as List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem>,
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction,
-    valid: identical(valid, sdkOmittedValue) ? this.valid : valid as bool?,
-    validationErrors: identical(
-      validationErrors,
-      sdkOmittedValue,
-    ) ? this.validationErrors : validationErrors as List<String>?,
-  );
+  }) =>
+      UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        active:
+            identical(active, sdkOmittedValue) ? this.active : active as bool,
+        conditionGroup: identical(
+          conditionGroup,
+          sdkOmittedValue,
+        )
+            ? this.conditionGroup
+            : conditionGroup as List<
+                UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem>,
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction,
+        valid: identical(valid, sdkOmittedValue) ? this.valid : valid as bool?,
+        validationErrors: identical(
+          validationErrors,
+          sdkOmittedValue,
+        )
+            ? this.validationErrors
+            : validationErrors as List<String>?,
+      );
 
-  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    description: json['description'] as String?,
-    active: sdkRequired<bool>(json['active'] as bool?, 'active'),
-    conditionGroup: sdkRequired<List<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem>>(
-      (json['conditionGroup'] as List?)?.map(
-        (e) => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditionGroup',
-    ),
-    action: sdkRequired<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction>(
-      json['action'] != null
-        ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction.fromJson(json['action'] as Map<String, dynamic>)
-        : null,
-      'action',
-    ),
-    valid: json['valid'] as bool?,
-    validationErrors: (json['validationErrors'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            description: json['description'] as String?,
+            active: sdkRequired<bool>(json['active'] as bool?, 'active'),
+            conditionGroup: sdkRequired<
+                List<
+                    UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem>>(
+              (json['conditionGroup'] as List?)
+                  ?.map((e) =>
+                      UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueConditionGroupItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditionGroup',
+            ),
+            action: sdkRequired<
+                UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction>(
+              json['action'] != null
+                  ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueAction
+                      .fromJson(json['action'] as Map<String, dynamic>)
+                  : null,
+              'action',
+            ),
+            valid: json['valid'] as bool?,
+            validationErrors: (json['validationErrors'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    if (description case final value?) 'description': value,
-    'active': active,
-    'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
-    'action': action.toJson(),
-    if (valid case final value?) 'valid': value,
-    if (validationErrors case final value?) 'validationErrors': value,
-  };
+        'name': name,
+        if (description case final value?) 'description': value,
+        'active': active,
+        'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
+        'action': action.toJson(),
+        if (valid case final value?) 'valid': value,
+        if (validationErrors case final value?) 'validationErrors': value,
+      };
 }
 
 /// Update a custom rule
-class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId implements SdkJsonModel {
+class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId
+    implements SdkJsonModel {
   final String action;
   final String id;
   final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue value;
@@ -235,37 +296,48 @@ class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId implements SdkJso
     Object? action = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue,
-  );
+  }) =>
+      UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId(
+        action:
+            identical(action, sdkOmittedValue) ? this.action : action as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value
+                as UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue,
+      );
 
-  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId(
-    action: sdkRequired<String>(json['action'] as String?, 'action'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    value: sdkRequired<UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue>(
-      json['value'] != null
-        ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId(
+            action: sdkRequired<String>(json['action'] as String?, 'action'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            value: sdkRequired<
+                UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue>(
+              json['value'] != null
+                  ? UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action,
-    'id': id,
-    'value': value.toJson(),
-  };
+        'action': action,
+        'id': id,
+        'value': value.toJson(),
+      };
 }
 
 /// Remove a custom rule
-class UpdateFirewallConfigBodyWithStringValueAndStringActionAndId implements SdkJsonModel {
+class UpdateFirewallConfigBodyWithStringValueAndStringActionAndId
+    implements SdkJsonModel {
   final String action;
   final String id;
   final String? value;
@@ -286,25 +358,31 @@ class UpdateFirewallConfigBodyWithStringValueAndStringActionAndId implements Sdk
     Object? action = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithStringValueAndStringActionAndId(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      UpdateFirewallConfigBodyWithStringValueAndStringActionAndId(
+        action:
+            identical(action, sdkOmittedValue) ? this.action : action as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory UpdateFirewallConfigBodyWithStringValueAndStringActionAndId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithStringValueAndStringActionAndId(
-    action: sdkRequired<String>(json['action'] as String?, 'action'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    value: json['value'] as String?,
-  ), json);
+  factory UpdateFirewallConfigBodyWithStringValueAndStringActionAndId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithStringValueAndStringActionAndId(
+            action: sdkRequired<String>(json['action'] as String?, 'action'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action,
-    'id': id,
-    if (value case final value?) 'value': value,
-  };
+        'action': action,
+        'id': id,
+        if (value case final value?) 'value': value,
+      };
 }
 
 /// Reorder a custom rule
@@ -313,40 +391,49 @@ class UpdateFirewallConfigBodyWithNumberValue implements SdkJsonModel {
   final String id;
   final double value;
 
-  const UpdateFirewallConfigBodyWithNumberValue({required this.action, required this.id, required this.value});
+  const UpdateFirewallConfigBodyWithNumberValue(
+      {required this.action, required this.id, required this.value});
 
-  UpdateFirewallConfigBodyWithNumberValue Function({String action, String id, double value}) get copyWith => _copyWith;
+  UpdateFirewallConfigBodyWithNumberValue Function(
+      {String action, String id, double value}) get copyWith => _copyWith;
 
   UpdateFirewallConfigBodyWithNumberValue _copyWith({
     Object? action = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithNumberValue(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double,
-  );
+  }) =>
+      UpdateFirewallConfigBodyWithNumberValue(
+        action:
+            identical(action, sdkOmittedValue) ? this.action : action as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as double,
+      );
 
-  factory UpdateFirewallConfigBodyWithNumberValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithNumberValue(
-    action: sdkRequired<String>(json['action'] as String?, 'action'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    value: sdkRequired<double>((json['value'] as num?)?.toDouble(), 'value'),
-  ), json);
+  factory UpdateFirewallConfigBodyWithNumberValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithNumberValue(
+            action: sdkRequired<String>(json['action'] as String?, 'action'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            value: sdkRequired<double>(
+                (json['value'] as num?)?.toDouble(), 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action,
-    'id': id,
-    'value': value,
-  };
+        'action': action,
+        'id': id,
+        'value': value,
+      };
 }
 
 class UpdateFirewallConfigBodyWithIdSdValue implements SdkJsonModel {
   final bool active;
   final UpdateFirewallConfigBodyWithIdSdValueAction action;
 
-  const UpdateFirewallConfigBodyWithIdSdValue({required this.active, required this.action});
+  const UpdateFirewallConfigBodyWithIdSdValue(
+      {required this.active, required this.action});
 
   UpdateFirewallConfigBodyWithIdSdValue Function({
     bool active,
@@ -356,25 +443,35 @@ class UpdateFirewallConfigBodyWithIdSdValue implements SdkJsonModel {
   UpdateFirewallConfigBodyWithIdSdValue _copyWith({
     Object? active = sdkOmittedValue,
     Object? action = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithIdSdValue(
-    active: identical(active, sdkOmittedValue) ? this.active : active as bool,
-    action: identical(action, sdkOmittedValue) ? this.action : action as UpdateFirewallConfigBodyWithIdSdValueAction,
-  );
+  }) =>
+      UpdateFirewallConfigBodyWithIdSdValue(
+        active:
+            identical(active, sdkOmittedValue) ? this.active : active as bool,
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as UpdateFirewallConfigBodyWithIdSdValueAction,
+      );
 
-  factory UpdateFirewallConfigBodyWithIdSdValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithIdSdValue(
-    active: sdkRequired<bool>(json['active'] as bool?, 'active'),
-    action: sdkRequired<UpdateFirewallConfigBodyWithIdSdValueAction>(
-      json['action'] != null ? UpdateFirewallConfigBodyWithIdSdValueAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-  ), json);
+  factory UpdateFirewallConfigBodyWithIdSdValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithIdSdValue(
+            active: sdkRequired<bool>(json['active'] as bool?, 'active'),
+            action: sdkRequired<UpdateFirewallConfigBodyWithIdSdValueAction>(
+              json['action'] != null
+                  ? UpdateFirewallConfigBodyWithIdSdValueAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'active': active,
-    'action': action.toJson(),
-  };
+        'active': active,
+        'action': action.toJson(),
+      };
 }
 
 /// Enable a managed rule
@@ -383,7 +480,8 @@ class UpdateFirewallConfigBodyWithIdSd implements SdkJsonModel {
   final UpdateFirewallConfigBodyWithIdSdId id;
   final UpdateFirewallConfigBodyWithIdSdValue value;
 
-  const UpdateFirewallConfigBodyWithIdSd({required this.action, required this.id, required this.value});
+  const UpdateFirewallConfigBodyWithIdSd(
+      {required this.action, required this.id, required this.value});
 
   UpdateFirewallConfigBodyWithIdSd Function({
     String action,
@@ -395,42 +493,57 @@ class UpdateFirewallConfigBodyWithIdSd implements SdkJsonModel {
     Object? action = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithIdSd(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as UpdateFirewallConfigBodyWithIdSdId,
-    value: identical(value, sdkOmittedValue) ? this.value : value as UpdateFirewallConfigBodyWithIdSdValue,
-  );
+  }) =>
+      UpdateFirewallConfigBodyWithIdSd(
+        action:
+            identical(action, sdkOmittedValue) ? this.action : action as String,
+        id: identical(id, sdkOmittedValue)
+            ? this.id
+            : id as UpdateFirewallConfigBodyWithIdSdId,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as UpdateFirewallConfigBodyWithIdSdValue,
+      );
 
-  factory UpdateFirewallConfigBodyWithIdSd.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithIdSd(
-    action: sdkRequired<String>(json['action'] as String?, 'action'),
-    id: sdkRequired<UpdateFirewallConfigBodyWithIdSdId>(
-      json['id'] != null ? UpdateFirewallConfigBodyWithIdSdId.fromJson(json['id'] as String) : null,
-      'id',
-    ),
-    value: sdkRequired<UpdateFirewallConfigBodyWithIdSdValue>(
-      json['value'] != null
-        ? UpdateFirewallConfigBodyWithIdSdValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory UpdateFirewallConfigBodyWithIdSd.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithIdSd(
+            action: sdkRequired<String>(json['action'] as String?, 'action'),
+            id: sdkRequired<UpdateFirewallConfigBodyWithIdSdId>(
+              json['id'] != null
+                  ? UpdateFirewallConfigBodyWithIdSdId.fromJson(
+                      json['id'] as String)
+                  : null,
+              'id',
+            ),
+            value: sdkRequired<UpdateFirewallConfigBodyWithIdSdValue>(
+              json['value'] != null
+                  ? UpdateFirewallConfigBodyWithIdSdValue.fromJson(
+                      json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action,
-    'id': id.toJson(),
-    'value': value.toJson(),
-  };
+        'action': action,
+        'id': id.toJson(),
+        'value': value.toJson(),
+      };
 }
 
 /// Disable a managed rule
-class UpdateFirewallConfigBodyWithStringValueAndOptionalId implements SdkJsonModel {
+class UpdateFirewallConfigBodyWithStringValueAndOptionalId
+    implements SdkJsonModel {
   final String action;
   final String? id;
   final String? value;
 
-  const UpdateFirewallConfigBodyWithStringValueAndOptionalId({required this.action, this.id, this.value});
+  const UpdateFirewallConfigBodyWithStringValueAndOptionalId(
+      {required this.action, this.id, this.value});
 
   UpdateFirewallConfigBodyWithStringValueAndOptionalId Function({
     String action,
@@ -442,23 +555,29 @@ class UpdateFirewallConfigBodyWithStringValueAndOptionalId implements SdkJsonMod
     Object? action = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithStringValueAndOptionalId(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      UpdateFirewallConfigBodyWithStringValueAndOptionalId(
+        action:
+            identical(action, sdkOmittedValue) ? this.action : action as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory UpdateFirewallConfigBodyWithStringValueAndOptionalId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithStringValueAndOptionalId(
-    action: sdkRequired<String>(json['action'] as String?, 'action'),
-    id: json['id'] as String?,
-    value: json['value'] as String?,
-  ), json);
+  factory UpdateFirewallConfigBodyWithStringValueAndOptionalId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithStringValueAndOptionalId(
+            action: sdkRequired<String>(json['action'] as String?, 'action'),
+            id: json['id'] as String?,
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action,
-    if (id case final value?) 'id': value,
-    if (value case final value?) 'value': value,
-  };
+        'action': action,
+        if (id case final value?) 'id': value,
+        if (value case final value?) 'value': value,
+      };
 }

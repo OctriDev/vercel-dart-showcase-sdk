@@ -9,14 +9,19 @@ part of 'inline.dart';
 class UpdateProjectResponseRollingReleaseGate implements SdkJsonModel {
   /// What to do when the gate trips: pause the rollout, or roll it back.
   final UpdateProjectResponseRollingReleaseGateAction action;
+
   /// The checks to evaluate. An empty array means nothing is evaluated.
   final List<UpdateProjectResponseRollingReleaseGateChecksItem> checks;
+
   /// When true, a tripped gate is only reported — {@link action} is not taken.
   final UpdateProjectResponseRollingReleaseGateDryRun dryRun;
+
   /// Whether automated gating is enabled for this project's rollouts.
   final UpdateProjectResponseRollingReleaseGateEnabled enabled;
+
   /// How many failing evaluations within {@link windowSize} trip the gate. Defaults to `3` when omitted.
   final double? failureThreshold;
+
   /// How many of the most recent evaluations {@link failureThreshold} is counted against. Defaults to `5` when omitted.
   final double? windowSize;
 
@@ -45,57 +50,85 @@ class UpdateProjectResponseRollingReleaseGate implements SdkJsonModel {
     Object? enabled = sdkOmittedValue,
     Object? failureThreshold = sdkOmittedValue,
     Object? windowSize = sdkOmittedValue,
-  }) => UpdateProjectResponseRollingReleaseGate(
-    action: identical(action, sdkOmittedValue) ? this.action : action as UpdateProjectResponseRollingReleaseGateAction,
-    checks: identical(
-      checks,
-      sdkOmittedValue,
-    ) ? this.checks : checks as List<UpdateProjectResponseRollingReleaseGateChecksItem>,
-    dryRun: identical(dryRun, sdkOmittedValue) ? this.dryRun : dryRun as UpdateProjectResponseRollingReleaseGateDryRun,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UpdateProjectResponseRollingReleaseGateEnabled,
-    failureThreshold: identical(
-      failureThreshold,
-      sdkOmittedValue,
-    ) ? this.failureThreshold : failureThreshold as double?,
-    windowSize: identical(windowSize, sdkOmittedValue) ? this.windowSize : windowSize as double?,
-  );
+  }) =>
+      UpdateProjectResponseRollingReleaseGate(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as UpdateProjectResponseRollingReleaseGateAction,
+        checks: identical(
+          checks,
+          sdkOmittedValue,
+        )
+            ? this.checks
+            : checks as List<UpdateProjectResponseRollingReleaseGateChecksItem>,
+        dryRun: identical(dryRun, sdkOmittedValue)
+            ? this.dryRun
+            : dryRun as UpdateProjectResponseRollingReleaseGateDryRun,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UpdateProjectResponseRollingReleaseGateEnabled,
+        failureThreshold: identical(
+          failureThreshold,
+          sdkOmittedValue,
+        )
+            ? this.failureThreshold
+            : failureThreshold as double?,
+        windowSize: identical(windowSize, sdkOmittedValue)
+            ? this.windowSize
+            : windowSize as double?,
+      );
 
-  factory UpdateProjectResponseRollingReleaseGate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseRollingReleaseGate(
-    action: sdkRequired<UpdateProjectResponseRollingReleaseGateAction>(
-      json['action'] != null ? UpdateProjectResponseRollingReleaseGateAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    checks: sdkRequired<List<UpdateProjectResponseRollingReleaseGateChecksItem>>(
-      (json['checks'] as List?)?.map(
-        (e) => UpdateProjectResponseRollingReleaseGateChecksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'checks',
-    ),
-    dryRun: sdkRequired<UpdateProjectResponseRollingReleaseGateDryRun>(
-      json['dryRun'] != null ? UpdateProjectResponseRollingReleaseGateDryRun.fromJson(json['dryRun'] as bool) : null,
-      'dryRun',
-    ),
-    enabled: sdkRequired<UpdateProjectResponseRollingReleaseGateEnabled>(
-      json['enabled'] != null ? UpdateProjectResponseRollingReleaseGateEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
-    windowSize: (json['windowSize'] as num?)?.toDouble(),
-  ), json);
+  factory UpdateProjectResponseRollingReleaseGate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseRollingReleaseGate(
+            action: sdkRequired<UpdateProjectResponseRollingReleaseGateAction>(
+              json['action'] != null
+                  ? UpdateProjectResponseRollingReleaseGateAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            checks: sdkRequired<
+                List<UpdateProjectResponseRollingReleaseGateChecksItem>>(
+              (json['checks'] as List?)
+                  ?.map((e) => UpdateProjectResponseRollingReleaseGateChecksItem
+                      .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'checks',
+            ),
+            dryRun: sdkRequired<UpdateProjectResponseRollingReleaseGateDryRun>(
+              json['dryRun'] != null
+                  ? UpdateProjectResponseRollingReleaseGateDryRun.fromJson(
+                      json['dryRun'] as bool)
+                  : null,
+              'dryRun',
+            ),
+            enabled:
+                sdkRequired<UpdateProjectResponseRollingReleaseGateEnabled>(
+              json['enabled'] != null
+                  ? UpdateProjectResponseRollingReleaseGateEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
+            windowSize: (json['windowSize'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'checks': checks.map((item) => item.toJson()).toList(),
-    'dryRun': dryRun.toJson(),
-    'enabled': enabled.toJson(),
-    if (failureThreshold case final value?) 'failureThreshold': value,
-    if (windowSize case final value?) 'windowSize': value,
-  };
+        'action': action.toJson(),
+        'checks': checks.map((item) => item.toJson()).toList(),
+        'dryRun': dryRun.toJson(),
+        'enabled': enabled.toJson(),
+        if (failureThreshold case final value?) 'failureThreshold': value,
+        if (windowSize case final value?) 'windowSize': value,
+      };
 }
 
 /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
@@ -103,10 +136,14 @@ class UpdateProjectResponseRollingReleaseGate implements SdkJsonModel {
 class UpdateProjectResponseRollingReleaseStagesItem implements SdkJsonModel {
   /// Duration in minutes for automatic advancement to the next stage
   final double? duration;
+
   /// Whether to linearly shift traffic over the duration of this stage
   final UpdateProjectResponseRollingReleaseStagesItemLinearShift? linearShift;
+
   /// Whether or not this stage requires manual approval to proceed
-  final UpdateProjectResponseRollingReleaseStagesItemRequireApproval? requireApproval;
+  final UpdateProjectResponseRollingReleaseStagesItemRequireApproval?
+      requireApproval;
+
   /// The percentage of traffic to serve to the canary deployment (0-100)
   final double targetPercentage;
 
@@ -120,7 +157,8 @@ class UpdateProjectResponseRollingReleaseStagesItem implements SdkJsonModel {
   UpdateProjectResponseRollingReleaseStagesItem Function({
     double? duration,
     UpdateProjectResponseRollingReleaseStagesItemLinearShift? linearShift,
-    UpdateProjectResponseRollingReleaseStagesItemRequireApproval? requireApproval,
+    UpdateProjectResponseRollingReleaseStagesItemRequireApproval?
+        requireApproval,
     double targetPercentage,
   }) get copyWith => _copyWith;
 
@@ -129,59 +167,87 @@ class UpdateProjectResponseRollingReleaseStagesItem implements SdkJsonModel {
     Object? linearShift = sdkOmittedValue,
     Object? requireApproval = sdkOmittedValue,
     Object? targetPercentage = sdkOmittedValue,
-  }) => UpdateProjectResponseRollingReleaseStagesItem(
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-    linearShift: identical(
-      linearShift,
-      sdkOmittedValue,
-    ) ? this.linearShift : linearShift as UpdateProjectResponseRollingReleaseStagesItemLinearShift?,
-    requireApproval: identical(
-      requireApproval,
-      sdkOmittedValue,
-    ) ? this.requireApproval : requireApproval as UpdateProjectResponseRollingReleaseStagesItemRequireApproval?,
-    targetPercentage: identical(targetPercentage, sdkOmittedValue) ? this.targetPercentage : targetPercentage as double,
-  );
+  }) =>
+      UpdateProjectResponseRollingReleaseStagesItem(
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as double?,
+        linearShift: identical(
+          linearShift,
+          sdkOmittedValue,
+        )
+            ? this.linearShift
+            : linearShift
+                as UpdateProjectResponseRollingReleaseStagesItemLinearShift?,
+        requireApproval: identical(
+          requireApproval,
+          sdkOmittedValue,
+        )
+            ? this.requireApproval
+            : requireApproval
+                as UpdateProjectResponseRollingReleaseStagesItemRequireApproval?,
+        targetPercentage: identical(targetPercentage, sdkOmittedValue)
+            ? this.targetPercentage
+            : targetPercentage as double,
+      );
 
-  factory UpdateProjectResponseRollingReleaseStagesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseRollingReleaseStagesItem(
-    duration: (json['duration'] as num?)?.toDouble(),
-    linearShift: json['linearShift'] != null
-      ? UpdateProjectResponseRollingReleaseStagesItemLinearShift.fromJson(json['linearShift'] as bool)
-      : null,
-    requireApproval: json['requireApproval'] != null
-      ? UpdateProjectResponseRollingReleaseStagesItemRequireApproval.fromJson(json['requireApproval'] as bool)
-      : null,
-    targetPercentage: sdkRequired<double>((json['targetPercentage'] as num?)?.toDouble(), 'targetPercentage'),
-  ), json);
+  factory UpdateProjectResponseRollingReleaseStagesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseRollingReleaseStagesItem(
+            duration: (json['duration'] as num?)?.toDouble(),
+            linearShift: json['linearShift'] != null
+                ? UpdateProjectResponseRollingReleaseStagesItemLinearShift
+                    .fromJson(json['linearShift'] as bool)
+                : null,
+            requireApproval: json['requireApproval'] != null
+                ? UpdateProjectResponseRollingReleaseStagesItemRequireApproval
+                    .fromJson(json['requireApproval'] as bool)
+                : null,
+            targetPercentage: sdkRequired<double>(
+                (json['targetPercentage'] as num?)?.toDouble(),
+                'targetPercentage'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (duration case final value?) 'duration': value,
-    if (linearShift case final value?) 'linearShift': value.toJson(),
-    if (requireApproval case final value?) 'requireApproval': value.toJson(),
-    'targetPercentage': targetPercentage,
-  };
+        if (duration case final value?) 'duration': value,
+        if (linearShift case final value?) 'linearShift': value.toJson(),
+        if (requireApproval case final value?)
+          'requireApproval': value.toJson(),
+        'targetPercentage': targetPercentage,
+      };
 }
 
 /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
 class UpdateProjectResponseRollingRelease implements SdkJsonModel {
   /// Whether the request served by a canary deployment should return a header indicating a canary was served. Defaults
   /// to `false` when omitted.
-  final UpdateProjectResponseRollingReleaseCanaryResponseHeader? canaryResponseHeader;
+  final UpdateProjectResponseRollingReleaseCanaryResponseHeader?
+      canaryResponseHeader;
+
   /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
   /// `enabled: false`.
   final UpdateProjectResponseRollingReleaseGate? gate;
+
   /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
   /// advancement rules. The final stage must always have targetPercentage: 100.
   final List<UpdateProjectResponseRollingReleaseStagesItem>? stages;
+
   /// The environment that the release targets, currently only supports production. Adding in case we want to configure
   /// with alias groups or custom environments.
   final String target;
 
-  const UpdateProjectResponseRollingRelease({this.canaryResponseHeader, this.gate, this.stages, required this.target});
+  const UpdateProjectResponseRollingRelease(
+      {this.canaryResponseHeader,
+      this.gate,
+      this.stages,
+      required this.target});
 
   UpdateProjectResponseRollingRelease Function({
-    UpdateProjectResponseRollingReleaseCanaryResponseHeader? canaryResponseHeader,
+    UpdateProjectResponseRollingReleaseCanaryResponseHeader?
+        canaryResponseHeader,
     UpdateProjectResponseRollingReleaseGate? gate,
     List<UpdateProjectResponseRollingReleaseStagesItem>? stages,
     String target,
@@ -192,40 +258,58 @@ class UpdateProjectResponseRollingRelease implements SdkJsonModel {
     Object? gate = sdkOmittedValue,
     Object? stages = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UpdateProjectResponseRollingRelease(
-    canaryResponseHeader: identical(
-      canaryResponseHeader,
-      sdkOmittedValue,
-    ) ? this.canaryResponseHeader : canaryResponseHeader as UpdateProjectResponseRollingReleaseCanaryResponseHeader?,
-    gate: identical(gate, sdkOmittedValue) ? this.gate : gate as UpdateProjectResponseRollingReleaseGate?,
-    stages: identical(
-      stages,
-      sdkOmittedValue,
-    ) ? this.stages : stages as List<UpdateProjectResponseRollingReleaseStagesItem>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-  );
+  }) =>
+      UpdateProjectResponseRollingRelease(
+        canaryResponseHeader: identical(
+          canaryResponseHeader,
+          sdkOmittedValue,
+        )
+            ? this.canaryResponseHeader
+            : canaryResponseHeader
+                as UpdateProjectResponseRollingReleaseCanaryResponseHeader?,
+        gate: identical(gate, sdkOmittedValue)
+            ? this.gate
+            : gate as UpdateProjectResponseRollingReleaseGate?,
+        stages: identical(
+          stages,
+          sdkOmittedValue,
+        )
+            ? this.stages
+            : stages as List<UpdateProjectResponseRollingReleaseStagesItem>?,
+        target:
+            identical(target, sdkOmittedValue) ? this.target : target as String,
+      );
 
-  factory UpdateProjectResponseRollingRelease.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseRollingRelease(
-    canaryResponseHeader: json['canaryResponseHeader'] != null
-      ? UpdateProjectResponseRollingReleaseCanaryResponseHeader.fromJson(json['canaryResponseHeader'] as bool)
-      : null,
-    gate: json['gate'] != null
-      ? UpdateProjectResponseRollingReleaseGate.fromJson(json['gate'] as Map<String, dynamic>)
-      : null,
-    stages: (json['stages'] as List?)?.map(
-      (e) => UpdateProjectResponseRollingReleaseStagesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-  ), json);
+  factory UpdateProjectResponseRollingRelease.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseRollingRelease(
+            canaryResponseHeader: json['canaryResponseHeader'] != null
+                ? UpdateProjectResponseRollingReleaseCanaryResponseHeader
+                    .fromJson(json['canaryResponseHeader'] as bool)
+                : null,
+            gate: json['gate'] != null
+                ? UpdateProjectResponseRollingReleaseGate.fromJson(
+                    json['gate'] as Map<String, dynamic>)
+                : null,
+            stages: (json['stages'] as List?)
+                ?.map((e) =>
+                    UpdateProjectResponseRollingReleaseStagesItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canaryResponseHeader case final value?) 'canaryResponseHeader': value.toJson(),
-    if (gate case final value?) 'gate': value.toJson(),
-    if (stages case final value?) 'stages': value.map((item) => item.toJson()).toList(),
-    'target': target,
-  };
+        if (canaryResponseHeader case final value?)
+          'canaryResponseHeader': value.toJson(),
+        if (gate case final value?) 'gate': value.toJson(),
+        if (stages case final value?)
+          'stages': value.map((item) => item.toJson()).toList(),
+        'target': target,
+      };
 }
 
 class UpdateProjectResponseSandbox implements SdkJsonModel {
@@ -242,34 +326,49 @@ class UpdateProjectResponseSandbox implements SdkJsonModel {
   UpdateProjectResponseSandbox _copyWith({
     Object? failoverRegions = sdkOmittedValue,
     Object? region = sdkOmittedValue,
-  }) => UpdateProjectResponseSandbox(
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    ) ? this.failoverRegions : failoverRegions as List<UpdateProjectResponseSandboxFailoverRegionsItem>?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as UpdateProjectResponseSandboxRegion?,
-  );
+  }) =>
+      UpdateProjectResponseSandbox(
+        failoverRegions: identical(
+          failoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.failoverRegions
+            : failoverRegions
+                as List<UpdateProjectResponseSandboxFailoverRegionsItem>?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as UpdateProjectResponseSandboxRegion?,
+      );
 
   factory UpdateProjectResponseSandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseSandbox(
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => UpdateProjectResponseSandboxFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-    region: json['region'] != null ? UpdateProjectResponseSandboxRegion.fromJson(json['region'] as String) : null,
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectResponseSandbox(
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    UpdateProjectResponseSandboxFailoverRegionsItem.fromJson(
+                        e as String))
+                .toList(),
+            region: json['region'] != null
+                ? UpdateProjectResponseSandboxRegion.fromJson(
+                    json['region'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-    if (region case final value?) 'region': value.toJson(),
-  };
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+        if (region case final value?) 'region': value.toJson(),
+      };
 }
 
 class UpdateProjectResponseSecurityManagedRulesAiBots implements SdkJsonModel {
   final UpdateProjectResponseSecurityManagedRulesAiBotsAction? action;
   final UpdateProjectResponseSecurityManagedRulesAiBotsActive active;
 
-  const UpdateProjectResponseSecurityManagedRulesAiBots({this.action, required this.active});
+  const UpdateProjectResponseSecurityManagedRulesAiBots(
+      {this.action, required this.active});
 
   UpdateProjectResponseSecurityManagedRulesAiBots Function({
     UpdateProjectResponseSecurityManagedRulesAiBotsAction? action,
@@ -279,42 +378,55 @@ class UpdateProjectResponseSecurityManagedRulesAiBots implements SdkJsonModel {
   UpdateProjectResponseSecurityManagedRulesAiBots _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateProjectResponseSecurityManagedRulesAiBots(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateProjectResponseSecurityManagedRulesAiBotsAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateProjectResponseSecurityManagedRulesAiBotsActive,
-  );
+  }) =>
+      UpdateProjectResponseSecurityManagedRulesAiBots(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as UpdateProjectResponseSecurityManagedRulesAiBotsAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as UpdateProjectResponseSecurityManagedRulesAiBotsActive,
+      );
 
-  factory UpdateProjectResponseSecurityManagedRulesAiBots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseSecurityManagedRulesAiBots(
-    action: json['action'] != null
-      ? UpdateProjectResponseSecurityManagedRulesAiBotsAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateProjectResponseSecurityManagedRulesAiBotsActive>(
-      json['active'] != null
-        ? UpdateProjectResponseSecurityManagedRulesAiBotsActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateProjectResponseSecurityManagedRulesAiBots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseSecurityManagedRulesAiBots(
+            action: json['action'] != null
+                ? UpdateProjectResponseSecurityManagedRulesAiBotsAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateProjectResponseSecurityManagedRulesAiBotsActive>(
+              json['active'] != null
+                  ? UpdateProjectResponseSecurityManagedRulesAiBotsActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UpdateProjectResponseSecurityManagedRulesBotFilter implements SdkJsonModel {
+class UpdateProjectResponseSecurityManagedRulesBotFilter
+    implements SdkJsonModel {
   final UpdateProjectResponseSecurityManagedRulesBotFilterAction? action;
   final UpdateProjectResponseSecurityManagedRulesBotFilterActive active;
 
-  const UpdateProjectResponseSecurityManagedRulesBotFilter({this.action, required this.active});
+  const UpdateProjectResponseSecurityManagedRulesBotFilter(
+      {this.action, required this.active});
 
   UpdateProjectResponseSecurityManagedRulesBotFilter Function({
     UpdateProjectResponseSecurityManagedRulesBotFilterAction? action,
@@ -324,42 +436,56 @@ class UpdateProjectResponseSecurityManagedRulesBotFilter implements SdkJsonModel
   UpdateProjectResponseSecurityManagedRulesBotFilter _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateProjectResponseSecurityManagedRulesBotFilter(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateProjectResponseSecurityManagedRulesBotFilterAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateProjectResponseSecurityManagedRulesBotFilterActive,
-  );
+  }) =>
+      UpdateProjectResponseSecurityManagedRulesBotFilter(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateProjectResponseSecurityManagedRulesBotFilterAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UpdateProjectResponseSecurityManagedRulesBotFilterActive,
+      );
 
-  factory UpdateProjectResponseSecurityManagedRulesBotFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseSecurityManagedRulesBotFilter(
-    action: json['action'] != null
-      ? UpdateProjectResponseSecurityManagedRulesBotFilterAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateProjectResponseSecurityManagedRulesBotFilterActive>(
-      json['active'] != null
-        ? UpdateProjectResponseSecurityManagedRulesBotFilterActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateProjectResponseSecurityManagedRulesBotFilter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseSecurityManagedRulesBotFilter(
+            action: json['action'] != null
+                ? UpdateProjectResponseSecurityManagedRulesBotFilterAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateProjectResponseSecurityManagedRulesBotFilterActive>(
+              json['active'] != null
+                  ? UpdateProjectResponseSecurityManagedRulesBotFilterActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class UpdateProjectResponseSecurityManagedRulesOwasp implements SdkJsonModel {
   final UpdateProjectResponseSecurityManagedRulesOwaspAction? action;
   final UpdateProjectResponseSecurityManagedRulesOwaspActive active;
 
-  const UpdateProjectResponseSecurityManagedRulesOwasp({this.action, required this.active});
+  const UpdateProjectResponseSecurityManagedRulesOwasp(
+      {this.action, required this.active});
 
   UpdateProjectResponseSecurityManagedRulesOwasp Function({
     UpdateProjectResponseSecurityManagedRulesOwaspAction? action,
@@ -369,42 +495,55 @@ class UpdateProjectResponseSecurityManagedRulesOwasp implements SdkJsonModel {
   UpdateProjectResponseSecurityManagedRulesOwasp _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateProjectResponseSecurityManagedRulesOwasp(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateProjectResponseSecurityManagedRulesOwaspAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateProjectResponseSecurityManagedRulesOwaspActive,
-  );
+  }) =>
+      UpdateProjectResponseSecurityManagedRulesOwasp(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as UpdateProjectResponseSecurityManagedRulesOwaspAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as UpdateProjectResponseSecurityManagedRulesOwaspActive,
+      );
 
-  factory UpdateProjectResponseSecurityManagedRulesOwasp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseSecurityManagedRulesOwasp(
-    action: json['action'] != null
-      ? UpdateProjectResponseSecurityManagedRulesOwaspAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateProjectResponseSecurityManagedRulesOwaspActive>(
-      json['active'] != null
-        ? UpdateProjectResponseSecurityManagedRulesOwaspActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateProjectResponseSecurityManagedRulesOwasp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseSecurityManagedRulesOwasp(
+            action: json['action'] != null
+                ? UpdateProjectResponseSecurityManagedRulesOwaspAction.fromJson(
+                    json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateProjectResponseSecurityManagedRulesOwaspActive>(
+              json['active'] != null
+                  ? UpdateProjectResponseSecurityManagedRulesOwaspActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UpdateProjectResponseSecurityManagedRulesTrafficSources implements SdkJsonModel {
+class UpdateProjectResponseSecurityManagedRulesTrafficSources
+    implements SdkJsonModel {
   final UpdateProjectResponseSecurityManagedRulesTrafficSourcesAction? action;
   final UpdateProjectResponseSecurityManagedRulesTrafficSourcesActive active;
 
-  const UpdateProjectResponseSecurityManagedRulesTrafficSources({this.action, required this.active});
+  const UpdateProjectResponseSecurityManagedRulesTrafficSources(
+      {this.action, required this.active});
 
   UpdateProjectResponseSecurityManagedRulesTrafficSources Function({
     UpdateProjectResponseSecurityManagedRulesTrafficSourcesAction? action,
@@ -414,42 +553,57 @@ class UpdateProjectResponseSecurityManagedRulesTrafficSources implements SdkJson
   UpdateProjectResponseSecurityManagedRulesTrafficSources _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateProjectResponseSecurityManagedRulesTrafficSources(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateProjectResponseSecurityManagedRulesTrafficSourcesAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateProjectResponseSecurityManagedRulesTrafficSourcesActive,
-  );
+  }) =>
+      UpdateProjectResponseSecurityManagedRulesTrafficSources(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateProjectResponseSecurityManagedRulesTrafficSourcesAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UpdateProjectResponseSecurityManagedRulesTrafficSourcesActive,
+      );
 
-  factory UpdateProjectResponseSecurityManagedRulesTrafficSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseSecurityManagedRulesTrafficSources(
-    action: json['action'] != null
-      ? UpdateProjectResponseSecurityManagedRulesTrafficSourcesAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateProjectResponseSecurityManagedRulesTrafficSourcesActive>(
-      json['active'] != null
-        ? UpdateProjectResponseSecurityManagedRulesTrafficSourcesActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateProjectResponseSecurityManagedRulesTrafficSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseSecurityManagedRulesTrafficSources(
+            action: json['action'] != null
+                ? UpdateProjectResponseSecurityManagedRulesTrafficSourcesAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateProjectResponseSecurityManagedRulesTrafficSourcesActive>(
+              json['active'] != null
+                  ? UpdateProjectResponseSecurityManagedRulesTrafficSourcesActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UpdateProjectResponseSecurityManagedRulesVercelRuleset implements SdkJsonModel {
+class UpdateProjectResponseSecurityManagedRulesVercelRuleset
+    implements SdkJsonModel {
   final UpdateProjectResponseSecurityManagedRulesVercelRulesetAction? action;
   final UpdateProjectResponseSecurityManagedRulesVercelRulesetActive active;
 
-  const UpdateProjectResponseSecurityManagedRulesVercelRuleset({this.action, required this.active});
+  const UpdateProjectResponseSecurityManagedRulesVercelRuleset(
+      {this.action, required this.active});
 
   UpdateProjectResponseSecurityManagedRulesVercelRuleset Function({
     UpdateProjectResponseSecurityManagedRulesVercelRulesetAction? action,
@@ -459,33 +613,46 @@ class UpdateProjectResponseSecurityManagedRulesVercelRuleset implements SdkJsonM
   UpdateProjectResponseSecurityManagedRulesVercelRuleset _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateProjectResponseSecurityManagedRulesVercelRuleset(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateProjectResponseSecurityManagedRulesVercelRulesetAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateProjectResponseSecurityManagedRulesVercelRulesetActive,
-  );
+  }) =>
+      UpdateProjectResponseSecurityManagedRulesVercelRuleset(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateProjectResponseSecurityManagedRulesVercelRulesetAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UpdateProjectResponseSecurityManagedRulesVercelRulesetActive,
+      );
 
-  factory UpdateProjectResponseSecurityManagedRulesVercelRuleset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseSecurityManagedRulesVercelRuleset(
-    action: json['action'] != null
-      ? UpdateProjectResponseSecurityManagedRulesVercelRulesetAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateProjectResponseSecurityManagedRulesVercelRulesetActive>(
-      json['active'] != null
-        ? UpdateProjectResponseSecurityManagedRulesVercelRulesetActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateProjectResponseSecurityManagedRulesVercelRuleset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseSecurityManagedRulesVercelRuleset(
+            action: json['action'] != null
+                ? UpdateProjectResponseSecurityManagedRulesVercelRulesetAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateProjectResponseSecurityManagedRulesVercelRulesetActive>(
+              json['active'] != null
+                  ? UpdateProjectResponseSecurityManagedRulesVercelRulesetActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }

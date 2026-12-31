@@ -5,7 +5,8 @@ import 'dart:convert';
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/projects.dart' as projects_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -19,15 +20,16 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         newProjectName: 'a-project-name',
-        paidFeatures: AcceptProjectTransferRequestRequestBodyPaidFeatures.fromJson(
-          (example.argument('paidFeatures') as Map).cast<String, dynamic>()
-        ),
-        acceptedPolicies: (example.argument('acceptedPolicies') as Map).map(
-          (key, value) => MapEntry(
-            (key as String),
-            AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue.fromJson((value as Map).cast<String, dynamic>()),
-          )
-        ),
+        paidFeatures:
+            AcceptProjectTransferRequestRequestBodyPaidFeatures.fromJson(
+                (example.argument('paidFeatures') as Map)
+                    .cast<String, dynamic>()),
+        acceptedPolicies: (example.argument('acceptedPolicies') as Map)
+            .map((key, value) => MapEntry(
+                  (key as String),
+                  AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue
+                      .fromJson((value as Map).cast<String, dynamic>()),
+                )),
       );
       example.expectAnswer(actual);
     });
@@ -43,7 +45,8 @@ void main() {
         gitBranch: null,
         customEnvironmentId: 'customEnvironment-1',
         redirect: 'foobar.com',
-        redirectStatusCode: AddProjectDomainRequestBodyRedirectStatusCode.fromJson(307),
+        redirectStatusCode:
+            AddProjectDomainRequestBodyRedirectStatusCode.fromJson(307),
       );
       example.expectAnswer(actual);
     });
@@ -74,27 +77,33 @@ void main() {
         buildCommand: 'buildCommand',
         commandForIgnoringBuildStep: 'commandForIgnoringBuildStep',
         devCommand: 'devCommand',
-        environmentVariables: (example.argument('environmentVariables') as List).map(
-          (element) => CreateProjectRequestBodyEnvironmentVariablesItem.fromJson(
-            (element as Map).cast<String, dynamic>()
-          )
-        ).toList(),
+        environmentVariables: (example.argument('environmentVariables') as List)
+            .map((element) =>
+                CreateProjectRequestBodyEnvironmentVariablesItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
         framework: 'container',
-        gitRepository: CreateProjectRequestBodyGitRepository.fromJson({'repo': 'repo', 'type': 'github'}),
+        gitRepository: CreateProjectRequestBodyGitRepository.fromJson(
+            {'repo': 'repo', 'type': 'github'}),
         installCommand: 'installCommand',
         skipGitConnectDuringLink: false,
-        ssoProtection: CreateProjectRequestBodySsoProtection.fromJson({'deploymentType': 'all'}),
-        sandbox: CreateProjectRequestBodySandbox.fromJson({'region': 'iad1', 'failoverRegions': ['sfo1', 'cle1']}),
+        ssoProtection: CreateProjectRequestBodySsoProtection.fromJson(
+            {'deploymentType': 'all'}),
+        sandbox: CreateProjectRequestBodySandbox.fromJson({
+          'region': 'iad1',
+          'failoverRegions': ['sfo1', 'cle1']
+        }),
         outputDirectory: 'outputDirectory',
         publicSource: false,
         rootDirectory: 'rootDirectory',
         serverlessFunctionRegion: 'serv',
         serverlessFunctionZeroConfigFailover: false,
-        oidcTokenConfig: CreateProjectRequestBodyOidcTokenConfig.fromJson({'enabled': true, 'issuerMode': 'team'}),
+        oidcTokenConfig: CreateProjectRequestBodyOidcTokenConfig.fromJson(
+            {'enabled': true, 'issuerMode': 'team'}),
         enableAffectedProjectsDeployments: false,
         resourceConfig: CreateProjectRequestBodyResourceConfig.fromJson(
-          (example.argument('resourceConfig') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('resourceConfig') as Map)
+                .cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });
@@ -104,7 +113,8 @@ void main() {
       final actual = await projects_methods.createProjectEnv(
         config,
         idOrName: 'prj_XLKmu1DyR1eY7zq8UgeRKbA7yVLA',
-        body: CreateProjectEnvBody.fromJson((example.argument('body') as Map).cast<String, dynamic>()),
+        body: CreateProjectEnvBody.fromJson(
+            (example.argument('body') as Map).cast<String, dynamic>()),
         upsert: 'true',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
@@ -268,10 +278,12 @@ void main() {
         edgeConfigId: 'edgeConfig-1',
         edgeConfigTokenId: 'edgeConfigToken-1',
         deprecated: false,
-        elasticConcurrencyEnabled: ListProjectsElasticConcurrencyEnabled.fromJson('1'),
+        elasticConcurrencyEnabled:
+            ListProjectsElasticConcurrencyEnabled.fromJson('1'),
         staticIpsEnabled: ListProjectsStaticIpsEnabled.fromJson('1'),
         buildMachineTypes: 'default,enhanced',
-        buildQueueConfiguration: ListProjectsBuildQueueConfiguration.fromJson('SKIP_NAMESPACE_QUEUE'),
+        buildQueueConfiguration: ListProjectsBuildQueueConfiguration.fromJson(
+            'SKIP_NAMESPACE_QUEUE'),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );
@@ -326,7 +338,8 @@ void main() {
         slug: 'my-team-url-slug',
         gitBranch: null,
         redirect: 'foobar.com',
-        redirectStatusCode: MoveProjectDomainRequestBodyRedirectStatusCode.fromJson(307),
+        redirectStatusCode:
+            MoveProjectDomainRequestBodyRedirectStatusCode.fromJson(307),
       );
       example.expectAnswer(actual);
     });
@@ -439,8 +452,8 @@ void main() {
         previewDeploymentsDisabled: false,
         previewDeploymentSuffix: 'previewDeploymentSuffix',
         resourceConfig: UpdateProjectRequestBodyResourceConfig.fromJson(
-          (example.argument('resourceConfig') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('resourceConfig') as Map)
+                .cast<String, dynamic>()),
         publicSource: false,
         rootDirectory: 'rootDirectory',
         serverlessFunctionRegion: 'serv',
@@ -454,35 +467,51 @@ void main() {
         enableProductionFeedback: false,
         enableAffectedProjectsDeployments: false,
         enableExternalRewriteCaching: false,
-        staticIps: UpdateProjectRequestBodyStaticIps.fromJson({'enabled': false}),
-        tracing: UpdateProjectRequestBodyTracing.fromJson((example.argument('tracing') as Map).cast<String, dynamic>()),
-        oidcTokenConfig: UpdateProjectRequestBodyOidcTokenConfig.fromJson({'enabled': true, 'issuerMode': 'team'}),
-        passwordProtection: UpdateProjectRequestBodyPasswordProtection.fromJson({
+        staticIps:
+            UpdateProjectRequestBodyStaticIps.fromJson({'enabled': false}),
+        tracing: UpdateProjectRequestBodyTracing.fromJson(
+            (example.argument('tracing') as Map).cast<String, dynamic>()),
+        oidcTokenConfig: UpdateProjectRequestBodyOidcTokenConfig.fromJson(
+            {'enabled': true, 'issuerMode': 'team'}),
+        passwordProtection:
+            UpdateProjectRequestBodyPasswordProtection.fromJson({
           'deploymentType': 'all',
           'password': 'password',
         }),
-        passport: UpdateProjectRequestBodyPassport.fromJson({'connectorId': 'connector-1', 'deploymentType': 'all'}),
-        sandbox: UpdateProjectRequestBodySandbox.fromJson({'region': 'iad1', 'failoverRegions': ['sfo1', 'cle1']}),
-        ssoProtection: UpdateProjectRequestBodySsoProtection.fromJson({'deploymentType': 'preview'}),
+        passport: UpdateProjectRequestBodyPassport.fromJson(
+            {'connectorId': 'connector-1', 'deploymentType': 'all'}),
+        sandbox: UpdateProjectRequestBodySandbox.fromJson({
+          'region': 'iad1',
+          'failoverRegions': ['sfo1', 'cle1']
+        }),
+        ssoProtection: UpdateProjectRequestBodySsoProtection.fromJson(
+            {'deploymentType': 'preview'}),
         trustedIps: UpdateProjectRequestBodyTrustedIps.fromJson(
-          (example.argument('trustedIps') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('trustedIps') as Map).cast<String, dynamic>()),
         trustedSources: UpdateProjectRequestBodyTrustedSources.fromJson(
-          (example.argument('trustedSources') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('trustedSources') as Map)
+                .cast<String, dynamic>()),
         deploymentPolicy: UpdateProjectRequestDeploymentPolicy.fromJson(
-          (example.argument('deploymentPolicy') as Map).cast<String, dynamic>()
-        ),
-        optionsAllowlist: UpdateProjectRequestBodyOptionsAllowlist.fromJson({'paths': [{'value': '/a'}]}),
-        connectConfigurations: [{
-          'envId': 'env-1',
-          'connectConfigurationId': 'connectConfiguration-1',
-          'passive': false,
-          'buildsEnabled': false,
-        }],
-        dismissedToasts: (example.argument('dismissedToasts') as List).map(
-          (element) => UpdateProjectRequestBodyDismissedToastsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+            (example.argument('deploymentPolicy') as Map)
+                .cast<String, dynamic>()),
+        optionsAllowlist: UpdateProjectRequestBodyOptionsAllowlist.fromJson({
+          'paths': [
+            {'value': '/a'}
+          ]
+        }),
+        connectConfigurations: [
+          {
+            'envId': 'env-1',
+            'connectConfigurationId': 'connectConfiguration-1',
+            'passive': false,
+            'buildsEnabled': false,
+          }
+        ],
+        dismissedToasts: (example.argument('dismissedToasts') as List)
+            .map((element) =>
+                UpdateProjectRequestBodyDismissedToastsItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
       );
       example.expectAnswer(actual);
     });
@@ -497,7 +526,8 @@ void main() {
         slug: 'my-team-url-slug',
         gitBranch: null,
         redirect: 'foobar.com',
-        redirectStatusCode: UpdateProjectDomainRequestBodyRedirectStatusCode.fromJson(307),
+        redirectStatusCode:
+            UpdateProjectDomainRequestBodyRedirectStatusCode.fromJson(307),
       );
       example.expectAnswer(actual);
     });
@@ -509,10 +539,10 @@ void main() {
         idOrName: 'Example Name',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        revoke: UpdateProjectProtectionBypassRequestBodyRevoke.fromJson({'secret': 'secret', 'regenerate': false}),
+        revoke: UpdateProjectProtectionBypassRequestBodyRevoke.fromJson(
+            {'secret': 'secret', 'regenerate': false}),
         generate: UpdateProjectProtectionBypassRequestBodyGenerate.fromJson(
-          (example.argument('generate') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('generate') as Map).cast<String, dynamic>()),
         update: UpdateProjectProtectionBypassRequestBodyUpdate.fromJson({
           'secret': 'secret',
           'isEnvVar': false,

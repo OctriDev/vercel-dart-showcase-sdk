@@ -8,9 +8,10 @@ part of 'microfrontends.dart';
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
 class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String org;
-  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider provider;
+  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+      provider;
   final String? repo;
 
   const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg({
@@ -19,55 +20,67 @@ class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem
     this.repo,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg Function({
+  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+      Function({
     String org,
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider provider,
+    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+        provider,
     String? repo,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+      _copyWith({
     Object? org = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
     Object? repo = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    )
-      ? this.provider
-      : provider as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
+            org: identical(org, sdkOmittedValue) ? this.org : org as String,
+            provider: identical(
+              provider,
+              sdkOmittedValue,
+            )
+                ? this.provider
+                : provider
+                    as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider,
+            repo:
+                identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    provider: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider>(
-      json['provider'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    repo: json['repo'] as String?,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            provider: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider>(
+              json['provider'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            repo: json['repo'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'org': org,
-    'provider': provider.toJson(),
-    if (repo case final value?) 'repo': value,
-  };
+        'org': org,
+        'provider': provider.toJson(),
+        if (repo case final value?) 'repo': value,
+      };
 }
 
 /// Allowlist entry for GitLab, which uses nested groups rather than a flat org/repo. `namespace` is the full group path
 /// (e.g. `group` or `group/subgroup`); `project` is the leaf project name. Omit `project` to match any project under
 /// the namespace. Namespace is matched case-insensitively.
 class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String namespace;
   final String? project;
-  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider provider;
+  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+      provider;
 
   const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab({
     required this.namespace,
@@ -75,90 +88,118 @@ class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem
     required this.provider,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab Function({
+  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab
+      Function({
     String namespace,
     String? project,
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider provider,
+    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+        provider,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab
+      _copyWith({
     Object? namespace = sdkOmittedValue,
     Object? project = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab(
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String?,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    )
-      ? this.provider
-      : provider as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab(
+            namespace: identical(namespace, sdkOmittedValue)
+                ? this.namespace
+                : namespace as String,
+            project: identical(project, sdkOmittedValue)
+                ? this.project
+                : project as String?,
+            provider: identical(
+              provider,
+              sdkOmittedValue,
+            )
+                ? this.provider
+                : provider
+                    as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab(
-    namespace: sdkRequired<String>(json['namespace'] as String?, 'namespace'),
-    project: json['project'] as String?,
-    provider: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider>(
-      json['provider'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab(
+            namespace:
+                sdkRequired<String>(json['namespace'] as String?, 'namespace'),
+            project: json['project'] as String?,
+            provider: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider>(
+              json['provider'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'namespace': namespace,
-    if (project case final value?) 'project': value,
-    'provider': provider.toJson(),
-  };
+        'namespace': namespace,
+        if (project case final value?) 'project': value,
+        'provider': provider.toJson(),
+      };
 }
 
-sealed class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem();
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json);
+        final value =
+            GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(value);
+          return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json);
+        final value =
+            GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(value);
+          return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
-        GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-        GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem"
-    );
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem {
-  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg value;
-  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem {
+  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem {
-  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab value;
-  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem {
+  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

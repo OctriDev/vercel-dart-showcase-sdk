@@ -4,55 +4,78 @@
 part of 'feature_flags_update.dart';
 
 // feature_flags_update domain models
-class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
-  final UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType type;
-  final List<UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem> items;
+class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems
+    implements SdkJsonModel {
+  final UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType
+      type;
+  final List<
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem>
+      items;
 
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems({required this.type, required this.items});
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems(
+      {required this.type, required this.items});
 
   UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems Function({
     UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType type,
-    List<UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem> items,
+    List<UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem>
+        items,
   }) get copyWith => _copyWith;
 
   UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems _copyWith({
     Object? type = sdkOmittedValue,
     Object? items = sdkOmittedValue,
-  }) => UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType,
-    items: identical(
-      items,
-      sdkOmittedValue,
-    ) ? this.items : items as List<UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem>,
-  );
+  }) =>
+      UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType,
+        items: identical(
+          items,
+          sdkOmittedValue,
+        )
+            ? this.items
+            : items as List<
+                UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem>,
+      );
 
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems(
-    type: sdkRequired<UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType>(
-      json['type'] != null
-        ? UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    items: sdkRequired<List<UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem>>(
-      (json['items'] as List?)?.map(
-        (e) => UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(e)
-      ).toList(),
-      'items',
-    ),
-  ), json);
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems(
+            type: sdkRequired<
+                UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType>(
+              json['type'] != null
+                  ? UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            items: sdkRequired<
+                List<
+                    UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem>>(
+              (json['items'] as List?)
+                  ?.map((e) =>
+                      UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem
+                          .fromJson(e))
+                  .toList(),
+              'items',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'items': items.map((item) => item.toJson()).toList(),
-  };
+        'type': type.toJson(),
+        'items': items.map((item) => item.toJson()).toList(),
+      };
 }
 
-class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern implements SdkJsonModel {
+class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern
+    implements SdkJsonModel {
   final dynamic type;
   final String pattern;
   final String flags;
@@ -73,92 +96,123 @@ class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern implemen
     Object? type = sdkOmittedValue,
     Object? pattern = sdkOmittedValue,
     Object? flags = sdkOmittedValue,
-  }) => UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern(
-    type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String,
-  );
+  }) =>
+      UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern(
+        type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String,
+      );
 
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern(
-    type: json['type'],
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    flags: sdkRequired<String>(json['flags'] as String?, 'flags'),
-  ), json);
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern(
+            type: json['type'],
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            flags: sdkRequired<String>(json['flags'] as String?, 'flags'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'pattern': pattern,
-    'flags': flags,
-  };
+        'type': type,
+        'pattern': pattern,
+        'flags': flags,
+      };
 }
 
-sealed class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs extends SdkUnion {
+sealed class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs
+    extends SdkUnion {
   const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs();
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs.fromJson(Object? json) {
-    if (json is String) { return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsString(json); }
-    if (json is num) { return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsDouble(json.toDouble()); }
-    if (json is bool) { return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsBool(json); }
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsString(json);
+    }
+    if (json is num) {
+      return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsDouble(
+          json.toDouble());
+    }
+    if (json is bool) {
+      return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsBool(json);
+    }
     if (json is Map<String, dynamic>) {
       try {
-        final value = UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems.fromJson(json);
+        final value =
+            UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel(value);
+          return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern.fromJson(json);
+        final value =
+            UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel(value);
+          return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel(
-        UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel(
-        UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs");
+    throw FormatException(
+        "No variant matched for UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs");
   }
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
   final UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems value;
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
   final UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern value;
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsString
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
   final String value;
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsString(this.value);
-  @override Object? toJson() => value;
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsDouble
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
   final double value;
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsDouble(this.value);
-  @override Object? toJson() => value;
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsBool
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs {
   final bool value;
   const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsBool(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

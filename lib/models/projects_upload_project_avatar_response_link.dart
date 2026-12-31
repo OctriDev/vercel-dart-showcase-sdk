@@ -10,127 +10,161 @@ sealed class UploadProjectAvatarResponseLink extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = UploadProjectAvatarResponseLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkGithubModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UploadProjectAvatarResponseLinkGithubModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UploadProjectAvatarResponseLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkGithubLimitedModel(value); }
+        final value =
+            UploadProjectAvatarResponseLinkGithubLimited.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UploadProjectAvatarResponseLinkGithubLimitedModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UploadProjectAvatarResponseLinkGithubCustomHost.fromJson(json);
+        final value =
+            UploadProjectAvatarResponseLinkGithubCustomHost.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UploadProjectAvatarResponseLinkGithubCustomHostModel(value);
         }
       } catch (_) {}
       try {
         final value = UploadProjectAvatarResponseLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkGitlabModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UploadProjectAvatarResponseLinkGitlabModel(value);
+        }
       } catch (_) {}
       try {
         final value = UploadProjectAvatarResponseLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkBitbucketModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UploadProjectAvatarResponseLinkBitbucketModel(value);
+        }
       } catch (_) {}
       try {
         final value = UploadProjectAvatarResponseLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkVercelModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UploadProjectAvatarResponseLinkVercelModel(value);
+        }
       } catch (_) {}
       try {
         final value = UploadProjectAvatarResponseLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkV0Model(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UploadProjectAvatarResponseLinkV0Model(value);
+        }
       } catch (_) {}
       try {
-        final value = UploadProjectAvatarResponseLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkCursorOriginModel(value); }
+        final value =
+            UploadProjectAvatarResponseLinkCursorOrigin.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UploadProjectAvatarResponseLinkCursorOriginModel(value);
+        }
       } catch (_) {}
     }
     try {
       return UploadProjectAvatarResponseLinkGithubModel(
-        UploadProjectAvatarResponseLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
+          UploadProjectAvatarResponseLinkGithub.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UploadProjectAvatarResponseLinkGithubLimitedModel(
-        UploadProjectAvatarResponseLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
+          UploadProjectAvatarResponseLinkGithubLimited.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UploadProjectAvatarResponseLinkGithubCustomHostModel(
-        UploadProjectAvatarResponseLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
+          UploadProjectAvatarResponseLinkGithubCustomHost.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UploadProjectAvatarResponseLinkGitlabModel(
-        UploadProjectAvatarResponseLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
+          UploadProjectAvatarResponseLinkGitlab.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UploadProjectAvatarResponseLinkBitbucketModel(
-        UploadProjectAvatarResponseLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
+          UploadProjectAvatarResponseLinkBitbucket.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UploadProjectAvatarResponseLinkVercelModel(
-        UploadProjectAvatarResponseLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
+          UploadProjectAvatarResponseLinkVercel.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UploadProjectAvatarResponseLinkV0Model(
-        UploadProjectAvatarResponseLinkV0.fromJson(json as Map<String, dynamic>)
-      );
+          UploadProjectAvatarResponseLinkV0.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UploadProjectAvatarResponseLinkCursorOriginModel(
-        UploadProjectAvatarResponseLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
+          UploadProjectAvatarResponseLinkCursorOrigin.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UploadProjectAvatarResponseLink");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseLink");
   }
 }
 
-final class UploadProjectAvatarResponseLinkGithubModel extends UploadProjectAvatarResponseLink {
+final class UploadProjectAvatarResponseLinkGithubModel
+    extends UploadProjectAvatarResponseLink {
   final UploadProjectAvatarResponseLinkGithub value;
   const UploadProjectAvatarResponseLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UploadProjectAvatarResponseLinkGithubLimitedModel extends UploadProjectAvatarResponseLink {
+final class UploadProjectAvatarResponseLinkGithubLimitedModel
+    extends UploadProjectAvatarResponseLink {
   final UploadProjectAvatarResponseLinkGithubLimited value;
   const UploadProjectAvatarResponseLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UploadProjectAvatarResponseLinkGithubCustomHostModel extends UploadProjectAvatarResponseLink {
+final class UploadProjectAvatarResponseLinkGithubCustomHostModel
+    extends UploadProjectAvatarResponseLink {
   final UploadProjectAvatarResponseLinkGithubCustomHost value;
   const UploadProjectAvatarResponseLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UploadProjectAvatarResponseLinkGitlabModel extends UploadProjectAvatarResponseLink {
+final class UploadProjectAvatarResponseLinkGitlabModel
+    extends UploadProjectAvatarResponseLink {
   final UploadProjectAvatarResponseLinkGitlab value;
   const UploadProjectAvatarResponseLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UploadProjectAvatarResponseLinkBitbucketModel extends UploadProjectAvatarResponseLink {
+final class UploadProjectAvatarResponseLinkBitbucketModel
+    extends UploadProjectAvatarResponseLink {
   final UploadProjectAvatarResponseLinkBitbucket value;
   const UploadProjectAvatarResponseLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UploadProjectAvatarResponseLinkVercelModel extends UploadProjectAvatarResponseLink {
+final class UploadProjectAvatarResponseLinkVercelModel
+    extends UploadProjectAvatarResponseLink {
   final UploadProjectAvatarResponseLinkVercel value;
   const UploadProjectAvatarResponseLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UploadProjectAvatarResponseLinkV0Model extends UploadProjectAvatarResponseLink {
+final class UploadProjectAvatarResponseLinkV0Model
+    extends UploadProjectAvatarResponseLink {
   final UploadProjectAvatarResponseLinkV0 value;
   const UploadProjectAvatarResponseLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UploadProjectAvatarResponseLinkCursorOriginModel extends UploadProjectAvatarResponseLink {
+final class UploadProjectAvatarResponseLinkCursorOriginModel
+    extends UploadProjectAvatarResponseLink {
   final UploadProjectAvatarResponseLinkCursorOrigin value;
   const UploadProjectAvatarResponseLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

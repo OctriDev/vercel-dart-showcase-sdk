@@ -5,10 +5,16 @@ part of 'inline.dart';
 
 // Inline operation models
 /// `enabled: true` with empty `sources` is deny-all.
-class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled enabled;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem> sources;
+class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled
+      enabled;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem>
+      sources;
 
   const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem({
     required this.enabled,
@@ -16,72 +22,100 @@ class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSour
     required this.sources,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem Function({
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled enabled,
-    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments,
-    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem> sources,
+  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem
+      Function({
+    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled
+        enabled,
+    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+        environments,
+    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem
+      _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    )
-      ? this.enabled
-      : enabled as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    )
-      ? this.sources
-      : sources as List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem>,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem(
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled,
+            environments: identical(
+              environments,
+              sdkOmittedValue,
+            )
+                ? this.environments
+                : environments as List<
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
+            sources: identical(
+              sources,
+              sdkOmittedValue,
+            )
+                ? this.sources
+                : sources as List<
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem>,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem(
-    enabled: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled>(
-      json['enabled'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(e as String)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem(
+            enabled: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
-class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled enabled;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem> environments;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem> sources;
+class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled
+      enabled;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem>
+      sources;
 
   const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem({
     required this.enabled,
@@ -89,120 +123,168 @@ class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem
     required this.sources,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem Function({
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled enabled,
-    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem> environments,
-    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem> sources,
+  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem
+      Function({
+    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled
+        enabled,
+    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem>
+        environments,
+    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem
+      _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    )
-      ? this.sources
-      : sources as List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem>,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem(
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled,
+            environments: identical(
+              environments,
+              sdkOmittedValue,
+            )
+                ? this.environments
+                : environments as List<
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem>,
+            sources: identical(
+              sources,
+              sdkOmittedValue,
+            )
+                ? this.sources
+                : sources as List<
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem>,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem(
-    enabled: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled>(
-      json['enabled'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem.fromJson(e)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem(
+            enabled: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem
+                          .fromJson(e))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Project shape. `null` on a rule list clears the project's override for that rule type (fall back to team for every
 /// env); omitting is equivalent. Setting `deploymentPolicy` itself to `null` clears every override at once. Kept
 /// structurally distinct from {@link TeamDeploymentPolicy} so the two storage locations don't share a type by accident.
-class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy implements SdkJsonModel {
-  final List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem>? deploymentSources;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem>? gitSources;
+class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy
+    implements SdkJsonModel {
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem>?
+      deploymentSources;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem>?
+      gitSources;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy({this.deploymentSources, this.gitSources});
+  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy(
+      {this.deploymentSources, this.gitSources});
 
   GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy Function({
-    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem>? deploymentSources,
-    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem>? gitSources,
+    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem>?
+        deploymentSources,
+    List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem>?
+        gitSources,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy _copyWith({
     Object? deploymentSources = sdkOmittedValue,
     Object? gitSources = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy(
-    deploymentSources: identical(
-      deploymentSources,
-      sdkOmittedValue,
-    )
-      ? this.deploymentSources
-      : deploymentSources as List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem>?,
-    gitSources: identical(
-      gitSources,
-      sdkOmittedValue,
-    )
-      ? this.gitSources
-      : gitSources as List<GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem>?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy(
+        deploymentSources: identical(
+          deploymentSources,
+          sdkOmittedValue,
+        )
+            ? this.deploymentSources
+            : deploymentSources as List<
+                GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem>?,
+        gitSources: identical(
+          gitSources,
+          sdkOmittedValue,
+        )
+            ? this.gitSources
+            : gitSources as List<
+                GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem>?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy(
-    deploymentSources: (json['deploymentSources'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    gitSources: (json['gitSources'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy(
+            deploymentSources: (json['deploymentSources'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            gitSources: (json['gitSources'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentSources case final value?) 'deploymentSources': value.map((item) => item.toJson()).toList(),
-    if (gitSources case final value?) 'gitSources': value.map((item) => item.toJson()).toList(),
-  };
+        if (deploymentSources case final value?)
+          'deploymentSources': value.map((item) => item.toJson()).toList(),
+        if (gitSources case final value?)
+          'gitSources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction action;
+class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction
+      action;
   final double dismissedAt;
   final String key;
+
   /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue` API schema.
-  final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue? value;
+  final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue?
+      value;
 
   const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem({
     required this.action,
@@ -212,7 +294,8 @@ class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem implements
   });
 
   GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem Function({
-    GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction action,
+    GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction
+        action,
     double dismissedAt,
     String key,
     GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue? value,
@@ -223,94 +306,130 @@ class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem implements
     Object? dismissedAt = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction,
-    dismissedAt: identical(dismissedAt, sdkOmittedValue) ? this.dismissedAt : dismissedAt as double,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction,
+        dismissedAt: identical(dismissedAt, sdkOmittedValue)
+            ? this.dismissedAt
+            : dismissedAt as double,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value
+                as GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem(
-    action: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction>(
-      json['action'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    dismissedAt: sdkRequired<double>((json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem(
+            action: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction>(
+              json['action'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            dismissedAt: sdkRequired<double>(
+                (json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'dismissedAt': dismissedAt,
-    'key': key,
-    'value': value?.toJson(),
-  };
+        'action': action.toJson(),
+        'dismissedAt': dismissedAt,
+        'key': key,
+        'value': value?.toJson(),
+      };
 }
 
 /// Similar to `contentHints`, but should not be exposed to the user.
-class GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint
+    implements SdkJsonModel {
   /// Contains the `value` of the env variable, encrypted with a special key to make decryption possible in the
   /// subscriber Lambda.
   final String encryptedValue;
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType type;
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType
+      type;
 
   const GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint({
     required this.encryptedValue,
     required this.type,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint Function({
+  GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint
+      Function({
     String encryptedValue,
-    GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType type,
+    GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType
+        type,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint
+      _copyWith({
     Object? encryptedValue = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint(
-    encryptedValue: identical(encryptedValue, sdkOmittedValue) ? this.encryptedValue : encryptedValue as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint(
+            encryptedValue: identical(encryptedValue, sdkOmittedValue)
+                ? this.encryptedValue
+                : encryptedValue as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint(
-    encryptedValue: sdkRequired<String>(json['encryptedValue'] as String?, 'encryptedValue'),
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint(
+            encryptedValue: sdkRequired<String>(
+                json['encryptedValue'] as String?, 'encryptedValue'),
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encryptedValue': encryptedValue,
-    'type': type.toJson(),
-  };
+        'encryptedValue': encryptedValue,
+        'type': type.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemEnvItem implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemEnvItem
+    implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
+
   /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint` API schema.
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint? contentHint;
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint?
+      contentHint;
   final double? createdAt;
   final String? createdBy;
   final List<String>? customEnvironmentIds;
@@ -319,11 +438,15 @@ class GetMicrofrontendsInGroupResponseProjectsItemEnvItem implements SdkJsonMode
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint? internalContentHint;
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint?
+      internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget? target;
@@ -331,9 +454,11 @@ class GetMicrofrontendsInGroupResponseProjectsItemEnvItem implements SdkJsonMode
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility? visibility;
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility?
+      visibility;
   final String? vsmValue;
 
   const GetMicrofrontendsInGroupResponseProjectsItemEnvItem({
@@ -373,7 +498,8 @@ class GetMicrofrontendsInGroupResponseProjectsItemEnvItem implements SdkJsonMode
     String? edgeConfigTokenId,
     String? gitBranch,
     String? id,
-    GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint? internalContentHint,
+    GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint?
+        internalContentHint,
     String key,
     String? legacyValue,
     String? sunsetSecretId,
@@ -409,153 +535,219 @@ class GetMicrofrontendsInGroupResponseProjectsItemEnvItem implements SdkJsonMode
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
     Object? vsmValue = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemEnvItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    )
-      ? this.internalContentHint
-      : internalContentHint as GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemEnvItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility?,
-    vsmValue: identical(vsmValue, sdkOmittedValue) ? this.vsmValue : vsmValue as String?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint
+                as GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted
+                as GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint
+                as GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target
+                as GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as GetMicrofrontendsInGroupResponseProjectsItemEnvItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility
+                as GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility?,
+        vsmValue: identical(vsmValue, sdkOmittedValue)
+            ? this.vsmValue
+            : vsmValue as String?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemEnvItem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget.fromJson(json['target'])
-      : null,
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemEnvItemType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility.fromJson(json['visibility'] as String)
-      : null,
-    vsmValue: json['vsmValue'] as String?,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemEnvItem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint
+                    .fromJson(json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted
+                    .fromJson(json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint
+                    .fromJson(
+                        json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget
+                    .fromJson(json['target'])
+                : null,
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemEnvItemType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility
+                    .fromJson(json['visibility'] as String)
+                : null,
+            vsmValue: json['vsmValue'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-    if (vsmValue case final value?) 'vsmValue': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+        if (vsmValue case final value?) 'vsmValue': value,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemFeatures implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemFeaturesWebAnalytics? webAnalytics;
+class GetMicrofrontendsInGroupResponseProjectsItemFeatures
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemFeaturesWebAnalytics?
+      webAnalytics;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemFeatures({this.webAnalytics});
+  const GetMicrofrontendsInGroupResponseProjectsItemFeatures(
+      {this.webAnalytics});
 
-  GetMicrofrontendsInGroupResponseProjectsItemFeatures Function({
-    GetMicrofrontendsInGroupResponseProjectsItemFeaturesWebAnalytics? webAnalytics
-  }) get copyWith => _copyWith;
+  GetMicrofrontendsInGroupResponseProjectsItemFeatures Function(
+      {GetMicrofrontendsInGroupResponseProjectsItemFeaturesWebAnalytics?
+          webAnalytics}) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemFeatures _copyWith(
-    {Object? webAnalytics = sdkOmittedValue}
-  ) => GetMicrofrontendsInGroupResponseProjectsItemFeatures(
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as GetMicrofrontendsInGroupResponseProjectsItemFeaturesWebAnalytics?,
-  );
+          {Object? webAnalytics = sdkOmittedValue}) =>
+      GetMicrofrontendsInGroupResponseProjectsItemFeatures(
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics
+                as GetMicrofrontendsInGroupResponseProjectsItemFeaturesWebAnalytics?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemFeatures.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemFeatures(
-    webAnalytics: json['webAnalytics'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemFeaturesWebAnalytics.fromJson(json['webAnalytics'] as bool)
-      : null,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemFeatures.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemFeatures(
+            webAnalytics: json['webAnalytics'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemFeaturesWebAnalytics
+                    .fromJson(json['webAnalytics'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }

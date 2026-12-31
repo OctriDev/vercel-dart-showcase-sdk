@@ -8,21 +8,28 @@ part of 'connect.dart';
 class ConnectConnectorAppTokens implements SdkJsonModel {
   /// Whether one app token can be used across installations.
   final ConnectConnectorAppTokensCrossInstallation crossInstallation;
+
   /// Required enumerated value serialized in the `isStaticCredential` wire field.
   final ConnectConnectorAppTokensIsStaticCredential isStaticCredential;
+
   /// Link to the page on the service where this connector's app-level permissions are declared and granted, when the
   /// service has one and it differs from `clientUrl`.
   final String? permissionsUrl;
+
   /// True when changing app token grants requires reinstalling the app, so tokens cannot be partitioned independently
   /// by requester environment.
   final ConnectConnectorAppTokensRequiresReinstallation? requiresReinstallation;
+
   /// Known allowed app-level scopes. For Slack this is the bot scope set configured on the app; for OAuth it is the
   /// connector's enabled `clientCredentials.scopes` configuration.
   final List<String>? scopes;
+
   /// Supported OAuth authorization-detail type names.
   final List<String>? supportedAuthorizationDetails;
+
   /// Whether callers can narrow app-token grants per request.
   final ConnectConnectorAppTokensSupportsRefinement supportsRefinement;
+
   /// Whether callers can request resource-specific app tokens.
   final ConnectConnectorAppTokensSupportsResources? supportsResources;
 
@@ -57,76 +64,111 @@ class ConnectConnectorAppTokens implements SdkJsonModel {
     Object? supportedAuthorizationDetails = sdkOmittedValue,
     Object? supportsRefinement = sdkOmittedValue,
     Object? supportsResources = sdkOmittedValue,
-  }) => ConnectConnectorAppTokens(
-    crossInstallation: identical(
-      crossInstallation,
-      sdkOmittedValue,
-    ) ? this.crossInstallation : crossInstallation as ConnectConnectorAppTokensCrossInstallation,
-    isStaticCredential: identical(
-      isStaticCredential,
-      sdkOmittedValue,
-    ) ? this.isStaticCredential : isStaticCredential as ConnectConnectorAppTokensIsStaticCredential,
-    permissionsUrl: identical(permissionsUrl, sdkOmittedValue) ? this.permissionsUrl : permissionsUrl as String?,
-    requiresReinstallation: identical(
-      requiresReinstallation,
-      sdkOmittedValue,
-    ) ? this.requiresReinstallation : requiresReinstallation as ConnectConnectorAppTokensRequiresReinstallation?,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<String>?,
-    supportedAuthorizationDetails: identical(
-      supportedAuthorizationDetails,
-      sdkOmittedValue,
-    ) ? this.supportedAuthorizationDetails : supportedAuthorizationDetails as List<String>?,
-    supportsRefinement: identical(
-      supportsRefinement,
-      sdkOmittedValue,
-    ) ? this.supportsRefinement : supportsRefinement as ConnectConnectorAppTokensSupportsRefinement,
-    supportsResources: identical(
-      supportsResources,
-      sdkOmittedValue,
-    ) ? this.supportsResources : supportsResources as ConnectConnectorAppTokensSupportsResources?,
-  );
+  }) =>
+      ConnectConnectorAppTokens(
+        crossInstallation: identical(
+          crossInstallation,
+          sdkOmittedValue,
+        )
+            ? this.crossInstallation
+            : crossInstallation as ConnectConnectorAppTokensCrossInstallation,
+        isStaticCredential: identical(
+          isStaticCredential,
+          sdkOmittedValue,
+        )
+            ? this.isStaticCredential
+            : isStaticCredential as ConnectConnectorAppTokensIsStaticCredential,
+        permissionsUrl: identical(permissionsUrl, sdkOmittedValue)
+            ? this.permissionsUrl
+            : permissionsUrl as String?,
+        requiresReinstallation: identical(
+          requiresReinstallation,
+          sdkOmittedValue,
+        )
+            ? this.requiresReinstallation
+            : requiresReinstallation
+                as ConnectConnectorAppTokensRequiresReinstallation?,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<String>?,
+        supportedAuthorizationDetails: identical(
+          supportedAuthorizationDetails,
+          sdkOmittedValue,
+        )
+            ? this.supportedAuthorizationDetails
+            : supportedAuthorizationDetails as List<String>?,
+        supportsRefinement: identical(
+          supportsRefinement,
+          sdkOmittedValue,
+        )
+            ? this.supportsRefinement
+            : supportsRefinement as ConnectConnectorAppTokensSupportsRefinement,
+        supportsResources: identical(
+          supportsResources,
+          sdkOmittedValue,
+        )
+            ? this.supportsResources
+            : supportsResources as ConnectConnectorAppTokensSupportsResources?,
+      );
 
-  factory ConnectConnectorAppTokens.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectConnectorAppTokens(
-    crossInstallation: sdkRequired<ConnectConnectorAppTokensCrossInstallation>(
-      json['crossInstallation'] != null
-        ? ConnectConnectorAppTokensCrossInstallation.fromJson(json['crossInstallation'] as bool)
-        : null,
-      'crossInstallation',
-    ),
-    isStaticCredential: sdkRequired<ConnectConnectorAppTokensIsStaticCredential>(
-      json['isStaticCredential'] != null
-        ? ConnectConnectorAppTokensIsStaticCredential.fromJson(json['isStaticCredential'] as bool)
-        : null,
-      'isStaticCredential',
-    ),
-    permissionsUrl: json['permissionsUrl'] as String?,
-    requiresReinstallation: json['requiresReinstallation'] != null
-      ? ConnectConnectorAppTokensRequiresReinstallation.fromJson(json['requiresReinstallation'] as bool)
-      : null,
-    scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
-    supportedAuthorizationDetails: (json['supportedAuthorizationDetails'] as List?)?.map((e) => e as String).toList(),
-    supportsRefinement: sdkRequired<ConnectConnectorAppTokensSupportsRefinement>(
-      json['supportsRefinement'] != null
-        ? ConnectConnectorAppTokensSupportsRefinement.fromJson(json['supportsRefinement'] as bool)
-        : null,
-      'supportsRefinement',
-    ),
-    supportsResources: json['supportsResources'] != null
-      ? ConnectConnectorAppTokensSupportsResources.fromJson(json['supportsResources'] as bool)
-      : null,
-  ), json);
+  factory ConnectConnectorAppTokens.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorAppTokens(
+            crossInstallation:
+                sdkRequired<ConnectConnectorAppTokensCrossInstallation>(
+              json['crossInstallation'] != null
+                  ? ConnectConnectorAppTokensCrossInstallation.fromJson(
+                      json['crossInstallation'] as bool)
+                  : null,
+              'crossInstallation',
+            ),
+            isStaticCredential:
+                sdkRequired<ConnectConnectorAppTokensIsStaticCredential>(
+              json['isStaticCredential'] != null
+                  ? ConnectConnectorAppTokensIsStaticCredential.fromJson(
+                      json['isStaticCredential'] as bool)
+                  : null,
+              'isStaticCredential',
+            ),
+            permissionsUrl: json['permissionsUrl'] as String?,
+            requiresReinstallation: json['requiresReinstallation'] != null
+                ? ConnectConnectorAppTokensRequiresReinstallation.fromJson(
+                    json['requiresReinstallation'] as bool)
+                : null,
+            scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
+            supportedAuthorizationDetails:
+                (json['supportedAuthorizationDetails'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+            supportsRefinement:
+                sdkRequired<ConnectConnectorAppTokensSupportsRefinement>(
+              json['supportsRefinement'] != null
+                  ? ConnectConnectorAppTokensSupportsRefinement.fromJson(
+                      json['supportsRefinement'] as bool)
+                  : null,
+              'supportsRefinement',
+            ),
+            supportsResources: json['supportsResources'] != null
+                ? ConnectConnectorAppTokensSupportsResources.fromJson(
+                    json['supportsResources'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'crossInstallation': crossInstallation.toJson(),
-    'isStaticCredential': isStaticCredential.toJson(),
-    if (permissionsUrl case final value?) 'permissionsUrl': value,
-    if (requiresReinstallation case final value?) 'requiresReinstallation': value.toJson(),
-    if (scopes case final value?) 'scopes': value,
-    if (supportedAuthorizationDetails case final value?) 'supportedAuthorizationDetails': value,
-    'supportsRefinement': supportsRefinement.toJson(),
-    if (supportsResources case final value?) 'supportsResources': value.toJson(),
-  };
+        'crossInstallation': crossInstallation.toJson(),
+        'isStaticCredential': isStaticCredential.toJson(),
+        if (permissionsUrl case final value?) 'permissionsUrl': value,
+        if (requiresReinstallation case final value?)
+          'requiresReinstallation': value.toJson(),
+        if (scopes case final value?) 'scopes': value,
+        if (supportedAuthorizationDetails case final value?)
+          'supportedAuthorizationDetails': value,
+        'supportsRefinement': supportsRefinement.toJson(),
+        if (supportsResources case final value?)
+          'supportsResources': value.toJson(),
+      };
 }
 
 /// Managed connector metadata exposed without leaking the manager connector or installation identifiers.
@@ -136,38 +178,53 @@ class ConnectConnectorManaged implements SdkJsonModel {
 
   const ConnectConnectorManaged({this.sync});
 
-  ConnectConnectorManaged Function({ConnectConnectorManagedSync? sync}) get copyWith => _copyWith;
+  ConnectConnectorManaged Function({ConnectConnectorManagedSync? sync})
+      get copyWith => _copyWith;
 
-  ConnectConnectorManaged _copyWith({Object? sync = sdkOmittedValue}) => ConnectConnectorManaged(
-    sync: identical(sync, sdkOmittedValue) ? this.sync : sync as ConnectConnectorManagedSync?,
-  );
+  ConnectConnectorManaged _copyWith({Object? sync = sdkOmittedValue}) =>
+      ConnectConnectorManaged(
+        sync: identical(sync, sdkOmittedValue)
+            ? this.sync
+            : sync as ConnectConnectorManagedSync?,
+      );
 
-  factory ConnectConnectorManaged.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectConnectorManaged(
-    sync: json['sync'] != null ? ConnectConnectorManagedSync.fromJson(json['sync'] as bool) : null,
-  ), json);
+  factory ConnectConnectorManaged.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorManaged(
+            sync: json['sync'] != null
+                ? ConnectConnectorManagedSync.fromJson(json['sync'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (sync case final value?) 'sync': value.toJson(),
-  };
+        if (sync case final value?) 'sync': value.toJson(),
+      };
 }
 
 /// User-token capabilities and known grants for the connector.
 class ConnectConnectorUserTokens implements SdkJsonModel {
   /// Whether one user token can be used across installations.
   final ConnectConnectorUserTokensCrossInstallation crossInstallation;
+
   /// Required enumerated value serialized in the `isStaticCredential` wire field.
   final ConnectConnectorUserTokensIsStaticCredential isStaticCredential;
+
   /// User authorization is completed by the Connect consent screen submitting a credential instead of an OAuth
   /// redirect.
   final ConnectConnectorUserTokensManualCredentialInput? manualCredentialInput;
+
   /// Known allowed user-level scopes. For Slack this is the user scope set configured on the app; for OAuth it is the
   /// connector's enabled `userAuthorization.scopes` configuration.
   final List<String>? scopes;
+
   /// Supported OAuth authorization-detail type names.
   final List<String>? supportedAuthorizationDetails;
+
   /// Whether callers can narrow user-token grants per request.
   final ConnectConnectorUserTokensSupportsRefinement supportsRefinement;
+
   /// Whether callers can request resource-specific user tokens.
   final ConnectConnectorUserTokensSupportsResources? supportsResources;
 
@@ -199,71 +256,106 @@ class ConnectConnectorUserTokens implements SdkJsonModel {
     Object? supportedAuthorizationDetails = sdkOmittedValue,
     Object? supportsRefinement = sdkOmittedValue,
     Object? supportsResources = sdkOmittedValue,
-  }) => ConnectConnectorUserTokens(
-    crossInstallation: identical(
-      crossInstallation,
-      sdkOmittedValue,
-    ) ? this.crossInstallation : crossInstallation as ConnectConnectorUserTokensCrossInstallation,
-    isStaticCredential: identical(
-      isStaticCredential,
-      sdkOmittedValue,
-    ) ? this.isStaticCredential : isStaticCredential as ConnectConnectorUserTokensIsStaticCredential,
-    manualCredentialInput: identical(
-      manualCredentialInput,
-      sdkOmittedValue,
-    ) ? this.manualCredentialInput : manualCredentialInput as ConnectConnectorUserTokensManualCredentialInput?,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<String>?,
-    supportedAuthorizationDetails: identical(
-      supportedAuthorizationDetails,
-      sdkOmittedValue,
-    ) ? this.supportedAuthorizationDetails : supportedAuthorizationDetails as List<String>?,
-    supportsRefinement: identical(
-      supportsRefinement,
-      sdkOmittedValue,
-    ) ? this.supportsRefinement : supportsRefinement as ConnectConnectorUserTokensSupportsRefinement,
-    supportsResources: identical(
-      supportsResources,
-      sdkOmittedValue,
-    ) ? this.supportsResources : supportsResources as ConnectConnectorUserTokensSupportsResources?,
-  );
+  }) =>
+      ConnectConnectorUserTokens(
+        crossInstallation: identical(
+          crossInstallation,
+          sdkOmittedValue,
+        )
+            ? this.crossInstallation
+            : crossInstallation as ConnectConnectorUserTokensCrossInstallation,
+        isStaticCredential: identical(
+          isStaticCredential,
+          sdkOmittedValue,
+        )
+            ? this.isStaticCredential
+            : isStaticCredential
+                as ConnectConnectorUserTokensIsStaticCredential,
+        manualCredentialInput: identical(
+          manualCredentialInput,
+          sdkOmittedValue,
+        )
+            ? this.manualCredentialInput
+            : manualCredentialInput
+                as ConnectConnectorUserTokensManualCredentialInput?,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<String>?,
+        supportedAuthorizationDetails: identical(
+          supportedAuthorizationDetails,
+          sdkOmittedValue,
+        )
+            ? this.supportedAuthorizationDetails
+            : supportedAuthorizationDetails as List<String>?,
+        supportsRefinement: identical(
+          supportsRefinement,
+          sdkOmittedValue,
+        )
+            ? this.supportsRefinement
+            : supportsRefinement
+                as ConnectConnectorUserTokensSupportsRefinement,
+        supportsResources: identical(
+          supportsResources,
+          sdkOmittedValue,
+        )
+            ? this.supportsResources
+            : supportsResources as ConnectConnectorUserTokensSupportsResources?,
+      );
 
-  factory ConnectConnectorUserTokens.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectConnectorUserTokens(
-    crossInstallation: sdkRequired<ConnectConnectorUserTokensCrossInstallation>(
-      json['crossInstallation'] != null
-        ? ConnectConnectorUserTokensCrossInstallation.fromJson(json['crossInstallation'] as bool)
-        : null,
-      'crossInstallation',
-    ),
-    isStaticCredential: sdkRequired<ConnectConnectorUserTokensIsStaticCredential>(
-      json['isStaticCredential'] != null
-        ? ConnectConnectorUserTokensIsStaticCredential.fromJson(json['isStaticCredential'] as bool)
-        : null,
-      'isStaticCredential',
-    ),
-    manualCredentialInput: json['manualCredentialInput'] != null
-      ? ConnectConnectorUserTokensManualCredentialInput.fromJson(json['manualCredentialInput'] as bool)
-      : null,
-    scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
-    supportedAuthorizationDetails: (json['supportedAuthorizationDetails'] as List?)?.map((e) => e as String).toList(),
-    supportsRefinement: sdkRequired<ConnectConnectorUserTokensSupportsRefinement>(
-      json['supportsRefinement'] != null
-        ? ConnectConnectorUserTokensSupportsRefinement.fromJson(json['supportsRefinement'] as bool)
-        : null,
-      'supportsRefinement',
-    ),
-    supportsResources: json['supportsResources'] != null
-      ? ConnectConnectorUserTokensSupportsResources.fromJson(json['supportsResources'] as bool)
-      : null,
-  ), json);
+  factory ConnectConnectorUserTokens.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUserTokens(
+            crossInstallation:
+                sdkRequired<ConnectConnectorUserTokensCrossInstallation>(
+              json['crossInstallation'] != null
+                  ? ConnectConnectorUserTokensCrossInstallation.fromJson(
+                      json['crossInstallation'] as bool)
+                  : null,
+              'crossInstallation',
+            ),
+            isStaticCredential:
+                sdkRequired<ConnectConnectorUserTokensIsStaticCredential>(
+              json['isStaticCredential'] != null
+                  ? ConnectConnectorUserTokensIsStaticCredential.fromJson(
+                      json['isStaticCredential'] as bool)
+                  : null,
+              'isStaticCredential',
+            ),
+            manualCredentialInput: json['manualCredentialInput'] != null
+                ? ConnectConnectorUserTokensManualCredentialInput.fromJson(
+                    json['manualCredentialInput'] as bool)
+                : null,
+            scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
+            supportedAuthorizationDetails:
+                (json['supportedAuthorizationDetails'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+            supportsRefinement:
+                sdkRequired<ConnectConnectorUserTokensSupportsRefinement>(
+              json['supportsRefinement'] != null
+                  ? ConnectConnectorUserTokensSupportsRefinement.fromJson(
+                      json['supportsRefinement'] as bool)
+                  : null,
+              'supportsRefinement',
+            ),
+            supportsResources: json['supportsResources'] != null
+                ? ConnectConnectorUserTokensSupportsResources.fromJson(
+                    json['supportsResources'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'crossInstallation': crossInstallation.toJson(),
-    'isStaticCredential': isStaticCredential.toJson(),
-    if (manualCredentialInput case final value?) 'manualCredentialInput': value.toJson(),
-    if (scopes case final value?) 'scopes': value,
-    if (supportedAuthorizationDetails case final value?) 'supportedAuthorizationDetails': value,
-    'supportsRefinement': supportsRefinement.toJson(),
-    if (supportsResources case final value?) 'supportsResources': value.toJson(),
-  };
+        'crossInstallation': crossInstallation.toJson(),
+        'isStaticCredential': isStaticCredential.toJson(),
+        if (manualCredentialInput case final value?)
+          'manualCredentialInput': value.toJson(),
+        if (scopes case final value?) 'scopes': value,
+        if (supportedAuthorizationDetails case final value?)
+          'supportedAuthorizationDetails': value,
+        'supportsRefinement': supportsRefinement.toJson(),
+        if (supportsResources case final value?)
+          'supportsResources': value.toJson(),
+      };
 }

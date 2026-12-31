@@ -4,107 +4,137 @@
 part of 'marketplace.dart';
 
 // marketplace domain models
-sealed class GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue extends SdkUnion {
+sealed class GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue
+    extends SdkUnion {
   const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue();
-  factory GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue.fromJson(Object? json) {
-    if (json is String) { return GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueString(json); }
+  factory GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueString(
+          json);
+    }
     if (json is num) {
-      return GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueDouble(json.toDouble());
+      return GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValuePresetModel(
-        GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValuePreset.fromJson(json as bool)
-      );
+          GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValuePreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue");
+    throw FormatException(
+        "No variant matched for GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue");
   }
 }
 
 final class GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueString
-  extends GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue {
+    extends GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue {
   final String value;
-  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueString(this.value);
-  @override Object? toJson() => value;
+  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueDouble
-  extends GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue {
+    extends GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue {
   final double value;
-  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueList
-  extends GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue {
+    extends GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue {
   final List<String> value;
-  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueList(this.value);
-  @override Object? toJson() => value;
+  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValuePresetModel
-  extends GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue {
-  final GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValuePreset value;
-  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue {
+  final GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValuePreset
+      value;
+  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class GetIntegrationResourceResponseMetadataValue extends SdkUnion {
   const GetIntegrationResourceResponseMetadataValue();
   factory GetIntegrationResourceResponseMetadataValue.fromJson(Object? json) {
-    if (json is String) { return GetIntegrationResourceResponseMetadataValueString(json); }
-    if (json is num) { return GetIntegrationResourceResponseMetadataValueDouble(json.toDouble()); }
+    if (json is String) {
+      return GetIntegrationResourceResponseMetadataValueString(json);
+    }
+    if (json is num) {
+      return GetIntegrationResourceResponseMetadataValueDouble(json.toDouble());
+    }
     if (json is List) {
       try {
-        return GetIntegrationResourceResponseMetadataValueListString(json.map((item) => item as String).toList());
+        return GetIntegrationResourceResponseMetadataValueListString(
+            json.map((item) => item as String).toList());
       } catch (_) {}
     }
     if (json is List) {
       try {
         return GetIntegrationResourceResponseMetadataValueListdouble(
-          json.map((item) => (item as num).toDouble()).toList()
-        );
+            json.map((item) => (item as num).toDouble()).toList());
       } catch (_) {}
     }
     try {
       return GetIntegrationResourceResponseMetadataValuePresetModel(
-        GetIntegrationResourceResponseMetadataValuePreset.fromJson(json as bool)
-      );
+          GetIntegrationResourceResponseMetadataValuePreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for GetIntegrationResourceResponseMetadataValue");
+    throw FormatException(
+        "No variant matched for GetIntegrationResourceResponseMetadataValue");
   }
 }
 
-final class GetIntegrationResourceResponseMetadataValueString extends GetIntegrationResourceResponseMetadataValue {
+final class GetIntegrationResourceResponseMetadataValueString
+    extends GetIntegrationResourceResponseMetadataValue {
   final String value;
   const GetIntegrationResourceResponseMetadataValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetIntegrationResourceResponseMetadataValueDouble extends GetIntegrationResourceResponseMetadataValue {
+final class GetIntegrationResourceResponseMetadataValueDouble
+    extends GetIntegrationResourceResponseMetadataValue {
   final double value;
   const GetIntegrationResourceResponseMetadataValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetIntegrationResourceResponseMetadataValueListString extends GetIntegrationResourceResponseMetadataValue {
+final class GetIntegrationResourceResponseMetadataValueListString
+    extends GetIntegrationResourceResponseMetadataValue {
   final List<String> value;
   const GetIntegrationResourceResponseMetadataValueListString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetIntegrationResourceResponseMetadataValueListdouble extends GetIntegrationResourceResponseMetadataValue {
+final class GetIntegrationResourceResponseMetadataValueListdouble
+    extends GetIntegrationResourceResponseMetadataValue {
   final List<double> value;
   const GetIntegrationResourceResponseMetadataValueListdouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetIntegrationResourceResponseMetadataValuePresetModel extends GetIntegrationResourceResponseMetadataValue {
+final class GetIntegrationResourceResponseMetadataValuePresetModel
+    extends GetIntegrationResourceResponseMetadataValue {
   final GetIntegrationResourceResponseMetadataValuePreset value;
   const GetIntegrationResourceResponseMetadataValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

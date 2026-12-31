@@ -4,48 +4,67 @@
 part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
-class CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem implements SdkJsonModel {
+class CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem
+    implements SdkJsonModel {
   final String? label;
   final FlagJSONValue? value;
 
-  const CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem({this.label, required this.value});
+  const CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem(
+      {this.label, required this.value});
 
-  CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem Function({
+  CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem
+      Function({
     String? label,
     FlagJSONValue? value,
   }) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem _copyWith({
+  CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem
+      _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as FlagJSONValue?,
-  );
+  }) =>
+          CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem(
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as FlagJSONValue?,
+          );
 
-  factory CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem(
-    label: json['label'] as String?,
-    value: json['value'] != null ? FlagJSONValue.fromJson(json['value']) : null,
-  ), json);
+  factory CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem(
+            label: json['label'] as String?,
+            value: json['value'] != null
+                ? FlagJSONValue.fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    'value': value?.toJson(),
-  };
+        if (label case final value?) 'label': value,
+        'value': value?.toJson(),
+      };
 }
 
-class CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue implements SdkJsonModel {
+class CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue
+    implements SdkJsonModel {
   final String? description;
-  final List<CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem>? options;
+  final List<
+          CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem>?
+      options;
   final String? url;
 
-  const CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue({this.description, this.options, this.url});
+  const CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue(
+      {this.description, this.options, this.url});
 
   CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue Function({
     String? description,
-    List<CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem>? options,
+    List<CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem>?
+        options,
     String? url,
   }) get copyWith => _copyWith;
 
@@ -53,94 +72,124 @@ class CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue implements SdkJ
     Object? description = sdkOmittedValue,
     Object? options = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    options: identical(
-      options,
-      sdkOmittedValue,
-    ) ? this.options : options as List<CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem>?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String?,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        options: identical(
+          options,
+          sdkOmittedValue,
+        )
+            ? this.options
+            : options as List<
+                CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem>?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String?,
+      );
 
-  factory CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue(
-    description: json['description'] as String?,
-    options: (json['options'] as List?)?.map(
-      (e) => CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    url: json['url'] as String?,
-  ), json);
+  factory CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue(
+            description: json['description'] as String?,
+            options: (json['options'] as List?)
+                ?.map((e) =>
+                    CreateDeploymentResponseLambdasFlagsObjectDefinitionsValueOptionsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            url: json['url'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    if (options case final value?) 'options': value.map((item) => item.toJson()).toList(),
-    if (url case final value?) 'url': value,
-  };
+        if (description case final value?) 'description': value,
+        if (options case final value?)
+          'options': value.map((item) => item.toJson()).toList(),
+        if (url case final value?) 'url': value,
+      };
 }
 
 /// Flags defined in the Build Output API, used by this deployment. Primarily used by the Toolbar to know about the used
 /// flags.
 class CreateDeploymentResponseLambdasFlagsObject implements SdkJsonModel {
-  final Map<String, CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue> definitions;
+  final Map<String, CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue>
+      definitions;
 
   const CreateDeploymentResponseLambdasFlagsObject({required this.definitions});
 
-  CreateDeploymentResponseLambdasFlagsObject Function({
-    Map<String, CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue> definitions
-  }) get copyWith => _copyWith;
+  CreateDeploymentResponseLambdasFlagsObject Function(
+      {Map<String, CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue>
+          definitions}) get copyWith => _copyWith;
 
   CreateDeploymentResponseLambdasFlagsObject _copyWith(
-    {Object? definitions = sdkOmittedValue}
-  ) => CreateDeploymentResponseLambdasFlagsObject(
-    definitions: identical(
-      definitions,
-      sdkOmittedValue,
-    ) ? this.definitions : definitions as Map<String, CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue>,
-  );
-
-  factory CreateDeploymentResponseLambdasFlagsObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasFlagsObject(
-    definitions: sdkRequired<Map<String, CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue>>(
-      json['definitions'] == null ? null : Map<String, dynamic>.from(json['definitions'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue.fromJson(value as Map<String, dynamic>),
+          {Object? definitions = sdkOmittedValue}) =>
+      CreateDeploymentResponseLambdasFlagsObject(
+        definitions: identical(
+          definitions,
+          sdkOmittedValue,
         )
-      ),
-      'definitions',
-    ),
-  ), json);
+            ? this.definitions
+            : definitions as Map<String,
+                CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue>,
+      );
+
+  factory CreateDeploymentResponseLambdasFlagsObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasFlagsObject(
+            definitions: sdkRequired<
+                Map<String,
+                    CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue>>(
+              json['definitions'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['definitions'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            CreateDeploymentResponseLambdasFlagsObjectDefinitionsValue
+                                .fromJson(value as Map<String, dynamic>),
+                          )),
+              'definitions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'definitions': definitions.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        'definitions':
+            definitions.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 sealed class CreateDeploymentResponseLambdasFlags extends SdkUnion {
   const CreateDeploymentResponseLambdasFlags();
   factory CreateDeploymentResponseLambdasFlags.fromJson(Object? json) {
     if (json is List) {
-      return CreateDeploymentResponseLambdasFlagsList(json.map((item) => item as Map<String, dynamic>).toList());
+      return CreateDeploymentResponseLambdasFlagsList(
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
     try {
       return CreateDeploymentResponseLambdasFlagsObjectModel(
-        CreateDeploymentResponseLambdasFlagsObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateDeploymentResponseLambdasFlagsObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateDeploymentResponseLambdasFlags");
+    throw FormatException(
+        "No variant matched for CreateDeploymentResponseLambdasFlags");
   }
 }
 
-final class CreateDeploymentResponseLambdasFlagsObjectModel extends CreateDeploymentResponseLambdasFlags {
+final class CreateDeploymentResponseLambdasFlagsObjectModel
+    extends CreateDeploymentResponseLambdasFlags {
   final CreateDeploymentResponseLambdasFlagsObject value;
   const CreateDeploymentResponseLambdasFlagsObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasFlagsList extends CreateDeploymentResponseLambdasFlags {
+final class CreateDeploymentResponseLambdasFlagsList
+    extends CreateDeploymentResponseLambdasFlags {
   final List<Map<String, dynamic>> value;
   const CreateDeploymentResponseLambdasFlagsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

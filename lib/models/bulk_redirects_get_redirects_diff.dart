@@ -7,8 +7,13 @@ part of 'bulk_redirects.dart';
 sealed class GetRedirectsDiff extends SdkUnion {
   const GetRedirectsDiff();
   factory GetRedirectsDiff.fromJson(Object? json) {
-    if (json is bool) { return GetRedirectsDiffBool(json); }
-    try { return GetRedirectsDiffOnlyModel(GetRedirectsDiffOnly.fromJson(json as String)); } catch (_) {}
+    if (json is bool) {
+      return GetRedirectsDiffBool(json);
+    }
+    try {
+      return GetRedirectsDiffOnlyModel(
+          GetRedirectsDiffOnly.fromJson(json as String));
+    } catch (_) {}
     throw FormatException("No variant matched for GetRedirectsDiff");
   }
 }
@@ -16,11 +21,13 @@ sealed class GetRedirectsDiff extends SdkUnion {
 final class GetRedirectsDiffBool extends GetRedirectsDiff {
   final bool value;
   const GetRedirectsDiffBool(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRedirectsDiffOnlyModel extends GetRedirectsDiff {
   final GetRedirectsDiffOnly value;
   const GetRedirectsDiffOnlyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

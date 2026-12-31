@@ -5,36 +5,48 @@ part of 'projects_update_microfrontends.dart';
 
 // projects_update_microfrontends domain models
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
-  final UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret
+      value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
-  final UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString
+      value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

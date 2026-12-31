@@ -5,46 +5,61 @@ part of 'sandboxes_create.dart';
 
 // sandboxes_create domain models
 /// Match on the request path. Comparison is case-sensitive.
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath
+    implements SdkJsonModel {
   /// Match the value exactly. Case-sensitive for paths, header values, and methods; case-insensitive for domains and
   /// header keys.
   final String? exact;
+
   /// Match values that start with the given prefix.
   final String? startsWith;
 
-  const CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath({this.exact, this.startsWith});
+  const CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath(
+      {this.exact, this.startsWith});
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath Function({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath
+      Function({
     String? exact,
     String? startsWith,
   }) get copyWith => _copyWith;
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath _copyWith({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath
+      _copyWith({
     Object? exact = sdkOmittedValue,
     Object? startsWith = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath(
-    exact: identical(exact, sdkOmittedValue) ? this.exact : exact as String?,
-    startsWith: identical(startsWith, sdkOmittedValue) ? this.startsWith : startsWith as String?,
-  );
+  }) =>
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath(
+            exact: identical(exact, sdkOmittedValue)
+                ? this.exact
+                : exact as String?,
+            startsWith: identical(startsWith, sdkOmittedValue)
+                ? this.startsWith
+                : startsWith as String?,
+          );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath(
-    exact: json['exact'] as String?,
-    startsWith: json['startsWith'] as String?,
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath(
+            exact: json['exact'] as String?,
+            startsWith: json['startsWith'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (exact case final value?) 'exact': value,
-    if (startsWith case final value?) 'startsWith': value,
-  };
+        if (exact case final value?) 'exact': value,
+        if (startsWith case final value?) 'startsWith': value,
+      };
 }
 
 /// Matcher for the entry key (header name or query key).
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey
+    implements SdkJsonModel {
   /// Match the value exactly. Case-sensitive for paths, header values, and methods; case-insensitive for domains and
   /// header keys.
   final String? exact;
+
   /// Match values that start with the given prefix.
   final String? startsWith;
 
@@ -53,37 +68,49 @@ class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryS
     this.startsWith,
   });
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey Function({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey
+      Function({
     String? exact,
     String? startsWith,
   }) get copyWith => _copyWith;
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey _copyWith({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey
+      _copyWith({
     Object? exact = sdkOmittedValue,
     Object? startsWith = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey(
-    exact: identical(exact, sdkOmittedValue) ? this.exact : exact as String?,
-    startsWith: identical(startsWith, sdkOmittedValue) ? this.startsWith : startsWith as String?,
-  );
+  }) =>
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey(
+            exact: identical(exact, sdkOmittedValue)
+                ? this.exact
+                : exact as String?,
+            startsWith: identical(startsWith, sdkOmittedValue)
+                ? this.startsWith
+                : startsWith as String?,
+          );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey(
-    exact: json['exact'] as String?,
-    startsWith: json['startsWith'] as String?,
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey(
+            exact: json['exact'] as String?,
+            startsWith: json['startsWith'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (exact case final value?) 'exact': value,
-    if (startsWith case final value?) 'startsWith': value,
-  };
+        if (exact case final value?) 'exact': value,
+        if (startsWith case final value?) 'startsWith': value,
+      };
 }
 
 /// Matcher for the entry value.
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue
+    implements SdkJsonModel {
   /// Match the value exactly. Case-sensitive for paths, header values, and methods; case-insensitive for domains and
   /// header keys.
   final String? exact;
+
   /// Match values that start with the given prefix.
   final String? startsWith;
 
@@ -92,81 +119,114 @@ class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryS
     this.startsWith,
   });
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue Function({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue
+      Function({
     String? exact,
     String? startsWith,
   }) get copyWith => _copyWith;
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue _copyWith({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue
+      _copyWith({
     Object? exact = sdkOmittedValue,
     Object? startsWith = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue(
-    exact: identical(exact, sdkOmittedValue) ? this.exact : exact as String?,
-    startsWith: identical(startsWith, sdkOmittedValue) ? this.startsWith : startsWith as String?,
-  );
+  }) =>
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue(
+            exact: identical(exact, sdkOmittedValue)
+                ? this.exact
+                : exact as String?,
+            startsWith: identical(startsWith, sdkOmittedValue)
+                ? this.startsWith
+                : startsWith as String?,
+          );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue(
-    exact: json['exact'] as String?,
-    startsWith: json['startsWith'] as String?,
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue(
+            exact: json['exact'] as String?,
+            startsWith: json['startsWith'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (exact case final value?) 'exact': value,
-    if (startsWith case final value?) 'startsWith': value,
-  };
+        if (exact case final value?) 'exact': value,
+        if (startsWith case final value?) 'startsWith': value,
+      };
 }
 
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem
+    implements SdkJsonModel {
   /// Matcher for the entry key (header name or query key).
-  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey? key;
+  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey?
+      key;
+
   /// Matcher for the entry value.
-  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue? value;
+  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue?
+      value;
 
-  const CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem({this.key, this.value});
+  const CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem(
+      {this.key, this.value});
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem Function({
-    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey? key,
-    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue? value,
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem
+      Function({
+    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey?
+        key,
+    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem _copyWith({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey?,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue?,
-  );
+  }) =>
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem(
+            key: identical(
+              key,
+              sdkOmittedValue,
+            )
+                ? this.key
+                : key
+                    as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey?,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue?,
+          );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem(
-    key: json['key'] != null
-      ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey.fromJson(json['key'] as Map<String, dynamic>)
-      : null,
-    value: json['value'] != null
-      ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue.fromJson(json['value'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem(
+            key: json['key'] != null
+                ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemKey
+                    .fromJson(json['key'] as Map<String, dynamic>)
+                : null,
+            value: json['value'] != null
+                ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItemValue
+                    .fromJson(json['value'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (key case final value?) 'key': value.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        if (key case final value?) 'key': value.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 /// Matcher for the entry key (header name or query key).
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey
+    implements SdkJsonModel {
   /// Match the value exactly. Case-sensitive for paths, header values, and methods; case-insensitive for domains and
   /// header keys.
   final String? exact;
+
   /// Match values that start with the given prefix.
   final String? startsWith;
 
@@ -175,37 +235,49 @@ class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeader
     this.startsWith,
   });
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey Function({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey
+      Function({
     String? exact,
     String? startsWith,
   }) get copyWith => _copyWith;
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey _copyWith({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey
+      _copyWith({
     Object? exact = sdkOmittedValue,
     Object? startsWith = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey(
-    exact: identical(exact, sdkOmittedValue) ? this.exact : exact as String?,
-    startsWith: identical(startsWith, sdkOmittedValue) ? this.startsWith : startsWith as String?,
-  );
+  }) =>
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey(
+            exact: identical(exact, sdkOmittedValue)
+                ? this.exact
+                : exact as String?,
+            startsWith: identical(startsWith, sdkOmittedValue)
+                ? this.startsWith
+                : startsWith as String?,
+          );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey(
-    exact: json['exact'] as String?,
-    startsWith: json['startsWith'] as String?,
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey(
+            exact: json['exact'] as String?,
+            startsWith: json['startsWith'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (exact case final value?) 'exact': value,
-    if (startsWith case final value?) 'startsWith': value,
-  };
+        if (exact case final value?) 'exact': value,
+        if (startsWith case final value?) 'startsWith': value,
+      };
 }
 
 /// Matcher for the entry value.
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue
+    implements SdkJsonModel {
   /// Match the value exactly. Case-sensitive for paths, header values, and methods; case-insensitive for domains and
   /// header keys.
   final String? exact;
+
   /// Match values that start with the given prefix.
   final String? startsWith;
 
@@ -214,92 +286,132 @@ class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeader
     this.startsWith,
   });
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue Function({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue
+      Function({
     String? exact,
     String? startsWith,
   }) get copyWith => _copyWith;
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue _copyWith({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue
+      _copyWith({
     Object? exact = sdkOmittedValue,
     Object? startsWith = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue(
-    exact: identical(exact, sdkOmittedValue) ? this.exact : exact as String?,
-    startsWith: identical(startsWith, sdkOmittedValue) ? this.startsWith : startsWith as String?,
-  );
+  }) =>
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue(
+            exact: identical(exact, sdkOmittedValue)
+                ? this.exact
+                : exact as String?,
+            startsWith: identical(startsWith, sdkOmittedValue)
+                ? this.startsWith
+                : startsWith as String?,
+          );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue(
-    exact: json['exact'] as String?,
-    startsWith: json['startsWith'] as String?,
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue(
+            exact: json['exact'] as String?,
+            startsWith: json['startsWith'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (exact case final value?) 'exact': value,
-    if (startsWith case final value?) 'startsWith': value,
-  };
+        if (exact case final value?) 'exact': value,
+        if (startsWith case final value?) 'startsWith': value,
+      };
 }
 
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem
+    implements SdkJsonModel {
   /// Matcher for the entry key (header name or query key).
-  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey? key;
+  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey?
+      key;
+
   /// Matcher for the entry value.
-  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue? value;
+  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue?
+      value;
 
-  const CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem({this.key, this.value});
+  const CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem(
+      {this.key, this.value});
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem Function({
-    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey? key,
-    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue? value,
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem
+      Function({
+    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey?
+        key,
+    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem _copyWith({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey?,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue?,
-  );
+  }) =>
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem(
+            key: identical(
+              key,
+              sdkOmittedValue,
+            )
+                ? this.key
+                : key
+                    as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey?,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue?,
+          );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem(
-    key: json['key'] != null
-      ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey.fromJson(json['key'] as Map<String, dynamic>)
-      : null,
-    value: json['value'] != null
-      ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue.fromJson(json['value'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem(
+            key: json['key'] != null
+                ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemKey
+                    .fromJson(json['key'] as Map<String, dynamic>)
+                : null,
+            value: json['value'] != null
+                ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItemValue
+                    .fromJson(json['value'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (key case final value?) 'key': value.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        if (key case final value?) 'key': value.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 /// Optional L7 match. When provided, the injection rule only applies to requests that satisfy every specified
 /// dimension. When multiple injection rules target the same domain they are evaluated in order and the first match
 /// wins; a rule without `match` matches any request and shadows later rules for the same domain.
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch
+    implements SdkJsonModel {
   /// Match on the request path. Comparison is case-sensitive.
-  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath? path;
+  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath?
+      path;
+
   /// HTTP methods to match. Any single match succeeds (OR semantics).
   final List<String>? method;
+
   /// Query-string entry matchers. Multiple entries are ANDed. Query parameter names and values are both compared
   /// case-sensitively (RFC 3986). When a request has multiple values for the same key, any matching value satisfies the
   /// matcher.
-  final List<CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem>? queryString;
+  final List<
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem>?
+      queryString;
+
   /// Header matchers. Multiple entries are ANDed. Header names are compared case-insensitively (RFC 9110); header
   /// values are compared case-sensitively. When a request has multiple values for the same header, any matching value
   /// satisfies the matcher.
-  final List<CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem>? headers;
+  final List<
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem>?
+      headers;
 
   const CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch({
     this.path,
@@ -308,70 +420,97 @@ class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch imple
     this.headers,
   });
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch Function({
-    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath? path,
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch
+      Function({
+    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath?
+        path,
     List<String>? method,
-    List<CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem>? queryString,
-    List<CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem>? headers,
+    List<CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem>?
+        queryString,
+    List<CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem>?
+        headers,
   }) get copyWith => _copyWith;
 
-  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch _copyWith({
+  CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch
+      _copyWith({
     Object? path = sdkOmittedValue,
     Object? method = sdkOmittedValue,
     Object? queryString = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch(
-    path: identical(
-      path,
-      sdkOmittedValue,
-    ) ? this.path : path as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath?,
-    method: identical(method, sdkOmittedValue) ? this.method : method as List<String>?,
-    queryString: identical(
-      queryString,
-      sdkOmittedValue,
-    )
-      ? this.queryString
-      : queryString as List<CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem>?,
-    headers: identical(
-      headers,
-      sdkOmittedValue,
-    )
-      ? this.headers
-      : headers as List<CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem>?,
-  );
+  }) =>
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch(
+            path: identical(
+              path,
+              sdkOmittedValue,
+            )
+                ? this.path
+                : path
+                    as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath?,
+            method: identical(method, sdkOmittedValue)
+                ? this.method
+                : method as List<String>?,
+            queryString: identical(
+              queryString,
+              sdkOmittedValue,
+            )
+                ? this.queryString
+                : queryString as List<
+                    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem>?,
+            headers: identical(
+              headers,
+              sdkOmittedValue,
+            )
+                ? this.headers
+                : headers as List<
+                    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem>?,
+          );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch(
-    path: json['path'] != null
-      ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath.fromJson(json['path'] as Map<String, dynamic>)
-      : null,
-    method: (json['method'] as List?)?.map((e) => e as String).toList(),
-    queryString: (json['queryString'] as List?)?.map(
-      (e) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    headers: (json['headers'] as List?)?.map(
-      (e) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch(
+            path: json['path'] != null
+                ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchPath
+                    .fromJson(json['path'] as Map<String, dynamic>)
+                : null,
+            method: (json['method'] as List?)?.map((e) => e as String).toList(),
+            queryString: (json['queryString'] as List?)
+                ?.map((e) =>
+                    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchQueryStringItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            headers: (json['headers'] as List?)
+                ?.map((e) =>
+                    CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatchHeadersItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (path case final value?) 'path': value.toJson(),
-    if (method case final value?) 'method': value,
-    if (queryString case final value?) 'queryString': value.map((item) => item.toJson()).toList(),
-    if (headers case final value?) 'headers': value.map((item) => item.toJson()).toList(),
-  };
+        if (path case final value?) 'path': value.toJson(),
+        if (method case final value?) 'method': value,
+        if (queryString case final value?)
+          'queryString': value.map((item) => item.toJson()).toList(),
+        if (headers case final value?)
+          'headers': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem implements SdkJsonModel {
+class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem
+    implements SdkJsonModel {
   /// The domain (or pattern) of requests to add headers for. Supports wildcards like *.example.com.
   final String domain;
+
   /// HTTP headers to inject into requests for this domain. Existing headers with the same name will be overridden.
   final Map<String, String> headers;
+
   /// Optional L7 match. When provided, the injection rule only applies to requests that satisfy every specified
   /// dimension. When multiple injection rules target the same domain they are evaluated in order and the first match
   /// wins; a rule without `match` matches any request and shadows later rules for the same domain.
-  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch? match;
+  final CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch?
+      match;
 
   const CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem({
     required this.domain,
@@ -389,33 +528,45 @@ class CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem implements
     Object? domain = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? match = sdkOmittedValue,
-  }) => CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    match: identical(
-      match,
-      sdkOmittedValue,
-    ) ? this.match : match as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch?,
-  );
+  }) =>
+      CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>,
+        match: identical(
+          match,
+          sdkOmittedValue,
+        )
+            ? this.match
+            : match
+                as CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch?,
+      );
 
-  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    match: json['match'] != null
-      ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch.fromJson(json['match'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            match: json['match'] != null
+                ? CreateSandboxesV3RequestNetworkPolicyWithModeInjectionRulesItemMatch
+                    .fromJson(json['match'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'headers': headers,
-    if (match case final value?) 'match': value.toJson(),
-  };
+        'domain': domain,
+        'headers': headers,
+        if (match case final value?) 'match': value.toJson(),
+      };
 }

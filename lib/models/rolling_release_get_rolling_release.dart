@@ -6,12 +6,12 @@ part of 'rolling_release.dart';
 // rolling_release domain models
 /// Filter by rolling release state
 final class GetRollingReleaseState {
-
   final String value;
 
   const GetRollingReleaseState._(this.value);
 
-  factory GetRollingReleaseState.fromJson(String value) => GetRollingReleaseState._(value);
+  factory GetRollingReleaseState.fromJson(String value) =>
+      GetRollingReleaseState._(value);
 
   static const active = GetRollingReleaseState._('ACTIVE');
   static const complete = GetRollingReleaseState._('COMPLETE');
@@ -19,10 +19,13 @@ final class GetRollingReleaseState {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetRollingReleaseState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetRollingReleaseState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

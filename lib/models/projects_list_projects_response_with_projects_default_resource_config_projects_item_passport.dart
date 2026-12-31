@@ -4,86 +4,108 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport
+    implements SdkJsonModel {
   final String connectorId;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType deploymentType;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType
+      deploymentType;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport({
     required this.connectorId,
     required this.deploymentType,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport
+      Function({
     String connectorId,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType deploymentType,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport
+      _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport(
+            connectorId: identical(connectorId, sdkOmittedValue)
+                ? this.connectorId
+                : connectorId as String,
+            deploymentType: identical(
+              deploymentType,
+              sdkOmittedValue,
+            )
+                ? this.deploymentType
+                : deploymentType
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType>(
-      json['deploymentType'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPassportDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Password protection settings returned without the secret password hash.
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType deploymentType;
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType
+      deploymentType;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection(
-    {required this.deploymentType}
-  );
+      {required this.deploymentType});
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection Function(
+      {ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType,
-  );
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection
+      _copyWith({Object? deploymentType = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection(
+            deploymentType: identical(
+              deploymentType,
+              sdkOmittedValue,
+            )
+                ? this.deploymentType
+                : deploymentType
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection(
-    deploymentType: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtection(
+            deploymentType: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPasswordProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }

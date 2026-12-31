@@ -6,327 +6,426 @@ part of 'inline.dart';
 // Inline operation models
 /// Required enumerated value serialized in the `mode` wire field.
 final class UserEventPayloadWithModeOrganizationMode {
-
   final String value;
 
   const UserEventPayloadWithModeOrganizationMode._(this.value);
 
   factory UserEventPayloadWithModeOrganizationMode.fromJson(String value) =>
-    UserEventPayloadWithModeOrganizationMode._(value);
+      UserEventPayloadWithModeOrganizationMode._(value);
 
-  static const organization = UserEventPayloadWithModeOrganizationMode._('organization');
+  static const organization =
+      UserEventPayloadWithModeOrganizationMode._('organization');
   static const team = UserEventPayloadWithModeOrganizationMode._('team');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithModeOrganizationMode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithModeOrganizationMode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `previousMode` wire field.
 final class UserEventPayloadWithModeOrganizationPreviousMode {
-
   final String value;
 
   const UserEventPayloadWithModeOrganizationPreviousMode._(this.value);
 
-  factory UserEventPayloadWithModeOrganizationPreviousMode.fromJson(String value) =>
-    UserEventPayloadWithModeOrganizationPreviousMode._(value);
+  factory UserEventPayloadWithModeOrganizationPreviousMode.fromJson(
+          String value) =>
+      UserEventPayloadWithModeOrganizationPreviousMode._(value);
 
-  static const organization = UserEventPayloadWithModeOrganizationPreviousMode._('organization');
-  static const team = UserEventPayloadWithModeOrganizationPreviousMode._('team');
+  static const organization =
+      UserEventPayloadWithModeOrganizationPreviousMode._('organization');
+  static const team =
+      UserEventPayloadWithModeOrganizationPreviousMode._('team');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithModeOrganizationPreviousMode && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithModeOrganizationPreviousMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `allowUnsafeScriptSrcKeywords` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords {
-
   final bool value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords.fromJson(bool value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords._(false);
-  static const true_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords._(true);
+  static const false_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords
-      && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `connectSrcNotificationsEnabled` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled.fromJson(bool value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled._(false);
-  static const true_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled
-      && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled.fromJson(bool value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled._(value);
 
-  static const false_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled._(false);
-  static const true_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled._(false);
+  static const true_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `enforcementScope` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope {
-
   final String value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope.fromJson(String value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope.fromJson(
+          String value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope
+          ._(value);
 
-  static const all = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope._('all');
-  static const preview = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope._('preview');
+  static const all =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope
+          ._('all');
+  static const preview =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope
+          ._('preview');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `newResourceBlockingPolicy` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy {
-
   final String value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy.fromJson(String value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy.fromJson(
+          String value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy
+          ._(value);
 
-  static const allow = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy._('allow');
-  static const block = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy._('block');
+  static const allow =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy
+          ._('allow');
+  static const block =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy
+          ._('block');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `omitScriptNonce` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce {
-
   final bool value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce.fromJson(bool value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce._(
+          value);
 
-  static const false_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce._(false);
-  static const true_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce._(true);
+  static const false_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce._(
+          false);
+  static const true_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `allowUnsafeScriptSrcKeywords` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords {
-
   final bool value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords.fromJson(bool value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords._(false);
-  static const true_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords._(true);
+  static const false_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords
-      && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `connectSrcNotificationsEnabled` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled.fromJson(bool value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled._(false);
-  static const true_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled
-      && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled.fromJson(bool value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled._(
+          value);
 
-  static const false_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled._(false);
-  static const true_ = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled._(
+          false);
+  static const true_ =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `enforcementScope` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope {
-
   final String value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope.fromJson(String value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope.fromJson(
+          String value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope
+          ._(value);
 
-  static const all = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope._('all');
-  static const preview = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope._('preview');
+  static const all =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope
+          ._('all');
+  static const preview =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope
+          ._('preview');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `newResourceBlockingPolicy` wire field.
 final class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy {
-
   final String value;
 
-  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy._(this.value);
+  const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy._(
+      this.value);
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy.fromJson(String value) =>
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy._(value);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy.fromJson(
+          String value) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy
+          ._(value);
 
-  static const allow = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy._('allow');
-  static const block = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy._('block');
+  static const allow =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy
+          ._('allow');
+  static const block =
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy
+          ._('block');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy
-      && other.value == value;
+      other
+          is UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

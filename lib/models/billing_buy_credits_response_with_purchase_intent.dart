@@ -10,50 +10,69 @@ class BuyCreditsResponseWithPurchaseIntent implements SdkJsonModel {
 
   const BuyCreditsResponseWithPurchaseIntent({required this.purchaseIntent});
 
-  BuyCreditsResponseWithPurchaseIntent Function({
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntent purchaseIntent
-  }) get copyWith => _copyWith;
+  BuyCreditsResponseWithPurchaseIntent Function(
+          {BuyCreditsResponseWithPurchaseIntentPurchaseIntent purchaseIntent})
+      get copyWith => _copyWith;
 
-  BuyCreditsResponseWithPurchaseIntent _copyWith({
-    Object? purchaseIntent = sdkOmittedValue
-  }) => BuyCreditsResponseWithPurchaseIntent(
-    purchaseIntent: identical(
-      purchaseIntent,
-      sdkOmittedValue,
-    ) ? this.purchaseIntent : purchaseIntent as BuyCreditsResponseWithPurchaseIntentPurchaseIntent,
-  );
+  BuyCreditsResponseWithPurchaseIntent _copyWith(
+          {Object? purchaseIntent = sdkOmittedValue}) =>
+      BuyCreditsResponseWithPurchaseIntent(
+        purchaseIntent: identical(
+          purchaseIntent,
+          sdkOmittedValue,
+        )
+            ? this.purchaseIntent
+            : purchaseIntent
+                as BuyCreditsResponseWithPurchaseIntentPurchaseIntent,
+      );
 
-  factory BuyCreditsResponseWithPurchaseIntent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithPurchaseIntent(
-    purchaseIntent: sdkRequired<BuyCreditsResponseWithPurchaseIntentPurchaseIntent>(
-      json['purchaseIntent'] != null ? BuyCreditsResponseWithPurchaseIntentPurchaseIntent.fromJson(
-        json['purchaseIntent'] as Map<String, dynamic>
-      ) : null,
-      'purchaseIntent',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithPurchaseIntent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithPurchaseIntent(
+            purchaseIntent:
+                sdkRequired<BuyCreditsResponseWithPurchaseIntentPurchaseIntent>(
+              json['purchaseIntent'] != null
+                  ? BuyCreditsResponseWithPurchaseIntentPurchaseIntent.fromJson(
+                      json['purchaseIntent'] as Map<String, dynamic>)
+                  : null,
+              'purchaseIntent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'purchaseIntent': purchaseIntent.toJson(),
-  };
+        'purchaseIntent': purchaseIntent.toJson(),
+      };
 }
 
-class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent implements SdkJsonModel {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration configuration;
+class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent
+    implements SdkJsonModel {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration
+      configuration;
+
   /// The ISO 8601 date-time that the intent was created.
   final String createdAt;
+
   /// The ID of the Orb subscription intent with the format `orbsubint_`.
   final String id;
+
   /// The Orb subscription ID this intent is associated with.
   final String orbSubscriptionId;
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate orbUpdate;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate
+      orbUpdate;
+
   /// The owner ID for this intent (e.g., team or user ID).
   final String ownerId;
+
   /// Optional purchase intent ID if this is associated with a purchase.
   final String? purchaseIntentId;
+
   /// The status of the Orb subscription intent.
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus status;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus
+      status;
+
   /// The ISO 8601 date-time that the intent was last updated.
   final String updatedAt;
 
@@ -70,14 +89,17 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent implement
   });
 
   BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent Function({
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration configuration,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration
+        configuration,
     String createdAt,
     String id,
     String orbSubscriptionId,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate orbUpdate,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate
+        orbUpdate,
     String ownerId,
     String? purchaseIntentId,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus status,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus
+        status,
     String updatedAt,
   }) get copyWith => _copyWith;
 
@@ -91,111 +113,150 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent implement
     Object? purchaseIntentId = sdkOmittedValue,
     Object? status = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    )
-      ? this.configuration
-      : configuration as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    orbSubscriptionId: identical(
-      orbSubscriptionId,
-      sdkOmittedValue,
-    ) ? this.orbSubscriptionId : orbSubscriptionId as String,
-    orbUpdate: identical(
-      orbUpdate,
-      sdkOmittedValue,
-    ) ? this.orbUpdate : orbUpdate as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    purchaseIntentId: identical(
-      purchaseIntentId,
-      sdkOmittedValue,
-    ) ? this.purchaseIntentId : purchaseIntentId as String?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        orbSubscriptionId: identical(
+          orbSubscriptionId,
+          sdkOmittedValue,
+        )
+            ? this.orbSubscriptionId
+            : orbSubscriptionId as String,
+        orbUpdate: identical(
+          orbUpdate,
+          sdkOmittedValue,
+        )
+            ? this.orbUpdate
+            : orbUpdate
+                as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        purchaseIntentId: identical(
+          purchaseIntentId,
+          sdkOmittedValue,
+        )
+            ? this.purchaseIntentId
+            : purchaseIntentId as String?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent(
-    configuration: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration>(
-      json['configuration'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration.fromJson(json['configuration'])
-        : null,
-      'configuration',
-    ),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    orbSubscriptionId: sdkRequired<String>(json['orbSubscriptionId'] as String?, 'orbSubscriptionId'),
-    orbUpdate: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate>(
-      json['orbUpdate'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate.fromJson(json['orbUpdate'])
-        : null,
-      'orbUpdate',
-    ),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    purchaseIntentId: json['purchaseIntentId'] as String?,
-    status: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus>(
-      json['status'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent(
+            configuration: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration>(
+              json['configuration'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration
+                      .fromJson(json['configuration'])
+                  : null,
+              'configuration',
+            ),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            orbSubscriptionId: sdkRequired<String>(
+                json['orbSubscriptionId'] as String?, 'orbSubscriptionId'),
+            orbUpdate: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate>(
+              json['orbUpdate'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate
+                      .fromJson(json['orbUpdate'])
+                  : null,
+              'orbUpdate',
+            ),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            purchaseIntentId: json['purchaseIntentId'] as String?,
+            status: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus>(
+              json['status'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configuration': configuration.toJson(),
-    'createdAt': createdAt,
-    'id': id,
-    'orbSubscriptionId': orbSubscriptionId,
-    'orbUpdate': orbUpdate.toJson(),
-    'ownerId': ownerId,
-    if (purchaseIntentId case final value?) 'purchaseIntentId': value,
-    'status': status.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'configuration': configuration.toJson(),
+        'createdAt': createdAt,
+        'id': id,
+        'orbSubscriptionId': orbSubscriptionId,
+        'orbUpdate': orbUpdate.toJson(),
+        'ownerId': ownerId,
+        if (purchaseIntentId case final value?) 'purchaseIntentId': value,
+        'status': status.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class BuyCreditsResponseWithOrbSubscriptionIntent implements SdkJsonModel {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent orbSubscriptionIntent;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent
+      orbSubscriptionIntent;
 
-  const BuyCreditsResponseWithOrbSubscriptionIntent({required this.orbSubscriptionIntent});
+  const BuyCreditsResponseWithOrbSubscriptionIntent(
+      {required this.orbSubscriptionIntent});
 
-  BuyCreditsResponseWithOrbSubscriptionIntent Function({
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent orbSubscriptionIntent
-  }) get copyWith => _copyWith;
+  BuyCreditsResponseWithOrbSubscriptionIntent Function(
+      {BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent
+          orbSubscriptionIntent}) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntent _copyWith({
-    Object? orbSubscriptionIntent = sdkOmittedValue
-  }) => BuyCreditsResponseWithOrbSubscriptionIntent(
-    orbSubscriptionIntent: identical(
-      orbSubscriptionIntent,
-      sdkOmittedValue,
-    )
-      ? this.orbSubscriptionIntent
-      : orbSubscriptionIntent as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent,
-  );
+  BuyCreditsResponseWithOrbSubscriptionIntent _copyWith(
+          {Object? orbSubscriptionIntent = sdkOmittedValue}) =>
+      BuyCreditsResponseWithOrbSubscriptionIntent(
+        orbSubscriptionIntent: identical(
+          orbSubscriptionIntent,
+          sdkOmittedValue,
+        )
+            ? this.orbSubscriptionIntent
+            : orbSubscriptionIntent
+                as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent,
+      );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntent(
-    orbSubscriptionIntent: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent>(
-      json['orbSubscriptionIntent'] != null ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent.fromJson(
-        json['orbSubscriptionIntent'] as Map<String, dynamic>
-      ) : null,
-      'orbSubscriptionIntent',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntent(
+            orbSubscriptionIntent: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent>(
+              json['orbSubscriptionIntent'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntent
+                      .fromJson(
+                          json['orbSubscriptionIntent'] as Map<String, dynamic>)
+                  : null,
+              'orbSubscriptionIntent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'orbSubscriptionIntent': orbSubscriptionIntent.toJson(),
-  };
+        'orbSubscriptionIntent': orbSubscriptionIntent.toJson(),
+      };
 }
 
 sealed class BuyCreditsResponse extends SdkUnion {
@@ -204,50 +265,63 @@ sealed class BuyCreditsResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = BuyCreditsResponseWithCheckoutSessionId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyCreditsResponseWithCheckoutSessionIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return BuyCreditsResponseWithCheckoutSessionIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = BuyCreditsResponseWithPurchaseIntent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyCreditsResponseWithPurchaseIntentModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return BuyCreditsResponseWithPurchaseIntentModel(value);
+        }
       } catch (_) {}
       try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyCreditsResponseWithOrbSubscriptionIntentModel(value); }
+        final value =
+            BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return BuyCreditsResponseWithOrbSubscriptionIntentModel(value);
+        }
       } catch (_) {}
     }
     try {
       return BuyCreditsResponseWithCheckoutSessionIdModel(
-        BuyCreditsResponseWithCheckoutSessionId.fromJson(json as Map<String, dynamic>)
-      );
+          BuyCreditsResponseWithCheckoutSessionId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return BuyCreditsResponseWithPurchaseIntentModel(
-        BuyCreditsResponseWithPurchaseIntent.fromJson(json as Map<String, dynamic>)
-      );
+          BuyCreditsResponseWithPurchaseIntent.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return BuyCreditsResponseWithOrbSubscriptionIntentModel(
-        BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(json as Map<String, dynamic>)
-      );
+          BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for BuyCreditsResponse");
   }
 }
 
-final class BuyCreditsResponseWithCheckoutSessionIdModel extends BuyCreditsResponse {
+final class BuyCreditsResponseWithCheckoutSessionIdModel
+    extends BuyCreditsResponse {
   final BuyCreditsResponseWithCheckoutSessionId value;
   const BuyCreditsResponseWithCheckoutSessionIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyCreditsResponseWithPurchaseIntentModel extends BuyCreditsResponse {
+final class BuyCreditsResponseWithPurchaseIntentModel
+    extends BuyCreditsResponse {
   final BuyCreditsResponseWithPurchaseIntent value;
   const BuyCreditsResponseWithPurchaseIntentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyCreditsResponseWithOrbSubscriptionIntentModel extends BuyCreditsResponse {
+final class BuyCreditsResponseWithOrbSubscriptionIntentModel
+    extends BuyCreditsResponse {
   final BuyCreditsResponseWithOrbSubscriptionIntent value;
   const BuyCreditsResponseWithOrbSubscriptionIntentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

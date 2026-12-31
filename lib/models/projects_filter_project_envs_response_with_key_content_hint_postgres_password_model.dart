@@ -5,36 +5,46 @@ part of 'projects_filter.dart';
 
 // projects_filter domain models
 final class FilterProjectEnvsResponseWithKeyContentHintPostgresPasswordModel
-  extends FilterProjectEnvsResponseWithKeyContentHint {
+    extends FilterProjectEnvsResponseWithKeyContentHint {
   final FilterProjectEnvsResponseWithKeyContentHintPostgresPassword value;
-  const FilterProjectEnvsResponseWithKeyContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithKeyContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithKeyContentHintPostgresDatabaseModel
-  extends FilterProjectEnvsResponseWithKeyContentHint {
+    extends FilterProjectEnvsResponseWithKeyContentHint {
   final FilterProjectEnvsResponseWithKeyContentHintPostgresDatabase value;
-  const FilterProjectEnvsResponseWithKeyContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithKeyContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNoSslModel
-  extends FilterProjectEnvsResponseWithKeyContentHint {
+    extends FilterProjectEnvsResponseWithKeyContentHint {
   final FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNoSsl value;
-  const FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithKeyContentHintIntegrationStoreSecretModel
-  extends FilterProjectEnvsResponseWithKeyContentHint {
+    extends FilterProjectEnvsResponseWithKeyContentHint {
   final FilterProjectEnvsResponseWithKeyContentHintIntegrationStoreSecret value;
-  const FilterProjectEnvsResponseWithKeyContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithKeyContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithKeyContentHintFlagsConnectionStringModel
-  extends FilterProjectEnvsResponseWithKeyContentHint {
+    extends FilterProjectEnvsResponseWithKeyContentHint {
   final FilterProjectEnvsResponseWithKeyContentHintFlagsConnectionString value;
-  const FilterProjectEnvsResponseWithKeyContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithKeyContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

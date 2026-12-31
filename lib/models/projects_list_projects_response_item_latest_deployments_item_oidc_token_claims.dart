@@ -4,7 +4,8 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-class ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims implements SdkJsonModel {
+class ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims
+    implements SdkJsonModel {
   final String aud;
   final String? customEnvironmentId;
   final String? deploymentId;
@@ -65,66 +66,92 @@ class ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims implements Sd
     Object? projectId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? sub = sdkOmittedValue,
-  }) => ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims(
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
-    mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue) ? this.mfeGroupIds : mfeGroupIds as List<String>?,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
-  );
+  }) =>
+      ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims(
+        aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
+        mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue)
+            ? this.mfeGroupIds
+            : mfeGroupIds as List<String>?,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
+        sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
+      );
 
-  factory ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims(
-    aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
-    customEnvironmentId: json['custom_environment_id'] as String?,
-    deploymentId: json['deployment_id'] as String?,
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
-    mfeGroupIds: (json['mfe_group_ids'] as List?)?.map((e) => e as String).toList(),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerId: sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
-    plan: json['plan'] as String?,
-    project: sdkRequired<String>(json['project'] as String?, 'project'),
-    projectId: sdkRequired<String>(json['project_id'] as String?, 'project_id'),
-    scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
-    sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
-  ), json);
+  factory ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims(
+            aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
+            customEnvironmentId: json['custom_environment_id'] as String?,
+            deploymentId: json['deployment_id'] as String?,
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
+            mfeGroupIds: (json['mfe_group_ids'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerId:
+                sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
+            plan: json['plan'] as String?,
+            project: sdkRequired<String>(json['project'] as String?, 'project'),
+            projectId: sdkRequired<String>(
+                json['project_id'] as String?, 'project_id'),
+            scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
+            sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aud': aud,
-    if (customEnvironmentId case final value?) 'custom_environment_id': value,
-    if (deploymentId case final value?) 'deployment_id': value,
-    'environment': environment,
-    'iss': iss,
-    if (mfeGroupIds case final value?) 'mfe_group_ids': value,
-    'owner': owner,
-    'owner_id': ownerId,
-    if (plan case final value?) 'plan': value,
-    'project': project,
-    'project_id': projectId,
-    'scope': scope,
-    'sub': sub,
-  };
+        'aud': aud,
+        if (customEnvironmentId case final value?)
+          'custom_environment_id': value,
+        if (deploymentId case final value?) 'deployment_id': value,
+        'environment': environment,
+        'iss': iss,
+        if (mfeGroupIds case final value?) 'mfe_group_ids': value,
+        'owner': owner,
+        'owner_id': ownerId,
+        if (plan case final value?) 'plan': value,
+        'project': project,
+        'project_id': projectId,
+        'scope': scope,
+        'sub': sub,
+      };
 }
 
-class ListProjectsResponseItemLatestDeploymentsItemBuildsItem implements SdkJsonModel {
+class ListProjectsResponseItemLatestDeploymentsItemBuildsItem
+    implements SdkJsonModel {
   final String? dest;
   final String? src;
   final String use;
 
-  const ListProjectsResponseItemLatestDeploymentsItemBuildsItem({this.dest, this.src, required this.use});
+  const ListProjectsResponseItemLatestDeploymentsItemBuildsItem(
+      {this.dest, this.src, required this.use});
 
   ListProjectsResponseItemLatestDeploymentsItemBuildsItem Function({
     String? dest,
@@ -136,39 +163,47 @@ class ListProjectsResponseItemLatestDeploymentsItemBuildsItem implements SdkJson
     Object? dest = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? use = sdkOmittedValue,
-  }) => ListProjectsResponseItemLatestDeploymentsItemBuildsItem(
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-    use: identical(use, sdkOmittedValue) ? this.use : use as String,
-  );
+  }) =>
+      ListProjectsResponseItemLatestDeploymentsItemBuildsItem(
+        dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+        use: identical(use, sdkOmittedValue) ? this.use : use as String,
+      );
 
-  factory ListProjectsResponseItemLatestDeploymentsItemBuildsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemLatestDeploymentsItemBuildsItem(
-    dest: json['dest'] as String?,
-    src: json['src'] as String?,
-    use: sdkRequired<String>(json['use'] as String?, 'use'),
-  ), json);
+  factory ListProjectsResponseItemLatestDeploymentsItemBuildsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemLatestDeploymentsItemBuildsItem(
+            dest: json['dest'] as String?,
+            src: json['src'] as String?,
+            use: sdkRequired<String>(json['use'] as String?, 'use'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (dest case final value?) 'dest': value,
-    if (src case final value?) 'src': value,
-    'use': use,
-  };
+        if (dest case final value?) 'dest': value,
+        if (src case final value?) 'src': value,
+        'use': use,
+      };
 }
 
 class ListProjectsResponseItemLatestDeploymentsItem implements SdkJsonModel {
   final List<String>? alias;
-  final ListProjectsResponseItemLatestDeploymentsItemAliasAssigned? aliasAssigned;
+  final ListProjectsResponseItemLatestDeploymentsItemAliasAssigned?
+      aliasAssigned;
   final ListProjectsResponseItemLatestDeploymentsItemAliasError? aliasError;
   final String? aliasFinal;
   final List<String>? automaticAliases;
-  final ListProjectsResponseItemLatestDeploymentsItemBranchMatcher? branchMatcher;
+  final ListProjectsResponseItemLatestDeploymentsItemBranchMatcher?
+      branchMatcher;
   final double? buildingAt;
   final List<ListProjectsResponseItemLatestDeploymentsItemBuildsItem>? builds;
-  final ListProjectsResponseItemLatestDeploymentsItemChecksConclusion? checksConclusion;
+  final ListProjectsResponseItemLatestDeploymentsItemChecksConclusion?
+      checksConclusion;
   final ListProjectsResponseItemLatestDeploymentsItemChecksState? checksState;
-  final ListProjectsResponseItemLatestDeploymentsItemConnectBuildsEnabled? connectBuildsEnabled;
+  final ListProjectsResponseItemLatestDeploymentsItemConnectBuildsEnabled?
+      connectBuildsEnabled;
   final String? connectConfigurationId;
   final double createdAt;
   final String createdIn;
@@ -180,19 +215,24 @@ class ListProjectsResponseItemLatestDeploymentsItem implements SdkJsonModel {
   final Map<String, String>? meta;
   final String? monorepoManager;
   final String name;
-  final ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims? oidcTokenClaims;
+  final ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims?
+      oidcTokenClaims;
   final ListProjectsResponseItemLatestDeploymentsItemPlan plan;
+
   /// Whether or not preview comments are enabled for the deployment
-  final ListProjectsResponseItemLatestDeploymentsItemPreviewCommentsEnabled? previewCommentsEnabled;
+  final ListProjectsResponseItemLatestDeploymentsItemPreviewCommentsEnabled?
+      previewCommentsEnabled;
   final ListProjectsResponseItemLatestDeploymentsItemPrivate private;
   final double? readyAt;
   final ListProjectsResponseItemLatestDeploymentsItemReadyState readyState;
-  final ListProjectsResponseItemLatestDeploymentsItemReadySubstate? readySubstate;
+  final ListProjectsResponseItemLatestDeploymentsItemReadySubstate?
+      readySubstate;
   final double? requestedAt;
   final String? target;
   final String? teamId;
   final ListProjectsResponseItemLatestDeploymentsItemType type;
   final String url;
+
   /// Present for user creators; omitted for app/integration/system creators.
   final String? userId;
   final ListProjectsResponseItemLatestDeploymentsItemWithCache? withCache;
@@ -245,9 +285,11 @@ class ListProjectsResponseItemLatestDeploymentsItem implements SdkJsonModel {
     ListProjectsResponseItemLatestDeploymentsItemBranchMatcher? branchMatcher,
     double? buildingAt,
     List<ListProjectsResponseItemLatestDeploymentsItemBuildsItem>? builds,
-    ListProjectsResponseItemLatestDeploymentsItemChecksConclusion? checksConclusion,
+    ListProjectsResponseItemLatestDeploymentsItemChecksConclusion?
+        checksConclusion,
     ListProjectsResponseItemLatestDeploymentsItemChecksState? checksState,
-    ListProjectsResponseItemLatestDeploymentsItemConnectBuildsEnabled? connectBuildsEnabled,
+    ListProjectsResponseItemLatestDeploymentsItemConnectBuildsEnabled?
+        connectBuildsEnabled,
     String? connectConfigurationId,
     double createdAt,
     String createdIn,
@@ -259,9 +301,11 @@ class ListProjectsResponseItemLatestDeploymentsItem implements SdkJsonModel {
     Map<String, String>? meta,
     String? monorepoManager,
     String name,
-    ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims? oidcTokenClaims,
+    ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims?
+        oidcTokenClaims,
     ListProjectsResponseItemLatestDeploymentsItemPlan plan,
-    ListProjectsResponseItemLatestDeploymentsItemPreviewCommentsEnabled? previewCommentsEnabled,
+    ListProjectsResponseItemLatestDeploymentsItemPreviewCommentsEnabled?
+        previewCommentsEnabled,
     ListProjectsResponseItemLatestDeploymentsItemPrivate private,
     double? readyAt,
     ListProjectsResponseItemLatestDeploymentsItemReadyState readyState,
@@ -312,225 +356,340 @@ class ListProjectsResponseItemLatestDeploymentsItem implements SdkJsonModel {
     Object? url = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? withCache = sdkOmittedValue,
-  }) => ListProjectsResponseItemLatestDeploymentsItem(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    aliasAssigned: identical(
-      aliasAssigned,
-      sdkOmittedValue,
-    ) ? this.aliasAssigned : aliasAssigned as ListProjectsResponseItemLatestDeploymentsItemAliasAssigned?,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as ListProjectsResponseItemLatestDeploymentsItemAliasError?,
-    aliasFinal: identical(aliasFinal, sdkOmittedValue) ? this.aliasFinal : aliasFinal as String?,
-    automaticAliases: identical(
-      automaticAliases,
-      sdkOmittedValue,
-    ) ? this.automaticAliases : automaticAliases as List<String>?,
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as ListProjectsResponseItemLatestDeploymentsItemBranchMatcher?,
-    buildingAt: identical(buildingAt, sdkOmittedValue) ? this.buildingAt : buildingAt as double?,
-    builds: identical(
-      builds,
-      sdkOmittedValue,
-    ) ? this.builds : builds as List<ListProjectsResponseItemLatestDeploymentsItemBuildsItem>?,
-    checksConclusion: identical(
-      checksConclusion,
-      sdkOmittedValue,
-    ) ? this.checksConclusion : checksConclusion as ListProjectsResponseItemLatestDeploymentsItemChecksConclusion?,
-    checksState: identical(
-      checksState,
-      sdkOmittedValue,
-    ) ? this.checksState : checksState as ListProjectsResponseItemLatestDeploymentsItemChecksState?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.connectBuildsEnabled
-      : connectBuildsEnabled as ListProjectsResponseItemLatestDeploymentsItemConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdIn: identical(createdIn, sdkOmittedValue) ? this.createdIn : createdIn as String,
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as ListProjectsResponseItemLatestDeploymentsItemCreator?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deploymentHostname: identical(
-      deploymentHostname,
-      sdkOmittedValue,
-    ) ? this.deploymentHostname : deploymentHostname as String,
-    forced: identical(
-      forced,
-      sdkOmittedValue,
-    ) ? this.forced : forced as ListProjectsResponseItemLatestDeploymentsItemForced?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>?,
-    monorepoManager: identical(monorepoManager, sdkOmittedValue) ? this.monorepoManager : monorepoManager as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    oidcTokenClaims: identical(
-      oidcTokenClaims,
-      sdkOmittedValue,
-    ) ? this.oidcTokenClaims : oidcTokenClaims as ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as ListProjectsResponseItemLatestDeploymentsItemPlan,
-    previewCommentsEnabled: identical(
-      previewCommentsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.previewCommentsEnabled
-      : previewCommentsEnabled as ListProjectsResponseItemLatestDeploymentsItemPreviewCommentsEnabled?,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as ListProjectsResponseItemLatestDeploymentsItemPrivate,
-    readyAt: identical(readyAt, sdkOmittedValue) ? this.readyAt : readyAt as double?,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as ListProjectsResponseItemLatestDeploymentsItemReadyState,
-    readySubstate: identical(
-      readySubstate,
-      sdkOmittedValue,
-    ) ? this.readySubstate : readySubstate as ListProjectsResponseItemLatestDeploymentsItemReadySubstate?,
-    requestedAt: identical(requestedAt, sdkOmittedValue) ? this.requestedAt : requestedAt as double?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as ListProjectsResponseItemLatestDeploymentsItemType,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    withCache: identical(
-      withCache,
-      sdkOmittedValue,
-    ) ? this.withCache : withCache as ListProjectsResponseItemLatestDeploymentsItemWithCache?,
-  );
+  }) =>
+      ListProjectsResponseItemLatestDeploymentsItem(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        aliasAssigned: identical(
+          aliasAssigned,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssigned
+            : aliasAssigned
+                as ListProjectsResponseItemLatestDeploymentsItemAliasAssigned?,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError
+                as ListProjectsResponseItemLatestDeploymentsItemAliasError?,
+        aliasFinal: identical(aliasFinal, sdkOmittedValue)
+            ? this.aliasFinal
+            : aliasFinal as String?,
+        automaticAliases: identical(
+          automaticAliases,
+          sdkOmittedValue,
+        )
+            ? this.automaticAliases
+            : automaticAliases as List<String>?,
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as ListProjectsResponseItemLatestDeploymentsItemBranchMatcher?,
+        buildingAt: identical(buildingAt, sdkOmittedValue)
+            ? this.buildingAt
+            : buildingAt as double?,
+        builds: identical(
+          builds,
+          sdkOmittedValue,
+        )
+            ? this.builds
+            : builds as List<
+                ListProjectsResponseItemLatestDeploymentsItemBuildsItem>?,
+        checksConclusion: identical(
+          checksConclusion,
+          sdkOmittedValue,
+        )
+            ? this.checksConclusion
+            : checksConclusion
+                as ListProjectsResponseItemLatestDeploymentsItemChecksConclusion?,
+        checksState: identical(
+          checksState,
+          sdkOmittedValue,
+        )
+            ? this.checksState
+            : checksState
+                as ListProjectsResponseItemLatestDeploymentsItemChecksState?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as ListProjectsResponseItemLatestDeploymentsItemConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdIn: identical(createdIn, sdkOmittedValue)
+            ? this.createdIn
+            : createdIn as String,
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator as ListProjectsResponseItemLatestDeploymentsItemCreator?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deploymentHostname: identical(
+          deploymentHostname,
+          sdkOmittedValue,
+        )
+            ? this.deploymentHostname
+            : deploymentHostname as String,
+        forced: identical(
+          forced,
+          sdkOmittedValue,
+        )
+            ? this.forced
+            : forced as ListProjectsResponseItemLatestDeploymentsItemForced?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>?,
+        monorepoManager: identical(monorepoManager, sdkOmittedValue)
+            ? this.monorepoManager
+            : monorepoManager as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        oidcTokenClaims: identical(
+          oidcTokenClaims,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenClaims
+            : oidcTokenClaims
+                as ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims?,
+        plan: identical(plan, sdkOmittedValue)
+            ? this.plan
+            : plan as ListProjectsResponseItemLatestDeploymentsItemPlan,
+        previewCommentsEnabled: identical(
+          previewCommentsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.previewCommentsEnabled
+            : previewCommentsEnabled
+                as ListProjectsResponseItemLatestDeploymentsItemPreviewCommentsEnabled?,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as ListProjectsResponseItemLatestDeploymentsItemPrivate,
+        readyAt: identical(readyAt, sdkOmittedValue)
+            ? this.readyAt
+            : readyAt as double?,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState
+                as ListProjectsResponseItemLatestDeploymentsItemReadyState,
+        readySubstate: identical(
+          readySubstate,
+          sdkOmittedValue,
+        )
+            ? this.readySubstate
+            : readySubstate
+                as ListProjectsResponseItemLatestDeploymentsItemReadySubstate?,
+        requestedAt: identical(requestedAt, sdkOmittedValue)
+            ? this.requestedAt
+            : requestedAt as double?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as ListProjectsResponseItemLatestDeploymentsItemType,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        withCache: identical(
+          withCache,
+          sdkOmittedValue,
+        )
+            ? this.withCache
+            : withCache
+                as ListProjectsResponseItemLatestDeploymentsItemWithCache?,
+      );
 
-  factory ListProjectsResponseItemLatestDeploymentsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemLatestDeploymentsItem(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    aliasAssigned: json['aliasAssigned'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemAliasAssigned.fromJson(json['aliasAssigned'])
-      : null,
-    aliasError: json['aliasError'] != null ? ListProjectsResponseItemLatestDeploymentsItemAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasFinal: json['aliasFinal'] as String?,
-    automaticAliases: (json['automaticAliases'] as List?)?.map((e) => e as String).toList(),
-    branchMatcher: json['branchMatcher'] != null ? ListProjectsResponseItemLatestDeploymentsItemBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    buildingAt: (json['buildingAt'] as num?)?.toDouble(),
-    builds: (json['builds'] as List?)?.map(
-      (e) => ListProjectsResponseItemLatestDeploymentsItemBuildsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    checksConclusion: json['checksConclusion'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemChecksConclusion.fromJson(json['checksConclusion'] as String)
-      : null,
-    checksState: json['checksState'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemChecksState.fromJson(json['checksState'] as String)
-      : null,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdIn: sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
-    creator: json['creator'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemCreator.fromJson(json['creator'] as Map<String, dynamic>)
-      : null,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deploymentHostname: sdkRequired<String>(json['deploymentHostname'] as String?, 'deploymentHostname'),
-    forced: json['forced'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemForced.fromJson(json['forced'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    monorepoManager: json['monorepoManager'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    oidcTokenClaims: json['oidcTokenClaims'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims.fromJson(
-      json['oidcTokenClaims'] as Map<String, dynamic>
-    ) : null,
-    plan: sdkRequired<ListProjectsResponseItemLatestDeploymentsItemPlan>(
-      json['plan'] != null ? ListProjectsResponseItemLatestDeploymentsItemPlan.fromJson(json['plan'] as String) : null,
-      'plan',
-    ),
-    previewCommentsEnabled: json['previewCommentsEnabled'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemPreviewCommentsEnabled.fromJson(json['previewCommentsEnabled'] as bool)
-      : null,
-    private: sdkRequired<ListProjectsResponseItemLatestDeploymentsItemPrivate>(
-      json['private'] != null
-        ? ListProjectsResponseItemLatestDeploymentsItemPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    readyAt: (json['readyAt'] as num?)?.toDouble(),
-    readyState: sdkRequired<ListProjectsResponseItemLatestDeploymentsItemReadyState>(
-      json['readyState'] != null
-        ? ListProjectsResponseItemLatestDeploymentsItemReadyState.fromJson(json['readyState'] as String)
-        : null,
-      'readyState',
-    ),
-    readySubstate: json['readySubstate'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemReadySubstate.fromJson(json['readySubstate'] as String)
-      : null,
-    requestedAt: (json['requestedAt'] as num?)?.toDouble(),
-    target: json['target'] as String?,
-    teamId: json['teamId'] as String?,
-    type: sdkRequired<ListProjectsResponseItemLatestDeploymentsItemType>(
-      json['type'] != null ? ListProjectsResponseItemLatestDeploymentsItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    userId: json['userId'] as String?,
-    withCache: json['withCache'] != null
-      ? ListProjectsResponseItemLatestDeploymentsItemWithCache.fromJson(json['withCache'] as bool)
-      : null,
-  ), json);
+  factory ListProjectsResponseItemLatestDeploymentsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemLatestDeploymentsItem(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            aliasAssigned: json['aliasAssigned'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemAliasAssigned
+                    .fromJson(json['aliasAssigned'])
+                : null,
+            aliasError: json['aliasError'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemAliasError
+                    .fromJson(json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasFinal: json['aliasFinal'] as String?,
+            automaticAliases: (json['automaticAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            branchMatcher: json['branchMatcher'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            buildingAt: (json['buildingAt'] as num?)?.toDouble(),
+            builds: (json['builds'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseItemLatestDeploymentsItemBuildsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            checksConclusion: json['checksConclusion'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemChecksConclusion
+                    .fromJson(json['checksConclusion'] as String)
+                : null,
+            checksState: json['checksState'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemChecksState
+                    .fromJson(json['checksState'] as String)
+                : null,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemConnectBuildsEnabled
+                    .fromJson(json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdIn:
+                sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
+            creator: json['creator'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemCreator.fromJson(
+                    json['creator'] as Map<String, dynamic>)
+                : null,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deploymentHostname: sdkRequired<String>(
+                json['deploymentHostname'] as String?, 'deploymentHostname'),
+            forced: json['forced'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemForced.fromJson(
+                    json['forced'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: json['meta'] == null
+                ? null
+                : Map<String, dynamic>.from(json['meta'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            monorepoManager: json['monorepoManager'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            oidcTokenClaims: json['oidcTokenClaims'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims
+                    .fromJson(json['oidcTokenClaims'] as Map<String, dynamic>)
+                : null,
+            plan:
+                sdkRequired<ListProjectsResponseItemLatestDeploymentsItemPlan>(
+              json['plan'] != null
+                  ? ListProjectsResponseItemLatestDeploymentsItemPlan.fromJson(
+                      json['plan'] as String)
+                  : null,
+              'plan',
+            ),
+            previewCommentsEnabled: json['previewCommentsEnabled'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemPreviewCommentsEnabled
+                    .fromJson(json['previewCommentsEnabled'] as bool)
+                : null,
+            private: sdkRequired<
+                ListProjectsResponseItemLatestDeploymentsItemPrivate>(
+              json['private'] != null
+                  ? ListProjectsResponseItemLatestDeploymentsItemPrivate
+                      .fromJson(json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            readyAt: (json['readyAt'] as num?)?.toDouble(),
+            readyState: sdkRequired<
+                ListProjectsResponseItemLatestDeploymentsItemReadyState>(
+              json['readyState'] != null
+                  ? ListProjectsResponseItemLatestDeploymentsItemReadyState
+                      .fromJson(json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readySubstate: json['readySubstate'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemReadySubstate
+                    .fromJson(json['readySubstate'] as String)
+                : null,
+            requestedAt: (json['requestedAt'] as num?)?.toDouble(),
+            target: json['target'] as String?,
+            teamId: json['teamId'] as String?,
+            type:
+                sdkRequired<ListProjectsResponseItemLatestDeploymentsItemType>(
+              json['type'] != null
+                  ? ListProjectsResponseItemLatestDeploymentsItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            userId: json['userId'] as String?,
+            withCache: json['withCache'] != null
+                ? ListProjectsResponseItemLatestDeploymentsItemWithCache
+                    .fromJson(json['withCache'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
-    if (aliasError case final value?) 'aliasError': value.toJson(),
-    if (aliasFinal case final value?) 'aliasFinal': value,
-    if (automaticAliases case final value?) 'automaticAliases': value,
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    if (buildingAt case final value?) 'buildingAt': value,
-    if (builds case final value?) 'builds': value.map((item) => item.toJson()).toList(),
-    if (checksConclusion case final value?) 'checksConclusion': value.toJson(),
-    if (checksState case final value?) 'checksState': value.toJson(),
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    'createdAt': createdAt,
-    'createdIn': createdIn,
-    'creator': creator?.toJson(),
-    if (deletedAt case final value?) 'deletedAt': value,
-    'deploymentHostname': deploymentHostname,
-    if (forced case final value?) 'forced': value.toJson(),
-    'id': id,
-    if (meta case final value?) 'meta': value,
-    if (monorepoManager case final value?) 'monorepoManager': value,
-    'name': name,
-    if (oidcTokenClaims case final value?) 'oidcTokenClaims': value.toJson(),
-    'plan': plan.toJson(),
-    if (previewCommentsEnabled case final value?) 'previewCommentsEnabled': value.toJson(),
-    'private': private.toJson(),
-    if (readyAt case final value?) 'readyAt': value,
-    'readyState': readyState.toJson(),
-    if (readySubstate case final value?) 'readySubstate': value.toJson(),
-    if (requestedAt case final value?) 'requestedAt': value,
-    if (target case final value?) 'target': value,
-    if (teamId case final value?) 'teamId': value,
-    'type': type.toJson(),
-    'url': url,
-    if (userId case final value?) 'userId': value,
-    if (withCache case final value?) 'withCache': value.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
+        if (aliasError case final value?) 'aliasError': value.toJson(),
+        if (aliasFinal case final value?) 'aliasFinal': value,
+        if (automaticAliases case final value?) 'automaticAliases': value,
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        if (buildingAt case final value?) 'buildingAt': value,
+        if (builds case final value?)
+          'builds': value.map((item) => item.toJson()).toList(),
+        if (checksConclusion case final value?)
+          'checksConclusion': value.toJson(),
+        if (checksState case final value?) 'checksState': value.toJson(),
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        'createdAt': createdAt,
+        'createdIn': createdIn,
+        'creator': creator?.toJson(),
+        if (deletedAt case final value?) 'deletedAt': value,
+        'deploymentHostname': deploymentHostname,
+        if (forced case final value?) 'forced': value.toJson(),
+        'id': id,
+        if (meta case final value?) 'meta': value,
+        if (monorepoManager case final value?) 'monorepoManager': value,
+        'name': name,
+        if (oidcTokenClaims case final value?)
+          'oidcTokenClaims': value.toJson(),
+        'plan': plan.toJson(),
+        if (previewCommentsEnabled case final value?)
+          'previewCommentsEnabled': value.toJson(),
+        'private': private.toJson(),
+        if (readyAt case final value?) 'readyAt': value,
+        'readyState': readyState.toJson(),
+        if (readySubstate case final value?) 'readySubstate': value.toJson(),
+        if (requestedAt case final value?) 'requestedAt': value,
+        if (target case final value?) 'target': value,
+        if (teamId case final value?) 'teamId': value,
+        'type': type.toJson(),
+        'url': url,
+        if (userId case final value?) 'userId': value,
+        if (withCache case final value?) 'withCache': value.toJson(),
+      };
 }

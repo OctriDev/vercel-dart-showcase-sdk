@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType {
   redisUrl;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-url': return GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType: $value'
-      );
+      case 'redis-url':
+        return GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType
+            .redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -29,18 +34,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType {
 enum GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType: $value'
-      );
+      case 'redis-rest-api-url':
+        return GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -51,18 +61,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType 
 enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType {
   postgresUser;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-user': return GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType: $value'
-      );
+      case 'postgres-user':
+        return GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -73,18 +88,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType {
 enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType {
   postgresHost;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-host': return GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType: $value'
-      );
+      case 'postgres-host':
+        return GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType
+            .postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -95,18 +115,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresHostType {
 enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType {
   postgresPassword;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-password': return GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType: $value'
-      );
+      case 'postgres-password':
+        return GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -117,18 +142,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresPasswordType
 enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-database': return GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType: $value'
-      );
+      case 'postgres-database':
+        return GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -139,18 +169,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresDatabaseType
 enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType {
   postgresUrlNoSsl;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType: $value'
-      );
+      case 'postgres-url-no-ssl':
+        return GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -161,18 +196,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslType
 enum GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType {
   integrationStoreSecret;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType: $value'
-      );
+      case 'integration-store-secret':
+        return GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -183,18 +223,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecr
 enum GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType {
   flagsConnectionString;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -205,18 +250,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStrin
 enum GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -227,18 +277,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiTokenTyp
 enum GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType {
   redisRestApiReadOnlyToken;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -249,18 +304,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiReadOnly
 enum GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-read-write-token': return GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType: $value'
-      );
+      case 'blob-read-write-token':
+        return GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -271,18 +331,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintBlobReadWriteTokenTy
 enum GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType {
   blobStoreId;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-store-id': return GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType: $value'
-      );
+      case 'blob-store-id':
+        return GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType
+            .blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -293,18 +358,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintBlobStoreIdType {
 enum GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType: $value'
-      );
+      case 'blob-webhook-public-key':
+        return GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case GetProjectEnvResponseWithInternalContentHintContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 

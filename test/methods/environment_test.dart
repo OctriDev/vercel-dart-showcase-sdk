@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/environment.dart' as environment_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/environment.dart'
+    as environment_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -18,7 +20,8 @@ void main() {
         slug: 'my-team-url-slug',
         slug_2: 'slug',
         description: 'example text',
-        branchMatcher: CreateCustomEnvironmentRequestBodyBranchMatcher.fromJson({
+        branchMatcher:
+            CreateCustomEnvironmentRequestBodyBranchMatcher.fromJson({
           'type': 'equals',
           'pattern': 'pattern',
         }),
@@ -31,16 +34,23 @@ void main() {
       final example = MethodExample('createSharedEnvVariable');
       final actual = await environment_methods.createSharedEnvVariable(
         config,
-        evs: (example.argument('evs') as List).map(
-          (element) => CreateSharedEnvVariableRequestBodyEvsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        evs: (example.argument('evs') as List)
+            .map((element) =>
+                CreateSharedEnvVariableRequestBodyEvsItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         type: CreateSharedEnvVariableRequestBodyType.fromJson('encrypted'),
-        target: (example.argument('target') as List).map(
-          (element) => CreateSharedEnvVariableRequestBodyTargetItem.fromJson(element as String)
-        ).toList(),
-        projectId: ['prj_2WjyKQmM8ZnGcJsPWMrHRHrE', 'prj_2WjyKQmM8ZnGcJsPWMrHRCRV'],
+        target: (example.argument('target') as List)
+            .map((element) =>
+                CreateSharedEnvVariableRequestBodyTargetItem.fromJson(
+                    element as String))
+            .toList(),
+        projectId: [
+          'prj_2WjyKQmM8ZnGcJsPWMrHRHrE',
+          'prj_2WjyKQmM8ZnGcJsPWMrHRCRV'
+        ],
       );
       example.expectAnswer(actual);
     });
@@ -98,7 +108,8 @@ void main() {
         search: 'search',
         projectId: 'prj_2WjyKQmM8ZnGcJsPWMrHRHrE',
         ids: 'env_2WjyKQmM8ZnGcJsPWMrHRHrE,env_2WjyKQmM8ZnGcJsPWMrHRCRV',
-        excludeIds_: 'env_2WjyKQmM8ZnGcJsPWMrHRHrE,env_2WjyKQmM8ZnGcJsPWMrHRCRV',
+        excludeIds_:
+            'env_2WjyKQmM8ZnGcJsPWMrHRHrE,env_2WjyKQmM8ZnGcJsPWMrHRCRV',
         excludeIds: 'env_2WjyKQmM8ZnGcJsPWMrHRHrE,env_2WjyKQmM8ZnGcJsPWMrHRCRV',
         excludeProjectId_: 'prj_2WjyKQmM8ZnGcJsPWMrHRHrE',
         excludeProjectId: 'prj_2WjyKQmM8ZnGcJsPWMrHRHrE',
@@ -143,7 +154,8 @@ void main() {
         slug: 'my-team-url-slug',
         slug_2: 'slug',
         description: 'example text',
-        branchMatcher: UpdateCustomEnvironmentRequestBodyBranchMatcher.fromJson({
+        branchMatcher:
+            UpdateCustomEnvironmentRequestBodyBranchMatcher.fromJson({
           'type': 'equals',
           'pattern': 'pattern',
         }),
@@ -155,12 +167,12 @@ void main() {
       final example = MethodExample('updateSharedEnvVariable');
       final actual = await environment_methods.updateSharedEnvVariable(
         config,
-        updates: (example.argument('updates') as Map).map(
-          (key, value) => MapEntry(
-            (key as String),
-            UpdateSharedEnvVariableRequestBodyUpdatesValue.fromJson((value as Map).cast<String, dynamic>()),
-          )
-        ),
+        updates:
+            (example.argument('updates') as Map).map((key, value) => MapEntry(
+                  (key as String),
+                  UpdateSharedEnvVariableRequestBodyUpdatesValue.fromJson(
+                      (value as Map).cast<String, dynamic>()),
+                )),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );

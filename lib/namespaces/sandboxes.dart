@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class SandboxesNamespace {
   final ClientConfig _config;
   SandboxesNamespace(ClientConfig config) : _config = config;
+
   /// Lists named sandboxes for a project in a paginated response. Filter by name prefix, status, or tag, and choose a
   /// sort field and direction; `namePrefix` is only valid with `sortBy=name`, while `status` is only valid with
   /// `sortBy=createdAt`. Continue through results using the pagination cursor returned in the response.
@@ -786,7 +787,8 @@ class SandboxesNamespace {
           {required String sessionId,
           String? teamId,
           String? slug,
-          CreateSandboxesSessionsBySessionIdSnapshotV2BodyExpiration? expiration,
+          CreateSandboxesSessionsBySessionIdSnapshotV2BodyExpiration?
+              expiration,
           RequestOptions? requestOptions}) async {
     return sandboxes_methods.createSandboxesSessionsBySessionIdSnapshotV2(
       _config,
@@ -821,12 +823,14 @@ class SandboxesNamespace {
       Map<String, String>? env,
       Map<String, CreateSandboxesByNameForkV2RequestBodyMountsValue>? mounts,
       CreateSandboxesByNameForkV2RequestBodyRegion? region,
-      List<CreateSandboxesByNameForkV2RequestBodyFailoverRegionsItem>? failoverRegions,
+      List<CreateSandboxesByNameForkV2RequestBodyFailoverRegionsItem>?
+          failoverRegions,
       String? networkId,
       String? name_2,
       bool? persistent,
       CreateSandboxesByNameForkV2BodySnapshotExpiration? snapshotExpiration,
-      CreateSandboxesByNameForkV2RequestBodyKeepLastSnapshots? keepLastSnapshots,
+      CreateSandboxesByNameForkV2RequestBodyKeepLastSnapshots?
+          keepLastSnapshots,
       Map<String, String>? tags,
       RequestOptions? requestOptions}) async {
     return sandboxes_methods.createSandboxesByNameForkV2(
@@ -924,7 +928,8 @@ class SandboxesNamespace {
           {required String sessionId,
           String? teamId,
           String? slug,
-          CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration? expiration,
+          CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration?
+              expiration,
           RequestOptions? requestOptions}) async {
     return sandboxes_methods.createSandboxesSessionsBySessionIdSnapshotV3(
       _config,
@@ -961,7 +966,8 @@ class SandboxesNamespace {
       Map<String, String>? env,
       Map<String, CreateSandboxesByNameForkV3RequestBodyMountsValue>? mounts,
       CreateSandboxesByNameForkV3RequestBodyRegion? region,
-      List<CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem>? failoverRegions,
+      List<CreateSandboxesByNameForkV3RequestBodyFailoverRegionsItem>?
+          failoverRegions,
       String? networkId,
       String? name_2,
       bool? persistent,
@@ -1051,5 +1057,4 @@ class SandboxesNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

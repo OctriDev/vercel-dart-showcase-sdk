@@ -9,7 +9,8 @@ class GetDrainsResponseDrainsItemSourceSelfServed implements SdkJsonModel {
   final GetDrainsResponseDrainsItemSourceSelfServedDefaultFor? defaultFor;
   final GetDrainsResponseDrainsItemSourceSelfServedKind kind;
 
-  const GetDrainsResponseDrainsItemSourceSelfServed({this.defaultFor, required this.kind});
+  const GetDrainsResponseDrainsItemSourceSelfServed(
+      {this.defaultFor, required this.kind});
 
   GetDrainsResponseDrainsItemSourceSelfServed Function({
     GetDrainsResponseDrainsItemSourceSelfServedDefaultFor? defaultFor,
@@ -19,30 +20,43 @@ class GetDrainsResponseDrainsItemSourceSelfServed implements SdkJsonModel {
   GetDrainsResponseDrainsItemSourceSelfServed _copyWith({
     Object? defaultFor = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemSourceSelfServed(
-    defaultFor: identical(
-      defaultFor,
-      sdkOmittedValue,
-    ) ? this.defaultFor : defaultFor as GetDrainsResponseDrainsItemSourceSelfServedDefaultFor?,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as GetDrainsResponseDrainsItemSourceSelfServedKind,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemSourceSelfServed(
+        defaultFor: identical(
+          defaultFor,
+          sdkOmittedValue,
+        )
+            ? this.defaultFor
+            : defaultFor
+                as GetDrainsResponseDrainsItemSourceSelfServedDefaultFor?,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as GetDrainsResponseDrainsItemSourceSelfServedKind,
+      );
 
-  factory GetDrainsResponseDrainsItemSourceSelfServed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemSourceSelfServed(
-    defaultFor: json['defaultFor'] != null
-      ? GetDrainsResponseDrainsItemSourceSelfServedDefaultFor.fromJson(json['defaultFor'] as String)
-      : null,
-    kind: sdkRequired<GetDrainsResponseDrainsItemSourceSelfServedKind>(
-      json['kind'] != null ? GetDrainsResponseDrainsItemSourceSelfServedKind.fromJson(json['kind'] as String) : null,
-      'kind',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemSourceSelfServed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemSourceSelfServed(
+            defaultFor: json['defaultFor'] != null
+                ? GetDrainsResponseDrainsItemSourceSelfServedDefaultFor
+                    .fromJson(json['defaultFor'] as String)
+                : null,
+            kind: sdkRequired<GetDrainsResponseDrainsItemSourceSelfServedKind>(
+              json['kind'] != null
+                  ? GetDrainsResponseDrainsItemSourceSelfServedKind.fromJson(
+                      json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultFor case final value?) 'defaultFor': value.toJson(),
-    'kind': kind.toJson(),
-  };
+        if (defaultFor case final value?) 'defaultFor': value.toJson(),
+        'kind': kind.toJson(),
+      };
 }
 
 class GetDrainsResponseDrainsItemSourceIntegration implements SdkJsonModel {
@@ -74,43 +88,61 @@ class GetDrainsResponseDrainsItemSourceIntegration implements SdkJsonModel {
     Object? integrationId = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemSourceIntegration(
-    externalResourceId: identical(
-      externalResourceId,
-      sdkOmittedValue,
-    ) ? this.externalResourceId : externalResourceId as String?,
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as GetDrainsResponseDrainsItemSourceIntegrationKind,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemSourceIntegration(
+        externalResourceId: identical(
+          externalResourceId,
+          sdkOmittedValue,
+        )
+            ? this.externalResourceId
+            : externalResourceId as String?,
+        integrationConfigurationId: identical(
+          integrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationId
+            : integrationConfigurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as GetDrainsResponseDrainsItemSourceIntegrationKind,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+      );
 
-  factory GetDrainsResponseDrainsItemSourceIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemSourceIntegration(
-    externalResourceId: json['externalResourceId'] as String?,
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    kind: sdkRequired<GetDrainsResponseDrainsItemSourceIntegrationKind>(
-      json['kind'] != null ? GetDrainsResponseDrainsItemSourceIntegrationKind.fromJson(json['kind'] as String) : null,
-      'kind',
-    ),
-    resourceId: json['resourceId'] as String?,
-  ), json);
+  factory GetDrainsResponseDrainsItemSourceIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemSourceIntegration(
+            externalResourceId: json['externalResourceId'] as String?,
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            kind: sdkRequired<GetDrainsResponseDrainsItemSourceIntegrationKind>(
+              json['kind'] != null
+                  ? GetDrainsResponseDrainsItemSourceIntegrationKind.fromJson(
+                      json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            resourceId: json['resourceId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (externalResourceId case final value?) 'externalResourceId': value,
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'kind': kind.toJson(),
-    if (resourceId case final value?) 'resourceId': value,
-  };
+        if (externalResourceId case final value?) 'externalResourceId': value,
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'kind': kind.toJson(),
+        if (resourceId case final value?) 'resourceId': value,
+      };
 }
 
 sealed class GetDrainsResponseDrainsItemSource extends SdkUnion {
@@ -118,36 +150,47 @@ sealed class GetDrainsResponseDrainsItemSource extends SdkUnion {
   factory GetDrainsResponseDrainsItemSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetDrainsResponseDrainsItemSourceSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemSourceSelfServedModel(value); }
+        final value =
+            GetDrainsResponseDrainsItemSourceSelfServed.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDrainsResponseDrainsItemSourceSelfServedModel(value);
+        }
       } catch (_) {}
       try {
-        final value = GetDrainsResponseDrainsItemSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemSourceIntegrationModel(value); }
+        final value =
+            GetDrainsResponseDrainsItemSourceIntegration.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDrainsResponseDrainsItemSourceIntegrationModel(value);
+        }
       } catch (_) {}
     }
     try {
       return GetDrainsResponseDrainsItemSourceSelfServedModel(
-        GetDrainsResponseDrainsItemSourceSelfServed.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemSourceSelfServed.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDrainsResponseDrainsItemSourceIntegrationModel(
-        GetDrainsResponseDrainsItemSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemSourceIntegration.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDrainsResponseDrainsItemSource");
+    throw FormatException(
+        "No variant matched for GetDrainsResponseDrainsItemSource");
   }
 }
 
-final class GetDrainsResponseDrainsItemSourceSelfServedModel extends GetDrainsResponseDrainsItemSource {
+final class GetDrainsResponseDrainsItemSourceSelfServedModel
+    extends GetDrainsResponseDrainsItemSource {
   final GetDrainsResponseDrainsItemSourceSelfServed value;
   const GetDrainsResponseDrainsItemSourceSelfServedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDrainsResponseDrainsItemSourceIntegrationModel extends GetDrainsResponseDrainsItemSource {
+final class GetDrainsResponseDrainsItemSourceIntegrationModel
+    extends GetDrainsResponseDrainsItemSource {
   final GetDrainsResponseDrainsItemSourceIntegration value;
   const GetDrainsResponseDrainsItemSourceIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

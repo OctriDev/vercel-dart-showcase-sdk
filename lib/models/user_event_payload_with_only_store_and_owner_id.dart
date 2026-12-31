@@ -8,10 +8,12 @@ part of 'user.dart';
 class UserEventPayloadWithOnlyStoreAndOwnerId implements SdkJsonModel {
   /// Optional `string` value serialized in the `ownerId` wire field.
   final String? ownerId;
+
   /// Required object value serialized in the `store` wire field.
   final UserEventPayloadWithOnlyStoreAndOwnerIdStore store;
 
-  const UserEventPayloadWithOnlyStoreAndOwnerId({this.ownerId, required this.store});
+  const UserEventPayloadWithOnlyStoreAndOwnerId(
+      {this.ownerId, required this.store});
 
   UserEventPayloadWithOnlyStoreAndOwnerId Function({
     String? ownerId,
@@ -21,45 +23,61 @@ class UserEventPayloadWithOnlyStoreAndOwnerId implements SdkJsonModel {
   UserEventPayloadWithOnlyStoreAndOwnerId _copyWith({
     Object? ownerId = sdkOmittedValue,
     Object? store = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyStoreAndOwnerId(
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String?,
-    store: identical(store, sdkOmittedValue) ? this.store : store as UserEventPayloadWithOnlyStoreAndOwnerIdStore,
-  );
+  }) =>
+      UserEventPayloadWithOnlyStoreAndOwnerId(
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String?,
+        store: identical(store, sdkOmittedValue)
+            ? this.store
+            : store as UserEventPayloadWithOnlyStoreAndOwnerIdStore,
+      );
 
-  factory UserEventPayloadWithOnlyStoreAndOwnerId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyStoreAndOwnerId(
-    ownerId: json['ownerId'] as String?,
-    store: sdkRequired<UserEventPayloadWithOnlyStoreAndOwnerIdStore>(
-      json['store'] != null
-        ? UserEventPayloadWithOnlyStoreAndOwnerIdStore.fromJson(json['store'] as Map<String, dynamic>)
-        : null,
-      'store',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyStoreAndOwnerId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyStoreAndOwnerId(
+            ownerId: json['ownerId'] as String?,
+            store: sdkRequired<UserEventPayloadWithOnlyStoreAndOwnerIdStore>(
+              json['store'] != null
+                  ? UserEventPayloadWithOnlyStoreAndOwnerIdStore.fromJson(
+                      json['store'] as Map<String, dynamic>)
+                  : null,
+              'store',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ownerId case final value?) 'ownerId': value,
-    'store': store.toJson(),
-  };
+        if (ownerId case final value?) 'ownerId': value,
+        'store': store.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithLocked implements SdkJsonModel {
   /// Optional enumerated value serialized in the `access` wire field.
   final UserEventPayloadWithLockedAccess? access;
+
   /// Optional `number` value serialized in the `computeUnitsMax` wire field.
   final double? computeUnitsMax;
+
   /// Optional `number` value serialized in the `computeUnitsMin` wire field.
   final double? computeUnitsMin;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Optional `string` value serialized in the `name` wire field.
   final String? name;
+
   /// Optional `number` value serialized in the `suspendTimeoutSeconds` wire field.
   final double? suspendTimeoutSeconds;
+
   /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithLockedType type;
+
   /// Required enumerated value serialized in the `locked` wire field.
   final UserEventPayloadWithLockedLocked locked;
 
@@ -94,64 +112,100 @@ class UserEventPayloadWithLocked implements SdkJsonModel {
     Object? suspendTimeoutSeconds = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? locked = sdkOmittedValue,
-  }) => UserEventPayloadWithLocked(
-    access: identical(access, sdkOmittedValue) ? this.access : access as UserEventPayloadWithLockedAccess?,
-    computeUnitsMax: identical(computeUnitsMax, sdkOmittedValue) ? this.computeUnitsMax : computeUnitsMax as double?,
-    computeUnitsMin: identical(computeUnitsMin, sdkOmittedValue) ? this.computeUnitsMin : computeUnitsMin as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    suspendTimeoutSeconds: identical(
-      suspendTimeoutSeconds,
-      sdkOmittedValue,
-    ) ? this.suspendTimeoutSeconds : suspendTimeoutSeconds as double?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPayloadWithLockedType,
-    locked: identical(locked, sdkOmittedValue) ? this.locked : locked as UserEventPayloadWithLockedLocked,
-  );
+  }) =>
+      UserEventPayloadWithLocked(
+        access: identical(access, sdkOmittedValue)
+            ? this.access
+            : access as UserEventPayloadWithLockedAccess?,
+        computeUnitsMax: identical(computeUnitsMax, sdkOmittedValue)
+            ? this.computeUnitsMax
+            : computeUnitsMax as double?,
+        computeUnitsMin: identical(computeUnitsMin, sdkOmittedValue)
+            ? this.computeUnitsMin
+            : computeUnitsMin as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        suspendTimeoutSeconds: identical(
+          suspendTimeoutSeconds,
+          sdkOmittedValue,
+        )
+            ? this.suspendTimeoutSeconds
+            : suspendTimeoutSeconds as double?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPayloadWithLockedType,
+        locked: identical(locked, sdkOmittedValue)
+            ? this.locked
+            : locked as UserEventPayloadWithLockedLocked,
+      );
 
-  factory UserEventPayloadWithLocked.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithLocked(
-    access: json['access'] != null ? UserEventPayloadWithLockedAccess.fromJson(json['access'] as String) : null,
-    computeUnitsMax: (json['computeUnitsMax'] as num?)?.toDouble(),
-    computeUnitsMin: (json['computeUnitsMin'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    suspendTimeoutSeconds: (json['suspendTimeoutSeconds'] as num?)?.toDouble(),
-    type: sdkRequired<UserEventPayloadWithLockedType>(
-      json['type'] != null ? UserEventPayloadWithLockedType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    locked: sdkRequired<UserEventPayloadWithLockedLocked>(
-      json['locked'] != null ? UserEventPayloadWithLockedLocked.fromJson(json['locked'] as bool) : null,
-      'locked',
-    ),
-  ), json);
+  factory UserEventPayloadWithLocked.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithLocked(
+            access: json['access'] != null
+                ? UserEventPayloadWithLockedAccess.fromJson(
+                    json['access'] as String)
+                : null,
+            computeUnitsMax: (json['computeUnitsMax'] as num?)?.toDouble(),
+            computeUnitsMin: (json['computeUnitsMin'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            suspendTimeoutSeconds:
+                (json['suspendTimeoutSeconds'] as num?)?.toDouble(),
+            type: sdkRequired<UserEventPayloadWithLockedType>(
+              json['type'] != null
+                  ? UserEventPayloadWithLockedType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            locked: sdkRequired<UserEventPayloadWithLockedLocked>(
+              json['locked'] != null
+                  ? UserEventPayloadWithLockedLocked.fromJson(
+                      json['locked'] as bool)
+                  : null,
+              'locked',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (access case final value?) 'access': value.toJson(),
-    if (computeUnitsMax case final value?) 'computeUnitsMax': value,
-    if (computeUnitsMin case final value?) 'computeUnitsMin': value,
-    'id': id,
-    if (name case final value?) 'name': value,
-    if (suspendTimeoutSeconds case final value?) 'suspendTimeoutSeconds': value,
-    'type': type.toJson(),
-    'locked': locked.toJson(),
-  };
+        if (access case final value?) 'access': value.toJson(),
+        if (computeUnitsMax case final value?) 'computeUnitsMax': value,
+        if (computeUnitsMin case final value?) 'computeUnitsMin': value,
+        'id': id,
+        if (name case final value?) 'name': value,
+        if (suspendTimeoutSeconds case final value?)
+          'suspendTimeoutSeconds': value,
+        'type': type.toJson(),
+        'locked': locked.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithCaseNumber implements SdkJsonModel {
   /// Optional `string` value serialized in the `actorId` wire field.
   final String? actorId;
+
   /// Optional enumerated value serialized in the `actorType` wire field.
   final UserEventPayloadWithCaseNumberActorType? actorType;
+
   /// Optional `string` value serialized in the `caseNumber` wire field.
   final String? caseNumber;
+
   /// Optional `string` value serialized in the `client` wire field.
   final String? client;
+
   /// Optional `string` value serialized in the `reason` wire field.
   final String? reason;
 
-  const UserEventPayloadWithCaseNumber({this.actorId, this.actorType, this.caseNumber, this.client, this.reason});
+  const UserEventPayloadWithCaseNumber(
+      {this.actorId,
+      this.actorType,
+      this.caseNumber,
+      this.client,
+      this.reason});
 
   UserEventPayloadWithCaseNumber Function({
     String? actorId,
@@ -167,36 +221,50 @@ class UserEventPayloadWithCaseNumber implements SdkJsonModel {
     Object? caseNumber = sdkOmittedValue,
     Object? client = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => UserEventPayloadWithCaseNumber(
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String?,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    ) ? this.actorType : actorType as UserEventPayloadWithCaseNumberActorType?,
-    caseNumber: identical(caseNumber, sdkOmittedValue) ? this.caseNumber : caseNumber as String?,
-    client: identical(client, sdkOmittedValue) ? this.client : client as String?,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-  );
+  }) =>
+      UserEventPayloadWithCaseNumber(
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String?,
+        actorType: identical(
+          actorType,
+          sdkOmittedValue,
+        )
+            ? this.actorType
+            : actorType as UserEventPayloadWithCaseNumberActorType?,
+        caseNumber: identical(caseNumber, sdkOmittedValue)
+            ? this.caseNumber
+            : caseNumber as String?,
+        client: identical(client, sdkOmittedValue)
+            ? this.client
+            : client as String?,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+      );
 
   factory UserEventPayloadWithCaseNumber.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCaseNumber(
-    actorId: json['actorId'] as String?,
-    actorType: json['actorType'] != null
-      ? UserEventPayloadWithCaseNumberActorType.fromJson(json['actorType'] as String)
-      : null,
-    caseNumber: json['caseNumber'] as String?,
-    client: json['client'] as String?,
-    reason: json['reason'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithCaseNumber(
+            actorId: json['actorId'] as String?,
+            actorType: json['actorType'] != null
+                ? UserEventPayloadWithCaseNumberActorType.fromJson(
+                    json['actorType'] as String)
+                : null,
+            caseNumber: json['caseNumber'] as String?,
+            client: json['client'] as String?,
+            reason: json['reason'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (actorId case final value?) 'actorId': value,
-    if (actorType case final value?) 'actorType': value.toJson(),
-    if (caseNumber case final value?) 'caseNumber': value,
-    if (client case final value?) 'client': value,
-    if (reason case final value?) 'reason': value,
-  };
+        if (actorId case final value?) 'actorId': value,
+        if (actorType case final value?) 'actorType': value.toJson(),
+        if (caseNumber case final value?) 'caseNumber': value,
+        if (client case final value?) 'client': value,
+        if (reason case final value?) 'reason': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -206,33 +274,40 @@ class UserEventPayloadWithOnlySlugAndSlug implements SdkJsonModel {
 
   const UserEventPayloadWithOnlySlugAndSlug({required this.slug});
 
-  UserEventPayloadWithOnlySlugAndSlug Function({String slug}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlySlugAndSlug Function({String slug}) get copyWith =>
+      _copyWith;
 
   UserEventPayloadWithOnlySlugAndSlug _copyWith(
-    {Object? slug = sdkOmittedValue}
-  ) => UserEventPayloadWithOnlySlugAndSlug(
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+          {Object? slug = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlySlugAndSlug(
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory UserEventPayloadWithOnlySlugAndSlug.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlySlugAndSlug(
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory UserEventPayloadWithOnlySlugAndSlug.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlySlugAndSlug(
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'slug': slug,
-  };
+        'slug': slug,
+      };
 }
 
 /// Automatic code review settings
 class UserEventPayloadWithNextIncludeDraftsNext implements SdkJsonModel {
   /// Whether automatic code reviews are enabled
   final UserEventPayloadWithNextIncludeDraftsNextEnabled enabled;
+
   /// Whether to include draft pull requests in automatic reviews
   final UserEventPayloadWithNextIncludeDraftsNextIncludeDrafts includeDrafts;
+
   /// Which repository visibilities get automatic reviews
   final UserEventPayloadWithNextIncludeDraftsNextScope scope;
+
   /// GitHub repos to scope automatic reviews to. Format: "owner/repo" (lowercase). Only used when
   /// scope='selected_repos'.
   final List<String>? selectedRepos;
@@ -256,57 +331,83 @@ class UserEventPayloadWithNextIncludeDraftsNext implements SdkJsonModel {
     Object? includeDrafts = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? selectedRepos = sdkOmittedValue,
-  }) => UserEventPayloadWithNextIncludeDraftsNext(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextIncludeDraftsNextEnabled,
-    includeDrafts: identical(
-      includeDrafts,
-      sdkOmittedValue,
-    ) ? this.includeDrafts : includeDrafts as UserEventPayloadWithNextIncludeDraftsNextIncludeDrafts,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as UserEventPayloadWithNextIncludeDraftsNextScope,
-    selectedRepos: identical(selectedRepos, sdkOmittedValue) ? this.selectedRepos : selectedRepos as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithNextIncludeDraftsNext(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadWithNextIncludeDraftsNextEnabled,
+        includeDrafts: identical(
+          includeDrafts,
+          sdkOmittedValue,
+        )
+            ? this.includeDrafts
+            : includeDrafts
+                as UserEventPayloadWithNextIncludeDraftsNextIncludeDrafts,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as UserEventPayloadWithNextIncludeDraftsNextScope,
+        selectedRepos: identical(selectedRepos, sdkOmittedValue)
+            ? this.selectedRepos
+            : selectedRepos as List<String>?,
+      );
 
-  factory UserEventPayloadWithNextIncludeDraftsNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextIncludeDraftsNext(
-    enabled: sdkRequired<UserEventPayloadWithNextIncludeDraftsNextEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextIncludeDraftsNextEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    includeDrafts: sdkRequired<UserEventPayloadWithNextIncludeDraftsNextIncludeDrafts>(
-      json['includeDrafts'] != null
-        ? UserEventPayloadWithNextIncludeDraftsNextIncludeDrafts.fromJson(json['includeDrafts'] as bool)
-        : null,
-      'includeDrafts',
-    ),
-    scope: sdkRequired<UserEventPayloadWithNextIncludeDraftsNextScope>(
-      json['scope'] != null ? UserEventPayloadWithNextIncludeDraftsNextScope.fromJson(json['scope'] as String) : null,
-      'scope',
-    ),
-    selectedRepos: (json['selectedRepos'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithNextIncludeDraftsNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextIncludeDraftsNext(
+            enabled:
+                sdkRequired<UserEventPayloadWithNextIncludeDraftsNextEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextIncludeDraftsNextEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            includeDrafts: sdkRequired<
+                UserEventPayloadWithNextIncludeDraftsNextIncludeDrafts>(
+              json['includeDrafts'] != null
+                  ? UserEventPayloadWithNextIncludeDraftsNextIncludeDrafts
+                      .fromJson(json['includeDrafts'] as bool)
+                  : null,
+              'includeDrafts',
+            ),
+            scope: sdkRequired<UserEventPayloadWithNextIncludeDraftsNextScope>(
+              json['scope'] != null
+                  ? UserEventPayloadWithNextIncludeDraftsNextScope.fromJson(
+                      json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+            selectedRepos: (json['selectedRepos'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'includeDrafts': includeDrafts.toJson(),
-    'scope': scope.toJson(),
-    if (selectedRepos case final value?) 'selectedRepos': value,
-  };
+        'enabled': enabled.toJson(),
+        'includeDrafts': includeDrafts.toJson(),
+        'scope': scope.toJson(),
+        if (selectedRepos case final value?) 'selectedRepos': value,
+      };
 }
 
 /// Automatic code review settings
 class UserEventPayloadWithNextIncludeDraftsPrevious implements SdkJsonModel {
   /// Whether automatic code reviews are enabled
   final UserEventPayloadWithNextIncludeDraftsPreviousEnabled enabled;
+
   /// Whether to include draft pull requests in automatic reviews
-  final UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts includeDrafts;
+  final UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts
+      includeDrafts;
+
   /// Which repository visibilities get automatic reviews
   final UserEventPayloadWithNextIncludeDraftsPreviousScope scope;
+
   /// GitHub repos to scope automatic reviews to. Format: "owner/repo" (lowercase). Only used when
   /// scope='selected_repos'.
   final List<String>? selectedRepos;
@@ -330,59 +431,82 @@ class UserEventPayloadWithNextIncludeDraftsPrevious implements SdkJsonModel {
     Object? includeDrafts = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? selectedRepos = sdkOmittedValue,
-  }) => UserEventPayloadWithNextIncludeDraftsPrevious(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextIncludeDraftsPreviousEnabled,
-    includeDrafts: identical(
-      includeDrafts,
-      sdkOmittedValue,
-    ) ? this.includeDrafts : includeDrafts as UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as UserEventPayloadWithNextIncludeDraftsPreviousScope,
-    selectedRepos: identical(selectedRepos, sdkOmittedValue) ? this.selectedRepos : selectedRepos as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithNextIncludeDraftsPrevious(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadWithNextIncludeDraftsPreviousEnabled,
+        includeDrafts: identical(
+          includeDrafts,
+          sdkOmittedValue,
+        )
+            ? this.includeDrafts
+            : includeDrafts
+                as UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as UserEventPayloadWithNextIncludeDraftsPreviousScope,
+        selectedRepos: identical(selectedRepos, sdkOmittedValue)
+            ? this.selectedRepos
+            : selectedRepos as List<String>?,
+      );
 
-  factory UserEventPayloadWithNextIncludeDraftsPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextIncludeDraftsPrevious(
-    enabled: sdkRequired<UserEventPayloadWithNextIncludeDraftsPreviousEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextIncludeDraftsPreviousEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    includeDrafts: sdkRequired<UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts>(
-      json['includeDrafts'] != null
-        ? UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts.fromJson(json['includeDrafts'] as bool)
-        : null,
-      'includeDrafts',
-    ),
-    scope: sdkRequired<UserEventPayloadWithNextIncludeDraftsPreviousScope>(
-      json['scope'] != null
-        ? UserEventPayloadWithNextIncludeDraftsPreviousScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-    selectedRepos: (json['selectedRepos'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithNextIncludeDraftsPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextIncludeDraftsPrevious(
+            enabled: sdkRequired<
+                UserEventPayloadWithNextIncludeDraftsPreviousEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextIncludeDraftsPreviousEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            includeDrafts: sdkRequired<
+                UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts>(
+              json['includeDrafts'] != null
+                  ? UserEventPayloadWithNextIncludeDraftsPreviousIncludeDrafts
+                      .fromJson(json['includeDrafts'] as bool)
+                  : null,
+              'includeDrafts',
+            ),
+            scope:
+                sdkRequired<UserEventPayloadWithNextIncludeDraftsPreviousScope>(
+              json['scope'] != null
+                  ? UserEventPayloadWithNextIncludeDraftsPreviousScope.fromJson(
+                      json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+            selectedRepos: (json['selectedRepos'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'includeDrafts': includeDrafts.toJson(),
-    'scope': scope.toJson(),
-    if (selectedRepos case final value?) 'selectedRepos': value,
-  };
+        'enabled': enabled.toJson(),
+        'includeDrafts': includeDrafts.toJson(),
+        'scope': scope.toJson(),
+        if (selectedRepos case final value?) 'selectedRepos': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithNextIncludeDrafts implements SdkJsonModel {
   /// Automatic code review settings
   final UserEventPayloadWithNextIncludeDraftsNext next;
+
   /// Automatic code review settings
   final UserEventPayloadWithNextIncludeDraftsPrevious? previous;
 
-  const UserEventPayloadWithNextIncludeDrafts({required this.next, this.previous});
+  const UserEventPayloadWithNextIncludeDrafts(
+      {required this.next, this.previous});
 
   UserEventPayloadWithNextIncludeDrafts Function({
     UserEventPayloadWithNextIncludeDraftsNext next,
@@ -392,42 +516,55 @@ class UserEventPayloadWithNextIncludeDrafts implements SdkJsonModel {
   UserEventPayloadWithNextIncludeDrafts _copyWith({
     Object? next = sdkOmittedValue,
     Object? previous = sdkOmittedValue,
-  }) => UserEventPayloadWithNextIncludeDrafts(
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextIncludeDraftsNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextIncludeDraftsPrevious?,
-  );
+  }) =>
+      UserEventPayloadWithNextIncludeDrafts(
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextIncludeDraftsNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous as UserEventPayloadWithNextIncludeDraftsPrevious?,
+      );
 
-  factory UserEventPayloadWithNextIncludeDrafts.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextIncludeDrafts(
-    next: sdkRequired<UserEventPayloadWithNextIncludeDraftsNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextIncludeDraftsNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: json['previous'] != null ? UserEventPayloadWithNextIncludeDraftsPrevious.fromJson(
-      json['previous'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UserEventPayloadWithNextIncludeDrafts.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextIncludeDrafts(
+            next: sdkRequired<UserEventPayloadWithNextIncludeDraftsNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextIncludeDraftsNext.fromJson(
+                      json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: json['previous'] != null
+                ? UserEventPayloadWithNextIncludeDraftsPrevious.fromJson(
+                    json['previous'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    if (previous case final value?) 'previous': value.toJson(),
-  };
+        'next': next.toJson(),
+        if (previous case final value?) 'previous': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithTrialCreditsIssuedAt implements SdkJsonModel {
   /// Required `string` value serialized in the `amount` wire field.
   final String amount;
+
   /// Required `string` value serialized in the `currency` wire field.
   final String currency;
+
   /// Required `string` value serialized in the `expiresAt` wire field.
   final String expiresAt;
+
   /// Required `number` value serialized in the `trialCreditsIssuedAt` wire field.
   final double trialCreditsIssuedAt;
 
@@ -450,32 +587,45 @@ class UserEventPayloadWithTrialCreditsIssuedAt implements SdkJsonModel {
     Object? currency = sdkOmittedValue,
     Object? expiresAt = sdkOmittedValue,
     Object? trialCreditsIssuedAt = sdkOmittedValue,
-  }) => UserEventPayloadWithTrialCreditsIssuedAt(
-    amount: identical(amount, sdkOmittedValue) ? this.amount : amount as String,
-    currency: identical(currency, sdkOmittedValue) ? this.currency : currency as String,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as String,
-    trialCreditsIssuedAt: identical(
-      trialCreditsIssuedAt,
-      sdkOmittedValue,
-    ) ? this.trialCreditsIssuedAt : trialCreditsIssuedAt as double,
-  );
+  }) =>
+      UserEventPayloadWithTrialCreditsIssuedAt(
+        amount:
+            identical(amount, sdkOmittedValue) ? this.amount : amount as String,
+        currency: identical(currency, sdkOmittedValue)
+            ? this.currency
+            : currency as String,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as String,
+        trialCreditsIssuedAt: identical(
+          trialCreditsIssuedAt,
+          sdkOmittedValue,
+        )
+            ? this.trialCreditsIssuedAt
+            : trialCreditsIssuedAt as double,
+      );
 
-  factory UserEventPayloadWithTrialCreditsIssuedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithTrialCreditsIssuedAt(
-    amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
-    currency: sdkRequired<String>(json['currency'] as String?, 'currency'),
-    expiresAt: sdkRequired<String>(json['expiresAt'] as String?, 'expiresAt'),
-    trialCreditsIssuedAt: sdkRequired<double>(
-      (json['trialCreditsIssuedAt'] as num?)?.toDouble(),
-      'trialCreditsIssuedAt',
-    ),
-  ), json);
+  factory UserEventPayloadWithTrialCreditsIssuedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithTrialCreditsIssuedAt(
+            amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
+            currency:
+                sdkRequired<String>(json['currency'] as String?, 'currency'),
+            expiresAt:
+                sdkRequired<String>(json['expiresAt'] as String?, 'expiresAt'),
+            trialCreditsIssuedAt: sdkRequired<double>(
+              (json['trialCreditsIssuedAt'] as num?)?.toDouble(),
+              'trialCreditsIssuedAt',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'amount': amount,
-    'currency': currency,
-    'expiresAt': expiresAt,
-    'trialCreditsIssuedAt': trialCreditsIssuedAt,
-  };
+        'amount': amount,
+        'currency': currency,
+        'expiresAt': expiresAt,
+        'trialCreditsIssuedAt': trialCreditsIssuedAt,
+      };
 }

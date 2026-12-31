@@ -4,14 +4,18 @@
 part of 'integrations_get_configuration_response.dart';
 
 // integrations_get_configuration_response domain models
-class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan implements SdkJsonModel {
+class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan
+    implements SdkJsonModel {
   final String description;
   final String id;
   final String name;
-  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanPaymentMethodRequired? paymentMethodRequired;
+  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanPaymentMethodRequired?
+      paymentMethodRequired;
   final double? preauthorizationAmount;
-  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope? scope;
-  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType type;
+  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope?
+      scope;
+  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType
+      type;
 
   const GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan({
     required this.description,
@@ -23,17 +27,22 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketpla
     required this.type,
   });
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan Function({
+  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan
+      Function({
     String description,
     String id,
     String name,
-    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanPaymentMethodRequired? paymentMethodRequired,
+    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanPaymentMethodRequired?
+        paymentMethodRequired,
     double? preauthorizationAmount,
-    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope? scope,
-    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType type,
+    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope?
+        scope,
+    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType
+        type,
   }) get copyWith => _copyWith;
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan _copyWith({
+  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan
+      _copyWith({
     Object? description = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
@@ -41,65 +50,87 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketpla
     Object? preauthorizationAmount = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    paymentMethodRequired: identical(
-      paymentMethodRequired,
-      sdkOmittedValue,
-    )
-      ? this.paymentMethodRequired
-      : paymentMethodRequired as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanPaymentMethodRequired?,
-    preauthorizationAmount: identical(
-      preauthorizationAmount,
-      sdkOmittedValue,
-    ) ? this.preauthorizationAmount : preauthorizationAmount as double?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    )
-      ? this.scope
-      : scope as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType,
-  );
+  }) =>
+          GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan(
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            paymentMethodRequired: identical(
+              paymentMethodRequired,
+              sdkOmittedValue,
+            )
+                ? this.paymentMethodRequired
+                : paymentMethodRequired
+                    as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanPaymentMethodRequired?,
+            preauthorizationAmount: identical(
+              preauthorizationAmount,
+              sdkOmittedValue,
+            )
+                ? this.preauthorizationAmount
+                : preauthorizationAmount as double?,
+            scope: identical(
+              scope,
+              sdkOmittedValue,
+            )
+                ? this.scope
+                : scope
+                    as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType,
+          );
 
-  factory GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan(
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    paymentMethodRequired: json['paymentMethodRequired'] != null
-      ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanPaymentMethodRequired.fromJson(json['paymentMethodRequired'] as bool)
-      : null,
-    preauthorizationAmount: (json['preauthorizationAmount'] as num?)?.toDouble(),
-    scope: json['scope'] != null
-      ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope.fromJson(json['scope'] as String)
-      : null,
-    type: sdkRequired<GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType>(
-      json['type'] != null
-        ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan(
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            paymentMethodRequired: json['paymentMethodRequired'] != null
+                ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanPaymentMethodRequired
+                    .fromJson(json['paymentMethodRequired'] as bool)
+                : null,
+            preauthorizationAmount:
+                (json['preauthorizationAmount'] as num?)?.toDouble(),
+            scope: json['scope'] != null
+                ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope
+                    .fromJson(json['scope'] as String)
+                : null,
+            type: sdkRequired<
+                GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType>(
+              json['type'] != null
+                  ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'description': description,
-    'id': id,
-    'name': name,
-    if (paymentMethodRequired case final value?) 'paymentMethodRequired': value.toJson(),
-    if (preauthorizationAmount case final value?) 'preauthorizationAmount': value,
-    if (scope case final value?) 'scope': value.toJson(),
-    'type': type.toJson(),
-  };
+        'description': description,
+        'id': id,
+        'name': name,
+        if (paymentMethodRequired case final value?)
+          'paymentMethodRequired': value.toJson(),
+        if (preauthorizationAmount case final value?)
+          'preauthorizationAmount': value,
+        if (scope case final value?) 'scope': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester implements SdkJsonModel {
+class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester
+    implements SdkJsonModel {
   final String? email;
   final String name;
 
@@ -108,44 +139,56 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketpla
     required this.name,
   });
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester Function({
+  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester
+      Function({
     String? email,
     String name,
   }) get copyWith => _copyWith;
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester _copyWith({
+  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester
+      _copyWith({
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+          GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester(
+            email: identical(email, sdkOmittedValue)
+                ? this.email
+                : email as String?,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+          );
 
-  factory GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester(
-    email: json['email'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester(
+            email: json['email'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (email case final value?) 'email': value,
-    'name': name,
-  };
+        if (email case final value?) 'email': value,
+        'name': name,
+      };
 }
 
-class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace implements SdkJsonModel {
+class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace
+    implements SdkJsonModel {
   final double? approvedAt;
   final String? approvedBy;
   final String? authorizationId;
-  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan? billingPlan;
+  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan?
+      billingPlan;
   final double createdAt;
   final double? discardedAt;
   final String? discardedBy;
   final double expiresAt;
-  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind kind;
+  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind
+      kind;
   final Map<String, Object?>? metadata;
-  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester requester;
+  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester
+      requester;
   final String requestId;
   final String transferId;
 
@@ -165,23 +208,28 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketpla
     required this.transferId,
   });
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace Function({
+  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace
+      Function({
     double? approvedAt,
     String? approvedBy,
     String? authorizationId,
-    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan? billingPlan,
+    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan?
+        billingPlan,
     double createdAt,
     double? discardedAt,
     String? discardedBy,
     double expiresAt,
-    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind kind,
+    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind
+        kind,
     Map<String, Object?>? metadata,
-    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester requester,
+    GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester
+        requester,
     String requestId,
     String transferId,
   }) get copyWith => _copyWith;
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace _copyWith({
+  GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace
+      _copyWith({
     Object? approvedAt = sdkOmittedValue,
     Object? approvedBy = sdkOmittedValue,
     Object? authorizationId = sdkOmittedValue,
@@ -195,87 +243,125 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketpla
     Object? requester = sdkOmittedValue,
     Object? requestId = sdkOmittedValue,
     Object? transferId = sdkOmittedValue,
-  }) => GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace(
-    approvedAt: identical(approvedAt, sdkOmittedValue) ? this.approvedAt : approvedAt as double?,
-    approvedBy: identical(approvedBy, sdkOmittedValue) ? this.approvedBy : approvedBy as String?,
-    authorizationId: identical(authorizationId, sdkOmittedValue) ? this.authorizationId : authorizationId as String?,
-    billingPlan: identical(
-      billingPlan,
-      sdkOmittedValue,
-    )
-      ? this.billingPlan
-      : billingPlan as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    discardedAt: identical(discardedAt, sdkOmittedValue) ? this.discardedAt : discardedAt as double?,
-    discardedBy: identical(discardedBy, sdkOmittedValue) ? this.discardedBy : discardedBy as String?,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, Object?>?,
-    requester: identical(
-      requester,
-      sdkOmittedValue,
-    )
-      ? this.requester
-      : requester as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester,
-    requestId: identical(requestId, sdkOmittedValue) ? this.requestId : requestId as String,
-    transferId: identical(transferId, sdkOmittedValue) ? this.transferId : transferId as String,
-  );
+  }) =>
+          GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace(
+            approvedAt: identical(approvedAt, sdkOmittedValue)
+                ? this.approvedAt
+                : approvedAt as double?,
+            approvedBy: identical(approvedBy, sdkOmittedValue)
+                ? this.approvedBy
+                : approvedBy as String?,
+            authorizationId: identical(authorizationId, sdkOmittedValue)
+                ? this.authorizationId
+                : authorizationId as String?,
+            billingPlan: identical(
+              billingPlan,
+              sdkOmittedValue,
+            )
+                ? this.billingPlan
+                : billingPlan
+                    as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan?,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            discardedAt: identical(discardedAt, sdkOmittedValue)
+                ? this.discardedAt
+                : discardedAt as double?,
+            discardedBy: identical(discardedBy, sdkOmittedValue)
+                ? this.discardedBy
+                : discardedBy as String?,
+            expiresAt: identical(expiresAt, sdkOmittedValue)
+                ? this.expiresAt
+                : expiresAt as double,
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind,
+            metadata: identical(metadata, sdkOmittedValue)
+                ? this.metadata
+                : metadata as Map<String, Object?>?,
+            requester: identical(
+              requester,
+              sdkOmittedValue,
+            )
+                ? this.requester
+                : requester
+                    as GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester,
+            requestId: identical(requestId, sdkOmittedValue)
+                ? this.requestId
+                : requestId as String,
+            transferId: identical(transferId, sdkOmittedValue)
+                ? this.transferId
+                : transferId as String,
+          );
 
-  factory GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace(
-    approvedAt: (json['approvedAt'] as num?)?.toDouble(),
-    approvedBy: json['approvedBy'] as String?,
-    authorizationId: json['authorizationId'] as String?,
-    billingPlan: json['billingPlan'] != null
-      ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan.fromJson(
-      json['billingPlan'] as Map<String, dynamic>
-    ) : null,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    discardedAt: (json['discardedAt'] as num?)?.toDouble(),
-    discardedBy: json['discardedBy'] as String?,
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-    kind: sdkRequired<GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind>(
-      json['kind'] != null
-        ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    metadata: json['metadata'] == null
-      ? null
-      : Map<String, dynamic>.from(json['metadata'] as Map).map((key, value) => MapEntry(key, value)),
-    requester: sdkRequired<GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester>(
-      json['requester'] != null
-        ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester.fromJson(
-        json['requester'] as Map<String, dynamic>
-      ) : null,
-      'requester',
-    ),
-    requestId: sdkRequired<String>(json['requestId'] as String?, 'requestId'),
-    transferId: sdkRequired<String>(json['transferId'] as String?, 'transferId'),
-  ), json);
+  factory GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace(
+            approvedAt: (json['approvedAt'] as num?)?.toDouble(),
+            approvedBy: json['approvedBy'] as String?,
+            authorizationId: json['authorizationId'] as String?,
+            billingPlan: json['billingPlan'] != null
+                ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan
+                    .fromJson(json['billingPlan'] as Map<String, dynamic>)
+                : null,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            discardedAt: (json['discardedAt'] as num?)?.toDouble(),
+            discardedBy: json['discardedBy'] as String?,
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+            kind: sdkRequired<
+                GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind>(
+              json['kind'] != null
+                  ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            requester: sdkRequired<
+                GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester>(
+              json['requester'] != null
+                  ? GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceRequester
+                      .fromJson(json['requester'] as Map<String, dynamic>)
+                  : null,
+              'requester',
+            ),
+            requestId:
+                sdkRequired<String>(json['requestId'] as String?, 'requestId'),
+            transferId: sdkRequired<String>(
+                json['transferId'] as String?, 'transferId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (approvedAt case final value?) 'approvedAt': value,
-    if (approvedBy case final value?) 'approvedBy': value,
-    if (authorizationId case final value?) 'authorizationId': value,
-    if (billingPlan case final value?) 'billingPlan': value.toJson(),
-    'createdAt': createdAt,
-    if (discardedAt case final value?) 'discardedAt': value,
-    if (discardedBy case final value?) 'discardedBy': value,
-    'expiresAt': expiresAt,
-    'kind': kind.toJson(),
-    if (metadata case final value?) 'metadata': value,
-    'requester': requester.toJson(),
-    'requestId': requestId,
-    'transferId': transferId,
-  };
+        if (approvedAt case final value?) 'approvedAt': value,
+        if (approvedBy case final value?) 'approvedBy': value,
+        if (authorizationId case final value?) 'authorizationId': value,
+        if (billingPlan case final value?) 'billingPlan': value.toJson(),
+        'createdAt': createdAt,
+        if (discardedAt case final value?) 'discardedAt': value,
+        if (discardedBy case final value?) 'discardedBy': value,
+        'expiresAt': expiresAt,
+        'kind': kind.toJson(),
+        if (metadata case final value?) 'metadata': value,
+        'requester': requester.toJson(),
+        'requestId': requestId,
+        'transferId': transferId,
+      };
 }
 
-class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester implements SdkJsonModel {
+class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester
+    implements SdkJsonModel {
   final String? email;
   final String name;
 
@@ -284,33 +370,42 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketp
     required this.name,
   });
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester Function({
+  GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester
+      Function({
     String? email,
     String name,
   }) get copyWith => _copyWith;
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester _copyWith({
+  GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester
+      _copyWith({
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+          GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester(
+            email: identical(email, sdkOmittedValue)
+                ? this.email
+                : email as String?,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+          );
 
-  factory GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester(
-    email: json['email'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester(
+            email: json['email'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (email case final value?) 'email': value,
-    'name': name,
-  };
+        if (email case final value?) 'email': value,
+        'name': name,
+      };
 }
 
-class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace implements SdkJsonModel {
+class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace
+    implements SdkJsonModel {
   final double? approvedAt;
   final String? approvedBy;
   final String? authorizationId;
@@ -318,8 +413,10 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketp
   final double? discardedAt;
   final String? discardedBy;
   final double expiresAt;
-  final GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind kind;
-  final GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester requester;
+  final GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind
+      kind;
+  final GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester
+      requester;
   final String requestId;
   final String transferId;
 
@@ -337,7 +434,8 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketp
     required this.transferId,
   });
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace Function({
+  GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace
+      Function({
     double? approvedAt,
     String? approvedBy,
     String? authorizationId,
@@ -345,13 +443,16 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketp
     double? discardedAt,
     String? discardedBy,
     double expiresAt,
-    GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind kind,
-    GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester requester,
+    GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind
+        kind,
+    GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester
+        requester,
     String requestId,
     String transferId,
   }) get copyWith => _copyWith;
 
-  GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace _copyWith({
+  GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace
+      _copyWith({
     Object? approvedAt = sdkOmittedValue,
     Object? approvedBy = sdkOmittedValue,
     Object? authorizationId = sdkOmittedValue,
@@ -363,111 +464,159 @@ class GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketp
     Object? requester = sdkOmittedValue,
     Object? requestId = sdkOmittedValue,
     Object? transferId = sdkOmittedValue,
-  }) => GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace(
-    approvedAt: identical(approvedAt, sdkOmittedValue) ? this.approvedAt : approvedAt as double?,
-    approvedBy: identical(approvedBy, sdkOmittedValue) ? this.approvedBy : approvedBy as String?,
-    authorizationId: identical(authorizationId, sdkOmittedValue) ? this.authorizationId : authorizationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    discardedAt: identical(discardedAt, sdkOmittedValue) ? this.discardedAt : discardedAt as double?,
-    discardedBy: identical(discardedBy, sdkOmittedValue) ? this.discardedBy : discardedBy as String?,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind,
-    requester: identical(
-      requester,
-      sdkOmittedValue,
-    )
-      ? this.requester
-      : requester as GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester,
-    requestId: identical(requestId, sdkOmittedValue) ? this.requestId : requestId as String,
-    transferId: identical(transferId, sdkOmittedValue) ? this.transferId : transferId as String,
-  );
+  }) =>
+          GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace(
+            approvedAt: identical(approvedAt, sdkOmittedValue)
+                ? this.approvedAt
+                : approvedAt as double?,
+            approvedBy: identical(approvedBy, sdkOmittedValue)
+                ? this.approvedBy
+                : approvedBy as String?,
+            authorizationId: identical(authorizationId, sdkOmittedValue)
+                ? this.authorizationId
+                : authorizationId as String?,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            discardedAt: identical(discardedAt, sdkOmittedValue)
+                ? this.discardedAt
+                : discardedAt as double?,
+            discardedBy: identical(discardedBy, sdkOmittedValue)
+                ? this.discardedBy
+                : discardedBy as String?,
+            expiresAt: identical(expiresAt, sdkOmittedValue)
+                ? this.expiresAt
+                : expiresAt as double,
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind,
+            requester: identical(
+              requester,
+              sdkOmittedValue,
+            )
+                ? this.requester
+                : requester
+                    as GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester,
+            requestId: identical(requestId, sdkOmittedValue)
+                ? this.requestId
+                : requestId as String,
+            transferId: identical(transferId, sdkOmittedValue)
+                ? this.transferId
+                : transferId as String,
+          );
 
-  factory GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace(
-    approvedAt: (json['approvedAt'] as num?)?.toDouble(),
-    approvedBy: json['approvedBy'] as String?,
-    authorizationId: json['authorizationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    discardedAt: (json['discardedAt'] as num?)?.toDouble(),
-    discardedBy: json['discardedBy'] as String?,
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-    kind: sdkRequired<GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind>(
-      json['kind'] != null
-        ? GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    requester: sdkRequired<GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester>(
-      json['requester'] != null
-        ? GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester.fromJson(
-        json['requester'] as Map<String, dynamic>
-      ) : null,
-      'requester',
-    ),
-    requestId: sdkRequired<String>(json['requestId'] as String?, 'requestId'),
-    transferId: sdkRequired<String>(json['transferId'] as String?, 'transferId'),
-  ), json);
+  factory GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace(
+            approvedAt: (json['approvedAt'] as num?)?.toDouble(),
+            approvedBy: json['approvedBy'] as String?,
+            authorizationId: json['authorizationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            discardedAt: (json['discardedAt'] as num?)?.toDouble(),
+            discardedBy: json['discardedBy'] as String?,
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+            kind: sdkRequired<
+                GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind>(
+              json['kind'] != null
+                  ? GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            requester: sdkRequired<
+                GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester>(
+              json['requester'] != null
+                  ? GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplaceRequester
+                      .fromJson(json['requester'] as Map<String, dynamic>)
+                  : null,
+              'requester',
+            ),
+            requestId:
+                sdkRequired<String>(json['requestId'] as String?, 'requestId'),
+            transferId: sdkRequired<String>(
+                json['transferId'] as String?, 'transferId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (approvedAt case final value?) 'approvedAt': value,
-    if (approvedBy case final value?) 'approvedBy': value,
-    if (authorizationId case final value?) 'authorizationId': value,
-    'createdAt': createdAt,
-    if (discardedAt case final value?) 'discardedAt': value,
-    if (discardedBy case final value?) 'discardedBy': value,
-    'expiresAt': expiresAt,
-    'kind': kind.toJson(),
-    'requester': requester.toJson(),
-    'requestId': requestId,
-    'transferId': transferId,
-  };
+        if (approvedAt case final value?) 'approvedAt': value,
+        if (approvedBy case final value?) 'approvedBy': value,
+        if (authorizationId case final value?) 'authorizationId': value,
+        'createdAt': createdAt,
+        if (discardedAt case final value?) 'discardedAt': value,
+        if (discardedBy case final value?) 'discardedBy': value,
+        'expiresAt': expiresAt,
+        'kind': kind.toJson(),
+        'requester': requester.toJson(),
+        'requestId': requestId,
+        'transferId': transferId,
+      };
 }
 
-sealed class GetConfigurationResponseWithNotificationTransferRequest extends SdkUnion {
+sealed class GetConfigurationResponseWithNotificationTransferRequest
+    extends SdkUnion {
   const GetConfigurationResponseWithNotificationTransferRequest();
-  factory GetConfigurationResponseWithNotificationTransferRequest.fromJson(Object? json) {
+  factory GetConfigurationResponseWithNotificationTransferRequest.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace.fromJson(json);
+        final value =
+            GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationResponseWithNotificationTransferRequestToMarketplace(value);
+          return GetConfigurationResponseWithNotificationTransferRequestToMarketplace(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace.fromJson(json);
+        final value =
+            GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationResponseWithNotificationTransferRequestFromMarketplace(value);
+          return GetConfigurationResponseWithNotificationTransferRequestFromMarketplace(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetConfigurationResponseWithNotificationTransferRequestToMarketplace(
-        GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationResponseWithNotificationTransferRequestFromMarketplace(
-        GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetConfigurationResponseWithNotificationTransferRequest");
+    throw FormatException(
+        "No variant matched for GetConfigurationResponseWithNotificationTransferRequest");
   }
 }
 
 final class GetConfigurationResponseWithNotificationTransferRequestToMarketplace
-  extends GetConfigurationResponseWithNotificationTransferRequest {
-  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace value;
-  const GetConfigurationResponseWithNotificationTransferRequestToMarketplace(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationResponseWithNotificationTransferRequest {
+  final GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace
+      value;
+  const GetConfigurationResponseWithNotificationTransferRequestToMarketplace(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationResponseWithNotificationTransferRequestFromMarketplace
-  extends GetConfigurationResponseWithNotificationTransferRequest {
-  final GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace value;
-  const GetConfigurationResponseWithNotificationTransferRequestFromMarketplace(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationResponseWithNotificationTransferRequest {
+  final GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace
+      value;
+  const GetConfigurationResponseWithNotificationTransferRequestFromMarketplace(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

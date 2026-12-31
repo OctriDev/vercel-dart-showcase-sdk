@@ -31,13 +31,13 @@ Future<List<GitNamespacesResponseItem>> gitNamespaces(ClientConfig config,
             'viewerMetadata': viewerMetadata
           },
           operationId: 'gitNamespaces',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => GitNamespacesResponseItem.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => GitNamespacesResponseItem.fromJson(
+                  item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Searches for Git repositories linked to a namespace for a supported provider. Use `namespaceId` and `provider` to
 /// narrow the search, or omit them to let the API infer values from the authenticated user; `query` can filter the
@@ -78,7 +78,6 @@ Future<SearchRepoResponse> searchRepo(ClientConfig config,
       .data;
 }
 
-
 /// Lists billing plans for an integration and product. Use `integrationIdOrSlug` and `productIdOrSlug` to identify
 /// them, and use `source` to filter by the source of the request. You can also provide `integrationConfigurationId` or
 /// `metadata` to scope the plan lookup.
@@ -96,11 +95,12 @@ Future<GetBillingPlansResponse> getBillingPlans(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetBillingPlansResponse>('GET',
+  return (await sdkRequest<GetBillingPlansResponse>(
+          'GET',
           '/v1/integrations/integration'
-'/${SdkUtils.pathSegment('integrationIdOrSlug', integrationIdOrSlug)}'
-'/products'
-'/${SdkUtils.pathSegment('productIdOrSlug', productIdOrSlug)}/plans',
+              '/${SdkUtils.pathSegment('integrationIdOrSlug', integrationIdOrSlug)}'
+              '/products'
+              '/${SdkUtils.pathSegment('productIdOrSlug', productIdOrSlug)}/plans',
           config: config,
           query: {
             'integrationConfigurationId': integrationConfigurationId,
@@ -110,11 +110,11 @@ Future<GetBillingPlansResponse> getBillingPlans(ClientConfig config,
             'slug': slug
           },
           operationId: 'getBillingPlans',
-          fromJsonRaw: (value) => GetBillingPlansResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetBillingPlansResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Connects a provisioned integration resource to a project. Supply `projectId` in the request body to establish the
 /// connection, and optionally choose which environments receive environment variables or mark those variables as
@@ -135,11 +135,12 @@ Future<void> connectIntegrationResourceToProject(ClientConfig config,
     List<String>? envVarEnvironments,
     bool? makeEnvVarsSensitive,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('POST',
+  return (await sdkRequest<void>(
+          'POST',
           '/v1/integrations/installations'
-'/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
-'/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
-'/connections',
+              '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
+              '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
+              '/connections',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -152,7 +153,6 @@ Future<void> connectIntegrationResourceToProject(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists integration configurations for the authenticated user or team. Set `view` to `account` or `project` to choose
 /// the configuration scope, and use the optional filters to narrow results by installation type, integration, or team.
@@ -187,7 +187,6 @@ Future<GetConfigurationsResponse> getConfigurations(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves an integration configuration by its identifier. Use `teamId` or `slug` to make the request on behalf of a
 /// team, and access is limited to the configuration's owner. The response contains the configuration details.
 ///
@@ -211,7 +210,6 @@ Future<GetConfigurationResponse> getConfiguration(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an integration configuration and all resources associated with it. Use `id` to identify the configuration
 /// and `teamId` or `slug` to make the request on behalf of a team. Deletion also removes associated webhooks, log
@@ -237,7 +235,6 @@ Future<void> deleteConfiguration(ClientConfig config,
       .data;
 }
 
-
 /// Lists the products available for an integration configuration. Use `id` to select the configuration, and use
 /// `teamId` or `slug` when making the request on behalf of a team. Each product includes a `metadataSchema` describing
 /// its required and optional metadata fields.
@@ -248,23 +245,24 @@ Future<void> deleteConfiguration(ClientConfig config,
 /// [id] ID of the integration configuration
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetConfigurationProductsResponse>
-    getConfigurationProducts(ClientConfig config,
-        {required String id,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetConfigurationProductsResponse>('GET',
+Future<GetConfigurationProductsResponse> getConfigurationProducts(
+    ClientConfig config,
+    {required String id,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetConfigurationProductsResponse>(
+          'GET',
           '/v1/integrations/configuration/${SdkUtils.pathSegment('id', id)}'
-'/products',
+              '/products',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getConfigurationProducts',
-          fromJsonRaw: (value) => GetConfigurationProductsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetConfigurationProductsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates an integration store and handles free or paid billing plans. Supply `name`, `integrationConfigurationId`,
 /// and `integrationProductIdOrSlug`; omit `billingPlanId` to discover a free plan or provide one for a paid resource.
@@ -291,23 +289,24 @@ Future<GetConfigurationProductsResponse>
 ///   default payment method if not provided.
 /// [prepaymentAmountCents] Amount in cents for prepayment billing plans.
 ///   Required only for prepayment plans with variable amounts.
-Future<CreateIntegrationStoreDirectResponse>
-    createIntegrationStoreDirect(ClientConfig config,
-        {required String name,
-        required String integrationConfigurationId,
-        required String integrationProductIdOrSlug,
-        String? teamId,
-        String? slug,
-        Map<String, CreateIntegrationStoreDirectBodyMetadataValue>? metadata,
-        String? externalId,
-        Map<String, Object?>? protocolSettings,
-        CreateIntegrationStoreDirectRequestBodySource? source,
-        String? billingPlanId,
-        String? paymentMethodId,
-        double? prepaymentAmountCents,
-        RequestOptions? requestOptions}) async {
+Future<CreateIntegrationStoreDirectResponse> createIntegrationStoreDirect(
+    ClientConfig config,
+    {required String name,
+    required String integrationConfigurationId,
+    required String integrationProductIdOrSlug,
+    String? teamId,
+    String? slug,
+    Map<String, CreateIntegrationStoreDirectBodyMetadataValue>? metadata,
+    String? externalId,
+    Map<String, Object?>? protocolSettings,
+    CreateIntegrationStoreDirectRequestBodySource? source,
+    String? billingPlanId,
+    String? paymentMethodId,
+    double? prepaymentAmountCents,
+    RequestOptions? requestOptions}) async {
   validateLength('name', name, max: 128);
-  sdkValidatePattern('integrationConfigurationId', integrationConfigurationId, '^icfg_[a-zA-Z0-9]+\$');
+  sdkValidatePattern('integrationConfigurationId', integrationConfigurationId,
+      '^icfg_[a-zA-Z0-9]+\$');
   if (prepaymentAmountCents != null) {
     validateRange('prepaymentAmountCents', prepaymentAmountCents, min: 50);
   }
@@ -329,7 +328,8 @@ Future<CreateIntegrationStoreDirectResponse>
             'prepaymentAmountCents': SdkUtils.optional(prepaymentAmountCents)
           },
           operationId: 'createIntegrationStoreDirect',
-          fromJsonRaw: (value) => CreateIntegrationStoreDirectResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateIntegrationStoreDirectResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

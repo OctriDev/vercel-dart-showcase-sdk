@@ -9,31 +9,41 @@ class GetMicrofrontendsInGroupResponse implements SdkJsonModel {
 
   const GetMicrofrontendsInGroupResponse({required this.projects});
 
-  GetMicrofrontendsInGroupResponse Function({
-    List<GetMicrofrontendsInGroupResponseProjectsItem> projects
-  }) get copyWith => _copyWith;
+  GetMicrofrontendsInGroupResponse Function(
+          {List<GetMicrofrontendsInGroupResponseProjectsItem> projects})
+      get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponse _copyWith({Object? projects = sdkOmittedValue}) => GetMicrofrontendsInGroupResponse(
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as List<GetMicrofrontendsInGroupResponseProjectsItem>,
-  );
+  GetMicrofrontendsInGroupResponse _copyWith(
+          {Object? projects = sdkOmittedValue}) =>
+      GetMicrofrontendsInGroupResponse(
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as List<GetMicrofrontendsInGroupResponseProjectsItem>,
+      );
 
-  factory GetMicrofrontendsInGroupResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponse(
-    projects: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItem>>(
-      (json['projects'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'projects',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponse(
+            projects:
+                sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItem>>(
+              (json['projects'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'projects',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projects': projects.map((item) => item.toJson()).toList(),
-  };
+        'projects': projects.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Optional configuration options for the microfrontend.
@@ -41,59 +51,79 @@ class GetMicrofrontendsConfigResponseConfigOptions implements SdkJsonModel {
   /// If you want to disable the overrides for the site. For example, if you are managing rewrites between applications
   /// externally, you may wish to disable the overrides on the toolbar as they will have no effect. See
   /// https://vercel.com/docs/microfrontends/managing-microfrontends/vercel-toolbar#routing-overrides.
-  final GetMicrofrontendsConfigResponseConfigOptionsDisableOverrides? disableOverrides;
+  final GetMicrofrontendsConfigResponseConfigOptionsDisableOverrides?
+      disableOverrides;
+
   /// The port number used by the local proxy server. The default value is 3024. See
   /// https://vercel.com/docs/microfrontends/local-development.
   final double? localProxyPort;
 
-  const GetMicrofrontendsConfigResponseConfigOptions({this.disableOverrides, this.localProxyPort});
+  const GetMicrofrontendsConfigResponseConfigOptions(
+      {this.disableOverrides, this.localProxyPort});
 
   GetMicrofrontendsConfigResponseConfigOptions Function({
-    GetMicrofrontendsConfigResponseConfigOptionsDisableOverrides? disableOverrides,
+    GetMicrofrontendsConfigResponseConfigOptionsDisableOverrides?
+        disableOverrides,
     double? localProxyPort,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsConfigResponseConfigOptions _copyWith({
     Object? disableOverrides = sdkOmittedValue,
     Object? localProxyPort = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigResponseConfigOptions(
-    disableOverrides: identical(
-      disableOverrides,
-      sdkOmittedValue,
-    ) ? this.disableOverrides : disableOverrides as GetMicrofrontendsConfigResponseConfigOptionsDisableOverrides?,
-    localProxyPort: identical(localProxyPort, sdkOmittedValue) ? this.localProxyPort : localProxyPort as double?,
-  );
+  }) =>
+      GetMicrofrontendsConfigResponseConfigOptions(
+        disableOverrides: identical(
+          disableOverrides,
+          sdkOmittedValue,
+        )
+            ? this.disableOverrides
+            : disableOverrides
+                as GetMicrofrontendsConfigResponseConfigOptionsDisableOverrides?,
+        localProxyPort: identical(localProxyPort, sdkOmittedValue)
+            ? this.localProxyPort
+            : localProxyPort as double?,
+      );
 
-  factory GetMicrofrontendsConfigResponseConfigOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigResponseConfigOptions(
-    disableOverrides: json['disableOverrides'] != null
-      ? GetMicrofrontendsConfigResponseConfigOptionsDisableOverrides.fromJson(json['disableOverrides'] as bool)
-      : null,
-    localProxyPort: (json['localProxyPort'] as num?)?.toDouble(),
-  ), json);
+  factory GetMicrofrontendsConfigResponseConfigOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigResponseConfigOptions(
+            disableOverrides: json['disableOverrides'] != null
+                ? GetMicrofrontendsConfigResponseConfigOptionsDisableOverrides
+                    .fromJson(json['disableOverrides'] as bool)
+                : null,
+            localProxyPort: (json['localProxyPort'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (disableOverrides case final value?) 'disableOverrides': value.toJson(),
-    if (localProxyPort case final value?) 'localProxyPort': value,
-  };
+        if (disableOverrides case final value?)
+          'disableOverrides': value.toJson(),
+        if (localProxyPort case final value?) 'localProxyPort': value,
+      };
 }
 
 /// projectIds are added when the config is uploaded to s3 deployment assets.
 class GetMicrofrontendsConfigResponseConfig implements SdkJsonModel {
   /// See https://openapi.vercel.sh/microfrontends.json.
   final String? schema;
-  final Map<String, GetMicrofrontendsConfigResponseConfigApplicationsValue> applications;
+  final Map<String, GetMicrofrontendsConfigResponseConfigApplicationsValue>
+      applications;
+
   /// Optional configuration options for the microfrontend.
   final GetMicrofrontendsConfigResponseConfigOptions? options;
+
   /// The version of the microfrontends config schema.
   final GetMicrofrontendsConfigResponseConfigVersion? version;
 
-  const GetMicrofrontendsConfigResponseConfig({this.schema, required this.applications, this.options, this.version});
+  const GetMicrofrontendsConfigResponseConfig(
+      {this.schema, required this.applications, this.options, this.version});
 
   GetMicrofrontendsConfigResponseConfig Function({
     String? schema,
-    Map<String, GetMicrofrontendsConfigResponseConfigApplicationsValue> applications,
+    Map<String, GetMicrofrontendsConfigResponseConfigApplicationsValue>
+        applications,
     GetMicrofrontendsConfigResponseConfigOptions? options,
     GetMicrofrontendsConfigResponseConfigVersion? version,
   }) get copyWith => _copyWith;
@@ -103,46 +133,68 @@ class GetMicrofrontendsConfigResponseConfig implements SdkJsonModel {
     Object? applications = sdkOmittedValue,
     Object? options = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigResponseConfig(
-    schema: identical(schema, sdkOmittedValue) ? this.schema : schema as String?,
-    applications: identical(
-      applications,
-      sdkOmittedValue,
-    ) ? this.applications : applications as Map<String, GetMicrofrontendsConfigResponseConfigApplicationsValue>,
-    options: identical(
-      options,
-      sdkOmittedValue,
-    ) ? this.options : options as GetMicrofrontendsConfigResponseConfigOptions?,
-    version: identical(
-      version,
-      sdkOmittedValue,
-    ) ? this.version : version as GetMicrofrontendsConfigResponseConfigVersion?,
-  );
+  }) =>
+      GetMicrofrontendsConfigResponseConfig(
+        schema: identical(schema, sdkOmittedValue)
+            ? this.schema
+            : schema as String?,
+        applications: identical(
+          applications,
+          sdkOmittedValue,
+        )
+            ? this.applications
+            : applications as Map<String,
+                GetMicrofrontendsConfigResponseConfigApplicationsValue>,
+        options: identical(
+          options,
+          sdkOmittedValue,
+        )
+            ? this.options
+            : options as GetMicrofrontendsConfigResponseConfigOptions?,
+        version: identical(
+          version,
+          sdkOmittedValue,
+        )
+            ? this.version
+            : version as GetMicrofrontendsConfigResponseConfigVersion?,
+      );
 
-  factory GetMicrofrontendsConfigResponseConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigResponseConfig(
-    schema: json['\$schema'] as String?,
-    applications: sdkRequired<Map<String, GetMicrofrontendsConfigResponseConfigApplicationsValue>>(
-      json['applications'] == null ? null : Map<String, dynamic>.from(json['applications'] as Map).map(
-        (key, value) => MapEntry(key, GetMicrofrontendsConfigResponseConfigApplicationsValue.fromJson(value))
-      ),
-      'applications',
-    ),
-    options: json['options'] != null
-      ? GetMicrofrontendsConfigResponseConfigOptions.fromJson(json['options'] as Map<String, dynamic>)
-      : null,
-    version: json['version'] != null
-      ? GetMicrofrontendsConfigResponseConfigVersion.fromJson(json['version'] as String)
-      : null,
-  ), json);
+  factory GetMicrofrontendsConfigResponseConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigResponseConfig(
+            schema: json['\$schema'] as String?,
+            applications: sdkRequired<
+                Map<String,
+                    GetMicrofrontendsConfigResponseConfigApplicationsValue>>(
+              json['applications'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['applications'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          GetMicrofrontendsConfigResponseConfigApplicationsValue
+                              .fromJson(value))),
+              'applications',
+            ),
+            options: json['options'] != null
+                ? GetMicrofrontendsConfigResponseConfigOptions.fromJson(
+                    json['options'] as Map<String, dynamic>)
+                : null,
+            version: json['version'] != null
+                ? GetMicrofrontendsConfigResponseConfigVersion.fromJson(
+                    json['version'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (schema case final value?) '\$schema': value,
-    'applications': applications.map((key, value) => MapEntry(key, value.toJson())),
-    if (options case final value?) 'options': value.toJson(),
-    if (version case final value?) 'version': value.toJson(),
-  };
+        if (schema case final value?) '\$schema': value,
+        'applications':
+            applications.map((key, value) => MapEntry(key, value.toJson())),
+        if (options case final value?) 'options': value.toJson(),
+        if (version case final value?) 'version': value.toJson(),
+      };
 }
 
 class GetMicrofrontendsConfigResponse implements SdkJsonModel {
@@ -151,77 +203,104 @@ class GetMicrofrontendsConfigResponse implements SdkJsonModel {
 
   const GetMicrofrontendsConfigResponse({required this.config});
 
-  GetMicrofrontendsConfigResponse Function({GetMicrofrontendsConfigResponseConfig? config}) get copyWith => _copyWith;
+  GetMicrofrontendsConfigResponse Function(
+          {GetMicrofrontendsConfigResponseConfig? config})
+      get copyWith => _copyWith;
 
-  GetMicrofrontendsConfigResponse _copyWith({Object? config = sdkOmittedValue}) => GetMicrofrontendsConfigResponse(
-    config: identical(config, sdkOmittedValue) ? this.config : config as GetMicrofrontendsConfigResponseConfig?,
-  );
+  GetMicrofrontendsConfigResponse _copyWith(
+          {Object? config = sdkOmittedValue}) =>
+      GetMicrofrontendsConfigResponse(
+        config: identical(config, sdkOmittedValue)
+            ? this.config
+            : config as GetMicrofrontendsConfigResponseConfig?,
+      );
 
   factory GetMicrofrontendsConfigResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigResponse(
-    config: json['config'] != null
-      ? GetMicrofrontendsConfigResponseConfig.fromJson(json['config'] as Map<String, dynamic>)
-      : null,
-  ), json);
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigResponse(
+            config: json['config'] != null
+                ? GetMicrofrontendsConfigResponseConfig.fromJson(
+                    json['config'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'config': config?.toJson(),
-  };
+        'config': config?.toJson(),
+      };
 }
 
 /// Optional configuration options for the microfrontend.
-class GetMicrofrontendsConfigForProjectResponseConfigOptions implements SdkJsonModel {
+class GetMicrofrontendsConfigForProjectResponseConfigOptions
+    implements SdkJsonModel {
   /// If you want to disable the overrides for the site. For example, if you are managing rewrites between applications
   /// externally, you may wish to disable the overrides on the toolbar as they will have no effect. See
   /// https://vercel.com/docs/microfrontends/managing-microfrontends/vercel-toolbar#routing-overrides.
-  final GetMicrofrontendsConfigForProjectResponseConfigOptionsDisableOverrides? disableOverrides;
+  final GetMicrofrontendsConfigForProjectResponseConfigOptionsDisableOverrides?
+      disableOverrides;
+
   /// The port number used by the local proxy server. The default value is 3024. See
   /// https://vercel.com/docs/microfrontends/local-development.
   final double? localProxyPort;
 
-  const GetMicrofrontendsConfigForProjectResponseConfigOptions({this.disableOverrides, this.localProxyPort});
+  const GetMicrofrontendsConfigForProjectResponseConfigOptions(
+      {this.disableOverrides, this.localProxyPort});
 
   GetMicrofrontendsConfigForProjectResponseConfigOptions Function({
-    GetMicrofrontendsConfigForProjectResponseConfigOptionsDisableOverrides? disableOverrides,
+    GetMicrofrontendsConfigForProjectResponseConfigOptionsDisableOverrides?
+        disableOverrides,
     double? localProxyPort,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsConfigForProjectResponseConfigOptions _copyWith({
     Object? disableOverrides = sdkOmittedValue,
     Object? localProxyPort = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigForProjectResponseConfigOptions(
-    disableOverrides: identical(
-      disableOverrides,
-      sdkOmittedValue,
-    )
-      ? this.disableOverrides
-      : disableOverrides as GetMicrofrontendsConfigForProjectResponseConfigOptionsDisableOverrides?,
-    localProxyPort: identical(localProxyPort, sdkOmittedValue) ? this.localProxyPort : localProxyPort as double?,
-  );
+  }) =>
+      GetMicrofrontendsConfigForProjectResponseConfigOptions(
+        disableOverrides: identical(
+          disableOverrides,
+          sdkOmittedValue,
+        )
+            ? this.disableOverrides
+            : disableOverrides
+                as GetMicrofrontendsConfigForProjectResponseConfigOptionsDisableOverrides?,
+        localProxyPort: identical(localProxyPort, sdkOmittedValue)
+            ? this.localProxyPort
+            : localProxyPort as double?,
+      );
 
-  factory GetMicrofrontendsConfigForProjectResponseConfigOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigForProjectResponseConfigOptions(
-    disableOverrides: json['disableOverrides'] != null
-      ? GetMicrofrontendsConfigForProjectResponseConfigOptionsDisableOverrides.fromJson(json['disableOverrides'] as bool)
-      : null,
-    localProxyPort: (json['localProxyPort'] as num?)?.toDouble(),
-  ), json);
+  factory GetMicrofrontendsConfigForProjectResponseConfigOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigForProjectResponseConfigOptions(
+            disableOverrides: json['disableOverrides'] != null
+                ? GetMicrofrontendsConfigForProjectResponseConfigOptionsDisableOverrides
+                    .fromJson(json['disableOverrides'] as bool)
+                : null,
+            localProxyPort: (json['localProxyPort'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (disableOverrides case final value?) 'disableOverrides': value.toJson(),
-    if (localProxyPort case final value?) 'localProxyPort': value,
-  };
+        if (disableOverrides case final value?)
+          'disableOverrides': value.toJson(),
+        if (localProxyPort case final value?) 'localProxyPort': value,
+      };
 }
 
 /// projectIds are added when the config is uploaded to s3 deployment assets.
 class GetMicrofrontendsConfigForProjectResponseConfig implements SdkJsonModel {
   /// See https://openapi.vercel.sh/microfrontends.json.
   final String? schema;
-  final Map<String, GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue> applications;
+  final Map<String,
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>
+      applications;
+
   /// Optional configuration options for the microfrontend.
   final GetMicrofrontendsConfigForProjectResponseConfigOptions? options;
+
   /// The version of the microfrontends config schema.
   final GetMicrofrontendsConfigForProjectResponseConfigVersion? version;
 
@@ -234,7 +313,9 @@ class GetMicrofrontendsConfigForProjectResponseConfig implements SdkJsonModel {
 
   GetMicrofrontendsConfigForProjectResponseConfig Function({
     String? schema,
-    Map<String, GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue> applications,
+    Map<String,
+            GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>
+        applications,
     GetMicrofrontendsConfigForProjectResponseConfigOptions? options,
     GetMicrofrontendsConfigForProjectResponseConfigVersion? version,
   }) get copyWith => _copyWith;
@@ -244,48 +325,70 @@ class GetMicrofrontendsConfigForProjectResponseConfig implements SdkJsonModel {
     Object? applications = sdkOmittedValue,
     Object? options = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigForProjectResponseConfig(
-    schema: identical(schema, sdkOmittedValue) ? this.schema : schema as String?,
-    applications: identical(
-      applications,
-      sdkOmittedValue,
-    )
-      ? this.applications
-      : applications as Map<String, GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>,
-    options: identical(
-      options,
-      sdkOmittedValue,
-    ) ? this.options : options as GetMicrofrontendsConfigForProjectResponseConfigOptions?,
-    version: identical(
-      version,
-      sdkOmittedValue,
-    ) ? this.version : version as GetMicrofrontendsConfigForProjectResponseConfigVersion?,
-  );
+  }) =>
+      GetMicrofrontendsConfigForProjectResponseConfig(
+        schema: identical(schema, sdkOmittedValue)
+            ? this.schema
+            : schema as String?,
+        applications: identical(
+          applications,
+          sdkOmittedValue,
+        )
+            ? this.applications
+            : applications as Map<String,
+                GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>,
+        options: identical(
+          options,
+          sdkOmittedValue,
+        )
+            ? this.options
+            : options
+                as GetMicrofrontendsConfigForProjectResponseConfigOptions?,
+        version: identical(
+          version,
+          sdkOmittedValue,
+        )
+            ? this.version
+            : version
+                as GetMicrofrontendsConfigForProjectResponseConfigVersion?,
+      );
 
-  factory GetMicrofrontendsConfigForProjectResponseConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigForProjectResponseConfig(
-    schema: json['\$schema'] as String?,
-    applications: sdkRequired<Map<String, GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>>(
-      json['applications'] == null ? null : Map<String, dynamic>.from(json['applications'] as Map).map(
-        (key, value) => MapEntry(key, GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue.fromJson(value))
-      ),
-      'applications',
-    ),
-    options: json['options'] != null
-      ? GetMicrofrontendsConfigForProjectResponseConfigOptions.fromJson(json['options'] as Map<String, dynamic>)
-      : null,
-    version: json['version'] != null
-      ? GetMicrofrontendsConfigForProjectResponseConfigVersion.fromJson(json['version'] as String)
-      : null,
-  ), json);
+  factory GetMicrofrontendsConfigForProjectResponseConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigForProjectResponseConfig(
+            schema: json['\$schema'] as String?,
+            applications: sdkRequired<
+                Map<String,
+                    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>>(
+              json['applications'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['applications'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue
+                              .fromJson(value))),
+              'applications',
+            ),
+            options: json['options'] != null
+                ? GetMicrofrontendsConfigForProjectResponseConfigOptions
+                    .fromJson(json['options'] as Map<String, dynamic>)
+                : null,
+            version: json['version'] != null
+                ? GetMicrofrontendsConfigForProjectResponseConfigVersion
+                    .fromJson(json['version'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (schema case final value?) '\$schema': value,
-    'applications': applications.map((key, value) => MapEntry(key, value.toJson())),
-    if (options case final value?) 'options': value.toJson(),
-    if (version case final value?) 'version': value.toJson(),
-  };
+        if (schema case final value?) '\$schema': value,
+        'applications':
+            applications.map((key, value) => MapEntry(key, value.toJson())),
+        if (options case final value?) 'options': value.toJson(),
+        if (version case final value?) 'version': value.toJson(),
+      };
 }
 
 class GetMicrofrontendsConfigForProjectResponse implements SdkJsonModel {
@@ -294,40 +397,49 @@ class GetMicrofrontendsConfigForProjectResponse implements SdkJsonModel {
 
   const GetMicrofrontendsConfigForProjectResponse({required this.config});
 
-  GetMicrofrontendsConfigForProjectResponse Function({
-    GetMicrofrontendsConfigForProjectResponseConfig? config
-  }) get copyWith => _copyWith;
+  GetMicrofrontendsConfigForProjectResponse Function(
+          {GetMicrofrontendsConfigForProjectResponseConfig? config})
+      get copyWith => _copyWith;
 
   GetMicrofrontendsConfigForProjectResponse _copyWith(
-    {Object? config = sdkOmittedValue}
-  ) => GetMicrofrontendsConfigForProjectResponse(
-    config: identical(
-      config,
-      sdkOmittedValue,
-    ) ? this.config : config as GetMicrofrontendsConfigForProjectResponseConfig?,
-  );
+          {Object? config = sdkOmittedValue}) =>
+      GetMicrofrontendsConfigForProjectResponse(
+        config: identical(
+          config,
+          sdkOmittedValue,
+        )
+            ? this.config
+            : config as GetMicrofrontendsConfigForProjectResponseConfig?,
+      );
 
-  factory GetMicrofrontendsConfigForProjectResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigForProjectResponse(
-    config: json['config'] != null
-      ? GetMicrofrontendsConfigForProjectResponseConfig.fromJson(json['config'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory GetMicrofrontendsConfigForProjectResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigForProjectResponse(
+            config: json['config'] != null
+                ? GetMicrofrontendsConfigForProjectResponseConfig.fromJson(
+                    json['config'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'config': config?.toJson(),
-  };
+        'config': config?.toJson(),
+      };
 }
 
 /// The default app for the new microfrontend group
-class CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp implements SdkJsonModel {
+class CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp
+    implements SdkJsonModel {
   /// The id of the project that will be used as the default app for the new microfrontend group
   final String projectId;
+
   /// The default route for the default app of the new microfrontend group
   final String? defaultRoute;
 
-  const CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp({required this.projectId, this.defaultRoute});
+  const CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp(
+      {required this.projectId, this.defaultRoute});
 
   CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp Function({
     String projectId,
@@ -337,27 +449,38 @@ class CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp implements 
   CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? defaultRoute = sdkOmittedValue,
-  }) => CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-  );
+  }) =>
+      CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+      );
 
-  factory CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    defaultRoute: json['defaultRoute'] as String?,
-  ), json);
+  factory CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            defaultRoute: json['defaultRoute'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    if (defaultRoute case final value?) 'defaultRoute': value,
-  };
+        'projectId': projectId,
+        if (defaultRoute case final value?) 'defaultRoute': value,
+      };
 }
 
-class CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem implements SdkJsonModel {
+class CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem
+    implements SdkJsonModel {
   /// The id of the project that will be used in the new microfrontend group
   final String projectId;
+
   /// The default route for the application in the new microfrontend group
   final String? defaultRoute;
 
@@ -366,39 +489,56 @@ class CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem 
     this.defaultRoute,
   });
 
-  CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem Function({
+  CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem
+      Function({
     String projectId,
     String? defaultRoute,
   }) get copyWith => _copyWith;
 
-  CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem _copyWith({
+  CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem
+      _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? defaultRoute = sdkOmittedValue,
-  }) => CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-  );
+  }) =>
+          CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem(
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            defaultRoute: identical(defaultRoute, sdkOmittedValue)
+                ? this.defaultRoute
+                : defaultRoute as String?,
+          );
 
-  factory CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    defaultRoute: json['defaultRoute'] as String?,
-  ), json);
+  factory CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            defaultRoute: json['defaultRoute'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    if (defaultRoute case final value?) 'defaultRoute': value,
-  };
+        'projectId': projectId,
+        if (defaultRoute case final value?) 'defaultRoute': value,
+      };
 }
 
-class CreateMicrofrontendsGroupWithApplicationsRequestBody implements SdkJsonModel {
+class CreateMicrofrontendsGroupWithApplicationsRequestBody
+    implements SdkJsonModel {
   /// The name of the microfrontends group that will be used to identify the group
   final String groupName;
+
   /// The default app for the new microfrontend group
-  final CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp defaultApp;
+  final CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp
+      defaultApp;
+
   /// The list of other applications that will be used in the new microfrontend group
-  final List<CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem> otherApplications;
+  final List<
+          CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem>
+      otherApplications;
 
   const CreateMicrofrontendsGroupWithApplicationsRequestBody({
     required this.groupName,
@@ -409,48 +549,67 @@ class CreateMicrofrontendsGroupWithApplicationsRequestBody implements SdkJsonMod
   CreateMicrofrontendsGroupWithApplicationsRequestBody Function({
     String groupName,
     CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp defaultApp,
-    List<CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem> otherApplications,
+    List<CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem>
+        otherApplications,
   }) get copyWith => _copyWith;
 
   CreateMicrofrontendsGroupWithApplicationsRequestBody _copyWith({
     Object? groupName = sdkOmittedValue,
     Object? defaultApp = sdkOmittedValue,
     Object? otherApplications = sdkOmittedValue,
-  }) => CreateMicrofrontendsGroupWithApplicationsRequestBody(
-    groupName: identical(groupName, sdkOmittedValue) ? this.groupName : groupName as String,
-    defaultApp: identical(
-      defaultApp,
-      sdkOmittedValue,
-    ) ? this.defaultApp : defaultApp as CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp,
-    otherApplications: identical(
-      otherApplications,
-      sdkOmittedValue,
-    )
-      ? this.otherApplications
-      : otherApplications as List<CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem>,
-  );
+  }) =>
+      CreateMicrofrontendsGroupWithApplicationsRequestBody(
+        groupName: identical(groupName, sdkOmittedValue)
+            ? this.groupName
+            : groupName as String,
+        defaultApp: identical(
+          defaultApp,
+          sdkOmittedValue,
+        )
+            ? this.defaultApp
+            : defaultApp
+                as CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp,
+        otherApplications: identical(
+          otherApplications,
+          sdkOmittedValue,
+        )
+            ? this.otherApplications
+            : otherApplications as List<
+                CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem>,
+      );
 
-  factory CreateMicrofrontendsGroupWithApplicationsRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateMicrofrontendsGroupWithApplicationsRequestBody(
-    groupName: sdkRequired<String>(json['groupName'] as String?, 'groupName'),
-    defaultApp: sdkRequired<CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp>(
-      json['defaultApp'] != null ? CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp.fromJson(
-        json['defaultApp'] as Map<String, dynamic>
-      ) : null,
-      'defaultApp',
-    ),
-    otherApplications: sdkRequired<List<CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem>>(
-      (json['otherApplications'] as List?)?.map(
-        (e) => CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'otherApplications',
-    ),
-  ), json);
+  factory CreateMicrofrontendsGroupWithApplicationsRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateMicrofrontendsGroupWithApplicationsRequestBody(
+            groupName:
+                sdkRequired<String>(json['groupName'] as String?, 'groupName'),
+            defaultApp: sdkRequired<
+                CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp>(
+              json['defaultApp'] != null
+                  ? CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp
+                      .fromJson(json['defaultApp'] as Map<String, dynamic>)
+                  : null,
+              'defaultApp',
+            ),
+            otherApplications: sdkRequired<
+                List<
+                    CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem>>(
+              (json['otherApplications'] as List?)
+                  ?.map((e) =>
+                      CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'otherApplications',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'groupName': groupName,
-    'defaultApp': defaultApp.toJson(),
-    'otherApplications': otherApplications.map((item) => item.toJson()).toList(),
-  };
+        'groupName': groupName,
+        'defaultApp': defaultApp.toJson(),
+        'otherApplications':
+            otherApplications.map((item) => item.toJson()).toList(),
+      };
 }

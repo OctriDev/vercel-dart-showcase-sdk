@@ -7,24 +7,33 @@ part of 'projects_create.dart';
 sealed class CreateProjectEnvResponseFailedItemErrorValue extends SdkUnion {
   const CreateProjectEnvResponseFailedItemErrorValue();
   factory CreateProjectEnvResponseFailedItemErrorValue.fromJson(Object? json) {
-    if (json is String) { return CreateProjectEnvResponseFailedItemErrorValueString(json); }
-    if (json is List) {
-      return CreateProjectEnvResponseFailedItemErrorValueList(
-        json.map((item) => CreateProjectEnvResponseFailedItemErrorValueItem.fromJson(item as String)).toList()
-      );
+    if (json is String) {
+      return CreateProjectEnvResponseFailedItemErrorValueString(json);
     }
-    throw FormatException("No variant matched for CreateProjectEnvResponseFailedItemErrorValue");
+    if (json is List) {
+      return CreateProjectEnvResponseFailedItemErrorValueList(json
+          .map((item) =>
+              CreateProjectEnvResponseFailedItemErrorValueItem.fromJson(
+                  item as String))
+          .toList());
+    }
+    throw FormatException(
+        "No variant matched for CreateProjectEnvResponseFailedItemErrorValue");
   }
 }
 
-final class CreateProjectEnvResponseFailedItemErrorValueString extends CreateProjectEnvResponseFailedItemErrorValue {
+final class CreateProjectEnvResponseFailedItemErrorValueString
+    extends CreateProjectEnvResponseFailedItemErrorValue {
   final String value;
   const CreateProjectEnvResponseFailedItemErrorValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class CreateProjectEnvResponseFailedItemErrorValueList extends CreateProjectEnvResponseFailedItemErrorValue {
+final class CreateProjectEnvResponseFailedItemErrorValueList
+    extends CreateProjectEnvResponseFailedItemErrorValue {
   final List<CreateProjectEnvResponseFailedItemErrorValueItem> value;
   const CreateProjectEnvResponseFailedItemErrorValueList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }

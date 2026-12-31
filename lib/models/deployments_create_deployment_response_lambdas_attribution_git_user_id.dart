@@ -4,25 +4,35 @@
 part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
-sealed class CreateDeploymentResponseLambdasAttributionGitUserId extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasAttributionGitUserId
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasAttributionGitUserId();
-  factory CreateDeploymentResponseLambdasAttributionGitUserId.fromJson(Object? json) {
-    if (json is String) { return CreateDeploymentResponseLambdasAttributionGitUserIdString(json); }
-    if (json is num) { return CreateDeploymentResponseLambdasAttributionGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CreateDeploymentResponseLambdasAttributionGitUserId");
+  factory CreateDeploymentResponseLambdasAttributionGitUserId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateDeploymentResponseLambdasAttributionGitUserIdString(json);
+    }
+    if (json is num) {
+      return CreateDeploymentResponseLambdasAttributionGitUserIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CreateDeploymentResponseLambdasAttributionGitUserId");
   }
 }
 
 final class CreateDeploymentResponseLambdasAttributionGitUserIdString
-  extends CreateDeploymentResponseLambdasAttributionGitUserId {
+    extends CreateDeploymentResponseLambdasAttributionGitUserId {
   final String value;
   const CreateDeploymentResponseLambdasAttributionGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasAttributionGitUserIdDouble
-  extends CreateDeploymentResponseLambdasAttributionGitUserId {
+    extends CreateDeploymentResponseLambdasAttributionGitUserId {
   final double value;
   const CreateDeploymentResponseLambdasAttributionGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

@@ -4,8 +4,10 @@
 import 'dart:convert';
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/deployments.dart' as deployments_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/deployments.dart'
+    as deployments_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -28,28 +30,28 @@ void main() {
         config,
         name: 'my-instant-deployment',
         forceNew: CreateDeploymentForceNew.fromJson('1'),
-        skipAutoDetectionConfirmation: CreateDeploymentSkipAutoDetectionConfirmation.fromJson('1'),
+        skipAutoDetectionConfirmation:
+            CreateDeploymentSkipAutoDetectionConfirmation.fromJson('1'),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         buildMachine: CreateDeploymentRequestBodyBuildMachine.fromJson('turbo'),
         customEnvironmentSlugOrId: 'staging',
         deploymentId: 'dpl_2qn7PZrx89yxY34vEZPD31Y9XVj6',
         files: [
-          CreateDeploymentRequestFilesItem.fromJson({'data': 'data', 'encoding': 'base64', 'file': 'folder/file.js'})
+          CreateDeploymentRequestFilesItem.fromJson(
+              {'data': 'data', 'encoding': 'base64', 'file': 'folder/file.js'})
         ],
         gitAccessToken: 'gitAccessToken',
         gitMetadata: CreateDeploymentRequestBodyGitMetadata.fromJson(
-          (example.argument('gitMetadata') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('gitMetadata') as Map).cast<String, dynamic>()),
         gitSource: CreateDeploymentRequestGitSource.fromJson(
-          (example.argument('gitSource') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('gitSource') as Map).cast<String, dynamic>()),
         meta: {'foo': 'bar'},
         monorepoManager: 'monorepoManager',
         project: 'my-deployment-project',
         projectSettings: CreateDeploymentRequestBodyProjectSettings.fromJson(
-          (example.argument('projectSettings') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('projectSettings') as Map)
+                .cast<String, dynamic>()),
         target: 'production',
         withLatestCommit: false,
       );
@@ -143,14 +145,15 @@ void main() {
         integrationConfigurationId: 'integrationConfiguration-1',
         resourceId: 'resource-1',
         action: 'action',
-        status: UpdateIntegrationDeploymentActionRequestBodyStatus.fromJson('running'),
+        status: UpdateIntegrationDeploymentActionRequestBodyStatus.fromJson(
+            'running'),
         statusText: 'active',
         statusUrl: 'https://example.com',
-        outcomes: (example.argument('outcomes') as List).map(
-          (element) => UpdateIntegrationDeploymentActionRequestOutcomesItem.fromJson(
-            (element as Map).cast<String, dynamic>()
-          )
-        ).toList(),
+        outcomes: (example.argument('outcomes') as List)
+            .map((element) =>
+                UpdateIntegrationDeploymentActionRequestOutcomesItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
       );
     });
 

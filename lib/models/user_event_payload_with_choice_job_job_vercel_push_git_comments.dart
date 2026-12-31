@@ -6,62 +6,84 @@ part of 'user.dart';
 // user domain models
 /// Since June 2023 Determines if comments should be posted to the git host. Replaces `github.silent` in the
 /// vercel.json.
-class UserEventPayloadWithChoiceJobJobVercelPushGitComments implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobVercelPushGitComments
+    implements SdkJsonModel {
   /// Required enumerated value serialized in the `onCommit` wire field.
   final UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit onCommit;
-  /// Required enumerated value serialized in the `onPullRequest` wire field.
-  final UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest onPullRequest;
 
-  const UserEventPayloadWithChoiceJobJobVercelPushGitComments({required this.onCommit, required this.onPullRequest});
+  /// Required enumerated value serialized in the `onPullRequest` wire field.
+  final UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest
+      onPullRequest;
+
+  const UserEventPayloadWithChoiceJobJobVercelPushGitComments(
+      {required this.onCommit, required this.onPullRequest});
 
   UserEventPayloadWithChoiceJobJobVercelPushGitComments Function({
     UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit onCommit,
-    UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest onPullRequest,
+    UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest
+        onPullRequest,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithChoiceJobJobVercelPushGitComments _copyWith({
     Object? onCommit = sdkOmittedValue,
     Object? onPullRequest = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobVercelPushGitComments(
-    onCommit: identical(
-      onCommit,
-      sdkOmittedValue,
-    ) ? this.onCommit : onCommit as UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit,
-    onPullRequest: identical(
-      onPullRequest,
-      sdkOmittedValue,
-    ) ? this.onPullRequest : onPullRequest as UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobVercelPushGitComments(
+        onCommit: identical(
+          onCommit,
+          sdkOmittedValue,
+        )
+            ? this.onCommit
+            : onCommit
+                as UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit,
+        onPullRequest: identical(
+          onPullRequest,
+          sdkOmittedValue,
+        )
+            ? this.onPullRequest
+            : onPullRequest
+                as UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushGitComments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobVercelPushGitComments(
-    onCommit: sdkRequired<UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit>(
-      json['onCommit'] != null
-        ? UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit.fromJson(json['onCommit'] as bool)
-        : null,
-      'onCommit',
-    ),
-    onPullRequest: sdkRequired<UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest>(
-      json['onPullRequest'] != null
-        ? UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
-        : null,
-      'onPullRequest',
-    ),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobVercelPushGitComments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobVercelPushGitComments(
+            onCommit: sdkRequired<
+                UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit>(
+              json['onCommit'] != null
+                  ? UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit
+                      .fromJson(json['onCommit'] as bool)
+                  : null,
+              'onCommit',
+            ),
+            onPullRequest: sdkRequired<
+                UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest>(
+              json['onPullRequest'] != null
+                  ? UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnPullRequest
+                      .fromJson(json['onPullRequest'] as bool)
+                  : null,
+              'onPullRequest',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'onCommit': onCommit.toJson(),
-    'onPullRequest': onPullRequest.toJson(),
-  };
+        'onCommit': onCommit.toJson(),
+        'onPullRequest': onPullRequest.toJson(),
+      };
 }
 
 /// Required object value serialized in the `author` wire field.
-class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `date` wire field.
   final String date;
+
   /// Required `string` value serialized in the `email` wire field.
   final String email;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
@@ -71,43 +93,54 @@ class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor imp
     required this.name,
   });
 
-  UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor Function({
+  UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor
+      Function({
     String date,
     String email,
     String name,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor _copyWith({
+  UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor
+      _copyWith({
     Object? date = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor(
-    date: identical(date, sdkOmittedValue) ? this.date : date as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+          UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor(
+            date: identical(date, sdkOmittedValue) ? this.date : date as String,
+            email: identical(email, sdkOmittedValue)
+                ? this.email
+                : email as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+          );
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor(
-    date: sdkRequired<String>(json['date'] as String?, 'date'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor(
+            date: sdkRequired<String>(json['date'] as String?, 'date'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'date': date,
-    'email': email,
-    'name': name,
-  };
+        'date': date,
+        'email': email,
+        'name': name,
+      };
 }
 
 /// Required object value serialized in the `committer` wire field.
-class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `date` wire field.
   final String date;
+
   /// Required `string` value serialized in the `email` wire field.
   final String email;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
@@ -117,43 +150,56 @@ class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter 
     required this.name,
   });
 
-  UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter Function({
+  UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter
+      Function({
     String date,
     String email,
     String name,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter _copyWith({
+  UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter
+      _copyWith({
     Object? date = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter(
-    date: identical(date, sdkOmittedValue) ? this.date : date as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+          UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter(
+            date: identical(date, sdkOmittedValue) ? this.date : date as String,
+            email: identical(email, sdkOmittedValue)
+                ? this.email
+                : email as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+          );
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter(
-    date: sdkRequired<String>(json['date'] as String?, 'date'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter(
+            date: sdkRequired<String>(json['date'] as String?, 'date'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'date': date,
-    'email': email,
-    'name': name,
-  };
+        'date': date,
+        'email': email,
+        'name': name,
+      };
 }
 
 /// Optional object value serialized in the `commitMetadata` wire field.
-class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata
+    implements SdkJsonModel {
   /// Required object value serialized in the `author` wire field.
-  final UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor author;
+  final UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor
+      author;
+
   /// Required object value serialized in the `committer` wire field.
-  final UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter committer;
+  final UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter
+      committer;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
@@ -164,8 +210,10 @@ class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata implement
   });
 
   UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata Function({
-    UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor author,
-    UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter committer,
+    UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor
+        author,
+    UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter
+        committer,
     String message,
   }) get copyWith => _copyWith;
 
@@ -173,53 +221,75 @@ class UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata implement
     Object? author = sdkOmittedValue,
     Object? committer = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata(
-    author: identical(
-      author,
-      sdkOmittedValue,
-    ) ? this.author : author as UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor,
-    committer: identical(
-      committer,
-      sdkOmittedValue,
-    ) ? this.committer : committer as UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata(
+        author: identical(
+          author,
+          sdkOmittedValue,
+        )
+            ? this.author
+            : author
+                as UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor,
+        committer: identical(
+          committer,
+          sdkOmittedValue,
+        )
+            ? this.committer
+            : committer
+                as UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata(
-    author: sdkRequired<UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor>(
-      json['author'] != null
-        ? UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor.fromJson(json['author'] as Map<String, dynamic>)
-        : null,
-      'author',
-    ),
-    committer: sdkRequired<UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter>(
-      json['committer'] != null ? UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter.fromJson(
-        json['committer'] as Map<String, dynamic>
-      ) : null,
-      'committer',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata(
+            author: sdkRequired<
+                UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor>(
+              json['author'] != null
+                  ? UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataAuthor
+                      .fromJson(json['author'] as Map<String, dynamic>)
+                  : null,
+              'author',
+            ),
+            committer: sdkRequired<
+                UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter>(
+              json['committer'] != null
+                  ? UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadataCommitter
+                      .fromJson(json['committer'] as Map<String, dynamic>)
+                  : null,
+              'committer',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'author': author.toJson(),
-    'committer': committer.toJson(),
-    'message': message,
-  };
+        'author': author.toJson(),
+        'committer': committer.toJson(),
+        'message': message,
+      };
 }
 
 /// Vercel
-class UserEventPayloadWithChoiceJobJobVercelPushHeadInfo implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobVercelPushHeadInfo
+    implements SdkJsonModel {
   /// Optional object value serialized in the `commitMetadata` wire field.
-  final UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata? commitMetadata;
+  final UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata?
+      commitMetadata;
+
   /// Required `string` value serialized in the `org` wire field.
   final String org;
+
   /// Required `string` value serialized in the `ref` wire field.
   final String ref;
+
   /// Required `string` value serialized in the `repo` wire field.
   final String repo;
+
   /// Required `string` value serialized in the `sha` wire field.
   final String sha;
 
@@ -232,7 +302,8 @@ class UserEventPayloadWithChoiceJobJobVercelPushHeadInfo implements SdkJsonModel
   });
 
   UserEventPayloadWithChoiceJobJobVercelPushHeadInfo Function({
-    UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata? commitMetadata,
+    UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata?
+        commitMetadata,
     String org,
     String ref,
     String repo,
@@ -245,48 +316,58 @@ class UserEventPayloadWithChoiceJobJobVercelPushHeadInfo implements SdkJsonModel
     Object? ref = sdkOmittedValue,
     Object? repo = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobVercelPushHeadInfo(
-    commitMetadata: identical(
-      commitMetadata,
-      sdkOmittedValue,
-    ) ? this.commitMetadata : commitMetadata as UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata?,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobVercelPushHeadInfo(
+        commitMetadata: identical(
+          commitMetadata,
+          sdkOmittedValue,
+        )
+            ? this.commitMetadata
+            : commitMetadata
+                as UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata?,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushHeadInfo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobVercelPushHeadInfo(
-    commitMetadata: json['commitMetadata'] != null
-      ? UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata.fromJson(
-      json['commitMetadata'] as Map<String, dynamic>
-    ) : null,
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobVercelPushHeadInfo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobVercelPushHeadInfo(
+            commitMetadata: json['commitMetadata'] != null
+                ? UserEventPayloadWithChoiceJobJobVercelPushHeadInfoCommitMetadata
+                    .fromJson(json['commitMetadata'] as Map<String, dynamic>)
+                : null,
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitMetadata case final value?) 'commitMetadata': value.toJson(),
-    'org': org,
-    'ref': ref,
-    'repo': repo,
-    'sha': sha,
-  };
+        if (commitMetadata case final value?) 'commitMetadata': value.toJson(),
+        'org': org,
+        'ref': ref,
+        'repo': repo,
+        'sha': sha,
+      };
 }
 
 /// Since March 2026 Records a successful NSNB auto-add result so later GitHub PR comments can deterministically explain
 /// why this SHA was allowed to deploy.
-class UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect
+    implements SdkJsonModel {
   /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction action;
+
   /// Required `string` value serialized in the `gitUserLogin` wire field.
   final String gitUserLogin;
 
-  const UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect({required this.action, required this.gitUserLogin});
+  const UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect(
+      {required this.action, required this.gitUserLogin});
 
   UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect Function({
     UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction action,
@@ -296,28 +377,40 @@ class UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect implements SdkJso
   UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect _copyWith({
     Object? action = sdkOmittedValue,
     Object? gitUserLogin = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction,
-    gitUserLogin: identical(gitUserLogin, sdkOmittedValue) ? this.gitUserLogin : gitUserLogin as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction,
+        gitUserLogin: identical(gitUserLogin, sdkOmittedValue)
+            ? this.gitUserLogin
+            : gitUserLogin as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect(
-    action: sdkRequired<UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction>(
-      json['action'] != null
-        ? UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    gitUserLogin: sdkRequired<String>(json['gitUserLogin'] as String?, 'gitUserLogin'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffect(
+            action: sdkRequired<
+                UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction>(
+              json['action'] != null
+                  ? UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            gitUserLogin: sdkRequired<String>(
+                json['gitUserLogin'] as String?, 'gitUserLogin'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'gitUserLogin': gitUserLogin,
-  };
+        'action': action.toJson(),
+        'gitUserLogin': gitUserLogin,
+      };
 }

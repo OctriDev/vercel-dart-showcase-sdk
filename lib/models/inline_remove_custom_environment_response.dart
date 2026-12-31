@@ -8,20 +8,28 @@ part of 'inline.dart';
 class RemoveCustomEnvironmentResponse implements SdkJsonModel {
   /// Configuration for matching git branches to this environment
   final RemoveCustomEnvironmentResponseBranchMatcher? branchMatcher;
+
   /// Timestamp when the environment was created
   final double createdAt;
+
   /// List of aliases for the current deployment
   final List<String>? currentDeploymentAliases;
+
   /// Optional description of the environment's purpose
   final String? description;
+
   /// List of domains associated with this environment
   final List<RemoveCustomEnvironmentResponseDomainsItem>? domains;
+
   /// Unique identifier for the custom environment (format: env_*)
   final String id;
+
   /// URL-friendly name of the environment
   final String slug;
+
   /// The type of environment (production, preview, or development)
   final RemoveCustomEnvironmentResponseType type;
+
   /// Timestamp when the environment was last updated
   final double updatedAt;
 
@@ -59,59 +67,89 @@ class RemoveCustomEnvironmentResponse implements SdkJsonModel {
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => RemoveCustomEnvironmentResponse(
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as RemoveCustomEnvironmentResponseBranchMatcher?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    currentDeploymentAliases: identical(
-      currentDeploymentAliases,
-      sdkOmittedValue,
-    ) ? this.currentDeploymentAliases : currentDeploymentAliases as List<String>?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    domains: identical(
-      domains,
-      sdkOmittedValue,
-    ) ? this.domains : domains as List<RemoveCustomEnvironmentResponseDomainsItem>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as RemoveCustomEnvironmentResponseType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      RemoveCustomEnvironmentResponse(
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher as RemoveCustomEnvironmentResponseBranchMatcher?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        currentDeploymentAliases: identical(
+          currentDeploymentAliases,
+          sdkOmittedValue,
+        )
+            ? this.currentDeploymentAliases
+            : currentDeploymentAliases as List<String>?,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        domains: identical(
+          domains,
+          sdkOmittedValue,
+        )
+            ? this.domains
+            : domains as List<RemoveCustomEnvironmentResponseDomainsItem>?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as RemoveCustomEnvironmentResponseType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
   factory RemoveCustomEnvironmentResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RemoveCustomEnvironmentResponse(
-    branchMatcher: json['branchMatcher'] != null ? RemoveCustomEnvironmentResponseBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    currentDeploymentAliases: (json['currentDeploymentAliases'] as List?)?.map((e) => e as String).toList(),
-    description: json['description'] as String?,
-    domains: (json['domains'] as List?)?.map(
-      (e) => RemoveCustomEnvironmentResponseDomainsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<RemoveCustomEnvironmentResponseType>(
-      json['type'] != null ? RemoveCustomEnvironmentResponseType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+      sdkKeepRawJson(
+          RemoveCustomEnvironmentResponse(
+            branchMatcher: json['branchMatcher'] != null
+                ? RemoveCustomEnvironmentResponseBranchMatcher.fromJson(
+                    json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            currentDeploymentAliases:
+                (json['currentDeploymentAliases'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+            description: json['description'] as String?,
+            domains: (json['domains'] as List?)
+                ?.map((e) =>
+                    RemoveCustomEnvironmentResponseDomainsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<RemoveCustomEnvironmentResponseType>(
+              json['type'] != null
+                  ? RemoveCustomEnvironmentResponseType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    'createdAt': createdAt,
-    if (currentDeploymentAliases case final value?) 'currentDeploymentAliases': value,
-    if (description case final value?) 'description': value,
-    if (domains case final value?) 'domains': value.map((item) => item.toJson()).toList(),
-    'id': id,
-    'slug': slug,
-    'type': type.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        'createdAt': createdAt,
+        if (currentDeploymentAliases case final value?)
+          'currentDeploymentAliases': value,
+        if (description case final value?) 'description': value,
+        if (domains case final value?)
+          'domains': value.map((item) => item.toJson()).toList(),
+        'id': id,
+        'slug': slug,
+        'type': type.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 /// Successful response.
@@ -121,23 +159,32 @@ class ListUserEventsResponse implements SdkJsonModel {
 
   const ListUserEventsResponse({required this.events});
 
-  ListUserEventsResponse Function({List<UserEvent> events}) get copyWith => _copyWith;
+  ListUserEventsResponse Function({List<UserEvent> events}) get copyWith =>
+      _copyWith;
 
-  ListUserEventsResponse _copyWith({Object? events = sdkOmittedValue}) => ListUserEventsResponse(
-    events: identical(events, sdkOmittedValue) ? this.events : events as List<UserEvent>,
-  );
+  ListUserEventsResponse _copyWith({Object? events = sdkOmittedValue}) =>
+      ListUserEventsResponse(
+        events: identical(events, sdkOmittedValue)
+            ? this.events
+            : events as List<UserEvent>,
+      );
 
-  factory ListUserEventsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListUserEventsResponse(
-    events: sdkRequired<List<UserEvent>>(
-      (json['events'] as List?)?.map((e) => UserEvent.fromJson(e as Map<String, dynamic>)).toList(),
-      'events',
-    ),
-  ), json);
+  factory ListUserEventsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListUserEventsResponse(
+            events: sdkRequired<List<UserEvent>>(
+              (json['events'] as List?)
+                  ?.map((e) => UserEvent.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'events',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'events': events.map((item) => item.toJson()).toList(),
-  };
+        'events': events.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Successful response.
@@ -147,55 +194,74 @@ class GetAuthUserResponse implements SdkJsonModel {
 
   const GetAuthUserResponse({required this.user});
 
-  GetAuthUserResponse Function({GetAuthUserResponseUser user}) get copyWith => _copyWith;
+  GetAuthUserResponse Function({GetAuthUserResponseUser user}) get copyWith =>
+      _copyWith;
 
-  GetAuthUserResponse _copyWith({Object? user = sdkOmittedValue}) => GetAuthUserResponse(
-    user: identical(user, sdkOmittedValue) ? this.user : user as GetAuthUserResponseUser,
-  );
+  GetAuthUserResponse _copyWith({Object? user = sdkOmittedValue}) =>
+      GetAuthUserResponse(
+        user: identical(user, sdkOmittedValue)
+            ? this.user
+            : user as GetAuthUserResponseUser,
+      );
 
-  factory GetAuthUserResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetAuthUserResponse(
-    user: sdkRequired<GetAuthUserResponseUser>(
-      json['user'] != null ? GetAuthUserResponseUser.fromJson(json['user']) : null,
-      'user',
-    ),
-  ), json);
+  factory GetAuthUserResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetAuthUserResponse(
+            user: sdkRequired<GetAuthUserResponseUser>(
+              json['user'] != null
+                  ? GetAuthUserResponseUser.fromJson(json['user'])
+                  : null,
+              'user',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'user': user.toJson(),
-  };
+        'user': user.toJson(),
+      };
 }
 
 /// An object describing the reason why the User account is being deleted.
 class RequestDeleteRequestBodyReasonsItem implements SdkJsonModel {
   /// Idenitifier slug of the reason why the User account is being deleted.
   final String slug;
+
   /// Description of the reason why the User account is being deleted.
   final String description;
 
-  const RequestDeleteRequestBodyReasonsItem({required this.slug, required this.description});
+  const RequestDeleteRequestBodyReasonsItem(
+      {required this.slug, required this.description});
 
-  RequestDeleteRequestBodyReasonsItem Function({String slug, String description}) get copyWith => _copyWith;
+  RequestDeleteRequestBodyReasonsItem Function(
+      {String slug, String description}) get copyWith => _copyWith;
 
   RequestDeleteRequestBodyReasonsItem _copyWith({
     Object? slug = sdkOmittedValue,
     Object? description = sdkOmittedValue,
-  }) => RequestDeleteRequestBodyReasonsItem(
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-  );
+  }) =>
+      RequestDeleteRequestBodyReasonsItem(
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+      );
 
-  factory RequestDeleteRequestBodyReasonsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RequestDeleteRequestBodyReasonsItem(
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-  ), json);
+  factory RequestDeleteRequestBodyReasonsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestDeleteRequestBodyReasonsItem(
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'slug': slug,
-    'description': description,
-  };
+        'slug': slug,
+        'description': description,
+      };
 }
 
 class RequestDeleteRequestBody implements SdkJsonModel {
@@ -204,58 +270,78 @@ class RequestDeleteRequestBody implements SdkJsonModel {
 
   const RequestDeleteRequestBody({this.reasons});
 
-  RequestDeleteRequestBody Function({List<RequestDeleteRequestBodyReasonsItem>? reasons}) get copyWith => _copyWith;
+  RequestDeleteRequestBody Function(
+          {List<RequestDeleteRequestBodyReasonsItem>? reasons})
+      get copyWith => _copyWith;
 
-  RequestDeleteRequestBody _copyWith({Object? reasons = sdkOmittedValue}) => RequestDeleteRequestBody(
-    reasons: identical(reasons, sdkOmittedValue) ? this.reasons : reasons as List<RequestDeleteRequestBodyReasonsItem>?,
-  );
+  RequestDeleteRequestBody _copyWith({Object? reasons = sdkOmittedValue}) =>
+      RequestDeleteRequestBody(
+        reasons: identical(reasons, sdkOmittedValue)
+            ? this.reasons
+            : reasons as List<RequestDeleteRequestBodyReasonsItem>?,
+      );
 
-  factory RequestDeleteRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RequestDeleteRequestBody(
-    reasons: (json['reasons'] as List?)?.map(
-      (e) => RequestDeleteRequestBodyReasonsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory RequestDeleteRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestDeleteRequestBody(
+            reasons: (json['reasons'] as List?)
+                ?.map((e) => RequestDeleteRequestBodyReasonsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (reasons case final value?) 'reasons': value.map((item) => item.toJson()).toList(),
-  };
+        if (reasons case final value?)
+          'reasons': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class RequestDeleteResponse implements SdkJsonModel {
   /// Email address of the User who has initiated deletion.
   final String email;
+
   /// Unique identifier of the User who has initiated deletion.
   final String id;
+
   /// User deletion progress status.
   final String message;
 
-  const RequestDeleteResponse({required this.email, required this.id, required this.message});
+  const RequestDeleteResponse(
+      {required this.email, required this.id, required this.message});
 
-  RequestDeleteResponse Function({String email, String id, String message}) get copyWith => _copyWith;
+  RequestDeleteResponse Function({String email, String id, String message})
+      get copyWith => _copyWith;
 
   RequestDeleteResponse _copyWith({
     Object? email = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => RequestDeleteResponse(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      RequestDeleteResponse(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory RequestDeleteResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RequestDeleteResponse(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory RequestDeleteResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestDeleteResponse(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'id': id,
-    'message': message,
-  };
+        'email': email,
+        'id': id,
+        'message': message,
+      };
 }
 
 class ListFlagsV2ResponsePagination implements SdkJsonModel {
@@ -263,21 +349,25 @@ class ListFlagsV2ResponsePagination implements SdkJsonModel {
 
   const ListFlagsV2ResponsePagination({required this.next});
 
-  ListFlagsV2ResponsePagination Function({String? next}) get copyWith => _copyWith;
+  ListFlagsV2ResponsePagination Function({String? next}) get copyWith =>
+      _copyWith;
 
-  ListFlagsV2ResponsePagination _copyWith({Object? next = sdkOmittedValue}) => ListFlagsV2ResponsePagination(
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  ListFlagsV2ResponsePagination _copyWith({Object? next = sdkOmittedValue}) =>
+      ListFlagsV2ResponsePagination(
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
   factory ListFlagsV2ResponsePagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagsV2ResponsePagination(
-    next: json['next'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          ListFlagsV2ResponsePagination(
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next,
-  };
+        'next': next,
+      };
 }
 
 class ListFlagsV2Response implements SdkJsonModel {
@@ -294,29 +384,40 @@ class ListFlagsV2Response implements SdkJsonModel {
   ListFlagsV2Response _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? data = sdkOmittedValue,
-  }) => ListFlagsV2Response(
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as ListFlagsV2ResponsePagination,
-    data: identical(data, sdkOmittedValue) ? this.data : data as List<ListFlagsV2ResponseDataItem>,
-  );
+  }) =>
+      ListFlagsV2Response(
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as ListFlagsV2ResponsePagination,
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as List<ListFlagsV2ResponseDataItem>,
+      );
 
-  factory ListFlagsV2Response.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListFlagsV2Response(
-    pagination: sdkRequired<ListFlagsV2ResponsePagination>(
-      json['pagination'] != null ? ListFlagsV2ResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-    data: sdkRequired<List<ListFlagsV2ResponseDataItem>>(
-      (json['data'] as List?)?.map((e) => ListFlagsV2ResponseDataItem.fromJson(e)).toList(),
-      'data',
-    ),
-  ), json);
+  factory ListFlagsV2Response.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagsV2Response(
+            pagination: sdkRequired<ListFlagsV2ResponsePagination>(
+              json['pagination'] != null
+                  ? ListFlagsV2ResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            data: sdkRequired<List<ListFlagsV2ResponseDataItem>>(
+              (json['data'] as List?)
+                  ?.map((e) => ListFlagsV2ResponseDataItem.fromJson(e))
+                  .toList(),
+              'data',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'data': data.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'data': data.map((item) => item.toJson()).toList(),
+      };
 }
 
 class ListFlagsResponsePagination implements SdkJsonModel {
@@ -324,20 +425,25 @@ class ListFlagsResponsePagination implements SdkJsonModel {
 
   const ListFlagsResponsePagination({required this.next});
 
-  ListFlagsResponsePagination Function({String? next}) get copyWith => _copyWith;
+  ListFlagsResponsePagination Function({String? next}) get copyWith =>
+      _copyWith;
 
-  ListFlagsResponsePagination _copyWith({Object? next = sdkOmittedValue}) => ListFlagsResponsePagination(
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  ListFlagsResponsePagination _copyWith({Object? next = sdkOmittedValue}) =>
+      ListFlagsResponsePagination(
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
-  factory ListFlagsResponsePagination.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListFlagsResponsePagination(
-    next: json['next'] as String?,
-  ), json);
+  factory ListFlagsResponsePagination.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagsResponsePagination(
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next,
-  };
+        'next': next,
+      };
 }
 
 class ListFlagsResponse implements SdkJsonModel {
@@ -346,32 +452,43 @@ class ListFlagsResponse implements SdkJsonModel {
 
   const ListFlagsResponse({required this.data, required this.pagination});
 
-  ListFlagsResponse Function({List<Flag> data, ListFlagsResponsePagination pagination}) get copyWith => _copyWith;
+  ListFlagsResponse Function(
+      {List<Flag> data,
+      ListFlagsResponsePagination pagination}) get copyWith => _copyWith;
 
   ListFlagsResponse _copyWith({
     Object? data = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => ListFlagsResponse(
-    data: identical(data, sdkOmittedValue) ? this.data : data as List<Flag>,
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as ListFlagsResponsePagination,
-  );
+  }) =>
+      ListFlagsResponse(
+        data: identical(data, sdkOmittedValue) ? this.data : data as List<Flag>,
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as ListFlagsResponsePagination,
+      );
 
-  factory ListFlagsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListFlagsResponse(
-    data: sdkRequired<List<Flag>>(
-      (json['data'] as List?)?.map((e) => Flag.fromJson(e as Map<String, dynamic>)).toList(),
-      'data',
-    ),
-    pagination: sdkRequired<ListFlagsResponsePagination>(
-      json['pagination'] != null ? ListFlagsResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-  ), json);
+  factory ListFlagsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagsResponse(
+            data: sdkRequired<List<Flag>>(
+              (json['data'] as List?)
+                  ?.map((e) => Flag.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'data',
+            ),
+            pagination: sdkRequired<ListFlagsResponsePagination>(
+              json['pagination'] != null
+                  ? ListFlagsResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'data': data.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }

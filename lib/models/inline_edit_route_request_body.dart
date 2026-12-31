@@ -7,31 +7,45 @@ part of 'inline.dart';
 class EditRouteRequestBody implements SdkJsonModel {
   /// The full route object to replace the existing route with
   final EditRouteRequestBodyRoute? route;
+
   /// If true, restores the staged route to the value in the production version.
   final bool? restore;
 
   const EditRouteRequestBody({this.route, this.restore});
 
-  EditRouteRequestBody Function({EditRouteRequestBodyRoute? route, bool? restore}) get copyWith => _copyWith;
+  EditRouteRequestBody Function(
+      {EditRouteRequestBodyRoute? route,
+      bool? restore}) get copyWith => _copyWith;
 
   EditRouteRequestBody _copyWith({
     Object? route = sdkOmittedValue,
     Object? restore = sdkOmittedValue,
-  }) => EditRouteRequestBody(
-    route: identical(route, sdkOmittedValue) ? this.route : route as EditRouteRequestBodyRoute?,
-    restore: identical(restore, sdkOmittedValue) ? this.restore : restore as bool?,
-  );
+  }) =>
+      EditRouteRequestBody(
+        route: identical(route, sdkOmittedValue)
+            ? this.route
+            : route as EditRouteRequestBodyRoute?,
+        restore: identical(restore, sdkOmittedValue)
+            ? this.restore
+            : restore as bool?,
+      );
 
-  factory EditRouteRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EditRouteRequestBody(
-    route: json['route'] != null ? EditRouteRequestBodyRoute.fromJson(json['route'] as Map<String, dynamic>) : null,
-    restore: json['restore'] as bool?,
-  ), json);
+  factory EditRouteRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteRequestBody(
+            route: json['route'] != null
+                ? EditRouteRequestBodyRoute.fromJson(
+                    json['route'] as Map<String, dynamic>)
+                : null,
+            restore: json['restore'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (route case final value?) 'route': value.toJson(),
-    if (restore case final value?) 'restore': value,
-  };
+        if (route case final value?) 'route': value.toJson(),
+        if (restore case final value?) 'restore': value,
+      };
 }
 
 class EditRouteResponseRouteRouteLocale implements SdkJsonModel {
@@ -40,29 +54,40 @@ class EditRouteResponseRouteRouteLocale implements SdkJsonModel {
 
   const EditRouteResponseRouteRouteLocale({this.cookie, this.redirect});
 
-  EditRouteResponseRouteRouteLocale Function({String? cookie, Map<String, String>? redirect}) get copyWith => _copyWith;
+  EditRouteResponseRouteRouteLocale Function(
+      {String? cookie,
+      Map<String, String>? redirect}) get copyWith => _copyWith;
 
   EditRouteResponseRouteRouteLocale _copyWith({
     Object? cookie = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => EditRouteResponseRouteRouteLocale(
-    cookie: identical(cookie, sdkOmittedValue) ? this.cookie : cookie as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as Map<String, String>?,
-  );
+  }) =>
+      EditRouteResponseRouteRouteLocale(
+        cookie: identical(cookie, sdkOmittedValue)
+            ? this.cookie
+            : cookie as String?,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as Map<String, String>?,
+      );
 
-  factory EditRouteResponseRouteRouteLocale.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteResponseRouteRouteLocale(
-    cookie: json['cookie'] as String?,
-    redirect: json['redirect'] == null ? null : Map<String, dynamic>.from(json['redirect'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-  ), json);
+  factory EditRouteResponseRouteRouteLocale.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteResponseRouteRouteLocale(
+            cookie: json['cookie'] as String?,
+            redirect: json['redirect'] == null
+                ? null
+                : Map<String, dynamic>.from(json['redirect'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cookie case final value?) 'cookie': value,
-    if (redirect case final value?) 'redirect': value,
-  };
+        if (cookie case final value?) 'cookie': value,
+        if (redirect case final value?) 'redirect': value,
+      };
 }
 
 class EditRouteResponseRouteRouteMitigate implements SdkJsonModel {
@@ -70,28 +95,36 @@ class EditRouteResponseRouteRouteMitigate implements SdkJsonModel {
 
   const EditRouteResponseRouteRouteMitigate({required this.action});
 
-  EditRouteResponseRouteRouteMitigate Function({
-    EditRouteResponseRouteRouteMitigateAction action
-  }) get copyWith => _copyWith;
+  EditRouteResponseRouteRouteMitigate Function(
+          {EditRouteResponseRouteRouteMitigateAction action})
+      get copyWith => _copyWith;
 
   EditRouteResponseRouteRouteMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => EditRouteResponseRouteRouteMitigate(
-    action: identical(action, sdkOmittedValue) ? this.action : action as EditRouteResponseRouteRouteMitigateAction,
-  );
+          {Object? action = sdkOmittedValue}) =>
+      EditRouteResponseRouteRouteMitigate(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as EditRouteResponseRouteRouteMitigateAction,
+      );
 
-  factory EditRouteResponseRouteRouteMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteResponseRouteRouteMitigate(
-    action: sdkRequired<EditRouteResponseRouteRouteMitigateAction>(
-      json['action'] != null ? EditRouteResponseRouteRouteMitigateAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-  ), json);
+  factory EditRouteResponseRouteRouteMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteResponseRouteRouteMitigate(
+            action: sdkRequired<EditRouteResponseRouteRouteMitigateAction>(
+              json['action'] != null
+                  ? EditRouteResponseRouteRouteMitigateAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
 /// The route definition from @vercel/routing-utils.
@@ -100,6 +133,7 @@ class EditRouteResponseRouteRoute implements SdkJsonModel {
   final EditRouteResponseRouteRouteCheck? check;
   final EditRouteResponseRouteRouteContinue? continue_;
   final String? dest;
+
   /// Typed representation of the `EditRouteResponseRouteRouteDestination` API schema.
   final EditRouteResponseRouteRouteDestination? destination;
   final List<String>? env;
@@ -108,16 +142,21 @@ class EditRouteResponseRouteRoute implements SdkJsonModel {
   final EditRouteResponseRouteRouteImportant? important;
   final EditRouteResponseRouteRouteLocale? locale;
   final List<String>? methods;
+
   /// A middleware index in the `middleware` key under the build result
   final double? middleware;
+
   /// A middleware key within the `output` key under the build result. Overrides a `middleware` definition.
   final String? middlewarePath;
+
   /// The original middleware matchers.
   final List<String>? middlewareRawSrc;
   final List<EditRouteResponseRouteRouteMissingItem>? missing;
   final EditRouteResponseRouteRouteMitigate? mitigate;
   final EditRouteResponseRouteRouteOverride? override_;
-  final EditRouteResponseRouteRouteRespectOriginCacheControl? respectOriginCacheControl;
+  final EditRouteResponseRouteRouteRespectOriginCacheControl?
+      respectOriginCacheControl;
+
   /// Aliases for `src`, `dest`, and `status`. These provide consistency with the `rewrites`, `redirects`, and `headers`
   /// fields which use `source`, `destination`, and `statusCode`. During normalization, the string forms are converted
   /// to their canonical forms (`src`, `dest`, `status`) and stripped from the route object. `destination` may also be a
@@ -173,7 +212,8 @@ class EditRouteResponseRouteRoute implements SdkJsonModel {
     List<EditRouteResponseRouteRouteMissingItem>? missing,
     EditRouteResponseRouteRouteMitigate? mitigate,
     EditRouteResponseRouteRouteOverride? override_,
-    EditRouteResponseRouteRouteRespectOriginCacheControl? respectOriginCacheControl,
+    EditRouteResponseRouteRouteRespectOriginCacheControl?
+        respectOriginCacheControl,
     String? source,
     String src,
     double? status,
@@ -205,146 +245,226 @@ class EditRouteResponseRouteRoute implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? statusCode = sdkOmittedValue,
     Object? transforms = sdkOmittedValue,
-  }) => EditRouteResponseRouteRoute(
-    caseSensitive: identical(
-      caseSensitive,
-      sdkOmittedValue,
-    ) ? this.caseSensitive : caseSensitive as EditRouteResponseRouteRouteCaseSensitive?,
-    check: identical(check, sdkOmittedValue) ? this.check : check as EditRouteResponseRouteRouteCheck?,
-    continue_: identical(
-      continue_,
-      sdkOmittedValue,
-    ) ? this.continue_ : continue_ as EditRouteResponseRouteRouteContinue?,
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    destination: identical(
-      destination,
-      sdkOmittedValue,
-    ) ? this.destination : destination as EditRouteResponseRouteRouteDestination?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    has: identical(has, sdkOmittedValue) ? this.has : has as List<EditRouteResponseRouteRouteHasItem>?,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>?,
-    important: identical(important, sdkOmittedValue) ? this.important : important as EditRouteResponseRouteRouteImportant?,
-    locale: identical(locale, sdkOmittedValue) ? this.locale : locale as EditRouteResponseRouteRouteLocale?,
-    methods: identical(methods, sdkOmittedValue) ? this.methods : methods as List<String>?,
-    middleware: identical(middleware, sdkOmittedValue) ? this.middleware : middleware as double?,
-    middlewarePath: identical(middlewarePath, sdkOmittedValue) ? this.middlewarePath : middlewarePath as String?,
-    middlewareRawSrc: identical(
-      middlewareRawSrc,
-      sdkOmittedValue,
-    ) ? this.middlewareRawSrc : middlewareRawSrc as List<String>?,
-    missing: identical(
-      missing,
-      sdkOmittedValue,
-    ) ? this.missing : missing as List<EditRouteResponseRouteRouteMissingItem>?,
-    mitigate: identical(mitigate, sdkOmittedValue) ? this.mitigate : mitigate as EditRouteResponseRouteRouteMitigate?,
-    override_: identical(
-      override_,
-      sdkOmittedValue,
-    ) ? this.override_ : override_ as EditRouteResponseRouteRouteOverride?,
-    respectOriginCacheControl: identical(
-      respectOriginCacheControl,
-      sdkOmittedValue,
-    )
-      ? this.respectOriginCacheControl
-      : respectOriginCacheControl as EditRouteResponseRouteRouteRespectOriginCacheControl?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double?,
-    statusCode: identical(statusCode, sdkOmittedValue) ? this.statusCode : statusCode as double?,
-    transforms: identical(
-      transforms,
-      sdkOmittedValue,
-    ) ? this.transforms : transforms as List<EditRouteResponseRouteRouteTransformsItem>?,
-  );
+  }) =>
+      EditRouteResponseRouteRoute(
+        caseSensitive: identical(
+          caseSensitive,
+          sdkOmittedValue,
+        )
+            ? this.caseSensitive
+            : caseSensitive as EditRouteResponseRouteRouteCaseSensitive?,
+        check: identical(check, sdkOmittedValue)
+            ? this.check
+            : check as EditRouteResponseRouteRouteCheck?,
+        continue_: identical(
+          continue_,
+          sdkOmittedValue,
+        )
+            ? this.continue_
+            : continue_ as EditRouteResponseRouteRouteContinue?,
+        dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+        destination: identical(
+          destination,
+          sdkOmittedValue,
+        )
+            ? this.destination
+            : destination as EditRouteResponseRouteRouteDestination?,
+        env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
+        has: identical(has, sdkOmittedValue)
+            ? this.has
+            : has as List<EditRouteResponseRouteRouteHasItem>?,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>?,
+        important: identical(important, sdkOmittedValue)
+            ? this.important
+            : important as EditRouteResponseRouteRouteImportant?,
+        locale: identical(locale, sdkOmittedValue)
+            ? this.locale
+            : locale as EditRouteResponseRouteRouteLocale?,
+        methods: identical(methods, sdkOmittedValue)
+            ? this.methods
+            : methods as List<String>?,
+        middleware: identical(middleware, sdkOmittedValue)
+            ? this.middleware
+            : middleware as double?,
+        middlewarePath: identical(middlewarePath, sdkOmittedValue)
+            ? this.middlewarePath
+            : middlewarePath as String?,
+        middlewareRawSrc: identical(
+          middlewareRawSrc,
+          sdkOmittedValue,
+        )
+            ? this.middlewareRawSrc
+            : middlewareRawSrc as List<String>?,
+        missing: identical(
+          missing,
+          sdkOmittedValue,
+        )
+            ? this.missing
+            : missing as List<EditRouteResponseRouteRouteMissingItem>?,
+        mitigate: identical(mitigate, sdkOmittedValue)
+            ? this.mitigate
+            : mitigate as EditRouteResponseRouteRouteMitigate?,
+        override_: identical(
+          override_,
+          sdkOmittedValue,
+        )
+            ? this.override_
+            : override_ as EditRouteResponseRouteRouteOverride?,
+        respectOriginCacheControl: identical(
+          respectOriginCacheControl,
+          sdkOmittedValue,
+        )
+            ? this.respectOriginCacheControl
+            : respectOriginCacheControl
+                as EditRouteResponseRouteRouteRespectOriginCacheControl?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as String?,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as double?,
+        statusCode: identical(statusCode, sdkOmittedValue)
+            ? this.statusCode
+            : statusCode as double?,
+        transforms: identical(
+          transforms,
+          sdkOmittedValue,
+        )
+            ? this.transforms
+            : transforms as List<EditRouteResponseRouteRouteTransformsItem>?,
+      );
 
-  factory EditRouteResponseRouteRoute.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EditRouteResponseRouteRoute(
-    caseSensitive: json['caseSensitive'] != null
-      ? EditRouteResponseRouteRouteCaseSensitive.fromJson(json['caseSensitive'] as bool)
-      : null,
-    check: json['check'] != null ? EditRouteResponseRouteRouteCheck.fromJson(json['check'] as bool) : null,
-    continue_: json['continue'] != null ? EditRouteResponseRouteRouteContinue.fromJson(json['continue'] as bool) : null,
-    dest: json['dest'] as String?,
-    destination: json['destination'] != null
-      ? EditRouteResponseRouteRouteDestination.fromJson(json['destination'])
-      : null,
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    has: (json['has'] as List?)?.map((e) => EditRouteResponseRouteRouteHasItem.fromJson(e)).toList(),
-    headers: json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    important: json['important'] != null ? EditRouteResponseRouteRouteImportant.fromJson(json['important'] as bool) : null,
-    locale: json['locale'] != null
-      ? EditRouteResponseRouteRouteLocale.fromJson(json['locale'] as Map<String, dynamic>)
-      : null,
-    methods: (json['methods'] as List?)?.map((e) => e as String).toList(),
-    middleware: (json['middleware'] as num?)?.toDouble(),
-    middlewarePath: json['middlewarePath'] as String?,
-    middlewareRawSrc: (json['middlewareRawSrc'] as List?)?.map((e) => e as String).toList(),
-    missing: (json['missing'] as List?)?.map((e) => EditRouteResponseRouteRouteMissingItem.fromJson(e)).toList(),
-    mitigate: json['mitigate'] != null ? EditRouteResponseRouteRouteMitigate.fromJson(
-      json['mitigate'] as Map<String, dynamic>
-    ) : null,
-    override_: json['override'] != null ? EditRouteResponseRouteRouteOverride.fromJson(json['override'] as bool) : null,
-    respectOriginCacheControl: json['respectOriginCacheControl'] != null
-      ? EditRouteResponseRouteRouteRespectOriginCacheControl.fromJson(
-      json['respectOriginCacheControl'] as bool
-    ) : null,
-    source: json['source'] as String?,
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    status: (json['status'] as num?)?.toDouble(),
-    statusCode: (json['statusCode'] as num?)?.toDouble(),
-    transforms: (json['transforms'] as List?)?.map(
-      (e) => EditRouteResponseRouteRouteTransformsItem.fromJson(e)
-    ).toList(),
-  ), json);
+  factory EditRouteResponseRouteRoute.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteResponseRouteRoute(
+            caseSensitive: json['caseSensitive'] != null
+                ? EditRouteResponseRouteRouteCaseSensitive.fromJson(
+                    json['caseSensitive'] as bool)
+                : null,
+            check: json['check'] != null
+                ? EditRouteResponseRouteRouteCheck.fromJson(
+                    json['check'] as bool)
+                : null,
+            continue_: json['continue'] != null
+                ? EditRouteResponseRouteRouteContinue.fromJson(
+                    json['continue'] as bool)
+                : null,
+            dest: json['dest'] as String?,
+            destination: json['destination'] != null
+                ? EditRouteResponseRouteRouteDestination.fromJson(
+                    json['destination'])
+                : null,
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            has: (json['has'] as List?)
+                ?.map((e) => EditRouteResponseRouteRouteHasItem.fromJson(e))
+                .toList(),
+            headers: json['headers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['headers'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            important: json['important'] != null
+                ? EditRouteResponseRouteRouteImportant.fromJson(
+                    json['important'] as bool)
+                : null,
+            locale: json['locale'] != null
+                ? EditRouteResponseRouteRouteLocale.fromJson(
+                    json['locale'] as Map<String, dynamic>)
+                : null,
+            methods:
+                (json['methods'] as List?)?.map((e) => e as String).toList(),
+            middleware: (json['middleware'] as num?)?.toDouble(),
+            middlewarePath: json['middlewarePath'] as String?,
+            middlewareRawSrc: (json['middlewareRawSrc'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            missing: (json['missing'] as List?)
+                ?.map((e) => EditRouteResponseRouteRouteMissingItem.fromJson(e))
+                .toList(),
+            mitigate: json['mitigate'] != null
+                ? EditRouteResponseRouteRouteMitigate.fromJson(
+                    json['mitigate'] as Map<String, dynamic>)
+                : null,
+            override_: json['override'] != null
+                ? EditRouteResponseRouteRouteOverride.fromJson(
+                    json['override'] as bool)
+                : null,
+            respectOriginCacheControl: json['respectOriginCacheControl'] != null
+                ? EditRouteResponseRouteRouteRespectOriginCacheControl.fromJson(
+                    json['respectOriginCacheControl'] as bool)
+                : null,
+            source: json['source'] as String?,
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            status: (json['status'] as num?)?.toDouble(),
+            statusCode: (json['statusCode'] as num?)?.toDouble(),
+            transforms: (json['transforms'] as List?)
+                ?.map((e) =>
+                    EditRouteResponseRouteRouteTransformsItem.fromJson(e))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (caseSensitive case final value?) 'caseSensitive': value.toJson(),
-    if (check case final value?) 'check': value.toJson(),
-    if (continue_ case final value?) 'continue': value.toJson(),
-    if (dest case final value?) 'dest': value,
-    if (destination case final value?) 'destination': value.toJson(),
-    if (env case final value?) 'env': value,
-    if (has case final value?) 'has': value.map((item) => item.toJson()).toList(),
-    if (headers case final value?) 'headers': value,
-    if (important case final value?) 'important': value.toJson(),
-    if (locale case final value?) 'locale': value.toJson(),
-    if (methods case final value?) 'methods': value,
-    if (middleware case final value?) 'middleware': value,
-    if (middlewarePath case final value?) 'middlewarePath': value,
-    if (middlewareRawSrc case final value?) 'middlewareRawSrc': value,
-    if (missing case final value?) 'missing': value.map((item) => item.toJson()).toList(),
-    if (mitigate case final value?) 'mitigate': value.toJson(),
-    if (override_ case final value?) 'override': value.toJson(),
-    if (respectOriginCacheControl case final value?) 'respectOriginCacheControl': value.toJson(),
-    if (source case final value?) 'source': value,
-    'src': src,
-    if (status case final value?) 'status': value,
-    if (statusCode case final value?) 'statusCode': value,
-    if (transforms case final value?) 'transforms': value.map((item) => item.toJson()).toList(),
-  };
+        if (caseSensitive case final value?) 'caseSensitive': value.toJson(),
+        if (check case final value?) 'check': value.toJson(),
+        if (continue_ case final value?) 'continue': value.toJson(),
+        if (dest case final value?) 'dest': value,
+        if (destination case final value?) 'destination': value.toJson(),
+        if (env case final value?) 'env': value,
+        if (has case final value?)
+          'has': value.map((item) => item.toJson()).toList(),
+        if (headers case final value?) 'headers': value,
+        if (important case final value?) 'important': value.toJson(),
+        if (locale case final value?) 'locale': value.toJson(),
+        if (methods case final value?) 'methods': value,
+        if (middleware case final value?) 'middleware': value,
+        if (middlewarePath case final value?) 'middlewarePath': value,
+        if (middlewareRawSrc case final value?) 'middlewareRawSrc': value,
+        if (missing case final value?)
+          'missing': value.map((item) => item.toJson()).toList(),
+        if (mitigate case final value?) 'mitigate': value.toJson(),
+        if (override_ case final value?) 'override': value.toJson(),
+        if (respectOriginCacheControl case final value?)
+          'respectOriginCacheControl': value.toJson(),
+        if (source case final value?) 'source': value,
+        'src': src,
+        if (status case final value?) 'status': value,
+        if (statusCode case final value?) 'statusCode': value,
+        if (transforms case final value?)
+          'transforms': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class EditRouteResponseRoute implements SdkJsonModel {
   /// Optional description of what the routing rule does.
   final String? description;
+
   /// Whether the routing rule is enabled. Defaults to true.
   final EditRouteResponseRouteEnabled? enabled;
+
   /// Unique identifier for the routing rule.
   final String id;
+
   /// Human-readable name for the routing rule.
   final String name;
+
   /// Original destination provided by user.
   final String? rawDest;
+
   /// Original source pattern provided by user (path-to-regexp or regex). Used to display the user's input in API
   /// responses.
   final String? rawSrc;
+
   /// The route definition from @vercel/routing-utils.
   final EditRouteResponseRouteRoute route;
   final EditRouteResponseRouteRouteType? routeType;
+
   /// The syntax type of the source pattern. Determines how the pattern is compiled to regex.
   final EditRouteResponseRouteSrcSyntax? srcSyntax;
+
   /// Whether this route is new and not yet published to production. Set to true only when a route is first created via
   /// add-route. Cleared (set to false) when a version is promoted to production.
   final EditRouteResponseRouteStaged? staged;
@@ -386,46 +506,80 @@ class EditRouteResponseRoute implements SdkJsonModel {
     Object? routeType = sdkOmittedValue,
     Object? srcSyntax = sdkOmittedValue,
     Object? staged = sdkOmittedValue,
-  }) => EditRouteResponseRoute(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as EditRouteResponseRouteEnabled?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    rawDest: identical(rawDest, sdkOmittedValue) ? this.rawDest : rawDest as String?,
-    rawSrc: identical(rawSrc, sdkOmittedValue) ? this.rawSrc : rawSrc as String?,
-    route: identical(route, sdkOmittedValue) ? this.route : route as EditRouteResponseRouteRoute,
-    routeType: identical(routeType, sdkOmittedValue) ? this.routeType : routeType as EditRouteResponseRouteRouteType?,
-    srcSyntax: identical(srcSyntax, sdkOmittedValue) ? this.srcSyntax : srcSyntax as EditRouteResponseRouteSrcSyntax?,
-    staged: identical(staged, sdkOmittedValue) ? this.staged : staged as EditRouteResponseRouteStaged?,
-  );
+  }) =>
+      EditRouteResponseRoute(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as EditRouteResponseRouteEnabled?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        rawDest: identical(rawDest, sdkOmittedValue)
+            ? this.rawDest
+            : rawDest as String?,
+        rawSrc: identical(rawSrc, sdkOmittedValue)
+            ? this.rawSrc
+            : rawSrc as String?,
+        route: identical(route, sdkOmittedValue)
+            ? this.route
+            : route as EditRouteResponseRouteRoute,
+        routeType: identical(routeType, sdkOmittedValue)
+            ? this.routeType
+            : routeType as EditRouteResponseRouteRouteType?,
+        srcSyntax: identical(srcSyntax, sdkOmittedValue)
+            ? this.srcSyntax
+            : srcSyntax as EditRouteResponseRouteSrcSyntax?,
+        staged: identical(staged, sdkOmittedValue)
+            ? this.staged
+            : staged as EditRouteResponseRouteStaged?,
+      );
 
-  factory EditRouteResponseRoute.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EditRouteResponseRoute(
-    description: json['description'] as String?,
-    enabled: json['enabled'] != null ? EditRouteResponseRouteEnabled.fromJson(json['enabled'] as bool) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    rawDest: json['rawDest'] as String?,
-    rawSrc: json['rawSrc'] as String?,
-    route: sdkRequired<EditRouteResponseRouteRoute>(
-      json['route'] != null ? EditRouteResponseRouteRoute.fromJson(json['route'] as Map<String, dynamic>) : null,
-      'route',
-    ),
-    routeType: json['routeType'] != null ? EditRouteResponseRouteRouteType.fromJson(json['routeType'] as String) : null,
-    srcSyntax: json['srcSyntax'] != null ? EditRouteResponseRouteSrcSyntax.fromJson(json['srcSyntax'] as String) : null,
-    staged: json['staged'] != null ? EditRouteResponseRouteStaged.fromJson(json['staged'] as bool) : null,
-  ), json);
+  factory EditRouteResponseRoute.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteResponseRoute(
+            description: json['description'] as String?,
+            enabled: json['enabled'] != null
+                ? EditRouteResponseRouteEnabled.fromJson(
+                    json['enabled'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            rawDest: json['rawDest'] as String?,
+            rawSrc: json['rawSrc'] as String?,
+            route: sdkRequired<EditRouteResponseRouteRoute>(
+              json['route'] != null
+                  ? EditRouteResponseRouteRoute.fromJson(
+                      json['route'] as Map<String, dynamic>)
+                  : null,
+              'route',
+            ),
+            routeType: json['routeType'] != null
+                ? EditRouteResponseRouteRouteType.fromJson(
+                    json['routeType'] as String)
+                : null,
+            srcSyntax: json['srcSyntax'] != null
+                ? EditRouteResponseRouteSrcSyntax.fromJson(
+                    json['srcSyntax'] as String)
+                : null,
+            staged: json['staged'] != null
+                ? EditRouteResponseRouteStaged.fromJson(json['staged'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    if (enabled case final value?) 'enabled': value.toJson(),
-    'id': id,
-    'name': name,
-    if (rawDest case final value?) 'rawDest': value,
-    if (rawSrc case final value?) 'rawSrc': value,
-    'route': route.toJson(),
-    if (routeType case final value?) 'routeType': value.toJson(),
-    if (srcSyntax case final value?) 'srcSyntax': value.toJson(),
-    if (staged case final value?) 'staged': value.toJson(),
-  };
+        if (description case final value?) 'description': value,
+        if (enabled case final value?) 'enabled': value.toJson(),
+        'id': id,
+        'name': name,
+        if (rawDest case final value?) 'rawDest': value,
+        if (rawSrc case final value?) 'rawSrc': value,
+        'route': route.toJson(),
+        if (routeType case final value?) 'routeType': value.toJson(),
+        if (srcSyntax case final value?) 'srcSyntax': value.toJson(),
+        if (staged case final value?) 'staged': value.toJson(),
+      };
 }

@@ -7,39 +7,54 @@ part of 'inline.dart';
 class UpdateSandboxRequestBody implements SdkJsonModel {
   /// Resources to define the VM
   final UpdateSandboxRequestBodyResources? resources;
+
   /// The runtime environment for the sandbox. Determines the pre-installed language runtimes and tools available.
   final UpdateSandboxRequestBodyRuntime? runtime;
+
   /// Maximum duration in milliseconds that the sandbox can run before being automatically stopped.
   final int? timeout;
+
   /// Whether the sandbox persists its state across restarts via automatic snapshots.
   final bool? persistent;
+
   /// Default snapshot expiration time in milliseconds. Set to 0 to disable expiration. When set, this value is used as
   /// the default expiration for all snapshots created for this sandbox.
   final UpdateSandboxBodySnapshotExpiration? snapshotExpiration;
+
   /// Protect the N most recent snapshots with different expiration/deletion behavior. Set to null to clear.
   final UpdateSandboxRequestKeepLastSnapshots? keepLastSnapshots;
+
   /// Typed representation of the `UpdateSandboxRequestNetworkPolicy` API schema.
   final UpdateSandboxRequestNetworkPolicy? networkPolicy;
+
   /// The Vercel region in which to create the sandbox.
   final UpdateSandboxRequestBodyRegion? region;
+
   /// The regions the sandbox falls back to when it cannot be created in `region`.
   final List<UpdateSandboxRequestBodyFailoverRegionsItem>? failoverRegions;
+
   /// Drives to mount to the sandbox at the provided path. Replaces the current mounts; an empty object removes them
   /// all. Changes take effect when the next session starts.
   final Map<String, UpdateSandboxRequestBodyMountsValue>? mounts;
+
   /// The Connect network id for the target Secure Compute private network. Set to null to remove the sandbox from
   /// Secure Compute.
   final UpdateSandboxBodyNetworkId? networkId;
+
   /// Default environment variables for the sandbox. Set to empty object to clear.
   final Map<String, String>? env;
+
   /// List of ports to expose from the sandbox. Each port will be accessible via a unique URL. Maximum of 15 ports can
   /// be exposed.
   final List<int>? ports;
+
   /// The snapshot ID to set as the current snapshot. Must be active and belong to the same project.
   final String? currentSnapshotId;
+
   /// Key-value tags to associate with the sandbox. Replaces existing tags. Set to empty object to clear. Maximum 5
   /// tags.
   final Map<String, String>? tags;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -96,96 +111,157 @@ class UpdateSandboxRequestBody implements SdkJsonModel {
     Object? ports = sdkOmittedValue,
     Object? currentSnapshotId = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
-  }) => UpdateSandboxRequestBody(
-    resources: identical(resources, sdkOmittedValue) ? this.resources : resources as UpdateSandboxRequestBodyResources?,
-    runtime: identical(runtime, sdkOmittedValue) ? this.runtime : runtime as UpdateSandboxRequestBodyRuntime?,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as int?,
-    persistent: identical(persistent, sdkOmittedValue) ? this.persistent : persistent as bool?,
-    snapshotExpiration: identical(
-      snapshotExpiration,
-      sdkOmittedValue,
-    ) ? this.snapshotExpiration : snapshotExpiration as UpdateSandboxBodySnapshotExpiration?,
-    keepLastSnapshots: identical(
-      keepLastSnapshots,
-      sdkOmittedValue,
-    ) ? this.keepLastSnapshots : keepLastSnapshots as UpdateSandboxRequestKeepLastSnapshots?,
-    networkPolicy: identical(
-      networkPolicy,
-      sdkOmittedValue,
-    ) ? this.networkPolicy : networkPolicy as UpdateSandboxRequestNetworkPolicy?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as UpdateSandboxRequestBodyRegion?,
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    ) ? this.failoverRegions : failoverRegions as List<UpdateSandboxRequestBodyFailoverRegionsItem>?,
-    mounts: identical(
-      mounts,
-      sdkOmittedValue,
-    ) ? this.mounts : mounts as Map<String, UpdateSandboxRequestBodyMountsValue>?,
-    networkId: identical(networkId, sdkOmittedValue) ? this.networkId : networkId as UpdateSandboxBodyNetworkId?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as Map<String, String>?,
-    ports: identical(ports, sdkOmittedValue) ? this.ports : ports as List<int>?,
-    currentSnapshotId: identical(
-      currentSnapshotId,
-      sdkOmittedValue,
-    ) ? this.currentSnapshotId : currentSnapshotId as String?,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as Map<String, String>?,
-    clear: clear,
-  );
+  }) =>
+      UpdateSandboxRequestBody(
+        resources: identical(resources, sdkOmittedValue)
+            ? this.resources
+            : resources as UpdateSandboxRequestBodyResources?,
+        runtime: identical(runtime, sdkOmittedValue)
+            ? this.runtime
+            : runtime as UpdateSandboxRequestBodyRuntime?,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as int?,
+        persistent: identical(persistent, sdkOmittedValue)
+            ? this.persistent
+            : persistent as bool?,
+        snapshotExpiration: identical(
+          snapshotExpiration,
+          sdkOmittedValue,
+        )
+            ? this.snapshotExpiration
+            : snapshotExpiration as UpdateSandboxBodySnapshotExpiration?,
+        keepLastSnapshots: identical(
+          keepLastSnapshots,
+          sdkOmittedValue,
+        )
+            ? this.keepLastSnapshots
+            : keepLastSnapshots as UpdateSandboxRequestKeepLastSnapshots?,
+        networkPolicy: identical(
+          networkPolicy,
+          sdkOmittedValue,
+        )
+            ? this.networkPolicy
+            : networkPolicy as UpdateSandboxRequestNetworkPolicy?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as UpdateSandboxRequestBodyRegion?,
+        failoverRegions: identical(
+          failoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.failoverRegions
+            : failoverRegions
+                as List<UpdateSandboxRequestBodyFailoverRegionsItem>?,
+        mounts: identical(
+          mounts,
+          sdkOmittedValue,
+        )
+            ? this.mounts
+            : mounts as Map<String, UpdateSandboxRequestBodyMountsValue>?,
+        networkId: identical(networkId, sdkOmittedValue)
+            ? this.networkId
+            : networkId as UpdateSandboxBodyNetworkId?,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as Map<String, String>?,
+        ports: identical(ports, sdkOmittedValue)
+            ? this.ports
+            : ports as List<int>?,
+        currentSnapshotId: identical(
+          currentSnapshotId,
+          sdkOmittedValue,
+        )
+            ? this.currentSnapshotId
+            : currentSnapshotId as String?,
+        tags: identical(tags, sdkOmittedValue)
+            ? this.tags
+            : tags as Map<String, String>?,
+        clear: clear,
+      );
 
-  factory UpdateSandboxRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateSandboxRequestBody(
-    resources: json['resources'] != null ? UpdateSandboxRequestBodyResources.fromJson(
-      json['resources'] as Map<String, dynamic>
-    ) : null,
-    runtime: json['runtime'] != null ? UpdateSandboxRequestBodyRuntime.fromJson(json['runtime'] as String) : null,
-    timeout: (json['timeout'] as num?)?.toInt(),
-    persistent: json['persistent'] as bool?,
-    snapshotExpiration: json['snapshotExpiration'] != null
-      ? UpdateSandboxBodySnapshotExpiration.fromJson(json['snapshotExpiration'])
-      : null,
-    keepLastSnapshots: json['keepLastSnapshots'] != null
-      ? UpdateSandboxRequestKeepLastSnapshots.fromJson(json['keepLastSnapshots'])
-      : null,
-    networkPolicy: json['networkPolicy'] != null
-      ? UpdateSandboxRequestNetworkPolicy.fromJson(json['networkPolicy'])
-      : null,
-    region: json['region'] != null ? UpdateSandboxRequestBodyRegion.fromJson(json['region'] as String) : null,
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => UpdateSandboxRequestBodyFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-    mounts: json['mounts'] == null ? null : Map<String, dynamic>.from(json['mounts'] as Map).map(
-      (key, value) => MapEntry(key, UpdateSandboxRequestBodyMountsValue.fromJson(value as Map<String, dynamic>))
-    ),
-    networkId: json['networkId'] != null ? UpdateSandboxBodyNetworkId.fromJson(json['networkId']) : null,
-    env: json['env'] == null ? null : Map<String, dynamic>.from(json['env'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    ports: (json['ports'] as List?)?.map((e) => (e as num).toInt()).toList(),
-    currentSnapshotId: json['currentSnapshotId'] as String?,
-    tags: json['tags'] == null ? null : Map<String, dynamic>.from(json['tags'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-  ), json);
+  factory UpdateSandboxRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSandboxRequestBody(
+            resources: json['resources'] != null
+                ? UpdateSandboxRequestBodyResources.fromJson(
+                    json['resources'] as Map<String, dynamic>)
+                : null,
+            runtime: json['runtime'] != null
+                ? UpdateSandboxRequestBodyRuntime.fromJson(
+                    json['runtime'] as String)
+                : null,
+            timeout: (json['timeout'] as num?)?.toInt(),
+            persistent: json['persistent'] as bool?,
+            snapshotExpiration: json['snapshotExpiration'] != null
+                ? UpdateSandboxBodySnapshotExpiration.fromJson(
+                    json['snapshotExpiration'])
+                : null,
+            keepLastSnapshots: json['keepLastSnapshots'] != null
+                ? UpdateSandboxRequestKeepLastSnapshots.fromJson(
+                    json['keepLastSnapshots'])
+                : null,
+            networkPolicy: json['networkPolicy'] != null
+                ? UpdateSandboxRequestNetworkPolicy.fromJson(
+                    json['networkPolicy'])
+                : null,
+            region: json['region'] != null
+                ? UpdateSandboxRequestBodyRegion.fromJson(
+                    json['region'] as String)
+                : null,
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    UpdateSandboxRequestBodyFailoverRegionsItem.fromJson(
+                        e as String))
+                .toList(),
+            mounts: json['mounts'] == null
+                ? null
+                : Map<String, dynamic>.from(json['mounts'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        UpdateSandboxRequestBodyMountsValue.fromJson(
+                            value as Map<String, dynamic>))),
+            networkId: json['networkId'] != null
+                ? UpdateSandboxBodyNetworkId.fromJson(json['networkId'])
+                : null,
+            env: json['env'] == null
+                ? null
+                : Map<String, dynamic>.from(json['env'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            ports: (json['ports'] as List?)
+                ?.map((e) => (e as num).toInt())
+                .toList(),
+            currentSnapshotId: json['currentSnapshotId'] as String?,
+            tags: json['tags'] == null
+                ? null
+                : Map<String, dynamic>.from(json['tags'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'snapshotExpiration'}),
-    if (resources case final value?) 'resources': value.toJson(),
-    if (runtime case final value?) 'runtime': value.toJson(),
-    if (timeout case final value?) 'timeout': value,
-    if (persistent case final value?) 'persistent': value,
-    if (snapshotExpiration case final value?) 'snapshotExpiration': value.toJson(),
-    if (keepLastSnapshots case final value?) 'keepLastSnapshots': value.toJson(),
-    if (networkPolicy case final value?) 'networkPolicy': value.toJson(),
-    if (region case final value?) 'region': value.toJson(),
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-    if (mounts case final value?) 'mounts': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (networkId case final value?) 'networkId': value.toJson(),
-    if (env case final value?) 'env': value,
-    if (ports case final value?) 'ports': value,
-    if (currentSnapshotId case final value?) 'currentSnapshotId': value,
-    if (tags case final value?) 'tags': value,
-  };
+        ...sdkClearedFields(clear, const {'snapshotExpiration'}),
+        if (resources case final value?) 'resources': value.toJson(),
+        if (runtime case final value?) 'runtime': value.toJson(),
+        if (timeout case final value?) 'timeout': value,
+        if (persistent case final value?) 'persistent': value,
+        if (snapshotExpiration case final value?)
+          'snapshotExpiration': value.toJson(),
+        if (keepLastSnapshots case final value?)
+          'keepLastSnapshots': value.toJson(),
+        if (networkPolicy case final value?) 'networkPolicy': value.toJson(),
+        if (region case final value?) 'region': value.toJson(),
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+        if (mounts case final value?)
+          'mounts': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (networkId case final value?) 'networkId': value.toJson(),
+        if (env case final value?) 'env': value,
+        if (ports case final value?) 'ports': value,
+        if (currentSnapshotId case final value?) 'currentSnapshotId': value,
+        if (tags case final value?) 'tags': value,
+      };
 }
 
 class DeleteSandboxResponse implements SdkJsonModel {
@@ -194,23 +270,33 @@ class DeleteSandboxResponse implements SdkJsonModel {
 
   const DeleteSandboxResponse({required this.sandbox});
 
-  DeleteSandboxResponse Function({NamedSandbox sandbox}) get copyWith => _copyWith;
+  DeleteSandboxResponse Function({NamedSandbox sandbox}) get copyWith =>
+      _copyWith;
 
-  DeleteSandboxResponse _copyWith({Object? sandbox = sdkOmittedValue}) => DeleteSandboxResponse(
-    sandbox: identical(sandbox, sdkOmittedValue) ? this.sandbox : sandbox as NamedSandbox,
-  );
+  DeleteSandboxResponse _copyWith({Object? sandbox = sdkOmittedValue}) =>
+      DeleteSandboxResponse(
+        sandbox: identical(sandbox, sdkOmittedValue)
+            ? this.sandbox
+            : sandbox as NamedSandbox,
+      );
 
-  factory DeleteSandboxResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteSandboxResponse(
-    sandbox: sdkRequired<NamedSandbox>(
-      json['sandbox'] != null ? NamedSandbox.fromJson(json['sandbox'] as Map<String, dynamic>) : null,
-      'sandbox',
-    ),
-  ), json);
+  factory DeleteSandboxResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteSandboxResponse(
+            sandbox: sdkRequired<NamedSandbox>(
+              json['sandbox'] != null
+                  ? NamedSandbox.fromJson(
+                      json['sandbox'] as Map<String, dynamic>)
+                  : null,
+              'sandbox',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'sandbox': sandbox.toJson(),
-  };
+        'sandbox': sandbox.toJson(),
+      };
 }
 
 class ListSessionCommandsResponse implements SdkJsonModel {
@@ -218,45 +304,63 @@ class ListSessionCommandsResponse implements SdkJsonModel {
 
   const ListSessionCommandsResponse({required this.commands});
 
-  ListSessionCommandsResponse Function({List<SessionCommand> commands}) get copyWith => _copyWith;
+  ListSessionCommandsResponse Function({List<SessionCommand> commands})
+      get copyWith => _copyWith;
 
-  ListSessionCommandsResponse _copyWith({Object? commands = sdkOmittedValue}) => ListSessionCommandsResponse(
-    commands: identical(commands, sdkOmittedValue) ? this.commands : commands as List<SessionCommand>,
-  );
+  ListSessionCommandsResponse _copyWith({Object? commands = sdkOmittedValue}) =>
+      ListSessionCommandsResponse(
+        commands: identical(commands, sdkOmittedValue)
+            ? this.commands
+            : commands as List<SessionCommand>,
+      );
 
-  factory ListSessionCommandsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListSessionCommandsResponse(
-    commands: sdkRequired<List<SessionCommand>>(
-      (json['commands'] as List?)?.map((e) => SessionCommand.fromJson(e as Map<String, dynamic>)).toList(),
-      'commands',
-    ),
-  ), json);
+  factory ListSessionCommandsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListSessionCommandsResponse(
+            commands: sdkRequired<List<SessionCommand>>(
+              (json['commands'] as List?)
+                  ?.map(
+                      (e) => SessionCommand.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'commands',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'commands': commands.map((item) => item.toJson()).toList(),
-  };
+        'commands': commands.map((item) => item.toJson()).toList(),
+      };
 }
 
 class RunSessionCommandRequestBody implements SdkJsonModel {
   /// The executable or shell command to run. This is the program name without arguments.
   final String command;
+
   /// Arguments to pass to the command. Each argument should be a separate array element.
   final List<String>? args;
+
   /// The working directory in which to execute the command. Defaults to the sandbox home directory if not specified.
   final String? cwd;
+
   /// Additional environment variables to set for this command. These are merged with the sandbox environment.
   final Map<String, String>? env;
+
   /// Execute the command with root (superuser) privileges.
   final bool? sudo;
+
   /// If true, returns an ND-JSON stream that emits the command status when started and again when finished. Useful for
   /// synchronously waiting for command completion.
   final bool? wait;
+
   /// If true, stream the logs of the command execution in real-time via ND-JSON. This is only applicable if `wait` is
   /// also true.
   final bool? logs;
+
   /// Maximum duration in milliseconds the command may run before it is killed with SIGKILL, up to 5 hours. Enforced at
   /// exec time, independently of `wait`.
   final int? timeout;
+
   /// If true, keeps the command stdin open so it can be written to with the stdin endpoint while the command runs. When
   /// false, the command reads from an empty stdin.
   final bool? attachStdin;
@@ -295,45 +399,59 @@ class RunSessionCommandRequestBody implements SdkJsonModel {
     Object? logs = sdkOmittedValue,
     Object? timeout = sdkOmittedValue,
     Object? attachStdin = sdkOmittedValue,
-  }) => RunSessionCommandRequestBody(
-    command: identical(command, sdkOmittedValue) ? this.command : command as String,
-    args: identical(args, sdkOmittedValue) ? this.args : args as List<String>?,
-    cwd: identical(cwd, sdkOmittedValue) ? this.cwd : cwd as String?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as Map<String, String>?,
-    sudo: identical(sudo, sdkOmittedValue) ? this.sudo : sudo as bool?,
-    wait: identical(wait, sdkOmittedValue) ? this.wait : wait as bool?,
-    logs: identical(logs, sdkOmittedValue) ? this.logs : logs as bool?,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as int?,
-    attachStdin: identical(attachStdin, sdkOmittedValue) ? this.attachStdin : attachStdin as bool?,
-  );
+  }) =>
+      RunSessionCommandRequestBody(
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as String,
+        args: identical(args, sdkOmittedValue)
+            ? this.args
+            : args as List<String>?,
+        cwd: identical(cwd, sdkOmittedValue) ? this.cwd : cwd as String?,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as Map<String, String>?,
+        sudo: identical(sudo, sdkOmittedValue) ? this.sudo : sudo as bool?,
+        wait: identical(wait, sdkOmittedValue) ? this.wait : wait as bool?,
+        logs: identical(logs, sdkOmittedValue) ? this.logs : logs as bool?,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as int?,
+        attachStdin: identical(attachStdin, sdkOmittedValue)
+            ? this.attachStdin
+            : attachStdin as bool?,
+      );
 
   factory RunSessionCommandRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RunSessionCommandRequestBody(
-    command: sdkRequired<String>(json['command'] as String?, 'command'),
-    args: (json['args'] as List?)?.map((e) => e as String).toList(),
-    cwd: json['cwd'] as String?,
-    env: json['env'] == null ? null : Map<String, dynamic>.from(json['env'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    sudo: json['sudo'] as bool?,
-    wait: json['wait'] as bool?,
-    logs: json['logs'] as bool?,
-    timeout: (json['timeout'] as num?)?.toInt(),
-    attachStdin: json['attachStdin'] as bool?,
-  ), json);
+      sdkKeepRawJson(
+          RunSessionCommandRequestBody(
+            command: sdkRequired<String>(json['command'] as String?, 'command'),
+            args: (json['args'] as List?)?.map((e) => e as String).toList(),
+            cwd: json['cwd'] as String?,
+            env: json['env'] == null
+                ? null
+                : Map<String, dynamic>.from(json['env'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            sudo: json['sudo'] as bool?,
+            wait: json['wait'] as bool?,
+            logs: json['logs'] as bool?,
+            timeout: (json['timeout'] as num?)?.toInt(),
+            attachStdin: json['attachStdin'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'command': command,
-    if (args case final value?) 'args': value,
-    if (cwd case final value?) 'cwd': value,
-    if (env case final value?) 'env': value,
-    if (sudo case final value?) 'sudo': value,
-    if (wait case final value?) 'wait': value,
-    if (logs case final value?) 'logs': value,
-    if (timeout case final value?) 'timeout': value,
-    if (attachStdin case final value?) 'attachStdin': value,
-  };
+        'command': command,
+        if (args case final value?) 'args': value,
+        if (cwd case final value?) 'cwd': value,
+        if (env case final value?) 'env': value,
+        if (sudo case final value?) 'sudo': value,
+        if (wait case final value?) 'wait': value,
+        if (logs case final value?) 'logs': value,
+        if (timeout case final value?) 'timeout': value,
+        if (attachStdin case final value?) 'attachStdin': value,
+      };
 }
 
 class RunSessionCommandResponseData implements SdkJsonModel {
@@ -342,24 +460,34 @@ class RunSessionCommandResponseData implements SdkJsonModel {
 
   const RunSessionCommandResponseData({required this.command});
 
-  RunSessionCommandResponseData Function({SessionCommand command}) get copyWith => _copyWith;
+  RunSessionCommandResponseData Function({SessionCommand command})
+      get copyWith => _copyWith;
 
-  RunSessionCommandResponseData _copyWith({Object? command = sdkOmittedValue}) => RunSessionCommandResponseData(
-    command: identical(command, sdkOmittedValue) ? this.command : command as SessionCommand,
-  );
+  RunSessionCommandResponseData _copyWith(
+          {Object? command = sdkOmittedValue}) =>
+      RunSessionCommandResponseData(
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as SessionCommand,
+      );
 
   factory RunSessionCommandResponseData.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RunSessionCommandResponseData(
-    command: sdkRequired<SessionCommand>(
-      json['command'] != null ? SessionCommand.fromJson(json['command'] as Map<String, dynamic>) : null,
-      'command',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          RunSessionCommandResponseData(
+            command: sdkRequired<SessionCommand>(
+              json['command'] != null
+                  ? SessionCommand.fromJson(
+                      json['command'] as Map<String, dynamic>)
+                  : null,
+              'command',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'command': command.toJson(),
-  };
+        'command': command.toJson(),
+      };
 }
 
 class GetSessionCommandResponse implements SdkJsonModel {
@@ -368,23 +496,33 @@ class GetSessionCommandResponse implements SdkJsonModel {
 
   const GetSessionCommandResponse({required this.command});
 
-  GetSessionCommandResponse Function({SessionCommand command}) get copyWith => _copyWith;
+  GetSessionCommandResponse Function({SessionCommand command}) get copyWith =>
+      _copyWith;
 
-  GetSessionCommandResponse _copyWith({Object? command = sdkOmittedValue}) => GetSessionCommandResponse(
-    command: identical(command, sdkOmittedValue) ? this.command : command as SessionCommand,
-  );
+  GetSessionCommandResponse _copyWith({Object? command = sdkOmittedValue}) =>
+      GetSessionCommandResponse(
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as SessionCommand,
+      );
 
-  factory GetSessionCommandResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetSessionCommandResponse(
-    command: sdkRequired<SessionCommand>(
-      json['command'] != null ? SessionCommand.fromJson(json['command'] as Map<String, dynamic>) : null,
-      'command',
-    ),
-  ), json);
+  factory GetSessionCommandResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSessionCommandResponse(
+            command: sdkRequired<SessionCommand>(
+              json['command'] != null
+                  ? SessionCommand.fromJson(
+                      json['command'] as Map<String, dynamic>)
+                  : null,
+              'command',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'command': command.toJson(),
-  };
+        'command': command.toJson(),
+      };
 }
 
 class KillSessionCommandRequestBody implements SdkJsonModel {
@@ -394,21 +532,27 @@ class KillSessionCommandRequestBody implements SdkJsonModel {
 
   const KillSessionCommandRequestBody({required this.signal});
 
-  KillSessionCommandRequestBody Function({double signal}) get copyWith => _copyWith;
+  KillSessionCommandRequestBody Function({double signal}) get copyWith =>
+      _copyWith;
 
-  KillSessionCommandRequestBody _copyWith({Object? signal = sdkOmittedValue}) => KillSessionCommandRequestBody(
-    signal: identical(signal, sdkOmittedValue) ? this.signal : signal as double,
-  );
+  KillSessionCommandRequestBody _copyWith({Object? signal = sdkOmittedValue}) =>
+      KillSessionCommandRequestBody(
+        signal:
+            identical(signal, sdkOmittedValue) ? this.signal : signal as double,
+      );
 
   factory KillSessionCommandRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(KillSessionCommandRequestBody(
-    signal: sdkRequired<double>((json['signal'] as num?)?.toDouble(), 'signal'),
-  ), json);
+      sdkKeepRawJson(
+          KillSessionCommandRequestBody(
+            signal: sdkRequired<double>(
+                (json['signal'] as num?)?.toDouble(), 'signal'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'signal': signal,
-  };
+        'signal': signal,
+      };
 }
 
 class KillSessionCommandResponse implements SdkJsonModel {
@@ -417,21 +561,31 @@ class KillSessionCommandResponse implements SdkJsonModel {
 
   const KillSessionCommandResponse({required this.command});
 
-  KillSessionCommandResponse Function({SessionCommand command}) get copyWith => _copyWith;
+  KillSessionCommandResponse Function({SessionCommand command}) get copyWith =>
+      _copyWith;
 
-  KillSessionCommandResponse _copyWith({Object? command = sdkOmittedValue}) => KillSessionCommandResponse(
-    command: identical(command, sdkOmittedValue) ? this.command : command as SessionCommand,
-  );
+  KillSessionCommandResponse _copyWith({Object? command = sdkOmittedValue}) =>
+      KillSessionCommandResponse(
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as SessionCommand,
+      );
 
-  factory KillSessionCommandResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(KillSessionCommandResponse(
-    command: sdkRequired<SessionCommand>(
-      json['command'] != null ? SessionCommand.fromJson(json['command'] as Map<String, dynamic>) : null,
-      'command',
-    ),
-  ), json);
+  factory KillSessionCommandResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          KillSessionCommandResponse(
+            command: sdkRequired<SessionCommand>(
+              json['command'] != null
+                  ? SessionCommand.fromJson(
+                      json['command'] as Map<String, dynamic>)
+                  : null,
+              'command',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'command': command.toJson(),
-  };
+        'command': command.toJson(),
+      };
 }

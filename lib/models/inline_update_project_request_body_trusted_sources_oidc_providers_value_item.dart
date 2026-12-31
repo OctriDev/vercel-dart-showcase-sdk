@@ -4,9 +4,11 @@
 part of 'inline.dart';
 
 // Inline operation models
-class UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem implements SdkJsonModel {
+class UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem
+    implements SdkJsonModel {
   /// The label or description of the trusted source
   final String? label;
+
   /// A set of environments, expressed as explicit slugs, a named preset, or both. At least one of `slugs` or `preset`
   /// must be set.
   final UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo to;
@@ -28,35 +30,52 @@ class UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem implements Sd
     Object? label = sdkOmittedValue,
     Object? to = sdkOmittedValue,
     Object? claims = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    to: identical(to, sdkOmittedValue) ? this.to : to as UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo,
-    claims: identical(claims, sdkOmittedValue) ? this.claims : claims as Map<String, List<String>>,
-  );
+  }) =>
+      UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem(
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        to: identical(to, sdkOmittedValue)
+            ? this.to
+            : to
+                as UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo,
+        claims: identical(claims, sdkOmittedValue)
+            ? this.claims
+            : claims as Map<String, List<String>>,
+      );
 
-  factory UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem(
-    label: json['label'] as String?,
-    to: sdkRequired<UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo>(
-      json['to'] != null
-        ? UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo.fromJson(json['to'] as Map<String, dynamic>)
-        : null,
-      'to',
-    ),
-    claims: sdkRequired<Map<String, List<String>>>(
-      json['claims'] == null ? null : Map<String, dynamic>.from(json['claims'] as Map).map(
-        (key, value) => MapEntry(key, (value as List).map((item) => item as String).toList())
-      ),
-      'claims',
-    ),
-  ), json);
+  factory UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem(
+            label: json['label'] as String?,
+            to: sdkRequired<
+                UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo>(
+              json['to'] != null
+                  ? UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo
+                      .fromJson(json['to'] as Map<String, dynamic>)
+                  : null,
+              'to',
+            ),
+            claims: sdkRequired<Map<String, List<String>>>(
+              json['claims'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['claims'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          (value as List)
+                              .map((item) => item as String)
+                              .toList())),
+              'claims',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    'to': to.toJson(),
-    'claims': claims,
-  };
+        if (label case final value?) 'label': value,
+        'to': to.toJson(),
+        'claims': claims,
+      };
 }
 
 /// Deployment Protection Trusted Sources
@@ -66,90 +85,122 @@ class UpdateProjectRequestBodyTrustedSources implements SdkJsonModel {
   /// enabled when not stored. Omitting this field preserves its stored value, including when trustedSources is cleared.
   /// Set true explicitly to re-enable.
   final bool? enableVercelCiSameRepository;
-  final Map<String, UpdateProjectRequestBodyTrustedSourcesProjectsValue>? projects;
-  final Map<String, List<UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem>>? oidcProviders;
+  final Map<String, UpdateProjectRequestBodyTrustedSourcesProjectsValue>?
+      projects;
+  final Map<String,
+          List<UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem>>?
+      oidcProviders;
 
-  const UpdateProjectRequestBodyTrustedSources({this.enableVercelCiSameRepository, this.projects, this.oidcProviders});
+  const UpdateProjectRequestBodyTrustedSources(
+      {this.enableVercelCiSameRepository, this.projects, this.oidcProviders});
 
   UpdateProjectRequestBodyTrustedSources Function({
     bool? enableVercelCiSameRepository,
     Map<String, UpdateProjectRequestBodyTrustedSourcesProjectsValue>? projects,
-    Map<String, List<UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem>>? oidcProviders,
+    Map<String,
+            List<UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem>>?
+        oidcProviders,
   }) get copyWith => _copyWith;
 
   UpdateProjectRequestBodyTrustedSources _copyWith({
     Object? enableVercelCiSameRepository = sdkOmittedValue,
     Object? projects = sdkOmittedValue,
     Object? oidcProviders = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedSources(
-    enableVercelCiSameRepository: identical(
-      enableVercelCiSameRepository,
-      sdkOmittedValue,
-    ) ? this.enableVercelCiSameRepository : enableVercelCiSameRepository as bool?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as Map<String, UpdateProjectRequestBodyTrustedSourcesProjectsValue>?,
-    oidcProviders: identical(
-      oidcProviders,
-      sdkOmittedValue,
-    )
-      ? this.oidcProviders
-      : oidcProviders as Map<String, List<UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem>>?,
-  );
+  }) =>
+      UpdateProjectRequestBodyTrustedSources(
+        enableVercelCiSameRepository: identical(
+          enableVercelCiSameRepository,
+          sdkOmittedValue,
+        )
+            ? this.enableVercelCiSameRepository
+            : enableVercelCiSameRepository as bool?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as Map<String,
+                UpdateProjectRequestBodyTrustedSourcesProjectsValue>?,
+        oidcProviders: identical(
+          oidcProviders,
+          sdkOmittedValue,
+        )
+            ? this.oidcProviders
+            : oidcProviders as Map<
+                String,
+                List<
+                    UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem>>?,
+      );
 
-  factory UpdateProjectRequestBodyTrustedSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedSources(
-    enableVercelCiSameRepository: json['enableVercelCiSameRepository'] as bool?,
-    projects: json['projects'] == null ? null : Map<String, dynamic>.from(json['projects'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        UpdateProjectRequestBodyTrustedSourcesProjectsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    oidcProviders: json['oidcProviders'] == null ? null : Map<String, dynamic>.from(json['oidcProviders'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        (value as List).map(
-          (item) => UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem.fromJson(item as Map<String, dynamic>)
-        ).toList(),
-      )
-    ),
-  ), json);
+  factory UpdateProjectRequestBodyTrustedSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedSources(
+            enableVercelCiSameRepository:
+                json['enableVercelCiSameRepository'] as bool?,
+            projects: json['projects'] == null
+                ? null
+                : Map<String, dynamic>.from(json['projects'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          UpdateProjectRequestBodyTrustedSourcesProjectsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+            oidcProviders: json['oidcProviders'] == null
+                ? null
+                : Map<String, dynamic>.from(json['oidcProviders'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          (value as List)
+                              .map((item) =>
+                                  UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItem
+                                      .fromJson(item as Map<String, dynamic>))
+                              .toList(),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enableVercelCiSameRepository case final value?) 'enableVercelCiSameRepository': value,
-    if (projects case final value?) 'projects': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (oidcProviders case final value?) 'oidcProviders': value.map(
-      (key, value) => MapEntry(key, value.map((item) => item.toJson()).toList())
-    ),
-  };
+        if (enableVercelCiSameRepository case final value?)
+          'enableVercelCiSameRepository': value,
+        if (projects case final value?)
+          'projects': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (oidcProviders case final value?)
+          'oidcProviders': value.map((key, value) =>
+              MapEntry(key, value.map((item) => item.toJson()).toList())),
+      };
 }
 
-class UpdateProjectRequestBodyOptionsAllowlistPathsItem implements SdkJsonModel {
+class UpdateProjectRequestBodyOptionsAllowlistPathsItem
+    implements SdkJsonModel {
   /// The regex path that should not be protected by Deployment Protection
   final String value;
 
-  const UpdateProjectRequestBodyOptionsAllowlistPathsItem({required this.value});
+  const UpdateProjectRequestBodyOptionsAllowlistPathsItem(
+      {required this.value});
 
-  UpdateProjectRequestBodyOptionsAllowlistPathsItem Function({String value}) get copyWith => _copyWith;
+  UpdateProjectRequestBodyOptionsAllowlistPathsItem Function({String value})
+      get copyWith => _copyWith;
 
   UpdateProjectRequestBodyOptionsAllowlistPathsItem _copyWith(
-    {Object? value = sdkOmittedValue}
-  ) => UpdateProjectRequestBodyOptionsAllowlistPathsItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+          {Object? value = sdkOmittedValue}) =>
+      UpdateProjectRequestBodyOptionsAllowlistPathsItem(
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory UpdateProjectRequestBodyOptionsAllowlistPathsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyOptionsAllowlistPathsItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UpdateProjectRequestBodyOptionsAllowlistPathsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyOptionsAllowlistPathsItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-  };
+        'value': value,
+      };
 }
 
 /// Specify a list of paths that should not be protected by Deployment Protection to enable Cors preflight requests
@@ -158,42 +209,52 @@ class UpdateProjectRequestBodyOptionsAllowlist implements SdkJsonModel {
 
   const UpdateProjectRequestBodyOptionsAllowlist({required this.paths});
 
-  UpdateProjectRequestBodyOptionsAllowlist Function({
-    List<UpdateProjectRequestBodyOptionsAllowlistPathsItem> paths
-  }) get copyWith => _copyWith;
+  UpdateProjectRequestBodyOptionsAllowlist Function(
+          {List<UpdateProjectRequestBodyOptionsAllowlistPathsItem> paths})
+      get copyWith => _copyWith;
 
   UpdateProjectRequestBodyOptionsAllowlist _copyWith(
-    {Object? paths = sdkOmittedValue}
-  ) => UpdateProjectRequestBodyOptionsAllowlist(
-    paths: identical(
-      paths,
-      sdkOmittedValue,
-    ) ? this.paths : paths as List<UpdateProjectRequestBodyOptionsAllowlistPathsItem>,
-  );
+          {Object? paths = sdkOmittedValue}) =>
+      UpdateProjectRequestBodyOptionsAllowlist(
+        paths: identical(
+          paths,
+          sdkOmittedValue,
+        )
+            ? this.paths
+            : paths as List<UpdateProjectRequestBodyOptionsAllowlistPathsItem>,
+      );
 
-  factory UpdateProjectRequestBodyOptionsAllowlist.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyOptionsAllowlist(
-    paths: sdkRequired<List<UpdateProjectRequestBodyOptionsAllowlistPathsItem>>(
-      (json['paths'] as List?)?.map(
-        (e) => UpdateProjectRequestBodyOptionsAllowlistPathsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'paths',
-    ),
-  ), json);
+  factory UpdateProjectRequestBodyOptionsAllowlist.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyOptionsAllowlist(
+            paths: sdkRequired<
+                List<UpdateProjectRequestBodyOptionsAllowlistPathsItem>>(
+              (json['paths'] as List?)
+                  ?.map((e) => UpdateProjectRequestBodyOptionsAllowlistPathsItem
+                      .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'paths',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'paths': paths.map((item) => item.toJson()).toList(),
-  };
+        'paths': paths.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UpdateProjectRequestBodyDismissedToastsItem implements SdkJsonModel {
   /// unique identifier for the dismissed toast
   final String key;
+
   /// unix timestamp representing the time the toast was dimissed
   final double dismissedAt;
+
   /// Whether the toast was dismissed, the action was accepted, or the dismissal with this key should be removed
   final UpdateProjectRequestBodyDismissedToastsItemAction action;
+
   /// Typed representation of the `UpdateProjectRequestDismissedToastsItemValue` API schema.
   final UpdateProjectRequestDismissedToastsItemValue value;
 
@@ -216,37 +277,53 @@ class UpdateProjectRequestBodyDismissedToastsItem implements SdkJsonModel {
     Object? dismissedAt = sdkOmittedValue,
     Object? action = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyDismissedToastsItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    dismissedAt: identical(dismissedAt, sdkOmittedValue) ? this.dismissedAt : dismissedAt as double,
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateProjectRequestBodyDismissedToastsItemAction,
-    value: identical(value, sdkOmittedValue) ? this.value : value as UpdateProjectRequestDismissedToastsItemValue,
-  );
+  }) =>
+      UpdateProjectRequestBodyDismissedToastsItem(
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        dismissedAt: identical(dismissedAt, sdkOmittedValue)
+            ? this.dismissedAt
+            : dismissedAt as double,
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as UpdateProjectRequestBodyDismissedToastsItemAction,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as UpdateProjectRequestDismissedToastsItemValue,
+      );
 
-  factory UpdateProjectRequestBodyDismissedToastsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyDismissedToastsItem(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    dismissedAt: sdkRequired<double>((json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
-    action: sdkRequired<UpdateProjectRequestBodyDismissedToastsItemAction>(
-      json['action'] != null
-        ? UpdateProjectRequestBodyDismissedToastsItemAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    value: sdkRequired<UpdateProjectRequestDismissedToastsItemValue>(
-      json['value'] != null ? UpdateProjectRequestDismissedToastsItemValue.fromJson(json['value']) : null,
-      'value',
-    ),
-  ), json);
+  factory UpdateProjectRequestBodyDismissedToastsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyDismissedToastsItem(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            dismissedAt: sdkRequired<double>(
+                (json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
+            action:
+                sdkRequired<UpdateProjectRequestBodyDismissedToastsItemAction>(
+              json['action'] != null
+                  ? UpdateProjectRequestBodyDismissedToastsItemAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            value: sdkRequired<UpdateProjectRequestDismissedToastsItemValue>(
+              json['value'] != null
+                  ? UpdateProjectRequestDismissedToastsItemValue.fromJson(
+                      json['value'])
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'dismissedAt': dismissedAt,
-    'action': action.toJson(),
-    'value': value.toJson(),
-  };
+        'key': key,
+        'dismissedAt': dismissedAt,
+        'action': action.toJson(),
+        'value': value.toJson(),
+      };
 }

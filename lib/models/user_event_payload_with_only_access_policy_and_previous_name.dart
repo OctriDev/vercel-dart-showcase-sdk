@@ -5,90 +5,116 @@ part of 'user.dart';
 
 // user domain models
 /// The payload of the event, if requested.
-class UserEventPayloadWithOnlyAccessPolicyAndPreviousName implements SdkJsonModel {
+class UserEventPayloadWithOnlyAccessPolicyAndPreviousName
+    implements SdkJsonModel {
   /// Required object value serialized in the `accessPolicy` wire field.
-  final UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy accessPolicy;
+  final UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy
+      accessPolicy;
+
   /// Optional `string` value serialized in the `previousName` wire field.
   final String? previousName;
 
-  const UserEventPayloadWithOnlyAccessPolicyAndPreviousName({required this.accessPolicy, this.previousName});
+  const UserEventPayloadWithOnlyAccessPolicyAndPreviousName(
+      {required this.accessPolicy, this.previousName});
 
   UserEventPayloadWithOnlyAccessPolicyAndPreviousName Function({
-    UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy accessPolicy,
+    UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy
+        accessPolicy,
     String? previousName,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyAccessPolicyAndPreviousName _copyWith({
     Object? accessPolicy = sdkOmittedValue,
     Object? previousName = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyAccessPolicyAndPreviousName(
-    accessPolicy: identical(
-      accessPolicy,
-      sdkOmittedValue,
-    ) ? this.accessPolicy : accessPolicy as UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy,
-    previousName: identical(previousName, sdkOmittedValue) ? this.previousName : previousName as String?,
-  );
+  }) =>
+      UserEventPayloadWithOnlyAccessPolicyAndPreviousName(
+        accessPolicy: identical(
+          accessPolicy,
+          sdkOmittedValue,
+        )
+            ? this.accessPolicy
+            : accessPolicy
+                as UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy,
+        previousName: identical(previousName, sdkOmittedValue)
+            ? this.previousName
+            : previousName as String?,
+      );
 
-  factory UserEventPayloadWithOnlyAccessPolicyAndPreviousName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyAccessPolicyAndPreviousName(
-    accessPolicy: sdkRequired<UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy>(
-      json['accessPolicy'] != null ? UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy.fromJson(
-        json['accessPolicy'] as Map<String, dynamic>
-      ) : null,
-      'accessPolicy',
-    ),
-    previousName: json['previousName'] as String?,
-  ), json);
+  factory UserEventPayloadWithOnlyAccessPolicyAndPreviousName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyAccessPolicyAndPreviousName(
+            accessPolicy: sdkRequired<
+                UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy>(
+              json['accessPolicy'] != null
+                  ? UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy
+                      .fromJson(json['accessPolicy'] as Map<String, dynamic>)
+                  : null,
+              'accessPolicy',
+            ),
+            previousName: json['previousName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessPolicy': accessPolicy.toJson(),
-    if (previousName case final value?) 'previousName': value,
-  };
+        'accessPolicy': accessPolicy.toJson(),
+        if (previousName case final value?) 'previousName': value,
+      };
 }
 
 /// Required object value serialized in the `accessPolicy` wire field.
 class UserEventPayloadWithMemberAccessPolicy implements SdkJsonModel {
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
-  const UserEventPayloadWithMemberAccessPolicy({required this.id, required this.name});
+  const UserEventPayloadWithMemberAccessPolicy(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithMemberAccessPolicy Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithMemberAccessPolicy Function({String id, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithMemberAccessPolicy _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithMemberAccessPolicy(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithMemberAccessPolicy(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithMemberAccessPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMemberAccessPolicy(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithMemberAccessPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMemberAccessPolicy(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// Required object value serialized in the `member` wire field.
 class UserEventPayloadWithMemberMember implements SdkJsonModel {
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required enumerated value serialized in the `kind` wire field.
   final UserEventPayloadWithMemberMemberKind kind;
+
   /// Optional `string` value serialized in the `name` wire field.
   final String? name;
 
-  const UserEventPayloadWithMemberMember({required this.id, required this.kind, this.name});
+  const UserEventPayloadWithMemberMember(
+      {required this.id, required this.kind, this.name});
 
   UserEventPayloadWithMemberMember Function({
     String id,
@@ -100,38 +126,49 @@ class UserEventPayloadWithMemberMember implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithMemberMember(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as UserEventPayloadWithMemberMemberKind,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      UserEventPayloadWithMemberMember(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as UserEventPayloadWithMemberMemberKind,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory UserEventPayloadWithMemberMember.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMemberMember(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    kind: sdkRequired<UserEventPayloadWithMemberMemberKind>(
-      json['kind'] != null ? UserEventPayloadWithMemberMemberKind.fromJson(json['kind'] as String) : null,
-      'kind',
-    ),
-    name: json['name'] as String?,
-  ), json);
+  factory UserEventPayloadWithMemberMember.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMemberMember(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            kind: sdkRequired<UserEventPayloadWithMemberMemberKind>(
+              json['kind'] != null
+                  ? UserEventPayloadWithMemberMemberKind.fromJson(
+                      json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'kind': kind.toJson(),
-    if (name case final value?) 'name': value,
-  };
+        'id': id,
+        'kind': kind.toJson(),
+        if (name case final value?) 'name': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithMember implements SdkJsonModel {
   /// Required object value serialized in the `accessPolicy` wire field.
   final UserEventPayloadWithMemberAccessPolicy accessPolicy;
+
   /// Required object value serialized in the `member` wire field.
   final UserEventPayloadWithMemberMember member;
 
-  const UserEventPayloadWithMember({required this.accessPolicy, required this.member});
+  const UserEventPayloadWithMember(
+      {required this.accessPolicy, required this.member});
 
   UserEventPayloadWithMember Function({
     UserEventPayloadWithMemberAccessPolicy accessPolicy,
@@ -141,64 +178,83 @@ class UserEventPayloadWithMember implements SdkJsonModel {
   UserEventPayloadWithMember _copyWith({
     Object? accessPolicy = sdkOmittedValue,
     Object? member = sdkOmittedValue,
-  }) => UserEventPayloadWithMember(
-    accessPolicy: identical(
-      accessPolicy,
-      sdkOmittedValue,
-    ) ? this.accessPolicy : accessPolicy as UserEventPayloadWithMemberAccessPolicy,
-    member: identical(member, sdkOmittedValue) ? this.member : member as UserEventPayloadWithMemberMember,
-  );
+  }) =>
+      UserEventPayloadWithMember(
+        accessPolicy: identical(
+          accessPolicy,
+          sdkOmittedValue,
+        )
+            ? this.accessPolicy
+            : accessPolicy as UserEventPayloadWithMemberAccessPolicy,
+        member: identical(member, sdkOmittedValue)
+            ? this.member
+            : member as UserEventPayloadWithMemberMember,
+      );
 
-  factory UserEventPayloadWithMember.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithMember(
-    accessPolicy: sdkRequired<UserEventPayloadWithMemberAccessPolicy>(
-      json['accessPolicy'] != null ? UserEventPayloadWithMemberAccessPolicy.fromJson(
-        json['accessPolicy'] as Map<String, dynamic>
-      ) : null,
-      'accessPolicy',
-    ),
-    member: sdkRequired<UserEventPayloadWithMemberMember>(
-      json['member'] != null ? UserEventPayloadWithMemberMember.fromJson(json['member'] as Map<String, dynamic>) : null,
-      'member',
-    ),
-  ), json);
+  factory UserEventPayloadWithMember.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMember(
+            accessPolicy: sdkRequired<UserEventPayloadWithMemberAccessPolicy>(
+              json['accessPolicy'] != null
+                  ? UserEventPayloadWithMemberAccessPolicy.fromJson(
+                      json['accessPolicy'] as Map<String, dynamic>)
+                  : null,
+              'accessPolicy',
+            ),
+            member: sdkRequired<UserEventPayloadWithMemberMember>(
+              json['member'] != null
+                  ? UserEventPayloadWithMemberMember.fromJson(
+                      json['member'] as Map<String, dynamic>)
+                  : null,
+              'member',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessPolicy': accessPolicy.toJson(),
-    'member': member.toJson(),
-  };
+        'accessPolicy': accessPolicy.toJson(),
+        'member': member.toJson(),
+      };
 }
 
 /// Required object value serialized in the `apiKey` wire field.
 class UserEventPayloadWithBypassAllApiKey implements SdkJsonModel {
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
-  const UserEventPayloadWithBypassAllApiKey({required this.id, required this.name});
+  const UserEventPayloadWithBypassAllApiKey(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithBypassAllApiKey Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithBypassAllApiKey Function({String id, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithBypassAllApiKey _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithBypassAllApiKey(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithBypassAllApiKey(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithBypassAllApiKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBypassAllApiKey(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithBypassAllApiKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBypassAllApiKey(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// Spend budget on an AI Gateway API key, as surfaced in activity messages. Defined locally (rather than imported from
@@ -208,8 +264,10 @@ class UserEventPayloadWithBypassAllApiKey implements SdkJsonModel {
 class UserEventPayloadWithBypassAllBudget implements SdkJsonModel {
   /// Optional array value serialized in the `alertThresholds` wire field.
   final List<double>? alertThresholds;
+
   /// Spend cap, in dollars.
   final double limitAmount;
+
   /// Required enumerated value serialized in the `refreshPeriod` wire field.
   final UserEventPayloadWithBypassAllBudgetRefreshPeriod refreshPeriod;
 
@@ -229,54 +287,73 @@ class UserEventPayloadWithBypassAllBudget implements SdkJsonModel {
     Object? alertThresholds = sdkOmittedValue,
     Object? limitAmount = sdkOmittedValue,
     Object? refreshPeriod = sdkOmittedValue,
-  }) => UserEventPayloadWithBypassAllBudget(
-    alertThresholds: identical(
-      alertThresholds,
-      sdkOmittedValue,
-    ) ? this.alertThresholds : alertThresholds as List<double>?,
-    limitAmount: identical(limitAmount, sdkOmittedValue) ? this.limitAmount : limitAmount as double,
-    refreshPeriod: identical(
-      refreshPeriod,
-      sdkOmittedValue,
-    ) ? this.refreshPeriod : refreshPeriod as UserEventPayloadWithBypassAllBudgetRefreshPeriod,
-  );
+  }) =>
+      UserEventPayloadWithBypassAllBudget(
+        alertThresholds: identical(
+          alertThresholds,
+          sdkOmittedValue,
+        )
+            ? this.alertThresholds
+            : alertThresholds as List<double>?,
+        limitAmount: identical(limitAmount, sdkOmittedValue)
+            ? this.limitAmount
+            : limitAmount as double,
+        refreshPeriod: identical(
+          refreshPeriod,
+          sdkOmittedValue,
+        )
+            ? this.refreshPeriod
+            : refreshPeriod as UserEventPayloadWithBypassAllBudgetRefreshPeriod,
+      );
 
-  factory UserEventPayloadWithBypassAllBudget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBypassAllBudget(
-    alertThresholds: (json['alertThresholds'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    limitAmount: sdkRequired<double>((json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
-    refreshPeriod: sdkRequired<UserEventPayloadWithBypassAllBudgetRefreshPeriod>(
-      json['refreshPeriod'] != null
-        ? UserEventPayloadWithBypassAllBudgetRefreshPeriod.fromJson(json['refreshPeriod'] as String)
-        : null,
-      'refreshPeriod',
-    ),
-  ), json);
+  factory UserEventPayloadWithBypassAllBudget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBypassAllBudget(
+            alertThresholds: (json['alertThresholds'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+            limitAmount: sdkRequired<double>(
+                (json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
+            refreshPeriod:
+                sdkRequired<UserEventPayloadWithBypassAllBudgetRefreshPeriod>(
+              json['refreshPeriod'] != null
+                  ? UserEventPayloadWithBypassAllBudgetRefreshPeriod.fromJson(
+                      json['refreshPeriod'] as String)
+                  : null,
+              'refreshPeriod',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alertThresholds case final value?) 'alertThresholds': value,
-    'limitAmount': limitAmount,
-    'refreshPeriod': refreshPeriod.toJson(),
-  };
+        if (alertThresholds case final value?) 'alertThresholds': value,
+        'limitAmount': limitAmount,
+        'refreshPeriod': refreshPeriod.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithBypassAll implements SdkJsonModel {
   /// Required object value serialized in the `apiKey` wire field.
   final UserEventPayloadWithBypassAllApiKey apiKey;
+
   /// Spend budget on an AI Gateway API key, as surfaced in activity messages. Defined locally (rather than imported
   /// from `@api/pubsub-types`) because `@api/pubsub-types` already depends on `@api/events`; importing it here would
   /// create a circular dependency. Must stay structurally aligned with `APIKeyBudget` in
   /// `@api/pubsub-types/event-payloads/api-keys`.
   final UserEventPayloadWithBypassAllBudget? budget;
+
   /// True when the key was created to bypass all of the team's restrictions (the ZDR-only model restriction and the
   /// provider/model allowlist).
   final UserEventPayloadWithBypassAllBypassAll? bypassAll;
+
   /// True when the key was created with a ZDR exemption.
   final UserEventPayloadWithBypassAllZdrExemption? zdrExemption;
 
-  const UserEventPayloadWithBypassAll({required this.apiKey, this.budget, this.bypassAll, this.zdrExemption});
+  const UserEventPayloadWithBypassAll(
+      {required this.apiKey, this.budget, this.bypassAll, this.zdrExemption});
 
   UserEventPayloadWithBypassAll Function({
     UserEventPayloadWithBypassAllApiKey apiKey,
@@ -290,77 +367,99 @@ class UserEventPayloadWithBypassAll implements SdkJsonModel {
     Object? budget = sdkOmittedValue,
     Object? bypassAll = sdkOmittedValue,
     Object? zdrExemption = sdkOmittedValue,
-  }) => UserEventPayloadWithBypassAll(
-    apiKey: identical(apiKey, sdkOmittedValue) ? this.apiKey : apiKey as UserEventPayloadWithBypassAllApiKey,
-    budget: identical(budget, sdkOmittedValue) ? this.budget : budget as UserEventPayloadWithBypassAllBudget?,
-    bypassAll: identical(
-      bypassAll,
-      sdkOmittedValue,
-    ) ? this.bypassAll : bypassAll as UserEventPayloadWithBypassAllBypassAll?,
-    zdrExemption: identical(
-      zdrExemption,
-      sdkOmittedValue,
-    ) ? this.zdrExemption : zdrExemption as UserEventPayloadWithBypassAllZdrExemption?,
-  );
+  }) =>
+      UserEventPayloadWithBypassAll(
+        apiKey: identical(apiKey, sdkOmittedValue)
+            ? this.apiKey
+            : apiKey as UserEventPayloadWithBypassAllApiKey,
+        budget: identical(budget, sdkOmittedValue)
+            ? this.budget
+            : budget as UserEventPayloadWithBypassAllBudget?,
+        bypassAll: identical(
+          bypassAll,
+          sdkOmittedValue,
+        )
+            ? this.bypassAll
+            : bypassAll as UserEventPayloadWithBypassAllBypassAll?,
+        zdrExemption: identical(
+          zdrExemption,
+          sdkOmittedValue,
+        )
+            ? this.zdrExemption
+            : zdrExemption as UserEventPayloadWithBypassAllZdrExemption?,
+      );
 
   factory UserEventPayloadWithBypassAll.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBypassAll(
-    apiKey: sdkRequired<UserEventPayloadWithBypassAllApiKey>(
-      json['apiKey'] != null
-        ? UserEventPayloadWithBypassAllApiKey.fromJson(json['apiKey'] as Map<String, dynamic>)
-        : null,
-      'apiKey',
-    ),
-    budget: json['budget'] != null
-      ? UserEventPayloadWithBypassAllBudget.fromJson(json['budget'] as Map<String, dynamic>)
-      : null,
-    bypassAll: json['bypassAll'] != null
-      ? UserEventPayloadWithBypassAllBypassAll.fromJson(json['bypassAll'] as bool)
-      : null,
-    zdrExemption: json['zdrExemption'] != null
-      ? UserEventPayloadWithBypassAllZdrExemption.fromJson(json['zdrExemption'] as bool)
-      : null,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithBypassAll(
+            apiKey: sdkRequired<UserEventPayloadWithBypassAllApiKey>(
+              json['apiKey'] != null
+                  ? UserEventPayloadWithBypassAllApiKey.fromJson(
+                      json['apiKey'] as Map<String, dynamic>)
+                  : null,
+              'apiKey',
+            ),
+            budget: json['budget'] != null
+                ? UserEventPayloadWithBypassAllBudget.fromJson(
+                    json['budget'] as Map<String, dynamic>)
+                : null,
+            bypassAll: json['bypassAll'] != null
+                ? UserEventPayloadWithBypassAllBypassAll.fromJson(
+                    json['bypassAll'] as bool)
+                : null,
+            zdrExemption: json['zdrExemption'] != null
+                ? UserEventPayloadWithBypassAllZdrExemption.fromJson(
+                    json['zdrExemption'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apiKey': apiKey.toJson(),
-    if (budget case final value?) 'budget': value.toJson(),
-    if (bypassAll case final value?) 'bypassAll': value.toJson(),
-    if (zdrExemption case final value?) 'zdrExemption': value.toJson(),
-  };
+        'apiKey': apiKey.toJson(),
+        if (budget case final value?) 'budget': value.toJson(),
+        if (bypassAll case final value?) 'bypassAll': value.toJson(),
+        if (zdrExemption case final value?) 'zdrExemption': value.toJson(),
+      };
 }
 
 /// Required object value serialized in the `apiKey` wire field.
 class UserEventPayloadWithOnlyApiKeyApiKey implements SdkJsonModel {
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
-  const UserEventPayloadWithOnlyApiKeyApiKey({required this.id, required this.name});
+  const UserEventPayloadWithOnlyApiKeyApiKey(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithOnlyApiKeyApiKey Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyApiKeyApiKey Function({String id, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyApiKeyApiKey _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyApiKeyApiKey(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyApiKeyApiKey(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithOnlyApiKeyApiKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyApiKeyApiKey(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithOnlyApiKeyApiKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyApiKeyApiKey(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -370,24 +469,32 @@ class UserEventPayloadWithOnlyApiKey implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyApiKey({required this.apiKey});
 
-  UserEventPayloadWithOnlyApiKey Function({UserEventPayloadWithOnlyApiKeyApiKey apiKey}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyApiKey Function(
+      {UserEventPayloadWithOnlyApiKeyApiKey apiKey}) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyApiKey _copyWith({Object? apiKey = sdkOmittedValue}) => UserEventPayloadWithOnlyApiKey(
-    apiKey: identical(apiKey, sdkOmittedValue) ? this.apiKey : apiKey as UserEventPayloadWithOnlyApiKeyApiKey,
-  );
+  UserEventPayloadWithOnlyApiKey _copyWith(
+          {Object? apiKey = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyApiKey(
+        apiKey: identical(apiKey, sdkOmittedValue)
+            ? this.apiKey
+            : apiKey as UserEventPayloadWithOnlyApiKeyApiKey,
+      );
 
   factory UserEventPayloadWithOnlyApiKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyApiKey(
-    apiKey: sdkRequired<UserEventPayloadWithOnlyApiKeyApiKey>(
-      json['apiKey'] != null
-        ? UserEventPayloadWithOnlyApiKeyApiKey.fromJson(json['apiKey'] as Map<String, dynamic>)
-        : null,
-      'apiKey',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyApiKey(
+            apiKey: sdkRequired<UserEventPayloadWithOnlyApiKeyApiKey>(
+              json['apiKey'] != null
+                  ? UserEventPayloadWithOnlyApiKeyApiKey.fromJson(
+                      json['apiKey'] as Map<String, dynamic>)
+                  : null,
+              'apiKey',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apiKey': apiKey.toJson(),
-  };
+        'apiKey': apiKey.toJson(),
+      };
 }

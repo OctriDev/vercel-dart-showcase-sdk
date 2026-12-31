@@ -4,29 +4,38 @@
 part of 'integrations_search.dart';
 
 // integrations_search domain models
-sealed class SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId extends SdkUnion {
+sealed class SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId
+    extends SdkUnion {
   const SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId();
-  factory SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId.fromJson(Object? json) {
-    if (json is String) { return SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdString(json); }
+  factory SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdString(
+          json);
+    }
     if (json is num) {
-      return SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdDouble(json.toDouble());
+      return SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId"
-    );
+        "No variant matched for SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId");
   }
 }
 
 final class SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdString
-  extends SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId {
+    extends SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId {
   final String value;
-  const SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdString(this.value);
-  @override Object? toJson() => value;
+  const SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdDouble
-  extends SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId {
+    extends SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId {
   final double value;
-  const SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdDouble(this.value);
-  @override Object? toJson() => value;
+  const SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

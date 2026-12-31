@@ -4,13 +4,16 @@
 part of 'deployments_get_deployment_response.dart';
 
 // deployments_get_deployment_response domain models
-class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService implements SdkJsonModel {
+class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService
+    implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;
   final String service;
+
   /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no
   /// longer required.
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType? type;
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType?
+      type;
 
   const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService({
     this.path,
@@ -18,65 +21,90 @@ class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService 
     this.type,
   });
 
-  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService Function({
+  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService
+      Function({
     String? path,
     String service,
-    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType? type,
+    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType?
+        type,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService _copyWith({
+  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService
+      _copyWith({
     Object? path = sdkOmittedValue,
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService(
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService(
+            path:
+                identical(path, sdkOmittedValue) ? this.path : path as String?,
+            service: identical(service, sdkOmittedValue)
+                ? this.service
+                : service as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType?,
+          );
 
-  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService(
-    path: json['path'] as String?,
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: json['type'] != null
-      ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType.fromJson(json['type'] as String)
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService(
+            path: json['path'] as String?,
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: json['type'] != null
+                ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType
+                    .fromJson(json['type'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (path case final value?) 'path': value,
-    'service': service,
-    if (type case final value?) 'type': value.toJson(),
-  };
+        if (path case final value?) 'path': value,
+        'service': service,
+        if (type case final value?) 'type': value.toJson(),
+      };
 }
 
-sealed class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination extends SdkUnion {
+sealed class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination
+    extends SdkUnion {
   const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination();
-  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination.fromJson(Object? json) {
-    if (json is String) { return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationString(json); }
+  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationString(
+          json);
+    }
     try {
       return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceModel(
-        GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination");
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination");
   }
 }
 
 final class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationString
-  extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination {
+    extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination {
   final String value;
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceModel
-  extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination {
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService value;
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestination {
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService
+      value;
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

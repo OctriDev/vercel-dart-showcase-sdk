@@ -4,31 +4,38 @@
 part of 'deployments_get_deployment_response.dart';
 
 // deployments_get_deployment_response domain models
-sealed class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq extends SdkUnion {
+sealed class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq
+    extends SdkUnion {
   const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq();
-  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqString(json);
+      return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqDouble(json.toDouble());
+      return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq"
-    );
+        "No variant matched for GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq");
   }
 }
 
 final class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqString
-  extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq {
+    extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq {
   final String value;
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqDouble
-  extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq {
+    extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq {
   final double value;
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

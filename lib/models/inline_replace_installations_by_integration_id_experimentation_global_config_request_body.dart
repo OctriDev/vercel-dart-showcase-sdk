@@ -5,39 +5,47 @@ part of 'inline.dart';
 
 // Inline operation models
 class ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final Map<String, dynamic> data;
 
   const ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody(
-    {required this.data}
-  );
+      {required this.data});
 
-  ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody Function(
-    {Map<String, dynamic> data}
-  ) get copyWith => _copyWith;
+  ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody
+      Function({Map<String, dynamic> data}) get copyWith => _copyWith;
 
-  ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody _copyWith(
-    {Object? data = sdkOmittedValue}
-  ) => ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody(
-    data: identical(data, sdkOmittedValue) ? this.data : data as Map<String, dynamic>,
-  );
+  ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody
+      _copyWith({Object? data = sdkOmittedValue}) =>
+          ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody(
+            data: identical(data, sdkOmittedValue)
+                ? this.data
+                : data as Map<String, dynamic>,
+          );
 
-  factory ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody(
-    data: sdkRequired<Map<String, dynamic>>(json['data'] == null ? null : json['data'] as Map<String, dynamic>, 'data'),
-  ), json);
+  factory ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigRequestBody(
+            data: sdkRequired<Map<String, dynamic>>(
+                json['data'] == null
+                    ? null
+                    : json['data'] as Map<String, dynamic>,
+                'data'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data,
-  };
+        'data': data,
+      };
 }
 
 class ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String digest;
   final Map<String, GlobalConfigItemValue?> items;
-  final ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose? purpose;
+  final ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?
+      purpose;
   final double updatedAt;
 
   const ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse({
@@ -47,86 +55,120 @@ class ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExper
     required this.updatedAt,
   });
 
-  ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse Function({
+  ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
+      Function({
     String digest,
     Map<String, GlobalConfigItemValue?> items,
-    ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose? purpose,
+    ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?
+        purpose,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse _copyWith({
+  ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
+      _copyWith({
     Object? digest = sdkOmittedValue,
     Object? items = sdkOmittedValue,
     Object? purpose = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    items: identical(items, sdkOmittedValue) ? this.items : items as Map<String, GlobalConfigItemValue?>,
-    purpose: identical(
-      purpose,
-      sdkOmittedValue,
-    )
-      ? this.purpose
-      : purpose as ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
+            digest: identical(digest, sdkOmittedValue)
+                ? this.digest
+                : digest as String,
+            items: identical(items, sdkOmittedValue)
+                ? this.items
+                : items as Map<String, GlobalConfigItemValue?>,
+            purpose: identical(
+              purpose,
+              sdkOmittedValue,
+            )
+                ? this.purpose
+                : purpose
+                    as ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    items: sdkRequired<Map<String, GlobalConfigItemValue?>>(
-      json['items'] == null ? null : Map<String, dynamic>.from(json['items'] as Map).map(
-        (key, value) => MapEntry(key, value == null ? null : GlobalConfigItemValue.fromJson(value))
-      ),
-      'items',
-    ),
-    purpose: json['purpose'] != null
-      ? ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose.fromJson(json['purpose'] as String)
-      : null,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            items: sdkRequired<Map<String, GlobalConfigItemValue?>>(
+              json['items'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['items'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          value == null
+                              ? null
+                              : GlobalConfigItemValue.fromJson(value))),
+              'items',
+            ),
+            purpose: json['purpose'] != null
+                ? ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose
+                    .fromJson(json['purpose'] as String)
+                : null,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'digest': digest,
-    'items': items.map((key, value) => MapEntry(key, value?.toJson())),
-    if (purpose case final value?) 'purpose': value.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'digest': digest,
+        'items': items.map((key, value) => MapEntry(key, value?.toJson())),
+        if (purpose case final value?) 'purpose': value.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class CreateAuthTokenRequestBody implements SdkJsonModel {
   final String name;
   final double? expiresAt;
+
   /// The ID of the project to scope this token to
   final String? projectId;
 
-  const CreateAuthTokenRequestBody({required this.name, this.expiresAt, this.projectId});
+  const CreateAuthTokenRequestBody(
+      {required this.name, this.expiresAt, this.projectId});
 
-  CreateAuthTokenRequestBody Function({String name, double? expiresAt, String? projectId}) get copyWith => _copyWith;
+  CreateAuthTokenRequestBody Function(
+      {String name,
+      double? expiresAt,
+      String? projectId}) get copyWith => _copyWith;
 
   CreateAuthTokenRequestBody _copyWith({
     Object? name = sdkOmittedValue,
     Object? expiresAt = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => CreateAuthTokenRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-  );
+  }) =>
+      CreateAuthTokenRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+      );
 
-  factory CreateAuthTokenRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateAuthTokenRequestBody(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    projectId: json['projectId'] as String?,
-  ), json);
+  factory CreateAuthTokenRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateAuthTokenRequestBody(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+            projectId: json['projectId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    if (expiresAt case final value?) 'expiresAt': value,
-    if (projectId case final value?) 'projectId': value,
-  };
+        'name': name,
+        if (expiresAt case final value?) 'expiresAt': value,
+        if (projectId case final value?) 'projectId': value,
+      };
 }
 
 /// Successful response.
@@ -134,34 +176,47 @@ class CreateAuthTokenResponse implements SdkJsonModel {
   /// The authentication token's actual value. This token is only provided in this response, and can never be retrieved
   /// again in the future. Be sure to save it somewhere safe!
   final String bearerToken;
+
   /// Authentication token metadata.
   final AuthToken token;
 
-  const CreateAuthTokenResponse({required this.bearerToken, required this.token});
+  const CreateAuthTokenResponse(
+      {required this.bearerToken, required this.token});
 
-  CreateAuthTokenResponse Function({String bearerToken, AuthToken token}) get copyWith => _copyWith;
+  CreateAuthTokenResponse Function({String bearerToken, AuthToken token})
+      get copyWith => _copyWith;
 
   CreateAuthTokenResponse _copyWith({
     Object? bearerToken = sdkOmittedValue,
     Object? token = sdkOmittedValue,
-  }) => CreateAuthTokenResponse(
-    bearerToken: identical(bearerToken, sdkOmittedValue) ? this.bearerToken : bearerToken as String,
-    token: identical(token, sdkOmittedValue) ? this.token : token as AuthToken,
-  );
+  }) =>
+      CreateAuthTokenResponse(
+        bearerToken: identical(bearerToken, sdkOmittedValue)
+            ? this.bearerToken
+            : bearerToken as String,
+        token:
+            identical(token, sdkOmittedValue) ? this.token : token as AuthToken,
+      );
 
-  factory CreateAuthTokenResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateAuthTokenResponse(
-    bearerToken: sdkRequired<String>(json['bearerToken'] as String?, 'bearerToken'),
-    token: sdkRequired<AuthToken>(
-      json['token'] != null ? AuthToken.fromJson(json['token'] as Map<String, dynamic>) : null,
-      'token',
-    ),
-  ), json);
+  factory CreateAuthTokenResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateAuthTokenResponse(
+            bearerToken: sdkRequired<String>(
+                json['bearerToken'] as String?, 'bearerToken'),
+            token: sdkRequired<AuthToken>(
+              json['token'] != null
+                  ? AuthToken.fromJson(json['token'] as Map<String, dynamic>)
+                  : null,
+              'token',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bearerToken': bearerToken,
-    'token': token.toJson(),
-  };
+        'bearerToken': bearerToken,
+        'token': token.toJson(),
+      };
 }
 
 /// Successful response.
@@ -173,21 +228,28 @@ class GetAuthTokenResponse implements SdkJsonModel {
 
   GetAuthTokenResponse Function({AuthToken token}) get copyWith => _copyWith;
 
-  GetAuthTokenResponse _copyWith({Object? token = sdkOmittedValue}) => GetAuthTokenResponse(
-    token: identical(token, sdkOmittedValue) ? this.token : token as AuthToken,
-  );
+  GetAuthTokenResponse _copyWith({Object? token = sdkOmittedValue}) =>
+      GetAuthTokenResponse(
+        token:
+            identical(token, sdkOmittedValue) ? this.token : token as AuthToken,
+      );
 
-  factory GetAuthTokenResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetAuthTokenResponse(
-    token: sdkRequired<AuthToken>(
-      json['token'] != null ? AuthToken.fromJson(json['token'] as Map<String, dynamic>) : null,
-      'token',
-    ),
-  ), json);
+  factory GetAuthTokenResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetAuthTokenResponse(
+            token: sdkRequired<AuthToken>(
+              json['token'] != null
+                  ? AuthToken.fromJson(json['token'] as Map<String, dynamic>)
+                  : null,
+              'token',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'token': token.toJson(),
-  };
+        'token': token.toJson(),
+      };
 }
 
 /// Authentication token successfully deleted.
@@ -199,30 +261,40 @@ class DeleteAuthTokenResponse implements SdkJsonModel {
 
   DeleteAuthTokenResponse Function({String tokenId}) get copyWith => _copyWith;
 
-  DeleteAuthTokenResponse _copyWith({Object? tokenId = sdkOmittedValue}) => DeleteAuthTokenResponse(
-    tokenId: identical(tokenId, sdkOmittedValue) ? this.tokenId : tokenId as String,
-  );
+  DeleteAuthTokenResponse _copyWith({Object? tokenId = sdkOmittedValue}) =>
+      DeleteAuthTokenResponse(
+        tokenId: identical(tokenId, sdkOmittedValue)
+            ? this.tokenId
+            : tokenId as String,
+      );
 
-  factory DeleteAuthTokenResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteAuthTokenResponse(
-    tokenId: sdkRequired<String>(json['tokenId'] as String?, 'tokenId'),
-  ), json);
+  factory DeleteAuthTokenResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteAuthTokenResponse(
+            tokenId: sdkRequired<String>(json['tokenId'] as String?, 'tokenId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'tokenId': tokenId,
-  };
+        'tokenId': tokenId,
+      };
 }
 
 /// Optional AI Gateway quota configuration for the API key.
 class CreateApiKeysRequestBodyAiGatewayQuota implements SdkJsonModel {
   /// The quota limit amount.
   final double limitAmount;
+
   /// Whether to include BYOK (Bring Your Own Key) usage in the quota.
   final bool? includeByokInQuota;
+
   /// How often the quota refreshes.
   final CreateApiKeysRequestBodyAiGatewayQuotaRefreshPeriod? refreshPeriod;
+
   /// Spend percentages (a subset of [50, 75, 100]) at which to send a spend alert.
-  final List<CreateApiKeysRequestBodyAiGatewayQuotaAlertThresholdsItem>? alertThresholds;
+  final List<CreateApiKeysRequestBodyAiGatewayQuotaAlertThresholdsItem>?
+      alertThresholds;
 
   const CreateApiKeysRequestBodyAiGatewayQuota({
     required this.limitAmount,
@@ -235,7 +307,8 @@ class CreateApiKeysRequestBodyAiGatewayQuota implements SdkJsonModel {
     double limitAmount,
     bool? includeByokInQuota,
     CreateApiKeysRequestBodyAiGatewayQuotaRefreshPeriod? refreshPeriod,
-    List<CreateApiKeysRequestBodyAiGatewayQuotaAlertThresholdsItem>? alertThresholds,
+    List<CreateApiKeysRequestBodyAiGatewayQuotaAlertThresholdsItem>?
+        alertThresholds,
   }) get copyWith => _copyWith;
 
   CreateApiKeysRequestBodyAiGatewayQuota _copyWith({
@@ -243,54 +316,78 @@ class CreateApiKeysRequestBodyAiGatewayQuota implements SdkJsonModel {
     Object? includeByokInQuota = sdkOmittedValue,
     Object? refreshPeriod = sdkOmittedValue,
     Object? alertThresholds = sdkOmittedValue,
-  }) => CreateApiKeysRequestBodyAiGatewayQuota(
-    limitAmount: identical(limitAmount, sdkOmittedValue) ? this.limitAmount : limitAmount as double,
-    includeByokInQuota: identical(
-      includeByokInQuota,
-      sdkOmittedValue,
-    ) ? this.includeByokInQuota : includeByokInQuota as bool?,
-    refreshPeriod: identical(
-      refreshPeriod,
-      sdkOmittedValue,
-    ) ? this.refreshPeriod : refreshPeriod as CreateApiKeysRequestBodyAiGatewayQuotaRefreshPeriod?,
-    alertThresholds: identical(
-      alertThresholds,
-      sdkOmittedValue,
-    ) ? this.alertThresholds : alertThresholds as List<CreateApiKeysRequestBodyAiGatewayQuotaAlertThresholdsItem>?,
-  );
+  }) =>
+      CreateApiKeysRequestBodyAiGatewayQuota(
+        limitAmount: identical(limitAmount, sdkOmittedValue)
+            ? this.limitAmount
+            : limitAmount as double,
+        includeByokInQuota: identical(
+          includeByokInQuota,
+          sdkOmittedValue,
+        )
+            ? this.includeByokInQuota
+            : includeByokInQuota as bool?,
+        refreshPeriod: identical(
+          refreshPeriod,
+          sdkOmittedValue,
+        )
+            ? this.refreshPeriod
+            : refreshPeriod
+                as CreateApiKeysRequestBodyAiGatewayQuotaRefreshPeriod?,
+        alertThresholds: identical(
+          alertThresholds,
+          sdkOmittedValue,
+        )
+            ? this.alertThresholds
+            : alertThresholds as List<
+                CreateApiKeysRequestBodyAiGatewayQuotaAlertThresholdsItem>?,
+      );
 
-  factory CreateApiKeysRequestBodyAiGatewayQuota.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateApiKeysRequestBodyAiGatewayQuota(
-    limitAmount: sdkRequired<double>((json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
-    includeByokInQuota: json['includeByokInQuota'] as bool?,
-    refreshPeriod: json['refreshPeriod'] != null
-      ? CreateApiKeysRequestBodyAiGatewayQuotaRefreshPeriod.fromJson(json['refreshPeriod'] as String)
-      : null,
-    alertThresholds: (json['alertThresholds'] as List?)?.map(
-      (e) => CreateApiKeysRequestBodyAiGatewayQuotaAlertThresholdsItem.fromJson((e as num).toInt())
-    ).toList(),
-  ), json);
+  factory CreateApiKeysRequestBodyAiGatewayQuota.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateApiKeysRequestBodyAiGatewayQuota(
+            limitAmount: sdkRequired<double>(
+                (json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
+            includeByokInQuota: json['includeByokInQuota'] as bool?,
+            refreshPeriod: json['refreshPeriod'] != null
+                ? CreateApiKeysRequestBodyAiGatewayQuotaRefreshPeriod.fromJson(
+                    json['refreshPeriod'] as String)
+                : null,
+            alertThresholds: (json['alertThresholds'] as List?)
+                ?.map((e) =>
+                    CreateApiKeysRequestBodyAiGatewayQuotaAlertThresholdsItem
+                        .fromJson((e as num).toInt()))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'limitAmount': limitAmount,
-    if (includeByokInQuota case final value?) 'includeByokInQuota': value,
-    if (refreshPeriod case final value?) 'refreshPeriod': value.toJson(),
-    if (alertThresholds case final value?) 'alertThresholds': value.map((item) => item.toJson()).toList(),
-  };
+        'limitAmount': limitAmount,
+        if (includeByokInQuota case final value?) 'includeByokInQuota': value,
+        if (refreshPeriod case final value?) 'refreshPeriod': value.toJson(),
+        if (alertThresholds case final value?)
+          'alertThresholds': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateApiKeysRequestBody implements SdkJsonModel {
   /// The API key's purpose, which restricts how it can be used.
   final String purpose;
+
   /// An optional project to restrict the API key to.
   final String? projectId;
+
   /// An optional name for the API key.
   final String? name;
+
   /// The API key's expiration, expressed as a UNIX timestamp in milliseconds.
   final double? expiresAt;
+
   /// Optional AI Gateway quota configuration for the API key.
   final CreateApiKeysRequestBodyAiGatewayQuota? aiGatewayQuota;
+
   /// Optional generic metadata for the API key. The accepted shape depends on the key's `purpose` and is validated on
   /// creation; for `ai-gateway` keys this accepts `environment`.
   final Map<String, Object?>? metadata;
@@ -320,74 +417,103 @@ class CreateApiKeysRequestBody implements SdkJsonModel {
     Object? expiresAt = sdkOmittedValue,
     Object? aiGatewayQuota = sdkOmittedValue,
     Object? metadata = sdkOmittedValue,
-  }) => CreateApiKeysRequestBody(
-    purpose: identical(purpose, sdkOmittedValue) ? this.purpose : purpose as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    aiGatewayQuota: identical(
-      aiGatewayQuota,
-      sdkOmittedValue,
-    ) ? this.aiGatewayQuota : aiGatewayQuota as CreateApiKeysRequestBodyAiGatewayQuota?,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, Object?>?,
-  );
+  }) =>
+      CreateApiKeysRequestBody(
+        purpose: identical(purpose, sdkOmittedValue)
+            ? this.purpose
+            : purpose as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        aiGatewayQuota: identical(
+          aiGatewayQuota,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayQuota
+            : aiGatewayQuota as CreateApiKeysRequestBodyAiGatewayQuota?,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as Map<String, Object?>?,
+      );
 
-  factory CreateApiKeysRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateApiKeysRequestBody(
-    purpose: sdkRequired<String>(json['purpose'] as String?, 'purpose'),
-    projectId: json['projectId'] as String?,
-    name: json['name'] as String?,
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    aiGatewayQuota: json['aiGatewayQuota'] != null ? CreateApiKeysRequestBodyAiGatewayQuota.fromJson(
-      json['aiGatewayQuota'] as Map<String, dynamic>
-    ) : null,
-    metadata: json['metadata'] == null
-      ? null
-      : Map<String, dynamic>.from(json['metadata'] as Map).map((key, value) => MapEntry(key, value)),
-  ), json);
+  factory CreateApiKeysRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateApiKeysRequestBody(
+            purpose: sdkRequired<String>(json['purpose'] as String?, 'purpose'),
+            projectId: json['projectId'] as String?,
+            name: json['name'] as String?,
+            expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+            aiGatewayQuota: json['aiGatewayQuota'] != null
+                ? CreateApiKeysRequestBodyAiGatewayQuota.fromJson(
+                    json['aiGatewayQuota'] as Map<String, dynamic>)
+                : null,
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'purpose': purpose,
-    if (projectId case final value?) 'projectId': value,
-    if (name case final value?) 'name': value,
-    if (expiresAt case final value?) 'expiresAt': value,
-    if (aiGatewayQuota case final value?) 'aiGatewayQuota': value.toJson(),
-    if (metadata case final value?) 'metadata': value,
-  };
+        'purpose': purpose,
+        if (projectId case final value?) 'projectId': value,
+        if (name case final value?) 'name': value,
+        if (expiresAt case final value?) 'expiresAt': value,
+        if (aiGatewayQuota case final value?) 'aiGatewayQuota': value.toJson(),
+        if (metadata case final value?) 'metadata': value,
+      };
 }
 
 class CreateApiKeysResponse implements SdkJsonModel {
   /// The API key's actual value. This value is only provided in this response, and can never be retrieved again in the
   /// future. Be sure to save it somewhere safe!
   final String apiKeyString;
+
   /// Information about the newly created API key.
   final APIKey apiKey;
 
-  const CreateApiKeysResponse({required this.apiKeyString, required this.apiKey});
+  const CreateApiKeysResponse(
+      {required this.apiKeyString, required this.apiKey});
 
-  CreateApiKeysResponse Function({String apiKeyString, APIKey apiKey}) get copyWith => _copyWith;
+  CreateApiKeysResponse Function({String apiKeyString, APIKey apiKey})
+      get copyWith => _copyWith;
 
   CreateApiKeysResponse _copyWith({
     Object? apiKeyString = sdkOmittedValue,
     Object? apiKey = sdkOmittedValue,
-  }) => CreateApiKeysResponse(
-    apiKeyString: identical(apiKeyString, sdkOmittedValue) ? this.apiKeyString : apiKeyString as String,
-    apiKey: identical(apiKey, sdkOmittedValue) ? this.apiKey : apiKey as APIKey,
-  );
+  }) =>
+      CreateApiKeysResponse(
+        apiKeyString: identical(apiKeyString, sdkOmittedValue)
+            ? this.apiKeyString
+            : apiKeyString as String,
+        apiKey:
+            identical(apiKey, sdkOmittedValue) ? this.apiKey : apiKey as APIKey,
+      );
 
-  factory CreateApiKeysResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateApiKeysResponse(
-    apiKeyString: sdkRequired<String>(json['apiKeyString'] as String?, 'apiKeyString'),
-    apiKey: sdkRequired<APIKey>(
-      json['apiKey'] != null ? APIKey.fromJson(json['apiKey'] as Map<String, dynamic>) : null,
-      'apiKey',
-    ),
-  ), json);
+  factory CreateApiKeysResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateApiKeysResponse(
+            apiKeyString: sdkRequired<String>(
+                json['apiKeyString'] as String?, 'apiKeyString'),
+            apiKey: sdkRequired<APIKey>(
+              json['apiKey'] != null
+                  ? APIKey.fromJson(json['apiKey'] as Map<String, dynamic>)
+                  : null,
+              'apiKey',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apiKeyString': apiKeyString,
-    'apiKey': apiKey.toJson(),
-  };
+        'apiKeyString': apiKeyString,
+        'apiKey': apiKey.toJson(),
+      };
 }
 
 class SignKmsMessageRequestBody implements SdkJsonModel {
@@ -396,18 +522,25 @@ class SignKmsMessageRequestBody implements SdkJsonModel {
 
   const SignKmsMessageRequestBody({required this.message});
 
-  SignKmsMessageRequestBody Function({String message}) get copyWith => _copyWith;
+  SignKmsMessageRequestBody Function({String message}) get copyWith =>
+      _copyWith;
 
-  SignKmsMessageRequestBody _copyWith({Object? message = sdkOmittedValue}) => SignKmsMessageRequestBody(
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  SignKmsMessageRequestBody _copyWith({Object? message = sdkOmittedValue}) =>
+      SignKmsMessageRequestBody(
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory SignKmsMessageRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SignKmsMessageRequestBody(
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory SignKmsMessageRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SignKmsMessageRequestBody(
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'message': message,
-  };
+        'message': message,
+      };
 }

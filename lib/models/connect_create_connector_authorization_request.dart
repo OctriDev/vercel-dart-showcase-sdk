@@ -4,49 +4,59 @@
 part of 'connect.dart';
 
 // connect domain models
-class CreateConnectorAuthorizationRequestRequestSubjectTypeApp implements SdkJsonModel {
+class CreateConnectorAuthorizationRequestRequestSubjectTypeApp
+    implements SdkJsonModel {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeAppType type;
   final Map<String, dynamic> additionalProperties;
 
   const CreateConnectorAuthorizationRequestRequestSubjectTypeApp({
     required this.type,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
-  CreateConnectorAuthorizationRequestRequestSubjectTypeApp Function({
-    CreateConnectorAuthorizationRequestRequestSubjectTypeAppType type
-  }) get copyWith => _copyWith;
+  CreateConnectorAuthorizationRequestRequestSubjectTypeApp Function(
+          {CreateConnectorAuthorizationRequestRequestSubjectTypeAppType type})
+      get copyWith => _copyWith;
 
   CreateConnectorAuthorizationRequestRequestSubjectTypeApp _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => CreateConnectorAuthorizationRequestRequestSubjectTypeApp(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConnectorAuthorizationRequestRequestSubjectTypeAppType,
-    additionalProperties: additionalProperties,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeApp(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateConnectorAuthorizationRequestRequestSubjectTypeAppType,
+        additionalProperties: additionalProperties,
+      );
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestRequestSubjectTypeApp(
-    type: sdkRequired<CreateConnectorAuthorizationRequestRequestSubjectTypeAppType>(
-      json['type'] != null
-        ? CreateConnectorAuthorizationRequestRequestSubjectTypeAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'type'}.contains(key)),
-  ), json);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeApp(
+            type: sdkRequired<
+                CreateConnectorAuthorizationRequestRequestSubjectTypeAppType>(
+              json['type'] != null
+                  ? CreateConnectorAuthorizationRequestRequestSubjectTypeAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{'type'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'type': type.toJson(),
-  };
+        ...additionalProperties,
+        'type': type.toJson(),
+      };
 }
 
-class CreateConnectorAuthorizationRequestRequestSubjectTypeUser implements SdkJsonModel {
+class CreateConnectorAuthorizationRequestRequestSubjectTypeUser
+    implements SdkJsonModel {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeUserType type;
   final String? id;
   final String? issuer;
@@ -56,8 +66,7 @@ class CreateConnectorAuthorizationRequestRequestSubjectTypeUser implements SdkJs
     required this.type,
     this.id,
     this.issuer,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   CreateConnectorAuthorizationRequestRequestSubjectTypeUser Function({
@@ -70,39 +79,53 @@ class CreateConnectorAuthorizationRequestRequestSubjectTypeUser implements SdkJs
     Object? type = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? issuer = sdkOmittedValue,
-  }) => CreateConnectorAuthorizationRequestRequestSubjectTypeUser(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConnectorAuthorizationRequestRequestSubjectTypeUserType,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    issuer: identical(issuer, sdkOmittedValue) ? this.issuer : issuer as String?,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeUser(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateConnectorAuthorizationRequestRequestSubjectTypeUserType,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        issuer: identical(issuer, sdkOmittedValue)
+            ? this.issuer
+            : issuer as String?,
+        additionalProperties: additionalProperties,
+      );
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestRequestSubjectTypeUser(
-    type: sdkRequired<CreateConnectorAuthorizationRequestRequestSubjectTypeUserType>(
-      json['type'] != null
-        ? CreateConnectorAuthorizationRequestRequestSubjectTypeUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    id: json['id'] as String?,
-    issuer: json['issuer'] as String?,
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'type', 'id', 'issuer'}.contains(key)),
-  ), json);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeUser(
+            type: sdkRequired<
+                CreateConnectorAuthorizationRequestRequestSubjectTypeUserType>(
+              json['type'] != null
+                  ? CreateConnectorAuthorizationRequestRequestSubjectTypeUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            id: json['id'] as String?,
+            issuer: json['issuer'] as String?,
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) =>
+                  const <String>{'type', 'id', 'issuer'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'type': type.toJson(),
-    if (id case final value?) 'id': value,
-    if (issuer case final value?) 'issuer': value,
-  };
+        ...additionalProperties,
+        'type': type.toJson(),
+        if (id case final value?) 'id': value,
+        if (issuer case final value?) 'issuer': value,
+      };
 }
 
-class CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer implements SdkJsonModel {
+class CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer
+    implements SdkJsonModel {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType type;
   final String? sub;
   final String? iss;
@@ -116,8 +139,7 @@ class CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer implements 
     this.iss,
     this.aud,
     this.additionalClaims,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer Function({
@@ -134,56 +156,75 @@ class CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer implements 
     Object? iss = sdkOmittedValue,
     Object? aud = sdkOmittedValue,
     Object? additionalClaims = sdkOmittedValue,
-  }) => CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String?,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String?,
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String?,
-    additionalClaims: identical(
-      additionalClaims,
-      sdkOmittedValue,
-    ) ? this.additionalClaims : additionalClaims as Map<String, Object?>?,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType,
+        sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String?,
+        iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String?,
+        aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String?,
+        additionalClaims: identical(
+          additionalClaims,
+          sdkOmittedValue,
+        )
+            ? this.additionalClaims
+            : additionalClaims as Map<String, Object?>?,
+        additionalProperties: additionalProperties,
+      );
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer(
-    type: sdkRequired<CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType>(
-      json['type'] != null
-        ? CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    sub: json['sub'] as String?,
-    iss: json['iss'] as String?,
-    aud: json['aud'] as String?,
-    additionalClaims: json['additionalClaims'] == null
-      ? null
-      : Map<String, dynamic>.from(json['additionalClaims'] as Map).map((key, value) => MapEntry(key, value)),
-    additionalProperties: Map.of(json)..removeWhere(
-      (key, _) => const <String>{'type', 'sub', 'iss', 'aud', 'additionalClaims'}.contains(key)
-    ),
-  ), json);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer(
+            type: sdkRequired<
+                CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType>(
+              json['type'] != null
+                  ? CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            sub: json['sub'] as String?,
+            iss: json['iss'] as String?,
+            aud: json['aud'] as String?,
+            additionalClaims: json['additionalClaims'] == null
+                ? null
+                : Map<String, dynamic>.from(json['additionalClaims'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{
+                    'type',
+                    'sub',
+                    'iss',
+                    'aud',
+                    'additionalClaims'
+                  }.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'type': type.toJson(),
-    if (sub case final value?) 'sub': value,
-    if (iss case final value?) 'iss': value,
-    if (aud case final value?) 'aud': value,
-    if (additionalClaims case final value?) 'additionalClaims': value,
-  };
+        ...additionalProperties,
+        'type': type.toJson(),
+        if (sub case final value?) 'sub': value,
+        if (iss case final value?) 'iss': value,
+        if (aud case final value?) 'aud': value,
+        if (additionalClaims case final value?) 'additionalClaims': value,
+      };
 }
 
-class CreateConnectorAuthorizationRequestRequestSubjectTypeToken implements SdkJsonModel {
+class CreateConnectorAuthorizationRequestRequestSubjectTypeToken
+    implements SdkJsonModel {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType type;
   final String token;
 
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeToken({required this.type, required this.token});
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeToken(
+      {required this.type, required this.token});
 
   CreateConnectorAuthorizationRequestRequestSubjectTypeToken Function({
     CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType type,
@@ -193,159 +234,201 @@ class CreateConnectorAuthorizationRequestRequestSubjectTypeToken implements SdkJ
   CreateConnectorAuthorizationRequestRequestSubjectTypeToken _copyWith({
     Object? type = sdkOmittedValue,
     Object? token = sdkOmittedValue,
-  }) => CreateConnectorAuthorizationRequestRequestSubjectTypeToken(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType,
-    token: identical(token, sdkOmittedValue) ? this.token : token as String,
-  );
+  }) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeToken(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType,
+        token: identical(token, sdkOmittedValue) ? this.token : token as String,
+      );
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestRequestSubjectTypeToken(
-    type: sdkRequired<CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType>(
-      json['type'] != null
-        ? CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    token: sdkRequired<String>(json['token'] as String?, 'token'),
-  ), json);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeToken(
+            type: sdkRequired<
+                CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType>(
+              json['type'] != null
+                  ? CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            token: sdkRequired<String>(json['token'] as String?, 'token'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'token': token,
-  };
+        'type': type.toJson(),
+        'token': token,
+      };
 }
 
-class CreateConnectorAuthorizationRequestRequestSubjectTypeOther implements SdkJsonModel {
+class CreateConnectorAuthorizationRequestRequestSubjectTypeOther
+    implements SdkJsonModel {
   final String type;
   final Map<String, dynamic> additionalProperties;
 
   const CreateConnectorAuthorizationRequestRequestSubjectTypeOther({
     required this.type,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
-  CreateConnectorAuthorizationRequestRequestSubjectTypeOther Function({String type}) get copyWith => _copyWith;
+  CreateConnectorAuthorizationRequestRequestSubjectTypeOther Function(
+      {String type}) get copyWith => _copyWith;
 
   CreateConnectorAuthorizationRequestRequestSubjectTypeOther _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => CreateConnectorAuthorizationRequestRequestSubjectTypeOther(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    additionalProperties: additionalProperties,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeOther(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        additionalProperties: additionalProperties,
+      );
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestRequestSubjectTypeOther(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'type'}.contains(key)),
-  ), json);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeOther(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{'type'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'type': type,
-  };
+        ...additionalProperties,
+        'type': type,
+      };
 }
 
-sealed class CreateConnectorAuthorizationRequestRequestSubject extends SdkUnion {
+sealed class CreateConnectorAuthorizationRequestRequestSubject
+    extends SdkUnion {
   const CreateConnectorAuthorizationRequestRequestSubject();
-  factory CreateConnectorAuthorizationRequestRequestSubject.fromJson(Object? json) {
+  factory CreateConnectorAuthorizationRequestRequestSubject.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(json);
+        final value =
+            CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(value);
+          return CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(json);
+        final value =
+            CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(value);
+          return CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer.fromJson(json);
+        final value =
+            CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(value);
+          return CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(json);
+        final value =
+            CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel(value);
+          return CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(json);
+        final value =
+            CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(value);
+          return CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(json as Map<String, dynamic>)
-      );
+          CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(json as Map<String, dynamic>)
-      );
+          CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer.fromJson(json as Map<String, dynamic>)
-      );
+          CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(json as Map<String, dynamic>)
-      );
+          CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(json as Map<String, dynamic>)
-      );
+          CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateConnectorAuthorizationRequestRequestSubject");
+    throw FormatException(
+        "No variant matched for CreateConnectorAuthorizationRequestRequestSubject");
   }
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel
-  extends CreateConnectorAuthorizationRequestRequestSubject {
+    extends CreateConnectorAuthorizationRequestRequestSubject {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeApp value;
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel
-  extends CreateConnectorAuthorizationRequestRequestSubject {
+    extends CreateConnectorAuthorizationRequestRequestSubject {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeUser value;
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel
-  extends CreateConnectorAuthorizationRequestRequestSubject {
+    extends CreateConnectorAuthorizationRequestRequestSubject {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer value;
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel
-  extends CreateConnectorAuthorizationRequestRequestSubject {
+    extends CreateConnectorAuthorizationRequestRequestSubject {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeToken value;
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel
-  extends CreateConnectorAuthorizationRequestRequestSubject {
+    extends CreateConnectorAuthorizationRequestRequestSubject {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeOther value;
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

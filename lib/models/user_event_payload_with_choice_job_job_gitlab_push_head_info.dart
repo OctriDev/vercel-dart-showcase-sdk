@@ -5,11 +5,14 @@ part of 'user.dart';
 
 // user domain models
 /// GitLab
-class UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo
+    implements SdkJsonModel {
   /// Required object value serialized in the `project` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushHeadInfoProject project;
+
   /// Required `string` value serialized in the `ref` wire field.
   final String ref;
+
   /// Required `string` value serialized in the `sha` wire field.
   final String sha;
 
@@ -29,44 +32,56 @@ class UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo implements SdkJsonModel
     Object? project = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo(
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as UserEventPayloadWithChoiceJobJobGitlabPushHeadInfoProject,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo(
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project
+                as UserEventPayloadWithChoiceJobJobGitlabPushHeadInfoProject,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo(
-    project: sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushHeadInfoProject>(
-      json['project'] != null
-        ? UserEventPayloadWithChoiceJobJobGitlabPushHeadInfoProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo(
+            project: sdkRequired<
+                UserEventPayloadWithChoiceJobJobGitlabPushHeadInfoProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithChoiceJobJobGitlabPushHeadInfoProject
+                      .fromJson(json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'project': project.toJson(),
-    'ref': ref,
-    'sha': sha,
-  };
+        'project': project.toJson(),
+        'ref': ref,
+        'sha': sha,
+      };
 }
 
 /// Since March 2026 Records a successful NSNB auto-add result so later GitHub PR comments can deterministically explain
 /// why this SHA was allowed to deploy.
-class UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect
+    implements SdkJsonModel {
   /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction action;
+
   /// Required `string` value serialized in the `gitUserLogin` wire field.
   final String gitUserLogin;
 
-  const UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect({required this.action, required this.gitUserLogin});
+  const UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect(
+      {required this.action, required this.gitUserLogin});
 
   UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect Function({
     UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction action,
@@ -76,44 +91,62 @@ class UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect implements SdkJso
   UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect _copyWith({
     Object? action = sdkOmittedValue,
     Object? gitUserLogin = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction,
-    gitUserLogin: identical(gitUserLogin, sdkOmittedValue) ? this.gitUserLogin : gitUserLogin as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction,
+        gitUserLogin: identical(gitUserLogin, sdkOmittedValue)
+            ? this.gitUserLogin
+            : gitUserLogin as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect(
-    action: sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction>(
-      json['action'] != null
-        ? UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    gitUserLogin: sdkRequired<String>(json['gitUserLogin'] as String?, 'gitUserLogin'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect(
+            action: sdkRequired<
+                UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction>(
+              json['action'] != null
+                  ? UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            gitUserLogin: sdkRequired<String>(
+                json['gitUserLogin'] as String?, 'gitUserLogin'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'gitUserLogin': gitUserLogin,
-  };
+        'action': action.toJson(),
+        'gitUserLogin': gitUserLogin,
+      };
 }
 
 /// Required object value serialized in the `project` wire field.
-class UserEventPayloadWithChoiceJobJobGitlabPushProject implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobGitlabPushProject
+    implements SdkJsonModel {
   /// Optional `string` value serialized in the `defaultBranch` wire field.
   final String? defaultBranch;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Optional `string` value serialized in the `name` wire field.
   final String? name;
+
   /// Optional `string` value serialized in the `namespace` wire field.
   final String? namespace;
+
   /// Optional `string` value serialized in the `path` wire field.
   final String? path;
+
   /// Optional `string` value serialized in the `url` wire field.
   final String? url;
 
@@ -142,109 +175,153 @@ class UserEventPayloadWithChoiceJobJobGitlabPushProject implements SdkJsonModel 
     Object? namespace = sdkOmittedValue,
     Object? path = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobGitlabPushProject(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String?,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobGitlabPushProject(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        namespace: identical(namespace, sdkOmittedValue)
+            ? this.namespace
+            : namespace as String?,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String?,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobGitlabPushProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobGitlabPushProject(
-    defaultBranch: json['defaultBranch'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    namespace: json['namespace'] as String?,
-    path: json['path'] as String?,
-    url: json['url'] as String?,
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobGitlabPushProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobGitlabPushProject(
+            defaultBranch: json['defaultBranch'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            namespace: json['namespace'] as String?,
+            path: json['path'] as String?,
+            url: json['url'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultBranch case final value?) 'defaultBranch': value,
-    'id': id,
-    if (name case final value?) 'name': value,
-    if (namespace case final value?) 'namespace': value,
-    if (path case final value?) 'path': value,
-    if (url case final value?) 'url': value,
-  };
+        if (defaultBranch case final value?) 'defaultBranch': value,
+        'id': id,
+        if (name case final value?) 'name': value,
+        if (namespace case final value?) 'namespace': value,
+        if (path case final value?) 'path': value,
+        if (url case final value?) 'url': value,
+      };
 }
 
 /// Required object value serialized in the `job` wire field.
 class UserEventPayloadWithChoiceJobJobGitlabPush implements SdkJsonModel {
   /// Optional enumerated value serialized in the `authorized` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushAuthorized? authorized;
+
   /// Optional `string` value serialized in the `authorizedBy` wire field.
   final String? authorizedBy;
+
   /// Optional object value serialized in the `commit` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushCommit? commit;
+
   /// Since 6 Nov 2025 The verification status of the commit. - 'verified' if the commit is verified - 'unverified' if
   /// the commit is not verified - 'unknown' if the commit verification status is unknown or not supported
-  final UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification? commitVerification;
+  final UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification?
+      commitVerification;
+
   /// Since April 2023 Cached count of how many projects are connected to the repo. Saves a few Cosmos queries down the
   /// road in the main flow.
   final double? connectedProjectCount;
+
   /// Optional `number` value serialized in the `createdAt` wire field.
   final double? createdAt;
+
   /// Optional `string` value serialized in the `customEnvId` wire field.
   final String? customEnvId;
+
   /// Optional object value serialized in the `deployHook` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushDeployHook? deployHook;
+
   /// Optional `string` value serialized in the `deploymentId` wire field.
   final String? deploymentId;
+
   /// Optional enumerated value serialized in the `eventful` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushEventful? eventful;
+
   /// Optional enumerated value serialized in the `forceNew` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushForceNew? forceNew;
+
   /// Since June 2023 Determines if comments should be posted to the git host. Replaces `github.silent` in the
   /// vercel.json.
   final UserEventPayloadWithChoiceJobJobGitlabPushGitComments? gitComments;
+
   /// Since February 2022 All the hashtag-vercel tags found in the commit message triggering the deploy. For example, #VERCEL_DO_SOMETHING
-  final List<UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelItem>? gitHashtagVercel;
+  final List<UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelItem>?
+      gitHashtagVercel;
+
   /// GitLab
   final UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo headInfo;
+
   /// Since 28 Feb 2024 If set to true, identifies that the git job was created for a manual git deployment
-  final UserEventPayloadWithChoiceJobJobGitlabPushIsManualGitDeploy? isManualGitDeploy;
+  final UserEventPayloadWithChoiceJobJobGitlabPushIsManualGitDeploy?
+      isManualGitDeploy;
+
   /// Since December 2022 Pairs of projects and owner ids to build for this build request.
   final List<List<String>>? jobPairs;
+
   /// Since December 2022 All project ids associated to this job. Think monorepo. This job will be for one of these
   /// project.
   final List<String>? jobProjectIds;
+
   /// Optional `string` value serialized in the `linkedProjectId` wire field.
   final String? linkedProjectId;
+
   /// Since March 2026 Records a successful NSNB auto-add result so later GitHub PR comments can deterministically
   /// explain why this SHA was allowed to deploy.
-  final UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect? nsnbSideEffect;
+  final UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect?
+      nsnbSideEffect;
+
   /// Optional `number` value serialized in the `prId` wire field.
   final double? prId;
+
   /// Since April 2023 If set then it is a cached result of asking the remote for the PR ID the commit that triggered
   /// this Job. Or zero if it was not a PR. This prevents a few git round trips by the git updater.
   final double? prIdOrZero;
+
   /// Required object value serialized in the `project` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushProject project;
+
   /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
+
   /// Required enumerated value serialized in the `provider` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushProvider provider;
+
   /// Required `string` value serialized in the `ref` wire field.
   final String ref;
+
   /// Optional `number` value serialized in the `repoPushedAt` wire field.
   final double? repoPushedAt;
+
   /// Required `string` value serialized in the `sha` wire field.
   final String sha;
+
   /// Optional enumerated value serialized in the `silent` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushSilent? silent;
+
   /// Since June 2024 Pairs of projects and owner ids to immediately finish (without building) because we want to create
   /// them in a skipped state.
   final List<List<String>>? skippedJobPairs;
+
   /// Optional `string` value serialized in the `target` wire field.
   final String? target;
+
   /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushType type;
+
   /// Optional `string` value serialized in the `url` wire field.
   final String? url;
+
   /// Optional enumerated value serialized in the `withCache` wire field.
   final UserEventPayloadWithChoiceJobJobGitlabPushWithCache? withCache;
 
@@ -288,7 +365,8 @@ class UserEventPayloadWithChoiceJobJobGitlabPush implements SdkJsonModel {
     UserEventPayloadWithChoiceJobJobGitlabPushAuthorized? authorized,
     String? authorizedBy,
     UserEventPayloadWithChoiceJobJobGitlabPushCommit? commit,
-    UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification? commitVerification,
+    UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification?
+        commitVerification,
     double? connectedProjectCount,
     double? createdAt,
     String? customEnvId,
@@ -297,9 +375,11 @@ class UserEventPayloadWithChoiceJobJobGitlabPush implements SdkJsonModel {
     UserEventPayloadWithChoiceJobJobGitlabPushEventful? eventful,
     UserEventPayloadWithChoiceJobJobGitlabPushForceNew? forceNew,
     UserEventPayloadWithChoiceJobJobGitlabPushGitComments? gitComments,
-    List<UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelItem>? gitHashtagVercel,
+    List<UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelItem>?
+        gitHashtagVercel,
     UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo headInfo,
-    UserEventPayloadWithChoiceJobJobGitlabPushIsManualGitDeploy? isManualGitDeploy,
+    UserEventPayloadWithChoiceJobJobGitlabPushIsManualGitDeploy?
+        isManualGitDeploy,
     List<List<String>>? jobPairs,
     List<String>? jobProjectIds,
     String? linkedProjectId,
@@ -354,210 +434,308 @@ class UserEventPayloadWithChoiceJobJobGitlabPush implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? url = sdkOmittedValue,
     Object? withCache = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobGitlabPush(
-    authorized: identical(
-      authorized,
-      sdkOmittedValue,
-    ) ? this.authorized : authorized as UserEventPayloadWithChoiceJobJobGitlabPushAuthorized?,
-    authorizedBy: identical(authorizedBy, sdkOmittedValue) ? this.authorizedBy : authorizedBy as String?,
-    commit: identical(
-      commit,
-      sdkOmittedValue,
-    ) ? this.commit : commit as UserEventPayloadWithChoiceJobJobGitlabPushCommit?,
-    commitVerification: identical(
-      commitVerification,
-      sdkOmittedValue,
-    ) ? this.commitVerification : commitVerification as UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification?,
-    connectedProjectCount: identical(
-      connectedProjectCount,
-      sdkOmittedValue,
-    ) ? this.connectedProjectCount : connectedProjectCount as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvId: identical(customEnvId, sdkOmittedValue) ? this.customEnvId : customEnvId as String?,
-    deployHook: identical(
-      deployHook,
-      sdkOmittedValue,
-    ) ? this.deployHook : deployHook as UserEventPayloadWithChoiceJobJobGitlabPushDeployHook?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    eventful: identical(
-      eventful,
-      sdkOmittedValue,
-    ) ? this.eventful : eventful as UserEventPayloadWithChoiceJobJobGitlabPushEventful?,
-    forceNew: identical(
-      forceNew,
-      sdkOmittedValue,
-    ) ? this.forceNew : forceNew as UserEventPayloadWithChoiceJobJobGitlabPushForceNew?,
-    gitComments: identical(
-      gitComments,
-      sdkOmittedValue,
-    ) ? this.gitComments : gitComments as UserEventPayloadWithChoiceJobJobGitlabPushGitComments?,
-    gitHashtagVercel: identical(
-      gitHashtagVercel,
-      sdkOmittedValue,
-    )
-      ? this.gitHashtagVercel
-      : gitHashtagVercel as List<UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelItem>?,
-    headInfo: identical(
-      headInfo,
-      sdkOmittedValue,
-    ) ? this.headInfo : headInfo as UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo,
-    isManualGitDeploy: identical(
-      isManualGitDeploy,
-      sdkOmittedValue,
-    ) ? this.isManualGitDeploy : isManualGitDeploy as UserEventPayloadWithChoiceJobJobGitlabPushIsManualGitDeploy?,
-    jobPairs: identical(jobPairs, sdkOmittedValue) ? this.jobPairs : jobPairs as List<List<String>>?,
-    jobProjectIds: identical(jobProjectIds, sdkOmittedValue) ? this.jobProjectIds : jobProjectIds as List<String>?,
-    linkedProjectId: identical(linkedProjectId, sdkOmittedValue) ? this.linkedProjectId : linkedProjectId as String?,
-    nsnbSideEffect: identical(
-      nsnbSideEffect,
-      sdkOmittedValue,
-    ) ? this.nsnbSideEffect : nsnbSideEffect as UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect?,
-    prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
-    prIdOrZero: identical(prIdOrZero, sdkOmittedValue) ? this.prIdOrZero : prIdOrZero as double?,
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as UserEventPayloadWithChoiceJobJobGitlabPushProject,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UserEventPayloadWithChoiceJobJobGitlabPushProvider,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repoPushedAt: identical(repoPushedAt, sdkOmittedValue) ? this.repoPushedAt : repoPushedAt as double?,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    silent: identical(
-      silent,
-      sdkOmittedValue,
-    ) ? this.silent : silent as UserEventPayloadWithChoiceJobJobGitlabPushSilent?,
-    skippedJobPairs: identical(
-      skippedJobPairs,
-      sdkOmittedValue,
-    ) ? this.skippedJobPairs : skippedJobPairs as List<List<String>>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPayloadWithChoiceJobJobGitlabPushType,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String?,
-    withCache: identical(
-      withCache,
-      sdkOmittedValue,
-    ) ? this.withCache : withCache as UserEventPayloadWithChoiceJobJobGitlabPushWithCache?,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobGitlabPush(
+        authorized: identical(
+          authorized,
+          sdkOmittedValue,
+        )
+            ? this.authorized
+            : authorized
+                as UserEventPayloadWithChoiceJobJobGitlabPushAuthorized?,
+        authorizedBy: identical(authorizedBy, sdkOmittedValue)
+            ? this.authorizedBy
+            : authorizedBy as String?,
+        commit: identical(
+          commit,
+          sdkOmittedValue,
+        )
+            ? this.commit
+            : commit as UserEventPayloadWithChoiceJobJobGitlabPushCommit?,
+        commitVerification: identical(
+          commitVerification,
+          sdkOmittedValue,
+        )
+            ? this.commitVerification
+            : commitVerification
+                as UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification?,
+        connectedProjectCount: identical(
+          connectedProjectCount,
+          sdkOmittedValue,
+        )
+            ? this.connectedProjectCount
+            : connectedProjectCount as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvId: identical(customEnvId, sdkOmittedValue)
+            ? this.customEnvId
+            : customEnvId as String?,
+        deployHook: identical(
+          deployHook,
+          sdkOmittedValue,
+        )
+            ? this.deployHook
+            : deployHook
+                as UserEventPayloadWithChoiceJobJobGitlabPushDeployHook?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        eventful: identical(
+          eventful,
+          sdkOmittedValue,
+        )
+            ? this.eventful
+            : eventful as UserEventPayloadWithChoiceJobJobGitlabPushEventful?,
+        forceNew: identical(
+          forceNew,
+          sdkOmittedValue,
+        )
+            ? this.forceNew
+            : forceNew as UserEventPayloadWithChoiceJobJobGitlabPushForceNew?,
+        gitComments: identical(
+          gitComments,
+          sdkOmittedValue,
+        )
+            ? this.gitComments
+            : gitComments
+                as UserEventPayloadWithChoiceJobJobGitlabPushGitComments?,
+        gitHashtagVercel: identical(
+          gitHashtagVercel,
+          sdkOmittedValue,
+        )
+            ? this.gitHashtagVercel
+            : gitHashtagVercel as List<
+                UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelItem>?,
+        headInfo: identical(
+          headInfo,
+          sdkOmittedValue,
+        )
+            ? this.headInfo
+            : headInfo as UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo,
+        isManualGitDeploy: identical(
+          isManualGitDeploy,
+          sdkOmittedValue,
+        )
+            ? this.isManualGitDeploy
+            : isManualGitDeploy
+                as UserEventPayloadWithChoiceJobJobGitlabPushIsManualGitDeploy?,
+        jobPairs: identical(jobPairs, sdkOmittedValue)
+            ? this.jobPairs
+            : jobPairs as List<List<String>>?,
+        jobProjectIds: identical(jobProjectIds, sdkOmittedValue)
+            ? this.jobProjectIds
+            : jobProjectIds as List<String>?,
+        linkedProjectId: identical(linkedProjectId, sdkOmittedValue)
+            ? this.linkedProjectId
+            : linkedProjectId as String?,
+        nsnbSideEffect: identical(
+          nsnbSideEffect,
+          sdkOmittedValue,
+        )
+            ? this.nsnbSideEffect
+            : nsnbSideEffect
+                as UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect?,
+        prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
+        prIdOrZero: identical(prIdOrZero, sdkOmittedValue)
+            ? this.prIdOrZero
+            : prIdOrZero as double?,
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project as UserEventPayloadWithChoiceJobJobGitlabPushProject,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider as UserEventPayloadWithChoiceJobJobGitlabPushProvider,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repoPushedAt: identical(repoPushedAt, sdkOmittedValue)
+            ? this.repoPushedAt
+            : repoPushedAt as double?,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        silent: identical(
+          silent,
+          sdkOmittedValue,
+        )
+            ? this.silent
+            : silent as UserEventPayloadWithChoiceJobJobGitlabPushSilent?,
+        skippedJobPairs: identical(
+          skippedJobPairs,
+          sdkOmittedValue,
+        )
+            ? this.skippedJobPairs
+            : skippedJobPairs as List<List<String>>?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPayloadWithChoiceJobJobGitlabPushType,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String?,
+        withCache: identical(
+          withCache,
+          sdkOmittedValue,
+        )
+            ? this.withCache
+            : withCache as UserEventPayloadWithChoiceJobJobGitlabPushWithCache?,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobGitlabPush.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobGitlabPush(
-    authorized: json['authorized'] != null
-      ? UserEventPayloadWithChoiceJobJobGitlabPushAuthorized.fromJson(json['authorized'] as bool)
-      : null,
-    authorizedBy: json['authorizedBy'] as String?,
-    commit: json['commit'] != null
-      ? UserEventPayloadWithChoiceJobJobGitlabPushCommit.fromJson(json['commit'] as Map<String, dynamic>)
-      : null,
-    commitVerification: json['commitVerification'] != null
-      ? UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification.fromJson(json['commitVerification'] as String)
-      : null,
-    connectedProjectCount: (json['connectedProjectCount'] as num?)?.toDouble(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvId: json['customEnvId'] as String?,
-    deployHook: json['deployHook'] != null ? UserEventPayloadWithChoiceJobJobGitlabPushDeployHook.fromJson(
-      json['deployHook'] as Map<String, dynamic>
-    ) : null,
-    deploymentId: json['deploymentId'] as String?,
-    eventful: json['eventful'] != null
-      ? UserEventPayloadWithChoiceJobJobGitlabPushEventful.fromJson(json['eventful'] as bool)
-      : null,
-    forceNew: json['forceNew'] != null
-      ? UserEventPayloadWithChoiceJobJobGitlabPushForceNew.fromJson(json['forceNew'] as bool)
-      : null,
-    gitComments: json['gitComments'] != null ? UserEventPayloadWithChoiceJobJobGitlabPushGitComments.fromJson(
-      json['gitComments'] as Map<String, dynamic>
-    ) : null,
-    gitHashtagVercel: (json['gitHashtagVercel'] as List?)?.map(
-      (e) => UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelItem.fromJson(e as String)
-    ).toList(),
-    headInfo: sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo>(
-      json['headInfo'] != null ? UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo.fromJson(
-        json['headInfo'] as Map<String, dynamic>
-      ) : null,
-      'headInfo',
-    ),
-    isManualGitDeploy: json['isManualGitDeploy'] != null
-      ? UserEventPayloadWithChoiceJobJobGitlabPushIsManualGitDeploy.fromJson(json['isManualGitDeploy'] as bool)
-      : null,
-    jobPairs: (json['jobPairs'] as List?)?.map((e) => (e as List).map((item) => item as String).toList()).toList(),
-    jobProjectIds: (json['jobProjectIds'] as List?)?.map((e) => e as String).toList(),
-    linkedProjectId: json['linkedProjectId'] as String?,
-    nsnbSideEffect: json['nsnbSideEffect'] != null ? UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect.fromJson(
-      json['nsnbSideEffect'] as Map<String, dynamic>
-    ) : null,
-    prId: (json['prId'] as num?)?.toDouble(),
-    prIdOrZero: (json['prIdOrZero'] as num?)?.toDouble(),
-    project: sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushProject>(
-      json['project'] != null
-        ? UserEventPayloadWithChoiceJobJobGitlabPushProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-    projectId: json['projectId'] as String?,
-    provider: sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushProvider>(
-      json['provider'] != null
-        ? UserEventPayloadWithChoiceJobJobGitlabPushProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repoPushedAt: (json['repoPushedAt'] as num?)?.toDouble(),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    silent: json['silent'] != null
-      ? UserEventPayloadWithChoiceJobJobGitlabPushSilent.fromJson(json['silent'] as bool)
-      : null,
-    skippedJobPairs: (json['skippedJobPairs'] as List?)?.map(
-      (e) => (e as List).map((item) => item as String).toList()
-    ).toList(),
-    target: json['target'] as String?,
-    type: sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushType>(
-      json['type'] != null ? UserEventPayloadWithChoiceJobJobGitlabPushType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    url: json['url'] as String?,
-    withCache: json['withCache'] != null
-      ? UserEventPayloadWithChoiceJobJobGitlabPushWithCache.fromJson(json['withCache'] as bool)
-      : null,
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobGitlabPush.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobGitlabPush(
+            authorized: json['authorized'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushAuthorized.fromJson(
+                    json['authorized'] as bool)
+                : null,
+            authorizedBy: json['authorizedBy'] as String?,
+            commit: json['commit'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushCommit.fromJson(
+                    json['commit'] as Map<String, dynamic>)
+                : null,
+            commitVerification: json['commitVerification'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification
+                    .fromJson(json['commitVerification'] as String)
+                : null,
+            connectedProjectCount:
+                (json['connectedProjectCount'] as num?)?.toDouble(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvId: json['customEnvId'] as String?,
+            deployHook: json['deployHook'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushDeployHook.fromJson(
+                    json['deployHook'] as Map<String, dynamic>)
+                : null,
+            deploymentId: json['deploymentId'] as String?,
+            eventful: json['eventful'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushEventful.fromJson(
+                    json['eventful'] as bool)
+                : null,
+            forceNew: json['forceNew'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushForceNew.fromJson(
+                    json['forceNew'] as bool)
+                : null,
+            gitComments: json['gitComments'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushGitComments
+                    .fromJson(json['gitComments'] as Map<String, dynamic>)
+                : null,
+            gitHashtagVercel: (json['gitHashtagVercel'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithChoiceJobJobGitlabPushGitHashtagVercelItem
+                        .fromJson(e as String))
+                .toList(),
+            headInfo:
+                sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo>(
+              json['headInfo'] != null
+                  ? UserEventPayloadWithChoiceJobJobGitlabPushHeadInfo.fromJson(
+                      json['headInfo'] as Map<String, dynamic>)
+                  : null,
+              'headInfo',
+            ),
+            isManualGitDeploy: json['isManualGitDeploy'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushIsManualGitDeploy
+                    .fromJson(json['isManualGitDeploy'] as bool)
+                : null,
+            jobPairs: (json['jobPairs'] as List?)
+                ?.map((e) => (e as List).map((item) => item as String).toList())
+                .toList(),
+            jobProjectIds: (json['jobProjectIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            linkedProjectId: json['linkedProjectId'] as String?,
+            nsnbSideEffect: json['nsnbSideEffect'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffect
+                    .fromJson(json['nsnbSideEffect'] as Map<String, dynamic>)
+                : null,
+            prId: (json['prId'] as num?)?.toDouble(),
+            prIdOrZero: (json['prIdOrZero'] as num?)?.toDouble(),
+            project:
+                sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithChoiceJobJobGitlabPushProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+            projectId: json['projectId'] as String?,
+            provider:
+                sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushProvider>(
+              json['provider'] != null
+                  ? UserEventPayloadWithChoiceJobJobGitlabPushProvider.fromJson(
+                      json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repoPushedAt: (json['repoPushedAt'] as num?)?.toDouble(),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            silent: json['silent'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushSilent.fromJson(
+                    json['silent'] as bool)
+                : null,
+            skippedJobPairs: (json['skippedJobPairs'] as List?)
+                ?.map((e) => (e as List).map((item) => item as String).toList())
+                .toList(),
+            target: json['target'] as String?,
+            type: sdkRequired<UserEventPayloadWithChoiceJobJobGitlabPushType>(
+              json['type'] != null
+                  ? UserEventPayloadWithChoiceJobJobGitlabPushType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            url: json['url'] as String?,
+            withCache: json['withCache'] != null
+                ? UserEventPayloadWithChoiceJobJobGitlabPushWithCache.fromJson(
+                    json['withCache'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (authorized case final value?) 'authorized': value.toJson(),
-    if (authorizedBy case final value?) 'authorizedBy': value,
-    if (commit case final value?) 'commit': value.toJson(),
-    if (commitVerification case final value?) 'commitVerification': value.toJson(),
-    if (connectedProjectCount case final value?) 'connectedProjectCount': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvId case final value?) 'customEnvId': value,
-    if (deployHook case final value?) 'deployHook': value.toJson(),
-    if (deploymentId case final value?) 'deploymentId': value,
-    if (eventful case final value?) 'eventful': value.toJson(),
-    if (forceNew case final value?) 'forceNew': value.toJson(),
-    if (gitComments case final value?) 'gitComments': value.toJson(),
-    if (gitHashtagVercel case final value?) 'gitHashtagVercel': value.map((item) => item.toJson()).toList(),
-    'headInfo': headInfo.toJson(),
-    if (isManualGitDeploy case final value?) 'isManualGitDeploy': value.toJson(),
-    if (jobPairs case final value?) 'jobPairs': value,
-    if (jobProjectIds case final value?) 'jobProjectIds': value,
-    if (linkedProjectId case final value?) 'linkedProjectId': value,
-    if (nsnbSideEffect case final value?) 'nsnbSideEffect': value.toJson(),
-    if (prId case final value?) 'prId': value,
-    if (prIdOrZero case final value?) 'prIdOrZero': value,
-    'project': project.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    'provider': provider.toJson(),
-    'ref': ref,
-    if (repoPushedAt case final value?) 'repoPushedAt': value,
-    'sha': sha,
-    if (silent case final value?) 'silent': value.toJson(),
-    if (skippedJobPairs case final value?) 'skippedJobPairs': value,
-    if (target case final value?) 'target': value,
-    'type': type.toJson(),
-    if (url case final value?) 'url': value,
-    if (withCache case final value?) 'withCache': value.toJson(),
-  };
+        if (authorized case final value?) 'authorized': value.toJson(),
+        if (authorizedBy case final value?) 'authorizedBy': value,
+        if (commit case final value?) 'commit': value.toJson(),
+        if (commitVerification case final value?)
+          'commitVerification': value.toJson(),
+        if (connectedProjectCount case final value?)
+          'connectedProjectCount': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvId case final value?) 'customEnvId': value,
+        if (deployHook case final value?) 'deployHook': value.toJson(),
+        if (deploymentId case final value?) 'deploymentId': value,
+        if (eventful case final value?) 'eventful': value.toJson(),
+        if (forceNew case final value?) 'forceNew': value.toJson(),
+        if (gitComments case final value?) 'gitComments': value.toJson(),
+        if (gitHashtagVercel case final value?)
+          'gitHashtagVercel': value.map((item) => item.toJson()).toList(),
+        'headInfo': headInfo.toJson(),
+        if (isManualGitDeploy case final value?)
+          'isManualGitDeploy': value.toJson(),
+        if (jobPairs case final value?) 'jobPairs': value,
+        if (jobProjectIds case final value?) 'jobProjectIds': value,
+        if (linkedProjectId case final value?) 'linkedProjectId': value,
+        if (nsnbSideEffect case final value?) 'nsnbSideEffect': value.toJson(),
+        if (prId case final value?) 'prId': value,
+        if (prIdOrZero case final value?) 'prIdOrZero': value,
+        'project': project.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        'provider': provider.toJson(),
+        'ref': ref,
+        if (repoPushedAt case final value?) 'repoPushedAt': value,
+        'sha': sha,
+        if (silent case final value?) 'silent': value.toJson(),
+        if (skippedJobPairs case final value?) 'skippedJobPairs': value,
+        if (target case final value?) 'target': value,
+        'type': type.toJson(),
+        if (url case final value?) 'url': value,
+        if (withCache case final value?) 'withCache': value.toJson(),
+      };
 }

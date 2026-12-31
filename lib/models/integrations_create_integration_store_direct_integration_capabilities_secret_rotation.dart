@@ -5,7 +5,7 @@ part of 'integrations_create_integration_store.dart';
 
 // integrations_create_integration_store domain models
 class CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? customRotationWarning;
   final double maxDelayHours;
 
@@ -14,64 +14,83 @@ class CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSec
     required this.maxDelayHours,
   });
 
-  CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject Function({
+  CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject
+      Function({
     String? customRotationWarning,
     double maxDelayHours,
   }) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject _copyWith({
+  CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject
+      _copyWith({
     Object? customRotationWarning = sdkOmittedValue,
     Object? maxDelayHours = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject(
-    customRotationWarning: identical(
-      customRotationWarning,
-      sdkOmittedValue,
-    ) ? this.customRotationWarning : customRotationWarning as String?,
-    maxDelayHours: identical(maxDelayHours, sdkOmittedValue) ? this.maxDelayHours : maxDelayHours as double,
-  );
+  }) =>
+          CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject(
+            customRotationWarning: identical(
+              customRotationWarning,
+              sdkOmittedValue,
+            )
+                ? this.customRotationWarning
+                : customRotationWarning as String?,
+            maxDelayHours: identical(maxDelayHours, sdkOmittedValue)
+                ? this.maxDelayHours
+                : maxDelayHours as double,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject(
-    customRotationWarning: json['customRotationWarning'] as String?,
-    maxDelayHours: sdkRequired<double>((json['maxDelayHours'] as num?)?.toDouble(), 'maxDelayHours'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject(
+            customRotationWarning: json['customRotationWarning'] as String?,
+            maxDelayHours: sdkRequired<double>(
+                (json['maxDelayHours'] as num?)?.toDouble(), 'maxDelayHours'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customRotationWarning case final value?) 'customRotationWarning': value,
-    'maxDelayHours': maxDelayHours,
-  };
+        if (customRotationWarning case final value?)
+          'customRotationWarning': value,
+        'maxDelayHours': maxDelayHours,
+      };
 }
 
-sealed class CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation extends SdkUnion {
+sealed class CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation();
-  factory CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation.fromJson(
+      Object? json) {
     try {
       return CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObjectModel(
-        CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPresetModel(
-        CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPreset.fromJson(json as bool)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPreset
+              .fromJson(json as bool));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation"
-    );
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObjectModel
-  extends CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation {
-  final CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject value;
-  const CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation {
+  final CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPresetModel
-  extends CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation {
-  final CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPreset value;
-  const CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation {
+  final CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPreset
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

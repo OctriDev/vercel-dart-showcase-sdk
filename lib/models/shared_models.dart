@@ -7,7 +7,6 @@ part of 'shared.dart';
 /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain a
 /// broader, non-authoritative permission summary.
 final class ACLAction {
-
   final String value;
 
   const ACLAction._(this.value);
@@ -22,30 +21,40 @@ final class ACLAction {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ACLAction && other.value == value;
+  @override
+  bool operator ==(Object other) => other is ACLAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 sealed class GlobalConfigItemValue extends SdkUnion {
   const GlobalConfigItemValue();
   factory GlobalConfigItemValue.fromJson(Object? json) {
-    if (json is String) { return GlobalConfigItemValueString(json); }
-    if (json is num) { return GlobalConfigItemValueDouble(json.toDouble()); }
+    if (json is String) {
+      return GlobalConfigItemValueString(json);
+    }
+    if (json is num) {
+      return GlobalConfigItemValueDouble(json.toDouble());
+    }
     if (json is List) {
-      return GlobalConfigItemValueList(
-        json.map((item) => item == null ? null : GlobalConfigItemValue.fromJson(item)).toList()
-      );
+      return GlobalConfigItemValueList(json
+          .map((item) =>
+              item == null ? null : GlobalConfigItemValue.fromJson(item))
+          .toList());
     }
     if (json is Map) {
-      return GlobalConfigItemValueMap(
-        json.map((key, value) => MapEntry(key as String, value == null ? null : GlobalConfigItemValue.fromJson(value)))
-      );
+      return GlobalConfigItemValueMap(json.map((key, value) => MapEntry(
+          key as String,
+          value == null ? null : GlobalConfigItemValue.fromJson(value))));
     }
-    try { return GlobalConfigItemValuePresetModel(GlobalConfigItemValuePreset.fromJson(json as bool)); } catch (_) {}
+    try {
+      return GlobalConfigItemValuePresetModel(
+          GlobalConfigItemValuePreset.fromJson(json as bool));
+    } catch (_) {}
     throw FormatException("No variant matched for GlobalConfigItemValue");
   }
 }
@@ -53,31 +62,36 @@ sealed class GlobalConfigItemValue extends SdkUnion {
 final class GlobalConfigItemValueString extends GlobalConfigItemValue {
   final String value;
   const GlobalConfigItemValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GlobalConfigItemValueDouble extends GlobalConfigItemValue {
   final double value;
   const GlobalConfigItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GlobalConfigItemValueMap extends GlobalConfigItemValue {
   final Map<String, GlobalConfigItemValue?> value;
   const GlobalConfigItemValueMap(this.value);
-  @override Object? toJson() => value.map((key, value) => MapEntry(key, value?.toJson()));
+  @override
+  Object? toJson() => value.map((key, value) => MapEntry(key, value?.toJson()));
 }
 
 final class GlobalConfigItemValueList extends GlobalConfigItemValue {
   final List<GlobalConfigItemValue?> value;
   const GlobalConfigItemValueList(this.value);
-  @override Object? toJson() => value.map((item) => item?.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item?.toJson()).toList();
 }
 
 final class GlobalConfigItemValuePresetModel extends GlobalConfigItemValue {
   final GlobalConfigItemValuePreset value;
   const GlobalConfigItemValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// This object contains information related to the pagination of the current request, including the necessary
@@ -85,35 +99,43 @@ final class GlobalConfigItemValuePresetModel extends GlobalConfigItemValue {
 class Pagination implements SdkJsonModel {
   /// Amount of items in the current page.
   final double count;
+
   /// Timestamp that must be used to request the next page.
   final double? next;
+
   /// Timestamp that must be used to request the previous page.
   final double? prev;
 
-  const Pagination({required this.count, required this.next, required this.prev});
+  const Pagination(
+      {required this.count, required this.next, required this.prev});
 
-  Pagination Function({double count, double? next, double? prev}) get copyWith => _copyWith;
+  Pagination Function({double count, double? next, double? prev})
+      get copyWith => _copyWith;
 
   Pagination _copyWith({
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
     Object? prev = sdkOmittedValue,
-  }) => Pagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as double?,
-    prev: identical(prev, sdkOmittedValue) ? this.prev : prev as double?,
-  );
+  }) =>
+      Pagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        next: identical(next, sdkOmittedValue) ? this.next : next as double?,
+        prev: identical(prev, sdkOmittedValue) ? this.prev : prev as double?,
+      );
 
-  factory Pagination.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Pagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: (json['next'] as num?)?.toDouble(),
-    prev: (json['prev'] as num?)?.toDouble(),
-  ), json);
+  factory Pagination.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Pagination(
+        count:
+            sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
+        next: (json['next'] as num?)?.toDouble(),
+        prev: (json['prev'] as num?)?.toDouble(),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-    'prev': prev,
-  };
+        'count': count,
+        'next': next,
+        'prev': prev,
+      };
 }

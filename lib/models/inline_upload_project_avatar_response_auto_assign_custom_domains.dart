@@ -5,49 +5,58 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UploadProjectAvatarResponseAutoAssignCustomDomains {
-
   final bool value;
 
   const UploadProjectAvatarResponseAutoAssignCustomDomains._(this.value);
 
-  factory UploadProjectAvatarResponseAutoAssignCustomDomains.fromJson(bool value) =>
-    UploadProjectAvatarResponseAutoAssignCustomDomains._(value);
+  factory UploadProjectAvatarResponseAutoAssignCustomDomains.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseAutoAssignCustomDomains._(value);
 
-  static const false_ = UploadProjectAvatarResponseAutoAssignCustomDomains._(false);
-  static const true_ = UploadProjectAvatarResponseAutoAssignCustomDomains._(true);
+  static const false_ =
+      UploadProjectAvatarResponseAutoAssignCustomDomains._(false);
+  static const true_ =
+      UploadProjectAvatarResponseAutoAssignCustomDomains._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseAutoAssignCustomDomains && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseAutoAssignCustomDomains &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseAutoExposeSystemEnvs {
-
   final bool value;
 
   const UploadProjectAvatarResponseAutoExposeSystemEnvs._(this.value);
 
-  factory UploadProjectAvatarResponseAutoExposeSystemEnvs.fromJson(bool value) =>
-    UploadProjectAvatarResponseAutoExposeSystemEnvs._(value);
+  factory UploadProjectAvatarResponseAutoExposeSystemEnvs.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseAutoExposeSystemEnvs._(value);
 
-  static const false_ = UploadProjectAvatarResponseAutoExposeSystemEnvs._(false);
+  static const false_ =
+      UploadProjectAvatarResponseAutoExposeSystemEnvs._(false);
   static const true_ = UploadProjectAvatarResponseAutoExposeSystemEnvs._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseAutoExposeSystemEnvs && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseAutoExposeSystemEnvs &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Marks the team-level, Vercel-managed default blob project (`vercel-blob-default-project`) that orphan blob stores
@@ -55,273 +64,342 @@ final class UploadProjectAvatarResponseAutoExposeSystemEnvs {
 /// creation — guards rely on it to protect the connected stores from being lost when the project is deleted or
 /// transferred.
 final class UploadProjectAvatarResponseBlobsIsDefaultApp {
-
   final bool value;
 
   const UploadProjectAvatarResponseBlobsIsDefaultApp._(this.value);
 
   factory UploadProjectAvatarResponseBlobsIsDefaultApp.fromJson(bool value) =>
-    UploadProjectAvatarResponseBlobsIsDefaultApp._(value);
+      UploadProjectAvatarResponseBlobsIsDefaultApp._(value);
 
   static const false_ = UploadProjectAvatarResponseBlobsIsDefaultApp._(false);
   static const true_ = UploadProjectAvatarResponseBlobsIsDefaultApp._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseBlobsIsDefaultApp && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseBlobsIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseConnectBuildsEnabled {
-
   final bool value;
 
   const UploadProjectAvatarResponseConnectBuildsEnabled._(this.value);
 
-  factory UploadProjectAvatarResponseConnectBuildsEnabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseConnectBuildsEnabled._(value);
+  factory UploadProjectAvatarResponseConnectBuildsEnabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseConnectBuildsEnabled._(value);
 
-  static const false_ = UploadProjectAvatarResponseConnectBuildsEnabled._(false);
+  static const false_ =
+      UploadProjectAvatarResponseConnectBuildsEnabled._(false);
   static const true_ = UploadProjectAvatarResponseConnectBuildsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseConnectBuildsEnabled && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled {
-
-  final bool value;
-
-  const UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled._(this.value);
-
-  factory UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled._(value);
-
-  static const false_ = UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled._(false);
-  static const true_ = UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled._(true);
-
-  bool toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled && other.value == value;
+      other is UploadProjectAvatarResponseConnectBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled {
+  final bool value;
+
+  const UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled._(
+      this.value);
+
+  factory UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled._(
+          value);
+
+  static const false_ =
+      UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled._(
+          false);
+  static const true_ =
+      UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled._(true);
+
+  bool toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseConnectConfigurationsItemEnvId {
-
   final String value;
 
   const UploadProjectAvatarResponseConnectConfigurationsItemEnvId._(this.value);
 
-  factory UploadProjectAvatarResponseConnectConfigurationsItemEnvId.fromJson(String value) =>
-    UploadProjectAvatarResponseConnectConfigurationsItemEnvId._(value);
+  factory UploadProjectAvatarResponseConnectConfigurationsItemEnvId.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseConnectConfigurationsItemEnvId._(value);
 
-  static const preview = UploadProjectAvatarResponseConnectConfigurationsItemEnvId._('preview');
-  static const production = UploadProjectAvatarResponseConnectConfigurationsItemEnvId._('production');
+  static const preview =
+      UploadProjectAvatarResponseConnectConfigurationsItemEnvId._('preview');
+  static const production =
+      UploadProjectAvatarResponseConnectConfigurationsItemEnvId._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseConnectConfigurationsItemEnvId && other.value == value;
+      other is UploadProjectAvatarResponseConnectConfigurationsItemEnvId &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseConnectConfigurationsItemPassive {
-
   final bool value;
 
-  const UploadProjectAvatarResponseConnectConfigurationsItemPassive._(this.value);
+  const UploadProjectAvatarResponseConnectConfigurationsItemPassive._(
+      this.value);
 
-  factory UploadProjectAvatarResponseConnectConfigurationsItemPassive.fromJson(bool value) =>
-    UploadProjectAvatarResponseConnectConfigurationsItemPassive._(value);
+  factory UploadProjectAvatarResponseConnectConfigurationsItemPassive.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseConnectConfigurationsItemPassive._(value);
 
-  static const false_ = UploadProjectAvatarResponseConnectConfigurationsItemPassive._(false);
-  static const true_ = UploadProjectAvatarResponseConnectConfigurationsItemPassive._(true);
+  static const false_ =
+      UploadProjectAvatarResponseConnectConfigurationsItemPassive._(false);
+  static const true_ =
+      UploadProjectAvatarResponseConnectConfigurationsItemPassive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseConnectConfigurationsItemPassive && other.value == value;
+      other is UploadProjectAvatarResponseConnectConfigurationsItemPassive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the host was inferred from the production deployment URL rather than explicitly provided.
 final class UploadProjectAvatarResponseCronsDefinitionsItemHostInferred {
-
   final bool value;
 
-  const UploadProjectAvatarResponseCronsDefinitionsItemHostInferred._(this.value);
+  const UploadProjectAvatarResponseCronsDefinitionsItemHostInferred._(
+      this.value);
 
-  factory UploadProjectAvatarResponseCronsDefinitionsItemHostInferred.fromJson(bool value) =>
-    UploadProjectAvatarResponseCronsDefinitionsItemHostInferred._(value);
+  factory UploadProjectAvatarResponseCronsDefinitionsItemHostInferred.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseCronsDefinitionsItemHostInferred._(value);
 
-  static const false_ = UploadProjectAvatarResponseCronsDefinitionsItemHostInferred._(false);
-  static const true_ = UploadProjectAvatarResponseCronsDefinitionsItemHostInferred._(true);
+  static const false_ =
+      UploadProjectAvatarResponseCronsDefinitionsItemHostInferred._(false);
+  static const true_ =
+      UploadProjectAvatarResponseCronsDefinitionsItemHostInferred._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseCronsDefinitionsItemHostInferred && other.value == value;
+      other is UploadProjectAvatarResponseCronsDefinitionsItemHostInferred &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The origin of this definition. 'api' means created via the API. Undefined means it originated from a deployment
 /// (vercel.json).
 final class UploadProjectAvatarResponseCronsDefinitionsItemSource {
-
   final String value;
 
   const UploadProjectAvatarResponseCronsDefinitionsItemSource._(this.value);
 
-  factory UploadProjectAvatarResponseCronsDefinitionsItemSource.fromJson(String value) =>
-    UploadProjectAvatarResponseCronsDefinitionsItemSource._(value);
+  factory UploadProjectAvatarResponseCronsDefinitionsItemSource.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseCronsDefinitionsItemSource._(value);
 
-  static const api = UploadProjectAvatarResponseCronsDefinitionsItemSource._('api');
+  static const api =
+      UploadProjectAvatarResponseCronsDefinitionsItemSource._('api');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseCronsDefinitionsItemSource && other.value == value;
+      other is UploadProjectAvatarResponseCronsDefinitionsItemSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of matching to perform
 final class UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType {
-
   final String value;
 
-  const UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._(this.value);
+  const UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._(
+      this.value);
 
-  factory UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType.fromJson(String value) =>
-    UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._(value);
+  factory UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._(
+          value);
 
-  static const endswith = UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._('endsWith');
-  static const equals = UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._('equals');
-  static const startswith = UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._('startsWith');
+  static const endswith =
+      UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._(
+          'endsWith');
+  static const equals =
+      UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._(
+          'equals');
+  static const startswith =
+      UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType._(
+          'startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType && other.value == value;
+      other
+          is UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode {
-
   final double value;
 
-  const UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode._(this.value);
+  const UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode._(
+      this.value);
 
-  factory UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode.fromJson(double value) =>
-    UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode._(value);
+  factory UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode.fromJson(
+          double value) =>
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(value);
 
-  static const v301 = UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode._(301);
-  static const v302 = UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode._(302);
-  static const v307 = UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode._(307);
-  static const v308 = UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode._(308);
+  static const v301 =
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(301);
+  static const v302 =
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(302);
+  static const v307 =
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(307);
+  static const v308 =
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(308);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode && other.value == value;
+      other
+          is UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
 /// project until the challenge in `verification` is completed.
 final class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified {
-
   final bool value;
 
-  const UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified._(this.value);
+  const UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified._(
+      this.value);
 
-  factory UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified.fromJson(bool value) =>
-    UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified._(value);
+  factory UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified._(
+          value);
 
-  static const false_ = UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified._(false);
-  static const true_ = UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified._(true);
+  static const false_ =
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified._(
+          false);
+  static const true_ =
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified && other.value == value;
+      other
+          is UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of environment (production, preview, or development)
 final class UploadProjectAvatarResponseCustomEnvironmentsItemType {
-
   final String value;
 
   const UploadProjectAvatarResponseCustomEnvironmentsItemType._(this.value);
 
-  factory UploadProjectAvatarResponseCustomEnvironmentsItemType.fromJson(String value) =>
-    UploadProjectAvatarResponseCustomEnvironmentsItemType._(value);
+  factory UploadProjectAvatarResponseCustomEnvironmentsItemType.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseCustomEnvironmentsItemType._(value);
 
-  static const development = UploadProjectAvatarResponseCustomEnvironmentsItemType._('development');
-  static const preview = UploadProjectAvatarResponseCustomEnvironmentsItemType._('preview');
-  static const production = UploadProjectAvatarResponseCustomEnvironmentsItemType._('production');
+  static const development =
+      UploadProjectAvatarResponseCustomEnvironmentsItemType._('development');
+  static const preview =
+      UploadProjectAvatarResponseCustomEnvironmentsItemType._('preview');
+  static const production =
+      UploadProjectAvatarResponseCustomEnvironmentsItemType._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseCustomEnvironmentsItemType && other.value == value;
+      other is UploadProjectAvatarResponseCustomEnvironmentsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

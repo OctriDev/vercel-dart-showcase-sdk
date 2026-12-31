@@ -8,32 +8,41 @@ part of 'api_keys.dart';
 class CreateApiKeysPermissionDeniedErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const CreateApiKeysPermissionDeniedErrorError({required this.code, required this.message});
+  const CreateApiKeysPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
-  CreateApiKeysPermissionDeniedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  CreateApiKeysPermissionDeniedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   CreateApiKeysPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateApiKeysPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CreateApiKeysPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CreateApiKeysPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateApiKeysPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateApiKeysPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateApiKeysPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `CreateApiKeysPermissionDeniedError` API schema.
@@ -43,26 +52,34 @@ class CreateApiKeysPermissionDeniedError implements SdkJsonModel {
 
   const CreateApiKeysPermissionDeniedError({required this.error});
 
-  CreateApiKeysPermissionDeniedError Function({
-    CreateApiKeysPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  CreateApiKeysPermissionDeniedError Function(
+          {CreateApiKeysPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
-  CreateApiKeysPermissionDeniedError _copyWith({Object? error = sdkOmittedValue}) => CreateApiKeysPermissionDeniedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as CreateApiKeysPermissionDeniedErrorError,
-  );
+  CreateApiKeysPermissionDeniedError _copyWith(
+          {Object? error = sdkOmittedValue}) =>
+      CreateApiKeysPermissionDeniedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as CreateApiKeysPermissionDeniedErrorError,
+      );
 
-  factory CreateApiKeysPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateApiKeysPermissionDeniedError(
-    error: sdkRequired<CreateApiKeysPermissionDeniedErrorError>(
-      json['error'] != null
-        ? CreateApiKeysPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory CreateApiKeysPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateApiKeysPermissionDeniedError(
+            error: sdkRequired<CreateApiKeysPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? CreateApiKeysPermissionDeniedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

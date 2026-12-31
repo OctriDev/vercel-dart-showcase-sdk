@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/vcr.dart' as vcr_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -34,8 +35,10 @@ void main() {
     });
 
     test('createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads', () async {
-      final example = MethodExample('createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads');
-      final actual = await vcr_methods.createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads(
+      final example = MethodExample(
+          'createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads');
+      final actual = await vcr_methods
+          .createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
@@ -58,8 +61,10 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid', () async {
-      await vcr_methods.deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    test('deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+        () async {
+      await vcr_methods
+          .deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
@@ -68,14 +73,18 @@ void main() {
       );
     });
 
-    test('deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference', () async {
-      final example = MethodExample('deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference');
-      final actual = await vcr_methods.deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    test('deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+        () async {
+      final example = MethodExample(
+          'deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference');
+      final actual = await vcr_methods
+          .deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
         repositoryName: 'nginx',
-        reference: 'sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+        reference:
+            'sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
       );
       example.expectAnswer(actual);
     });
@@ -105,8 +114,10 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid', () async {
-      await vcr_methods.getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    test('getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+        () async {
+      await vcr_methods
+          .getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
@@ -116,8 +127,10 @@ void main() {
     });
 
     test('getByTeamSlugByProjectSlugByRepositoryNameTagsList', () async {
-      final example = MethodExample('getByTeamSlugByProjectSlugByRepositoryNameTagsList');
-      final actual = await vcr_methods.getByTeamSlugByProjectSlugByRepositoryNameTagsList(
+      final example =
+          MethodExample('getByTeamSlugByProjectSlugByRepositoryNameTagsList');
+      final actual =
+          await vcr_methods.getByTeamSlugByProjectSlugByRepositoryNameTagsList(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
@@ -173,17 +186,21 @@ void main() {
     });
 
     test('headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest', () async {
-      await vcr_methods.headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
+      await vcr_methods
+          .headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
         repositoryName: 'nginx',
-        digest: 'sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+        digest:
+            'sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
       );
     });
 
-    test('headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference', () async {
-      await vcr_methods.headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    test('headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+        () async {
+      await vcr_methods
+          .headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
@@ -262,22 +279,29 @@ void main() {
       );
     });
 
-    test('replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid', () async {
-      final example = MethodExample('replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid');
-      final actual = await vcr_methods.replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    test('replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+        () async {
+      final example = MethodExample(
+          'replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid');
+      final actual = await vcr_methods
+          .replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
         repositoryName: 'nginx',
         uuid: '0123456789abcdef0123456789abcdef01234567',
-        digest: 'sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+        digest:
+            'sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
       );
       example.expectAnswer(actual);
     });
 
-    test('replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference', () async {
-      final example = MethodExample('replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference');
-      final actual = await vcr_methods.replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    test('replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+        () async {
+      final example = MethodExample(
+          'replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference');
+      final actual = await vcr_methods
+          .replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',
@@ -287,9 +311,12 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid', () async {
-      final example = MethodExample('updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid');
-      final actual = await vcr_methods.updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    test('updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+        () async {
+      final example = MethodExample(
+          'updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid');
+      final actual = await vcr_methods
+          .updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
         config,
         teamSlug: 'team-slug',
         projectSlug: 'project-slug',

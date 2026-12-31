@@ -7,8 +7,10 @@ part of 'domains_registrar_get.dart';
 class GetOrderResponseDomainsItemPurchase implements SdkJsonModel {
   final GetOrderResponseDomainsItemPurchasePurchaseType purchaseType;
   final bool autoRenew;
+
   /// The number of years the domain is being purchased for.
   final double years;
+
   /// A valid domain name
   final String domainName;
   final GetOrderResponseDomainsItemPurchaseStatus status;
@@ -43,54 +45,82 @@ class GetOrderResponseDomainsItemPurchase implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? price = sdkOmittedValue,
     Object? error = sdkOmittedValue,
-  }) => GetOrderResponseDomainsItemPurchase(
-    purchaseType: identical(
-      purchaseType,
-      sdkOmittedValue,
-    ) ? this.purchaseType : purchaseType as GetOrderResponseDomainsItemPurchasePurchaseType,
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as bool,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    domainName: identical(domainName, sdkOmittedValue) ? this.domainName : domainName as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetOrderResponseDomainsItemPurchaseStatus,
-    price: identical(price, sdkOmittedValue) ? this.price : price as double,
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetOrderResponseDomainsItemPurchaseError?,
-  );
+  }) =>
+      GetOrderResponseDomainsItemPurchase(
+        purchaseType: identical(
+          purchaseType,
+          sdkOmittedValue,
+        )
+            ? this.purchaseType
+            : purchaseType as GetOrderResponseDomainsItemPurchasePurchaseType,
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as bool,
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        domainName: identical(domainName, sdkOmittedValue)
+            ? this.domainName
+            : domainName as String,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetOrderResponseDomainsItemPurchaseStatus,
+        price: identical(price, sdkOmittedValue) ? this.price : price as double,
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetOrderResponseDomainsItemPurchaseError?,
+      );
 
-  factory GetOrderResponseDomainsItemPurchase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseDomainsItemPurchase(
-    purchaseType: sdkRequired<GetOrderResponseDomainsItemPurchasePurchaseType>(
-      json['purchaseType'] != null
-        ? GetOrderResponseDomainsItemPurchasePurchaseType.fromJson(json['purchaseType'] as String)
-        : null,
-      'purchaseType',
-    ),
-    autoRenew: sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    domainName: sdkRequired<String>(json['domainName'] as String?, 'domainName'),
-    status: sdkRequired<GetOrderResponseDomainsItemPurchaseStatus>(
-      json['status'] != null ? GetOrderResponseDomainsItemPurchaseStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    price: sdkRequired<double>((json['price'] as num?)?.toDouble(), 'price'),
-    error: json['error'] != null ? GetOrderResponseDomainsItemPurchaseError.fromJson(json['error']) : null,
-  ), json);
+  factory GetOrderResponseDomainsItemPurchase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseDomainsItemPurchase(
+            purchaseType:
+                sdkRequired<GetOrderResponseDomainsItemPurchasePurchaseType>(
+              json['purchaseType'] != null
+                  ? GetOrderResponseDomainsItemPurchasePurchaseType.fromJson(
+                      json['purchaseType'] as String)
+                  : null,
+              'purchaseType',
+            ),
+            autoRenew:
+                sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            domainName: sdkRequired<String>(
+                json['domainName'] as String?, 'domainName'),
+            status: sdkRequired<GetOrderResponseDomainsItemPurchaseStatus>(
+              json['status'] != null
+                  ? GetOrderResponseDomainsItemPurchaseStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+            price: sdkRequired<double>(
+                (json['price'] as num?)?.toDouble(), 'price'),
+            error: json['error'] != null
+                ? GetOrderResponseDomainsItemPurchaseError.fromJson(
+                    json['error'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'purchaseType': purchaseType.toJson(),
-    'autoRenew': autoRenew,
-    'years': years,
-    'domainName': domainName,
-    'status': status.toJson(),
-    'price': price,
-    if (error case final value?) 'error': value.toJson(),
-  };
+        'purchaseType': purchaseType.toJson(),
+        'autoRenew': autoRenew,
+        'years': years,
+        'domainName': domainName,
+        'status': status.toJson(),
+        'price': price,
+        if (error case final value?) 'error': value.toJson(),
+      };
 }
 
 class GetOrderResponseDomainsItemRenewal implements SdkJsonModel {
   final GetOrderResponseDomainsItemRenewalPurchaseType purchaseType;
+
   /// The number of years the domain is being renewed for.
   final double years;
+
   /// A valid domain name
   final String domainName;
   final GetOrderResponseDomainsItemRenewalStatus status;
@@ -122,52 +152,77 @@ class GetOrderResponseDomainsItemRenewal implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? price = sdkOmittedValue,
     Object? error = sdkOmittedValue,
-  }) => GetOrderResponseDomainsItemRenewal(
-    purchaseType: identical(
-      purchaseType,
-      sdkOmittedValue,
-    ) ? this.purchaseType : purchaseType as GetOrderResponseDomainsItemRenewalPurchaseType,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    domainName: identical(domainName, sdkOmittedValue) ? this.domainName : domainName as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetOrderResponseDomainsItemRenewalStatus,
-    price: identical(price, sdkOmittedValue) ? this.price : price as double,
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetOrderResponseDomainsItemRenewalError?,
-  );
+  }) =>
+      GetOrderResponseDomainsItemRenewal(
+        purchaseType: identical(
+          purchaseType,
+          sdkOmittedValue,
+        )
+            ? this.purchaseType
+            : purchaseType as GetOrderResponseDomainsItemRenewalPurchaseType,
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        domainName: identical(domainName, sdkOmittedValue)
+            ? this.domainName
+            : domainName as String,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetOrderResponseDomainsItemRenewalStatus,
+        price: identical(price, sdkOmittedValue) ? this.price : price as double,
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetOrderResponseDomainsItemRenewalError?,
+      );
 
-  factory GetOrderResponseDomainsItemRenewal.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseDomainsItemRenewal(
-    purchaseType: sdkRequired<GetOrderResponseDomainsItemRenewalPurchaseType>(
-      json['purchaseType'] != null
-        ? GetOrderResponseDomainsItemRenewalPurchaseType.fromJson(json['purchaseType'] as String)
-        : null,
-      'purchaseType',
-    ),
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    domainName: sdkRequired<String>(json['domainName'] as String?, 'domainName'),
-    status: sdkRequired<GetOrderResponseDomainsItemRenewalStatus>(
-      json['status'] != null ? GetOrderResponseDomainsItemRenewalStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    price: sdkRequired<double>((json['price'] as num?)?.toDouble(), 'price'),
-    error: json['error'] != null ? GetOrderResponseDomainsItemRenewalError.fromJson(json['error']) : null,
-  ), json);
+  factory GetOrderResponseDomainsItemRenewal.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseDomainsItemRenewal(
+            purchaseType:
+                sdkRequired<GetOrderResponseDomainsItemRenewalPurchaseType>(
+              json['purchaseType'] != null
+                  ? GetOrderResponseDomainsItemRenewalPurchaseType.fromJson(
+                      json['purchaseType'] as String)
+                  : null,
+              'purchaseType',
+            ),
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            domainName: sdkRequired<String>(
+                json['domainName'] as String?, 'domainName'),
+            status: sdkRequired<GetOrderResponseDomainsItemRenewalStatus>(
+              json['status'] != null
+                  ? GetOrderResponseDomainsItemRenewalStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+            price: sdkRequired<double>(
+                (json['price'] as num?)?.toDouble(), 'price'),
+            error: json['error'] != null
+                ? GetOrderResponseDomainsItemRenewalError.fromJson(
+                    json['error'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'purchaseType': purchaseType.toJson(),
-    'years': years,
-    'domainName': domainName,
-    'status': status.toJson(),
-    'price': price,
-    if (error case final value?) 'error': value.toJson(),
-  };
+        'purchaseType': purchaseType.toJson(),
+        'years': years,
+        'domainName': domainName,
+        'status': status.toJson(),
+        'price': price,
+        if (error case final value?) 'error': value.toJson(),
+      };
 }
 
 class GetOrderResponseDomainsItemTransfer implements SdkJsonModel {
   final GetOrderResponseDomainsItemTransferPurchaseType purchaseType;
   final bool autoRenew;
+
   /// The number of years the domain is being transferred for.
   final double years;
+
   /// A valid domain name
   final String domainName;
   final GetOrderResponseDomainsItemTransferStatus status;
@@ -202,48 +257,74 @@ class GetOrderResponseDomainsItemTransfer implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? price = sdkOmittedValue,
     Object? error = sdkOmittedValue,
-  }) => GetOrderResponseDomainsItemTransfer(
-    purchaseType: identical(
-      purchaseType,
-      sdkOmittedValue,
-    ) ? this.purchaseType : purchaseType as GetOrderResponseDomainsItemTransferPurchaseType,
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as bool,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    domainName: identical(domainName, sdkOmittedValue) ? this.domainName : domainName as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetOrderResponseDomainsItemTransferStatus,
-    price: identical(price, sdkOmittedValue) ? this.price : price as double,
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetOrderResponseDomainsItemTransferError?,
-  );
+  }) =>
+      GetOrderResponseDomainsItemTransfer(
+        purchaseType: identical(
+          purchaseType,
+          sdkOmittedValue,
+        )
+            ? this.purchaseType
+            : purchaseType as GetOrderResponseDomainsItemTransferPurchaseType,
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as bool,
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        domainName: identical(domainName, sdkOmittedValue)
+            ? this.domainName
+            : domainName as String,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetOrderResponseDomainsItemTransferStatus,
+        price: identical(price, sdkOmittedValue) ? this.price : price as double,
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetOrderResponseDomainsItemTransferError?,
+      );
 
-  factory GetOrderResponseDomainsItemTransfer.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseDomainsItemTransfer(
-    purchaseType: sdkRequired<GetOrderResponseDomainsItemTransferPurchaseType>(
-      json['purchaseType'] != null
-        ? GetOrderResponseDomainsItemTransferPurchaseType.fromJson(json['purchaseType'] as String)
-        : null,
-      'purchaseType',
-    ),
-    autoRenew: sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    domainName: sdkRequired<String>(json['domainName'] as String?, 'domainName'),
-    status: sdkRequired<GetOrderResponseDomainsItemTransferStatus>(
-      json['status'] != null ? GetOrderResponseDomainsItemTransferStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    price: sdkRequired<double>((json['price'] as num?)?.toDouble(), 'price'),
-    error: json['error'] != null ? GetOrderResponseDomainsItemTransferError.fromJson(json['error']) : null,
-  ), json);
+  factory GetOrderResponseDomainsItemTransfer.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseDomainsItemTransfer(
+            purchaseType:
+                sdkRequired<GetOrderResponseDomainsItemTransferPurchaseType>(
+              json['purchaseType'] != null
+                  ? GetOrderResponseDomainsItemTransferPurchaseType.fromJson(
+                      json['purchaseType'] as String)
+                  : null,
+              'purchaseType',
+            ),
+            autoRenew:
+                sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            domainName: sdkRequired<String>(
+                json['domainName'] as String?, 'domainName'),
+            status: sdkRequired<GetOrderResponseDomainsItemTransferStatus>(
+              json['status'] != null
+                  ? GetOrderResponseDomainsItemTransferStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+            price: sdkRequired<double>(
+                (json['price'] as num?)?.toDouble(), 'price'),
+            error: json['error'] != null
+                ? GetOrderResponseDomainsItemTransferError.fromJson(
+                    json['error'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'purchaseType': purchaseType.toJson(),
-    'autoRenew': autoRenew,
-    'years': years,
-    'domainName': domainName,
-    'status': status.toJson(),
-    'price': price,
-    if (error case final value?) 'error': value.toJson(),
-  };
+        'purchaseType': purchaseType.toJson(),
+        'autoRenew': autoRenew,
+        'years': years,
+        'domainName': domainName,
+        'status': status.toJson(),
+        'price': price,
+        if (error case final value?) 'error': value.toJson(),
+      };
 }
 
 sealed class GetOrderResponseDomainsItem extends SdkUnion {
@@ -252,50 +333,62 @@ sealed class GetOrderResponseDomainsItem extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = GetOrderResponseDomainsItemPurchase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseDomainsItemPurchaseModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetOrderResponseDomainsItemPurchaseModel(value);
+        }
       } catch (_) {}
       try {
         final value = GetOrderResponseDomainsItemRenewal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseDomainsItemRenewalModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetOrderResponseDomainsItemRenewalModel(value);
+        }
       } catch (_) {}
       try {
         final value = GetOrderResponseDomainsItemTransfer.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseDomainsItemTransferModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetOrderResponseDomainsItemTransferModel(value);
+        }
       } catch (_) {}
     }
     try {
       return GetOrderResponseDomainsItemPurchaseModel(
-        GetOrderResponseDomainsItemPurchase.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemPurchase.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemRenewalModel(
-        GetOrderResponseDomainsItemRenewal.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemRenewal.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferModel(
-        GetOrderResponseDomainsItemTransfer.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransfer.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for GetOrderResponseDomainsItem");
   }
 }
 
-final class GetOrderResponseDomainsItemPurchaseModel extends GetOrderResponseDomainsItem {
+final class GetOrderResponseDomainsItemPurchaseModel
+    extends GetOrderResponseDomainsItem {
   final GetOrderResponseDomainsItemPurchase value;
   const GetOrderResponseDomainsItemPurchaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemRenewalModel extends GetOrderResponseDomainsItem {
+final class GetOrderResponseDomainsItemRenewalModel
+    extends GetOrderResponseDomainsItem {
   final GetOrderResponseDomainsItemRenewal value;
   const GetOrderResponseDomainsItemRenewalModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemTransferModel extends GetOrderResponseDomainsItem {
+final class GetOrderResponseDomainsItemTransferModel
+    extends GetOrderResponseDomainsItem {
   final GetOrderResponseDomainsItemTransfer value;
   const GetOrderResponseDomainsItemTransferModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

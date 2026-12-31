@@ -4,41 +4,51 @@
 part of 'security_get_conditional.dart';
 
 // security_get_conditional domain models
-sealed class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue extends SdkUnion {
+sealed class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue
+    extends SdkUnion {
   const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue();
-  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue.fromJson(Object? json) {
-    if (json is String) { return GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueString(json); }
+  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueString(
+          json);
+    }
     if (json is num) {
-      return GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueDouble(json.toDouble());
+      return GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue"
-    );
+        "No variant matched for GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue");
   }
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueString
-  extends GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue {
+    extends GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue {
   final String value;
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueDouble
-  extends GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue {
+    extends GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue {
   final double value;
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueList
-  extends GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue {
+    extends GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue {
   final List<String> value;
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

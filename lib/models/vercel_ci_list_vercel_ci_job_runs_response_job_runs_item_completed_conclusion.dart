@@ -4,179 +4,237 @@
 part of 'vercel_ci_list_vercel_ci.dart';
 
 // vercel_ci_list_vercel_ci domain models
-class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded implements SdkJsonModel {
-  final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult result;
+class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded
+    implements SdkJsonModel {
+  final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult
+      result;
 
-  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded({required this.result});
+  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded(
+      {required this.result});
 
-  ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded Function({
-    ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult result
-  }) get copyWith => _copyWith;
+  ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded Function(
+      {ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult
+          result}) get copyWith => _copyWith;
 
   ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded _copyWith(
-    {Object? result = sdkOmittedValue}
-  ) => ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded(
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult,
-  );
+          {Object? result = sdkOmittedValue}) =>
+      ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded(
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult,
+      );
 
-  factory ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded(
-    result: sdkRequired<ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult>(
-      json['result'] != null
-        ? ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult.fromJson(json['result'] as String)
-        : null,
-      'result',
-    ),
-  ), json);
+  factory ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded(
+            result: sdkRequired<
+                ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult>(
+              json['result'] != null
+                  ? ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult
+                      .fromJson(json['result'] as String)
+                  : null,
+              'result',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-  };
+        'result': result.toJson(),
+      };
 }
 
-class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed implements SdkJsonModel {
-  final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult result;
+class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed
+    implements SdkJsonModel {
+  final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult
+      result;
   final String reason;
 
-  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed({required this.result, required this.reason});
+  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed(
+      {required this.result, required this.reason});
 
   ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed Function({
-    ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult result,
+    ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult
+        result,
     String reason,
   }) get copyWith => _copyWith;
 
   ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed _copyWith({
     Object? result = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed(
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-  );
+  }) =>
+      ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed(
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+      );
 
-  factory ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed(
-    result: sdkRequired<ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult>(
-      json['result'] != null
-        ? ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult.fromJson(json['result'] as String)
-        : null,
-      'result',
-    ),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-  ), json);
+  factory ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed(
+            result: sdkRequired<
+                ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult>(
+              json['result'] != null
+                  ? ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult
+                      .fromJson(json['result'] as String)
+                  : null,
+              'result',
+            ),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-    'reason': reason,
-  };
+        'result': result.toJson(),
+        'reason': reason,
+      };
 }
 
-class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped implements SdkJsonModel {
-  final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult result;
+class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped
+    implements SdkJsonModel {
+  final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult
+      result;
   final String reason;
 
-  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped({required this.result, required this.reason});
+  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped(
+      {required this.result, required this.reason});
 
   ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped Function({
-    ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult result,
+    ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult
+        result,
     String reason,
   }) get copyWith => _copyWith;
 
   ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped _copyWith({
     Object? result = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped(
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-  );
+  }) =>
+      ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped(
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+      );
 
-  factory ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped(
-    result: sdkRequired<ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult>(
-      json['result'] != null
-        ? ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult.fromJson(json['result'] as String)
-        : null,
-      'result',
-    ),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-  ), json);
+  factory ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped(
+            result: sdkRequired<
+                ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult>(
+              json['result'] != null
+                  ? ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult
+                      .fromJson(json['result'] as String)
+                  : null,
+              'result',
+            ),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-    'reason': reason,
-  };
+        'result': result.toJson(),
+        'reason': reason,
+      };
 }
 
-sealed class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion extends SdkUnion {
+sealed class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion
+    extends SdkUnion {
   const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion();
-  factory ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion.fromJson(Object? json) {
+  factory ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded.fromJson(json);
+        final value =
+            ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededModel(value);
+          return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed.fromJson(json);
+        final value =
+            ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedModel(value);
+          return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped.fromJson(json);
+        final value =
+            ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedModel(value);
+          return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededModel(
-        ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded.fromJson(json as Map<String, dynamic>)
-      );
+          ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedModel(
-        ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed.fromJson(json as Map<String, dynamic>)
-      );
+          ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedModel(
-        ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped.fromJson(json as Map<String, dynamic>)
-      );
+          ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion");
+    throw FormatException(
+        "No variant matched for ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion");
   }
 }
 
 final class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededModel
-  extends ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion {
-  final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded value;
-  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion {
+  final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceeded
+      value;
+  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedModel
-  extends ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion {
+    extends ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion {
   final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailed value;
-  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedModel
-  extends ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion {
+    extends ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion {
   final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkipped value;
-  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

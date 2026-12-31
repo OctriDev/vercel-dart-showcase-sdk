@@ -4,261 +4,331 @@
 part of 'user.dart';
 
 // user domain models
-final class UserEventPayloadWithMxPriorityWithoutActionModel extends UserEventPayload {
+final class UserEventPayloadWithMxPriorityWithoutActionModel
+    extends UserEventPayload {
   final UserEventPayloadWithMxPriorityWithoutAction value;
   const UserEventPayloadWithMxPriorityWithoutActionModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithPreviousValueModel extends UserEventPayload {
   final UserEventPayloadWithPreviousValue value;
   const UserEventPayloadWithPreviousValueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithValueWithoutMxPriorityModel extends UserEventPayload {
+final class UserEventPayloadWithValueWithoutMxPriorityModel
+    extends UserEventPayload {
   final UserEventPayloadWithValueWithoutMxPriority value;
   const UserEventPayloadWithValueWithoutMxPriorityModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithOnlyNameAndZoneModel extends UserEventPayload {
   final UserEventPayloadWithOnlyNameAndZone value;
   const UserEventPayloadWithOnlyNameAndZoneModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithPriceModel extends UserEventPayload {
   final UserEventPayloadWithPrice value;
   const UserEventPayloadWithPriceModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithCdnEnabledModel extends UserEventPayload {
   final UserEventPayloadWithCdnEnabled value;
   const UserEventPayloadWithCdnEnabledModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithNewTeamAndNameModel extends UserEventPayload {
   final UserEventPayloadWithNewTeamAndName value;
   const UserEventPayloadWithNewTeamAndNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithOwnerNameModel extends UserEventPayload {
   final UserEventPayloadWithOwnerName value;
   const UserEventPayloadWithOwnerNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithDomainIdModel extends UserEventPayload {
   final UserEventPayloadWithDomainId value;
   const UserEventPayloadWithDomainIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithNameserversModel extends UserEventPayload {
   final UserEventPayloadWithNameservers value;
   const UserEventPayloadWithNameserversModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithCustomNameserversModel extends UserEventPayload {
+final class UserEventPayloadWithCustomNameserversModel
+    extends UserEventPayload {
   final UserEventPayloadWithCustomNameservers value;
   const UserEventPayloadWithCustomNameserversModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithOnlyDomainModel extends UserEventPayload {
   final UserEventPayloadWithOnlyDomain value;
   const UserEventPayloadWithOnlyDomainModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithEchModeModel extends UserEventPayload {
   final UserEventPayloadWithEchMode value;
   const UserEventPayloadWithEchModeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithOnlyDomainAndZoneModel extends UserEventPayload {
+final class UserEventPayloadWithOnlyDomainAndZoneModel
+    extends UserEventPayload {
   final UserEventPayloadWithOnlyDomainAndZone value;
   const UserEventPayloadWithOnlyDomainAndZoneModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithPreviousZoneModel extends UserEventPayload {
   final UserEventPayloadWithPreviousZone value;
   const UserEventPayloadWithPreviousZoneModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithFromIdModel extends UserEventPayload {
   final UserEventPayloadWithFromId value;
   const UserEventPayloadWithFromIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithNullableDestinationIdModel extends UserEventPayload {
+final class UserEventPayloadWithNullableDestinationIdModel
+    extends UserEventPayload {
   final UserEventPayloadWithNullableDestinationId value;
   const UserEventPayloadWithNullableDestinationIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithDestinationIdAndNonNullDestinationIdModel extends UserEventPayload {
+final class UserEventPayloadWithDestinationIdAndNonNullDestinationIdModel
+    extends UserEventPayload {
   final UserEventPayloadWithDestinationIdAndNonNullDestinationId value;
-  const UserEventPayloadWithDestinationIdAndNonNullDestinationIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UserEventPayloadWithDestinationIdAndNonNullDestinationIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithRenewModel extends UserEventPayload {
   final UserEventPayloadWithRenew value;
   const UserEventPayloadWithRenewModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithOptionalPriceAndNameModel extends UserEventPayload {
+final class UserEventPayloadWithOptionalPriceAndNameModel
+    extends UserEventPayload {
   final UserEventPayloadWithOptionalPriceAndName value;
   const UserEventPayloadWithOptionalPriceAndNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithOnlyNameAndNameModel extends UserEventPayload {
   final UserEventPayloadWithOnlyNameAndName value;
   const UserEventPayloadWithOnlyNameAndNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithDrainNameModel extends UserEventPayload {
   final UserEventPayloadWithDrainName value;
   const UserEventPayloadWithDrainNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithOnlyDrainUrlAndIntegrationNameModel extends UserEventPayload {
+final class UserEventPayloadWithOnlyDrainUrlAndIntegrationNameModel
+    extends UserEventPayload {
   final UserEventPayloadWithOnlyDrainUrlAndIntegrationName value;
   const UserEventPayloadWithOnlyDrainUrlAndIntegrationNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithSrcImagesModel extends UserEventPayload {
   final UserEventPayloadWithSrcImages value;
   const UserEventPayloadWithSrcImagesModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithTagsModel extends UserEventPayload {
   final UserEventPayloadWithTags value;
   const UserEventPayloadWithTagsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithPathModel extends UserEventPayload {
   final UserEventPayloadWithPath value;
   const UserEventPayloadWithPathModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectNameModel extends UserEventPayload {
-  final UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName value;
-  const UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+final class UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectNameModel
+    extends UserEventPayload {
+  final UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName
+      value;
+  const UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectNameModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionIdModel extends UserEventPayload {
-  final UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId value;
-  const UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+final class UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionIdModel
+    extends UserEventPayload {
+  final UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId
+      value;
+  const UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithEdgeConfigBackupVersionIdModel extends UserEventPayload {
+final class UserEventPayloadWithEdgeConfigBackupVersionIdModel
+    extends UserEventPayload {
   final UserEventPayloadWithEdgeConfigBackupVersionId value;
   const UserEventPayloadWithEdgeConfigBackupVersionIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithEdgeConfigSchemaModel extends UserEventPayload {
   final UserEventPayloadWithEdgeConfigSchema value;
   const UserEventPayloadWithEdgeConfigSchemaModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithOptionalEdgeConfigDigestModel extends UserEventPayload {
+final class UserEventPayloadWithOptionalEdgeConfigDigestModel
+    extends UserEventPayload {
   final UserEventPayloadWithOptionalEdgeConfigDigest value;
   const UserEventPayloadWithOptionalEdgeConfigDigestModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithEdgeConfigModel extends UserEventPayload {
   final UserEventPayloadWithEdgeConfig value;
   const UserEventPayloadWithEdgeConfigModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithEdgeConfigTokenIdModel extends UserEventPayload {
+final class UserEventPayloadWithEdgeConfigTokenIdModel
+    extends UserEventPayload {
   final UserEventPayloadWithEdgeConfigTokenId value;
   const UserEventPayloadWithEdgeConfigTokenIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithEdgeConfigTokenIdsModel extends UserEventPayload {
+final class UserEventPayloadWithEdgeConfigTokenIdsModel
+    extends UserEventPayload {
   final UserEventPayloadWithEdgeConfigTokenIds value;
   const UserEventPayloadWithEdgeConfigTokenIdsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithOnlyEmailAndNameModel extends UserEventPayload {
   final UserEventPayloadWithOnlyEmailAndName value;
   const UserEventPayloadWithOnlyEmailAndNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithPreviousRuleModel extends UserEventPayload {
   final UserEventPayloadWithPreviousRule value;
   const UserEventPayloadWithPreviousRuleModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithNextRuleModel extends UserEventPayload {
   final UserEventPayloadWithNextRule value;
   const UserEventPayloadWithNextRuleModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithDeletedUidAndEmailDomainModel extends UserEventPayload {
+final class UserEventPayloadWithDeletedUidAndEmailDomainModel
+    extends UserEventPayload {
   final UserEventPayloadWithDeletedUidAndEmailDomain value;
   const UserEventPayloadWithDeletedUidAndEmailDomainModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdModel
-  extends UserEventPayload {
-  final UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId value;
-  const UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UserEventPayload {
+  final UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId
+      value;
+  const UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsModel extends UserEventPayload {
+final class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsModel
+    extends UserEventPayload {
   final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs value;
-  const UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdModel extends UserEventPayload {
+final class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdModel
+    extends UserEventPayload {
   final UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId value;
-  const UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithVisibilityConfigModel extends UserEventPayload {
   final UserEventPayloadWithVisibilityConfig value;
   const UserEventPayloadWithVisibilityConfigModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithApplyToAllCustomEnvironmentsModel extends UserEventPayload {
+final class UserEventPayloadWithApplyToAllCustomEnvironmentsModel
+    extends UserEventPayload {
   final UserEventPayloadWithApplyToAllCustomEnvironments value;
   const UserEventPayloadWithApplyToAllCustomEnvironmentsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

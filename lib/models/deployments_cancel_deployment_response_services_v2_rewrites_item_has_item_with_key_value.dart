@@ -5,8 +5,9 @@ part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject
-  implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectEq? eq;
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectEq?
+      eq;
   final double? gt;
   final double? gte;
   final List<String>? inc;
@@ -32,8 +33,10 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasI
     this.suf,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectEq? eq,
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject
+      Function({
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectEq?
+        eq,
     double? gt,
     double? gte,
     List<String>? inc,
@@ -46,7 +49,8 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasI
     String? suf,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject
+      _copyWith({
     Object? eq = sdkOmittedValue,
     Object? gt = sdkOmittedValue,
     Object? gte = sdkOmittedValue,
@@ -58,86 +62,102 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasI
     Object? pre = sdkOmittedValue,
     Object? re = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject(
-    eq: identical(
-      eq,
-      sdkOmittedValue,
-    )
-      ? this.eq
-      : eq as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectEq?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    re: identical(re, sdkOmittedValue) ? this.re : re as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject(
+            eq: identical(
+              eq,
+              sdkOmittedValue,
+            )
+                ? this.eq
+                : eq
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectEq?,
+            gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+            gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+            inc: identical(inc, sdkOmittedValue)
+                ? this.inc
+                : inc as List<String>?,
+            lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+            lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+            neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+            ninc: identical(ninc, sdkOmittedValue)
+                ? this.ninc
+                : ninc as List<String>?,
+            pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+            re: identical(re, sdkOmittedValue) ? this.re : re as String?,
+            suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject(
-    eq: json['eq'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectEq.fromJson(json['eq'])
-      : null,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    re: json['re'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject(
+            eq: json['eq'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectEq
+                    .fromJson(json['eq'])
+                : null,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            re: json['re'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value.toJson(),
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (re case final value?) 're': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value.toJson(),
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (re case final value?) 're': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
 sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue
-  extends SdkUnion {
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueString(json);
+      return CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueString(
+          json);
     }
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueString
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue {
   final String value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObject
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValueObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

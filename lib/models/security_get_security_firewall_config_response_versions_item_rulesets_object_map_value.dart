@@ -4,13 +4,19 @@
 part of 'security_get_security.dart';
 
 // security_get_security domain models
-class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue implements SdkJsonModel {
-  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction action;
+class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue
+    implements SdkJsonModel {
+  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction
+      action;
   final String? actionDuration;
-  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueBypassSystem? bypassSystem;
-  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders? logHeaders;
-  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRateLimit? rateLimit;
-  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRedirect? redirect;
+  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueBypassSystem?
+      bypassSystem;
+  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders?
+      logHeaders;
+  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRateLimit?
+      rateLimit;
+  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRedirect?
+      redirect;
 
   const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue({
     required this.action,
@@ -22,110 +28,143 @@ class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue implem
   });
 
   GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue Function({
-    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction action,
+    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction
+        action,
     String? actionDuration,
-    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueBypassSystem? bypassSystem,
-    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders? logHeaders,
-    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRateLimit? rateLimit,
-    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRedirect? redirect,
+    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueBypassSystem?
+        bypassSystem,
+    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders?
+        logHeaders,
+    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRateLimit?
+        rateLimit,
+    GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRedirect?
+        redirect,
   }) get copyWith => _copyWith;
 
-  GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue _copyWith({
+  GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? actionDuration = sdkOmittedValue,
     Object? bypassSystem = sdkOmittedValue,
     Object? logHeaders = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    bypassSystem: identical(
-      bypassSystem,
-      sdkOmittedValue,
-    )
-      ? this.bypassSystem
-      : bypassSystem as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueBypassSystem?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    ) ? this.logHeaders : logHeaders as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    ) ? this.rateLimit : rateLimit as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    ) ? this.redirect : redirect as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRedirect?,
-  );
+  }) =>
+          GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction,
+            actionDuration: identical(actionDuration, sdkOmittedValue)
+                ? this.actionDuration
+                : actionDuration as String?,
+            bypassSystem: identical(
+              bypassSystem,
+              sdkOmittedValue,
+            )
+                ? this.bypassSystem
+                : bypassSystem
+                    as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueBypassSystem?,
+            logHeaders: identical(
+              logHeaders,
+              sdkOmittedValue,
+            )
+                ? this.logHeaders
+                : logHeaders
+                    as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders?,
+            rateLimit: identical(
+              rateLimit,
+              sdkOmittedValue,
+            )
+                ? this.rateLimit
+                : rateLimit
+                    as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRateLimit?,
+            redirect: identical(
+              redirect,
+              sdkOmittedValue,
+            )
+                ? this.redirect
+                : redirect
+                    as GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRedirect?,
+          );
 
-  factory GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue(
-    action: sdkRequired<GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction>(
-      json['action'] != null
-        ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    actionDuration: json['actionDuration'] as String?,
-    bypassSystem: json['bypassSystem'] != null
-      ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueBypassSystem.fromJson(json['bypassSystem'] as bool)
-      : null,
-    logHeaders: json['logHeaders'] != null
-      ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders.fromJson(json['logHeaders'])
-      : null,
-    rateLimit: json['rateLimit'] != null
-      ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null
-      ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValue(
+            action: sdkRequired<
+                GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction>(
+              json['action'] != null
+                  ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            actionDuration: json['actionDuration'] as String?,
+            bypassSystem: json['bypassSystem'] != null
+                ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueBypassSystem
+                    .fromJson(json['bypassSystem'] as bool)
+                : null,
+            logHeaders: json['logHeaders'] != null
+                ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueLogHeaders
+                    .fromJson(json['logHeaders'])
+                : null,
+            rateLimit: json['rateLimit'] != null
+                ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRateLimit
+                    .fromJson(json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectMapValueRedirect
+                    .fromJson(json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
-    if (logHeaders case final value?) 'logHeaders': value.toJson(),
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action.toJson(),
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
+        if (logHeaders case final value?) 'logHeaders': value.toJson(),
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }
 
-sealed class GetSecurityFirewallConfigResponseVersionsItemRulesets extends SdkUnion {
+sealed class GetSecurityFirewallConfigResponseVersionsItemRulesets
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseVersionsItemRulesets();
-  factory GetSecurityFirewallConfigResponseVersionsItemRulesets.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseVersionsItemRulesets.fromJson(
+      Object? json) {
     if (json is List) {
       return GetSecurityFirewallConfigResponseVersionsItemRulesetsList(
-        json.map((item) => item as Map<String, dynamic>).toList()
-      );
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
     if (json is Map) {
-      return GetSecurityFirewallConfigResponseVersionsItemRulesetsMap(
-        json.map((key, value) => MapEntry(key as String, value as Map<String, dynamic>))
-      );
+      return GetSecurityFirewallConfigResponseVersionsItemRulesetsMap(json.map(
+          (key, value) =>
+              MapEntry(key as String, value as Map<String, dynamic>)));
     }
-    throw FormatException("No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesets");
+    throw FormatException(
+        "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesets");
   }
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsList
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesets {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesets {
   final List<Map<String, dynamic>> value;
   const GetSecurityFirewallConfigResponseVersionsItemRulesetsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsMap
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesets {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesets {
   final Map<String, Map<String, dynamic>> value;
   const GetSecurityFirewallConfigResponseVersionsItemRulesetsMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

@@ -5,100 +5,137 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode {
-
   final double value;
 
-  const CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(this.value);
+  const CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode.fromJson(double value) =>
-    CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(value);
+  factory CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode.fromJson(
+          double value) =>
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(value);
 
-  static const v301 = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(301);
-  static const v302 = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(302);
-  static const v307 = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(307);
-  static const v308 = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(308);
+  static const v301 =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(301);
+  static const v302 =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(302);
+  static const v307 =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(307);
+  static const v308 =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(308);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
-      && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
 /// project until the challenge in `verification` is completed.
 final class CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified._(this.value);
+  const CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified._(value);
+  factory CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified
+          ._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified._(false);
-  static const true_ = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified
+          ._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of environment (production, preview, or development)
 final class CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._(this.value);
+  const CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._(value);
+  factory CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._(
+          value);
 
-  static const development = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._('development');
-  static const preview = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._('preview');
-  static const production = CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._('production');
+  static const development =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._(
+          'development');
+  static const preview =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._(
+          'preview');
+  static const production =
+      CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Event type - must be "queue/v1beta" (REQUIRED)
 enum CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType {
   queueV1beta;
 
-  static CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType fromJson(String value) {
+  static CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v1beta': return CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType: $value'
-      );
+      case 'queue/v1beta':
+        return CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta: return 'queue/v1beta';
+      case CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta:
+        return 'queue/v1beta';
     }
   }
 
@@ -110,18 +147,23 @@ enum CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV
 enum CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType {
   queueV2beta;
 
-  static CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType fromJson(String value) {
+  static CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v2beta': return CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType: $value'
-      );
+      case 'queue/v2beta':
+        return CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta: return 'queue/v2beta';
+      case CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta:
+        return 'queue/v2beta';
     }
   }
 
@@ -134,18 +176,22 @@ enum CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemSchedu
   scheduleV1beta;
 
   static CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'schedule/v1beta': return CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value'
-      );
+      case 'schedule/v1beta':
+        return CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta: return 'schedule/v1beta';
+      case CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta:
+        return 'schedule/v1beta';
     }
   }
 
@@ -154,89 +200,106 @@ enum CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemSchedu
 }
 
 final class CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax._(this.value);
+  const CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax.fromJson(String value) =>
-    CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax._(value);
+  factory CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax._(value);
 
-  static const max = CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax._('max');
+  static const max =
+      CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax._('max');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax && other.value == value;
+      other is CreateDeploymentResponseLambdasFunctionsValueMaxDurationMax &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitRepoGitlabOwnerType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitRepoGitlabOwnerType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoGitlabOwnerType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitRepoGitlabOwnerType._(value);
+  factory CreateDeploymentResponseLambdasGitRepoGitlabOwnerType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitRepoGitlabOwnerType._(value);
 
-  static const team = CreateDeploymentResponseLambdasGitRepoGitlabOwnerType._('team');
-  static const user = CreateDeploymentResponseLambdasGitRepoGitlabOwnerType._('user');
+  static const team =
+      CreateDeploymentResponseLambdasGitRepoGitlabOwnerType._('team');
+  static const user =
+      CreateDeploymentResponseLambdasGitRepoGitlabOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoGitlabOwnerType && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoGitlabOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitRepoGitlabPrivate {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasGitRepoGitlabPrivate._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoGitlabPrivate.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasGitRepoGitlabPrivate._(value);
+  factory CreateDeploymentResponseLambdasGitRepoGitlabPrivate.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasGitRepoGitlabPrivate._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasGitRepoGitlabPrivate._(false);
-  static const true_ = CreateDeploymentResponseLambdasGitRepoGitlabPrivate._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasGitRepoGitlabPrivate._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasGitRepoGitlabPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoGitlabPrivate && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoGitlabPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateDeploymentResponseLambdasGitRepoGitlabType {
   gitlab;
 
-  static CreateDeploymentResponseLambdasGitRepoGitlabType fromJson(String value) {
+  static CreateDeploymentResponseLambdasGitRepoGitlabType fromJson(
+      String value) {
     switch (value) {
-      case 'gitlab': return CreateDeploymentResponseLambdasGitRepoGitlabType.gitlab;
-      default: throw ArgumentError('Unknown CreateDeploymentResponseLambdasGitRepoGitlabType: $value');
+      case 'gitlab':
+        return CreateDeploymentResponseLambdasGitRepoGitlabType.gitlab;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasGitRepoGitlabType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasGitRepoGitlabType.gitlab: return 'gitlab';
+      case CreateDeploymentResponseLambdasGitRepoGitlabType.gitlab:
+        return 'gitlab';
     }
   }
 
@@ -245,66 +308,79 @@ enum CreateDeploymentResponseLambdasGitRepoGitlabType {
 }
 
 final class CreateDeploymentResponseLambdasGitRepoGithubOwnerType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitRepoGithubOwnerType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoGithubOwnerType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitRepoGithubOwnerType._(value);
+  factory CreateDeploymentResponseLambdasGitRepoGithubOwnerType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitRepoGithubOwnerType._(value);
 
-  static const team = CreateDeploymentResponseLambdasGitRepoGithubOwnerType._('team');
-  static const user = CreateDeploymentResponseLambdasGitRepoGithubOwnerType._('user');
+  static const team =
+      CreateDeploymentResponseLambdasGitRepoGithubOwnerType._('team');
+  static const user =
+      CreateDeploymentResponseLambdasGitRepoGithubOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoGithubOwnerType && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoGithubOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitRepoGithubPrivate {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasGitRepoGithubPrivate._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoGithubPrivate.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasGitRepoGithubPrivate._(value);
+  factory CreateDeploymentResponseLambdasGitRepoGithubPrivate.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasGitRepoGithubPrivate._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasGitRepoGithubPrivate._(false);
-  static const true_ = CreateDeploymentResponseLambdasGitRepoGithubPrivate._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasGitRepoGithubPrivate._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasGitRepoGithubPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoGithubPrivate && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoGithubPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateDeploymentResponseLambdasGitRepoGithubType {
   github;
 
-  static CreateDeploymentResponseLambdasGitRepoGithubType fromJson(String value) {
+  static CreateDeploymentResponseLambdasGitRepoGithubType fromJson(
+      String value) {
     switch (value) {
-      case 'github': return CreateDeploymentResponseLambdasGitRepoGithubType.github;
-      default: throw ArgumentError('Unknown CreateDeploymentResponseLambdasGitRepoGithubType: $value');
+      case 'github':
+        return CreateDeploymentResponseLambdasGitRepoGithubType.github;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasGitRepoGithubType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasGitRepoGithubType.github: return 'github';
+      case CreateDeploymentResponseLambdasGitRepoGithubType.github:
+        return 'github';
     }
   }
 

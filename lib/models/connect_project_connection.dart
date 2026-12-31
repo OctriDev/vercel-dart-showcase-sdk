@@ -5,51 +5,64 @@ part of 'connect.dart';
 
 // connect domain models
 /// Custom environments available on the project. This list can include environments where the connector is not enabled.
-class ConnectProjectConnectionProjectCustomEnvironmentsItem implements SdkJsonModel {
+class ConnectProjectConnectionProjectCustomEnvironmentsItem
+    implements SdkJsonModel {
   /// Stable custom environment ID.
   final String id;
+
   /// Current human-readable custom environment slug.
   final String slug;
 
-  const ConnectProjectConnectionProjectCustomEnvironmentsItem({required this.id, required this.slug});
+  const ConnectProjectConnectionProjectCustomEnvironmentsItem(
+      {required this.id, required this.slug});
 
-  ConnectProjectConnectionProjectCustomEnvironmentsItem Function({String id, String slug}) get copyWith => _copyWith;
+  ConnectProjectConnectionProjectCustomEnvironmentsItem Function(
+      {String id, String slug}) get copyWith => _copyWith;
 
   ConnectProjectConnectionProjectCustomEnvironmentsItem _copyWith({
     Object? id = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => ConnectProjectConnectionProjectCustomEnvironmentsItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      ConnectProjectConnectionProjectCustomEnvironmentsItem(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory ConnectProjectConnectionProjectCustomEnvironmentsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectProjectConnectionProjectCustomEnvironmentsItem(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory ConnectProjectConnectionProjectCustomEnvironmentsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectProjectConnectionProjectCustomEnvironmentsItem(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'slug': slug,
-  };
+        'id': id,
+        'slug': slug,
+      };
 }
 
 /// Vercel project connected to the connector.
 class ConnectProjectConnectionProject implements SdkJsonModel {
   /// Custom environments available on the project. This list can include environments where the connector is not
   /// enabled.
-  final List<ConnectProjectConnectionProjectCustomEnvironmentsItem>? customEnvironments;
+  final List<ConnectProjectConnectionProjectCustomEnvironmentsItem>?
+      customEnvironments;
+
   /// Same Vercel project ID as the connection's top-level `projectId`.
   final String id;
+
   /// Current Vercel project name.
   final String name;
 
-  const ConnectProjectConnectionProject({this.customEnvironments, required this.id, required this.name});
+  const ConnectProjectConnectionProject(
+      {this.customEnvironments, required this.id, required this.name});
 
   ConnectProjectConnectionProject Function({
-    List<ConnectProjectConnectionProjectCustomEnvironmentsItem>? customEnvironments,
+    List<ConnectProjectConnectionProjectCustomEnvironmentsItem>?
+        customEnvironments,
     String id,
     String name,
   }) get copyWith => _copyWith;
@@ -58,42 +71,56 @@ class ConnectProjectConnectionProject implements SdkJsonModel {
     Object? customEnvironments = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => ConnectProjectConnectionProject(
-    customEnvironments: identical(
-      customEnvironments,
-      sdkOmittedValue,
-    ) ? this.customEnvironments : customEnvironments as List<ConnectProjectConnectionProjectCustomEnvironmentsItem>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      ConnectProjectConnectionProject(
+        customEnvironments: identical(
+          customEnvironments,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironments
+            : customEnvironments
+                as List<ConnectProjectConnectionProjectCustomEnvironmentsItem>?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
   factory ConnectProjectConnectionProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectProjectConnectionProject(
-    customEnvironments: (json['customEnvironments'] as List?)?.map(
-      (e) => ConnectProjectConnectionProjectCustomEnvironmentsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+      sdkKeepRawJson(
+          ConnectProjectConnectionProject(
+            customEnvironments: (json['customEnvironments'] as List?)
+                ?.map((e) =>
+                    ConnectProjectConnectionProjectCustomEnvironmentsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customEnvironments case final value?) 'customEnvironments': value.map((item) => item.toJson()).toList(),
-    'id': id,
-    'name': name,
-  };
+        if (customEnvironments case final value?)
+          'customEnvironments': value.map((item) => item.toJson()).toList(),
+        'id': id,
+        'name': name,
+      };
 }
 
 /// A connection between a connector and a Vercel project, including the environments where the connector is enabled.
 class ConnectProjectConnection implements SdkJsonModel {
   /// Stable `scl_` connector ID, even when the request used a UID.
   final String connectorId;
+
   /// Time when the project connection was created, in epoch milliseconds.
   final double createdAt;
+
   /// Environments where the connector is enabled for the project.
-  final List<ConnectProjectConnectionEnabledEnvironmentsItem> enabledEnvironments;
+  final List<ConnectProjectConnectionEnabledEnvironmentsItem>
+      enabledEnvironments;
+
   /// Vercel project connected to the connector.
   final ConnectProjectConnectionProject project;
+
   /// Time when the project connection was last updated, in epoch milliseconds.
   final double updatedAt;
 
@@ -119,41 +146,64 @@ class ConnectProjectConnection implements SdkJsonModel {
     Object? enabledEnvironments = sdkOmittedValue,
     Object? project = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ConnectProjectConnection(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    enabledEnvironments: identical(
-      enabledEnvironments,
-      sdkOmittedValue,
-    ) ? this.enabledEnvironments : enabledEnvironments as List<ConnectProjectConnectionEnabledEnvironmentsItem>,
-    project: identical(project, sdkOmittedValue) ? this.project : project as ConnectProjectConnectionProject,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      ConnectProjectConnection(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        enabledEnvironments: identical(
+          enabledEnvironments,
+          sdkOmittedValue,
+        )
+            ? this.enabledEnvironments
+            : enabledEnvironments
+                as List<ConnectProjectConnectionEnabledEnvironmentsItem>,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as ConnectProjectConnectionProject,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory ConnectProjectConnection.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectProjectConnection(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    enabledEnvironments: sdkRequired<List<ConnectProjectConnectionEnabledEnvironmentsItem>>(
-      (json['enabledEnvironments'] as List?)?.map(
-        (e) => ConnectProjectConnectionEnabledEnvironmentsItem.fromJson(e as String)
-      ).toList(),
-      'enabledEnvironments',
-    ),
-    project: sdkRequired<ConnectProjectConnectionProject>(
-      json['project'] != null
-        ? ConnectProjectConnectionProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory ConnectProjectConnection.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectProjectConnection(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            enabledEnvironments: sdkRequired<
+                List<ConnectProjectConnectionEnabledEnvironmentsItem>>(
+              (json['enabledEnvironments'] as List?)
+                  ?.map((e) =>
+                      ConnectProjectConnectionEnabledEnvironmentsItem.fromJson(
+                          e as String))
+                  .toList(),
+              'enabledEnvironments',
+            ),
+            project: sdkRequired<ConnectProjectConnectionProject>(
+              json['project'] != null
+                  ? ConnectProjectConnectionProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'createdAt': createdAt,
-    'enabledEnvironments': enabledEnvironments.map((item) => item.toJson()).toList(),
-    'project': project.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'connectorId': connectorId,
+        'createdAt': createdAt,
+        'enabledEnvironments':
+            enabledEnvironments.map((item) => item.toJson()).toList(),
+        'project': project.toJson(),
+        'updatedAt': updatedAt,
+      };
 }

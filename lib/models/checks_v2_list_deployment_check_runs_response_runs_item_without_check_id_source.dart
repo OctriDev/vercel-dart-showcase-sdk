@@ -5,12 +5,15 @@ part of 'checks_v2.dart';
 
 // checks_v2 domain models
 /// Config-driven CI task — check run `source` only (no parent check).
-class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig implements SdkJsonModel {
+class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig
+    implements SdkJsonModel {
   final double? invocationAttempt;
   final String invocationId;
   final String jobDefinitionId;
-  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin origin;
-  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind subKind;
+  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin
+      origin;
+  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind
+      subKind;
 
   const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig({
     this.invocationAttempt,
@@ -24,8 +27,10 @@ class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig implemen
     double? invocationAttempt,
     String invocationId,
     String jobDefinitionId,
-    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin origin,
-    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind subKind,
+    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin
+        origin,
+    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind
+        subKind,
   }) get copyWith => _copyWith;
 
   ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig _copyWith({
@@ -34,56 +39,81 @@ class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig implemen
     Object? jobDefinitionId = sdkOmittedValue,
     Object? origin = sdkOmittedValue,
     Object? subKind = sdkOmittedValue,
-  }) => ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig(
-    invocationAttempt: identical(
-      invocationAttempt,
-      sdkOmittedValue,
-    ) ? this.invocationAttempt : invocationAttempt as double?,
-    invocationId: identical(invocationId, sdkOmittedValue) ? this.invocationId : invocationId as String,
-    jobDefinitionId: identical(jobDefinitionId, sdkOmittedValue) ? this.jobDefinitionId : jobDefinitionId as String,
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin,
-    subKind: identical(
-      subKind,
-      sdkOmittedValue,
-    ) ? this.subKind : subKind as ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind,
-  );
+  }) =>
+      ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig(
+        invocationAttempt: identical(
+          invocationAttempt,
+          sdkOmittedValue,
+        )
+            ? this.invocationAttempt
+            : invocationAttempt as double?,
+        invocationId: identical(invocationId, sdkOmittedValue)
+            ? this.invocationId
+            : invocationId as String,
+        jobDefinitionId: identical(jobDefinitionId, sdkOmittedValue)
+            ? this.jobDefinitionId
+            : jobDefinitionId as String,
+        origin: identical(
+          origin,
+          sdkOmittedValue,
+        )
+            ? this.origin
+            : origin
+                as ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin,
+        subKind: identical(
+          subKind,
+          sdkOmittedValue,
+        )
+            ? this.subKind
+            : subKind
+                as ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind,
+      );
 
-  factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig(
-    invocationAttempt: (json['invocationAttempt'] as num?)?.toDouble(),
-    invocationId: sdkRequired<String>(json['invocationId'] as String?, 'invocationId'),
-    jobDefinitionId: sdkRequired<String>(json['jobDefinitionId'] as String?, 'jobDefinitionId'),
-    origin: sdkRequired<ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin>(
-      json['origin'] != null
-        ? ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin.fromJson(json['origin'] as String)
-        : null,
-      'origin',
-    ),
-    subKind: sdkRequired<ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind>(
-      json['subKind'] != null
-        ? ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind.fromJson(json['subKind'] as String)
-        : null,
-      'subKind',
-    ),
-  ), json);
+  factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig(
+            invocationAttempt: (json['invocationAttempt'] as num?)?.toDouble(),
+            invocationId: sdkRequired<String>(
+                json['invocationId'] as String?, 'invocationId'),
+            jobDefinitionId: sdkRequired<String>(
+                json['jobDefinitionId'] as String?, 'jobDefinitionId'),
+            origin: sdkRequired<
+                ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin>(
+              json['origin'] != null
+                  ? ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigOrigin
+                      .fromJson(json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            subKind: sdkRequired<
+                ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind>(
+              json['subKind'] != null
+                  ? ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigSubKind
+                      .fromJson(json['subKind'] as String)
+                  : null,
+              'subKind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (invocationAttempt case final value?) 'invocationAttempt': value,
-    'invocationId': invocationId,
-    'jobDefinitionId': jobDefinitionId,
-    'origin': origin.toJson(),
-    'subKind': subKind.toJson(),
-  };
+        if (invocationAttempt case final value?) 'invocationAttempt': value,
+        'invocationId': invocationId,
+        'jobDefinitionId': jobDefinitionId,
+        'origin': origin.toJson(),
+        'subKind': subKind.toJson(),
+      };
 }
 
 /// CI sentinel — check run `source` only (no parent check).
-class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform implements SdkJsonModel {
-  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin origin;
-  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind subKind;
+class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform
+    implements SdkJsonModel {
+  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin
+      origin;
+  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind
+      subKind;
 
   const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform({
     required this.origin,
@@ -91,88 +121,119 @@ class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform implem
   });
 
   ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform Function({
-    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin origin,
-    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind subKind,
+    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin
+        origin,
+    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind
+        subKind,
   }) get copyWith => _copyWith;
 
-  ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform _copyWith({
+  ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform
+      _copyWith({
     Object? origin = sdkOmittedValue,
     Object? subKind = sdkOmittedValue,
-  }) => ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform(
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin,
-    subKind: identical(
-      subKind,
-      sdkOmittedValue,
-    ) ? this.subKind : subKind as ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind,
-  );
+  }) =>
+          ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform(
+            origin: identical(
+              origin,
+              sdkOmittedValue,
+            )
+                ? this.origin
+                : origin
+                    as ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin,
+            subKind: identical(
+              subKind,
+              sdkOmittedValue,
+            )
+                ? this.subKind
+                : subKind
+                    as ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind,
+          );
 
-  factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform(
-    origin: sdkRequired<ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin>(
-      json['origin'] != null
-        ? ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin.fromJson(json['origin'] as String)
-        : null,
-      'origin',
-    ),
-    subKind: sdkRequired<ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind>(
-      json['subKind'] != null
-        ? ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind.fromJson(json['subKind'] as String)
-        : null,
-      'subKind',
-    ),
-  ), json);
+  factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform(
+            origin: sdkRequired<
+                ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin>(
+              json['origin'] != null
+                  ? ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformOrigin
+                      .fromJson(json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            subKind: sdkRequired<
+                ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind>(
+              json['subKind'] != null
+                  ? ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind
+                      .fromJson(json['subKind'] as String)
+                  : null,
+              'subKind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'origin': origin.toJson(),
-    'subKind': subKind.toJson(),
-  };
+        'origin': origin.toJson(),
+        'subKind': subKind.toJson(),
+      };
 }
 
-sealed class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource extends SdkUnion {
+sealed class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource
+    extends SdkUnion {
   const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource();
-  factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource.fromJson(Object? json) {
+  factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(json);
+        final value =
+            ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(value);
+          return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(json);
+        final value =
+            ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(value);
+          return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(
-        ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(json as Map<String, dynamic>)
-      );
+          ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(
-        ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(json as Map<String, dynamic>)
-      );
+          ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource");
+    throw FormatException(
+        "No variant matched for ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource");
   }
 }
 
 final class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel
-  extends ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource {
+    extends ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource {
   final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig value;
-  const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel
-  extends ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource {
-  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform value;
-  const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource {
+  final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform
+      value;
+  const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -4,29 +4,40 @@
 part of 'integrations.dart';
 
 // integrations domain models
-sealed class ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem extends SdkUnion {
+sealed class ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem
+    extends SdkUnion {
   const ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem();
-  factory ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem.fromJson(Object? json) {
-    if (json is String) { return ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemString(json); }
+  factory ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem.fromJson(
+      Object? json) {
+    if (json is String) {
+      return ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemString(
+          json);
+    }
     try {
       return ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemPresetModel(
-        ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemPreset.fromJson(json as String)
-      );
+          ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem");
+    throw FormatException(
+        "No variant matched for ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem");
   }
 }
 
 final class ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemPresetModel
-  extends ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem {
-  final ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemPreset value;
-  const ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem {
+  final ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemPreset
+      value;
+  const ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemString
-  extends ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem {
+    extends ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem {
   final String value;
-  const ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemString(this.value);
-  @override Object? toJson() => value;
+  const ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItemString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

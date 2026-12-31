@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ProjectsNamespace {
   final ClientConfig _config;
   ProjectsNamespace(ClientConfig config) : _config = config;
+
   /// Lists projects belonging to the authenticated user or a team, with pagination and filters for project updates,
   /// repositories, configuration, and build settings. Use `from`, `since`, and `until` to filter by update time, or
   /// `search` to match project names. The `teamId` or `slug` query parameter scopes the request to a team.
@@ -97,7 +98,8 @@ class ProjectsNamespace {
       String? buildCommand,
       String? commandForIgnoringBuildStep,
       String? devCommand,
-      List<CreateProjectRequestBodyEnvironmentVariablesItem>? environmentVariables,
+      List<CreateProjectRequestBodyEnvironmentVariablesItem>?
+          environmentVariables,
       dynamic framework,
       CreateProjectRequestBodyGitRepository? gitRepository,
       String? installCommand,
@@ -136,7 +138,8 @@ class ProjectsNamespace {
       publicSource: publicSource,
       rootDirectory: rootDirectory,
       serverlessFunctionRegion: serverlessFunctionRegion,
-      serverlessFunctionZeroConfigFailover: serverlessFunctionZeroConfigFailover,
+      serverlessFunctionZeroConfigFailover:
+          serverlessFunctionZeroConfigFailover,
       oidcTokenConfig: oidcTokenConfig,
       enableAffectedProjectsDeployments: enableAffectedProjectsDeployments,
       resourceConfig: resourceConfig,
@@ -286,7 +289,8 @@ class ProjectsNamespace {
       publicSource: publicSource,
       rootDirectory: rootDirectory,
       serverlessFunctionRegion: serverlessFunctionRegion,
-      serverlessFunctionZeroConfigFailover: serverlessFunctionZeroConfigFailover,
+      serverlessFunctionZeroConfigFailover:
+          serverlessFunctionZeroConfigFailover,
       skewProtectionBoundaryAt: skewProtectionBoundaryAt,
       skewProtectionMaxAge: skewProtectionMaxAge,
       skewProtectionAllowedDomains: skewProtectionAllowedDomains,
@@ -761,7 +765,8 @@ class ProjectsNamespace {
       String? slug,
       String? newProjectName,
       AcceptProjectTransferRequestRequestBodyPaidFeatures? paidFeatures,
-      Map<String, AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue>? acceptedPolicies,
+      Map<String, AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue>?
+          acceptedPolicies,
       RequestOptions? requestOptions}) async {
     return projects_methods.acceptProjectTransferRequest(
       _config,
@@ -962,5 +967,4 @@ class ProjectsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

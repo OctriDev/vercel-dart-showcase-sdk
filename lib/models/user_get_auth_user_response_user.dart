@@ -10,15 +10,25 @@ sealed class GetAuthUserResponseUser extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = AuthUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAuthUserResponseUserAuthUser(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetAuthUserResponseUserAuthUser(value);
+        }
       } catch (_) {}
       try {
         final value = AuthUserLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAuthUserResponseUserLimited(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetAuthUserResponseUserLimited(value);
+        }
       } catch (_) {}
     }
-    try { return GetAuthUserResponseUserAuthUser(AuthUser.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try { return GetAuthUserResponseUserLimited(AuthUserLimited.fromJson(json as Map<String, dynamic>)); } catch (_) {}
+    try {
+      return GetAuthUserResponseUserAuthUser(
+          AuthUser.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
+    try {
+      return GetAuthUserResponseUserLimited(
+          AuthUserLimited.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
     throw FormatException("No variant matched for GetAuthUserResponseUser");
   }
 }
@@ -26,11 +36,13 @@ sealed class GetAuthUserResponseUser extends SdkUnion {
 final class GetAuthUserResponseUserAuthUser extends GetAuthUserResponseUser {
   final AuthUser value;
   const GetAuthUserResponseUserAuthUser(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetAuthUserResponseUserLimited extends GetAuthUserResponseUser {
   final AuthUserLimited value;
   const GetAuthUserResponseUserLimited(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

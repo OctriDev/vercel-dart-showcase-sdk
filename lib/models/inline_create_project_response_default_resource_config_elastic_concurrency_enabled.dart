@@ -5,172 +5,224 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled {
-
   final bool value;
 
-  const CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled._(this.value);
+  const CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled._(
+      this.value);
 
-  factory CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled.fromJson(bool value) =>
-    CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled._(value);
+  factory CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled.fromJson(
+          bool value) =>
+      CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled._(
+          value);
 
-  static const false_ = CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled._(false);
-  static const true_ = CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled._(true);
+  static const false_ =
+      CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled._(
+          false);
+  static const true_ =
+      CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled && other.value == value;
+      other
+          is CreateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta {
-
   final bool value;
 
-  const CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta._(this.value);
+  const CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta._(
+      this.value);
 
-  factory CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta.fromJson(bool value) =>
-    CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta._(value);
+  factory CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta.fromJson(
+          bool value) =>
+      CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta._(value);
 
-  static const false_ = CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta._(false);
-  static const true_ = CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta._(true);
+  static const false_ =
+      CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta._(false);
+  static const true_ =
+      CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta && other.value == value;
+      other is CreateProjectResponseDefaultResourceConfigEnableFunctionsBeta &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDefaultResourceConfigFluid {
-
   final bool value;
 
   const CreateProjectResponseDefaultResourceConfigFluid._(this.value);
 
-  factory CreateProjectResponseDefaultResourceConfigFluid.fromJson(bool value) =>
-    CreateProjectResponseDefaultResourceConfigFluid._(value);
+  factory CreateProjectResponseDefaultResourceConfigFluid.fromJson(
+          bool value) =>
+      CreateProjectResponseDefaultResourceConfigFluid._(value);
 
-  static const false_ = CreateProjectResponseDefaultResourceConfigFluid._(false);
+  static const false_ =
+      CreateProjectResponseDefaultResourceConfigFluid._(false);
   static const true_ = CreateProjectResponseDefaultResourceConfigFluid._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectResponseDefaultResourceConfigFluid && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseDefaultResourceConfigFluid &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType {
-
   final String value;
 
-  const CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._(this.value);
+  const CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._(
+      this.value);
 
-  factory CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType.fromJson(String value) =>
-    CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._(value);
+  factory CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType.fromJson(
+          String value) =>
+      CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._(
+          value);
 
-  static const performance = CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._('performance');
-  static const performanceXl = CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._('performance_xl');
-  static const standard = CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._('standard');
-  static const standardLegacy = CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._('standard_legacy');
+  static const performance =
+      CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._(
+          'performance');
+  static const performanceXl =
+      CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._(
+          'performance_xl');
+  static const standard =
+      CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._(
+          'standard');
+  static const standardLegacy =
+      CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType._(
+          'standard_legacy');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType && other.value == value;
+      other
+          is CreateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover {
-
   final bool value;
 
-  const CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover._(this.value);
+  const CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover._(
+      this.value);
 
-  factory CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover.fromJson(bool value) =>
-    CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover._(value);
+  factory CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover.fromJson(
+          bool value) =>
+      CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover._(
+          value);
 
-  static const false_ = CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover._(false);
-  static const true_ = CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover._(true);
+  static const false_ =
+      CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover._(
+          false);
+  static const true_ =
+      CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover && other.value == value;
+      other
+          is CreateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDefaultResourceConfigIsNSNBDisabled {
-
   final bool value;
 
   const CreateProjectResponseDefaultResourceConfigIsNSNBDisabled._(this.value);
 
-  factory CreateProjectResponseDefaultResourceConfigIsNSNBDisabled.fromJson(bool value) =>
-    CreateProjectResponseDefaultResourceConfigIsNSNBDisabled._(value);
+  factory CreateProjectResponseDefaultResourceConfigIsNSNBDisabled.fromJson(
+          bool value) =>
+      CreateProjectResponseDefaultResourceConfigIsNSNBDisabled._(value);
 
-  static const false_ = CreateProjectResponseDefaultResourceConfigIsNSNBDisabled._(false);
-  static const true_ = CreateProjectResponseDefaultResourceConfigIsNSNBDisabled._(true);
+  static const false_ =
+      CreateProjectResponseDefaultResourceConfigIsNSNBDisabled._(false);
+  static const true_ =
+      CreateProjectResponseDefaultResourceConfigIsNSNBDisabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseDefaultResourceConfigIsNSNBDisabled && other.value == value;
+      other is CreateProjectResponseDefaultResourceConfigIsNSNBDisabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled {
-
   final bool value;
 
-  const CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled._(this.value);
+  const CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled._(
+      this.value);
 
-  factory CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(bool value) =>
-    CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled._(value);
+  factory CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(
+          bool value) =>
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled._(
+          value);
 
-  static const false_ = CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled._(false);
-  static const true_ = CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled._(true);
+  static const false_ =
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled._(
+          false);
+  static const true_ =
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled && other.value == value;
+      other
+          is CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Customer-configurable deployment sources. Every deploy classifies to exactly one. JSON schema in
@@ -185,145 +237,185 @@ final class CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled {
 /// They're not in this union because they aren't customer-configurable; they bypass `checkDeploymentSources` entirely.
 /// v0 is intentionally NOT among them: like the CLI, it's a real product surface and is policy-controllable.
 final class CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem {
-
   final String value;
 
-  const CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(this.value);
+  const CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+      this.value);
 
-  factory CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(String value) =>
-    CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(value);
+  factory CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(
+          String value) =>
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+          value);
 
-  static const cli = CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('cli');
-  static const deployHook = CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('deploy-hook');
-  static const git = CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('git');
-  static const integration = CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('integration');
-  static const restApi = CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('rest-api');
-  static const v0 = CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('v0');
+  static const cli =
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+          'cli');
+  static const deployHook =
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+          'deploy-hook');
+  static const git =
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+          'git');
+  static const integration =
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+          'integration');
+  static const restApi =
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+          'rest-api');
+  static const v0 =
+      CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+          'v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem && other.value == value;
+      other
+          is CreateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled {
-
   final bool value;
 
-  const CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled._(this.value);
+  const CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled._(
+      this.value);
 
-  factory CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(bool value) =>
-    CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled._(value);
+  factory CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(
+          bool value) =>
+      CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled._(value);
 
-  static const false_ = CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled._(false);
-  static const true_ = CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled._(true);
+  static const false_ =
+      CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled._(false);
+  static const true_ =
+      CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled && other.value == value;
+      other is CreateProjectResponseDeploymentPolicyGitSourcesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDirectoryListing {
-
   final bool value;
 
   const CreateProjectResponseDirectoryListing._(this.value);
 
-  factory CreateProjectResponseDirectoryListing.fromJson(bool value) => CreateProjectResponseDirectoryListing._(value);
+  factory CreateProjectResponseDirectoryListing.fromJson(bool value) =>
+      CreateProjectResponseDirectoryListing._(value);
 
   static const false_ = CreateProjectResponseDirectoryListing._(false);
   static const true_ = CreateProjectResponseDirectoryListing._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateProjectResponseDirectoryListing && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseDirectoryListing && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseDismissedToastsItemAction {
-
   final String value;
 
   const CreateProjectResponseDismissedToastsItemAction._(this.value);
 
-  factory CreateProjectResponseDismissedToastsItemAction.fromJson(String value) =>
-    CreateProjectResponseDismissedToastsItemAction._(value);
+  factory CreateProjectResponseDismissedToastsItemAction.fromJson(
+          String value) =>
+      CreateProjectResponseDismissedToastsItemAction._(value);
 
-  static const accept = CreateProjectResponseDismissedToastsItemAction._('accept');
-  static const cancel = CreateProjectResponseDismissedToastsItemAction._('cancel');
-  static const delete = CreateProjectResponseDismissedToastsItemAction._('delete');
+  static const accept =
+      CreateProjectResponseDismissedToastsItemAction._('accept');
+  static const cancel =
+      CreateProjectResponseDismissedToastsItemAction._('cancel');
+  static const delete =
+      CreateProjectResponseDismissedToastsItemAction._('delete');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectResponseDismissedToastsItemAction && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseDismissedToastsItemAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseEnableAffectedProjectsDeployments {
-
   final bool value;
 
   const CreateProjectResponseEnableAffectedProjectsDeployments._(this.value);
 
-  factory CreateProjectResponseEnableAffectedProjectsDeployments.fromJson(bool value) =>
-    CreateProjectResponseEnableAffectedProjectsDeployments._(value);
+  factory CreateProjectResponseEnableAffectedProjectsDeployments.fromJson(
+          bool value) =>
+      CreateProjectResponseEnableAffectedProjectsDeployments._(value);
 
-  static const false_ = CreateProjectResponseEnableAffectedProjectsDeployments._(false);
-  static const true_ = CreateProjectResponseEnableAffectedProjectsDeployments._(true);
+  static const false_ =
+      CreateProjectResponseEnableAffectedProjectsDeployments._(false);
+  static const true_ =
+      CreateProjectResponseEnableAffectedProjectsDeployments._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseEnableAffectedProjectsDeployments && other.value == value;
+      other is CreateProjectResponseEnableAffectedProjectsDeployments &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseEnableExternalRewriteCaching {
-
   final bool value;
 
   const CreateProjectResponseEnableExternalRewriteCaching._(this.value);
 
-  factory CreateProjectResponseEnableExternalRewriteCaching.fromJson(bool value) =>
-    CreateProjectResponseEnableExternalRewriteCaching._(value);
+  factory CreateProjectResponseEnableExternalRewriteCaching.fromJson(
+          bool value) =>
+      CreateProjectResponseEnableExternalRewriteCaching._(value);
 
-  static const false_ = CreateProjectResponseEnableExternalRewriteCaching._(false);
-  static const true_ = CreateProjectResponseEnableExternalRewriteCaching._(true);
+  static const false_ =
+      CreateProjectResponseEnableExternalRewriteCaching._(false);
+  static const true_ =
+      CreateProjectResponseEnableExternalRewriteCaching._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectResponseEnableExternalRewriteCaching && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseEnableExternalRewriteCaching &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

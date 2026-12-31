@@ -8,53 +8,69 @@ part of 'ai_gateway.dart';
 class AiGatewayRuleList implements SdkJsonModel {
   /// Required `string` value serialized in the `nextCursor` wire field.
   final String? nextCursor;
+
   /// Required array value serialized in the `rules` wire field.
   final List<AiGatewayRule> rules;
 
   const AiGatewayRuleList({required this.nextCursor, required this.rules});
 
-  AiGatewayRuleList Function({String? nextCursor, List<AiGatewayRule> rules}) get copyWith => _copyWith;
+  AiGatewayRuleList Function({String? nextCursor, List<AiGatewayRule> rules})
+      get copyWith => _copyWith;
 
   AiGatewayRuleList _copyWith({
     Object? nextCursor = sdkOmittedValue,
     Object? rules = sdkOmittedValue,
-  }) => AiGatewayRuleList(
-    nextCursor: identical(nextCursor, sdkOmittedValue) ? this.nextCursor : nextCursor as String?,
-    rules: identical(rules, sdkOmittedValue) ? this.rules : rules as List<AiGatewayRule>,
-  );
+  }) =>
+      AiGatewayRuleList(
+        nextCursor: identical(nextCursor, sdkOmittedValue)
+            ? this.nextCursor
+            : nextCursor as String?,
+        rules: identical(rules, sdkOmittedValue)
+            ? this.rules
+            : rules as List<AiGatewayRule>,
+      );
 
-  factory AiGatewayRuleList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayRuleList(
-    nextCursor: json['nextCursor'] as String?,
-    rules: sdkRequired<List<AiGatewayRule>>(
-      (json['rules'] as List?)?.map((e) => AiGatewayRule.fromJson(e as Map<String, dynamic>)).toList(),
-      'rules',
-    ),
-  ), json);
+  factory AiGatewayRuleList.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayRuleList(
+            nextCursor: json['nextCursor'] as String?,
+            rules: sdkRequired<List<AiGatewayRule>>(
+              (json['rules'] as List?)
+                  ?.map(
+                      (e) => AiGatewayRule.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'rules',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'nextCursor': nextCursor,
-    'rules': rules.map((item) => item.toJson()).toList(),
-  };
+        'nextCursor': nextCursor,
+        'rules': rules.map((item) => item.toJson()).toList(),
+      };
 }
 
 final class ListAiGatewayRulesIncludeDisabled {
-
   final String value;
 
   const ListAiGatewayRulesIncludeDisabled._(this.value);
 
-  factory ListAiGatewayRulesIncludeDisabled.fromJson(String value) => ListAiGatewayRulesIncludeDisabled._(value);
+  factory ListAiGatewayRulesIncludeDisabled.fromJson(String value) =>
+      ListAiGatewayRulesIncludeDisabled._(value);
 
   static const true_ = ListAiGatewayRulesIncludeDisabled._('true');
   static const false_ = ListAiGatewayRulesIncludeDisabled._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListAiGatewayRulesIncludeDisabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListAiGatewayRulesIncludeDisabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

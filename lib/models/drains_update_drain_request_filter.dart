@@ -8,7 +8,8 @@ class UpdateDrainRequestFilterObject implements SdkJsonModel {
   final String version;
   final UpdateDrainRequestFilterObjectFilter filter;
 
-  const UpdateDrainRequestFilterObject({required this.version, required this.filter});
+  const UpdateDrainRequestFilterObject(
+      {required this.version, required this.filter});
 
   UpdateDrainRequestFilterObject Function({
     String version,
@@ -18,33 +19,47 @@ class UpdateDrainRequestFilterObject implements SdkJsonModel {
   UpdateDrainRequestFilterObject _copyWith({
     Object? version = sdkOmittedValue,
     Object? filter = sdkOmittedValue,
-  }) => UpdateDrainRequestFilterObject(
-    version: identical(version, sdkOmittedValue) ? this.version : version as String,
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as UpdateDrainRequestFilterObjectFilter,
-  );
+  }) =>
+      UpdateDrainRequestFilterObject(
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as String,
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as UpdateDrainRequestFilterObjectFilter,
+      );
 
   factory UpdateDrainRequestFilterObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestFilterObject(
-    version: sdkRequired<String>(json['version'] as String?, 'version'),
-    filter: sdkRequired<UpdateDrainRequestFilterObjectFilter>(
-      json['filter'] != null ? UpdateDrainRequestFilterObjectFilter.fromJson(json['filter']) : null,
-      'filter',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UpdateDrainRequestFilterObject(
+            version: sdkRequired<String>(json['version'] as String?, 'version'),
+            filter: sdkRequired<UpdateDrainRequestFilterObjectFilter>(
+              json['filter'] != null
+                  ? UpdateDrainRequestFilterObjectFilter.fromJson(
+                      json['filter'])
+                  : null,
+              'filter',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'version': version,
-    'filter': filter.toJson(),
-  };
+        'version': version,
+        'filter': filter.toJson(),
+      };
 }
 
 sealed class UpdateDrainRequestFilter extends SdkUnion {
   const UpdateDrainRequestFilter();
   factory UpdateDrainRequestFilter.fromJson(Object? json) {
-    if (json is String) { return UpdateDrainRequestFilterString(json); }
+    if (json is String) {
+      return UpdateDrainRequestFilterString(json);
+    }
     try {
-      return UpdateDrainRequestFilterObjectModel(UpdateDrainRequestFilterObject.fromJson(json as Map<String, dynamic>));
+      return UpdateDrainRequestFilterObjectModel(
+          UpdateDrainRequestFilterObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UpdateDrainRequestFilter");
   }
@@ -53,11 +68,14 @@ sealed class UpdateDrainRequestFilter extends SdkUnion {
 final class UpdateDrainRequestFilterString extends UpdateDrainRequestFilter {
   final String value;
   const UpdateDrainRequestFilterString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateDrainRequestFilterObjectModel extends UpdateDrainRequestFilter {
+final class UpdateDrainRequestFilterObjectModel
+    extends UpdateDrainRequestFilter {
   final UpdateDrainRequestFilterObject value;
   const UpdateDrainRequestFilterObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

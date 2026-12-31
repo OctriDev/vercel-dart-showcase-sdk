@@ -4,29 +4,38 @@
 part of 'projects_get.dart';
 
 // projects_get domain models
-sealed class GetProjectsResponseLatestDeploymentsItemAliasAssigned extends SdkUnion {
+sealed class GetProjectsResponseLatestDeploymentsItemAliasAssigned
+    extends SdkUnion {
   const GetProjectsResponseLatestDeploymentsItemAliasAssigned();
-  factory GetProjectsResponseLatestDeploymentsItemAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return GetProjectsResponseLatestDeploymentsItemAliasAssignedDouble(json.toDouble()); }
+  factory GetProjectsResponseLatestDeploymentsItemAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return GetProjectsResponseLatestDeploymentsItemAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return GetProjectsResponseLatestDeploymentsItemAliasAssignedPresetModel(
-        GetProjectsResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(json as bool)
-      );
+          GetProjectsResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for GetProjectsResponseLatestDeploymentsItemAliasAssigned");
+    throw FormatException(
+        "No variant matched for GetProjectsResponseLatestDeploymentsItemAliasAssigned");
   }
 }
 
 final class GetProjectsResponseLatestDeploymentsItemAliasAssignedDouble
-  extends GetProjectsResponseLatestDeploymentsItemAliasAssigned {
+    extends GetProjectsResponseLatestDeploymentsItemAliasAssigned {
   final double value;
   const GetProjectsResponseLatestDeploymentsItemAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetProjectsResponseLatestDeploymentsItemAliasAssignedPresetModel
-  extends GetProjectsResponseLatestDeploymentsItemAliasAssigned {
+    extends GetProjectsResponseLatestDeploymentsItemAliasAssigned {
   final GetProjectsResponseLatestDeploymentsItemAliasAssignedPreset value;
-  const GetProjectsResponseLatestDeploymentsItemAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectsResponseLatestDeploymentsItemAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -11,40 +11,50 @@ class UserEventPayloadWithNextBranchMatcherNext implements SdkJsonModel {
 
   const UserEventPayloadWithNextBranchMatcherNext({this.branchMatcher});
 
-  UserEventPayloadWithNextBranchMatcherNext Function({
-    UserEventPayloadWithNextBranchMatcherNextBranchMatcher? branchMatcher
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithNextBranchMatcherNext Function(
+      {UserEventPayloadWithNextBranchMatcherNextBranchMatcher?
+          branchMatcher}) get copyWith => _copyWith;
 
   UserEventPayloadWithNextBranchMatcherNext _copyWith(
-    {Object? branchMatcher = sdkOmittedValue}
-  ) => UserEventPayloadWithNextBranchMatcherNext(
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as UserEventPayloadWithNextBranchMatcherNextBranchMatcher?,
-  );
+          {Object? branchMatcher = sdkOmittedValue}) =>
+      UserEventPayloadWithNextBranchMatcherNext(
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as UserEventPayloadWithNextBranchMatcherNextBranchMatcher?,
+      );
 
-  factory UserEventPayloadWithNextBranchMatcherNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextBranchMatcherNext(
-    branchMatcher: json['branchMatcher'] != null ? UserEventPayloadWithNextBranchMatcherNextBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UserEventPayloadWithNextBranchMatcherNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextBranchMatcherNext(
+            branchMatcher: json['branchMatcher'] != null
+                ? UserEventPayloadWithNextBranchMatcherNextBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-  };
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+      };
 }
 
 /// Optional object value serialized in the `branchMatcher` wire field.
-class UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher implements SdkJsonModel {
+class UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
   final UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType type;
 
-  const UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher({required this.pattern, required this.type});
+  const UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher(
+      {required this.pattern, required this.type});
 
   UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher Function({
     String pattern,
@@ -54,77 +64,101 @@ class UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher implements SdkJ
   UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType,
-  );
+  }) =>
+      UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher(
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType,
+      );
 
-  factory UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType>(
-      json['type'] != null
-        ? UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType>(
+              json['type'] != null
+                  ? UserEventPayloadWithNextBranchMatcherPreviousBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 /// Required object value serialized in the `previous` wire field.
 class UserEventPayloadWithNextBranchMatcherPrevious implements SdkJsonModel {
   /// Optional object value serialized in the `branchMatcher` wire field.
-  final UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher? branchMatcher;
+  final UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher?
+      branchMatcher;
 
   const UserEventPayloadWithNextBranchMatcherPrevious({this.branchMatcher});
 
-  UserEventPayloadWithNextBranchMatcherPrevious Function({
-    UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher? branchMatcher
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithNextBranchMatcherPrevious Function(
+      {UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher?
+          branchMatcher}) get copyWith => _copyWith;
 
   UserEventPayloadWithNextBranchMatcherPrevious _copyWith(
-    {Object? branchMatcher = sdkOmittedValue}
-  ) => UserEventPayloadWithNextBranchMatcherPrevious(
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher?,
-  );
+          {Object? branchMatcher = sdkOmittedValue}) =>
+      UserEventPayloadWithNextBranchMatcherPrevious(
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher?,
+      );
 
-  factory UserEventPayloadWithNextBranchMatcherPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextBranchMatcherPrevious(
-    branchMatcher: json['branchMatcher'] != null ? UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UserEventPayloadWithNextBranchMatcherPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextBranchMatcherPrevious(
+            branchMatcher: json['branchMatcher'] != null
+                ? UserEventPayloadWithNextBranchMatcherPreviousBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-  };
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithNextBranchMatcher implements SdkJsonModel {
   /// Required `string` value serialized in the `customEnvironmentId` wire field.
   final String customEnvironmentId;
+
   /// Required `string` value serialized in the `customEnvironmentSlug` wire field.
   final String customEnvironmentSlug;
+
   /// Required object value serialized in the `next` wire field.
   final UserEventPayloadWithNextBranchMatcherNext next;
+
   /// Required object value serialized in the `previous` wire field.
   final UserEventPayloadWithNextBranchMatcherPrevious previous;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -153,65 +187,94 @@ class UserEventPayloadWithNextBranchMatcher implements SdkJsonModel {
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextBranchMatcher(
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String,
-    customEnvironmentSlug: identical(
-      customEnvironmentSlug,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentSlug : customEnvironmentSlug as String,
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextBranchMatcherNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextBranchMatcherPrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextBranchMatcher(
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String,
+        customEnvironmentSlug: identical(
+          customEnvironmentSlug,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentSlug
+            : customEnvironmentSlug as String,
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextBranchMatcherNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous as UserEventPayloadWithNextBranchMatcherPrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithNextBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextBranchMatcher(
-    customEnvironmentId: sdkRequired<String>(json['customEnvironmentId'] as String?, 'customEnvironmentId'),
-    customEnvironmentSlug: sdkRequired<String>(json['customEnvironmentSlug'] as String?, 'customEnvironmentSlug'),
-    next: sdkRequired<UserEventPayloadWithNextBranchMatcherNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextBranchMatcherNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextBranchMatcherPrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextBranchMatcherPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithNextBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextBranchMatcher(
+            customEnvironmentId: sdkRequired<String>(
+                json['customEnvironmentId'] as String?, 'customEnvironmentId'),
+            customEnvironmentSlug: sdkRequired<String>(
+                json['customEnvironmentSlug'] as String?,
+                'customEnvironmentSlug'),
+            next: sdkRequired<UserEventPayloadWithNextBranchMatcherNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextBranchMatcherNext.fromJson(
+                      json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous:
+                sdkRequired<UserEventPayloadWithNextBranchMatcherPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextBranchMatcherPrevious.fromJson(
+                      json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'customEnvironmentId': customEnvironmentId,
-    'customEnvironmentSlug': customEnvironmentSlug,
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'customEnvironmentId': customEnvironmentId,
+        'customEnvironmentSlug': customEnvironmentSlug,
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithEnableSchedulesByDefault implements SdkJsonModel {
   /// Required `string` value serialized in the `customEnvironmentId` wire field.
   final String customEnvironmentId;
+
   /// Required `string` value serialized in the `customEnvironmentSlug` wire field.
   final String customEnvironmentSlug;
+
   /// Required enumerated value serialized in the `enableSchedulesByDefault` wire field.
-  final UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault enableSchedulesByDefault;
+  final UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault
+      enableSchedulesByDefault;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -226,7 +289,8 @@ class UserEventPayloadWithEnableSchedulesByDefault implements SdkJsonModel {
   UserEventPayloadWithEnableSchedulesByDefault Function({
     String customEnvironmentId,
     String customEnvironmentSlug,
-    UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault enableSchedulesByDefault,
+    UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault
+        enableSchedulesByDefault,
     String projectId,
     String projectName,
   }) get copyWith => _copyWith;
@@ -237,60 +301,85 @@ class UserEventPayloadWithEnableSchedulesByDefault implements SdkJsonModel {
     Object? enableSchedulesByDefault = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithEnableSchedulesByDefault(
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String,
-    customEnvironmentSlug: identical(
-      customEnvironmentSlug,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentSlug : customEnvironmentSlug as String,
-    enableSchedulesByDefault: identical(
-      enableSchedulesByDefault,
-      sdkOmittedValue,
-    )
-      ? this.enableSchedulesByDefault
-      : enableSchedulesByDefault as UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithEnableSchedulesByDefault(
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String,
+        customEnvironmentSlug: identical(
+          customEnvironmentSlug,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentSlug
+            : customEnvironmentSlug as String,
+        enableSchedulesByDefault: identical(
+          enableSchedulesByDefault,
+          sdkOmittedValue,
+        )
+            ? this.enableSchedulesByDefault
+            : enableSchedulesByDefault
+                as UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithEnableSchedulesByDefault.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEnableSchedulesByDefault(
-    customEnvironmentId: sdkRequired<String>(json['customEnvironmentId'] as String?, 'customEnvironmentId'),
-    customEnvironmentSlug: sdkRequired<String>(json['customEnvironmentSlug'] as String?, 'customEnvironmentSlug'),
-    enableSchedulesByDefault: sdkRequired<UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault>(
-      json['enableSchedulesByDefault'] != null
-        ? UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault.fromJson(
-        json['enableSchedulesByDefault'] as bool
-      ) : null,
-      'enableSchedulesByDefault',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithEnableSchedulesByDefault.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEnableSchedulesByDefault(
+            customEnvironmentId: sdkRequired<String>(
+                json['customEnvironmentId'] as String?, 'customEnvironmentId'),
+            customEnvironmentSlug: sdkRequired<String>(
+                json['customEnvironmentSlug'] as String?,
+                'customEnvironmentSlug'),
+            enableSchedulesByDefault: sdkRequired<
+                UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault>(
+              json['enableSchedulesByDefault'] != null
+                  ? UserEventPayloadWithEnableSchedulesByDefaultEnableSchedulesByDefault
+                      .fromJson(json['enableSchedulesByDefault'] as bool)
+                  : null,
+              'enableSchedulesByDefault',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'customEnvironmentId': customEnvironmentId,
-    'customEnvironmentSlug': customEnvironmentSlug,
-    'enableSchedulesByDefault': enableSchedulesByDefault.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'customEnvironmentId': customEnvironmentId,
+        'customEnvironmentSlug': customEnvironmentSlug,
+        'enableSchedulesByDefault': enableSchedulesByDefault.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOptionalEnableSchedulesByDefault implements SdkJsonModel {
+class UserEventPayloadWithOptionalEnableSchedulesByDefault
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `customEnvironmentId` wire field.
   final String customEnvironmentId;
+
   /// Required `string` value serialized in the `customEnvironmentSlug` wire field.
   final String customEnvironmentSlug;
+
   /// Optional enumerated value serialized in the `enableSchedulesByDefault` wire field.
-  final UserEventPayloadWithOptionalEnableSchedulesByDefaultEnableSchedulesByDefault? enableSchedulesByDefault;
+  final UserEventPayloadWithOptionalEnableSchedulesByDefaultEnableSchedulesByDefault?
+      enableSchedulesByDefault;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -305,7 +394,8 @@ class UserEventPayloadWithOptionalEnableSchedulesByDefault implements SdkJsonMod
   UserEventPayloadWithOptionalEnableSchedulesByDefault Function({
     String customEnvironmentId,
     String customEnvironmentSlug,
-    UserEventPayloadWithOptionalEnableSchedulesByDefaultEnableSchedulesByDefault? enableSchedulesByDefault,
+    UserEventPayloadWithOptionalEnableSchedulesByDefaultEnableSchedulesByDefault?
+        enableSchedulesByDefault,
     String projectId,
     String projectName,
   }) get copyWith => _copyWith;
@@ -316,55 +406,78 @@ class UserEventPayloadWithOptionalEnableSchedulesByDefault implements SdkJsonMod
     Object? enableSchedulesByDefault = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalEnableSchedulesByDefault(
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String,
-    customEnvironmentSlug: identical(
-      customEnvironmentSlug,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentSlug : customEnvironmentSlug as String,
-    enableSchedulesByDefault: identical(
-      enableSchedulesByDefault,
-      sdkOmittedValue,
-    )
-      ? this.enableSchedulesByDefault
-      : enableSchedulesByDefault as UserEventPayloadWithOptionalEnableSchedulesByDefaultEnableSchedulesByDefault?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithOptionalEnableSchedulesByDefault(
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String,
+        customEnvironmentSlug: identical(
+          customEnvironmentSlug,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentSlug
+            : customEnvironmentSlug as String,
+        enableSchedulesByDefault: identical(
+          enableSchedulesByDefault,
+          sdkOmittedValue,
+        )
+            ? this.enableSchedulesByDefault
+            : enableSchedulesByDefault
+                as UserEventPayloadWithOptionalEnableSchedulesByDefaultEnableSchedulesByDefault?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithOptionalEnableSchedulesByDefault.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalEnableSchedulesByDefault(
-    customEnvironmentId: sdkRequired<String>(json['customEnvironmentId'] as String?, 'customEnvironmentId'),
-    customEnvironmentSlug: sdkRequired<String>(json['customEnvironmentSlug'] as String?, 'customEnvironmentSlug'),
-    enableSchedulesByDefault: json['enableSchedulesByDefault'] != null
-      ? UserEventPayloadWithOptionalEnableSchedulesByDefaultEnableSchedulesByDefault.fromJson(
-      json['enableSchedulesByDefault'] as bool
-    ) : null,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithOptionalEnableSchedulesByDefault.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalEnableSchedulesByDefault(
+            customEnvironmentId: sdkRequired<String>(
+                json['customEnvironmentId'] as String?, 'customEnvironmentId'),
+            customEnvironmentSlug: sdkRequired<String>(
+                json['customEnvironmentSlug'] as String?,
+                'customEnvironmentSlug'),
+            enableSchedulesByDefault: json['enableSchedulesByDefault'] != null
+                ? UserEventPayloadWithOptionalEnableSchedulesByDefaultEnableSchedulesByDefault
+                    .fromJson(json['enableSchedulesByDefault'] as bool)
+                : null,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'customEnvironmentId': customEnvironmentId,
-    'customEnvironmentSlug': customEnvironmentSlug,
-    if (enableSchedulesByDefault case final value?) 'enableSchedulesByDefault': value.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'customEnvironmentId': customEnvironmentId,
+        'customEnvironmentSlug': customEnvironmentSlug,
+        if (enableSchedulesByDefault case final value?)
+          'enableSchedulesByDefault': value.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext implements SdkJsonModel {
+class UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `customEnvironmentId` wire field.
   final String customEnvironmentId;
+
   /// Required `string` value serialized in the `customEnvironmentSlug` wire field.
   final String customEnvironmentSlug;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -375,54 +488,76 @@ class UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWith
     required this.projectName,
   });
 
-  UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext Function({
+  UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext
+      Function({
     String customEnvironmentId,
     String customEnvironmentSlug,
     String projectId,
     String projectName,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext _copyWith({
+  UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext
+      _copyWith({
     Object? customEnvironmentId = sdkOmittedValue,
     Object? customEnvironmentSlug = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext(
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String,
-    customEnvironmentSlug: identical(
-      customEnvironmentSlug,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentSlug : customEnvironmentSlug as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+          UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext(
+            customEnvironmentId: identical(
+              customEnvironmentId,
+              sdkOmittedValue,
+            )
+                ? this.customEnvironmentId
+                : customEnvironmentId as String,
+            customEnvironmentSlug: identical(
+              customEnvironmentSlug,
+              sdkOmittedValue,
+            )
+                ? this.customEnvironmentSlug
+                : customEnvironmentSlug as String,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            projectName: identical(projectName, sdkOmittedValue)
+                ? this.projectName
+                : projectName as String,
+          );
 
-  factory UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext(
-    customEnvironmentId: sdkRequired<String>(json['customEnvironmentId'] as String?, 'customEnvironmentId'),
-    customEnvironmentSlug: sdkRequired<String>(json['customEnvironmentSlug'] as String?, 'customEnvironmentSlug'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext(
+            customEnvironmentId: sdkRequired<String>(
+                json['customEnvironmentId'] as String?, 'customEnvironmentId'),
+            customEnvironmentSlug: sdkRequired<String>(
+                json['customEnvironmentSlug'] as String?,
+                'customEnvironmentSlug'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'customEnvironmentId': customEnvironmentId,
-    'customEnvironmentSlug': customEnvironmentSlug,
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'customEnvironmentId': customEnvironmentId,
+        'customEnvironmentSlug': customEnvironmentSlug,
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithEnableFunctionsBeta implements SdkJsonModel {
   /// Required enumerated value serialized in the `enableFunctionsBeta` wire field.
-  final UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta enableFunctionsBeta;
+  final UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta
+      enableFunctionsBeta;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
 
@@ -433,7 +568,8 @@ class UserEventPayloadWithEnableFunctionsBeta implements SdkJsonModel {
   });
 
   UserEventPayloadWithEnableFunctionsBeta Function({
-    UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta enableFunctionsBeta,
+    UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta
+        enableFunctionsBeta,
     String projectId,
     String? projectName,
   }) get copyWith => _copyWith;
@@ -442,31 +578,45 @@ class UserEventPayloadWithEnableFunctionsBeta implements SdkJsonModel {
     Object? enableFunctionsBeta = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithEnableFunctionsBeta(
-    enableFunctionsBeta: identical(
-      enableFunctionsBeta,
-      sdkOmittedValue,
-    ) ? this.enableFunctionsBeta : enableFunctionsBeta as UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-  );
+  }) =>
+      UserEventPayloadWithEnableFunctionsBeta(
+        enableFunctionsBeta: identical(
+          enableFunctionsBeta,
+          sdkOmittedValue,
+        )
+            ? this.enableFunctionsBeta
+            : enableFunctionsBeta
+                as UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+      );
 
-  factory UserEventPayloadWithEnableFunctionsBeta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEnableFunctionsBeta(
-    enableFunctionsBeta: sdkRequired<UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta>(
-      json['enableFunctionsBeta'] != null
-        ? UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta.fromJson(json['enableFunctionsBeta'] as bool)
-        : null,
-      'enableFunctionsBeta',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: json['projectName'] as String?,
-  ), json);
+  factory UserEventPayloadWithEnableFunctionsBeta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEnableFunctionsBeta(
+            enableFunctionsBeta: sdkRequired<
+                UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta>(
+              json['enableFunctionsBeta'] != null
+                  ? UserEventPayloadWithEnableFunctionsBetaEnableFunctionsBeta
+                      .fromJson(json['enableFunctionsBeta'] as bool)
+                  : null,
+              'enableFunctionsBeta',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: json['projectName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enableFunctionsBeta': enableFunctionsBeta.toJson(),
-    'projectId': projectId,
-    if (projectName case final value?) 'projectName': value,
-  };
+        'enableFunctionsBeta': enableFunctionsBeta.toJson(),
+        'projectId': projectId,
+        if (projectName case final value?) 'projectName': value,
+      };
 }

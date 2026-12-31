@@ -4,38 +4,50 @@
 part of 'projects_update_microfrontends.dart';
 
 // projects_update_microfrontends domain models
-class UpdateMicrofrontendsResponseExpirationWithExpiresAt implements SdkJsonModel {
+class UpdateMicrofrontendsResponseExpirationWithExpiresAt
+    implements SdkJsonModel {
   /// Unix ms timestamp when the project is scheduled to expire.
   final double expiresAt;
 
-  const UpdateMicrofrontendsResponseExpirationWithExpiresAt({required this.expiresAt});
+  const UpdateMicrofrontendsResponseExpirationWithExpiresAt(
+      {required this.expiresAt});
 
-  UpdateMicrofrontendsResponseExpirationWithExpiresAt Function({double expiresAt}) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseExpirationWithExpiresAt Function(
+      {double expiresAt}) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseExpirationWithExpiresAt _copyWith(
-    {Object? expiresAt = sdkOmittedValue}
-  ) => UpdateMicrofrontendsResponseExpirationWithExpiresAt(
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-  );
+          {Object? expiresAt = sdkOmittedValue}) =>
+      UpdateMicrofrontendsResponseExpirationWithExpiresAt(
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+      );
 
-  factory UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseExpirationWithExpiresAt(
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-  ), json);
+  factory UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseExpirationWithExpiresAt(
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expiresAt': expiresAt,
-  };
+        'expiresAt': expiresAt,
+      };
 }
 
-class UpdateMicrofrontendsResponseExpirationWithLockedAt implements SdkJsonModel {
+class UpdateMicrofrontendsResponseExpirationWithLockedAt
+    implements SdkJsonModel {
   /// Unix ms timestamp when the project was locked.
   final double lockedAt;
+
   /// userId of the actor that triggered the lock (system or admin).
   final String lockedBy;
 
-  const UpdateMicrofrontendsResponseExpirationWithLockedAt({required this.lockedAt, required this.lockedBy});
+  const UpdateMicrofrontendsResponseExpirationWithLockedAt(
+      {required this.lockedAt, required this.lockedBy});
 
   UpdateMicrofrontendsResponseExpirationWithLockedAt Function({
     double lockedAt,
@@ -45,22 +57,32 @@ class UpdateMicrofrontendsResponseExpirationWithLockedAt implements SdkJsonModel
   UpdateMicrofrontendsResponseExpirationWithLockedAt _copyWith({
     Object? lockedAt = sdkOmittedValue,
     Object? lockedBy = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseExpirationWithLockedAt(
-    lockedAt: identical(lockedAt, sdkOmittedValue) ? this.lockedAt : lockedAt as double,
-    lockedBy: identical(lockedBy, sdkOmittedValue) ? this.lockedBy : lockedBy as String,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseExpirationWithLockedAt(
+        lockedAt: identical(lockedAt, sdkOmittedValue)
+            ? this.lockedAt
+            : lockedAt as double,
+        lockedBy: identical(lockedBy, sdkOmittedValue)
+            ? this.lockedBy
+            : lockedBy as String,
+      );
 
-  factory UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseExpirationWithLockedAt(
-    lockedAt: sdkRequired<double>((json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
-    lockedBy: sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
-  ), json);
+  factory UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseExpirationWithLockedAt(
+            lockedAt: sdkRequired<double>(
+                (json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
+            lockedBy:
+                sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'lockedAt': lockedAt,
-    'lockedBy': lockedBy,
-  };
+        'lockedAt': lockedAt,
+        'lockedBy': lockedBy,
+      };
 }
 
 sealed class UpdateMicrofrontendsResponseExpiration extends SdkUnion {
@@ -68,13 +90,16 @@ sealed class UpdateMicrofrontendsResponseExpiration extends SdkUnion {
   factory UpdateMicrofrontendsResponseExpiration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(json);
+        final value =
+            UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseExpirationWithExpiresAtModel(value);
+          return UpdateMicrofrontendsResponseExpirationWithExpiresAtModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(json);
+        final value =
+            UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UpdateMicrofrontendsResponseExpirationWithLockedAtModel(value);
         }
@@ -82,26 +107,31 @@ sealed class UpdateMicrofrontendsResponseExpiration extends SdkUnion {
     }
     try {
       return UpdateMicrofrontendsResponseExpirationWithExpiresAtModel(
-        UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseExpirationWithLockedAtModel(
-        UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseExpiration");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseExpiration");
   }
 }
 
-final class UpdateMicrofrontendsResponseExpirationWithExpiresAtModel extends UpdateMicrofrontendsResponseExpiration {
+final class UpdateMicrofrontendsResponseExpirationWithExpiresAtModel
+    extends UpdateMicrofrontendsResponseExpiration {
   final UpdateMicrofrontendsResponseExpirationWithExpiresAt value;
   const UpdateMicrofrontendsResponseExpirationWithExpiresAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseExpirationWithLockedAtModel extends UpdateMicrofrontendsResponseExpiration {
+final class UpdateMicrofrontendsResponseExpirationWithLockedAtModel
+    extends UpdateMicrofrontendsResponseExpiration {
   final UpdateMicrofrontendsResponseExpirationWithLockedAt value;
   const UpdateMicrofrontendsResponseExpirationWithLockedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

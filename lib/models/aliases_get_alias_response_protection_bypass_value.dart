@@ -5,7 +5,8 @@ part of 'aliases.dart';
 
 // aliases domain models
 /// The protection bypass for the alias
-class GetAliasResponseProtectionBypassValueShareableLink implements SdkJsonModel {
+class GetAliasResponseProtectionBypassValueShareableLink
+    implements SdkJsonModel {
   final double createdAt;
   final String createdBy;
   final double? expires;
@@ -30,36 +31,52 @@ class GetAliasResponseProtectionBypassValueShareableLink implements SdkJsonModel
     Object? createdBy = sdkOmittedValue,
     Object? expires = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => GetAliasResponseProtectionBypassValueShareableLink(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    expires: identical(expires, sdkOmittedValue) ? this.expires : expires as double?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as GetAliasResponseProtectionBypassValueShareableLinkScope,
-  );
+  }) =>
+      GetAliasResponseProtectionBypassValueShareableLink(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        expires: identical(expires, sdkOmittedValue)
+            ? this.expires
+            : expires as double?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope as GetAliasResponseProtectionBypassValueShareableLinkScope,
+      );
 
-  factory GetAliasResponseProtectionBypassValueShareableLink.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetAliasResponseProtectionBypassValueShareableLink(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    expires: (json['expires'] as num?)?.toDouble(),
-    scope: sdkRequired<GetAliasResponseProtectionBypassValueShareableLinkScope>(
-      json['scope'] != null
-        ? GetAliasResponseProtectionBypassValueShareableLinkScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory GetAliasResponseProtectionBypassValueShareableLink.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetAliasResponseProtectionBypassValueShareableLink(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            expires: (json['expires'] as num?)?.toDouble(),
+            scope: sdkRequired<
+                GetAliasResponseProtectionBypassValueShareableLinkScope>(
+              json['scope'] != null
+                  ? GetAliasResponseProtectionBypassValueShareableLinkScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    if (expires case final value?) 'expires': value,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        if (expires case final value?) 'expires': value,
+        'scope': scope.toJson(),
+      };
 }
 
 /// The protection bypass for the alias
@@ -92,46 +109,69 @@ class GetAliasResponseProtectionBypassValueUser implements SdkJsonModel {
     Object? lastUpdatedAt = sdkOmittedValue,
     Object? lastUpdatedBy = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => GetAliasResponseProtectionBypassValueUser(
-    access: identical(
-      access,
-      sdkOmittedValue,
-    ) ? this.access : access as GetAliasResponseProtectionBypassValueUserAccess,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    lastUpdatedAt: identical(lastUpdatedAt, sdkOmittedValue) ? this.lastUpdatedAt : lastUpdatedAt as double,
-    lastUpdatedBy: identical(lastUpdatedBy, sdkOmittedValue) ? this.lastUpdatedBy : lastUpdatedBy as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as GetAliasResponseProtectionBypassValueUserScope,
-  );
+  }) =>
+      GetAliasResponseProtectionBypassValueUser(
+        access: identical(
+          access,
+          sdkOmittedValue,
+        )
+            ? this.access
+            : access as GetAliasResponseProtectionBypassValueUserAccess,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        lastUpdatedAt: identical(lastUpdatedAt, sdkOmittedValue)
+            ? this.lastUpdatedAt
+            : lastUpdatedAt as double,
+        lastUpdatedBy: identical(lastUpdatedBy, sdkOmittedValue)
+            ? this.lastUpdatedBy
+            : lastUpdatedBy as String,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as GetAliasResponseProtectionBypassValueUserScope,
+      );
 
-  factory GetAliasResponseProtectionBypassValueUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetAliasResponseProtectionBypassValueUser(
-    access: sdkRequired<GetAliasResponseProtectionBypassValueUserAccess>(
-      json['access'] != null
-        ? GetAliasResponseProtectionBypassValueUserAccess.fromJson(json['access'] as String)
-        : null,
-      'access',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    lastUpdatedAt: sdkRequired<double>((json['lastUpdatedAt'] as num?)?.toDouble(), 'lastUpdatedAt'),
-    lastUpdatedBy: sdkRequired<String>(json['lastUpdatedBy'] as String?, 'lastUpdatedBy'),
-    scope: sdkRequired<GetAliasResponseProtectionBypassValueUserScope>(
-      json['scope'] != null ? GetAliasResponseProtectionBypassValueUserScope.fromJson(json['scope'] as String) : null,
-      'scope',
-    ),
-  ), json);
+  factory GetAliasResponseProtectionBypassValueUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetAliasResponseProtectionBypassValueUser(
+            access:
+                sdkRequired<GetAliasResponseProtectionBypassValueUserAccess>(
+              json['access'] != null
+                  ? GetAliasResponseProtectionBypassValueUserAccess.fromJson(
+                      json['access'] as String)
+                  : null,
+              'access',
+            ),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            lastUpdatedAt: sdkRequired<double>(
+                (json['lastUpdatedAt'] as num?)?.toDouble(), 'lastUpdatedAt'),
+            lastUpdatedBy: sdkRequired<String>(
+                json['lastUpdatedBy'] as String?, 'lastUpdatedBy'),
+            scope: sdkRequired<GetAliasResponseProtectionBypassValueUserScope>(
+              json['scope'] != null
+                  ? GetAliasResponseProtectionBypassValueUserScope.fromJson(
+                      json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access': access.toJson(),
-    'createdAt': createdAt,
-    'lastUpdatedAt': lastUpdatedAt,
-    'lastUpdatedBy': lastUpdatedBy,
-    'scope': scope.toJson(),
-  };
+        'access': access.toJson(),
+        'createdAt': createdAt,
+        'lastUpdatedAt': lastUpdatedAt,
+        'lastUpdatedBy': lastUpdatedBy,
+        'scope': scope.toJson(),
+      };
 }
 
 /// The protection bypass for the alias
-class GetAliasResponseProtectionBypassValueAliasProtectionOverride implements SdkJsonModel {
+class GetAliasResponseProtectionBypassValueAliasProtectionOverride
+    implements SdkJsonModel {
   final double createdAt;
   final String createdBy;
   final GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope scope;
@@ -152,33 +192,48 @@ class GetAliasResponseProtectionBypassValueAliasProtectionOverride implements Sd
     Object? createdAt = sdkOmittedValue,
     Object? createdBy = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => GetAliasResponseProtectionBypassValueAliasProtectionOverride(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope,
-  );
+  }) =>
+      GetAliasResponseProtectionBypassValueAliasProtectionOverride(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope,
+      );
 
-  factory GetAliasResponseProtectionBypassValueAliasProtectionOverride.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetAliasResponseProtectionBypassValueAliasProtectionOverride(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    scope: sdkRequired<GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope>(
-      json['scope'] != null
-        ? GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory GetAliasResponseProtectionBypassValueAliasProtectionOverride.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetAliasResponseProtectionBypassValueAliasProtectionOverride(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            scope: sdkRequired<
+                GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope>(
+              json['scope'] != null
+                  ? GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        'scope': scope.toJson(),
+      };
 }
 
 /// The protection bypass for the alias
@@ -207,36 +262,53 @@ class GetAliasResponseProtectionBypassValueEmailInvite implements SdkJsonModel {
     Object? lastUpdatedAt = sdkOmittedValue,
     Object? lastUpdatedBy = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => GetAliasResponseProtectionBypassValueEmailInvite(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    lastUpdatedAt: identical(lastUpdatedAt, sdkOmittedValue) ? this.lastUpdatedAt : lastUpdatedAt as double,
-    lastUpdatedBy: identical(lastUpdatedBy, sdkOmittedValue) ? this.lastUpdatedBy : lastUpdatedBy as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as GetAliasResponseProtectionBypassValueEmailInviteScope,
-  );
+  }) =>
+      GetAliasResponseProtectionBypassValueEmailInvite(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        lastUpdatedAt: identical(lastUpdatedAt, sdkOmittedValue)
+            ? this.lastUpdatedAt
+            : lastUpdatedAt as double,
+        lastUpdatedBy: identical(lastUpdatedBy, sdkOmittedValue)
+            ? this.lastUpdatedBy
+            : lastUpdatedBy as String,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope as GetAliasResponseProtectionBypassValueEmailInviteScope,
+      );
 
-  factory GetAliasResponseProtectionBypassValueEmailInvite.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetAliasResponseProtectionBypassValueEmailInvite(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    lastUpdatedAt: sdkRequired<double>((json['lastUpdatedAt'] as num?)?.toDouble(), 'lastUpdatedAt'),
-    lastUpdatedBy: sdkRequired<String>(json['lastUpdatedBy'] as String?, 'lastUpdatedBy'),
-    scope: sdkRequired<GetAliasResponseProtectionBypassValueEmailInviteScope>(
-      json['scope'] != null
-        ? GetAliasResponseProtectionBypassValueEmailInviteScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory GetAliasResponseProtectionBypassValueEmailInvite.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetAliasResponseProtectionBypassValueEmailInvite(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            lastUpdatedAt: sdkRequired<double>(
+                (json['lastUpdatedAt'] as num?)?.toDouble(), 'lastUpdatedAt'),
+            lastUpdatedBy: sdkRequired<String>(
+                json['lastUpdatedBy'] as String?, 'lastUpdatedBy'),
+            scope: sdkRequired<
+                GetAliasResponseProtectionBypassValueEmailInviteScope>(
+              json['scope'] != null
+                  ? GetAliasResponseProtectionBypassValueEmailInviteScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'lastUpdatedAt': lastUpdatedAt,
-    'lastUpdatedBy': lastUpdatedBy,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'lastUpdatedAt': lastUpdatedAt,
+        'lastUpdatedBy': lastUpdatedBy,
+        'scope': scope.toJson(),
+      };
 }
 
 sealed class GetAliasResponseProtectionBypassValue extends SdkUnion {
@@ -244,21 +316,29 @@ sealed class GetAliasResponseProtectionBypassValue extends SdkUnion {
   factory GetAliasResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetAliasResponseProtectionBypassValueShareableLink.fromJson(json);
+        final value =
+            GetAliasResponseProtectionBypassValueShareableLink.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetAliasResponseProtectionBypassValueShareableLinkModel(value);
         }
       } catch (_) {}
       try {
         final value = GetAliasResponseProtectionBypassValueUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAliasResponseProtectionBypassValueUserModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetAliasResponseProtectionBypassValueUserModel(value);
+        }
       } catch (_) {}
       try {
-        final value = GetAliasResponseProtectionBypassValueAliasProtectionOverride.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAliasResponseProtectionBypassValueOverride(value); }
+        final value =
+            GetAliasResponseProtectionBypassValueAliasProtectionOverride
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetAliasResponseProtectionBypassValueOverride(value);
+        }
       } catch (_) {}
       try {
-        final value = GetAliasResponseProtectionBypassValueEmailInvite.fromJson(json);
+        final value =
+            GetAliasResponseProtectionBypassValueEmailInvite.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetAliasResponseProtectionBypassValueEmailInviteModel(value);
         }
@@ -266,48 +346,57 @@ sealed class GetAliasResponseProtectionBypassValue extends SdkUnion {
     }
     try {
       return GetAliasResponseProtectionBypassValueShareableLinkModel(
-        GetAliasResponseProtectionBypassValueShareableLink.fromJson(json as Map<String, dynamic>)
-      );
+          GetAliasResponseProtectionBypassValueShareableLink.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetAliasResponseProtectionBypassValueUserModel(
-        GetAliasResponseProtectionBypassValueUser.fromJson(json as Map<String, dynamic>)
-      );
+          GetAliasResponseProtectionBypassValueUser.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetAliasResponseProtectionBypassValueOverride(
-        GetAliasResponseProtectionBypassValueAliasProtectionOverride.fromJson(json as Map<String, dynamic>)
-      );
+          GetAliasResponseProtectionBypassValueAliasProtectionOverride.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetAliasResponseProtectionBypassValueEmailInviteModel(
-        GetAliasResponseProtectionBypassValueEmailInvite.fromJson(json as Map<String, dynamic>)
-      );
+          GetAliasResponseProtectionBypassValueEmailInvite.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetAliasResponseProtectionBypassValue");
+    throw FormatException(
+        "No variant matched for GetAliasResponseProtectionBypassValue");
   }
 }
 
-final class GetAliasResponseProtectionBypassValueShareableLinkModel extends GetAliasResponseProtectionBypassValue {
+final class GetAliasResponseProtectionBypassValueShareableLinkModel
+    extends GetAliasResponseProtectionBypassValue {
   final GetAliasResponseProtectionBypassValueShareableLink value;
   const GetAliasResponseProtectionBypassValueShareableLinkModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetAliasResponseProtectionBypassValueUserModel extends GetAliasResponseProtectionBypassValue {
+final class GetAliasResponseProtectionBypassValueUserModel
+    extends GetAliasResponseProtectionBypassValue {
   final GetAliasResponseProtectionBypassValueUser value;
   const GetAliasResponseProtectionBypassValueUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetAliasResponseProtectionBypassValueOverride extends GetAliasResponseProtectionBypassValue {
+final class GetAliasResponseProtectionBypassValueOverride
+    extends GetAliasResponseProtectionBypassValue {
   final GetAliasResponseProtectionBypassValueAliasProtectionOverride value;
   const GetAliasResponseProtectionBypassValueOverride(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetAliasResponseProtectionBypassValueEmailInviteModel extends GetAliasResponseProtectionBypassValue {
+final class GetAliasResponseProtectionBypassValueEmailInviteModel
+    extends GetAliasResponseProtectionBypassValue {
   final GetAliasResponseProtectionBypassValueEmailInvite value;
   const GetAliasResponseProtectionBypassValueEmailInviteModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

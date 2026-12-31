@@ -4,145 +4,194 @@
 part of 'projects_delete.dart';
 
 // projects_delete domain models
-class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
-  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget target;
-  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType type;
+class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+      target;
+  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+      type;
 
   const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem({
     required this.target,
     required this.type,
   });
 
-  DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem Function({
-    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget target,
-    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType type,
+  DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+      Function({
+    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+        target,
+    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+        type,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem _copyWith({
+  DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+      _copyWith({
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem(
-    target: identical(
-      target,
-      sdkOmittedValue,
-    )
-      ? this.target
-      : target as DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType,
-  );
+  }) =>
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem(
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType,
+          );
 
-  factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem(
-    target: sdkRequired<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget>(
-      json['target'] != null
-        ? DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem(
+            target: sdkRequired<
+                DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget>(
+              json['target'] != null
+                  ? DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom implements SdkJsonModel {
+class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+    implements SdkJsonModel {
   final String environmentId;
-  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType type;
+  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+      type;
 
   const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom({
     required this.environmentId,
     required this.type,
   });
 
-  DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom Function({
+  DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+      Function({
     String environmentId,
-    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType type,
+    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+        type,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom _copyWith({
+  DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+      _copyWith({
     Object? environmentId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom(
-    environmentId: identical(environmentId, sdkOmittedValue) ? this.environmentId : environmentId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType,
-  );
+  }) =>
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom(
+            environmentId: identical(environmentId, sdkOmittedValue)
+                ? this.environmentId
+                : environmentId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType,
+          );
 
-  factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom(
-    environmentId: sdkRequired<String>(json['environmentId'] as String?, 'environmentId'),
-    type: sdkRequired<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom(
+            environmentId: sdkRequired<String>(
+                json['environmentId'] as String?, 'environmentId'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'environmentId': environmentId,
-    'type': type.toJson(),
-  };
+        'environmentId': environmentId,
+        'type': type.toJson(),
+      };
 }
 
-sealed class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem extends SdkUnion {
+sealed class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+    extends SdkUnion {
   const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem();
-  factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(Object? json) {
+  factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(value);
+          return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(value);
+          return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
-        DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
-        DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem"
-    );
+        "No variant matched for DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem");
   }
 }
 
 final class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel
-  extends DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem {
-  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem value;
-  const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem {
+  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+      value;
+  const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel
-  extends DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem {
-  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom value;
-  const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem {
+  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+      value;
+  const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

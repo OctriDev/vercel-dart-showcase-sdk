@@ -5,36 +5,48 @@ part of 'projects_upload.dart';
 
 // projects_upload domain models
 final class UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordModel
-  extends UploadProjectAvatarResponseEnvItemContentHint {
+    extends UploadProjectAvatarResponseEnvItemContentHint {
   final UploadProjectAvatarResponseEnvItemContentHintPostgresPassword value;
-  const UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel
-  extends UploadProjectAvatarResponseEnvItemContentHint {
+    extends UploadProjectAvatarResponseEnvItemContentHint {
   final UploadProjectAvatarResponseEnvItemContentHintPostgresDatabase value;
-  const UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel
-  extends UploadProjectAvatarResponseEnvItemContentHint {
+    extends UploadProjectAvatarResponseEnvItemContentHint {
   final UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl value;
-  const UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel
-  extends UploadProjectAvatarResponseEnvItemContentHint {
-  final UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret value;
-  const UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseEnvItemContentHint {
+  final UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret
+      value;
+  const UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel
-  extends UploadProjectAvatarResponseEnvItemContentHint {
-  final UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionString value;
-  const UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseEnvItemContentHint {
+  final UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionString
+      value;
+  const UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

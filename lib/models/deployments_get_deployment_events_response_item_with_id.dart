@@ -49,58 +49,85 @@ class GetDeploymentEventsResponseItemWithId implements SdkJsonModel {
     Object? serial = sdkOmittedValue,
     Object? text = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseItemWithId(
-    created: identical(created, sdkOmittedValue) ? this.created : created as double,
-    date: identical(date, sdkOmittedValue) ? this.date : date as double,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    info: identical(info, sdkOmittedValue) ? this.info : info as GetDeploymentEventsResponseItemWithIdInfo,
-    level: identical(level, sdkOmittedValue) ? this.level : level as GetDeploymentEventsResponseItemWithIdLevel?,
-    serial: identical(serial, sdkOmittedValue) ? this.serial : serial as String,
-    text: identical(text, sdkOmittedValue) ? this.text : text as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentEventsResponseItemWithIdType,
-  );
+  }) =>
+      GetDeploymentEventsResponseItemWithId(
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as double,
+        date: identical(date, sdkOmittedValue) ? this.date : date as double,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        info: identical(info, sdkOmittedValue)
+            ? this.info
+            : info as GetDeploymentEventsResponseItemWithIdInfo,
+        level: identical(level, sdkOmittedValue)
+            ? this.level
+            : level as GetDeploymentEventsResponseItemWithIdLevel?,
+        serial:
+            identical(serial, sdkOmittedValue) ? this.serial : serial as String,
+        text: identical(text, sdkOmittedValue) ? this.text : text as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentEventsResponseItemWithIdType,
+      );
 
-  factory GetDeploymentEventsResponseItemWithId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseItemWithId(
-    created: sdkRequired<double>((json['created'] as num?)?.toDouble(), 'created'),
-    date: sdkRequired<double>((json['date'] as num?)?.toDouble(), 'date'),
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    info: sdkRequired<GetDeploymentEventsResponseItemWithIdInfo>(
-      json['info'] != null
-        ? GetDeploymentEventsResponseItemWithIdInfo.fromJson(json['info'] as Map<String, dynamic>)
-        : null,
-      'info',
-    ),
-    level: json['level'] != null ? GetDeploymentEventsResponseItemWithIdLevel.fromJson(json['level'] as String) : null,
-    serial: sdkRequired<String>(json['serial'] as String?, 'serial'),
-    text: json['text'] as String?,
-    type: sdkRequired<GetDeploymentEventsResponseItemWithIdType>(
-      json['type'] != null ? GetDeploymentEventsResponseItemWithIdType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentEventsResponseItemWithId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseItemWithId(
+            created: sdkRequired<double>(
+                (json['created'] as num?)?.toDouble(), 'created'),
+            date:
+                sdkRequired<double>((json['date'] as num?)?.toDouble(), 'date'),
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            info: sdkRequired<GetDeploymentEventsResponseItemWithIdInfo>(
+              json['info'] != null
+                  ? GetDeploymentEventsResponseItemWithIdInfo.fromJson(
+                      json['info'] as Map<String, dynamic>)
+                  : null,
+              'info',
+            ),
+            level: json['level'] != null
+                ? GetDeploymentEventsResponseItemWithIdLevel.fromJson(
+                    json['level'] as String)
+                : null,
+            serial: sdkRequired<String>(json['serial'] as String?, 'serial'),
+            text: json['text'] as String?,
+            type: sdkRequired<GetDeploymentEventsResponseItemWithIdType>(
+              json['type'] != null
+                  ? GetDeploymentEventsResponseItemWithIdType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'created': created,
-    'date': date,
-    'deploymentId': deploymentId,
-    'id': id,
-    'info': info.toJson(),
-    if (level case final value?) 'level': value.toJson(),
-    'serial': serial,
-    if (text case final value?) 'text': value,
-    'type': type.toJson(),
-  };
+        'created': created,
+        'date': date,
+        'deploymentId': deploymentId,
+        'id': id,
+        'info': info.toJson(),
+        if (level case final value?) 'level': value.toJson(),
+        'serial': serial,
+        if (text case final value?) 'text': value,
+        'type': type.toJson(),
+      };
 }
 
-class GetDeploymentEventsResponseItemAliasAssignedAliasError implements SdkJsonModel {
+class GetDeploymentEventsResponseItemAliasAssignedAliasError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetDeploymentEventsResponseItemAliasAssignedAliasError({required this.code, required this.message});
+  const GetDeploymentEventsResponseItemAliasAssignedAliasError(
+      {required this.code, required this.message});
 
   GetDeploymentEventsResponseItemAliasAssignedAliasError Function({
     String code,
@@ -110,25 +137,32 @@ class GetDeploymentEventsResponseItemAliasAssignedAliasError implements SdkJsonM
   GetDeploymentEventsResponseItemAliasAssignedAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseItemAliasAssignedAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetDeploymentEventsResponseItemAliasAssignedAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetDeploymentEventsResponseItemAliasAssignedAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseItemAliasAssignedAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetDeploymentEventsResponseItemAliasAssignedAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseItemAliasAssignedAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class GetDeploymentEventsResponseItemAliasAssignedAliasWarning implements SdkJsonModel {
+class GetDeploymentEventsResponseItemAliasAssignedAliasWarning
+    implements SdkJsonModel {
   final String? action;
   final String code;
   final String? link;
@@ -153,28 +187,36 @@ class GetDeploymentEventsResponseItemAliasAssignedAliasWarning implements SdkJso
     Object? code = sdkOmittedValue,
     Object? link = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseItemAliasAssignedAliasWarning(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String?,
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    link: identical(link, sdkOmittedValue) ? this.link : link as String?,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetDeploymentEventsResponseItemAliasAssignedAliasWarning(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as String?,
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        link: identical(link, sdkOmittedValue) ? this.link : link as String?,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetDeploymentEventsResponseItemAliasAssignedAliasWarning.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseItemAliasAssignedAliasWarning(
-    action: json['action'] as String?,
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    link: json['link'] as String?,
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetDeploymentEventsResponseItemAliasAssignedAliasWarning.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseItemAliasAssignedAliasWarning(
+            action: json['action'] as String?,
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            link: json['link'] as String?,
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value,
-    'code': code,
-    if (link case final value?) 'link': value,
-    'message': message,
-  };
+        if (action case final value?) 'action': value,
+        'code': code,
+        if (link case final value?) 'link': value,
+        'message': message,
+      };
 }
 
 class GetDeploymentEventsResponseItemAliasAssigned implements SdkJsonModel {
@@ -210,47 +252,72 @@ class GetDeploymentEventsResponseItemAliasAssigned implements SdkJsonModel {
     Object? alias = sdkOmittedValue,
     Object? aliasError = sdkOmittedValue,
     Object? aliasWarning = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseItemAliasAssigned(
-    date: identical(date, sdkOmittedValue) ? this.date : date as double,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentEventsResponseItemAliasAssignedType,
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as GetDeploymentEventsResponseItemAliasAssignedAliasError?,
-    aliasWarning: identical(
-      aliasWarning,
-      sdkOmittedValue,
-    ) ? this.aliasWarning : aliasWarning as GetDeploymentEventsResponseItemAliasAssignedAliasWarning?,
-  );
+  }) =>
+      GetDeploymentEventsResponseItemAliasAssigned(
+        date: identical(date, sdkOmittedValue) ? this.date : date as double,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentEventsResponseItemAliasAssignedType,
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError
+                as GetDeploymentEventsResponseItemAliasAssignedAliasError?,
+        aliasWarning: identical(
+          aliasWarning,
+          sdkOmittedValue,
+        )
+            ? this.aliasWarning
+            : aliasWarning
+                as GetDeploymentEventsResponseItemAliasAssignedAliasWarning?,
+      );
 
-  factory GetDeploymentEventsResponseItemAliasAssigned.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseItemAliasAssigned(
-    date: sdkRequired<double>((json['date'] as num?)?.toDouble(), 'date'),
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    type: sdkRequired<GetDeploymentEventsResponseItemAliasAssignedType>(
-      json['type'] != null ? GetDeploymentEventsResponseItemAliasAssignedType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    alias: sdkRequired<List<String>>((json['alias'] as List?)?.map((e) => e as String).toList(), 'alias'),
-    aliasError: json['aliasError'] != null ? GetDeploymentEventsResponseItemAliasAssignedAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasWarning: json['aliasWarning'] != null ? GetDeploymentEventsResponseItemAliasAssignedAliasWarning.fromJson(
-      json['aliasWarning'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetDeploymentEventsResponseItemAliasAssigned.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseItemAliasAssigned(
+            date:
+                sdkRequired<double>((json['date'] as num?)?.toDouble(), 'date'),
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            type: sdkRequired<GetDeploymentEventsResponseItemAliasAssignedType>(
+              json['type'] != null
+                  ? GetDeploymentEventsResponseItemAliasAssignedType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            alias: sdkRequired<List<String>>(
+                (json['alias'] as List?)?.map((e) => e as String).toList(),
+                'alias'),
+            aliasError: json['aliasError'] != null
+                ? GetDeploymentEventsResponseItemAliasAssignedAliasError
+                    .fromJson(json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasWarning: json['aliasWarning'] != null
+                ? GetDeploymentEventsResponseItemAliasAssignedAliasWarning
+                    .fromJson(json['aliasWarning'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'date': date,
-    'deploymentId': deploymentId,
-    'type': type.toJson(),
-    'alias': alias,
-    'aliasError': aliasError?.toJson(),
-    'aliasWarning': aliasWarning?.toJson(),
-  };
+        'date': date,
+        'deploymentId': deploymentId,
+        'type': type.toJson(),
+        'alias': alias,
+        'aliasError': aliasError?.toJson(),
+        'aliasWarning': aliasWarning?.toJson(),
+      };
 }
 
 sealed class GetDeploymentEventsResponseItem extends SdkUnion {
@@ -259,50 +326,64 @@ sealed class GetDeploymentEventsResponseItem extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = GetDeploymentEventsResponseItemWithPayload.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentEventsResponseItemWithPayloadModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDeploymentEventsResponseItemWithPayloadModel(value);
+        }
       } catch (_) {}
       try {
         final value = GetDeploymentEventsResponseItemWithId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentEventsResponseItemWithIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDeploymentEventsResponseItemWithIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = GetDeploymentEventsResponseItemAliasAssigned.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentEventsResponseItemAliasAssignedModel(value); }
+        final value =
+            GetDeploymentEventsResponseItemAliasAssigned.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDeploymentEventsResponseItemAliasAssignedModel(value);
+        }
       } catch (_) {}
     }
     try {
       return GetDeploymentEventsResponseItemWithPayloadModel(
-        GetDeploymentEventsResponseItemWithPayload.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentEventsResponseItemWithPayload.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentEventsResponseItemWithIdModel(
-        GetDeploymentEventsResponseItemWithId.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentEventsResponseItemWithId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentEventsResponseItemAliasAssignedModel(
-        GetDeploymentEventsResponseItemAliasAssigned.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentEventsResponseItemAliasAssigned.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDeploymentEventsResponseItem");
+    throw FormatException(
+        "No variant matched for GetDeploymentEventsResponseItem");
   }
 }
 
-final class GetDeploymentEventsResponseItemWithPayloadModel extends GetDeploymentEventsResponseItem {
+final class GetDeploymentEventsResponseItemWithPayloadModel
+    extends GetDeploymentEventsResponseItem {
   final GetDeploymentEventsResponseItemWithPayload value;
   const GetDeploymentEventsResponseItemWithPayloadModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDeploymentEventsResponseItemWithIdModel extends GetDeploymentEventsResponseItem {
+final class GetDeploymentEventsResponseItemWithIdModel
+    extends GetDeploymentEventsResponseItem {
   final GetDeploymentEventsResponseItemWithId value;
   const GetDeploymentEventsResponseItemWithIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDeploymentEventsResponseItemAliasAssignedModel extends GetDeploymentEventsResponseItem {
+final class GetDeploymentEventsResponseItemAliasAssignedModel
+    extends GetDeploymentEventsResponseItem {
   final GetDeploymentEventsResponseItemAliasAssigned value;
   const GetDeploymentEventsResponseItemAliasAssignedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

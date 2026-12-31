@@ -7,48 +7,64 @@ part of 'registrant_field.dart';
 class RegistrantFieldAcknowledgementRequiredWhenObject implements SdkJsonModel {
   final List<String> valueIn;
 
-  const RegistrantFieldAcknowledgementRequiredWhenObject({required this.valueIn});
+  const RegistrantFieldAcknowledgementRequiredWhenObject(
+      {required this.valueIn});
 
-  RegistrantFieldAcknowledgementRequiredWhenObject Function({List<String> valueIn}) get copyWith => _copyWith;
+  RegistrantFieldAcknowledgementRequiredWhenObject Function(
+      {List<String> valueIn}) get copyWith => _copyWith;
 
   RegistrantFieldAcknowledgementRequiredWhenObject _copyWith(
-    {Object? valueIn = sdkOmittedValue}
-  ) => RegistrantFieldAcknowledgementRequiredWhenObject(
-    valueIn: identical(valueIn, sdkOmittedValue) ? this.valueIn : valueIn as List<String>,
-  );
+          {Object? valueIn = sdkOmittedValue}) =>
+      RegistrantFieldAcknowledgementRequiredWhenObject(
+        valueIn: identical(valueIn, sdkOmittedValue)
+            ? this.valueIn
+            : valueIn as List<String>,
+      );
 
-  factory RegistrantFieldAcknowledgementRequiredWhenObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RegistrantFieldAcknowledgementRequiredWhenObject(
-    valueIn: sdkRequired<List<String>>((json['value_in'] as List?)?.map((e) => e as String).toList(), 'value_in'),
-  ), json);
+  factory RegistrantFieldAcknowledgementRequiredWhenObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RegistrantFieldAcknowledgementRequiredWhenObject(
+            valueIn: sdkRequired<List<String>>(
+                (json['value_in'] as List?)?.map((e) => e as String).toList(),
+                'value_in'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value_in': valueIn,
-  };
+        'value_in': valueIn,
+      };
 }
 
 sealed class RegistrantFieldAcknowledgementRequiredWhen extends SdkUnion {
   const RegistrantFieldAcknowledgementRequiredWhen();
   factory RegistrantFieldAcknowledgementRequiredWhen.fromJson(Object? json) {
-    if (json is String) { return RegistrantFieldAcknowledgementRequiredWhenString(json); }
+    if (json is String) {
+      return RegistrantFieldAcknowledgementRequiredWhenString(json);
+    }
     try {
       return RegistrantFieldAcknowledgementRequiredWhenObjectModel(
-        RegistrantFieldAcknowledgementRequiredWhenObject.fromJson(json as Map<String, dynamic>)
-      );
+          RegistrantFieldAcknowledgementRequiredWhenObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for RegistrantFieldAcknowledgementRequiredWhen");
+    throw FormatException(
+        "No variant matched for RegistrantFieldAcknowledgementRequiredWhen");
   }
 }
 
-final class RegistrantFieldAcknowledgementRequiredWhenString extends RegistrantFieldAcknowledgementRequiredWhen {
+final class RegistrantFieldAcknowledgementRequiredWhenString
+    extends RegistrantFieldAcknowledgementRequiredWhen {
   final String value;
   const RegistrantFieldAcknowledgementRequiredWhenString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class RegistrantFieldAcknowledgementRequiredWhenObjectModel extends RegistrantFieldAcknowledgementRequiredWhen {
+final class RegistrantFieldAcknowledgementRequiredWhenObjectModel
+    extends RegistrantFieldAcknowledgementRequiredWhen {
   final RegistrantFieldAcknowledgementRequiredWhenObject value;
   const RegistrantFieldAcknowledgementRequiredWhenObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

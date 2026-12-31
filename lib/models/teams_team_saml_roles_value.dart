@@ -12,33 +12,42 @@ class TeamSamlRolesValueWithAccessGroupId implements SdkJsonModel {
 
   const TeamSamlRolesValueWithAccessGroupId({required this.accessGroupId});
 
-  TeamSamlRolesValueWithAccessGroupId Function({String accessGroupId}) get copyWith => _copyWith;
+  TeamSamlRolesValueWithAccessGroupId Function({String accessGroupId})
+      get copyWith => _copyWith;
 
   TeamSamlRolesValueWithAccessGroupId _copyWith(
-    {Object? accessGroupId = sdkOmittedValue}
-  ) => TeamSamlRolesValueWithAccessGroupId(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-  );
+          {Object? accessGroupId = sdkOmittedValue}) =>
+      TeamSamlRolesValueWithAccessGroupId(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+      );
 
-  factory TeamSamlRolesValueWithAccessGroupId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamSamlRolesValueWithAccessGroupId(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-  ), json);
+  factory TeamSamlRolesValueWithAccessGroupId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamSamlRolesValueWithAccessGroupId(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-  };
+        'accessGroupId': accessGroupId,
+      };
 }
 
 /// When "Directory Sync" is configured, this object contains a mapping of which Directory Group (by ID) should be
 /// assigned to which Vercel Team roles and permissions, or an access group. Bare team roles are deprecated in favor of
 /// DirectorySyncRolesMapping.
 class TeamSamlRolesValueWithTeamRoles implements SdkJsonModel {
-  final List<TeamSamlRolesValueWithTeamRolesTeamPermissionsItem>? teamPermissions;
+  final List<TeamSamlRolesValueWithTeamRolesTeamPermissionsItem>?
+      teamPermissions;
   final List<TeamSamlRolesValueWithTeamRolesTeamRolesItem> teamRoles;
 
-  const TeamSamlRolesValueWithTeamRoles({this.teamPermissions, required this.teamRoles});
+  const TeamSamlRolesValueWithTeamRoles(
+      {this.teamPermissions, required this.teamRoles});
 
   TeamSamlRolesValueWithTeamRoles Function({
     List<TeamSamlRolesValueWithTeamRolesTeamPermissionsItem>? teamPermissions,
@@ -48,35 +57,49 @@ class TeamSamlRolesValueWithTeamRoles implements SdkJsonModel {
   TeamSamlRolesValueWithTeamRoles _copyWith({
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
-  }) => TeamSamlRolesValueWithTeamRoles(
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<TeamSamlRolesValueWithTeamRolesTeamPermissionsItem>?,
-    teamRoles: identical(
-      teamRoles,
-      sdkOmittedValue,
-    ) ? this.teamRoles : teamRoles as List<TeamSamlRolesValueWithTeamRolesTeamRolesItem>,
-  );
+  }) =>
+      TeamSamlRolesValueWithTeamRoles(
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions
+                as List<TeamSamlRolesValueWithTeamRolesTeamPermissionsItem>?,
+        teamRoles: identical(
+          teamRoles,
+          sdkOmittedValue,
+        )
+            ? this.teamRoles
+            : teamRoles as List<TeamSamlRolesValueWithTeamRolesTeamRolesItem>,
+      );
 
   factory TeamSamlRolesValueWithTeamRoles.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamSamlRolesValueWithTeamRoles(
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => TeamSamlRolesValueWithTeamRolesTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    teamRoles: sdkRequired<List<TeamSamlRolesValueWithTeamRolesTeamRolesItem>>(
-      (json['teamRoles'] as List?)?.map(
-        (e) => TeamSamlRolesValueWithTeamRolesTeamRolesItem.fromJson(e as String)
-      ).toList(),
-      'teamRoles',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          TeamSamlRolesValueWithTeamRoles(
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) =>
+                    TeamSamlRolesValueWithTeamRolesTeamPermissionsItem.fromJson(
+                        e as String))
+                .toList(),
+            teamRoles:
+                sdkRequired<List<TeamSamlRolesValueWithTeamRolesTeamRolesItem>>(
+              (json['teamRoles'] as List?)
+                  ?.map((e) =>
+                      TeamSamlRolesValueWithTeamRolesTeamRolesItem.fromJson(
+                          e as String))
+                  .toList(),
+              'teamRoles',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    'teamRoles': teamRoles.map((item) => item.toJson()).toList(),
-  };
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        'teamRoles': teamRoles.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class TeamSamlRolesValue extends SdkUnion {
@@ -85,40 +108,52 @@ sealed class TeamSamlRolesValue extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = TeamSamlRolesValueWithAccessGroupId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TeamSamlRolesValueWithAccessGroupIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TeamSamlRolesValueWithAccessGroupIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = TeamSamlRolesValueWithTeamRoles.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TeamSamlRolesValueWith(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TeamSamlRolesValueWith(value);
+        }
       } catch (_) {}
     }
     try {
       return TeamSamlRolesValueWithAccessGroupIdModel(
-        TeamSamlRolesValueWithAccessGroupId.fromJson(json as Map<String, dynamic>)
-      );
+          TeamSamlRolesValueWithAccessGroupId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return TeamSamlRolesValueWith(TeamSamlRolesValueWithTeamRoles.fromJson(json as Map<String, dynamic>));
+      return TeamSamlRolesValueWith(TeamSamlRolesValueWithTeamRoles.fromJson(
+          json as Map<String, dynamic>));
     } catch (_) {}
-    try { return TeamSamlRolesValuePresetModel(TeamSamlRolesValuePreset.fromJson(json as String)); } catch (_) {}
+    try {
+      return TeamSamlRolesValuePresetModel(
+          TeamSamlRolesValuePreset.fromJson(json as String));
+    } catch (_) {}
     throw FormatException("No variant matched for TeamSamlRolesValue");
   }
 }
 
-final class TeamSamlRolesValueWithAccessGroupIdModel extends TeamSamlRolesValue {
+final class TeamSamlRolesValueWithAccessGroupIdModel
+    extends TeamSamlRolesValue {
   final TeamSamlRolesValueWithAccessGroupId value;
   const TeamSamlRolesValueWithAccessGroupIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class TeamSamlRolesValueWith extends TeamSamlRolesValue {
   final TeamSamlRolesValueWithTeamRoles value;
   const TeamSamlRolesValueWith(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class TeamSamlRolesValuePresetModel extends TeamSamlRolesValue {
   final TeamSamlRolesValuePreset value;
   const TeamSamlRolesValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

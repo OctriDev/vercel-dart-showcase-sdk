@@ -4,7 +4,8 @@
 part of 'project_routes_edit.dart';
 
 // project_routes_edit domain models
-class EditRouteResponseRouteRouteHasItemHostValueObject implements SdkJsonModel {
+class EditRouteResponseRouteRouteHasItemHostValueObject
+    implements SdkJsonModel {
   final EditRouteResponseRouteRouteHasItemHostValueObjectEq? eq;
   final double? gt;
   final double? gte;
@@ -57,72 +58,90 @@ class EditRouteResponseRouteRouteHasItemHostValueObject implements SdkJsonModel 
     Object? pre = sdkOmittedValue,
     Object? re = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => EditRouteResponseRouteRouteHasItemHostValueObject(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as EditRouteResponseRouteRouteHasItemHostValueObjectEq?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    re: identical(re, sdkOmittedValue) ? this.re : re as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+      EditRouteResponseRouteRouteHasItemHostValueObject(
+        eq: identical(eq, sdkOmittedValue)
+            ? this.eq
+            : eq as EditRouteResponseRouteRouteHasItemHostValueObjectEq?,
+        gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+        gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+        inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
+        lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+        lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+        neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+        ninc: identical(ninc, sdkOmittedValue)
+            ? this.ninc
+            : ninc as List<String>?,
+        pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+        re: identical(re, sdkOmittedValue) ? this.re : re as String?,
+        suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+      );
 
-  factory EditRouteResponseRouteRouteHasItemHostValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteResponseRouteRouteHasItemHostValueObject(
-    eq: json['eq'] != null ? EditRouteResponseRouteRouteHasItemHostValueObjectEq.fromJson(json['eq']) : null,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    re: json['re'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory EditRouteResponseRouteRouteHasItemHostValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteResponseRouteRouteHasItemHostValueObject(
+            eq: json['eq'] != null
+                ? EditRouteResponseRouteRouteHasItemHostValueObjectEq.fromJson(
+                    json['eq'])
+                : null,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            re: json['re'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value.toJson(),
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (re case final value?) 're': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value.toJson(),
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (re case final value?) 're': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
 sealed class EditRouteResponseRouteRouteHasItemHostValue extends SdkUnion {
   const EditRouteResponseRouteRouteHasItemHostValue();
   factory EditRouteResponseRouteRouteHasItemHostValue.fromJson(Object? json) {
-    if (json is String) { return EditRouteResponseRouteRouteHasItemHostValueString(json); }
+    if (json is String) {
+      return EditRouteResponseRouteRouteHasItemHostValueString(json);
+    }
     try {
       return EditRouteResponseRouteRouteHasItemHostValueObjectModel(
-        EditRouteResponseRouteRouteHasItemHostValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          EditRouteResponseRouteRouteHasItemHostValueObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for EditRouteResponseRouteRouteHasItemHostValue");
+    throw FormatException(
+        "No variant matched for EditRouteResponseRouteRouteHasItemHostValue");
   }
 }
 
-final class EditRouteResponseRouteRouteHasItemHostValueString extends EditRouteResponseRouteRouteHasItemHostValue {
+final class EditRouteResponseRouteRouteHasItemHostValueString
+    extends EditRouteResponseRouteRouteHasItemHostValue {
   final String value;
   const EditRouteResponseRouteRouteHasItemHostValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class EditRouteResponseRouteRouteHasItemHostValueObjectModel extends EditRouteResponseRouteRouteHasItemHostValue {
+final class EditRouteResponseRouteRouteHasItemHostValueObjectModel
+    extends EditRouteResponseRouteRouteHasItemHostValue {
   final EditRouteResponseRouteRouteHasItemHostValueObject value;
   const EditRouteResponseRouteRouteHasItemHostValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

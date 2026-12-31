@@ -5,36 +5,44 @@ part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
 final class CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRef value;
-  const CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGitlabWithRefModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGitlabWithRef value;
   const CreateDeploymentResponseLambdasGitSourceGitlabWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceBitbucketWithRefModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceBitbucketWithRef value;
-  const CreateDeploymentResponseLambdasGitSourceBitbucketWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceBitbucketWithRefModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceVercelWithOrgModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceVercelWithOrg value;
   const CreateDeploymentResponseLambdasGitSourceVercelWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner value;
-  const CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -15,40 +15,41 @@ import '../types.dart';
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<UpdateAttackChallengeModeResponse>
-    updateAttackChallengeMode(ClientConfig config,
-        {required UpdateAttackChallengeModeBody body,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<UpdateAttackChallengeModeResponse> updateAttackChallengeMode(
+    ClientConfig config,
+    {required UpdateAttackChallengeModeBody body,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateAttackChallengeModeResponse>(
           'POST', '/v1/security/attack-mode',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: body,
           operationId: 'updateAttackChallengeMode',
-          fromJsonRaw: (value) => UpdateAttackChallengeModeResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateAttackChallengeModeResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the active and draft firewall configurations for a project, along with its configuration versions. Use
 /// this operation to inspect the current WAF settings and review available versions before changing or activating a
 /// configuration.
 ///
 /// Lists WAF configs for a project
-Future<GetSecurityFirewallConfigResponse> getSecurityFirewallConfig(ClientConfig config,
+Future<GetSecurityFirewallConfigResponse> getSecurityFirewallConfig(
+    ClientConfig config,
     {RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetSecurityFirewallConfigResponse>(
           'GET', '/v1/security/firewall/config',
           config: config,
           operationId: 'getSecurityFirewallConfig',
-          fromJsonRaw: (value) => GetSecurityFirewallConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetSecurityFirewallConfigResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Replaces the firewall configuration for a project, creating a configuration if one does not already exist. Supply
 /// `firewallEnabled` and any firewall settings you want applied, including rules, rulesets, IP rules, or managed rules.
@@ -87,11 +88,11 @@ Future<PutFirewallConfigResponse> putFirewallConfig(ClientConfig config,
             'logHeaders': SdkUtils.optional(logHeaders)
           },
           operationId: 'putFirewallConfig',
-          fromJsonRaw: (value) => PutFirewallConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              PutFirewallConfigResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates an existing firewall configuration by applying configuration changes. Supply the appropriate action and
 /// values for each change; the accepted body uses action-specific shapes for firewall settings and rulesets.
@@ -117,7 +118,6 @@ Future<Map<String, dynamic>> updateFirewallConfig(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a specific firewall configuration version for a project. Use `configVersion` to select the version to
 /// inspect; the deployed version is identified as `active`.
 ///
@@ -132,17 +132,18 @@ Future<GetFirewallConfigResponse> getFirewallConfig(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetFirewallConfigResponse>('GET',
+  return (await sdkRequest<GetFirewallConfigResponse>(
+          'GET',
           '/v1/security/firewall/config'
-'/${SdkUtils.pathSegment('configVersion', configVersion)}',
+              '/${SdkUtils.pathSegment('configVersion', configVersion)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getFirewallConfig',
-          fromJsonRaw: (value) => GetFirewallConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetFirewallConfigResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a firewall configuration version. Supply `configVersion` to identify the version to remove; use this
 /// operation when that version should no longer be available.
@@ -152,9 +153,10 @@ Future<GetFirewallConfigResponse> getFirewallConfig(ClientConfig config,
 /// [configVersion] The deployed configVersion for the firewall configuration
 Future<void> deleteSecurityFirewallConfigByConfigVersion(ClientConfig config,
     {required String configVersion, RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/security/firewall/config'
-'/${SdkUtils.pathSegment('configVersion', configVersion)}',
+              '/${SdkUtils.pathSegment('configVersion', configVersion)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'deleteSecurityFirewallConfigByConfigVersion',
@@ -162,26 +164,28 @@ Future<void> deleteSecurityFirewallConfigByConfigVersion(ClientConfig config,
       .data;
 }
 
-
 /// Triggers activation of a draft firewall configuration version. Supply `configVersion` to select the draft to
 /// promote; the response contains the activated configuration.
 ///
 /// Promotes a draft WAF config to an active config
 ///
 /// [configVersion] The deployed configVersion for the firewall configuration
-Future<CreateSecurityFirewallConfigByConfigVersionActivateResponse> createSecurityFirewallConfigByConfigVersionActivate(
-  ClientConfig config,
-      {required String configVersion, RequestOptions? requestOptions}) async {
-    return (await sdkRequest<CreateSecurityFirewallConfigByConfigVersionActivateResponse>('POST',
-            '/v1/security/firewall/config'
-  '/${SdkUtils.pathSegment('configVersion', configVersion)}/activate',
-            config: config,
-            operationId: 'createSecurityFirewallConfigByConfigVersionActivate',
-            fromJsonRaw: (value) => CreateSecurityFirewallConfigByConfigVersionActivateResponse.fromJson(value as Map<String, dynamic>),
-            options: requestOptions))
-        .data;
-  }
-
+Future<CreateSecurityFirewallConfigByConfigVersionActivateResponse>
+    createSecurityFirewallConfigByConfigVersionActivate(ClientConfig config,
+        {required String configVersion, RequestOptions? requestOptions}) async {
+  return (await sdkRequest<
+              CreateSecurityFirewallConfigByConfigVersionActivateResponse>(
+          'POST',
+          '/v1/security/firewall/config'
+              '/${SdkUtils.pathSegment('configVersion', configVersion)}/activate',
+          config: config,
+          operationId: 'createSecurityFirewallConfigByConfigVersionActivate',
+          fromJsonRaw: (value) =>
+              CreateSecurityFirewallConfigByConfigVersionActivateResponse
+                  .fromJson(value as Map<String, dynamic>),
+          options: requestOptions))
+      .data;
+}
 
 /// Retrieves recent active attack data for a project. Use `since` to set the lookback period in days; it defaults to
 /// one day when omitted.
@@ -214,7 +218,6 @@ Future<GetActiveAttackStatusResponse> getActiveAttackStatus(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists system bypass rules configured for a project. Filter the results with `sourceIp`, `domain`, or `projectScope`,
 /// and use `offset` and `limit` to page through matching rules.
@@ -265,11 +268,11 @@ Future<GetBypassIpResponse> getBypassIp(ClientConfig config,
             'slug': slug
           },
           operationId: 'getBypassIp',
-          fromJsonRaw: (value) => GetBypassIpResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetBypassIpResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a system bypass rule for a project. Supply either `domain` to scope the rule to a domain or `projectScope`
 /// to apply it across project domains; you can also set a source IP, expiry, and note.
@@ -318,7 +321,6 @@ Future<AddBypassIpResponse> addBypassIp(ClientConfig config,
       .data;
 }
 
-
 /// Deletes system bypass rules for a project. Specify either `domain` or `projectScope` to identify the scope of the
 /// rules to remove, and optionally narrow the selection with source details.
 ///
@@ -356,11 +358,11 @@ Future<RemoveBypassIpResponse> removeBypassIp(ClientConfig config,
             'note': SdkUtils.optional(note)
           },
           operationId: 'removeBypassIp',
-          fromJsonRaw: (value) => RemoveBypassIpResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              RemoveBypassIpResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists conditional firewall bypass rules for a project. Use `projectId` to select the project and optionally filter
 /// by `slug` or `domain`; `limit` and `offset` control the returned results. The response includes the rules and may
@@ -401,22 +403,22 @@ Future<GetConditionalBypassResponse> getConditionalBypass(ClientConfig config,
       .data;
 }
 
-
 /// Creates a conditional firewall bypass rule for a project domain. Provide the domain and a `conditionGroup`
 /// containing the conditions that determine when the bypass applies. You can add an optional note to describe the rule.
 ///
 /// Create a conditional firewall bypass rule for a project domain.
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
-Future<CreateConditionalBypassResponse>
-    createConditionalBypass(ClientConfig config,
-        {required String projectId,
-        required String domain,
-        required List<CreateConditionalBypassRequestBodyConditionGroupItem> conditionGroup,
-        String? slug,
-        String? teamId,
-        String? note,
-        RequestOptions? requestOptions}) async {
+Future<CreateConditionalBypassResponse> createConditionalBypass(
+    ClientConfig config,
+    {required String projectId,
+    required String domain,
+    required List<CreateConditionalBypassRequestBodyConditionGroupItem>
+        conditionGroup,
+    String? slug,
+    String? teamId,
+    String? note,
+    RequestOptions? requestOptions}) async {
   validateItems('conditionGroup', conditionGroup, min: 1, max: 25);
   if (note != null) {
     validateLength('note', note, max: 500);
@@ -432,11 +434,11 @@ Future<CreateConditionalBypassResponse>
             'note': SdkUtils.optional(note)
           },
           operationId: 'createConditionalBypass',
-          fromJsonRaw: (value) => CreateConditionalBypassResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateConditionalBypassResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a conditional firewall bypass rule for a project domain. Specify the project with `projectId` and the rule's
 /// domain with `domain`. You can use `slug` or `teamId` to perform the request in a team context.
@@ -444,13 +446,13 @@ Future<CreateConditionalBypassResponse>
 /// Delete a conditional firewall bypass rule from a project domain.
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
-Future<DeleteConditionalBypassResponse>
-    deleteConditionalBypass(ClientConfig config,
-        {required String projectId,
-        required String domain,
-        String? slug,
-        String? teamId,
-        RequestOptions? requestOptions}) async {
+Future<DeleteConditionalBypassResponse> deleteConditionalBypass(
+    ClientConfig config,
+    {required String projectId,
+    required String domain,
+    String? slug,
+    String? teamId,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<DeleteConditionalBypassResponse>(
           'DELETE', '/v1/security/firewall/bypass/rules',
           config: config,
@@ -461,11 +463,11 @@ Future<DeleteConditionalBypassResponse>
             'teamId': teamId
           },
           operationId: 'deleteConditionalBypass',
-          fromJsonRaw: (value) => DeleteConditionalBypassResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => DeleteConditionalBypassResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists firewall actions for a project, with optional filters for time, host, IP address, activity, action, and rule.
 /// Filters are combined across parameters and matched as alternatives within repeated parameters; use the returned
@@ -483,24 +485,24 @@ Future<DeleteConditionalBypassResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetSecurityFirewallEventsResponse>
-    getSecurityFirewallEvents(ClientConfig config,
-        {required String projectId,
-        GetSecurityFirewallEventsSort? sort,
-        double? limit,
-        String? cursor,
-        double? startTimestamp,
-        double? endTimestamp,
-        String? hosts,
-        List<String>? ip,
-        bool? isActive,
-        List<GetSecurityFirewallEventsAction>? action,
-        List<GetSecurityFirewallEventsActionType>? actionType,
-        GetSecurityFirewallEventsRuleKind? ruleKind,
-        List<String>? ruleId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetSecurityFirewallEventsResponse> getSecurityFirewallEvents(
+    ClientConfig config,
+    {required String projectId,
+    GetSecurityFirewallEventsSort? sort,
+    double? limit,
+    String? cursor,
+    double? startTimestamp,
+    double? endTimestamp,
+    String? hosts,
+    List<String>? ip,
+    bool? isActive,
+    List<GetSecurityFirewallEventsAction>? action,
+    List<GetSecurityFirewallEventsActionType>? actionType,
+    GetSecurityFirewallEventsRuleKind? ruleKind,
+    List<String>? ruleId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1, max: 5000);
   }
@@ -541,11 +543,11 @@ Future<GetSecurityFirewallEventsResponse>
             'slug': slug
           },
           operationId: 'getSecurityFirewallEvents',
-          fromJsonRaw: (value) => GetSecurityFirewallEventsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetSecurityFirewallEventsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Returns aggregate counts for firewall actions matching the specified project and filters, without returning
 /// individual action rows. The counts represent policies, including policies that matched no requests. Use the same
@@ -605,11 +607,12 @@ Future<GetSecurityFirewallEventsSummaryResponse>
             'slug': slug
           },
           operationId: 'getSecurityFirewallEventsSummary',
-          fromJsonRaw: (value) => GetSecurityFirewallEventsSummaryResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetSecurityFirewallEventsSummaryResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Generates a firewall rule from a natural-language description for the selected project or team context. Use
 /// `projectId`, `teamId`, or `slug` to scope the request, then inspect the returned `rule` or `error`.
@@ -628,7 +631,8 @@ Future<GenerateFirewallRuleResponse> generateFirewallRule(ClientConfig config,
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'generateFirewallRule',
-          fromJsonRaw: (value) => GenerateFirewallRuleResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GenerateFirewallRuleResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

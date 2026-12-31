@@ -10,20 +10,29 @@ class ArtifactQueryRequestBody implements SdkJsonModel {
 
   const ArtifactQueryRequestBody({required this.hashes});
 
-  ArtifactQueryRequestBody Function({List<String> hashes}) get copyWith => _copyWith;
+  ArtifactQueryRequestBody Function({List<String> hashes}) get copyWith =>
+      _copyWith;
 
-  ArtifactQueryRequestBody _copyWith({Object? hashes = sdkOmittedValue}) => ArtifactQueryRequestBody(
-    hashes: identical(hashes, sdkOmittedValue) ? this.hashes : hashes as List<String>,
-  );
+  ArtifactQueryRequestBody _copyWith({Object? hashes = sdkOmittedValue}) =>
+      ArtifactQueryRequestBody(
+        hashes: identical(hashes, sdkOmittedValue)
+            ? this.hashes
+            : hashes as List<String>,
+      );
 
-  factory ArtifactQueryRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ArtifactQueryRequestBody(
-    hashes: sdkRequired<List<String>>((json['hashes'] as List?)?.map((e) => e as String).toList(), 'hashes'),
-  ), json);
+  factory ArtifactQueryRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ArtifactQueryRequestBody(
+            hashes: sdkRequired<List<String>>(
+                (json['hashes'] as List?)?.map((e) => e as String).toList(),
+                'hashes'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'hashes': hashes,
-  };
+        'hashes': hashes,
+      };
 }
 
 class DeleteAllArtifactsResponse implements SdkJsonModel {
@@ -31,57 +40,81 @@ class DeleteAllArtifactsResponse implements SdkJsonModel {
 
   const DeleteAllArtifactsResponse({required this.deletedCount});
 
-  DeleteAllArtifactsResponse Function({double deletedCount}) get copyWith => _copyWith;
+  DeleteAllArtifactsResponse Function({double deletedCount}) get copyWith =>
+      _copyWith;
 
-  DeleteAllArtifactsResponse _copyWith({Object? deletedCount = sdkOmittedValue}) => DeleteAllArtifactsResponse(
-    deletedCount: identical(deletedCount, sdkOmittedValue) ? this.deletedCount : deletedCount as double,
-  );
+  DeleteAllArtifactsResponse _copyWith(
+          {Object? deletedCount = sdkOmittedValue}) =>
+      DeleteAllArtifactsResponse(
+        deletedCount: identical(deletedCount, sdkOmittedValue)
+            ? this.deletedCount
+            : deletedCount as double,
+      );
 
-  factory DeleteAllArtifactsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteAllArtifactsResponse(
-    deletedCount: sdkRequired<double>((json['deletedCount'] as num?)?.toDouble(), 'deletedCount'),
-  ), json);
+  factory DeleteAllArtifactsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteAllArtifactsResponse(
+            deletedCount: sdkRequired<double>(
+                (json['deletedCount'] as num?)?.toDouble(), 'deletedCount'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deletedCount': deletedCount,
-  };
+        'deletedCount': deletedCount,
+      };
 }
 
 /// Extension of the base schema for Focus charges. Includes pricing information for all customers.
 class ListBillingChargesResponse implements SdkJsonModel {
   /// Charge amount serving as the basis for invoicing
   final double billedCost;
+
   /// Currency used for billing (ISO 4217)
   final ListBillingChargesResponseBillingCurrency billingCurrency;
+
   /// Classification of the charge
   final ListBillingChargesResponseChargeCategory chargeCategory;
+
   /// Exclusive end of the charge period (ISO 8601 UTC) - Required in v1.3
   final String chargePeriodEnd;
+
   /// Inclusive start of the charge period (ISO 8601 UTC)
   final String chargePeriodStart;
+
   /// Volume of resource consumed. Null when a charge does not involve measurable consumption quantity.
   final double? consumedQuantity;
+
   /// Unit of measurement for consumed quantity. Null when the charge is not measured in units.
   final String? consumedUnit;
+
   /// Amortized cost representation including discounts, pre-commitment credit purchase amount, etc.
   final double effectiveCost;
+
   /// Pricing model used for the charge.
   final ListBillingChargesResponsePricingCategory pricingCategory;
   final ListBillingChargesResponsePricingCurrency pricingCurrency;
   final double pricingQuantity;
   final String pricingUnit;
+
   /// Provider-assigned region identifier
   final String? regionId;
+
   /// Display name for the region
   final String? regionName;
+
   /// High-level category of the service
   final ListBillingChargesResponseServiceCategory? serviceCategory;
+
   /// Display name for the service/product
   final String serviceName;
+
   /// Entity making the resource/service available for purchase (v1.3)
   final String serviceProviderName;
+
   /// Stable identifier for the charged product or item
   final String skuId;
+
   /// Charge metadata including the Vercel ProjectId and ProjectName information
   final Map<String, String> tags;
 
@@ -149,123 +182,183 @@ class ListBillingChargesResponse implements SdkJsonModel {
     Object? serviceProviderName = sdkOmittedValue,
     Object? skuId = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
-  }) => ListBillingChargesResponse(
-    billedCost: identical(billedCost, sdkOmittedValue) ? this.billedCost : billedCost as double,
-    billingCurrency: identical(
-      billingCurrency,
-      sdkOmittedValue,
-    ) ? this.billingCurrency : billingCurrency as ListBillingChargesResponseBillingCurrency,
-    chargeCategory: identical(
-      chargeCategory,
-      sdkOmittedValue,
-    ) ? this.chargeCategory : chargeCategory as ListBillingChargesResponseChargeCategory,
-    chargePeriodEnd: identical(chargePeriodEnd, sdkOmittedValue) ? this.chargePeriodEnd : chargePeriodEnd as String,
-    chargePeriodStart: identical(
-      chargePeriodStart,
-      sdkOmittedValue,
-    ) ? this.chargePeriodStart : chargePeriodStart as String,
-    consumedQuantity: identical(
-      consumedQuantity,
-      sdkOmittedValue,
-    ) ? this.consumedQuantity : consumedQuantity as double?,
-    consumedUnit: identical(consumedUnit, sdkOmittedValue) ? this.consumedUnit : consumedUnit as String?,
-    effectiveCost: identical(effectiveCost, sdkOmittedValue) ? this.effectiveCost : effectiveCost as double,
-    pricingCategory: identical(
-      pricingCategory,
-      sdkOmittedValue,
-    ) ? this.pricingCategory : pricingCategory as ListBillingChargesResponsePricingCategory,
-    pricingCurrency: identical(
-      pricingCurrency,
-      sdkOmittedValue,
-    ) ? this.pricingCurrency : pricingCurrency as ListBillingChargesResponsePricingCurrency,
-    pricingQuantity: identical(pricingQuantity, sdkOmittedValue) ? this.pricingQuantity : pricingQuantity as double,
-    pricingUnit: identical(pricingUnit, sdkOmittedValue) ? this.pricingUnit : pricingUnit as String,
-    regionId: identical(regionId, sdkOmittedValue) ? this.regionId : regionId as String?,
-    regionName: identical(regionName, sdkOmittedValue) ? this.regionName : regionName as String?,
-    serviceCategory: identical(
-      serviceCategory,
-      sdkOmittedValue,
-    ) ? this.serviceCategory : serviceCategory as ListBillingChargesResponseServiceCategory?,
-    serviceName: identical(serviceName, sdkOmittedValue) ? this.serviceName : serviceName as String,
-    serviceProviderName: identical(
-      serviceProviderName,
-      sdkOmittedValue,
-    ) ? this.serviceProviderName : serviceProviderName as String,
-    skuId: identical(skuId, sdkOmittedValue) ? this.skuId : skuId as String,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as Map<String, String>,
-  );
+  }) =>
+      ListBillingChargesResponse(
+        billedCost: identical(billedCost, sdkOmittedValue)
+            ? this.billedCost
+            : billedCost as double,
+        billingCurrency: identical(
+          billingCurrency,
+          sdkOmittedValue,
+        )
+            ? this.billingCurrency
+            : billingCurrency as ListBillingChargesResponseBillingCurrency,
+        chargeCategory: identical(
+          chargeCategory,
+          sdkOmittedValue,
+        )
+            ? this.chargeCategory
+            : chargeCategory as ListBillingChargesResponseChargeCategory,
+        chargePeriodEnd: identical(chargePeriodEnd, sdkOmittedValue)
+            ? this.chargePeriodEnd
+            : chargePeriodEnd as String,
+        chargePeriodStart: identical(
+          chargePeriodStart,
+          sdkOmittedValue,
+        )
+            ? this.chargePeriodStart
+            : chargePeriodStart as String,
+        consumedQuantity: identical(
+          consumedQuantity,
+          sdkOmittedValue,
+        )
+            ? this.consumedQuantity
+            : consumedQuantity as double?,
+        consumedUnit: identical(consumedUnit, sdkOmittedValue)
+            ? this.consumedUnit
+            : consumedUnit as String?,
+        effectiveCost: identical(effectiveCost, sdkOmittedValue)
+            ? this.effectiveCost
+            : effectiveCost as double,
+        pricingCategory: identical(
+          pricingCategory,
+          sdkOmittedValue,
+        )
+            ? this.pricingCategory
+            : pricingCategory as ListBillingChargesResponsePricingCategory,
+        pricingCurrency: identical(
+          pricingCurrency,
+          sdkOmittedValue,
+        )
+            ? this.pricingCurrency
+            : pricingCurrency as ListBillingChargesResponsePricingCurrency,
+        pricingQuantity: identical(pricingQuantity, sdkOmittedValue)
+            ? this.pricingQuantity
+            : pricingQuantity as double,
+        pricingUnit: identical(pricingUnit, sdkOmittedValue)
+            ? this.pricingUnit
+            : pricingUnit as String,
+        regionId: identical(regionId, sdkOmittedValue)
+            ? this.regionId
+            : regionId as String?,
+        regionName: identical(regionName, sdkOmittedValue)
+            ? this.regionName
+            : regionName as String?,
+        serviceCategory: identical(
+          serviceCategory,
+          sdkOmittedValue,
+        )
+            ? this.serviceCategory
+            : serviceCategory as ListBillingChargesResponseServiceCategory?,
+        serviceName: identical(serviceName, sdkOmittedValue)
+            ? this.serviceName
+            : serviceName as String,
+        serviceProviderName: identical(
+          serviceProviderName,
+          sdkOmittedValue,
+        )
+            ? this.serviceProviderName
+            : serviceProviderName as String,
+        skuId: identical(skuId, sdkOmittedValue) ? this.skuId : skuId as String,
+        tags: identical(tags, sdkOmittedValue)
+            ? this.tags
+            : tags as Map<String, String>,
+      );
 
-  factory ListBillingChargesResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListBillingChargesResponse(
-    billedCost: sdkRequired<double>((json['BilledCost'] as num?)?.toDouble(), 'BilledCost'),
-    billingCurrency: sdkRequired<ListBillingChargesResponseBillingCurrency>(
-      json['BillingCurrency'] != null
-        ? ListBillingChargesResponseBillingCurrency.fromJson(json['BillingCurrency'] as String)
-        : null,
-      'BillingCurrency',
-    ),
-    chargeCategory: sdkRequired<ListBillingChargesResponseChargeCategory>(
-      json['ChargeCategory'] != null
-        ? ListBillingChargesResponseChargeCategory.fromJson(json['ChargeCategory'] as String)
-        : null,
-      'ChargeCategory',
-    ),
-    chargePeriodEnd: sdkRequired<String>(json['ChargePeriodEnd'] as String?, 'ChargePeriodEnd'),
-    chargePeriodStart: sdkRequired<String>(json['ChargePeriodStart'] as String?, 'ChargePeriodStart'),
-    consumedQuantity: (json['ConsumedQuantity'] as num?)?.toDouble(),
-    consumedUnit: json['ConsumedUnit'] as String?,
-    effectiveCost: sdkRequired<double>((json['EffectiveCost'] as num?)?.toDouble(), 'EffectiveCost'),
-    pricingCategory: sdkRequired<ListBillingChargesResponsePricingCategory>(
-      json['PricingCategory'] != null
-        ? ListBillingChargesResponsePricingCategory.fromJson(json['PricingCategory'] as String)
-        : null,
-      'PricingCategory',
-    ),
-    pricingCurrency: sdkRequired<ListBillingChargesResponsePricingCurrency>(
-      json['PricingCurrency'] != null
-        ? ListBillingChargesResponsePricingCurrency.fromJson(json['PricingCurrency'] as String)
-        : null,
-      'PricingCurrency',
-    ),
-    pricingQuantity: sdkRequired<double>((json['PricingQuantity'] as num?)?.toDouble(), 'PricingQuantity'),
-    pricingUnit: sdkRequired<String>(json['PricingUnit'] as String?, 'PricingUnit'),
-    regionId: json['RegionId'] as String?,
-    regionName: json['RegionName'] as String?,
-    serviceCategory: json['ServiceCategory'] != null
-      ? ListBillingChargesResponseServiceCategory.fromJson(json['ServiceCategory'] as String)
-      : null,
-    serviceName: sdkRequired<String>(json['ServiceName'] as String?, 'ServiceName'),
-    serviceProviderName: sdkRequired<String>(json['ServiceProviderName'] as String?, 'ServiceProviderName'),
-    skuId: sdkRequired<String>(json['SkuId'] as String?, 'SkuId'),
-    tags: sdkRequired<Map<String, String>>(
-      json['Tags'] == null ? null : Map<String, dynamic>.from(json['Tags'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'Tags',
-    ),
-  ), json);
+  factory ListBillingChargesResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListBillingChargesResponse(
+            billedCost: sdkRequired<double>(
+                (json['BilledCost'] as num?)?.toDouble(), 'BilledCost'),
+            billingCurrency:
+                sdkRequired<ListBillingChargesResponseBillingCurrency>(
+              json['BillingCurrency'] != null
+                  ? ListBillingChargesResponseBillingCurrency.fromJson(
+                      json['BillingCurrency'] as String)
+                  : null,
+              'BillingCurrency',
+            ),
+            chargeCategory:
+                sdkRequired<ListBillingChargesResponseChargeCategory>(
+              json['ChargeCategory'] != null
+                  ? ListBillingChargesResponseChargeCategory.fromJson(
+                      json['ChargeCategory'] as String)
+                  : null,
+              'ChargeCategory',
+            ),
+            chargePeriodEnd: sdkRequired<String>(
+                json['ChargePeriodEnd'] as String?, 'ChargePeriodEnd'),
+            chargePeriodStart: sdkRequired<String>(
+                json['ChargePeriodStart'] as String?, 'ChargePeriodStart'),
+            consumedQuantity: (json['ConsumedQuantity'] as num?)?.toDouble(),
+            consumedUnit: json['ConsumedUnit'] as String?,
+            effectiveCost: sdkRequired<double>(
+                (json['EffectiveCost'] as num?)?.toDouble(), 'EffectiveCost'),
+            pricingCategory:
+                sdkRequired<ListBillingChargesResponsePricingCategory>(
+              json['PricingCategory'] != null
+                  ? ListBillingChargesResponsePricingCategory.fromJson(
+                      json['PricingCategory'] as String)
+                  : null,
+              'PricingCategory',
+            ),
+            pricingCurrency:
+                sdkRequired<ListBillingChargesResponsePricingCurrency>(
+              json['PricingCurrency'] != null
+                  ? ListBillingChargesResponsePricingCurrency.fromJson(
+                      json['PricingCurrency'] as String)
+                  : null,
+              'PricingCurrency',
+            ),
+            pricingQuantity: sdkRequired<double>(
+                (json['PricingQuantity'] as num?)?.toDouble(),
+                'PricingQuantity'),
+            pricingUnit: sdkRequired<String>(
+                json['PricingUnit'] as String?, 'PricingUnit'),
+            regionId: json['RegionId'] as String?,
+            regionName: json['RegionName'] as String?,
+            serviceCategory: json['ServiceCategory'] != null
+                ? ListBillingChargesResponseServiceCategory.fromJson(
+                    json['ServiceCategory'] as String)
+                : null,
+            serviceName: sdkRequired<String>(
+                json['ServiceName'] as String?, 'ServiceName'),
+            serviceProviderName: sdkRequired<String>(
+                json['ServiceProviderName'] as String?, 'ServiceProviderName'),
+            skuId: sdkRequired<String>(json['SkuId'] as String?, 'SkuId'),
+            tags: sdkRequired<Map<String, String>>(
+              json['Tags'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['Tags'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'Tags',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'BilledCost': billedCost,
-    'BillingCurrency': billingCurrency.toJson(),
-    'ChargeCategory': chargeCategory.toJson(),
-    'ChargePeriodEnd': chargePeriodEnd,
-    'ChargePeriodStart': chargePeriodStart,
-    'ConsumedQuantity': consumedQuantity,
-    'ConsumedUnit': consumedUnit,
-    'EffectiveCost': effectiveCost,
-    'PricingCategory': pricingCategory.toJson(),
-    'PricingCurrency': pricingCurrency.toJson(),
-    'PricingQuantity': pricingQuantity,
-    'PricingUnit': pricingUnit,
-    if (regionId case final value?) 'RegionId': value,
-    if (regionName case final value?) 'RegionName': value,
-    if (serviceCategory case final value?) 'ServiceCategory': value.toJson(),
-    'ServiceName': serviceName,
-    'ServiceProviderName': serviceProviderName,
-    'SkuId': skuId,
-    'Tags': tags,
-  };
+        'BilledCost': billedCost,
+        'BillingCurrency': billingCurrency.toJson(),
+        'ChargeCategory': chargeCategory.toJson(),
+        'ChargePeriodEnd': chargePeriodEnd,
+        'ChargePeriodStart': chargePeriodStart,
+        'ConsumedQuantity': consumedQuantity,
+        'ConsumedUnit': consumedUnit,
+        'EffectiveCost': effectiveCost,
+        'PricingCategory': pricingCategory.toJson(),
+        'PricingCurrency': pricingCurrency.toJson(),
+        'PricingQuantity': pricingQuantity,
+        'PricingUnit': pricingUnit,
+        if (regionId case final value?) 'RegionId': value,
+        if (regionName case final value?) 'RegionName': value,
+        if (serviceCategory case final value?)
+          'ServiceCategory': value.toJson(),
+        'ServiceName': serviceName,
+        'ServiceProviderName': serviceProviderName,
+        'SkuId': skuId,
+        'Tags': tags,
+      };
 }
 
 /// Contract commitment information describing terms within a contract. New in FOCUS v1.3 - tracks commitment terms
@@ -273,32 +366,45 @@ class ListBillingChargesResponse implements SdkJsonModel {
 /// period (usage commitment)
 class ListContractCommitmentsResponse implements SdkJsonModel {
   final String billingCurrency;
+
   /// Highest-level classification of the contract commitment. 'Spend' for Pro ($20/month), 'Usage' for Enterprise (MIU
   /// allocation).
-  final ListContractCommitmentsResponseContractCommitmentCategory contractCommitmentCategory;
+  final ListContractCommitmentsResponseContractCommitmentCategory
+      contractCommitmentCategory;
+
   /// Monetary value of the contract commitment (in BillingCurrency). Required when ContractCommitmentCategory is
   /// 'Spend'. For Pro: 20 (USD)
   final double? contractCommitmentCost;
+
   /// Self-contained summary of the contract commitment's terms
   final String? contractCommitmentDescription;
+
   /// Unique identifier for a single contract term within a contract. Maps to specific commitment period or allocation
   /// ID.
   final String contractCommitmentId;
+
   /// Exclusive end of the commitment term period (ISO 8601 UTC)
   final String contractCommitmentPeriodEnd;
+
   /// Inclusive start of the commitment term period (ISO 8601 UTC)
   final String contractCommitmentPeriodStart;
+
   /// Amount associated with the commitment (in ContractCommitmentUnit). Required when ContractCommitmentCategory is
   /// 'Usage'. For Enterprise: MIU allocation amount.
   final double? contractCommitmentQuantity;
+
   /// Service-provider-assigned name identifying the commitment type. 'Pro' or 'Enterprise' for Vercel.
   final String contractCommitmentType;
+
   /// Measurement unit for ContractCommitmentQuantity. 'MIUs' for Enterprise, 'USD' for Pro spend commitments.
   final String contractCommitmentUnit;
+
   /// Service-provider-assigned identifier for a contract. Maps to Orb Subscription ID for Vercel.
   final String contractId;
+
   /// Exclusive end of the overall contract period (ISO 8601 UTC)
   final String contractPeriodEnd;
+
   /// Inclusive start of the overall contract period (ISO 8601 UTC)
   final String contractPeriodStart;
 
@@ -320,7 +426,8 @@ class ListContractCommitmentsResponse implements SdkJsonModel {
 
   ListContractCommitmentsResponse Function({
     String billingCurrency,
-    ListContractCommitmentsResponseContractCommitmentCategory contractCommitmentCategory,
+    ListContractCommitmentsResponseContractCommitmentCategory
+        contractCommitmentCategory,
     double? contractCommitmentCost,
     String? contractCommitmentDescription,
     String contractCommitmentId,
@@ -348,112 +455,161 @@ class ListContractCommitmentsResponse implements SdkJsonModel {
     Object? contractId = sdkOmittedValue,
     Object? contractPeriodEnd = sdkOmittedValue,
     Object? contractPeriodStart = sdkOmittedValue,
-  }) => ListContractCommitmentsResponse(
-    billingCurrency: identical(billingCurrency, sdkOmittedValue) ? this.billingCurrency : billingCurrency as String,
-    contractCommitmentCategory: identical(
-      contractCommitmentCategory,
-      sdkOmittedValue,
-    )
-      ? this.contractCommitmentCategory
-      : contractCommitmentCategory as ListContractCommitmentsResponseContractCommitmentCategory,
-    contractCommitmentCost: identical(
-      contractCommitmentCost,
-      sdkOmittedValue,
-    ) ? this.contractCommitmentCost : contractCommitmentCost as double?,
-    contractCommitmentDescription: identical(
-      contractCommitmentDescription,
-      sdkOmittedValue,
-    ) ? this.contractCommitmentDescription : contractCommitmentDescription as String?,
-    contractCommitmentId: identical(
-      contractCommitmentId,
-      sdkOmittedValue,
-    ) ? this.contractCommitmentId : contractCommitmentId as String,
-    contractCommitmentPeriodEnd: identical(
-      contractCommitmentPeriodEnd,
-      sdkOmittedValue,
-    ) ? this.contractCommitmentPeriodEnd : contractCommitmentPeriodEnd as String,
-    contractCommitmentPeriodStart: identical(
-      contractCommitmentPeriodStart,
-      sdkOmittedValue,
-    ) ? this.contractCommitmentPeriodStart : contractCommitmentPeriodStart as String,
-    contractCommitmentQuantity: identical(
-      contractCommitmentQuantity,
-      sdkOmittedValue,
-    ) ? this.contractCommitmentQuantity : contractCommitmentQuantity as double?,
-    contractCommitmentType: identical(
-      contractCommitmentType,
-      sdkOmittedValue,
-    ) ? this.contractCommitmentType : contractCommitmentType as String,
-    contractCommitmentUnit: identical(
-      contractCommitmentUnit,
-      sdkOmittedValue,
-    ) ? this.contractCommitmentUnit : contractCommitmentUnit as String,
-    contractId: identical(contractId, sdkOmittedValue) ? this.contractId : contractId as String,
-    contractPeriodEnd: identical(
-      contractPeriodEnd,
-      sdkOmittedValue,
-    ) ? this.contractPeriodEnd : contractPeriodEnd as String,
-    contractPeriodStart: identical(
-      contractPeriodStart,
-      sdkOmittedValue,
-    ) ? this.contractPeriodStart : contractPeriodStart as String,
-  );
+  }) =>
+      ListContractCommitmentsResponse(
+        billingCurrency: identical(billingCurrency, sdkOmittedValue)
+            ? this.billingCurrency
+            : billingCurrency as String,
+        contractCommitmentCategory: identical(
+          contractCommitmentCategory,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentCategory
+            : contractCommitmentCategory
+                as ListContractCommitmentsResponseContractCommitmentCategory,
+        contractCommitmentCost: identical(
+          contractCommitmentCost,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentCost
+            : contractCommitmentCost as double?,
+        contractCommitmentDescription: identical(
+          contractCommitmentDescription,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentDescription
+            : contractCommitmentDescription as String?,
+        contractCommitmentId: identical(
+          contractCommitmentId,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentId
+            : contractCommitmentId as String,
+        contractCommitmentPeriodEnd: identical(
+          contractCommitmentPeriodEnd,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentPeriodEnd
+            : contractCommitmentPeriodEnd as String,
+        contractCommitmentPeriodStart: identical(
+          contractCommitmentPeriodStart,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentPeriodStart
+            : contractCommitmentPeriodStart as String,
+        contractCommitmentQuantity: identical(
+          contractCommitmentQuantity,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentQuantity
+            : contractCommitmentQuantity as double?,
+        contractCommitmentType: identical(
+          contractCommitmentType,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentType
+            : contractCommitmentType as String,
+        contractCommitmentUnit: identical(
+          contractCommitmentUnit,
+          sdkOmittedValue,
+        )
+            ? this.contractCommitmentUnit
+            : contractCommitmentUnit as String,
+        contractId: identical(contractId, sdkOmittedValue)
+            ? this.contractId
+            : contractId as String,
+        contractPeriodEnd: identical(
+          contractPeriodEnd,
+          sdkOmittedValue,
+        )
+            ? this.contractPeriodEnd
+            : contractPeriodEnd as String,
+        contractPeriodStart: identical(
+          contractPeriodStart,
+          sdkOmittedValue,
+        )
+            ? this.contractPeriodStart
+            : contractPeriodStart as String,
+      );
 
   factory ListContractCommitmentsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListContractCommitmentsResponse(
-    billingCurrency: sdkRequired<String>(json['BillingCurrency'] as String?, 'BillingCurrency'),
-    contractCommitmentCategory: sdkRequired<ListContractCommitmentsResponseContractCommitmentCategory>(
-      json['ContractCommitmentCategory'] != null ? ListContractCommitmentsResponseContractCommitmentCategory.fromJson(
-        json['ContractCommitmentCategory'] as String
-      ) : null,
-      'ContractCommitmentCategory',
-    ),
-    contractCommitmentCost: (json['ContractCommitmentCost'] as num?)?.toDouble(),
-    contractCommitmentDescription: json['ContractCommitmentDescription'] as String?,
-    contractCommitmentId: sdkRequired<String>(json['ContractCommitmentId'] as String?, 'ContractCommitmentId'),
-    contractCommitmentPeriodEnd: sdkRequired<String>(
-      json['ContractCommitmentPeriodEnd'] as String?,
-      'ContractCommitmentPeriodEnd',
-    ),
-    contractCommitmentPeriodStart: sdkRequired<String>(
-      json['ContractCommitmentPeriodStart'] as String?,
-      'ContractCommitmentPeriodStart',
-    ),
-    contractCommitmentQuantity: (json['ContractCommitmentQuantity'] as num?)?.toDouble(),
-    contractCommitmentType: sdkRequired<String>(json['ContractCommitmentType'] as String?, 'ContractCommitmentType'),
-    contractCommitmentUnit: sdkRequired<String>(json['ContractCommitmentUnit'] as String?, 'ContractCommitmentUnit'),
-    contractId: sdkRequired<String>(json['ContractId'] as String?, 'ContractId'),
-    contractPeriodEnd: sdkRequired<String>(json['ContractPeriodEnd'] as String?, 'ContractPeriodEnd'),
-    contractPeriodStart: sdkRequired<String>(json['ContractPeriodStart'] as String?, 'ContractPeriodStart'),
-  ), json);
+      sdkKeepRawJson(
+          ListContractCommitmentsResponse(
+            billingCurrency: sdkRequired<String>(
+                json['BillingCurrency'] as String?, 'BillingCurrency'),
+            contractCommitmentCategory: sdkRequired<
+                ListContractCommitmentsResponseContractCommitmentCategory>(
+              json['ContractCommitmentCategory'] != null
+                  ? ListContractCommitmentsResponseContractCommitmentCategory
+                      .fromJson(json['ContractCommitmentCategory'] as String)
+                  : null,
+              'ContractCommitmentCategory',
+            ),
+            contractCommitmentCost:
+                (json['ContractCommitmentCost'] as num?)?.toDouble(),
+            contractCommitmentDescription:
+                json['ContractCommitmentDescription'] as String?,
+            contractCommitmentId: sdkRequired<String>(
+                json['ContractCommitmentId'] as String?,
+                'ContractCommitmentId'),
+            contractCommitmentPeriodEnd: sdkRequired<String>(
+              json['ContractCommitmentPeriodEnd'] as String?,
+              'ContractCommitmentPeriodEnd',
+            ),
+            contractCommitmentPeriodStart: sdkRequired<String>(
+              json['ContractCommitmentPeriodStart'] as String?,
+              'ContractCommitmentPeriodStart',
+            ),
+            contractCommitmentQuantity:
+                (json['ContractCommitmentQuantity'] as num?)?.toDouble(),
+            contractCommitmentType: sdkRequired<String>(
+                json['ContractCommitmentType'] as String?,
+                'ContractCommitmentType'),
+            contractCommitmentUnit: sdkRequired<String>(
+                json['ContractCommitmentUnit'] as String?,
+                'ContractCommitmentUnit'),
+            contractId: sdkRequired<String>(
+                json['ContractId'] as String?, 'ContractId'),
+            contractPeriodEnd: sdkRequired<String>(
+                json['ContractPeriodEnd'] as String?, 'ContractPeriodEnd'),
+            contractPeriodStart: sdkRequired<String>(
+                json['ContractPeriodStart'] as String?, 'ContractPeriodStart'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'BillingCurrency': billingCurrency,
-    'ContractCommitmentCategory': contractCommitmentCategory.toJson(),
-    if (contractCommitmentCost case final value?) 'ContractCommitmentCost': value,
-    if (contractCommitmentDescription case final value?) 'ContractCommitmentDescription': value,
-    'ContractCommitmentId': contractCommitmentId,
-    'ContractCommitmentPeriodEnd': contractCommitmentPeriodEnd,
-    'ContractCommitmentPeriodStart': contractCommitmentPeriodStart,
-    if (contractCommitmentQuantity case final value?) 'ContractCommitmentQuantity': value,
-    'ContractCommitmentType': contractCommitmentType,
-    'ContractCommitmentUnit': contractCommitmentUnit,
-    'ContractId': contractId,
-    'ContractPeriodEnd': contractPeriodEnd,
-    'ContractPeriodStart': contractPeriodStart,
-  };
+        'BillingCurrency': billingCurrency,
+        'ContractCommitmentCategory': contractCommitmentCategory.toJson(),
+        if (contractCommitmentCost case final value?)
+          'ContractCommitmentCost': value,
+        if (contractCommitmentDescription case final value?)
+          'ContractCommitmentDescription': value,
+        'ContractCommitmentId': contractCommitmentId,
+        'ContractCommitmentPeriodEnd': contractCommitmentPeriodEnd,
+        'ContractCommitmentPeriodStart': contractCommitmentPeriodStart,
+        if (contractCommitmentQuantity case final value?)
+          'ContractCommitmentQuantity': value,
+        'ContractCommitmentType': contractCommitmentType,
+        'ContractCommitmentUnit': contractCommitmentUnit,
+        'ContractId': contractId,
+        'ContractPeriodEnd': contractPeriodEnd,
+        'ContractPeriodStart': contractPeriodStart,
+      };
 }
 
 class BuyCreditsRequestBodyItem implements SdkJsonModel {
   /// The type of item to purchase.
   final BuyCreditsRequestBodyItemType type;
+
   /// The type of credits to purchase.
   final BuyCreditsRequestBodyItemCreditType creditType;
+
   /// The amount of credits to purchase.
   final int amount;
 
-  const BuyCreditsRequestBodyItem({required this.type, required this.creditType, required this.amount});
+  const BuyCreditsRequestBodyItem(
+      {required this.type, required this.creditType, required this.amount});
 
   BuyCreditsRequestBodyItem Function({
     BuyCreditsRequestBodyItemType type,
@@ -465,33 +621,49 @@ class BuyCreditsRequestBodyItem implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? creditType = sdkOmittedValue,
     Object? amount = sdkOmittedValue,
-  }) => BuyCreditsRequestBodyItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as BuyCreditsRequestBodyItemType,
-    creditType: identical(
-      creditType,
-      sdkOmittedValue,
-    ) ? this.creditType : creditType as BuyCreditsRequestBodyItemCreditType,
-    amount: identical(amount, sdkOmittedValue) ? this.amount : amount as int,
-  );
+  }) =>
+      BuyCreditsRequestBodyItem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as BuyCreditsRequestBodyItemType,
+        creditType: identical(
+          creditType,
+          sdkOmittedValue,
+        )
+            ? this.creditType
+            : creditType as BuyCreditsRequestBodyItemCreditType,
+        amount:
+            identical(amount, sdkOmittedValue) ? this.amount : amount as int,
+      );
 
-  factory BuyCreditsRequestBodyItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(BuyCreditsRequestBodyItem(
-    type: sdkRequired<BuyCreditsRequestBodyItemType>(
-      json['type'] != null ? BuyCreditsRequestBodyItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    creditType: sdkRequired<BuyCreditsRequestBodyItemCreditType>(
-      json['creditType'] != null ? BuyCreditsRequestBodyItemCreditType.fromJson(json['creditType'] as String) : null,
-      'creditType',
-    ),
-    amount: sdkRequired<int>((json['amount'] as num?)?.toInt(), 'amount'),
-  ), json);
+  factory BuyCreditsRequestBodyItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsRequestBodyItem(
+            type: sdkRequired<BuyCreditsRequestBodyItemType>(
+              json['type'] != null
+                  ? BuyCreditsRequestBodyItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            creditType: sdkRequired<BuyCreditsRequestBodyItemCreditType>(
+              json['creditType'] != null
+                  ? BuyCreditsRequestBodyItemCreditType.fromJson(
+                      json['creditType'] as String)
+                  : null,
+              'creditType',
+            ),
+            amount:
+                sdkRequired<int>((json['amount'] as num?)?.toInt(), 'amount'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'creditType': creditType.toJson(),
-    'amount': amount,
-  };
+        'type': type.toJson(),
+        'creditType': creditType.toJson(),
+        'amount': amount,
+      };
 }
 
 class BuyCreditsRequestBody implements SdkJsonModel {
@@ -499,21 +671,31 @@ class BuyCreditsRequestBody implements SdkJsonModel {
 
   const BuyCreditsRequestBody({required this.item});
 
-  BuyCreditsRequestBody Function({BuyCreditsRequestBodyItem item}) get copyWith => _copyWith;
+  BuyCreditsRequestBody Function({BuyCreditsRequestBodyItem item})
+      get copyWith => _copyWith;
 
-  BuyCreditsRequestBody _copyWith({Object? item = sdkOmittedValue}) => BuyCreditsRequestBody(
-    item: identical(item, sdkOmittedValue) ? this.item : item as BuyCreditsRequestBodyItem,
-  );
+  BuyCreditsRequestBody _copyWith({Object? item = sdkOmittedValue}) =>
+      BuyCreditsRequestBody(
+        item: identical(item, sdkOmittedValue)
+            ? this.item
+            : item as BuyCreditsRequestBodyItem,
+      );
 
-  factory BuyCreditsRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(BuyCreditsRequestBody(
-    item: sdkRequired<BuyCreditsRequestBodyItem>(
-      json['item'] != null ? BuyCreditsRequestBodyItem.fromJson(json['item'] as Map<String, dynamic>) : null,
-      'item',
-    ),
-  ), json);
+  factory BuyCreditsRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsRequestBody(
+            item: sdkRequired<BuyCreditsRequestBodyItem>(
+              json['item'] != null
+                  ? BuyCreditsRequestBodyItem.fromJson(
+                      json['item'] as Map<String, dynamic>)
+                  : null,
+              'item',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'item': item.toJson(),
-  };
+        'item': item.toJson(),
+      };
 }

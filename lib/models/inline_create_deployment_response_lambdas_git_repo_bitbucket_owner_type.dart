@@ -5,66 +5,79 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType._(value);
+  factory CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType._(value);
 
-  static const team = CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType._('team');
-  static const user = CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType._('user');
+  static const team =
+      CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType._('team');
+  static const user =
+      CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitRepoBitbucketPrivate {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasGitRepoBitbucketPrivate._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoBitbucketPrivate.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasGitRepoBitbucketPrivate._(value);
+  factory CreateDeploymentResponseLambdasGitRepoBitbucketPrivate.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasGitRepoBitbucketPrivate._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasGitRepoBitbucketPrivate._(false);
-  static const true_ = CreateDeploymentResponseLambdasGitRepoBitbucketPrivate._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasGitRepoBitbucketPrivate._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasGitRepoBitbucketPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoBitbucketPrivate && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoBitbucketPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateDeploymentResponseLambdasGitRepoBitbucketType {
   bitbucket;
 
-  static CreateDeploymentResponseLambdasGitRepoBitbucketType fromJson(String value) {
+  static CreateDeploymentResponseLambdasGitRepoBitbucketType fromJson(
+      String value) {
     switch (value) {
-      case 'bitbucket': return CreateDeploymentResponseLambdasGitRepoBitbucketType.bitbucket;
-      default: throw ArgumentError('Unknown CreateDeploymentResponseLambdasGitRepoBitbucketType: $value');
+      case 'bitbucket':
+        return CreateDeploymentResponseLambdasGitRepoBitbucketType.bitbucket;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasGitRepoBitbucketType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasGitRepoBitbucketType.bitbucket: return 'bitbucket';
+      case CreateDeploymentResponseLambdasGitRepoBitbucketType.bitbucket:
+        return 'bitbucket';
     }
   }
 
@@ -73,66 +86,79 @@ enum CreateDeploymentResponseLambdasGitRepoBitbucketType {
 }
 
 final class CreateDeploymentResponseLambdasGitRepoVercelOwnerType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitRepoVercelOwnerType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoVercelOwnerType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitRepoVercelOwnerType._(value);
+  factory CreateDeploymentResponseLambdasGitRepoVercelOwnerType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitRepoVercelOwnerType._(value);
 
-  static const team = CreateDeploymentResponseLambdasGitRepoVercelOwnerType._('team');
-  static const user = CreateDeploymentResponseLambdasGitRepoVercelOwnerType._('user');
+  static const team =
+      CreateDeploymentResponseLambdasGitRepoVercelOwnerType._('team');
+  static const user =
+      CreateDeploymentResponseLambdasGitRepoVercelOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoVercelOwnerType && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoVercelOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitRepoVercelPrivate {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasGitRepoVercelPrivate._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoVercelPrivate.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasGitRepoVercelPrivate._(value);
+  factory CreateDeploymentResponseLambdasGitRepoVercelPrivate.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasGitRepoVercelPrivate._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasGitRepoVercelPrivate._(false);
-  static const true_ = CreateDeploymentResponseLambdasGitRepoVercelPrivate._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasGitRepoVercelPrivate._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasGitRepoVercelPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoVercelPrivate && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoVercelPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateDeploymentResponseLambdasGitRepoVercelType {
   vercel;
 
-  static CreateDeploymentResponseLambdasGitRepoVercelType fromJson(String value) {
+  static CreateDeploymentResponseLambdasGitRepoVercelType fromJson(
+      String value) {
     switch (value) {
-      case 'vercel': return CreateDeploymentResponseLambdasGitRepoVercelType.vercel;
-      default: throw ArgumentError('Unknown CreateDeploymentResponseLambdasGitRepoVercelType: $value');
+      case 'vercel':
+        return CreateDeploymentResponseLambdasGitRepoVercelType.vercel;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasGitRepoVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasGitRepoVercelType.vercel: return 'vercel';
+      case CreateDeploymentResponseLambdasGitRepoVercelType.vercel:
+        return 'vercel';
     }
   }
 
@@ -141,66 +167,81 @@ enum CreateDeploymentResponseLambdasGitRepoVercelType {
 }
 
 final class CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType._(this.value);
+  const CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType._(value);
+  factory CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType._(value);
 
-  static const team = CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType._('team');
-  static const user = CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType._('user');
+  static const team =
+      CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType._('team');
+  static const user =
+      CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate._(value);
+  factory CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate._(false);
-  static const true_ = CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate && other.value == value;
+      other is CreateDeploymentResponseLambdasGitRepoCursorOriginPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateDeploymentResponseLambdasGitRepoCursorOriginType {
   cursorOrigin;
 
-  static CreateDeploymentResponseLambdasGitRepoCursorOriginType fromJson(String value) {
+  static CreateDeploymentResponseLambdasGitRepoCursorOriginType fromJson(
+      String value) {
     switch (value) {
-      case 'cursor-origin': return CreateDeploymentResponseLambdasGitRepoCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown CreateDeploymentResponseLambdasGitRepoCursorOriginType: $value');
+      case 'cursor-origin':
+        return CreateDeploymentResponseLambdasGitRepoCursorOriginType
+            .cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasGitRepoCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasGitRepoCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case CreateDeploymentResponseLambdasGitRepoCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 
@@ -209,114 +250,132 @@ enum CreateDeploymentResponseLambdasGitRepoCursorOriginType {
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitSourceGithubType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitSourceGithubType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitSourceGithubType._(value);
+  factory CreateDeploymentResponseLambdasGitSourceGithubType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitSourceGithubType._(value);
 
-  static const github = CreateDeploymentResponseLambdasGitSourceGithubType._('github');
+  static const github =
+      CreateDeploymentResponseLambdasGitSourceGithubType._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateDeploymentResponseLambdasGitSourceGithubType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateDeploymentResponseLambdasGitSourceGithubType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubWithOrgType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitSourceGithubWithOrgType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitSourceGithubWithOrgType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitSourceGithubWithOrgType._(value);
+  factory CreateDeploymentResponseLambdasGitSourceGithubWithOrgType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitSourceGithubWithOrgType._(value);
 
-  static const github = CreateDeploymentResponseLambdasGitSourceGithubWithOrgType._('github');
+  static const github =
+      CreateDeploymentResponseLambdasGitSourceGithubWithOrgType._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitSourceGithubWithOrgType && other.value == value;
+      other is CreateDeploymentResponseLambdasGitSourceGithubWithOrgType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitSourceCursorOriginType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitSourceCursorOriginType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitSourceCursorOriginType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitSourceCursorOriginType._(value);
+  factory CreateDeploymentResponseLambdasGitSourceCursorOriginType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitSourceCursorOriginType._(value);
 
-  static const cursorOrigin = CreateDeploymentResponseLambdasGitSourceCursorOriginType._('cursor-origin');
+  static const cursorOrigin =
+      CreateDeploymentResponseLambdasGitSourceCursorOriginType._(
+          'cursor-origin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitSourceCursorOriginType && other.value == value;
+      other is CreateDeploymentResponseLambdasGitSourceCursorOriginType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitSourceCustomType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitSourceCustomType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitSourceCustomType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitSourceCustomType._(value);
+  factory CreateDeploymentResponseLambdasGitSourceCustomType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitSourceCustomType._(value);
 
-  static const custom = CreateDeploymentResponseLambdasGitSourceCustomType._('custom');
+  static const custom =
+      CreateDeploymentResponseLambdasGitSourceCustomType._('custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateDeploymentResponseLambdasGitSourceCustomType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateDeploymentResponseLambdasGitSourceCustomType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubWithRefType {
-
   final String value;
 
   const CreateDeploymentResponseLambdasGitSourceGithubWithRefType._(this.value);
 
-  factory CreateDeploymentResponseLambdasGitSourceGithubWithRefType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasGitSourceGithubWithRefType._(value);
+  factory CreateDeploymentResponseLambdasGitSourceGithubWithRefType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasGitSourceGithubWithRefType._(value);
 
-  static const github = CreateDeploymentResponseLambdasGitSourceGithubWithRefType._('github');
+  static const github =
+      CreateDeploymentResponseLambdasGitSourceGithubWithRefType._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasGitSourceGithubWithRefType && other.value == value;
+      other is CreateDeploymentResponseLambdasGitSourceGithubWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -4,8 +4,10 @@
 part of 'vercel_ci_list_vercel_ci.dart';
 
 // vercel_ci_list_vercel_ci domain models
-class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand implements SdkJsonModel {
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind kind;
+class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+    implements SdkJsonModel {
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+      kind;
   final String command;
 
   const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand({
@@ -13,44 +15,61 @@ class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand imp
     required this.command,
   });
 
-  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand Function({
-    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind kind,
+  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+      Function({
+    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+        kind,
     String command,
   }) get copyWith => _copyWith;
 
-  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand _copyWith({
+  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+      _copyWith({
     Object? kind = sdkOmittedValue,
     Object? command = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind,
-    command: identical(command, sdkOmittedValue) ? this.command : command as String,
-  );
+  }) =>
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind,
+            command: identical(command, sdkOmittedValue)
+                ? this.command
+                : command as String,
+          );
 
-  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand(
-    kind: sdkRequired<ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind>(
-      json['kind'] != null
-        ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    command: sdkRequired<String>(json['command'] as String?, 'command'),
-  ), json);
+  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand(
+            kind: sdkRequired<
+                ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind>(
+              json['kind'] != null
+                  ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            command: sdkRequired<String>(json['command'] as String?, 'command'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-    'command': command,
-  };
+        'kind': kind.toJson(),
+        'command': command,
+      };
 }
 
-class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment implements SdkJsonModel {
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind kind;
+class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+    implements SdkJsonModel {
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+      kind;
   final String projectId;
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget target;
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+      target;
 
   const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment({
     required this.kind,
@@ -58,94 +77,130 @@ class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment 
     required this.target,
   });
 
-  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment Function({
-    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind kind,
+  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+      Function({
+    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+        kind,
     String projectId,
-    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget target,
+    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+        target,
   }) get copyWith => _copyWith;
 
-  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment _copyWith({
+  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+      _copyWith({
     Object? kind = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget,
-  );
+  }) =>
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget,
+          );
 
-  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment(
-    kind: sdkRequired<ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind>(
-      json['kind'] != null
-        ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    target: sdkRequired<ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget>(
-      json['target'] != null
-        ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-  ), json);
+  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment(
+            kind: sdkRequired<
+                ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind>(
+              json['kind'] != null
+                  ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            target: sdkRequired<
+                ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget>(
+              json['target'] != null
+                  ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-    'projectId': projectId,
-    'target': target.toJson(),
-  };
+        'kind': kind.toJson(),
+        'projectId': projectId,
+        'target': target.toJson(),
+      };
 }
 
-sealed class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation extends SdkUnion {
+sealed class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation
+    extends SdkUnion {
   const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation();
-  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation.fromJson(Object? json) {
+  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand.fromJson(json);
+        final value =
+            ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel(value);
+          return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment.fromJson(json);
+        final value =
+            ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel(value);
+          return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel(
-        ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand.fromJson(json as Map<String, dynamic>)
-      );
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel(
-        ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment.fromJson(json as Map<String, dynamic>)
-      );
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation");
+    throw FormatException(
+        "No variant matched for ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation");
   }
 }
 
 final class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel
-  extends ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation {
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand value;
-  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation {
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+      value;
+  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel
-  extends ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation {
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment value;
-  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation {
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+      value;
+  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

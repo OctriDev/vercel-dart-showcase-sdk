@@ -8,28 +8,40 @@ part of 'user.dart';
 class UserEventPayloadWithDatabaseName implements SdkJsonModel {
   /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
+
   /// Required `string` value serialized in the `databaseName` wire field.
   final String databaseName;
+
   /// Required `string` value serialized in the `errorCode` wire field.
   final String? errorCode;
+
   /// Required `number` value serialized in the `failedQueryIndex` wire field.
   final double? failedQueryIndex;
+
   /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
+
   /// Required `string` value serialized in the `integrationProductSlug` wire field.
   final String integrationProductSlug;
+
   /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
+
   /// Required array value serialized in the `queries` wire field.
   final List<UserEventPayloadWithDatabaseNameQueriesItem> queries;
+
   /// Required `number` value serialized in the `queryCount` wire field.
   final double queryCount;
+
   /// Required enumerated value serialized in the `queryType` wire field.
   final UserEventPayloadWithDatabaseNameQueryType queryType;
+
   /// Required enumerated value serialized in the `readonly` wire field.
   final UserEventPayloadWithDatabaseNameReadonly readonly;
+
   /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
+
   /// Required enumerated value serialized in the `rolledBack` wire field.
   final UserEventPayloadWithDatabaseNameRolledBack rolledBack;
 
@@ -79,145 +91,211 @@ class UserEventPayloadWithDatabaseName implements SdkJsonModel {
     Object? readonly = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
     Object? rolledBack = sdkOmittedValue,
-  }) => UserEventPayloadWithDatabaseName(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    databaseName: identical(databaseName, sdkOmittedValue) ? this.databaseName : databaseName as String,
-    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
-    failedQueryIndex: identical(
-      failedQueryIndex,
-      sdkOmittedValue,
-    ) ? this.failedQueryIndex : failedQueryIndex as double?,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductSlug: identical(
-      integrationProductSlug,
-      sdkOmittedValue,
-    ) ? this.integrationProductSlug : integrationProductSlug as String,
-    integrationSlug: identical(integrationSlug, sdkOmittedValue) ? this.integrationSlug : integrationSlug as String,
-    queries: identical(
-      queries,
-      sdkOmittedValue,
-    ) ? this.queries : queries as List<UserEventPayloadWithDatabaseNameQueriesItem>,
-    queryCount: identical(queryCount, sdkOmittedValue) ? this.queryCount : queryCount as double,
-    queryType: identical(
-      queryType,
-      sdkOmittedValue,
-    ) ? this.queryType : queryType as UserEventPayloadWithDatabaseNameQueryType,
-    readonly: identical(
-      readonly,
-      sdkOmittedValue,
-    ) ? this.readonly : readonly as UserEventPayloadWithDatabaseNameReadonly,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-    rolledBack: identical(
-      rolledBack,
-      sdkOmittedValue,
-    ) ? this.rolledBack : rolledBack as UserEventPayloadWithDatabaseNameRolledBack,
-  );
+  }) =>
+      UserEventPayloadWithDatabaseName(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        databaseName: identical(databaseName, sdkOmittedValue)
+            ? this.databaseName
+            : databaseName as String,
+        errorCode: identical(errorCode, sdkOmittedValue)
+            ? this.errorCode
+            : errorCode as String?,
+        failedQueryIndex: identical(
+          failedQueryIndex,
+          sdkOmittedValue,
+        )
+            ? this.failedQueryIndex
+            : failedQueryIndex as double?,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        integrationProductSlug: identical(
+          integrationProductSlug,
+          sdkOmittedValue,
+        )
+            ? this.integrationProductSlug
+            : integrationProductSlug as String,
+        integrationSlug: identical(integrationSlug, sdkOmittedValue)
+            ? this.integrationSlug
+            : integrationSlug as String,
+        queries: identical(
+          queries,
+          sdkOmittedValue,
+        )
+            ? this.queries
+            : queries as List<UserEventPayloadWithDatabaseNameQueriesItem>,
+        queryCount: identical(queryCount, sdkOmittedValue)
+            ? this.queryCount
+            : queryCount as double,
+        queryType: identical(
+          queryType,
+          sdkOmittedValue,
+        )
+            ? this.queryType
+            : queryType as UserEventPayloadWithDatabaseNameQueryType,
+        readonly: identical(
+          readonly,
+          sdkOmittedValue,
+        )
+            ? this.readonly
+            : readonly as UserEventPayloadWithDatabaseNameReadonly,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+        rolledBack: identical(
+          rolledBack,
+          sdkOmittedValue,
+        )
+            ? this.rolledBack
+            : rolledBack as UserEventPayloadWithDatabaseNameRolledBack,
+      );
 
-  factory UserEventPayloadWithDatabaseName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithDatabaseName(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    databaseName: sdkRequired<String>(json['databaseName'] as String?, 'databaseName'),
-    errorCode: json['errorCode'] as String?,
-    failedQueryIndex: (json['failedQueryIndex'] as num?)?.toDouble(),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductSlug: sdkRequired<String>(json['integrationProductSlug'] as String?, 'integrationProductSlug'),
-    integrationSlug: sdkRequired<String>(json['integrationSlug'] as String?, 'integrationSlug'),
-    queries: sdkRequired<List<UserEventPayloadWithDatabaseNameQueriesItem>>(
-      (json['queries'] as List?)?.map(
-        (e) => UserEventPayloadWithDatabaseNameQueriesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'queries',
-    ),
-    queryCount: sdkRequired<double>((json['queryCount'] as num?)?.toDouble(), 'queryCount'),
-    queryType: sdkRequired<UserEventPayloadWithDatabaseNameQueryType>(
-      json['queryType'] != null
-        ? UserEventPayloadWithDatabaseNameQueryType.fromJson(json['queryType'] as String)
-        : null,
-      'queryType',
-    ),
-    readonly: sdkRequired<UserEventPayloadWithDatabaseNameReadonly>(
-      json['readonly'] != null ? UserEventPayloadWithDatabaseNameReadonly.fromJson(json['readonly'] as bool) : null,
-      'readonly',
-    ),
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-    rolledBack: sdkRequired<UserEventPayloadWithDatabaseNameRolledBack>(
-      json['rolledBack'] != null
-        ? UserEventPayloadWithDatabaseNameRolledBack.fromJson(json['rolledBack'] as bool)
-        : null,
-      'rolledBack',
-    ),
-  ), json);
+  factory UserEventPayloadWithDatabaseName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithDatabaseName(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            databaseName: sdkRequired<String>(
+                json['databaseName'] as String?, 'databaseName'),
+            errorCode: json['errorCode'] as String?,
+            failedQueryIndex: (json['failedQueryIndex'] as num?)?.toDouble(),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductSlug: sdkRequired<String>(
+                json['integrationProductSlug'] as String?,
+                'integrationProductSlug'),
+            integrationSlug: sdkRequired<String>(
+                json['integrationSlug'] as String?, 'integrationSlug'),
+            queries:
+                sdkRequired<List<UserEventPayloadWithDatabaseNameQueriesItem>>(
+              (json['queries'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithDatabaseNameQueriesItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'queries',
+            ),
+            queryCount: sdkRequired<double>(
+                (json['queryCount'] as num?)?.toDouble(), 'queryCount'),
+            queryType: sdkRequired<UserEventPayloadWithDatabaseNameQueryType>(
+              json['queryType'] != null
+                  ? UserEventPayloadWithDatabaseNameQueryType.fromJson(
+                      json['queryType'] as String)
+                  : null,
+              'queryType',
+            ),
+            readonly: sdkRequired<UserEventPayloadWithDatabaseNameReadonly>(
+              json['readonly'] != null
+                  ? UserEventPayloadWithDatabaseNameReadonly.fromJson(
+                      json['readonly'] as bool)
+                  : null,
+              'readonly',
+            ),
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+            rolledBack: sdkRequired<UserEventPayloadWithDatabaseNameRolledBack>(
+              json['rolledBack'] != null
+                  ? UserEventPayloadWithDatabaseNameRolledBack.fromJson(
+                      json['rolledBack'] as bool)
+                  : null,
+              'rolledBack',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'databaseName': databaseName,
-    'errorCode': errorCode,
-    'failedQueryIndex': failedQueryIndex,
-    'integrationId': integrationId,
-    'integrationProductSlug': integrationProductSlug,
-    'integrationSlug': integrationSlug,
-    'queries': queries.map((item) => item.toJson()).toList(),
-    'queryCount': queryCount,
-    'queryType': queryType.toJson(),
-    'readonly': readonly.toJson(),
-    'resourceId': resourceId,
-    'rolledBack': rolledBack.toJson(),
-  };
+        'configurationId': configurationId,
+        'databaseName': databaseName,
+        'errorCode': errorCode,
+        'failedQueryIndex': failedQueryIndex,
+        'integrationId': integrationId,
+        'integrationProductSlug': integrationProductSlug,
+        'integrationSlug': integrationSlug,
+        'queries': queries.map((item) => item.toJson()).toList(),
+        'queryCount': queryCount,
+        'queryType': queryType.toJson(),
+        'readonly': readonly.toJson(),
+        'resourceId': resourceId,
+        'rolledBack': rolledBack.toJson(),
+      };
 }
 
 /// Required object value serialized in the `commands[]` wire field.
 class UserEventPayloadRawCommandsCommandsItem implements SdkJsonModel {
   /// Required `string` value serialized in the `command` wire field.
   final String command;
+
   /// Optional `string` value serialized in the `errorCode` wire field.
   final String? errorCode;
 
-  const UserEventPayloadRawCommandsCommandsItem({required this.command, this.errorCode});
+  const UserEventPayloadRawCommandsCommandsItem(
+      {required this.command, this.errorCode});
 
-  UserEventPayloadRawCommandsCommandsItem Function({String command, String? errorCode}) get copyWith => _copyWith;
+  UserEventPayloadRawCommandsCommandsItem Function(
+      {String command, String? errorCode}) get copyWith => _copyWith;
 
   UserEventPayloadRawCommandsCommandsItem _copyWith({
     Object? command = sdkOmittedValue,
     Object? errorCode = sdkOmittedValue,
-  }) => UserEventPayloadRawCommandsCommandsItem(
-    command: identical(command, sdkOmittedValue) ? this.command : command as String,
-    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
-  );
+  }) =>
+      UserEventPayloadRawCommandsCommandsItem(
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as String,
+        errorCode: identical(errorCode, sdkOmittedValue)
+            ? this.errorCode
+            : errorCode as String?,
+      );
 
-  factory UserEventPayloadRawCommandsCommandsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadRawCommandsCommandsItem(
-    command: sdkRequired<String>(json['command'] as String?, 'command'),
-    errorCode: json['errorCode'] as String?,
-  ), json);
+  factory UserEventPayloadRawCommandsCommandsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadRawCommandsCommandsItem(
+            command: sdkRequired<String>(json['command'] as String?, 'command'),
+            errorCode: json['errorCode'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'command': command,
-    if (errorCode case final value?) 'errorCode': value,
-  };
+        'command': command,
+        if (errorCode case final value?) 'errorCode': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadRawCommands implements SdkJsonModel {
   /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
+
   /// Optional `string` value serialized in the `errorCode` wire field.
   final String? errorCode;
+
   /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
+
   /// Required `string` value serialized in the `integrationProductSlug` wire field.
   final String integrationProductSlug;
+
   /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
+
   /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
+
   /// Required array value serialized in the `commands` wire field.
   final List<UserEventPayloadRawCommandsCommandsItem> commands;
+
   /// Optional `number` value serialized in the `errorIndex` wire field.
   final double? errorIndex;
+
   /// Required enumerated value serialized in the `readonly` wire field.
   final UserEventPayloadRawCommandsReadonly readonly;
+
   /// Required enumerated value serialized in the `requestKind` wire field.
   final UserEventPayloadRawCommandsRequestKind requestKind;
 
@@ -258,87 +336,131 @@ class UserEventPayloadRawCommands implements SdkJsonModel {
     Object? errorIndex = sdkOmittedValue,
     Object? readonly = sdkOmittedValue,
     Object? requestKind = sdkOmittedValue,
-  }) => UserEventPayloadRawCommands(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductSlug: identical(
-      integrationProductSlug,
-      sdkOmittedValue,
-    ) ? this.integrationProductSlug : integrationProductSlug as String,
-    integrationSlug: identical(integrationSlug, sdkOmittedValue) ? this.integrationSlug : integrationSlug as String,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-    commands: identical(
-      commands,
-      sdkOmittedValue,
-    ) ? this.commands : commands as List<UserEventPayloadRawCommandsCommandsItem>,
-    errorIndex: identical(errorIndex, sdkOmittedValue) ? this.errorIndex : errorIndex as double?,
-    readonly: identical(readonly, sdkOmittedValue) ? this.readonly : readonly as UserEventPayloadRawCommandsReadonly,
-    requestKind: identical(
-      requestKind,
-      sdkOmittedValue,
-    ) ? this.requestKind : requestKind as UserEventPayloadRawCommandsRequestKind,
-  );
+  }) =>
+      UserEventPayloadRawCommands(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        errorCode: identical(errorCode, sdkOmittedValue)
+            ? this.errorCode
+            : errorCode as String?,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        integrationProductSlug: identical(
+          integrationProductSlug,
+          sdkOmittedValue,
+        )
+            ? this.integrationProductSlug
+            : integrationProductSlug as String,
+        integrationSlug: identical(integrationSlug, sdkOmittedValue)
+            ? this.integrationSlug
+            : integrationSlug as String,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+        commands: identical(
+          commands,
+          sdkOmittedValue,
+        )
+            ? this.commands
+            : commands as List<UserEventPayloadRawCommandsCommandsItem>,
+        errorIndex: identical(errorIndex, sdkOmittedValue)
+            ? this.errorIndex
+            : errorIndex as double?,
+        readonly: identical(readonly, sdkOmittedValue)
+            ? this.readonly
+            : readonly as UserEventPayloadRawCommandsReadonly,
+        requestKind: identical(
+          requestKind,
+          sdkOmittedValue,
+        )
+            ? this.requestKind
+            : requestKind as UserEventPayloadRawCommandsRequestKind,
+      );
 
-  factory UserEventPayloadRawCommands.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadRawCommands(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    errorCode: json['errorCode'] as String?,
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductSlug: sdkRequired<String>(json['integrationProductSlug'] as String?, 'integrationProductSlug'),
-    integrationSlug: sdkRequired<String>(json['integrationSlug'] as String?, 'integrationSlug'),
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-    commands: sdkRequired<List<UserEventPayloadRawCommandsCommandsItem>>(
-      (json['commands'] as List?)?.map(
-        (e) => UserEventPayloadRawCommandsCommandsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'commands',
-    ),
-    errorIndex: (json['errorIndex'] as num?)?.toDouble(),
-    readonly: sdkRequired<UserEventPayloadRawCommandsReadonly>(
-      json['readonly'] != null ? UserEventPayloadRawCommandsReadonly.fromJson(json['readonly'] as bool) : null,
-      'readonly',
-    ),
-    requestKind: sdkRequired<UserEventPayloadRawCommandsRequestKind>(
-      json['requestKind'] != null
-        ? UserEventPayloadRawCommandsRequestKind.fromJson(json['requestKind'] as String)
-        : null,
-      'requestKind',
-    ),
-  ), json);
+  factory UserEventPayloadRawCommands.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadRawCommands(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            errorCode: json['errorCode'] as String?,
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductSlug: sdkRequired<String>(
+                json['integrationProductSlug'] as String?,
+                'integrationProductSlug'),
+            integrationSlug: sdkRequired<String>(
+                json['integrationSlug'] as String?, 'integrationSlug'),
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+            commands:
+                sdkRequired<List<UserEventPayloadRawCommandsCommandsItem>>(
+              (json['commands'] as List?)
+                  ?.map((e) => UserEventPayloadRawCommandsCommandsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'commands',
+            ),
+            errorIndex: (json['errorIndex'] as num?)?.toDouble(),
+            readonly: sdkRequired<UserEventPayloadRawCommandsReadonly>(
+              json['readonly'] != null
+                  ? UserEventPayloadRawCommandsReadonly.fromJson(
+                      json['readonly'] as bool)
+                  : null,
+              'readonly',
+            ),
+            requestKind: sdkRequired<UserEventPayloadRawCommandsRequestKind>(
+              json['requestKind'] != null
+                  ? UserEventPayloadRawCommandsRequestKind.fromJson(
+                      json['requestKind'] as String)
+                  : null,
+              'requestKind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    if (errorCode case final value?) 'errorCode': value,
-    'integrationId': integrationId,
-    'integrationProductSlug': integrationProductSlug,
-    'integrationSlug': integrationSlug,
-    'resourceId': resourceId,
-    'commands': commands.map((item) => item.toJson()).toList(),
-    if (errorIndex case final value?) 'errorIndex': value,
-    'readonly': readonly.toJson(),
-    'requestKind': requestKind.toJson(),
-  };
+        'configurationId': configurationId,
+        if (errorCode case final value?) 'errorCode': value,
+        'integrationId': integrationId,
+        'integrationProductSlug': integrationProductSlug,
+        'integrationSlug': integrationSlug,
+        'resourceId': resourceId,
+        'commands': commands.map((item) => item.toJson()).toList(),
+        if (errorIndex case final value?) 'errorIndex': value,
+        'readonly': readonly.toJson(),
+        'requestKind': requestKind.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadListKeys implements SdkJsonModel {
   /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
+
   /// Optional `string` value serialized in the `errorCode` wire field.
   final String? errorCode;
+
   /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
+
   /// Required `string` value serialized in the `integrationProductSlug` wire field.
   final String integrationProductSlug;
+
   /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
+
   /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
+
   /// Optional `string` value serialized in the `pattern` wire field.
   final String? pattern;
+
   /// Required enumerated value serialized in the `requestKind` wire field.
   final UserEventPayloadListKeysRequestKind requestKind;
+
   /// Optional `string` value serialized in the `type` wire field.
   final String? type;
 
@@ -376,49 +498,78 @@ class UserEventPayloadListKeys implements SdkJsonModel {
     Object? pattern = sdkOmittedValue,
     Object? requestKind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadListKeys(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductSlug: identical(
-      integrationProductSlug,
-      sdkOmittedValue,
-    ) ? this.integrationProductSlug : integrationProductSlug as String,
-    integrationSlug: identical(integrationSlug, sdkOmittedValue) ? this.integrationSlug : integrationSlug as String,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String?,
-    requestKind: identical(
-      requestKind,
-      sdkOmittedValue,
-    ) ? this.requestKind : requestKind as UserEventPayloadListKeysRequestKind,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String?,
-  );
+  }) =>
+      UserEventPayloadListKeys(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        errorCode: identical(errorCode, sdkOmittedValue)
+            ? this.errorCode
+            : errorCode as String?,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        integrationProductSlug: identical(
+          integrationProductSlug,
+          sdkOmittedValue,
+        )
+            ? this.integrationProductSlug
+            : integrationProductSlug as String,
+        integrationSlug: identical(integrationSlug, sdkOmittedValue)
+            ? this.integrationSlug
+            : integrationSlug as String,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String?,
+        requestKind: identical(
+          requestKind,
+          sdkOmittedValue,
+        )
+            ? this.requestKind
+            : requestKind as UserEventPayloadListKeysRequestKind,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String?,
+      );
 
-  factory UserEventPayloadListKeys.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadListKeys(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    errorCode: json['errorCode'] as String?,
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductSlug: sdkRequired<String>(json['integrationProductSlug'] as String?, 'integrationProductSlug'),
-    integrationSlug: sdkRequired<String>(json['integrationSlug'] as String?, 'integrationSlug'),
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-    pattern: json['pattern'] as String?,
-    requestKind: sdkRequired<UserEventPayloadListKeysRequestKind>(
-      json['requestKind'] != null ? UserEventPayloadListKeysRequestKind.fromJson(json['requestKind'] as String) : null,
-      'requestKind',
-    ),
-    type: json['type'] as String?,
-  ), json);
+  factory UserEventPayloadListKeys.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadListKeys(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            errorCode: json['errorCode'] as String?,
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductSlug: sdkRequired<String>(
+                json['integrationProductSlug'] as String?,
+                'integrationProductSlug'),
+            integrationSlug: sdkRequired<String>(
+                json['integrationSlug'] as String?, 'integrationSlug'),
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+            pattern: json['pattern'] as String?,
+            requestKind: sdkRequired<UserEventPayloadListKeysRequestKind>(
+              json['requestKind'] != null
+                  ? UserEventPayloadListKeysRequestKind.fromJson(
+                      json['requestKind'] as String)
+                  : null,
+              'requestKind',
+            ),
+            type: json['type'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    if (errorCode case final value?) 'errorCode': value,
-    'integrationId': integrationId,
-    'integrationProductSlug': integrationProductSlug,
-    'integrationSlug': integrationSlug,
-    'resourceId': resourceId,
-    if (pattern case final value?) 'pattern': value,
-    'requestKind': requestKind.toJson(),
-    if (type case final value?) 'type': value,
-  };
+        'configurationId': configurationId,
+        if (errorCode case final value?) 'errorCode': value,
+        'integrationId': integrationId,
+        'integrationProductSlug': integrationProductSlug,
+        'integrationSlug': integrationSlug,
+        'resourceId': resourceId,
+        if (pattern case final value?) 'pattern': value,
+        'requestKind': requestKind.toJson(),
+        if (type case final value?) 'type': value,
+      };
 }

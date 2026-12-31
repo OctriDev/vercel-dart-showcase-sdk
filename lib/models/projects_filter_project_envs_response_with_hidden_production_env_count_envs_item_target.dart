@@ -4,35 +4,45 @@
 part of 'projects_filter.dart';
 
 // projects_filter domain models
-sealed class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget extends SdkUnion {
+sealed class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget
+    extends SdkUnion {
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget();
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget.fromJson(Object? json) {
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetList(
-        json.map(
-          (item) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetItem.fromJson(item as String)
-        ).toList()
-      );
+      return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetList(json
+          .map((item) =>
+              FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetItem
+                  .fromJson(item as String))
+          .toList());
     }
     try {
       return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetPresetModel(
-        FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetPreset.fromJson(json as String)
-      );
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget");
+    throw FormatException(
+        "No variant matched for FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget");
   }
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetList
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget {
-  final List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetItem> value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget {
+  final List<
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetItem>
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetList(
+      this.value);
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetPresetModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetPreset value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetPreset
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTargetPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

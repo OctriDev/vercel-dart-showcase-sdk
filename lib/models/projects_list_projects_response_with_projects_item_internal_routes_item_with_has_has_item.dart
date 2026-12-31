@@ -5,39 +5,43 @@ part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String eq;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
-    {required this.eq}
-  );
+      {required this.eq});
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue Function(
-    {String eq}
-  ) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+      Function({String eq}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue _copyWith(
-    {Object? eq = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
-  );
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+      _copyWith({Object? eq = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
-    eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
+            eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eq': eq,
-  };
+        'eq': eq,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey key;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType type;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue value;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
+      key;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+      type;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+      value;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader({
     required this.key,
@@ -45,196 +49,243 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInter
     required this.value,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey key,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType type,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue value,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
+        key,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+        type,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+        value,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    )
-      ? this.key
-      : key as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader(
+            key: identical(
+              key,
+              sdkOmittedValue,
+            )
+                ? this.key
+                : key
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader(
-    key: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey>(
-      json['key'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey.fromJson(json['key'] as String)
-        : null,
-      'key',
-    ),
-    type: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue>(
-      json['value'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader(
+            key: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey>(
+              json['key'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
+                      .fromJson(json['key'] as String)
+                  : null,
+              'key',
+            ),
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue>(
+              json['value'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key.toJson(),
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'key': key.toJson(),
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String eq;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue(
-    {required this.eq}
-  );
+      {required this.eq});
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue Function(
-    {String eq}
-  ) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue
+      Function({String eq}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue _copyWith(
-    {Object? eq = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
-  );
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue
+      _copyWith({Object? eq = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue(
-    eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue(
+            eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eq': eq,
-  };
+        'eq': eq,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType type;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue value;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType
+      type;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue
+      value;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost({
     required this.type,
     required this.value,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType type,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue value,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType
+        type,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue
+        value,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost(
-    type: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue>(
-      json['value'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost(
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue>(
+              json['value'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
 sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem
-  extends SdkUnion {
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

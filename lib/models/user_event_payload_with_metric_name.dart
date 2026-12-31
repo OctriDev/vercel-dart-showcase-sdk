@@ -12,91 +12,119 @@ class UserEventPayloadWithMetricName implements SdkJsonModel {
 
   const UserEventPayloadWithMetricName({
     required this.metricName,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
-  UserEventPayloadWithMetricName Function({String metricName}) get copyWith => _copyWith;
+  UserEventPayloadWithMetricName Function({String metricName}) get copyWith =>
+      _copyWith;
 
-  UserEventPayloadWithMetricName _copyWith({Object? metricName = sdkOmittedValue}) => UserEventPayloadWithMetricName(
-    metricName: identical(metricName, sdkOmittedValue) ? this.metricName : metricName as String,
-    additionalProperties: additionalProperties,
-  );
+  UserEventPayloadWithMetricName _copyWith(
+          {Object? metricName = sdkOmittedValue}) =>
+      UserEventPayloadWithMetricName(
+        metricName: identical(metricName, sdkOmittedValue)
+            ? this.metricName
+            : metricName as String,
+        additionalProperties: additionalProperties,
+      );
 
   factory UserEventPayloadWithMetricName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMetricName(
-    metricName: sdkRequired<String>(json['metricName'] as String?, 'metricName'),
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'metricName'}.contains(key)),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithMetricName(
+            metricName: sdkRequired<String>(
+                json['metricName'] as String?, 'metricName'),
+            additionalProperties: Map.of(json)
+              ..removeWhere(
+                  (key, _) => const <String>{'metricName'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'metricName': metricName,
-  };
+        ...additionalProperties,
+        'metricName': metricName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlySuffixAndReason implements SdkJsonModel {
   /// Optional `string` value serialized in the `reason` wire field.
   final String? reason;
+
   /// Required `string` value serialized in the `suffix` wire field.
   final String suffix;
 
-  const UserEventPayloadWithOnlySuffixAndReason({this.reason, required this.suffix});
+  const UserEventPayloadWithOnlySuffixAndReason(
+      {this.reason, required this.suffix});
 
-  UserEventPayloadWithOnlySuffixAndReason Function({String? reason, String suffix}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlySuffixAndReason Function(
+      {String? reason, String suffix}) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlySuffixAndReason _copyWith({
     Object? reason = sdkOmittedValue,
     Object? suffix = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlySuffixAndReason(
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-    suffix: identical(suffix, sdkOmittedValue) ? this.suffix : suffix as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlySuffixAndReason(
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+        suffix:
+            identical(suffix, sdkOmittedValue) ? this.suffix : suffix as String,
+      );
 
-  factory UserEventPayloadWithOnlySuffixAndReason.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlySuffixAndReason(
-    reason: json['reason'] as String?,
-    suffix: sdkRequired<String>(json['suffix'] as String?, 'suffix'),
-  ), json);
+  factory UserEventPayloadWithOnlySuffixAndReason.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlySuffixAndReason(
+            reason: json['reason'] as String?,
+            suffix: sdkRequired<String>(json['suffix'] as String?, 'suffix'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (reason case final value?) 'reason': value,
-    'suffix': suffix,
-  };
+        if (reason case final value?) 'reason': value,
+        'suffix': suffix,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithStatus implements SdkJsonModel {
   /// Required `string` value serialized in the `status` wire field.
   final String status;
+
   /// Required `string` value serialized in the `suffix` wire field.
   final String suffix;
 
-  const UserEventPayloadWithStatus({required this.status, required this.suffix});
+  const UserEventPayloadWithStatus(
+      {required this.status, required this.suffix});
 
-  UserEventPayloadWithStatus Function({String status, String suffix}) get copyWith => _copyWith;
+  UserEventPayloadWithStatus Function({String status, String suffix})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithStatus _copyWith({
     Object? status = sdkOmittedValue,
     Object? suffix = sdkOmittedValue,
-  }) => UserEventPayloadWithStatus(
-    status: identical(status, sdkOmittedValue) ? this.status : status as String,
-    suffix: identical(suffix, sdkOmittedValue) ? this.suffix : suffix as String,
-  );
+  }) =>
+      UserEventPayloadWithStatus(
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as String,
+        suffix:
+            identical(suffix, sdkOmittedValue) ? this.suffix : suffix as String,
+      );
 
-  factory UserEventPayloadWithStatus.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithStatus(
-    status: sdkRequired<String>(json['status'] as String?, 'status'),
-    suffix: sdkRequired<String>(json['suffix'] as String?, 'suffix'),
-  ), json);
+  factory UserEventPayloadWithStatus.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithStatus(
+            status: sdkRequired<String>(json['status'] as String?, 'status'),
+            suffix: sdkRequired<String>(json['suffix'] as String?, 'suffix'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status,
-    'suffix': suffix,
-  };
+        'status': status,
+        'suffix': suffix,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -106,21 +134,27 @@ class UserEventPayloadWithOnlySuffix implements SdkJsonModel {
 
   const UserEventPayloadWithOnlySuffix({required this.suffix});
 
-  UserEventPayloadWithOnlySuffix Function({String suffix}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlySuffix Function({String suffix}) get copyWith =>
+      _copyWith;
 
-  UserEventPayloadWithOnlySuffix _copyWith({Object? suffix = sdkOmittedValue}) => UserEventPayloadWithOnlySuffix(
-    suffix: identical(suffix, sdkOmittedValue) ? this.suffix : suffix as String,
-  );
+  UserEventPayloadWithOnlySuffix _copyWith(
+          {Object? suffix = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlySuffix(
+        suffix:
+            identical(suffix, sdkOmittedValue) ? this.suffix : suffix as String,
+      );
 
   factory UserEventPayloadWithOnlySuffix.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlySuffix(
-    suffix: sdkRequired<String>(json['suffix'] as String?, 'suffix'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlySuffix(
+            suffix: sdkRequired<String>(json['suffix'] as String?, 'suffix'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'suffix': suffix,
-  };
+        'suffix': suffix,
+      };
 }
 
 /// Required object value serialized in the `oldPasswordProtection` wire field.
@@ -128,35 +162,44 @@ class UserEventPayloadTeamOldPasswordProtection implements SdkJsonModel {
   /// Required enumerated value serialized in the `deploymentType` wire field.
   final UserEventPayloadTeamOldPasswordProtectionDeploymentType deploymentType;
 
-  const UserEventPayloadTeamOldPasswordProtection({required this.deploymentType});
+  const UserEventPayloadTeamOldPasswordProtection(
+      {required this.deploymentType});
 
-  UserEventPayloadTeamOldPasswordProtection Function({
-    UserEventPayloadTeamOldPasswordProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  UserEventPayloadTeamOldPasswordProtection Function(
+      {UserEventPayloadTeamOldPasswordProtectionDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  UserEventPayloadTeamOldPasswordProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => UserEventPayloadTeamOldPasswordProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UserEventPayloadTeamOldPasswordProtectionDeploymentType,
-  );
+  UserEventPayloadTeamOldPasswordProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      UserEventPayloadTeamOldPasswordProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UserEventPayloadTeamOldPasswordProtectionDeploymentType,
+      );
 
-  factory UserEventPayloadTeamOldPasswordProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadTeamOldPasswordProtection(
-    deploymentType: sdkRequired<UserEventPayloadTeamOldPasswordProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? UserEventPayloadTeamOldPasswordProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UserEventPayloadTeamOldPasswordProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadTeamOldPasswordProtection(
+            deploymentType: sdkRequired<
+                UserEventPayloadTeamOldPasswordProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? UserEventPayloadTeamOldPasswordProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Required object value serialized in the `passwordProtection` wire field.
@@ -166,43 +209,54 @@ class UserEventPayloadTeamPasswordProtection implements SdkJsonModel {
 
   const UserEventPayloadTeamPasswordProtection({required this.deploymentType});
 
-  UserEventPayloadTeamPasswordProtection Function({
-    UserEventPayloadTeamPasswordProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  UserEventPayloadTeamPasswordProtection Function(
+          {UserEventPayloadTeamPasswordProtectionDeploymentType deploymentType})
+      get copyWith => _copyWith;
 
-  UserEventPayloadTeamPasswordProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => UserEventPayloadTeamPasswordProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UserEventPayloadTeamPasswordProtectionDeploymentType,
-  );
+  UserEventPayloadTeamPasswordProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      UserEventPayloadTeamPasswordProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UserEventPayloadTeamPasswordProtectionDeploymentType,
+      );
 
-  factory UserEventPayloadTeamPasswordProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadTeamPasswordProtection(
-    deploymentType: sdkRequired<UserEventPayloadTeamPasswordProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? UserEventPayloadTeamPasswordProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UserEventPayloadTeamPasswordProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadTeamPasswordProtection(
+            deploymentType: sdkRequired<
+                UserEventPayloadTeamPasswordProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? UserEventPayloadTeamPasswordProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadTeam implements SdkJsonModel {
   /// Required object value serialized in the `oldPasswordProtection` wire field.
   final UserEventPayloadTeamOldPasswordProtection? oldPasswordProtection;
+
   /// Optional enumerated value serialized in the `passwordChanged` wire field.
   final UserEventPayloadTeamPasswordChanged? passwordChanged;
+
   /// Required object value serialized in the `passwordProtection` wire field.
   final UserEventPayloadTeamPasswordProtection? passwordProtection;
+
   /// Required enumerated value serialized in the `scope` wire field.
   final UserEventPayloadTeamScope scope;
 
@@ -225,55 +279,80 @@ class UserEventPayloadTeam implements SdkJsonModel {
     Object? passwordChanged = sdkOmittedValue,
     Object? passwordProtection = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UserEventPayloadTeam(
-    oldPasswordProtection: identical(
-      oldPasswordProtection,
-      sdkOmittedValue,
-    ) ? this.oldPasswordProtection : oldPasswordProtection as UserEventPayloadTeamOldPasswordProtection?,
-    passwordChanged: identical(
-      passwordChanged,
-      sdkOmittedValue,
-    ) ? this.passwordChanged : passwordChanged as UserEventPayloadTeamPasswordChanged?,
-    passwordProtection: identical(
-      passwordProtection,
-      sdkOmittedValue,
-    ) ? this.passwordProtection : passwordProtection as UserEventPayloadTeamPasswordProtection?,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as UserEventPayloadTeamScope,
-  );
+  }) =>
+      UserEventPayloadTeam(
+        oldPasswordProtection: identical(
+          oldPasswordProtection,
+          sdkOmittedValue,
+        )
+            ? this.oldPasswordProtection
+            : oldPasswordProtection
+                as UserEventPayloadTeamOldPasswordProtection?,
+        passwordChanged: identical(
+          passwordChanged,
+          sdkOmittedValue,
+        )
+            ? this.passwordChanged
+            : passwordChanged as UserEventPayloadTeamPasswordChanged?,
+        passwordProtection: identical(
+          passwordProtection,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtection
+            : passwordProtection as UserEventPayloadTeamPasswordProtection?,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as UserEventPayloadTeamScope,
+      );
 
-  factory UserEventPayloadTeam.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadTeam(
-    oldPasswordProtection: json['oldPasswordProtection'] != null ? UserEventPayloadTeamOldPasswordProtection.fromJson(
-      json['oldPasswordProtection'] as Map<String, dynamic>
-    ) : null,
-    passwordChanged: json['passwordChanged'] != null
-      ? UserEventPayloadTeamPasswordChanged.fromJson(json['passwordChanged'] as bool)
-      : null,
-    passwordProtection: json['passwordProtection'] != null ? UserEventPayloadTeamPasswordProtection.fromJson(
-      json['passwordProtection'] as Map<String, dynamic>
-    ) : null,
-    scope: sdkRequired<UserEventPayloadTeamScope>(
-      json['scope'] != null ? UserEventPayloadTeamScope.fromJson(json['scope'] as String) : null,
-      'scope',
-    ),
-  ), json);
+  factory UserEventPayloadTeam.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadTeam(
+            oldPasswordProtection: json['oldPasswordProtection'] != null
+                ? UserEventPayloadTeamOldPasswordProtection.fromJson(
+                    json['oldPasswordProtection'] as Map<String, dynamic>)
+                : null,
+            passwordChanged: json['passwordChanged'] != null
+                ? UserEventPayloadTeamPasswordChanged.fromJson(
+                    json['passwordChanged'] as bool)
+                : null,
+            passwordProtection: json['passwordProtection'] != null
+                ? UserEventPayloadTeamPasswordProtection.fromJson(
+                    json['passwordProtection'] as Map<String, dynamic>)
+                : null,
+            scope: sdkRequired<UserEventPayloadTeamScope>(
+              json['scope'] != null
+                  ? UserEventPayloadTeamScope.fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'oldPasswordProtection': oldPasswordProtection?.toJson(),
-    if (passwordChanged case final value?) 'passwordChanged': value.toJson(),
-    'passwordProtection': passwordProtection?.toJson(),
-    'scope': scope.toJson(),
-  };
+        'oldPasswordProtection': oldPasswordProtection?.toJson(),
+        if (passwordChanged case final value?)
+          'passwordChanged': value.toJson(),
+        'passwordProtection': passwordProtection?.toJson(),
+        'scope': scope.toJson(),
+      };
 }
 
 /// Required object value serialized in the `oldSsoProtection` wire field.
-class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection implements SdkJsonModel {
+class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection
+    implements SdkJsonModel {
   /// Optional enumerated value serialized in the `april2026SecurityIncidentMigrationAppliedFrom` wire field.
-  final UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom;
+  final UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?
+      april2026SecurityIncidentMigrationAppliedFrom;
+
   /// Optional enumerated value serialized in the `cve55182MigrationAppliedFrom` wire field.
-  final UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom;
+  final UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom?
+      cve55182MigrationAppliedFrom;
+
   /// Required enumerated value serialized in the `deploymentType` wire field.
-  final UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType deploymentType;
+  final UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType
+      deploymentType;
 
   const UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection({
     this.april2026SecurityIncidentMigrationAppliedFrom,
@@ -282,74 +361,96 @@ class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection implements SdkJ
   });
 
   UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection Function({
-    UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom,
-    UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom,
-    UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType deploymentType,
+    UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?
+        april2026SecurityIncidentMigrationAppliedFrom,
+    UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom?
+        cve55182MigrationAppliedFrom,
+    UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection _copyWith({
     Object? april2026SecurityIncidentMigrationAppliedFrom = sdkOmittedValue,
     Object? cve55182MigrationAppliedFrom = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection(
-    april2026SecurityIncidentMigrationAppliedFrom: identical(
-      april2026SecurityIncidentMigrationAppliedFrom,
-      sdkOmittedValue,
-    )
-      ? this.april2026SecurityIncidentMigrationAppliedFrom
-      : april2026SecurityIncidentMigrationAppliedFrom as UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?,
-    cve55182MigrationAppliedFrom: identical(
-      cve55182MigrationAppliedFrom,
-      sdkOmittedValue,
-    )
-      ? this.cve55182MigrationAppliedFrom
-      : cve55182MigrationAppliedFrom as UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom?,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType,
-  );
+  }) =>
+      UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection(
+        april2026SecurityIncidentMigrationAppliedFrom: identical(
+          april2026SecurityIncidentMigrationAppliedFrom,
+          sdkOmittedValue,
+        )
+            ? this.april2026SecurityIncidentMigrationAppliedFrom
+            : april2026SecurityIncidentMigrationAppliedFrom
+                as UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?,
+        cve55182MigrationAppliedFrom: identical(
+          cve55182MigrationAppliedFrom,
+          sdkOmittedValue,
+        )
+            ? this.cve55182MigrationAppliedFrom
+            : cve55182MigrationAppliedFrom
+                as UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom?,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType,
+      );
 
-  factory UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection(
-    april2026SecurityIncidentMigrationAppliedFrom: json[
-      'april2026SecurityIncidentMigrationAppliedFrom'
-    ] != null
-      ? UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom.fromJson(
-      json['april2026SecurityIncidentMigrationAppliedFrom'] as String
-    ) : null,
-    cve55182MigrationAppliedFrom: json['cve55182MigrationAppliedFrom'] != null
-      ? UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom.fromJson(
-      json['cve55182MigrationAppliedFrom'] as String
-    ) : null,
-    deploymentType: sdkRequired<UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection(
+            april2026SecurityIncidentMigrationAppliedFrom: json[
+                        'april2026SecurityIncidentMigrationAppliedFrom'] !=
+                    null
+                ? UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom
+                    .fromJson(
+                        json['april2026SecurityIncidentMigrationAppliedFrom']
+                            as String)
+                : null,
+            cve55182MigrationAppliedFrom: json[
+                        'cve55182MigrationAppliedFrom'] !=
+                    null
+                ? UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom
+                    .fromJson(json['cve55182MigrationAppliedFrom'] as String)
+                : null,
+            deploymentType: sdkRequired<
+                UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (
-      april2026SecurityIncidentMigrationAppliedFrom case final value?
-    ) 'april2026SecurityIncidentMigrationAppliedFrom': value.toJson(),
-    if (cve55182MigrationAppliedFrom case final value?) 'cve55182MigrationAppliedFrom': value.toJson(),
-    'deploymentType': deploymentType.toJson(),
-  };
+        if (april2026SecurityIncidentMigrationAppliedFrom case final value?)
+          'april2026SecurityIncidentMigrationAppliedFrom': value.toJson(),
+        if (cve55182MigrationAppliedFrom case final value?)
+          'cve55182MigrationAppliedFrom': value.toJson(),
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Required object value serialized in the `ssoProtection` wire field.
-class UserEventPayloadWithObjectOldSsoProtectionSsoProtection implements SdkJsonModel {
+class UserEventPayloadWithObjectOldSsoProtectionSsoProtection
+    implements SdkJsonModel {
   /// Optional enumerated value serialized in the `april2026SecurityIncidentMigrationAppliedFrom` wire field.
-  final UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom;
+  final UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?
+      april2026SecurityIncidentMigrationAppliedFrom;
+
   /// Optional enumerated value serialized in the `cve55182MigrationAppliedFrom` wire field.
-  final UserEventPayloadWithObjectOldSsoProtectionSsoProtectionCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom;
+  final UserEventPayloadWithObjectOldSsoProtectionSsoProtectionCve55182MigrationAppliedFrom?
+      cve55182MigrationAppliedFrom;
+
   /// Required enumerated value serialized in the `deploymentType` wire field.
-  final UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType deploymentType;
+  final UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType
+      deploymentType;
 
   const UserEventPayloadWithObjectOldSsoProtectionSsoProtection({
     this.april2026SecurityIncidentMigrationAppliedFrom,
@@ -358,70 +459,91 @@ class UserEventPayloadWithObjectOldSsoProtectionSsoProtection implements SdkJson
   });
 
   UserEventPayloadWithObjectOldSsoProtectionSsoProtection Function({
-    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom,
-    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom,
-    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType deploymentType,
+    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?
+        april2026SecurityIncidentMigrationAppliedFrom,
+    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionCve55182MigrationAppliedFrom?
+        cve55182MigrationAppliedFrom,
+    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithObjectOldSsoProtectionSsoProtection _copyWith({
     Object? april2026SecurityIncidentMigrationAppliedFrom = sdkOmittedValue,
     Object? cve55182MigrationAppliedFrom = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectOldSsoProtectionSsoProtection(
-    april2026SecurityIncidentMigrationAppliedFrom: identical(
-      april2026SecurityIncidentMigrationAppliedFrom,
-      sdkOmittedValue,
-    )
-      ? this.april2026SecurityIncidentMigrationAppliedFrom
-      : april2026SecurityIncidentMigrationAppliedFrom as UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?,
-    cve55182MigrationAppliedFrom: identical(
-      cve55182MigrationAppliedFrom,
-      sdkOmittedValue,
-    )
-      ? this.cve55182MigrationAppliedFrom
-      : cve55182MigrationAppliedFrom as UserEventPayloadWithObjectOldSsoProtectionSsoProtectionCve55182MigrationAppliedFrom?,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType,
-  );
+  }) =>
+      UserEventPayloadWithObjectOldSsoProtectionSsoProtection(
+        april2026SecurityIncidentMigrationAppliedFrom: identical(
+          april2026SecurityIncidentMigrationAppliedFrom,
+          sdkOmittedValue,
+        )
+            ? this.april2026SecurityIncidentMigrationAppliedFrom
+            : april2026SecurityIncidentMigrationAppliedFrom
+                as UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?,
+        cve55182MigrationAppliedFrom: identical(
+          cve55182MigrationAppliedFrom,
+          sdkOmittedValue,
+        )
+            ? this.cve55182MigrationAppliedFrom
+            : cve55182MigrationAppliedFrom
+                as UserEventPayloadWithObjectOldSsoProtectionSsoProtectionCve55182MigrationAppliedFrom?,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType,
+      );
 
-  factory UserEventPayloadWithObjectOldSsoProtectionSsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectOldSsoProtectionSsoProtection(
-    april2026SecurityIncidentMigrationAppliedFrom: json[
-      'april2026SecurityIncidentMigrationAppliedFrom'
-    ] != null
-      ? UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom.fromJson(
-      json['april2026SecurityIncidentMigrationAppliedFrom'] as String
-    ) : null,
-    cve55182MigrationAppliedFrom: json['cve55182MigrationAppliedFrom'] != null
-      ? UserEventPayloadWithObjectOldSsoProtectionSsoProtectionCve55182MigrationAppliedFrom.fromJson(
-      json['cve55182MigrationAppliedFrom'] as String
-    ) : null,
-    deploymentType: sdkRequired<UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UserEventPayloadWithObjectOldSsoProtectionSsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectOldSsoProtectionSsoProtection(
+            april2026SecurityIncidentMigrationAppliedFrom: json[
+                        'april2026SecurityIncidentMigrationAppliedFrom'] !=
+                    null
+                ? UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom
+                    .fromJson(
+                        json['april2026SecurityIncidentMigrationAppliedFrom']
+                            as String)
+                : null,
+            cve55182MigrationAppliedFrom: json[
+                        'cve55182MigrationAppliedFrom'] !=
+                    null
+                ? UserEventPayloadWithObjectOldSsoProtectionSsoProtectionCve55182MigrationAppliedFrom
+                    .fromJson(json['cve55182MigrationAppliedFrom'] as String)
+                : null,
+            deploymentType: sdkRequired<
+                UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? UserEventPayloadWithObjectOldSsoProtectionSsoProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (
-      april2026SecurityIncidentMigrationAppliedFrom case final value?
-    ) 'april2026SecurityIncidentMigrationAppliedFrom': value.toJson(),
-    if (cve55182MigrationAppliedFrom case final value?) 'cve55182MigrationAppliedFrom': value.toJson(),
-    'deploymentType': deploymentType.toJson(),
-  };
+        if (april2026SecurityIncidentMigrationAppliedFrom case final value?)
+          'april2026SecurityIncidentMigrationAppliedFrom': value.toJson(),
+        if (cve55182MigrationAppliedFrom case final value?)
+          'cve55182MigrationAppliedFrom': value.toJson(),
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithObjectOldSsoProtection implements SdkJsonModel {
   /// Required object value serialized in the `oldSsoProtection` wire field.
-  final UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection? oldSsoProtection;
+  final UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection?
+      oldSsoProtection;
+
   /// Required enumerated value serialized in the `scope` wire field.
   final UserEventPayloadWithObjectOldSsoProtectionScope scope;
+
   /// Required object value serialized in the `ssoProtection` wire field.
   final UserEventPayloadWithObjectOldSsoProtectionSsoProtection? ssoProtection;
 
@@ -432,7 +554,8 @@ class UserEventPayloadWithObjectOldSsoProtection implements SdkJsonModel {
   });
 
   UserEventPayloadWithObjectOldSsoProtection Function({
-    UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection? oldSsoProtection,
+    UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection?
+        oldSsoProtection,
     UserEventPayloadWithObjectOldSsoProtectionScope scope,
     UserEventPayloadWithObjectOldSsoProtectionSsoProtection? ssoProtection,
   }) get copyWith => _copyWith;
@@ -441,37 +564,53 @@ class UserEventPayloadWithObjectOldSsoProtection implements SdkJsonModel {
     Object? oldSsoProtection = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? ssoProtection = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectOldSsoProtection(
-    oldSsoProtection: identical(
-      oldSsoProtection,
-      sdkOmittedValue,
-    ) ? this.oldSsoProtection : oldSsoProtection as UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection?,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as UserEventPayloadWithObjectOldSsoProtectionScope,
-    ssoProtection: identical(
-      ssoProtection,
-      sdkOmittedValue,
-    ) ? this.ssoProtection : ssoProtection as UserEventPayloadWithObjectOldSsoProtectionSsoProtection?,
-  );
+  }) =>
+      UserEventPayloadWithObjectOldSsoProtection(
+        oldSsoProtection: identical(
+          oldSsoProtection,
+          sdkOmittedValue,
+        )
+            ? this.oldSsoProtection
+            : oldSsoProtection
+                as UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection?,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as UserEventPayloadWithObjectOldSsoProtectionScope,
+        ssoProtection: identical(
+          ssoProtection,
+          sdkOmittedValue,
+        )
+            ? this.ssoProtection
+            : ssoProtection
+                as UserEventPayloadWithObjectOldSsoProtectionSsoProtection?,
+      );
 
-  factory UserEventPayloadWithObjectOldSsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectOldSsoProtection(
-    oldSsoProtection: json['oldSsoProtection'] != null
-      ? UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection.fromJson(
-      json['oldSsoProtection'] as Map<String, dynamic>
-    ) : null,
-    scope: sdkRequired<UserEventPayloadWithObjectOldSsoProtectionScope>(
-      json['scope'] != null ? UserEventPayloadWithObjectOldSsoProtectionScope.fromJson(json['scope'] as String) : null,
-      'scope',
-    ),
-    ssoProtection: json['ssoProtection'] != null ? UserEventPayloadWithObjectOldSsoProtectionSsoProtection.fromJson(
-      json['ssoProtection'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UserEventPayloadWithObjectOldSsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectOldSsoProtection(
+            oldSsoProtection: json['oldSsoProtection'] != null
+                ? UserEventPayloadWithObjectOldSsoProtectionOldSsoProtection
+                    .fromJson(json['oldSsoProtection'] as Map<String, dynamic>)
+                : null,
+            scope: sdkRequired<UserEventPayloadWithObjectOldSsoProtectionScope>(
+              json['scope'] != null
+                  ? UserEventPayloadWithObjectOldSsoProtectionScope.fromJson(
+                      json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+            ssoProtection: json['ssoProtection'] != null
+                ? UserEventPayloadWithObjectOldSsoProtectionSsoProtection
+                    .fromJson(json['ssoProtection'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'oldSsoProtection': oldSsoProtection?.toJson(),
-    'scope': scope.toJson(),
-    'ssoProtection': ssoProtection?.toJson(),
-  };
+        'oldSsoProtection': oldSsoProtection?.toJson(),
+        'scope': scope.toJson(),
+        'ssoProtection': ssoProtection?.toJson(),
+      };
 }

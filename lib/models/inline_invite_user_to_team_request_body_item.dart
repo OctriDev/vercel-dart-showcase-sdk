@@ -7,11 +7,13 @@ part of 'inline.dart';
 class InviteUserToTeamRequestBodyItem implements SdkJsonModel {
   /// The email address of the user to invite
   final String email;
+
   /// The role of the user to invite
   final InviteUserToTeamRequestBodyItemRole? role;
   final List<InviteUserToTeamRequestBodyItemProjectsItem>? projects;
 
-  const InviteUserToTeamRequestBodyItem({required this.email, this.role, this.projects});
+  const InviteUserToTeamRequestBodyItem(
+      {required this.email, this.role, this.projects});
 
   InviteUserToTeamRequestBodyItem Function({
     String email,
@@ -23,43 +25,61 @@ class InviteUserToTeamRequestBodyItem implements SdkJsonModel {
     Object? email = sdkOmittedValue,
     Object? role = sdkOmittedValue,
     Object? projects = sdkOmittedValue,
-  }) => InviteUserToTeamRequestBodyItem(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as InviteUserToTeamRequestBodyItemRole?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as List<InviteUserToTeamRequestBodyItemProjectsItem>?,
-  );
+  }) =>
+      InviteUserToTeamRequestBodyItem(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as InviteUserToTeamRequestBodyItemRole?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as List<InviteUserToTeamRequestBodyItemProjectsItem>?,
+      );
 
   factory InviteUserToTeamRequestBodyItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(InviteUserToTeamRequestBodyItem(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    role: json['role'] != null ? InviteUserToTeamRequestBodyItemRole.fromJson(json['role'] as String) : null,
-    projects: (json['projects'] as List?)?.map(
-      (e) => InviteUserToTeamRequestBodyItemProjectsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+      sdkKeepRawJson(
+          InviteUserToTeamRequestBodyItem(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            role: json['role'] != null
+                ? InviteUserToTeamRequestBodyItemRole.fromJson(
+                    json['role'] as String)
+                : null,
+            projects: (json['projects'] as List?)
+                ?.map((e) =>
+                    InviteUserToTeamRequestBodyItemProjectsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    if (role case final value?) 'role': value.toJson(),
-    if (projects case final value?) 'projects': value.map((item) => item.toJson()).toList(),
-  };
+        'email': email,
+        if (role case final value?) 'role': value.toJson(),
+        if (projects case final value?)
+          'projects': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class RequestAccessToTeamRequestBodyJoinedFrom implements SdkJsonModel {
   /// The origin of the request.
   final RequestAccessToTeamRequestBodyJoinedFromOrigin origin;
+
   /// The commit sha if the origin is a git provider.
   final String? commitId;
+
   /// The ID of the repository for the given Git provider.
   final String? repoId;
+
   /// The path to the repository for the given Git provider.
   final String? repoPath;
+
   /// The ID of the Git account of the user who requests access.
   final RequestAccessToTeamBodyJoinedFromGitUserId? gitUserId;
+
   /// The login name for the Git account of the user who requests access.
   final String? gitUserLogin;
 
@@ -88,42 +108,62 @@ class RequestAccessToTeamRequestBodyJoinedFrom implements SdkJsonModel {
     Object? repoPath = sdkOmittedValue,
     Object? gitUserId = sdkOmittedValue,
     Object? gitUserLogin = sdkOmittedValue,
-  }) => RequestAccessToTeamRequestBodyJoinedFrom(
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as RequestAccessToTeamRequestBodyJoinedFromOrigin,
-    commitId: identical(commitId, sdkOmittedValue) ? this.commitId : commitId as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String?,
-    repoPath: identical(repoPath, sdkOmittedValue) ? this.repoPath : repoPath as String?,
-    gitUserId: identical(
-      gitUserId,
-      sdkOmittedValue,
-    ) ? this.gitUserId : gitUserId as RequestAccessToTeamBodyJoinedFromGitUserId?,
-    gitUserLogin: identical(gitUserLogin, sdkOmittedValue) ? this.gitUserLogin : gitUserLogin as String?,
-  );
+  }) =>
+      RequestAccessToTeamRequestBodyJoinedFrom(
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as RequestAccessToTeamRequestBodyJoinedFromOrigin,
+        commitId: identical(commitId, sdkOmittedValue)
+            ? this.commitId
+            : commitId as String?,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as String?,
+        repoPath: identical(repoPath, sdkOmittedValue)
+            ? this.repoPath
+            : repoPath as String?,
+        gitUserId: identical(
+          gitUserId,
+          sdkOmittedValue,
+        )
+            ? this.gitUserId
+            : gitUserId as RequestAccessToTeamBodyJoinedFromGitUserId?,
+        gitUserLogin: identical(gitUserLogin, sdkOmittedValue)
+            ? this.gitUserLogin
+            : gitUserLogin as String?,
+      );
 
-  factory RequestAccessToTeamRequestBodyJoinedFrom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RequestAccessToTeamRequestBodyJoinedFrom(
-    origin: sdkRequired<RequestAccessToTeamRequestBodyJoinedFromOrigin>(
-      json['origin'] != null ? RequestAccessToTeamRequestBodyJoinedFromOrigin.fromJson(json['origin'] as String) : null,
-      'origin',
-    ),
-    commitId: json['commitId'] as String?,
-    repoId: json['repoId'] as String?,
-    repoPath: json['repoPath'] as String?,
-    gitUserId: json['gitUserId'] != null
-      ? RequestAccessToTeamBodyJoinedFromGitUserId.fromJson(json['gitUserId'])
-      : null,
-    gitUserLogin: json['gitUserLogin'] as String?,
-  ), json);
+  factory RequestAccessToTeamRequestBodyJoinedFrom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestAccessToTeamRequestBodyJoinedFrom(
+            origin: sdkRequired<RequestAccessToTeamRequestBodyJoinedFromOrigin>(
+              json['origin'] != null
+                  ? RequestAccessToTeamRequestBodyJoinedFromOrigin.fromJson(
+                      json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            commitId: json['commitId'] as String?,
+            repoId: json['repoId'] as String?,
+            repoPath: json['repoPath'] as String?,
+            gitUserId: json['gitUserId'] != null
+                ? RequestAccessToTeamBodyJoinedFromGitUserId.fromJson(
+                    json['gitUserId'])
+                : null,
+            gitUserLogin: json['gitUserLogin'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'origin': origin.toJson(),
-    if (commitId case final value?) 'commitId': value,
-    if (repoId case final value?) 'repoId': value,
-    if (repoPath case final value?) 'repoPath': value,
-    if (gitUserId case final value?) 'gitUserId': value.toJson(),
-    if (gitUserLogin case final value?) 'gitUserLogin': value,
-  };
+        'origin': origin.toJson(),
+        if (commitId case final value?) 'commitId': value,
+        if (repoId case final value?) 'repoId': value,
+        if (repoPath case final value?) 'repoPath': value,
+        if (gitUserId case final value?) 'gitUserId': value.toJson(),
+        if (gitUserLogin case final value?) 'gitUserLogin': value,
+      };
 }
 
 class RequestAccessToTeamRequestBody implements SdkJsonModel {
@@ -131,31 +171,38 @@ class RequestAccessToTeamRequestBody implements SdkJsonModel {
 
   const RequestAccessToTeamRequestBody({required this.joinedFrom});
 
-  RequestAccessToTeamRequestBody Function({
-    RequestAccessToTeamRequestBodyJoinedFrom joinedFrom
-  }) get copyWith => _copyWith;
+  RequestAccessToTeamRequestBody Function(
+          {RequestAccessToTeamRequestBodyJoinedFrom joinedFrom})
+      get copyWith => _copyWith;
 
-  RequestAccessToTeamRequestBody _copyWith({Object? joinedFrom = sdkOmittedValue}) => RequestAccessToTeamRequestBody(
-    joinedFrom: identical(
-      joinedFrom,
-      sdkOmittedValue,
-    ) ? this.joinedFrom : joinedFrom as RequestAccessToTeamRequestBodyJoinedFrom,
-  );
+  RequestAccessToTeamRequestBody _copyWith(
+          {Object? joinedFrom = sdkOmittedValue}) =>
+      RequestAccessToTeamRequestBody(
+        joinedFrom: identical(
+          joinedFrom,
+          sdkOmittedValue,
+        )
+            ? this.joinedFrom
+            : joinedFrom as RequestAccessToTeamRequestBodyJoinedFrom,
+      );
 
   factory RequestAccessToTeamRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RequestAccessToTeamRequestBody(
-    joinedFrom: sdkRequired<RequestAccessToTeamRequestBodyJoinedFrom>(
-      json['joinedFrom'] != null ? RequestAccessToTeamRequestBodyJoinedFrom.fromJson(
-        json['joinedFrom'] as Map<String, dynamic>
-      ) : null,
-      'joinedFrom',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          RequestAccessToTeamRequestBody(
+            joinedFrom: sdkRequired<RequestAccessToTeamRequestBodyJoinedFrom>(
+              json['joinedFrom'] != null
+                  ? RequestAccessToTeamRequestBodyJoinedFrom.fromJson(
+                      json['joinedFrom'] as Map<String, dynamic>)
+                  : null,
+              'joinedFrom',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'joinedFrom': joinedFrom.toJson(),
-  };
+        'joinedFrom': joinedFrom.toJson(),
+      };
 }
 
 class RequestAccessToTeamResponseBitbucket implements SdkJsonModel {
@@ -163,23 +210,28 @@ class RequestAccessToTeamResponseBitbucket implements SdkJsonModel {
 
   const RequestAccessToTeamResponseBitbucket({this.login});
 
-  RequestAccessToTeamResponseBitbucket Function({String? login}) get copyWith => _copyWith;
+  RequestAccessToTeamResponseBitbucket Function({String? login}) get copyWith =>
+      _copyWith;
 
   RequestAccessToTeamResponseBitbucket _copyWith(
-    {Object? login = sdkOmittedValue}
-  ) => RequestAccessToTeamResponseBitbucket(
-    login: identical(login, sdkOmittedValue) ? this.login : login as String?,
-  );
+          {Object? login = sdkOmittedValue}) =>
+      RequestAccessToTeamResponseBitbucket(
+        login:
+            identical(login, sdkOmittedValue) ? this.login : login as String?,
+      );
 
-  factory RequestAccessToTeamResponseBitbucket.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RequestAccessToTeamResponseBitbucket(
-    login: json['login'] as String?,
-  ), json);
+  factory RequestAccessToTeamResponseBitbucket.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestAccessToTeamResponseBitbucket(
+            login: json['login'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (login case final value?) 'login': value,
-  };
+        if (login case final value?) 'login': value,
+      };
 }
 
 class RequestAccessToTeamResponseGithub implements SdkJsonModel {
@@ -187,21 +239,28 @@ class RequestAccessToTeamResponseGithub implements SdkJsonModel {
 
   const RequestAccessToTeamResponseGithub({this.login});
 
-  RequestAccessToTeamResponseGithub Function({String? login}) get copyWith => _copyWith;
+  RequestAccessToTeamResponseGithub Function({String? login}) get copyWith =>
+      _copyWith;
 
-  RequestAccessToTeamResponseGithub _copyWith({Object? login = sdkOmittedValue}) => RequestAccessToTeamResponseGithub(
-    login: identical(login, sdkOmittedValue) ? this.login : login as String?,
-  );
+  RequestAccessToTeamResponseGithub _copyWith(
+          {Object? login = sdkOmittedValue}) =>
+      RequestAccessToTeamResponseGithub(
+        login:
+            identical(login, sdkOmittedValue) ? this.login : login as String?,
+      );
 
-  factory RequestAccessToTeamResponseGithub.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RequestAccessToTeamResponseGithub(
-    login: json['login'] as String?,
-  ), json);
+  factory RequestAccessToTeamResponseGithub.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestAccessToTeamResponseGithub(
+            login: json['login'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (login case final value?) 'login': value,
-  };
+        if (login case final value?) 'login': value,
+      };
 }
 
 class RequestAccessToTeamResponseGitlab implements SdkJsonModel {
@@ -209,21 +268,28 @@ class RequestAccessToTeamResponseGitlab implements SdkJsonModel {
 
   const RequestAccessToTeamResponseGitlab({this.login});
 
-  RequestAccessToTeamResponseGitlab Function({String? login}) get copyWith => _copyWith;
+  RequestAccessToTeamResponseGitlab Function({String? login}) get copyWith =>
+      _copyWith;
 
-  RequestAccessToTeamResponseGitlab _copyWith({Object? login = sdkOmittedValue}) => RequestAccessToTeamResponseGitlab(
-    login: identical(login, sdkOmittedValue) ? this.login : login as String?,
-  );
+  RequestAccessToTeamResponseGitlab _copyWith(
+          {Object? login = sdkOmittedValue}) =>
+      RequestAccessToTeamResponseGitlab(
+        login:
+            identical(login, sdkOmittedValue) ? this.login : login as String?,
+      );
 
-  factory RequestAccessToTeamResponseGitlab.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RequestAccessToTeamResponseGitlab(
-    login: json['login'] as String?,
-  ), json);
+  factory RequestAccessToTeamResponseGitlab.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestAccessToTeamResponseGitlab(
+            login: json['login'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (login case final value?) 'login': value,
-  };
+        if (login case final value?) 'login': value,
+      };
 }
 
 class RequestAccessToTeamResponseJoinedFrom implements SdkJsonModel {
@@ -279,60 +345,90 @@ class RequestAccessToTeamResponseJoinedFrom implements SdkJsonModel {
     Object? repoPath = sdkOmittedValue,
     Object? ssoConnectedAt = sdkOmittedValue,
     Object? ssoUserId = sdkOmittedValue,
-  }) => RequestAccessToTeamResponseJoinedFrom(
-    commitId: identical(commitId, sdkOmittedValue) ? this.commitId : commitId as String?,
-    dsyncConnectedAt: identical(
-      dsyncConnectedAt,
-      sdkOmittedValue,
-    ) ? this.dsyncConnectedAt : dsyncConnectedAt as double?,
-    dsyncUserId: identical(dsyncUserId, sdkOmittedValue) ? this.dsyncUserId : dsyncUserId as String?,
-    gitUserId: identical(
-      gitUserId,
-      sdkOmittedValue,
-    ) ? this.gitUserId : gitUserId as RequestAccessToTeamResponseJoinedFromGitUserId?,
-    gitUserLogin: identical(gitUserLogin, sdkOmittedValue) ? this.gitUserLogin : gitUserLogin as String?,
-    idpUserId: identical(idpUserId, sdkOmittedValue) ? this.idpUserId : idpUserId as String?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as RequestAccessToTeamResponseJoinedFromOrigin,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String?,
-    repoPath: identical(repoPath, sdkOmittedValue) ? this.repoPath : repoPath as String?,
-    ssoConnectedAt: identical(ssoConnectedAt, sdkOmittedValue) ? this.ssoConnectedAt : ssoConnectedAt as double?,
-    ssoUserId: identical(ssoUserId, sdkOmittedValue) ? this.ssoUserId : ssoUserId as String?,
-  );
+  }) =>
+      RequestAccessToTeamResponseJoinedFrom(
+        commitId: identical(commitId, sdkOmittedValue)
+            ? this.commitId
+            : commitId as String?,
+        dsyncConnectedAt: identical(
+          dsyncConnectedAt,
+          sdkOmittedValue,
+        )
+            ? this.dsyncConnectedAt
+            : dsyncConnectedAt as double?,
+        dsyncUserId: identical(dsyncUserId, sdkOmittedValue)
+            ? this.dsyncUserId
+            : dsyncUserId as String?,
+        gitUserId: identical(
+          gitUserId,
+          sdkOmittedValue,
+        )
+            ? this.gitUserId
+            : gitUserId as RequestAccessToTeamResponseJoinedFromGitUserId?,
+        gitUserLogin: identical(gitUserLogin, sdkOmittedValue)
+            ? this.gitUserLogin
+            : gitUserLogin as String?,
+        idpUserId: identical(idpUserId, sdkOmittedValue)
+            ? this.idpUserId
+            : idpUserId as String?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as RequestAccessToTeamResponseJoinedFromOrigin,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as String?,
+        repoPath: identical(repoPath, sdkOmittedValue)
+            ? this.repoPath
+            : repoPath as String?,
+        ssoConnectedAt: identical(ssoConnectedAt, sdkOmittedValue)
+            ? this.ssoConnectedAt
+            : ssoConnectedAt as double?,
+        ssoUserId: identical(ssoUserId, sdkOmittedValue)
+            ? this.ssoUserId
+            : ssoUserId as String?,
+      );
 
-  factory RequestAccessToTeamResponseJoinedFrom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RequestAccessToTeamResponseJoinedFrom(
-    commitId: json['commitId'] as String?,
-    dsyncConnectedAt: (json['dsyncConnectedAt'] as num?)?.toDouble(),
-    dsyncUserId: json['dsyncUserId'] as String?,
-    gitUserId: json['gitUserId'] != null
-      ? RequestAccessToTeamResponseJoinedFromGitUserId.fromJson(json['gitUserId'])
-      : null,
-    gitUserLogin: json['gitUserLogin'] as String?,
-    idpUserId: json['idpUserId'] as String?,
-    origin: sdkRequired<RequestAccessToTeamResponseJoinedFromOrigin>(
-      json['origin'] != null ? RequestAccessToTeamResponseJoinedFromOrigin.fromJson(json['origin'] as String) : null,
-      'origin',
-    ),
-    repoId: json['repoId'] as String?,
-    repoPath: json['repoPath'] as String?,
-    ssoConnectedAt: (json['ssoConnectedAt'] as num?)?.toDouble(),
-    ssoUserId: json['ssoUserId'] as String?,
-  ), json);
+  factory RequestAccessToTeamResponseJoinedFrom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestAccessToTeamResponseJoinedFrom(
+            commitId: json['commitId'] as String?,
+            dsyncConnectedAt: (json['dsyncConnectedAt'] as num?)?.toDouble(),
+            dsyncUserId: json['dsyncUserId'] as String?,
+            gitUserId: json['gitUserId'] != null
+                ? RequestAccessToTeamResponseJoinedFromGitUserId.fromJson(
+                    json['gitUserId'])
+                : null,
+            gitUserLogin: json['gitUserLogin'] as String?,
+            idpUserId: json['idpUserId'] as String?,
+            origin: sdkRequired<RequestAccessToTeamResponseJoinedFromOrigin>(
+              json['origin'] != null
+                  ? RequestAccessToTeamResponseJoinedFromOrigin.fromJson(
+                      json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            repoId: json['repoId'] as String?,
+            repoPath: json['repoPath'] as String?,
+            ssoConnectedAt: (json['ssoConnectedAt'] as num?)?.toDouble(),
+            ssoUserId: json['ssoUserId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitId case final value?) 'commitId': value,
-    if (dsyncConnectedAt case final value?) 'dsyncConnectedAt': value,
-    if (dsyncUserId case final value?) 'dsyncUserId': value,
-    if (gitUserId case final value?) 'gitUserId': value.toJson(),
-    if (gitUserLogin case final value?) 'gitUserLogin': value,
-    if (idpUserId case final value?) 'idpUserId': value,
-    'origin': origin.toJson(),
-    if (repoId case final value?) 'repoId': value,
-    if (repoPath case final value?) 'repoPath': value,
-    if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
-    if (ssoUserId case final value?) 'ssoUserId': value,
-  };
+        if (commitId case final value?) 'commitId': value,
+        if (dsyncConnectedAt case final value?) 'dsyncConnectedAt': value,
+        if (dsyncUserId case final value?) 'dsyncUserId': value,
+        if (gitUserId case final value?) 'gitUserId': value.toJson(),
+        if (gitUserLogin case final value?) 'gitUserLogin': value,
+        if (idpUserId case final value?) 'idpUserId': value,
+        'origin': origin.toJson(),
+        if (repoId case final value?) 'repoId': value,
+        if (repoPath case final value?) 'repoPath': value,
+        if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
+        if (ssoUserId case final value?) 'ssoUserId': value,
+      };
 }
 
 class RequestAccessToTeamResponse implements SdkJsonModel {
@@ -376,60 +472,89 @@ class RequestAccessToTeamResponse implements SdkJsonModel {
     Object? joinedFrom = sdkOmittedValue,
     Object? teamName = sdkOmittedValue,
     Object? teamSlug = sdkOmittedValue,
-  }) => RequestAccessToTeamResponse(
-    accessRequestedAt: identical(
-      accessRequestedAt,
-      sdkOmittedValue,
-    ) ? this.accessRequestedAt : accessRequestedAt as double?,
-    bitbucket: identical(
-      bitbucket,
-      sdkOmittedValue,
-    ) ? this.bitbucket : bitbucket as RequestAccessToTeamResponseBitbucket?,
-    confirmed: identical(
-      confirmed,
-      sdkOmittedValue,
-    ) ? this.confirmed : confirmed as RequestAccessToTeamResponseConfirmed,
-    github: identical(github, sdkOmittedValue) ? this.github : github as RequestAccessToTeamResponseGithub?,
-    gitlab: identical(gitlab, sdkOmittedValue) ? this.gitlab : gitlab as RequestAccessToTeamResponseGitlab?,
-    joinedFrom: identical(
-      joinedFrom,
-      sdkOmittedValue,
-    ) ? this.joinedFrom : joinedFrom as RequestAccessToTeamResponseJoinedFrom?,
-    teamName: identical(teamName, sdkOmittedValue) ? this.teamName : teamName as String,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String,
-  );
+  }) =>
+      RequestAccessToTeamResponse(
+        accessRequestedAt: identical(
+          accessRequestedAt,
+          sdkOmittedValue,
+        )
+            ? this.accessRequestedAt
+            : accessRequestedAt as double?,
+        bitbucket: identical(
+          bitbucket,
+          sdkOmittedValue,
+        )
+            ? this.bitbucket
+            : bitbucket as RequestAccessToTeamResponseBitbucket?,
+        confirmed: identical(
+          confirmed,
+          sdkOmittedValue,
+        )
+            ? this.confirmed
+            : confirmed as RequestAccessToTeamResponseConfirmed,
+        github: identical(github, sdkOmittedValue)
+            ? this.github
+            : github as RequestAccessToTeamResponseGithub?,
+        gitlab: identical(gitlab, sdkOmittedValue)
+            ? this.gitlab
+            : gitlab as RequestAccessToTeamResponseGitlab?,
+        joinedFrom: identical(
+          joinedFrom,
+          sdkOmittedValue,
+        )
+            ? this.joinedFrom
+            : joinedFrom as RequestAccessToTeamResponseJoinedFrom?,
+        teamName: identical(teamName, sdkOmittedValue)
+            ? this.teamName
+            : teamName as String,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String,
+      );
 
-  factory RequestAccessToTeamResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RequestAccessToTeamResponse(
-    accessRequestedAt: (json['accessRequestedAt'] as num?)?.toDouble(),
-    bitbucket: json['bitbucket'] != null ? RequestAccessToTeamResponseBitbucket.fromJson(
-      json['bitbucket'] as Map<String, dynamic>
-    ) : null,
-    confirmed: sdkRequired<RequestAccessToTeamResponseConfirmed>(
-      json['confirmed'] != null ? RequestAccessToTeamResponseConfirmed.fromJson(json['confirmed'] as bool) : null,
-      'confirmed',
-    ),
-    github: json['github'] != null
-      ? RequestAccessToTeamResponseGithub.fromJson(json['github'] as Map<String, dynamic>)
-      : null,
-    gitlab: json['gitlab'] != null
-      ? RequestAccessToTeamResponseGitlab.fromJson(json['gitlab'] as Map<String, dynamic>)
-      : null,
-    joinedFrom: json['joinedFrom'] != null ? RequestAccessToTeamResponseJoinedFrom.fromJson(
-      json['joinedFrom'] as Map<String, dynamic>
-    ) : null,
-    teamName: sdkRequired<String>(json['teamName'] as String?, 'teamName'),
-    teamSlug: sdkRequired<String>(json['teamSlug'] as String?, 'teamSlug'),
-  ), json);
+  factory RequestAccessToTeamResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RequestAccessToTeamResponse(
+            accessRequestedAt: (json['accessRequestedAt'] as num?)?.toDouble(),
+            bitbucket: json['bitbucket'] != null
+                ? RequestAccessToTeamResponseBitbucket.fromJson(
+                    json['bitbucket'] as Map<String, dynamic>)
+                : null,
+            confirmed: sdkRequired<RequestAccessToTeamResponseConfirmed>(
+              json['confirmed'] != null
+                  ? RequestAccessToTeamResponseConfirmed.fromJson(
+                      json['confirmed'] as bool)
+                  : null,
+              'confirmed',
+            ),
+            github: json['github'] != null
+                ? RequestAccessToTeamResponseGithub.fromJson(
+                    json['github'] as Map<String, dynamic>)
+                : null,
+            gitlab: json['gitlab'] != null
+                ? RequestAccessToTeamResponseGitlab.fromJson(
+                    json['gitlab'] as Map<String, dynamic>)
+                : null,
+            joinedFrom: json['joinedFrom'] != null
+                ? RequestAccessToTeamResponseJoinedFrom.fromJson(
+                    json['joinedFrom'] as Map<String, dynamic>)
+                : null,
+            teamName:
+                sdkRequired<String>(json['teamName'] as String?, 'teamName'),
+            teamSlug:
+                sdkRequired<String>(json['teamSlug'] as String?, 'teamSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (accessRequestedAt case final value?) 'accessRequestedAt': value,
-    'bitbucket': bitbucket?.toJson(),
-    'confirmed': confirmed.toJson(),
-    'github': github?.toJson(),
-    'gitlab': gitlab?.toJson(),
-    if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
-    'teamName': teamName,
-    'teamSlug': teamSlug,
-  };
+        if (accessRequestedAt case final value?) 'accessRequestedAt': value,
+        'bitbucket': bitbucket?.toJson(),
+        'confirmed': confirmed.toJson(),
+        'github': github?.toJson(),
+        'gitlab': gitlab?.toJson(),
+        if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
+        'teamName': teamName,
+        'teamSlug': teamSlug,
+      };
 }

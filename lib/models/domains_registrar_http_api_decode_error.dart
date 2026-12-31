@@ -8,32 +8,44 @@ part of 'domains_registrar.dart';
 class HttpApiDecodeError implements SdkJsonModel {
   /// Required array value serialized in the `issues` wire field.
   final List<Issue> issues;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const HttpApiDecodeError({required this.issues, required this.message});
 
-  HttpApiDecodeError Function({List<Issue> issues, String message}) get copyWith => _copyWith;
+  HttpApiDecodeError Function({List<Issue> issues, String message})
+      get copyWith => _copyWith;
 
   HttpApiDecodeError _copyWith({
     Object? issues = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => HttpApiDecodeError(
-    issues: identical(issues, sdkOmittedValue) ? this.issues : issues as List<Issue>,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      HttpApiDecodeError(
+        issues: identical(issues, sdkOmittedValue)
+            ? this.issues
+            : issues as List<Issue>,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory HttpApiDecodeError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(HttpApiDecodeError(
-    issues: sdkRequired<List<Issue>>(
-      (json['issues'] as List?)?.map((e) => Issue.fromJson(e as Map<String, dynamic>)).toList(),
-      'issues',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory HttpApiDecodeError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          HttpApiDecodeError(
+            issues: sdkRequired<List<Issue>>(
+              (json['issues'] as List?)
+                  ?.map((e) => Issue.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'issues',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'issues': issues.map((item) => item.toJson()).toList(),
-    'message': message,
-  };
+        'issues': issues.map((item) => item.toJson()).toList(),
+        'message': message,
+      };
 }

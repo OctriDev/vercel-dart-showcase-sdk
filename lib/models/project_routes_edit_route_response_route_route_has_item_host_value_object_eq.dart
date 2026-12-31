@@ -4,25 +4,35 @@
 part of 'project_routes_edit.dart';
 
 // project_routes_edit domain models
-sealed class EditRouteResponseRouteRouteHasItemHostValueObjectEq extends SdkUnion {
+sealed class EditRouteResponseRouteRouteHasItemHostValueObjectEq
+    extends SdkUnion {
   const EditRouteResponseRouteRouteHasItemHostValueObjectEq();
-  factory EditRouteResponseRouteRouteHasItemHostValueObjectEq.fromJson(Object? json) {
-    if (json is String) { return EditRouteResponseRouteRouteHasItemHostValueObjectEqString(json); }
-    if (json is num) { return EditRouteResponseRouteRouteHasItemHostValueObjectEqDouble(json.toDouble()); }
-    throw FormatException("No variant matched for EditRouteResponseRouteRouteHasItemHostValueObjectEq");
+  factory EditRouteResponseRouteRouteHasItemHostValueObjectEq.fromJson(
+      Object? json) {
+    if (json is String) {
+      return EditRouteResponseRouteRouteHasItemHostValueObjectEqString(json);
+    }
+    if (json is num) {
+      return EditRouteResponseRouteRouteHasItemHostValueObjectEqDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for EditRouteResponseRouteRouteHasItemHostValueObjectEq");
   }
 }
 
 final class EditRouteResponseRouteRouteHasItemHostValueObjectEqString
-  extends EditRouteResponseRouteRouteHasItemHostValueObjectEq {
+    extends EditRouteResponseRouteRouteHasItemHostValueObjectEq {
   final String value;
   const EditRouteResponseRouteRouteHasItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class EditRouteResponseRouteRouteHasItemHostValueObjectEqDouble
-  extends EditRouteResponseRouteRouteHasItemHostValueObjectEq {
+    extends EditRouteResponseRouteRouteHasItemHostValueObjectEq {
   final double value;
   const EditRouteResponseRouteRouteHasItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

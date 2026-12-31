@@ -8,7 +8,8 @@ class UpdateDrainRequestSourceWithExternalResourceId implements SdkJsonModel {
   final String? kind;
   final String externalResourceId;
 
-  const UpdateDrainRequestSourceWithExternalResourceId({this.kind, required this.externalResourceId});
+  const UpdateDrainRequestSourceWithExternalResourceId(
+      {this.kind, required this.externalResourceId});
 
   UpdateDrainRequestSourceWithExternalResourceId Function({
     String? kind,
@@ -18,78 +19,100 @@ class UpdateDrainRequestSourceWithExternalResourceId implements SdkJsonModel {
   UpdateDrainRequestSourceWithExternalResourceId _copyWith({
     Object? kind = sdkOmittedValue,
     Object? externalResourceId = sdkOmittedValue,
-  }) => UpdateDrainRequestSourceWithExternalResourceId(
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String?,
-    externalResourceId: identical(
-      externalResourceId,
-      sdkOmittedValue,
-    ) ? this.externalResourceId : externalResourceId as String,
-  );
+  }) =>
+      UpdateDrainRequestSourceWithExternalResourceId(
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String?,
+        externalResourceId: identical(
+          externalResourceId,
+          sdkOmittedValue,
+        )
+            ? this.externalResourceId
+            : externalResourceId as String,
+      );
 
-  factory UpdateDrainRequestSourceWithExternalResourceId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestSourceWithExternalResourceId(
-    kind: json['kind'] as String?,
-    externalResourceId: sdkRequired<String>(json['externalResourceId'] as String?, 'externalResourceId'),
-  ), json);
+  factory UpdateDrainRequestSourceWithExternalResourceId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestSourceWithExternalResourceId(
+            kind: json['kind'] as String?,
+            externalResourceId: sdkRequired<String>(
+                json['externalResourceId'] as String?, 'externalResourceId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (kind case final value?) 'kind': value,
-    'externalResourceId': externalResourceId,
-  };
+        if (kind case final value?) 'kind': value,
+        'externalResourceId': externalResourceId,
+      };
 }
 
 class UpdateDrainRequestSourceWithResourceId implements SdkJsonModel {
   final String? kind;
   final String resourceId;
 
-  const UpdateDrainRequestSourceWithResourceId({this.kind, required this.resourceId});
+  const UpdateDrainRequestSourceWithResourceId(
+      {this.kind, required this.resourceId});
 
-  UpdateDrainRequestSourceWithResourceId Function({String? kind, String resourceId}) get copyWith => _copyWith;
+  UpdateDrainRequestSourceWithResourceId Function(
+      {String? kind, String resourceId}) get copyWith => _copyWith;
 
   UpdateDrainRequestSourceWithResourceId _copyWith({
     Object? kind = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => UpdateDrainRequestSourceWithResourceId(
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String?,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-  );
+  }) =>
+      UpdateDrainRequestSourceWithResourceId(
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String?,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+      );
 
-  factory UpdateDrainRequestSourceWithResourceId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestSourceWithResourceId(
-    kind: json['kind'] as String?,
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-  ), json);
+  factory UpdateDrainRequestSourceWithResourceId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestSourceWithResourceId(
+            kind: json['kind'] as String?,
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (kind case final value?) 'kind': value,
-    'resourceId': resourceId,
-  };
+        if (kind case final value?) 'kind': value,
+        'resourceId': resourceId,
+      };
 }
 
-class UpdateDrainRequestSourceWithKindAndKindIntegration implements SdkJsonModel {
+class UpdateDrainRequestSourceWithKindAndKindIntegration
+    implements SdkJsonModel {
   final String kind;
 
-  const UpdateDrainRequestSourceWithKindAndKindIntegration({required this.kind});
+  const UpdateDrainRequestSourceWithKindAndKindIntegration(
+      {required this.kind});
 
-  UpdateDrainRequestSourceWithKindAndKindIntegration Function({String kind}) get copyWith => _copyWith;
+  UpdateDrainRequestSourceWithKindAndKindIntegration Function({String kind})
+      get copyWith => _copyWith;
 
   UpdateDrainRequestSourceWithKindAndKindIntegration _copyWith(
-    {Object? kind = sdkOmittedValue}
-  ) => UpdateDrainRequestSourceWithKindAndKindIntegration(
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-  );
+          {Object? kind = sdkOmittedValue}) =>
+      UpdateDrainRequestSourceWithKindAndKindIntegration(
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+      );
 
-  factory UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestSourceWithKindAndKindIntegration(
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-  ), json);
+  factory UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestSourceWithKindAndKindIntegration(
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind,
-  };
+        'kind': kind,
+      };
 }
 
 class UpdateDrainRequestSourceWithKindSelfServed implements SdkJsonModel {
@@ -97,23 +120,27 @@ class UpdateDrainRequestSourceWithKindSelfServed implements SdkJsonModel {
 
   const UpdateDrainRequestSourceWithKindSelfServed({required this.kind});
 
-  UpdateDrainRequestSourceWithKindSelfServed Function({String kind}) get copyWith => _copyWith;
+  UpdateDrainRequestSourceWithKindSelfServed Function({String kind})
+      get copyWith => _copyWith;
 
   UpdateDrainRequestSourceWithKindSelfServed _copyWith(
-    {Object? kind = sdkOmittedValue}
-  ) => UpdateDrainRequestSourceWithKindSelfServed(
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-  );
+          {Object? kind = sdkOmittedValue}) =>
+      UpdateDrainRequestSourceWithKindSelfServed(
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+      );
 
-  factory UpdateDrainRequestSourceWithKindSelfServed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestSourceWithKindSelfServed(
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-  ), json);
+  factory UpdateDrainRequestSourceWithKindSelfServed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestSourceWithKindSelfServed(
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind,
-  };
+        'kind': kind,
+      };
 }
 
 sealed class UpdateDrainRequestSource extends SdkUnion {
@@ -121,70 +148,84 @@ sealed class UpdateDrainRequestSource extends SdkUnion {
   factory UpdateDrainRequestSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = UpdateDrainRequestSourceWithExternalResourceId.fromJson(json);
+        final value =
+            UpdateDrainRequestSourceWithExternalResourceId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UpdateDrainRequestSourceWithExternalResourceIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UpdateDrainRequestSourceWithResourceId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDrainRequestSourceWithResourceIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDrainRequestSourceWithResourceIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(json);
+        final value =
+            UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UpdateDrainRequestSourceWithKindAndKindIntegrationModel(value);
         }
       } catch (_) {}
       try {
         final value = UpdateDrainRequestSourceWithKindSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDrainRequestSourceWithKindSelfServedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDrainRequestSourceWithKindSelfServedModel(value);
+        }
       } catch (_) {}
     }
     try {
       return UpdateDrainRequestSourceWithExternalResourceIdModel(
-        UpdateDrainRequestSourceWithExternalResourceId.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDrainRequestSourceWithExternalResourceId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDrainRequestSourceWithResourceIdModel(
-        UpdateDrainRequestSourceWithResourceId.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDrainRequestSourceWithResourceId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDrainRequestSourceWithKindAndKindIntegrationModel(
-        UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDrainRequestSourceWithKindSelfServedModel(
-        UpdateDrainRequestSourceWithKindSelfServed.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateDrainRequestSourceWithKindSelfServed.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UpdateDrainRequestSource");
   }
 }
 
-final class UpdateDrainRequestSourceWithExternalResourceIdModel extends UpdateDrainRequestSource {
+final class UpdateDrainRequestSourceWithExternalResourceIdModel
+    extends UpdateDrainRequestSource {
   final UpdateDrainRequestSourceWithExternalResourceId value;
   const UpdateDrainRequestSourceWithExternalResourceIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDrainRequestSourceWithResourceIdModel extends UpdateDrainRequestSource {
+final class UpdateDrainRequestSourceWithResourceIdModel
+    extends UpdateDrainRequestSource {
   final UpdateDrainRequestSourceWithResourceId value;
   const UpdateDrainRequestSourceWithResourceIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDrainRequestSourceWithKindAndKindIntegrationModel extends UpdateDrainRequestSource {
+final class UpdateDrainRequestSourceWithKindAndKindIntegrationModel
+    extends UpdateDrainRequestSource {
   final UpdateDrainRequestSourceWithKindAndKindIntegration value;
   const UpdateDrainRequestSourceWithKindAndKindIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDrainRequestSourceWithKindSelfServedModel extends UpdateDrainRequestSource {
+final class UpdateDrainRequestSourceWithKindSelfServedModel
+    extends UpdateDrainRequestSource {
   final UpdateDrainRequestSourceWithKindSelfServed value;
   const UpdateDrainRequestSourceWithKindSelfServedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -8,12 +8,15 @@ part of 'domains_registrar.dart';
 class DNSSECEnabled implements SdkJsonModel {
   /// Required enumerated value serialized in the `status` wire field.
   final DNSSECEnabledStatus status;
+
   /// Required enumerated value serialized in the `code` wire field.
   final DNSSECEnabledCode code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const DNSSECEnabled({required this.status, required this.code, required this.message});
+  const DNSSECEnabled(
+      {required this.status, required this.code, required this.message});
 
   DNSSECEnabled Function({
     DNSSECEnabledStatus status,
@@ -25,28 +28,41 @@ class DNSSECEnabled implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DNSSECEnabled(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DNSSECEnabledStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DNSSECEnabledCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DNSSECEnabled(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DNSSECEnabledStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DNSSECEnabledCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DNSSECEnabled.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DNSSECEnabled(
-    status: sdkRequired<DNSSECEnabledStatus>(
-      json['status'] != null ? DNSSECEnabledStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DNSSECEnabledCode>(
-      json['code'] != null ? DNSSECEnabledCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DNSSECEnabled.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      DNSSECEnabled(
+        status: sdkRequired<DNSSECEnabledStatus>(
+          json['status'] != null
+              ? DNSSECEnabledStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<DNSSECEnabledCode>(
+          json['code'] != null
+              ? DNSSECEnabledCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

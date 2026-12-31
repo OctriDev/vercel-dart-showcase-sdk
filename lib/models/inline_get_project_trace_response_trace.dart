@@ -10,7 +10,11 @@ class GetProjectTraceResponseTrace implements SdkJsonModel {
   final List<GetProjectTraceResponseTraceSpansItem> spans;
   final String traceId;
 
-  const GetProjectTraceResponseTrace({this.resources, this.rootSpanId, required this.spans, required this.traceId});
+  const GetProjectTraceResponseTrace(
+      {this.resources,
+      this.rootSpanId,
+      required this.spans,
+      required this.traceId});
 
   GetProjectTraceResponseTrace Function({
     List<GetProjectTraceResponseTraceResourcesItem>? resources,
@@ -24,38 +28,52 @@ class GetProjectTraceResponseTrace implements SdkJsonModel {
     Object? rootSpanId = sdkOmittedValue,
     Object? spans = sdkOmittedValue,
     Object? traceId = sdkOmittedValue,
-  }) => GetProjectTraceResponseTrace(
-    resources: identical(
-      resources,
-      sdkOmittedValue,
-    ) ? this.resources : resources as List<GetProjectTraceResponseTraceResourcesItem>?,
-    rootSpanId: identical(rootSpanId, sdkOmittedValue) ? this.rootSpanId : rootSpanId as String?,
-    spans: identical(spans, sdkOmittedValue) ? this.spans : spans as List<GetProjectTraceResponseTraceSpansItem>,
-    traceId: identical(traceId, sdkOmittedValue) ? this.traceId : traceId as String,
-  );
+  }) =>
+      GetProjectTraceResponseTrace(
+        resources: identical(
+          resources,
+          sdkOmittedValue,
+        )
+            ? this.resources
+            : resources as List<GetProjectTraceResponseTraceResourcesItem>?,
+        rootSpanId: identical(rootSpanId, sdkOmittedValue)
+            ? this.rootSpanId
+            : rootSpanId as String?,
+        spans: identical(spans, sdkOmittedValue)
+            ? this.spans
+            : spans as List<GetProjectTraceResponseTraceSpansItem>,
+        traceId: identical(traceId, sdkOmittedValue)
+            ? this.traceId
+            : traceId as String,
+      );
 
   factory GetProjectTraceResponseTrace.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectTraceResponseTrace(
-    resources: (json['resources'] as List?)?.map(
-      (e) => GetProjectTraceResponseTraceResourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    rootSpanId: json['rootSpanId'] as String?,
-    spans: sdkRequired<List<GetProjectTraceResponseTraceSpansItem>>(
-      (json['spans'] as List?)?.map(
-        (e) => GetProjectTraceResponseTraceSpansItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'spans',
-    ),
-    traceId: sdkRequired<String>(json['traceId'] as String?, 'traceId'),
-  ), json);
+      sdkKeepRawJson(
+          GetProjectTraceResponseTrace(
+            resources: (json['resources'] as List?)
+                ?.map((e) => GetProjectTraceResponseTraceResourcesItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            rootSpanId: json['rootSpanId'] as String?,
+            spans: sdkRequired<List<GetProjectTraceResponseTraceSpansItem>>(
+              (json['spans'] as List?)
+                  ?.map((e) => GetProjectTraceResponseTraceSpansItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'spans',
+            ),
+            traceId: sdkRequired<String>(json['traceId'] as String?, 'traceId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (resources case final value?) 'resources': value.map((item) => item.toJson()).toList(),
-    if (rootSpanId case final value?) 'rootSpanId': value,
-    'spans': spans.map((item) => item.toJson()).toList(),
-    'traceId': traceId,
-  };
+        if (resources case final value?)
+          'resources': value.map((item) => item.toJson()).toList(),
+        if (rootSpanId case final value?) 'rootSpanId': value,
+        'spans': spans.map((item) => item.toJson()).toList(),
+        'traceId': traceId,
+      };
 }
 
 class GetProjectTraceResponse implements SdkJsonModel {
@@ -63,34 +81,48 @@ class GetProjectTraceResponse implements SdkJsonModel {
 
   const GetProjectTraceResponse({required this.trace});
 
-  GetProjectTraceResponse Function({GetProjectTraceResponseTrace trace}) get copyWith => _copyWith;
+  GetProjectTraceResponse Function({GetProjectTraceResponseTrace trace})
+      get copyWith => _copyWith;
 
-  GetProjectTraceResponse _copyWith({Object? trace = sdkOmittedValue}) => GetProjectTraceResponse(
-    trace: identical(trace, sdkOmittedValue) ? this.trace : trace as GetProjectTraceResponseTrace,
-  );
+  GetProjectTraceResponse _copyWith({Object? trace = sdkOmittedValue}) =>
+      GetProjectTraceResponse(
+        trace: identical(trace, sdkOmittedValue)
+            ? this.trace
+            : trace as GetProjectTraceResponseTrace,
+      );
 
-  factory GetProjectTraceResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetProjectTraceResponse(
-    trace: sdkRequired<GetProjectTraceResponseTrace>(
-      json['trace'] != null ? GetProjectTraceResponseTrace.fromJson(json['trace'] as Map<String, dynamic>) : null,
-      'trace',
-    ),
-  ), json);
+  factory GetProjectTraceResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectTraceResponse(
+            trace: sdkRequired<GetProjectTraceResponseTrace>(
+              json['trace'] != null
+                  ? GetProjectTraceResponseTrace.fromJson(
+                      json['trace'] as Map<String, dynamic>)
+                  : null,
+              'trace',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'trace': trace.toJson(),
-  };
+        'trace': trace.toJson(),
+      };
 }
 
 class CreateProjectRequestBodyEnvironmentVariablesItem implements SdkJsonModel {
   /// Name of the ENV variable
   final String key;
+
   /// Deployment Target or Targets in which the ENV variable will be used
   final List<CreateProjectRequestBodyEnvironmentVariablesItemTargetItem> target;
+
   /// If defined, the git branch of the environment variable (must have target=preview)
   final String? gitBranch;
+
   /// Type of the ENV variable
   final CreateProjectRequestBodyEnvironmentVariablesItemType? type;
+
   /// Value for the ENV variable
   final String value;
 
@@ -116,41 +148,57 @@ class CreateProjectRequestBodyEnvironmentVariablesItem implements SdkJsonModel {
     Object? gitBranch = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateProjectRequestBodyEnvironmentVariablesItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as List<CreateProjectRequestBodyEnvironmentVariablesItemTargetItem>,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateProjectRequestBodyEnvironmentVariablesItemType?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      CreateProjectRequestBodyEnvironmentVariablesItem(
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target as List<
+                CreateProjectRequestBodyEnvironmentVariablesItemTargetItem>,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateProjectRequestBodyEnvironmentVariablesItemType?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory CreateProjectRequestBodyEnvironmentVariablesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectRequestBodyEnvironmentVariablesItem(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    target: sdkRequired<List<CreateProjectRequestBodyEnvironmentVariablesItemTargetItem>>(
-      (json['target'] as List?)?.map(
-        (e) => CreateProjectRequestBodyEnvironmentVariablesItemTargetItem.fromJson(e as String)
-      ).toList(),
-      'target',
-    ),
-    gitBranch: json['gitBranch'] as String?,
-    type: json['type'] != null
-      ? CreateProjectRequestBodyEnvironmentVariablesItemType.fromJson(json['type'] as String)
-      : null,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CreateProjectRequestBodyEnvironmentVariablesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectRequestBodyEnvironmentVariablesItem(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            target: sdkRequired<
+                List<
+                    CreateProjectRequestBodyEnvironmentVariablesItemTargetItem>>(
+              (json['target'] as List?)
+                  ?.map((e) =>
+                      CreateProjectRequestBodyEnvironmentVariablesItemTargetItem
+                          .fromJson(e as String))
+                  .toList(),
+              'target',
+            ),
+            gitBranch: json['gitBranch'] as String?,
+            type: json['type'] != null
+                ? CreateProjectRequestBodyEnvironmentVariablesItemType.fromJson(
+                    json['type'] as String)
+                : null,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'target': target.map((item) => item.toJson()).toList(),
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (type case final value?) 'type': value.toJson(),
-    'value': value,
-  };
+        'key': key,
+        'target': target.map((item) => item.toJson()).toList(),
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (type case final value?) 'type': value.toJson(),
+        'value': value,
+      };
 }
 
 /// The Git Repository that will be connected to the project. When this is defined, any pushes to the specified
@@ -158,10 +206,12 @@ class CreateProjectRequestBodyEnvironmentVariablesItem implements SdkJsonModel {
 class CreateProjectRequestBodyGitRepository implements SdkJsonModel {
   /// The name of the git repository. For example: \"vercel/next.js\"
   final String repo;
+
   /// The Git Provider of the repository
   final CreateProjectRequestBodyGitRepositoryType type;
 
-  const CreateProjectRequestBodyGitRepository({required this.repo, required this.type});
+  const CreateProjectRequestBodyGitRepository(
+      {required this.repo, required this.type});
 
   CreateProjectRequestBodyGitRepository Function({
     String repo,
@@ -171,25 +221,34 @@ class CreateProjectRequestBodyGitRepository implements SdkJsonModel {
   CreateProjectRequestBodyGitRepository _copyWith({
     Object? repo = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateProjectRequestBodyGitRepository(
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateProjectRequestBodyGitRepositoryType,
-  );
+  }) =>
+      CreateProjectRequestBodyGitRepository(
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateProjectRequestBodyGitRepositoryType,
+      );
 
-  factory CreateProjectRequestBodyGitRepository.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectRequestBodyGitRepository(
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    type: sdkRequired<CreateProjectRequestBodyGitRepositoryType>(
-      json['type'] != null ? CreateProjectRequestBodyGitRepositoryType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CreateProjectRequestBodyGitRepository.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectRequestBodyGitRepository(
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            type: sdkRequired<CreateProjectRequestBodyGitRepositoryType>(
+              json['type'] != null
+                  ? CreateProjectRequestBodyGitRepositoryType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'repo': repo,
-    'type': type.toJson(),
-  };
+        'repo': repo,
+        'type': type.toJson(),
+      };
 }
 
 /// The Vercel Auth setting for the project (historically named \"SSO Protection\")
@@ -198,41 +257,51 @@ class CreateProjectRequestBodySsoProtection implements SdkJsonModel {
 
   const CreateProjectRequestBodySsoProtection({required this.deploymentType});
 
-  CreateProjectRequestBodySsoProtection Function({
-    CreateProjectRequestBodySsoProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  CreateProjectRequestBodySsoProtection Function(
+          {CreateProjectRequestBodySsoProtectionDeploymentType deploymentType})
+      get copyWith => _copyWith;
 
-  CreateProjectRequestBodySsoProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => CreateProjectRequestBodySsoProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as CreateProjectRequestBodySsoProtectionDeploymentType,
-  );
+  CreateProjectRequestBodySsoProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      CreateProjectRequestBodySsoProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as CreateProjectRequestBodySsoProtectionDeploymentType,
+      );
 
-  factory CreateProjectRequestBodySsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectRequestBodySsoProtection(
-    deploymentType: sdkRequired<CreateProjectRequestBodySsoProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? CreateProjectRequestBodySsoProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory CreateProjectRequestBodySsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectRequestBodySsoProtection(
+            deploymentType: sdkRequired<
+                CreateProjectRequestBodySsoProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? CreateProjectRequestBodySsoProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Specifies the default region and failover regions for sandboxes created in the project
 class CreateProjectRequestBodySandbox implements SdkJsonModel {
   /// The Vercel region sandboxes in this project are created in by default.
   final CreateProjectRequestBodySandboxRegion? region;
+
   /// The regions sandboxes in this project fall back to when they cannot be created in `region`.
-  final List<CreateProjectRequestBodySandboxFailoverRegionsItem>? failoverRegions;
+  final List<CreateProjectRequestBodySandboxFailoverRegionsItem>?
+      failoverRegions;
 
   const CreateProjectRequestBodySandbox({this.region, this.failoverRegions});
 
@@ -244,37 +313,53 @@ class CreateProjectRequestBodySandbox implements SdkJsonModel {
   CreateProjectRequestBodySandbox _copyWith({
     Object? region = sdkOmittedValue,
     Object? failoverRegions = sdkOmittedValue,
-  }) => CreateProjectRequestBodySandbox(
-    region: identical(region, sdkOmittedValue) ? this.region : region as CreateProjectRequestBodySandboxRegion?,
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    ) ? this.failoverRegions : failoverRegions as List<CreateProjectRequestBodySandboxFailoverRegionsItem>?,
-  );
+  }) =>
+      CreateProjectRequestBodySandbox(
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as CreateProjectRequestBodySandboxRegion?,
+        failoverRegions: identical(
+          failoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.failoverRegions
+            : failoverRegions
+                as List<CreateProjectRequestBodySandboxFailoverRegionsItem>?,
+      );
 
   factory CreateProjectRequestBodySandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectRequestBodySandbox(
-    region: json['region'] != null ? CreateProjectRequestBodySandboxRegion.fromJson(json['region'] as String) : null,
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => CreateProjectRequestBodySandboxFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+      sdkKeepRawJson(
+          CreateProjectRequestBodySandbox(
+            region: json['region'] != null
+                ? CreateProjectRequestBodySandboxRegion.fromJson(
+                    json['region'] as String)
+                : null,
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    CreateProjectRequestBodySandboxFailoverRegionsItem.fromJson(
+                        e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (region case final value?) 'region': value.toJson(),
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-  };
+        if (region case final value?) 'region': value.toJson(),
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// OpenID Connect JSON Web Token generation configuration.
 class CreateProjectRequestBodyOidcTokenConfig implements SdkJsonModel {
   /// Whether or not to generate OpenID Connect JSON Web Tokens.
   final bool? enabled;
+
   /// team: `https://oidc.vercel.com/[team_slug]` global: `https://oidc.vercel.com`
   final CreateProjectRequestBodyOidcTokenConfigIssuerMode? issuerMode;
 
-  const CreateProjectRequestBodyOidcTokenConfig({this.enabled, this.issuerMode});
+  const CreateProjectRequestBodyOidcTokenConfig(
+      {this.enabled, this.issuerMode});
 
   CreateProjectRequestBodyOidcTokenConfig Function({
     bool? enabled,
@@ -284,32 +369,43 @@ class CreateProjectRequestBodyOidcTokenConfig implements SdkJsonModel {
   CreateProjectRequestBodyOidcTokenConfig _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? issuerMode = sdkOmittedValue,
-  }) => CreateProjectRequestBodyOidcTokenConfig(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as bool?,
-    issuerMode: identical(
-      issuerMode,
-      sdkOmittedValue,
-    ) ? this.issuerMode : issuerMode as CreateProjectRequestBodyOidcTokenConfigIssuerMode?,
-  );
+  }) =>
+      CreateProjectRequestBodyOidcTokenConfig(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as bool?,
+        issuerMode: identical(
+          issuerMode,
+          sdkOmittedValue,
+        )
+            ? this.issuerMode
+            : issuerMode as CreateProjectRequestBodyOidcTokenConfigIssuerMode?,
+      );
 
-  factory CreateProjectRequestBodyOidcTokenConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectRequestBodyOidcTokenConfig(
-    enabled: json['enabled'] as bool?,
-    issuerMode: json['issuerMode'] != null
-      ? CreateProjectRequestBodyOidcTokenConfigIssuerMode.fromJson(json['issuerMode'] as String)
-      : null,
-  ), json);
+  factory CreateProjectRequestBodyOidcTokenConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectRequestBodyOidcTokenConfig(
+            enabled: json['enabled'] as bool?,
+            issuerMode: json['issuerMode'] != null
+                ? CreateProjectRequestBodyOidcTokenConfigIssuerMode.fromJson(
+                    json['issuerMode'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value,
-    if (issuerMode case final value?) 'issuerMode': value.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value,
+        if (issuerMode case final value?) 'issuerMode': value.toJson(),
+      };
 }
 
-class CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition implements SdkJsonModel {
+class CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition
+    implements SdkJsonModel {
   final double at;
-  final CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection direction;
+  final CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection
+      direction;
   final String algorithmVersion;
 
   const CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition({
@@ -320,70 +416,92 @@ class CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition implem
 
   CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition Function({
     double at,
-    CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection direction,
+    CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection
+        direction,
     String algorithmVersion,
   }) get copyWith => _copyWith;
 
-  CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition _copyWith({
+  CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition
+      _copyWith({
     Object? at = sdkOmittedValue,
     Object? direction = sdkOmittedValue,
     Object? algorithmVersion = sdkOmittedValue,
-  }) => CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition(
-    at: identical(at, sdkOmittedValue) ? this.at : at as double,
-    direction: identical(
-      direction,
-      sdkOmittedValue,
-    ) ? this.direction : direction as CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection,
-    algorithmVersion: identical(algorithmVersion, sdkOmittedValue) ? this.algorithmVersion : algorithmVersion as String,
-  );
+  }) =>
+          CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition(
+            at: identical(at, sdkOmittedValue) ? this.at : at as double,
+            direction: identical(
+              direction,
+              sdkOmittedValue,
+            )
+                ? this.direction
+                : direction
+                    as CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection,
+            algorithmVersion: identical(algorithmVersion, sdkOmittedValue)
+                ? this.algorithmVersion
+                : algorithmVersion as String,
+          );
 
-  factory CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition(
-    at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
-    direction: sdkRequired<CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection>(
-      json['direction'] != null
-        ? CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection.fromJson(json['direction'] as String)
-        : null,
-      'direction',
-    ),
-    algorithmVersion: sdkRequired<String>(json['algorithmVersion'] as String?, 'algorithmVersion'),
-  ), json);
+  factory CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectRequestBodyResourceConfigBuildMachineElasticTransition(
+            at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
+            direction: sdkRequired<
+                CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection>(
+              json['direction'] != null
+                  ? CreateProjectRequestBodyResourceConfigBuildMachineElasticTransitionDirection
+                      .fromJson(json['direction'] as String)
+                  : null,
+              'direction',
+            ),
+            algorithmVersion: sdkRequired<String>(
+                json['algorithmVersion'] as String?, 'algorithmVersion'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'at': at,
-    'direction': direction.toJson(),
-    'algorithmVersion': algorithmVersion,
-  };
+        'at': at,
+        'direction': direction.toJson(),
+        'algorithmVersion': algorithmVersion,
+      };
 }
 
 class CreateProjectRequestBodyResourceConfigBuildQueue implements SdkJsonModel {
-  final CreateProjectRequestBodyResourceConfigBuildQueueConfiguration? configuration;
+  final CreateProjectRequestBodyResourceConfigBuildQueueConfiguration?
+      configuration;
 
   const CreateProjectRequestBodyResourceConfigBuildQueue({this.configuration});
 
-  CreateProjectRequestBodyResourceConfigBuildQueue Function({
-    CreateProjectRequestBodyResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  CreateProjectRequestBodyResourceConfigBuildQueue Function(
+      {CreateProjectRequestBodyResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
   CreateProjectRequestBodyResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => CreateProjectRequestBodyResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as CreateProjectRequestBodyResourceConfigBuildQueueConfiguration?,
-  );
+          {Object? configuration = sdkOmittedValue}) =>
+      CreateProjectRequestBodyResourceConfigBuildQueue(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as CreateProjectRequestBodyResourceConfigBuildQueueConfiguration?,
+      );
 
-  factory CreateProjectRequestBodyResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectRequestBodyResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? CreateProjectRequestBodyResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory CreateProjectRequestBodyResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectRequestBodyResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? CreateProjectRequestBodyResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }

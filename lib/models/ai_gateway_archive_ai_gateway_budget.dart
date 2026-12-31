@@ -6,12 +6,12 @@ part of 'ai_gateway.dart';
 // ai_gateway domain models
 /// The budget scope to archive.
 final class ArchiveAiGatewayBudgetScopeType {
-
   final String value;
 
   const ArchiveAiGatewayBudgetScopeType._(this.value);
 
-  factory ArchiveAiGatewayBudgetScopeType.fromJson(String value) => ArchiveAiGatewayBudgetScopeType._(value);
+  factory ArchiveAiGatewayBudgetScopeType.fromJson(String value) =>
+      ArchiveAiGatewayBudgetScopeType._(value);
 
   static const team = ArchiveAiGatewayBudgetScopeType._('team');
   static const project = ArchiveAiGatewayBudgetScopeType._('project');
@@ -19,10 +19,13 @@ final class ArchiveAiGatewayBudgetScopeType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ArchiveAiGatewayBudgetScopeType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ArchiveAiGatewayBudgetScopeType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

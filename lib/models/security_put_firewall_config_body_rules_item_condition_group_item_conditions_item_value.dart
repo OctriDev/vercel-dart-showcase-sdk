@@ -4,39 +4,51 @@
 part of 'security_put.dart';
 
 // security_put domain models
-sealed class PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue extends SdkUnion {
+sealed class PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue
+    extends SdkUnion {
   const PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue();
-  factory PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue.fromJson(Object? json) {
-    if (json is String) { return PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueString(json); }
+  factory PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueString(
+          json);
+    }
     if (json is num) {
-      return PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
-    throw FormatException("No variant matched for PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue");
+    throw FormatException(
+        "No variant matched for PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue");
   }
 }
 
 final class PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueString
-  extends PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue {
+    extends PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue {
   final String value;
-  const PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueList
-  extends PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue {
+    extends PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueDouble
-  extends PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue {
+    extends PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValue {
   final double value;
-  const PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const PutFirewallConfigBodyRulesItemConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

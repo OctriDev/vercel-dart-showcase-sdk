@@ -8,32 +8,41 @@ part of 'vercel_ci_list_vercel_ci.dart';
 class ListVercelCiInvocationsUnauthorizedErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const ListVercelCiInvocationsUnauthorizedErrorError({required this.code, required this.message});
+  const ListVercelCiInvocationsUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiInvocationsUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiInvocationsUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiInvocationsUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiInvocationsUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiInvocationsUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiInvocationsUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiInvocationsUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiInvocationsUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiInvocationsUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `ListVercelCiInvocationsUnauthorizedError` API schema.
@@ -43,28 +52,34 @@ class ListVercelCiInvocationsUnauthorizedError implements SdkJsonModel {
 
   const ListVercelCiInvocationsUnauthorizedError({required this.error});
 
-  ListVercelCiInvocationsUnauthorizedError Function({
-    ListVercelCiInvocationsUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiInvocationsUnauthorizedError Function(
+          {ListVercelCiInvocationsUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiInvocationsUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiInvocationsUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiInvocationsUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiInvocationsUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiInvocationsUnauthorizedErrorError,
+      );
 
-  factory ListVercelCiInvocationsUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiInvocationsUnauthorizedError(
-    error: sdkRequired<ListVercelCiInvocationsUnauthorizedErrorError>(
-      json['error'] != null
-        ? ListVercelCiInvocationsUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiInvocationsUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiInvocationsUnauthorizedError(
+            error: sdkRequired<ListVercelCiInvocationsUnauthorizedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiInvocationsUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

@@ -8,7 +8,8 @@ class GetSecurityFirewallConfigResponseDraftCrsSd implements SdkJsonModel {
   final GetSecurityFirewallConfigResponseDraftCrsSdAction action;
   final GetSecurityFirewallConfigResponseDraftCrsSdActive active;
 
-  const GetSecurityFirewallConfigResponseDraftCrsSd({required this.action, required this.active});
+  const GetSecurityFirewallConfigResponseDraftCrsSd(
+      {required this.action, required this.active});
 
   GetSecurityFirewallConfigResponseDraftCrsSd Function({
     GetSecurityFirewallConfigResponseDraftCrsSdAction action,
@@ -18,45 +19,58 @@ class GetSecurityFirewallConfigResponseDraftCrsSd implements SdkJsonModel {
   GetSecurityFirewallConfigResponseDraftCrsSd _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftCrsSd(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftCrsSdAction,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as GetSecurityFirewallConfigResponseDraftCrsSdActive,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftCrsSd(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as GetSecurityFirewallConfigResponseDraftCrsSdAction,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as GetSecurityFirewallConfigResponseDraftCrsSdActive,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftCrsSd.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftCrsSd(
-    action: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSdAction>(
-      json['action'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSdAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    active: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSdActive>(
-      json['active'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSdActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftCrsSd.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftCrsSd(
+            action:
+                sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSdAction>(
+              json['action'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSdAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            active:
+                sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSdActive>(
+              json['active'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSdActive.fromJson(
+                      json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'active': active.toJson(),
-  };
+        'action': action.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class GetSecurityFirewallConfigResponseDraftCrsSf implements SdkJsonModel {
   final GetSecurityFirewallConfigResponseDraftCrsSfAction action;
   final GetSecurityFirewallConfigResponseDraftCrsSfActive active;
 
-  const GetSecurityFirewallConfigResponseDraftCrsSf({required this.action, required this.active});
+  const GetSecurityFirewallConfigResponseDraftCrsSf(
+      {required this.action, required this.active});
 
   GetSecurityFirewallConfigResponseDraftCrsSf Function({
     GetSecurityFirewallConfigResponseDraftCrsSfAction action,
@@ -66,45 +80,58 @@ class GetSecurityFirewallConfigResponseDraftCrsSf implements SdkJsonModel {
   GetSecurityFirewallConfigResponseDraftCrsSf _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftCrsSf(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftCrsSfAction,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as GetSecurityFirewallConfigResponseDraftCrsSfActive,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftCrsSf(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as GetSecurityFirewallConfigResponseDraftCrsSfAction,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as GetSecurityFirewallConfigResponseDraftCrsSfActive,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftCrsSf.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftCrsSf(
-    action: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSfAction>(
-      json['action'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSfAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    active: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSfActive>(
-      json['active'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSfActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftCrsSf.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftCrsSf(
+            action:
+                sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSfAction>(
+              json['action'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSfAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            active:
+                sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSfActive>(
+              json['active'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSfActive.fromJson(
+                      json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'active': active.toJson(),
-  };
+        'action': action.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class GetSecurityFirewallConfigResponseDraftCrsSqli implements SdkJsonModel {
   final GetSecurityFirewallConfigResponseDraftCrsSqliAction action;
   final GetSecurityFirewallConfigResponseDraftCrsSqliActive active;
 
-  const GetSecurityFirewallConfigResponseDraftCrsSqli({required this.action, required this.active});
+  const GetSecurityFirewallConfigResponseDraftCrsSqli(
+      {required this.action, required this.active});
 
   GetSecurityFirewallConfigResponseDraftCrsSqli Function({
     GetSecurityFirewallConfigResponseDraftCrsSqliAction action,
@@ -114,45 +141,58 @@ class GetSecurityFirewallConfigResponseDraftCrsSqli implements SdkJsonModel {
   GetSecurityFirewallConfigResponseDraftCrsSqli _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftCrsSqli(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftCrsSqliAction,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as GetSecurityFirewallConfigResponseDraftCrsSqliActive,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftCrsSqli(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as GetSecurityFirewallConfigResponseDraftCrsSqliAction,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as GetSecurityFirewallConfigResponseDraftCrsSqliActive,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftCrsSqli.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftCrsSqli(
-    action: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSqliAction>(
-      json['action'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSqliAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    active: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSqliActive>(
-      json['active'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSqliActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftCrsSqli.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftCrsSqli(
+            action: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftCrsSqliAction>(
+              json['action'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSqliAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            active: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftCrsSqliActive>(
+              json['active'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSqliActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'active': active.toJson(),
-  };
+        'action': action.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class GetSecurityFirewallConfigResponseDraftCrsXss implements SdkJsonModel {
   final GetSecurityFirewallConfigResponseDraftCrsXssAction action;
   final GetSecurityFirewallConfigResponseDraftCrsXssActive active;
 
-  const GetSecurityFirewallConfigResponseDraftCrsXss({required this.action, required this.active});
+  const GetSecurityFirewallConfigResponseDraftCrsXss(
+      {required this.action, required this.active});
 
   GetSecurityFirewallConfigResponseDraftCrsXss Function({
     GetSecurityFirewallConfigResponseDraftCrsXssAction action,
@@ -162,38 +202,50 @@ class GetSecurityFirewallConfigResponseDraftCrsXss implements SdkJsonModel {
   GetSecurityFirewallConfigResponseDraftCrsXss _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftCrsXss(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftCrsXssAction,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as GetSecurityFirewallConfigResponseDraftCrsXssActive,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftCrsXss(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as GetSecurityFirewallConfigResponseDraftCrsXssAction,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as GetSecurityFirewallConfigResponseDraftCrsXssActive,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftCrsXss.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftCrsXss(
-    action: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsXssAction>(
-      json['action'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsXssAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    active: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsXssActive>(
-      json['active'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsXssActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftCrsXss.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftCrsXss(
+            action:
+                sdkRequired<GetSecurityFirewallConfigResponseDraftCrsXssAction>(
+              json['action'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsXssAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            active:
+                sdkRequired<GetSecurityFirewallConfigResponseDraftCrsXssActive>(
+              json['active'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsXssActive.fromJson(
+                      json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'active': active.toJson(),
-  };
+        'action': action.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class GetSecurityFirewallConfigResponseDraftCrs implements SdkJsonModel {
@@ -249,104 +301,141 @@ class GetSecurityFirewallConfigResponseDraftCrs implements SdkJsonModel {
     Object? sf = sdkOmittedValue,
     Object? sqli = sdkOmittedValue,
     Object? xss = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftCrs(
-    gen: identical(gen, sdkOmittedValue) ? this.gen : gen as GetSecurityFirewallConfigResponseDraftCrsGen,
-    java: identical(java, sdkOmittedValue) ? this.java : java as GetSecurityFirewallConfigResponseDraftCrsJava,
-    lfi: identical(lfi, sdkOmittedValue) ? this.lfi : lfi as GetSecurityFirewallConfigResponseDraftCrsLfi,
-    ma: identical(ma, sdkOmittedValue) ? this.ma : ma as GetSecurityFirewallConfigResponseDraftCrsMa,
-    php: identical(php, sdkOmittedValue) ? this.php : php as GetSecurityFirewallConfigResponseDraftCrsPhp,
-    rce: identical(rce, sdkOmittedValue) ? this.rce : rce as GetSecurityFirewallConfigResponseDraftCrsRce,
-    rfi: identical(rfi, sdkOmittedValue) ? this.rfi : rfi as GetSecurityFirewallConfigResponseDraftCrsRfi,
-    sd: identical(sd, sdkOmittedValue) ? this.sd : sd as GetSecurityFirewallConfigResponseDraftCrsSd,
-    sf: identical(sf, sdkOmittedValue) ? this.sf : sf as GetSecurityFirewallConfigResponseDraftCrsSf,
-    sqli: identical(sqli, sdkOmittedValue) ? this.sqli : sqli as GetSecurityFirewallConfigResponseDraftCrsSqli,
-    xss: identical(xss, sdkOmittedValue) ? this.xss : xss as GetSecurityFirewallConfigResponseDraftCrsXss,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftCrs(
+        gen: identical(gen, sdkOmittedValue)
+            ? this.gen
+            : gen as GetSecurityFirewallConfigResponseDraftCrsGen,
+        java: identical(java, sdkOmittedValue)
+            ? this.java
+            : java as GetSecurityFirewallConfigResponseDraftCrsJava,
+        lfi: identical(lfi, sdkOmittedValue)
+            ? this.lfi
+            : lfi as GetSecurityFirewallConfigResponseDraftCrsLfi,
+        ma: identical(ma, sdkOmittedValue)
+            ? this.ma
+            : ma as GetSecurityFirewallConfigResponseDraftCrsMa,
+        php: identical(php, sdkOmittedValue)
+            ? this.php
+            : php as GetSecurityFirewallConfigResponseDraftCrsPhp,
+        rce: identical(rce, sdkOmittedValue)
+            ? this.rce
+            : rce as GetSecurityFirewallConfigResponseDraftCrsRce,
+        rfi: identical(rfi, sdkOmittedValue)
+            ? this.rfi
+            : rfi as GetSecurityFirewallConfigResponseDraftCrsRfi,
+        sd: identical(sd, sdkOmittedValue)
+            ? this.sd
+            : sd as GetSecurityFirewallConfigResponseDraftCrsSd,
+        sf: identical(sf, sdkOmittedValue)
+            ? this.sf
+            : sf as GetSecurityFirewallConfigResponseDraftCrsSf,
+        sqli: identical(sqli, sdkOmittedValue)
+            ? this.sqli
+            : sqli as GetSecurityFirewallConfigResponseDraftCrsSqli,
+        xss: identical(xss, sdkOmittedValue)
+            ? this.xss
+            : xss as GetSecurityFirewallConfigResponseDraftCrsXss,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftCrs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftCrs(
-    gen: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsGen>(
-      json['gen'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsGen.fromJson(json['gen'] as Map<String, dynamic>)
-        : null,
-      'gen',
-    ),
-    java: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsJava>(
-      json['java'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsJava.fromJson(json['java'] as Map<String, dynamic>)
-        : null,
-      'java',
-    ),
-    lfi: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsLfi>(
-      json['lfi'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsLfi.fromJson(json['lfi'] as Map<String, dynamic>)
-        : null,
-      'lfi',
-    ),
-    ma: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsMa>(
-      json['ma'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsMa.fromJson(json['ma'] as Map<String, dynamic>)
-        : null,
-      'ma',
-    ),
-    php: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsPhp>(
-      json['php'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsPhp.fromJson(json['php'] as Map<String, dynamic>)
-        : null,
-      'php',
-    ),
-    rce: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsRce>(
-      json['rce'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsRce.fromJson(json['rce'] as Map<String, dynamic>)
-        : null,
-      'rce',
-    ),
-    rfi: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsRfi>(
-      json['rfi'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsRfi.fromJson(json['rfi'] as Map<String, dynamic>)
-        : null,
-      'rfi',
-    ),
-    sd: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSd>(
-      json['sd'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSd.fromJson(json['sd'] as Map<String, dynamic>)
-        : null,
-      'sd',
-    ),
-    sf: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSf>(
-      json['sf'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSf.fromJson(json['sf'] as Map<String, dynamic>)
-        : null,
-      'sf',
-    ),
-    sqli: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSqli>(
-      json['sqli'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsSqli.fromJson(json['sqli'] as Map<String, dynamic>)
-        : null,
-      'sqli',
-    ),
-    xss: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsXss>(
-      json['xss'] != null
-        ? GetSecurityFirewallConfigResponseDraftCrsXss.fromJson(json['xss'] as Map<String, dynamic>)
-        : null,
-      'xss',
-    ),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftCrs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftCrs(
+            gen: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsGen>(
+              json['gen'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsGen.fromJson(
+                      json['gen'] as Map<String, dynamic>)
+                  : null,
+              'gen',
+            ),
+            java: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsJava>(
+              json['java'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsJava.fromJson(
+                      json['java'] as Map<String, dynamic>)
+                  : null,
+              'java',
+            ),
+            lfi: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsLfi>(
+              json['lfi'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsLfi.fromJson(
+                      json['lfi'] as Map<String, dynamic>)
+                  : null,
+              'lfi',
+            ),
+            ma: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsMa>(
+              json['ma'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsMa.fromJson(
+                      json['ma'] as Map<String, dynamic>)
+                  : null,
+              'ma',
+            ),
+            php: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsPhp>(
+              json['php'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsPhp.fromJson(
+                      json['php'] as Map<String, dynamic>)
+                  : null,
+              'php',
+            ),
+            rce: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsRce>(
+              json['rce'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsRce.fromJson(
+                      json['rce'] as Map<String, dynamic>)
+                  : null,
+              'rce',
+            ),
+            rfi: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsRfi>(
+              json['rfi'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsRfi.fromJson(
+                      json['rfi'] as Map<String, dynamic>)
+                  : null,
+              'rfi',
+            ),
+            sd: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSd>(
+              json['sd'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSd.fromJson(
+                      json['sd'] as Map<String, dynamic>)
+                  : null,
+              'sd',
+            ),
+            sf: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSf>(
+              json['sf'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSf.fromJson(
+                      json['sf'] as Map<String, dynamic>)
+                  : null,
+              'sf',
+            ),
+            sqli: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsSqli>(
+              json['sqli'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsSqli.fromJson(
+                      json['sqli'] as Map<String, dynamic>)
+                  : null,
+              'sqli',
+            ),
+            xss: sdkRequired<GetSecurityFirewallConfigResponseDraftCrsXss>(
+              json['xss'] != null
+                  ? GetSecurityFirewallConfigResponseDraftCrsXss.fromJson(
+                      json['xss'] as Map<String, dynamic>)
+                  : null,
+              'xss',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gen': gen.toJson(),
-    'java': java.toJson(),
-    'lfi': lfi.toJson(),
-    'ma': ma.toJson(),
-    'php': php.toJson(),
-    'rce': rce.toJson(),
-    'rfi': rfi.toJson(),
-    'sd': sd.toJson(),
-    'sf': sf.toJson(),
-    'sqli': sqli.toJson(),
-    'xss': xss.toJson(),
-  };
+        'gen': gen.toJson(),
+        'java': java.toJson(),
+        'lfi': lfi.toJson(),
+        'ma': ma.toJson(),
+        'php': php.toJson(),
+        'rce': rce.toJson(),
+        'rfi': rfi.toJson(),
+        'sd': sd.toJson(),
+        'sf': sf.toJson(),
+        'sqli': sqli.toJson(),
+        'xss': xss.toJson(),
+      };
 }
 
 class GetSecurityFirewallConfigResponseDraftIpsItem implements SdkJsonModel {
@@ -378,42 +467,55 @@ class GetSecurityFirewallConfigResponseDraftIpsItem implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? ip = sdkOmittedValue,
     Object? notes = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftIpsItem(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftIpsItemAction,
-    hostname: identical(hostname, sdkOmittedValue) ? this.hostname : hostname as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String,
-    notes: identical(notes, sdkOmittedValue) ? this.notes : notes as String?,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftIpsItem(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as GetSecurityFirewallConfigResponseDraftIpsItemAction,
+        hostname: identical(hostname, sdkOmittedValue)
+            ? this.hostname
+            : hostname as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String,
+        notes:
+            identical(notes, sdkOmittedValue) ? this.notes : notes as String?,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftIpsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftIpsItem(
-    action: sdkRequired<GetSecurityFirewallConfigResponseDraftIpsItemAction>(
-      json['action'] != null
-        ? GetSecurityFirewallConfigResponseDraftIpsItemAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    hostname: sdkRequired<String>(json['hostname'] as String?, 'hostname'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    ip: sdkRequired<String>(json['ip'] as String?, 'ip'),
-    notes: json['notes'] as String?,
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftIpsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftIpsItem(
+            action: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftIpsItemAction>(
+              json['action'] != null
+                  ? GetSecurityFirewallConfigResponseDraftIpsItemAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            hostname:
+                sdkRequired<String>(json['hostname'] as String?, 'hostname'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            ip: sdkRequired<String>(json['ip'] as String?, 'ip'),
+            notes: json['notes'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'hostname': hostname,
-    'id': id,
-    'ip': ip,
-    if (notes case final value?) 'notes': value,
-  };
+        'action': action.toJson(),
+        'hostname': hostname,
+        'id': id,
+        'ip': ip,
+        if (notes case final value?) 'notes': value,
+      };
 }
 
-class GetSecurityFirewallConfigResponseDraftManagedRulesAiBots implements SdkJsonModel {
+class GetSecurityFirewallConfigResponseDraftManagedRulesAiBots
+    implements SdkJsonModel {
   final GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsAction? action;
   final GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsActive active;
   final String? updatedAt;
@@ -442,49 +544,71 @@ class GetSecurityFirewallConfigResponseDraftManagedRulesAiBots implements SdkJso
     Object? updatedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftManagedRulesAiBots(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsActive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftManagedRulesAiBots(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsActive,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftManagedRulesAiBots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftManagedRulesAiBots(
-    action: json['action'] != null
-      ? GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsActive>(
-      json['active'] != null
-        ? GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-    updatedAt: json['updatedAt'] as String?,
-    userId: json['userId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftManagedRulesAiBots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftManagedRulesAiBots(
+            action: json['action'] != null
+                ? GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsActive>(
+              json['active'] != null
+                  ? GetSecurityFirewallConfigResponseDraftManagedRulesAiBotsActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+            updatedAt: json['updatedAt'] as String?,
+            userId: json['userId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (userId case final value?) 'userId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (userId case final value?) 'userId': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
-class GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection implements SdkJsonModel {
-  final GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionAction? action;
-  final GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive active;
+class GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection
+    implements SdkJsonModel {
+  final GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionAction?
+      action;
+  final GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive
+      active;
   final String? updatedAt;
   final String? userId;
   final String? username;
@@ -498,8 +622,10 @@ class GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection implements
   });
 
   GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection Function({
-    GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionAction? action,
-    GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive active,
+    GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionAction?
+        action,
+    GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive
+        active,
     String? updatedAt,
     String? userId,
     String? username,
@@ -511,42 +637,61 @@ class GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection implements
     Object? updatedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection(
-    action: json['action'] != null
-      ? GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive>(
-      json['active'] != null
-        ? GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-    updatedAt: json['updatedAt'] as String?,
-    userId: json['userId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftManagedRulesBotProtection(
+            action: json['action'] != null
+                ? GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive>(
+              json['active'] != null
+                  ? GetSecurityFirewallConfigResponseDraftManagedRulesBotProtectionActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+            updatedAt: json['updatedAt'] as String?,
+            userId: json['userId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (userId case final value?) 'userId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (userId case final value?) 'userId': value,
+        if (username case final value?) 'username': value,
+      };
 }

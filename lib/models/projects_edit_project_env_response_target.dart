@@ -8,25 +8,32 @@ sealed class EditProjectEnvResponseTarget extends SdkUnion {
   const EditProjectEnvResponseTarget();
   factory EditProjectEnvResponseTarget.fromJson(Object? json) {
     if (json is List) {
-      return EditProjectEnvResponseTargetList(
-        json.map((item) => EditProjectEnvResponseTargetItem.fromJson(item as String)).toList()
-      );
+      return EditProjectEnvResponseTargetList(json
+          .map((item) =>
+              EditProjectEnvResponseTargetItem.fromJson(item as String))
+          .toList());
     }
     try {
-      return EditProjectEnvResponseTargetPresetModel(EditProjectEnvResponseTargetPreset.fromJson(json as String));
+      return EditProjectEnvResponseTargetPresetModel(
+          EditProjectEnvResponseTargetPreset.fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for EditProjectEnvResponseTarget");
+    throw FormatException(
+        "No variant matched for EditProjectEnvResponseTarget");
   }
 }
 
-final class EditProjectEnvResponseTargetList extends EditProjectEnvResponseTarget {
+final class EditProjectEnvResponseTargetList
+    extends EditProjectEnvResponseTarget {
   final List<EditProjectEnvResponseTargetItem> value;
   const EditProjectEnvResponseTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class EditProjectEnvResponseTargetPresetModel extends EditProjectEnvResponseTarget {
+final class EditProjectEnvResponseTargetPresetModel
+    extends EditProjectEnvResponseTarget {
   final EditProjectEnvResponseTargetPreset value;
   const EditProjectEnvResponseTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

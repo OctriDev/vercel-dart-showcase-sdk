@@ -5,129 +5,197 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp {
-
   final String value;
 
-  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._(this.value);
+  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._(
+      this.value);
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp.fromJson(String value) =>
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._(value);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp.fromJson(
+          String value) =>
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._(value);
 
-  static const contains = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('!contains');
-  static const endswith = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('!endsWith');
-  static const eq = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('!eq');
-  static const ex = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('!ex');
-  static const oneof = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('!oneOf');
-  static const regex = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('!regex');
-  static const startswith = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('!startsWith');
-  static const after = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('after');
-  static const before = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('before');
-  static const contains2 = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('contains');
-  static const containsallof = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('containsNoneOf');
-  static const endswith2 = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('endsWith');
-  static const eq2 = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('eq');
-  static const ex2 = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('ex');
-  static const gt = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('gt');
-  static const gte = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('gte');
-  static const lt = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('lt');
-  static const lte = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('lte');
-  static const oneof2 = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('oneOf');
-  static const regex2 = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('regex');
-  static const startswith2 = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp._('startsWith');
+  static const contains =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('!contains');
+  static const endswith =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('!endsWith');
+  static const eq =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('!eq');
+  static const ex =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('!ex');
+  static const oneof =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('!oneOf');
+  static const regex =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('!regex');
+  static const startswith =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('!startsWith');
+  static const after =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('after');
+  static const before =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('before');
+  static const contains2 =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('contains');
+  static const containsallof =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('containsAllOf');
+  static const containsanyof =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('containsAnyOf');
+  static const containsnoneof =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('containsNoneOf');
+  static const endswith2 =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('endsWith');
+  static const eq2 =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('eq');
+  static const ex2 =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('ex');
+  static const gt =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('gt');
+  static const gte =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('gte');
+  static const lt =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('lt');
+  static const lte =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('lte');
+  static const oneof2 =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('oneOf');
+  static const regex2 =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('regex');
+  static const startswith2 =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+          ._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
-      && other.value == value;
+      other
+          is ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase {
-
   final bool value;
 
-  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(this.value);
+  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(
+      this.value);
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(bool value) =>
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(
+          bool value) =>
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(value);
 
-  static const false_ = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
-  static const true_ = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
+  static const false_ =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(false);
+  static const true_ =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase
-      && other.value == value;
+      other
+          is ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataPermanent {
-
   final bool value;
 
   const ListFlagVersionsResponseVersionsItemDataPermanent._(this.value);
 
-  factory ListFlagVersionsResponseVersionsItemDataPermanent.fromJson(bool value) =>
-    ListFlagVersionsResponseVersionsItemDataPermanent._(value);
+  factory ListFlagVersionsResponseVersionsItemDataPermanent.fromJson(
+          bool value) =>
+      ListFlagVersionsResponseVersionsItemDataPermanent._(value);
 
-  static const false_ = ListFlagVersionsResponseVersionsItemDataPermanent._(false);
-  static const true_ = ListFlagVersionsResponseVersionsItemDataPermanent._(true);
+  static const false_ =
+      ListFlagVersionsResponseVersionsItemDataPermanent._(false);
+  static const true_ =
+      ListFlagVersionsResponseVersionsItemDataPermanent._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListFlagVersionsResponseVersionsItemDataPermanent && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListFlagVersionsResponseVersionsItemDataPermanent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataState {
-
   final String value;
 
   const ListFlagVersionsResponseVersionsItemDataState._(this.value);
 
-  factory ListFlagVersionsResponseVersionsItemDataState.fromJson(String value) =>
-    ListFlagVersionsResponseVersionsItemDataState._(value);
+  factory ListFlagVersionsResponseVersionsItemDataState.fromJson(
+          String value) =>
+      ListFlagVersionsResponseVersionsItemDataState._(value);
 
-  static const active = ListFlagVersionsResponseVersionsItemDataState._('active');
-  static const archived = ListFlagVersionsResponseVersionsItemDataState._('archived');
+  static const active =
+      ListFlagVersionsResponseVersionsItemDataState._('active');
+  static const archived =
+      ListFlagVersionsResponseVersionsItemDataState._('archived');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListFlagVersionsResponseVersionsItemDataState && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListFlagVersionsResponseVersionsItemDataState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSdkKeysResponseDataItemType {
-
   final String value;
 
   const GetSdkKeysResponseDataItemType._(this.value);
 
-  factory GetSdkKeysResponseDataItemType.fromJson(String value) => GetSdkKeysResponseDataItemType._(value);
+  factory GetSdkKeysResponseDataItemType.fromJson(String value) =>
+      GetSdkKeysResponseDataItemType._(value);
 
   static const client = GetSdkKeysResponseDataItemType._('client');
   static const mobile = GetSdkKeysResponseDataItemType._('mobile');
@@ -135,21 +203,24 @@ final class GetSdkKeysResponseDataItemType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetSdkKeysResponseDataItemType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetSdkKeysResponseDataItemType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateSdkKeyRequestBodySdkKeyType {
-
   final String value;
 
   const CreateSdkKeyRequestBodySdkKeyType._(this.value);
 
-  factory CreateSdkKeyRequestBodySdkKeyType.fromJson(String value) => CreateSdkKeyRequestBodySdkKeyType._(value);
+  factory CreateSdkKeyRequestBodySdkKeyType.fromJson(String value) =>
+      CreateSdkKeyRequestBodySdkKeyType._(value);
 
   static const server = CreateSdkKeyRequestBodySdkKeyType._('server');
   static const mobile = CreateSdkKeyRequestBodySdkKeyType._('mobile');
@@ -157,144 +228,218 @@ final class CreateSdkKeyRequestBodySdkKeyType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
-
-  @override bool operator ==(Object other) => other is CreateSdkKeyRequestBodySdkKeyType && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp {
-
-  final String value;
-
-  const CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(this.value);
-
-  factory CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp.fromJson(String value) =>
-    CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(value);
-
-  static const eq = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('eq');
-  static const eq2 = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!eq');
-  static const oneof = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('oneOf');
-  static const oneof2 = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!oneOf');
-  static const containsallof = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('containsNoneOf');
-  static const startswith = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('startsWith');
-  static const startswith2 = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!startsWith');
-  static const endswith = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('endsWith');
-  static const endswith2 = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!endsWith');
-  static const contains = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('contains');
-  static const contains2 = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!contains');
-  static const ex = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('ex');
-  static const ex2 = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!ex');
-  static const gt = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('gt');
-  static const gte = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('gte');
-  static const lt = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('lt');
-  static const lte = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('lte');
-  static const regex = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('regex');
-  static const regex2 = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!regex');
-  static const before = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('before');
-  static const after = CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('after');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp && other.value == value;
+      other is CreateSdkKeyRequestBodySdkKeyType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp {
+  final String value;
+
+  const CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+      this.value);
+
+  factory CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp.fromJson(
+          String value) =>
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(value);
+
+  static const eq =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('eq');
+  static const eq2 =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!eq');
+  static const oneof =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('oneOf');
+  static const oneof2 =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!oneOf');
+  static const containsallof =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          'containsAllOf');
+  static const containsanyof =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          'containsAnyOf');
+  static const containsnoneof =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          'containsNoneOf');
+  static const startswith =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          'startsWith');
+  static const startswith2 =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          '!startsWith');
+  static const endswith =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('endsWith');
+  static const endswith2 =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!endsWith');
+  static const contains =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('contains');
+  static const contains2 =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!contains');
+  static const ex =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('ex');
+  static const ex2 =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!ex');
+  static const gt =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('gt');
+  static const gte =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('gte');
+  static const lt =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('lt');
+  static const lte =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('lte');
+  static const regex =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('regex');
+  static const regex2 =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!regex');
+  static const before =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('before');
+  static const after =
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('after');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateFlagSegmentResponseDataRulesItemConditionsItemCmp {
-
   final String value;
 
   const CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._(this.value);
 
-  factory CreateFlagSegmentResponseDataRulesItemConditionsItemCmp.fromJson(String value) =>
-    CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._(value);
+  factory CreateFlagSegmentResponseDataRulesItemConditionsItemCmp.fromJson(
+          String value) =>
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._(value);
 
-  static const contains = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!contains');
-  static const endswith = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!endsWith');
-  static const eq = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!eq');
-  static const ex = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!ex');
-  static const oneof = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!oneOf');
-  static const regex = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!regex');
-  static const startswith = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!startsWith');
-  static const after = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('after');
-  static const before = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('before');
-  static const contains2 = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('contains');
-  static const containsallof = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('containsNoneOf');
-  static const endswith2 = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('endsWith');
-  static const eq2 = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('eq');
-  static const ex2 = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('ex');
-  static const gt = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('gt');
-  static const gte = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('gte');
-  static const lt = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('lt');
-  static const lte = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('lte');
-  static const oneof2 = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('oneOf');
-  static const regex2 = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('regex');
-  static const startswith2 = CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('startsWith');
+  static const contains =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!contains');
+  static const endswith =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!endsWith');
+  static const eq =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!eq');
+  static const ex =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!ex');
+  static const oneof =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!oneOf');
+  static const regex =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!regex');
+  static const startswith =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('!startsWith');
+  static const after =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('after');
+  static const before =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('before');
+  static const contains2 =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('contains');
+  static const containsallof =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._(
+          'containsAllOf');
+  static const containsanyof =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._(
+          'containsAnyOf');
+  static const containsnoneof =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._(
+          'containsNoneOf');
+  static const endswith2 =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('endsWith');
+  static const eq2 =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('eq');
+  static const ex2 =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('ex');
+  static const gt =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('gt');
+  static const gte =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('gte');
+  static const lt =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('lt');
+  static const lte =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('lte');
+  static const oneof2 =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('oneOf');
+  static const regex2 =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('regex');
+  static const startswith2 =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmp._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagSegmentResponseDataRulesItemConditionsItemCmp && other.value == value;
+      other is CreateFlagSegmentResponseDataRulesItemConditionsItemCmp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase {
-
   final bool value;
 
-  const CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase._(this.value);
+  const CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase._(
+      this.value);
 
-  factory CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(bool value) =>
-    CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
+  factory CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(
+          bool value) =>
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(value);
 
-  static const false_ = CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
-  static const true_ = CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
+  static const false_ =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(false);
+  static const true_ =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase && other.value == value;
+      other
+          is CreateFlagSegmentResponseDataRulesItemConditionsItemCmpOptionsIgnoreCase &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateFlagSegmentResponseTypeName {
-
   final String value;
 
   const CreateFlagSegmentResponseTypeName._(this.value);
 
-  factory CreateFlagSegmentResponseTypeName.fromJson(String value) => CreateFlagSegmentResponseTypeName._(value);
+  factory CreateFlagSegmentResponseTypeName.fromJson(String value) =>
+      CreateFlagSegmentResponseTypeName._(value);
 
   static const segment = CreateFlagSegmentResponseTypeName._('segment');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateFlagSegmentResponseTypeName && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateFlagSegmentResponseTypeName && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -8,112 +8,169 @@ class GetMicrofrontendsInGroupResponseProjectsItem implements SdkJsonModel {
   final String accountId;
   final List<GetMicrofrontendsInGroupResponseProjectsItemAliasItem> alias;
   final GetMicrofrontendsInGroupResponseProjectsItemAnalytics? analytics;
-  final GetMicrofrontendsInGroupResponseProjectsItemAppliedCve55182Migration? appliedCve55182Migration;
-  final GetMicrofrontendsInGroupResponseProjectsItemAutoAssignCustomDomains? autoAssignCustomDomains;
+  final GetMicrofrontendsInGroupResponseProjectsItemAppliedCve55182Migration?
+      appliedCve55182Migration;
+  final GetMicrofrontendsInGroupResponseProjectsItemAutoAssignCustomDomains?
+      autoAssignCustomDomains;
   final String? autoAssignCustomDomainsUpdatedBy;
-  final GetMicrofrontendsInGroupResponseProjectsItemAutoExposeSystemEnvs? autoExposeSystemEnvs;
+  final GetMicrofrontendsInGroupResponseProjectsItemAutoExposeSystemEnvs?
+      autoExposeSystemEnvs;
   final String? avatar;
   final String? avatarDarkMode;
   final GetMicrofrontendsInGroupResponseProjectsItemBlobs? blobs;
   final String? buildCommand;
   final String? commandForIgnoringBuildStep;
   final String? concurrencyBucketName;
-  final GetMicrofrontendsInGroupResponseProjectsItemConnectBuildsEnabled? connectBuildsEnabled;
+  final GetMicrofrontendsInGroupResponseProjectsItemConnectBuildsEnabled?
+      connectBuildsEnabled;
   final String? connectConfigurationId;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem>? connectConfigurations;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem>?
+      connectConfigurations;
   final double? createdAt;
+
   /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemCreator` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemCreator? creator;
   final GetMicrofrontendsInGroupResponseProjectsItemCrons? crons;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem>? customEnvironments;
-  final GetMicrofrontendsInGroupResponseProjectsItemCustomerSupportCodeVisibility? customerSupportCodeVisibility;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem>?
+      customEnvironments;
+  final GetMicrofrontendsInGroupResponseProjectsItemCustomerSupportCodeVisibility?
+      customerSupportCodeVisibility;
   final GetMicrofrontendsInGroupResponseProjectsItemDataCache? dataCache;
-  final GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig defaultResourceConfig;
+  final GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig
+      defaultResourceConfig;
+
   /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of
   /// this at the team level as a default policy that gets applied to new projects.
-  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration deploymentExpiration;
+  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration
+      deploymentExpiration;
+
   /// Project shape. `null` on a rule list clears the project's override for that rule type (fall back to team for every
   /// env); omitting is equivalent. Setting `deploymentPolicy` itself to `null` clears every override at once. Kept
   /// structurally distinct from {@link TeamDeploymentPolicy} so the two storage locations don't share a type by
   /// accident.
-  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy? deploymentPolicy;
+  final GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy?
+      deploymentPolicy;
   final String? devCommand;
-  final GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing directoryListing;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem>? dismissedToasts;
-  final GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments? enableAffectedProjectsDeployments;
-  final GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching? enableExternalRewriteCaching;
-  final GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback? enablePreviewFeedback;
-  final GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback? enableProductionFeedback;
+  final GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing
+      directoryListing;
+  final List<GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem>?
+      dismissedToasts;
+  final GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments?
+      enableAffectedProjectsDeployments;
+  final GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching?
+      enableExternalRewriteCaching;
+  final GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback?
+      enablePreviewFeedback;
+  final GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback?
+      enableProductionFeedback;
   final List<GetMicrofrontendsInGroupResponseProjectsItemEnvItem>? env;
+
   /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemExpiration` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemExpiration? expiration;
   final GetMicrofrontendsInGroupResponseProjectsItemFeatures? features;
   final GetMicrofrontendsInGroupResponseProjectsItemFramework? framework;
   final GetMicrofrontendsInGroupResponseProjectsItemGitComments? gitComments;
-  final GetMicrofrontendsInGroupResponseProjectsItemGitForkProtection? gitForkProtection;
+  final GetMicrofrontendsInGroupResponseProjectsItemGitForkProtection?
+      gitForkProtection;
   final GetMicrofrontendsInGroupResponseProjectsItemGitLFS? gitLfs;
-  final GetMicrofrontendsInGroupResponseProjectsItemGitProviderOptions? gitProviderOptions;
-  final GetMicrofrontendsInGroupResponseProjectsItemHasActiveBranches? hasActiveBranches;
-  final GetMicrofrontendsInGroupResponseProjectsItemHasDeployments? hasDeployments;
+  final GetMicrofrontendsInGroupResponseProjectsItemGitProviderOptions?
+      gitProviderOptions;
+  final GetMicrofrontendsInGroupResponseProjectsItemHasActiveBranches?
+      hasActiveBranches;
+  final GetMicrofrontendsInGroupResponseProjectsItemHasDeployments?
+      hasDeployments;
   final String id;
   final String? installCommand;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem>? internalRoutes;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemIpBucketsItem>? ipBuckets;
+  final List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem>?
+      internalRoutes;
+  final List<GetMicrofrontendsInGroupResponseProjectsItemIpBucketsItem>?
+      ipBuckets;
   final GetMicrofrontendsInGroupResponseProjectsItemJobs? jobs;
-  final GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest? lastAliasRequest;
+  final GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest?
+      lastAliasRequest;
   final Map<String, dynamic>? lastRollbackTarget;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem>? latestDeployments;
+  final List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem>?
+      latestDeployments;
+
   /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemLink` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemLink? link;
   final GetMicrofrontendsInGroupResponseProjectsItemLive? live;
+
   /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends` API schema.
-  final GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends? microfrontends;
+  final GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends?
+      microfrontends;
   final String name;
   final GetMicrofrontendsInGroupResponseProjectsItemNodeVersion nodeVersion;
-  final GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig? oidcTokenConfig;
-  final GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist? optionsAllowlist;
+  final GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig?
+      oidcTokenConfig;
+  final GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist?
+      optionsAllowlist;
   final String? outputDirectory;
   final String? passiveConnectConfigurationId;
   final GetMicrofrontendsInGroupResponseProjectsItemPassport? passport;
+
   /// Password protection settings returned without the secret password hash.
-  final GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection? passwordProtection;
+  final GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection?
+      passwordProtection;
   final GetMicrofrontendsInGroupResponseProjectsItemPaused? paused;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final GetMicrofrontendsInGroupResponseProjectsItemPermissions? permissions;
-  final GetMicrofrontendsInGroupResponseProjectsItemProductionDeploymentsFastLane? productionDeploymentsFastLane;
-  final GetMicrofrontendsInGroupResponseProjectsItemProtectedSourcemaps? protectedSourcemaps;
-  final Map<String, GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>? protectionBypass;
-  final GetMicrofrontendsInGroupResponseProjectsItemProtectionConfig? protectionConfig;
-  final GetMicrofrontendsInGroupResponseProjectsItemResourceConfig resourceConfig;
+  final GetMicrofrontendsInGroupResponseProjectsItemProductionDeploymentsFastLane?
+      productionDeploymentsFastLane;
+  final GetMicrofrontendsInGroupResponseProjectsItemProtectedSourcemaps?
+      protectedSourcemaps;
+  final Map<String,
+          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>?
+      protectionBypass;
+  final GetMicrofrontendsInGroupResponseProjectsItemProtectionConfig?
+      protectionConfig;
+  final GetMicrofrontendsInGroupResponseProjectsItemResourceConfig
+      resourceConfig;
+
   /// Description of why a project was rolled back, and by whom. Note that lastAliasRequest contains the from/to details
   /// of the rollback.
-  final GetMicrofrontendsInGroupResponseProjectsItemRollbackDescription? rollbackDescription;
+  final GetMicrofrontendsInGroupResponseProjectsItemRollbackDescription?
+      rollbackDescription;
+
   /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
-  final GetMicrofrontendsInGroupResponseProjectsItemRollingRelease? rollingRelease;
+  final GetMicrofrontendsInGroupResponseProjectsItemRollingRelease?
+      rollingRelease;
   final String? rootDirectory;
   final GetMicrofrontendsInGroupResponseProjectsItemSandbox? sandbox;
   final GetMicrofrontendsInGroupResponseProjectsItemSecurity? security;
-  final GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover? serverlessFunctionZeroConfigFailover;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemServicesItem>? services;
+  final GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover?
+      serverlessFunctionZeroConfigFailover;
+  final List<GetMicrofrontendsInGroupResponseProjectsItemServicesItem>?
+      services;
   final List<String>? skewProtectionAllowedDomains;
   final double? skewProtectionBoundaryAt;
   final double? skewProtectionMaxAge;
-  final GetMicrofrontendsInGroupResponseProjectsItemSkipGitConnectDuringLink? skipGitConnectDuringLink;
-  final GetMicrofrontendsInGroupResponseProjectsItemSourceFilesOutsideRootDirectory? sourceFilesOutsideRootDirectory;
-  final GetMicrofrontendsInGroupResponseProjectsItemSpeedInsights? speedInsights;
-  final GetMicrofrontendsInGroupResponseProjectsItemSsoProtection? ssoProtection;
+  final GetMicrofrontendsInGroupResponseProjectsItemSkipGitConnectDuringLink?
+      skipGitConnectDuringLink;
+  final GetMicrofrontendsInGroupResponseProjectsItemSourceFilesOutsideRootDirectory?
+      sourceFilesOutsideRootDirectory;
+  final GetMicrofrontendsInGroupResponseProjectsItemSpeedInsights?
+      speedInsights;
+  final GetMicrofrontendsInGroupResponseProjectsItemSsoProtection?
+      ssoProtection;
   final GetMicrofrontendsInGroupResponseProjectsItemStaticIps? staticIps;
-  final Map<String, GetMicrofrontendsInGroupResponseProjectsItemTargetsValue?>? targets;
+  final Map<String, GetMicrofrontendsInGroupResponseProjectsItemTargetsValue?>?
+      targets;
   final GetMicrofrontendsInGroupResponseProjectsItemTier? tier;
   final GetMicrofrontendsInGroupResponseProjectsItemTracing? tracing;
   final double? transferCompletedAt;
   final String? transferredFromAccountId;
   final double? transferStartedAt;
   final String? transferToAccountId;
+
   /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemTrustedIps` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemTrustedIps? trustedIps;
-  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSources? trustedSources;
+  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSources?
+      trustedSources;
   final double? updatedAt;
   final GetMicrofrontendsInGroupResponseProjectsItemUsageStatus? usageStatus;
   final GetMicrofrontendsInGroupResponseProjectsItemV0? v0;
@@ -224,87 +281,122 @@ class GetMicrofrontendsInGroupResponseProjectsItem implements SdkJsonModel {
     String accountId,
     List<GetMicrofrontendsInGroupResponseProjectsItemAliasItem> alias,
     GetMicrofrontendsInGroupResponseProjectsItemAnalytics? analytics,
-    GetMicrofrontendsInGroupResponseProjectsItemAppliedCve55182Migration? appliedCve55182Migration,
-    GetMicrofrontendsInGroupResponseProjectsItemAutoAssignCustomDomains? autoAssignCustomDomains,
+    GetMicrofrontendsInGroupResponseProjectsItemAppliedCve55182Migration?
+        appliedCve55182Migration,
+    GetMicrofrontendsInGroupResponseProjectsItemAutoAssignCustomDomains?
+        autoAssignCustomDomains,
     String? autoAssignCustomDomainsUpdatedBy,
-    GetMicrofrontendsInGroupResponseProjectsItemAutoExposeSystemEnvs? autoExposeSystemEnvs,
+    GetMicrofrontendsInGroupResponseProjectsItemAutoExposeSystemEnvs?
+        autoExposeSystemEnvs,
     String? avatar,
     String? avatarDarkMode,
     GetMicrofrontendsInGroupResponseProjectsItemBlobs? blobs,
     String? buildCommand,
     String? commandForIgnoringBuildStep,
     String? concurrencyBucketName,
-    GetMicrofrontendsInGroupResponseProjectsItemConnectBuildsEnabled? connectBuildsEnabled,
+    GetMicrofrontendsInGroupResponseProjectsItemConnectBuildsEnabled?
+        connectBuildsEnabled,
     String? connectConfigurationId,
-    List<GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem>? connectConfigurations,
+    List<GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem>?
+        connectConfigurations,
     double? createdAt,
     GetMicrofrontendsInGroupResponseProjectsItemCreator? creator,
     GetMicrofrontendsInGroupResponseProjectsItemCrons? crons,
-    List<GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem>? customEnvironments,
-    GetMicrofrontendsInGroupResponseProjectsItemCustomerSupportCodeVisibility? customerSupportCodeVisibility,
+    List<GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem>?
+        customEnvironments,
+    GetMicrofrontendsInGroupResponseProjectsItemCustomerSupportCodeVisibility?
+        customerSupportCodeVisibility,
     GetMicrofrontendsInGroupResponseProjectsItemDataCache? dataCache,
-    GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig defaultResourceConfig,
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration deploymentExpiration,
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy? deploymentPolicy,
+    GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig
+        defaultResourceConfig,
+    GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration
+        deploymentExpiration,
+    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy?
+        deploymentPolicy,
     String? devCommand,
-    GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing directoryListing,
-    List<GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem>? dismissedToasts,
-    GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments? enableAffectedProjectsDeployments,
-    GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching? enableExternalRewriteCaching,
-    GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback? enablePreviewFeedback,
-    GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback? enableProductionFeedback,
+    GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing
+        directoryListing,
+    List<GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem>?
+        dismissedToasts,
+    GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments?
+        enableAffectedProjectsDeployments,
+    GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching?
+        enableExternalRewriteCaching,
+    GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback?
+        enablePreviewFeedback,
+    GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback?
+        enableProductionFeedback,
     List<GetMicrofrontendsInGroupResponseProjectsItemEnvItem>? env,
     GetMicrofrontendsInGroupResponseProjectsItemExpiration? expiration,
     GetMicrofrontendsInGroupResponseProjectsItemFeatures? features,
     GetMicrofrontendsInGroupResponseProjectsItemFramework? framework,
     GetMicrofrontendsInGroupResponseProjectsItemGitComments? gitComments,
-    GetMicrofrontendsInGroupResponseProjectsItemGitForkProtection? gitForkProtection,
+    GetMicrofrontendsInGroupResponseProjectsItemGitForkProtection?
+        gitForkProtection,
     GetMicrofrontendsInGroupResponseProjectsItemGitLFS? gitLfs,
-    GetMicrofrontendsInGroupResponseProjectsItemGitProviderOptions? gitProviderOptions,
-    GetMicrofrontendsInGroupResponseProjectsItemHasActiveBranches? hasActiveBranches,
+    GetMicrofrontendsInGroupResponseProjectsItemGitProviderOptions?
+        gitProviderOptions,
+    GetMicrofrontendsInGroupResponseProjectsItemHasActiveBranches?
+        hasActiveBranches,
     GetMicrofrontendsInGroupResponseProjectsItemHasDeployments? hasDeployments,
     String id,
     String? installCommand,
-    List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem>? internalRoutes,
+    List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem>?
+        internalRoutes,
     List<GetMicrofrontendsInGroupResponseProjectsItemIpBucketsItem>? ipBuckets,
     GetMicrofrontendsInGroupResponseProjectsItemJobs? jobs,
-    GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest? lastAliasRequest,
+    GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest?
+        lastAliasRequest,
     Map<String, dynamic>? lastRollbackTarget,
-    List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem>? latestDeployments,
+    List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem>?
+        latestDeployments,
     GetMicrofrontendsInGroupResponseProjectsItemLink? link,
     GetMicrofrontendsInGroupResponseProjectsItemLive? live,
     GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends? microfrontends,
     String name,
     GetMicrofrontendsInGroupResponseProjectsItemNodeVersion nodeVersion,
-    GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig? oidcTokenConfig,
-    GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist? optionsAllowlist,
+    GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig?
+        oidcTokenConfig,
+    GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist?
+        optionsAllowlist,
     String? outputDirectory,
     String? passiveConnectConfigurationId,
     GetMicrofrontendsInGroupResponseProjectsItemPassport? passport,
-    GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection? passwordProtection,
+    GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection?
+        passwordProtection,
     GetMicrofrontendsInGroupResponseProjectsItemPaused? paused,
     GetMicrofrontendsInGroupResponseProjectsItemPermissions? permissions,
-    GetMicrofrontendsInGroupResponseProjectsItemProductionDeploymentsFastLane? productionDeploymentsFastLane,
-    GetMicrofrontendsInGroupResponseProjectsItemProtectedSourcemaps? protectedSourcemaps,
-    Map<String, GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>? protectionBypass,
-    GetMicrofrontendsInGroupResponseProjectsItemProtectionConfig? protectionConfig,
+    GetMicrofrontendsInGroupResponseProjectsItemProductionDeploymentsFastLane?
+        productionDeploymentsFastLane,
+    GetMicrofrontendsInGroupResponseProjectsItemProtectedSourcemaps?
+        protectedSourcemaps,
+    Map<String,
+            GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>?
+        protectionBypass,
+    GetMicrofrontendsInGroupResponseProjectsItemProtectionConfig?
+        protectionConfig,
     GetMicrofrontendsInGroupResponseProjectsItemResourceConfig resourceConfig,
-    GetMicrofrontendsInGroupResponseProjectsItemRollbackDescription? rollbackDescription,
+    GetMicrofrontendsInGroupResponseProjectsItemRollbackDescription?
+        rollbackDescription,
     GetMicrofrontendsInGroupResponseProjectsItemRollingRelease? rollingRelease,
     String? rootDirectory,
     GetMicrofrontendsInGroupResponseProjectsItemSandbox? sandbox,
     GetMicrofrontendsInGroupResponseProjectsItemSecurity? security,
-    GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover? serverlessFunctionZeroConfigFailover,
+    GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover?
+        serverlessFunctionZeroConfigFailover,
     List<GetMicrofrontendsInGroupResponseProjectsItemServicesItem>? services,
     List<String>? skewProtectionAllowedDomains,
     double? skewProtectionBoundaryAt,
     double? skewProtectionMaxAge,
-    GetMicrofrontendsInGroupResponseProjectsItemSkipGitConnectDuringLink? skipGitConnectDuringLink,
-    GetMicrofrontendsInGroupResponseProjectsItemSourceFilesOutsideRootDirectory? sourceFilesOutsideRootDirectory,
+    GetMicrofrontendsInGroupResponseProjectsItemSkipGitConnectDuringLink?
+        skipGitConnectDuringLink,
+    GetMicrofrontendsInGroupResponseProjectsItemSourceFilesOutsideRootDirectory?
+        sourceFilesOutsideRootDirectory,
     GetMicrofrontendsInGroupResponseProjectsItemSpeedInsights? speedInsights,
     GetMicrofrontendsInGroupResponseProjectsItemSsoProtection? ssoProtection,
     GetMicrofrontendsInGroupResponseProjectsItemStaticIps? staticIps,
-    Map<String, GetMicrofrontendsInGroupResponseProjectsItemTargetsValue?>? targets,
+    Map<String, GetMicrofrontendsInGroupResponseProjectsItemTargetsValue?>?
+        targets,
     GetMicrofrontendsInGroupResponseProjectsItemTier? tier,
     GetMicrofrontendsInGroupResponseProjectsItemTracing? tracing,
     double? transferCompletedAt,
@@ -418,765 +510,1118 @@ class GetMicrofrontendsInGroupResponseProjectsItem implements SdkJsonModel {
     Object? v0 = sdkOmittedValue,
     Object? v0Created = sdkOmittedValue,
     Object? webAnalytics = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItem(
-    accountId: identical(accountId, sdkOmittedValue) ? this.accountId : accountId as String,
-    alias: identical(
-      alias,
-      sdkOmittedValue,
-    ) ? this.alias : alias as List<GetMicrofrontendsInGroupResponseProjectsItemAliasItem>,
-    analytics: identical(
-      analytics,
-      sdkOmittedValue,
-    ) ? this.analytics : analytics as GetMicrofrontendsInGroupResponseProjectsItemAnalytics?,
-    appliedCve55182Migration: identical(
-      appliedCve55182Migration,
-      sdkOmittedValue,
-    )
-      ? this.appliedCve55182Migration
-      : appliedCve55182Migration as GetMicrofrontendsInGroupResponseProjectsItemAppliedCve55182Migration?,
-    autoAssignCustomDomains: identical(
-      autoAssignCustomDomains,
-      sdkOmittedValue,
-    )
-      ? this.autoAssignCustomDomains
-      : autoAssignCustomDomains as GetMicrofrontendsInGroupResponseProjectsItemAutoAssignCustomDomains?,
-    autoAssignCustomDomainsUpdatedBy: identical(
-      autoAssignCustomDomainsUpdatedBy,
-      sdkOmittedValue,
-    ) ? this.autoAssignCustomDomainsUpdatedBy : autoAssignCustomDomainsUpdatedBy as String?,
-    autoExposeSystemEnvs: identical(
-      autoExposeSystemEnvs,
-      sdkOmittedValue,
-    )
-      ? this.autoExposeSystemEnvs
-      : autoExposeSystemEnvs as GetMicrofrontendsInGroupResponseProjectsItemAutoExposeSystemEnvs?,
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    avatarDarkMode: identical(avatarDarkMode, sdkOmittedValue) ? this.avatarDarkMode : avatarDarkMode as String?,
-    blobs: identical(blobs, sdkOmittedValue) ? this.blobs : blobs as GetMicrofrontendsInGroupResponseProjectsItemBlobs?,
-    buildCommand: identical(buildCommand, sdkOmittedValue) ? this.buildCommand : buildCommand as String?,
-    commandForIgnoringBuildStep: identical(
-      commandForIgnoringBuildStep,
-      sdkOmittedValue,
-    ) ? this.commandForIgnoringBuildStep : commandForIgnoringBuildStep as String?,
-    concurrencyBucketName: identical(
-      concurrencyBucketName,
-      sdkOmittedValue,
-    ) ? this.concurrencyBucketName : concurrencyBucketName as String?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.connectBuildsEnabled
-      : connectBuildsEnabled as GetMicrofrontendsInGroupResponseProjectsItemConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    connectConfigurations: identical(
-      connectConfigurations,
-      sdkOmittedValue,
-    )
-      ? this.connectConfigurations
-      : connectConfigurations as List<GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem>?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as GetMicrofrontendsInGroupResponseProjectsItemCreator?,
-    crons: identical(crons, sdkOmittedValue) ? this.crons : crons as GetMicrofrontendsInGroupResponseProjectsItemCrons?,
-    customEnvironments: identical(
-      customEnvironments,
-      sdkOmittedValue,
-    )
-      ? this.customEnvironments
-      : customEnvironments as List<GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem>?,
-    customerSupportCodeVisibility: identical(
-      customerSupportCodeVisibility,
-      sdkOmittedValue,
-    )
-      ? this.customerSupportCodeVisibility
-      : customerSupportCodeVisibility as GetMicrofrontendsInGroupResponseProjectsItemCustomerSupportCodeVisibility?,
-    dataCache: identical(
-      dataCache,
-      sdkOmittedValue,
-    ) ? this.dataCache : dataCache as GetMicrofrontendsInGroupResponseProjectsItemDataCache?,
-    defaultResourceConfig: identical(
-      defaultResourceConfig,
-      sdkOmittedValue,
-    )
-      ? this.defaultResourceConfig
-      : defaultResourceConfig as GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig,
-    deploymentExpiration: identical(
-      deploymentExpiration,
-      sdkOmittedValue,
-    )
-      ? this.deploymentExpiration
-      : deploymentExpiration as GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration,
-    deploymentPolicy: identical(
-      deploymentPolicy,
-      sdkOmittedValue,
-    ) ? this.deploymentPolicy : deploymentPolicy as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy?,
-    devCommand: identical(devCommand, sdkOmittedValue) ? this.devCommand : devCommand as String?,
-    directoryListing: identical(
-      directoryListing,
-      sdkOmittedValue,
-    ) ? this.directoryListing : directoryListing as GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing,
-    dismissedToasts: identical(
-      dismissedToasts,
-      sdkOmittedValue,
-    )
-      ? this.dismissedToasts
-      : dismissedToasts as List<GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem>?,
-    enableAffectedProjectsDeployments: identical(
-      enableAffectedProjectsDeployments,
-      sdkOmittedValue,
-    )
-      ? this.enableAffectedProjectsDeployments
-      : enableAffectedProjectsDeployments as GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments?,
-    enableExternalRewriteCaching: identical(
-      enableExternalRewriteCaching,
-      sdkOmittedValue,
-    )
-      ? this.enableExternalRewriteCaching
-      : enableExternalRewriteCaching as GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching?,
-    enablePreviewFeedback: identical(
-      enablePreviewFeedback,
-      sdkOmittedValue,
-    )
-      ? this.enablePreviewFeedback
-      : enablePreviewFeedback as GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback?,
-    enableProductionFeedback: identical(
-      enableProductionFeedback,
-      sdkOmittedValue,
-    )
-      ? this.enableProductionFeedback
-      : enableProductionFeedback as GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<GetMicrofrontendsInGroupResponseProjectsItemEnvItem>?,
-    expiration: identical(
-      expiration,
-      sdkOmittedValue,
-    ) ? this.expiration : expiration as GetMicrofrontendsInGroupResponseProjectsItemExpiration?,
-    features: identical(
-      features,
-      sdkOmittedValue,
-    ) ? this.features : features as GetMicrofrontendsInGroupResponseProjectsItemFeatures?,
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as GetMicrofrontendsInGroupResponseProjectsItemFramework?,
-    gitComments: identical(
-      gitComments,
-      sdkOmittedValue,
-    ) ? this.gitComments : gitComments as GetMicrofrontendsInGroupResponseProjectsItemGitComments?,
-    gitForkProtection: identical(
-      gitForkProtection,
-      sdkOmittedValue,
-    ) ? this.gitForkProtection : gitForkProtection as GetMicrofrontendsInGroupResponseProjectsItemGitForkProtection?,
-    gitLfs: identical(
-      gitLfs,
-      sdkOmittedValue,
-    ) ? this.gitLfs : gitLfs as GetMicrofrontendsInGroupResponseProjectsItemGitLFS?,
-    gitProviderOptions: identical(
-      gitProviderOptions,
-      sdkOmittedValue,
-    ) ? this.gitProviderOptions : gitProviderOptions as GetMicrofrontendsInGroupResponseProjectsItemGitProviderOptions?,
-    hasActiveBranches: identical(
-      hasActiveBranches,
-      sdkOmittedValue,
-    ) ? this.hasActiveBranches : hasActiveBranches as GetMicrofrontendsInGroupResponseProjectsItemHasActiveBranches?,
-    hasDeployments: identical(
-      hasDeployments,
-      sdkOmittedValue,
-    ) ? this.hasDeployments : hasDeployments as GetMicrofrontendsInGroupResponseProjectsItemHasDeployments?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    installCommand: identical(installCommand, sdkOmittedValue) ? this.installCommand : installCommand as String?,
-    internalRoutes: identical(
-      internalRoutes,
-      sdkOmittedValue,
-    ) ? this.internalRoutes : internalRoutes as List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem>?,
-    ipBuckets: identical(
-      ipBuckets,
-      sdkOmittedValue,
-    ) ? this.ipBuckets : ipBuckets as List<GetMicrofrontendsInGroupResponseProjectsItemIpBucketsItem>?,
-    jobs: identical(jobs, sdkOmittedValue) ? this.jobs : jobs as GetMicrofrontendsInGroupResponseProjectsItemJobs?,
-    lastAliasRequest: identical(
-      lastAliasRequest,
-      sdkOmittedValue,
-    ) ? this.lastAliasRequest : lastAliasRequest as GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest?,
-    lastRollbackTarget: identical(
-      lastRollbackTarget,
-      sdkOmittedValue,
-    ) ? this.lastRollbackTarget : lastRollbackTarget as Map<String, dynamic>?,
-    latestDeployments: identical(
-      latestDeployments,
-      sdkOmittedValue,
-    )
-      ? this.latestDeployments
-      : latestDeployments as List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem>?,
-    link: identical(link, sdkOmittedValue) ? this.link : link as GetMicrofrontendsInGroupResponseProjectsItemLink?,
-    live: identical(live, sdkOmittedValue) ? this.live : live as GetMicrofrontendsInGroupResponseProjectsItemLive?,
-    microfrontends: identical(
-      microfrontends,
-      sdkOmittedValue,
-    ) ? this.microfrontends : microfrontends as GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nodeVersion: identical(
-      nodeVersion,
-      sdkOmittedValue,
-    ) ? this.nodeVersion : nodeVersion as GetMicrofrontendsInGroupResponseProjectsItemNodeVersion,
-    oidcTokenConfig: identical(
-      oidcTokenConfig,
-      sdkOmittedValue,
-    ) ? this.oidcTokenConfig : oidcTokenConfig as GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig?,
-    optionsAllowlist: identical(
-      optionsAllowlist,
-      sdkOmittedValue,
-    ) ? this.optionsAllowlist : optionsAllowlist as GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist?,
-    outputDirectory: identical(outputDirectory, sdkOmittedValue) ? this.outputDirectory : outputDirectory as String?,
-    passiveConnectConfigurationId: identical(
-      passiveConnectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.passiveConnectConfigurationId : passiveConnectConfigurationId as String?,
-    passport: identical(
-      passport,
-      sdkOmittedValue,
-    ) ? this.passport : passport as GetMicrofrontendsInGroupResponseProjectsItemPassport?,
-    passwordProtection: identical(
-      passwordProtection,
-      sdkOmittedValue,
-    ) ? this.passwordProtection : passwordProtection as GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection?,
-    paused: identical(
-      paused,
-      sdkOmittedValue,
-    ) ? this.paused : paused as GetMicrofrontendsInGroupResponseProjectsItemPaused?,
-    permissions: identical(
-      permissions,
-      sdkOmittedValue,
-    ) ? this.permissions : permissions as GetMicrofrontendsInGroupResponseProjectsItemPermissions?,
-    productionDeploymentsFastLane: identical(
-      productionDeploymentsFastLane,
-      sdkOmittedValue,
-    )
-      ? this.productionDeploymentsFastLane
-      : productionDeploymentsFastLane as GetMicrofrontendsInGroupResponseProjectsItemProductionDeploymentsFastLane?,
-    protectedSourcemaps: identical(
-      protectedSourcemaps,
-      sdkOmittedValue,
-    )
-      ? this.protectedSourcemaps
-      : protectedSourcemaps as GetMicrofrontendsInGroupResponseProjectsItemProtectedSourcemaps?,
-    protectionBypass: identical(
-      protectionBypass,
-      sdkOmittedValue,
-    )
-      ? this.protectionBypass
-      : protectionBypass as Map<String, GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>?,
-    protectionConfig: identical(
-      protectionConfig,
-      sdkOmittedValue,
-    ) ? this.protectionConfig : protectionConfig as GetMicrofrontendsInGroupResponseProjectsItemProtectionConfig?,
-    resourceConfig: identical(
-      resourceConfig,
-      sdkOmittedValue,
-    ) ? this.resourceConfig : resourceConfig as GetMicrofrontendsInGroupResponseProjectsItemResourceConfig,
-    rollbackDescription: identical(
-      rollbackDescription,
-      sdkOmittedValue,
-    )
-      ? this.rollbackDescription
-      : rollbackDescription as GetMicrofrontendsInGroupResponseProjectsItemRollbackDescription?,
-    rollingRelease: identical(
-      rollingRelease,
-      sdkOmittedValue,
-    ) ? this.rollingRelease : rollingRelease as GetMicrofrontendsInGroupResponseProjectsItemRollingRelease?,
-    rootDirectory: identical(rootDirectory, sdkOmittedValue) ? this.rootDirectory : rootDirectory as String?,
-    sandbox: identical(
-      sandbox,
-      sdkOmittedValue,
-    ) ? this.sandbox : sandbox as GetMicrofrontendsInGroupResponseProjectsItemSandbox?,
-    security: identical(
-      security,
-      sdkOmittedValue,
-    ) ? this.security : security as GetMicrofrontendsInGroupResponseProjectsItemSecurity?,
-    serverlessFunctionZeroConfigFailover: identical(
-      serverlessFunctionZeroConfigFailover,
-      sdkOmittedValue,
-    )
-      ? this.serverlessFunctionZeroConfigFailover
-      : serverlessFunctionZeroConfigFailover as GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover?,
-    services: identical(
-      services,
-      sdkOmittedValue,
-    ) ? this.services : services as List<GetMicrofrontendsInGroupResponseProjectsItemServicesItem>?,
-    skewProtectionAllowedDomains: identical(
-      skewProtectionAllowedDomains,
-      sdkOmittedValue,
-    ) ? this.skewProtectionAllowedDomains : skewProtectionAllowedDomains as List<String>?,
-    skewProtectionBoundaryAt: identical(
-      skewProtectionBoundaryAt,
-      sdkOmittedValue,
-    ) ? this.skewProtectionBoundaryAt : skewProtectionBoundaryAt as double?,
-    skewProtectionMaxAge: identical(
-      skewProtectionMaxAge,
-      sdkOmittedValue,
-    ) ? this.skewProtectionMaxAge : skewProtectionMaxAge as double?,
-    skipGitConnectDuringLink: identical(
-      skipGitConnectDuringLink,
-      sdkOmittedValue,
-    )
-      ? this.skipGitConnectDuringLink
-      : skipGitConnectDuringLink as GetMicrofrontendsInGroupResponseProjectsItemSkipGitConnectDuringLink?,
-    sourceFilesOutsideRootDirectory: identical(
-      sourceFilesOutsideRootDirectory,
-      sdkOmittedValue,
-    )
-      ? this.sourceFilesOutsideRootDirectory
-      : sourceFilesOutsideRootDirectory as GetMicrofrontendsInGroupResponseProjectsItemSourceFilesOutsideRootDirectory?,
-    speedInsights: identical(
-      speedInsights,
-      sdkOmittedValue,
-    ) ? this.speedInsights : speedInsights as GetMicrofrontendsInGroupResponseProjectsItemSpeedInsights?,
-    ssoProtection: identical(
-      ssoProtection,
-      sdkOmittedValue,
-    ) ? this.ssoProtection : ssoProtection as GetMicrofrontendsInGroupResponseProjectsItemSsoProtection?,
-    staticIps: identical(
-      staticIps,
-      sdkOmittedValue,
-    ) ? this.staticIps : staticIps as GetMicrofrontendsInGroupResponseProjectsItemStaticIps?,
-    targets: identical(
-      targets,
-      sdkOmittedValue,
-    ) ? this.targets : targets as Map<String, GetMicrofrontendsInGroupResponseProjectsItemTargetsValue?>?,
-    tier: identical(tier, sdkOmittedValue) ? this.tier : tier as GetMicrofrontendsInGroupResponseProjectsItemTier?,
-    tracing: identical(
-      tracing,
-      sdkOmittedValue,
-    ) ? this.tracing : tracing as GetMicrofrontendsInGroupResponseProjectsItemTracing?,
-    transferCompletedAt: identical(
-      transferCompletedAt,
-      sdkOmittedValue,
-    ) ? this.transferCompletedAt : transferCompletedAt as double?,
-    transferredFromAccountId: identical(
-      transferredFromAccountId,
-      sdkOmittedValue,
-    ) ? this.transferredFromAccountId : transferredFromAccountId as String?,
-    transferStartedAt: identical(
-      transferStartedAt,
-      sdkOmittedValue,
-    ) ? this.transferStartedAt : transferStartedAt as double?,
-    transferToAccountId: identical(
-      transferToAccountId,
-      sdkOmittedValue,
-    ) ? this.transferToAccountId : transferToAccountId as String?,
-    trustedIps: identical(
-      trustedIps,
-      sdkOmittedValue,
-    ) ? this.trustedIps : trustedIps as GetMicrofrontendsInGroupResponseProjectsItemTrustedIps?,
-    trustedSources: identical(
-      trustedSources,
-      sdkOmittedValue,
-    ) ? this.trustedSources : trustedSources as GetMicrofrontendsInGroupResponseProjectsItemTrustedSources?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    usageStatus: identical(
-      usageStatus,
-      sdkOmittedValue,
-    ) ? this.usageStatus : usageStatus as GetMicrofrontendsInGroupResponseProjectsItemUsageStatus?,
-    v0: identical(v0, sdkOmittedValue) ? this.v0 : v0 as GetMicrofrontendsInGroupResponseProjectsItemV0?,
-    v0Created: identical(
-      v0Created,
-      sdkOmittedValue,
-    ) ? this.v0Created : v0Created as GetMicrofrontendsInGroupResponseProjectsItemV0Created?,
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItem(
+        accountId: identical(accountId, sdkOmittedValue)
+            ? this.accountId
+            : accountId as String,
+        alias: identical(
+          alias,
+          sdkOmittedValue,
+        )
+            ? this.alias
+            : alias
+                as List<GetMicrofrontendsInGroupResponseProjectsItemAliasItem>,
+        analytics: identical(
+          analytics,
+          sdkOmittedValue,
+        )
+            ? this.analytics
+            : analytics
+                as GetMicrofrontendsInGroupResponseProjectsItemAnalytics?,
+        appliedCve55182Migration: identical(
+          appliedCve55182Migration,
+          sdkOmittedValue,
+        )
+            ? this.appliedCve55182Migration
+            : appliedCve55182Migration
+                as GetMicrofrontendsInGroupResponseProjectsItemAppliedCve55182Migration?,
+        autoAssignCustomDomains: identical(
+          autoAssignCustomDomains,
+          sdkOmittedValue,
+        )
+            ? this.autoAssignCustomDomains
+            : autoAssignCustomDomains
+                as GetMicrofrontendsInGroupResponseProjectsItemAutoAssignCustomDomains?,
+        autoAssignCustomDomainsUpdatedBy: identical(
+          autoAssignCustomDomainsUpdatedBy,
+          sdkOmittedValue,
+        )
+            ? this.autoAssignCustomDomainsUpdatedBy
+            : autoAssignCustomDomainsUpdatedBy as String?,
+        autoExposeSystemEnvs: identical(
+          autoExposeSystemEnvs,
+          sdkOmittedValue,
+        )
+            ? this.autoExposeSystemEnvs
+            : autoExposeSystemEnvs
+                as GetMicrofrontendsInGroupResponseProjectsItemAutoExposeSystemEnvs?,
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        avatarDarkMode: identical(avatarDarkMode, sdkOmittedValue)
+            ? this.avatarDarkMode
+            : avatarDarkMode as String?,
+        blobs: identical(blobs, sdkOmittedValue)
+            ? this.blobs
+            : blobs as GetMicrofrontendsInGroupResponseProjectsItemBlobs?,
+        buildCommand: identical(buildCommand, sdkOmittedValue)
+            ? this.buildCommand
+            : buildCommand as String?,
+        commandForIgnoringBuildStep: identical(
+          commandForIgnoringBuildStep,
+          sdkOmittedValue,
+        )
+            ? this.commandForIgnoringBuildStep
+            : commandForIgnoringBuildStep as String?,
+        concurrencyBucketName: identical(
+          concurrencyBucketName,
+          sdkOmittedValue,
+        )
+            ? this.concurrencyBucketName
+            : concurrencyBucketName as String?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as GetMicrofrontendsInGroupResponseProjectsItemConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        connectConfigurations: identical(
+          connectConfigurations,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurations
+            : connectConfigurations as List<
+                GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem>?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator as GetMicrofrontendsInGroupResponseProjectsItemCreator?,
+        crons: identical(crons, sdkOmittedValue)
+            ? this.crons
+            : crons as GetMicrofrontendsInGroupResponseProjectsItemCrons?,
+        customEnvironments: identical(
+          customEnvironments,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironments
+            : customEnvironments as List<
+                GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem>?,
+        customerSupportCodeVisibility: identical(
+          customerSupportCodeVisibility,
+          sdkOmittedValue,
+        )
+            ? this.customerSupportCodeVisibility
+            : customerSupportCodeVisibility
+                as GetMicrofrontendsInGroupResponseProjectsItemCustomerSupportCodeVisibility?,
+        dataCache: identical(
+          dataCache,
+          sdkOmittedValue,
+        )
+            ? this.dataCache
+            : dataCache
+                as GetMicrofrontendsInGroupResponseProjectsItemDataCache?,
+        defaultResourceConfig: identical(
+          defaultResourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.defaultResourceConfig
+            : defaultResourceConfig
+                as GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig,
+        deploymentExpiration: identical(
+          deploymentExpiration,
+          sdkOmittedValue,
+        )
+            ? this.deploymentExpiration
+            : deploymentExpiration
+                as GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration,
+        deploymentPolicy: identical(
+          deploymentPolicy,
+          sdkOmittedValue,
+        )
+            ? this.deploymentPolicy
+            : deploymentPolicy
+                as GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy?,
+        devCommand: identical(devCommand, sdkOmittedValue)
+            ? this.devCommand
+            : devCommand as String?,
+        directoryListing: identical(
+          directoryListing,
+          sdkOmittedValue,
+        )
+            ? this.directoryListing
+            : directoryListing
+                as GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing,
+        dismissedToasts: identical(
+          dismissedToasts,
+          sdkOmittedValue,
+        )
+            ? this.dismissedToasts
+            : dismissedToasts as List<
+                GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem>?,
+        enableAffectedProjectsDeployments: identical(
+          enableAffectedProjectsDeployments,
+          sdkOmittedValue,
+        )
+            ? this.enableAffectedProjectsDeployments
+            : enableAffectedProjectsDeployments
+                as GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments?,
+        enableExternalRewriteCaching: identical(
+          enableExternalRewriteCaching,
+          sdkOmittedValue,
+        )
+            ? this.enableExternalRewriteCaching
+            : enableExternalRewriteCaching
+                as GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching?,
+        enablePreviewFeedback: identical(
+          enablePreviewFeedback,
+          sdkOmittedValue,
+        )
+            ? this.enablePreviewFeedback
+            : enablePreviewFeedback
+                as GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback?,
+        enableProductionFeedback: identical(
+          enableProductionFeedback,
+          sdkOmittedValue,
+        )
+            ? this.enableProductionFeedback
+            : enableProductionFeedback
+                as GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback?,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as List<GetMicrofrontendsInGroupResponseProjectsItemEnvItem>?,
+        expiration: identical(
+          expiration,
+          sdkOmittedValue,
+        )
+            ? this.expiration
+            : expiration
+                as GetMicrofrontendsInGroupResponseProjectsItemExpiration?,
+        features: identical(
+          features,
+          sdkOmittedValue,
+        )
+            ? this.features
+            : features as GetMicrofrontendsInGroupResponseProjectsItemFeatures?,
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework
+                as GetMicrofrontendsInGroupResponseProjectsItemFramework?,
+        gitComments: identical(
+          gitComments,
+          sdkOmittedValue,
+        )
+            ? this.gitComments
+            : gitComments
+                as GetMicrofrontendsInGroupResponseProjectsItemGitComments?,
+        gitForkProtection: identical(
+          gitForkProtection,
+          sdkOmittedValue,
+        )
+            ? this.gitForkProtection
+            : gitForkProtection
+                as GetMicrofrontendsInGroupResponseProjectsItemGitForkProtection?,
+        gitLfs: identical(
+          gitLfs,
+          sdkOmittedValue,
+        )
+            ? this.gitLfs
+            : gitLfs as GetMicrofrontendsInGroupResponseProjectsItemGitLFS?,
+        gitProviderOptions: identical(
+          gitProviderOptions,
+          sdkOmittedValue,
+        )
+            ? this.gitProviderOptions
+            : gitProviderOptions
+                as GetMicrofrontendsInGroupResponseProjectsItemGitProviderOptions?,
+        hasActiveBranches: identical(
+          hasActiveBranches,
+          sdkOmittedValue,
+        )
+            ? this.hasActiveBranches
+            : hasActiveBranches
+                as GetMicrofrontendsInGroupResponseProjectsItemHasActiveBranches?,
+        hasDeployments: identical(
+          hasDeployments,
+          sdkOmittedValue,
+        )
+            ? this.hasDeployments
+            : hasDeployments
+                as GetMicrofrontendsInGroupResponseProjectsItemHasDeployments?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        installCommand: identical(installCommand, sdkOmittedValue)
+            ? this.installCommand
+            : installCommand as String?,
+        internalRoutes: identical(
+          internalRoutes,
+          sdkOmittedValue,
+        )
+            ? this.internalRoutes
+            : internalRoutes as List<
+                GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem>?,
+        ipBuckets: identical(
+          ipBuckets,
+          sdkOmittedValue,
+        )
+            ? this.ipBuckets
+            : ipBuckets as List<
+                GetMicrofrontendsInGroupResponseProjectsItemIpBucketsItem>?,
+        jobs: identical(jobs, sdkOmittedValue)
+            ? this.jobs
+            : jobs as GetMicrofrontendsInGroupResponseProjectsItemJobs?,
+        lastAliasRequest: identical(
+          lastAliasRequest,
+          sdkOmittedValue,
+        )
+            ? this.lastAliasRequest
+            : lastAliasRequest
+                as GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest?,
+        lastRollbackTarget: identical(
+          lastRollbackTarget,
+          sdkOmittedValue,
+        )
+            ? this.lastRollbackTarget
+            : lastRollbackTarget as Map<String, dynamic>?,
+        latestDeployments: identical(
+          latestDeployments,
+          sdkOmittedValue,
+        )
+            ? this.latestDeployments
+            : latestDeployments as List<
+                GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem>?,
+        link: identical(link, sdkOmittedValue)
+            ? this.link
+            : link as GetMicrofrontendsInGroupResponseProjectsItemLink?,
+        live: identical(live, sdkOmittedValue)
+            ? this.live
+            : live as GetMicrofrontendsInGroupResponseProjectsItemLive?,
+        microfrontends: identical(
+          microfrontends,
+          sdkOmittedValue,
+        )
+            ? this.microfrontends
+            : microfrontends
+                as GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nodeVersion: identical(
+          nodeVersion,
+          sdkOmittedValue,
+        )
+            ? this.nodeVersion
+            : nodeVersion
+                as GetMicrofrontendsInGroupResponseProjectsItemNodeVersion,
+        oidcTokenConfig: identical(
+          oidcTokenConfig,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenConfig
+            : oidcTokenConfig
+                as GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig?,
+        optionsAllowlist: identical(
+          optionsAllowlist,
+          sdkOmittedValue,
+        )
+            ? this.optionsAllowlist
+            : optionsAllowlist
+                as GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist?,
+        outputDirectory: identical(outputDirectory, sdkOmittedValue)
+            ? this.outputDirectory
+            : outputDirectory as String?,
+        passiveConnectConfigurationId: identical(
+          passiveConnectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.passiveConnectConfigurationId
+            : passiveConnectConfigurationId as String?,
+        passport: identical(
+          passport,
+          sdkOmittedValue,
+        )
+            ? this.passport
+            : passport as GetMicrofrontendsInGroupResponseProjectsItemPassport?,
+        passwordProtection: identical(
+          passwordProtection,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtection
+            : passwordProtection
+                as GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection?,
+        paused: identical(
+          paused,
+          sdkOmittedValue,
+        )
+            ? this.paused
+            : paused as GetMicrofrontendsInGroupResponseProjectsItemPaused?,
+        permissions: identical(
+          permissions,
+          sdkOmittedValue,
+        )
+            ? this.permissions
+            : permissions
+                as GetMicrofrontendsInGroupResponseProjectsItemPermissions?,
+        productionDeploymentsFastLane: identical(
+          productionDeploymentsFastLane,
+          sdkOmittedValue,
+        )
+            ? this.productionDeploymentsFastLane
+            : productionDeploymentsFastLane
+                as GetMicrofrontendsInGroupResponseProjectsItemProductionDeploymentsFastLane?,
+        protectedSourcemaps: identical(
+          protectedSourcemaps,
+          sdkOmittedValue,
+        )
+            ? this.protectedSourcemaps
+            : protectedSourcemaps
+                as GetMicrofrontendsInGroupResponseProjectsItemProtectedSourcemaps?,
+        protectionBypass: identical(
+          protectionBypass,
+          sdkOmittedValue,
+        )
+            ? this.protectionBypass
+            : protectionBypass as Map<String,
+                GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>?,
+        protectionConfig: identical(
+          protectionConfig,
+          sdkOmittedValue,
+        )
+            ? this.protectionConfig
+            : protectionConfig
+                as GetMicrofrontendsInGroupResponseProjectsItemProtectionConfig?,
+        resourceConfig: identical(
+          resourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.resourceConfig
+            : resourceConfig
+                as GetMicrofrontendsInGroupResponseProjectsItemResourceConfig,
+        rollbackDescription: identical(
+          rollbackDescription,
+          sdkOmittedValue,
+        )
+            ? this.rollbackDescription
+            : rollbackDescription
+                as GetMicrofrontendsInGroupResponseProjectsItemRollbackDescription?,
+        rollingRelease: identical(
+          rollingRelease,
+          sdkOmittedValue,
+        )
+            ? this.rollingRelease
+            : rollingRelease
+                as GetMicrofrontendsInGroupResponseProjectsItemRollingRelease?,
+        rootDirectory: identical(rootDirectory, sdkOmittedValue)
+            ? this.rootDirectory
+            : rootDirectory as String?,
+        sandbox: identical(
+          sandbox,
+          sdkOmittedValue,
+        )
+            ? this.sandbox
+            : sandbox as GetMicrofrontendsInGroupResponseProjectsItemSandbox?,
+        security: identical(
+          security,
+          sdkOmittedValue,
+        )
+            ? this.security
+            : security as GetMicrofrontendsInGroupResponseProjectsItemSecurity?,
+        serverlessFunctionZeroConfigFailover: identical(
+          serverlessFunctionZeroConfigFailover,
+          sdkOmittedValue,
+        )
+            ? this.serverlessFunctionZeroConfigFailover
+            : serverlessFunctionZeroConfigFailover
+                as GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover?,
+        services: identical(
+          services,
+          sdkOmittedValue,
+        )
+            ? this.services
+            : services as List<
+                GetMicrofrontendsInGroupResponseProjectsItemServicesItem>?,
+        skewProtectionAllowedDomains: identical(
+          skewProtectionAllowedDomains,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionAllowedDomains
+            : skewProtectionAllowedDomains as List<String>?,
+        skewProtectionBoundaryAt: identical(
+          skewProtectionBoundaryAt,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionBoundaryAt
+            : skewProtectionBoundaryAt as double?,
+        skewProtectionMaxAge: identical(
+          skewProtectionMaxAge,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionMaxAge
+            : skewProtectionMaxAge as double?,
+        skipGitConnectDuringLink: identical(
+          skipGitConnectDuringLink,
+          sdkOmittedValue,
+        )
+            ? this.skipGitConnectDuringLink
+            : skipGitConnectDuringLink
+                as GetMicrofrontendsInGroupResponseProjectsItemSkipGitConnectDuringLink?,
+        sourceFilesOutsideRootDirectory: identical(
+          sourceFilesOutsideRootDirectory,
+          sdkOmittedValue,
+        )
+            ? this.sourceFilesOutsideRootDirectory
+            : sourceFilesOutsideRootDirectory
+                as GetMicrofrontendsInGroupResponseProjectsItemSourceFilesOutsideRootDirectory?,
+        speedInsights: identical(
+          speedInsights,
+          sdkOmittedValue,
+        )
+            ? this.speedInsights
+            : speedInsights
+                as GetMicrofrontendsInGroupResponseProjectsItemSpeedInsights?,
+        ssoProtection: identical(
+          ssoProtection,
+          sdkOmittedValue,
+        )
+            ? this.ssoProtection
+            : ssoProtection
+                as GetMicrofrontendsInGroupResponseProjectsItemSsoProtection?,
+        staticIps: identical(
+          staticIps,
+          sdkOmittedValue,
+        )
+            ? this.staticIps
+            : staticIps
+                as GetMicrofrontendsInGroupResponseProjectsItemStaticIps?,
+        targets: identical(
+          targets,
+          sdkOmittedValue,
+        )
+            ? this.targets
+            : targets as Map<String,
+                GetMicrofrontendsInGroupResponseProjectsItemTargetsValue?>?,
+        tier: identical(tier, sdkOmittedValue)
+            ? this.tier
+            : tier as GetMicrofrontendsInGroupResponseProjectsItemTier?,
+        tracing: identical(
+          tracing,
+          sdkOmittedValue,
+        )
+            ? this.tracing
+            : tracing as GetMicrofrontendsInGroupResponseProjectsItemTracing?,
+        transferCompletedAt: identical(
+          transferCompletedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferCompletedAt
+            : transferCompletedAt as double?,
+        transferredFromAccountId: identical(
+          transferredFromAccountId,
+          sdkOmittedValue,
+        )
+            ? this.transferredFromAccountId
+            : transferredFromAccountId as String?,
+        transferStartedAt: identical(
+          transferStartedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferStartedAt
+            : transferStartedAt as double?,
+        transferToAccountId: identical(
+          transferToAccountId,
+          sdkOmittedValue,
+        )
+            ? this.transferToAccountId
+            : transferToAccountId as String?,
+        trustedIps: identical(
+          trustedIps,
+          sdkOmittedValue,
+        )
+            ? this.trustedIps
+            : trustedIps
+                as GetMicrofrontendsInGroupResponseProjectsItemTrustedIps?,
+        trustedSources: identical(
+          trustedSources,
+          sdkOmittedValue,
+        )
+            ? this.trustedSources
+            : trustedSources
+                as GetMicrofrontendsInGroupResponseProjectsItemTrustedSources?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        usageStatus: identical(
+          usageStatus,
+          sdkOmittedValue,
+        )
+            ? this.usageStatus
+            : usageStatus
+                as GetMicrofrontendsInGroupResponseProjectsItemUsageStatus?,
+        v0: identical(v0, sdkOmittedValue)
+            ? this.v0
+            : v0 as GetMicrofrontendsInGroupResponseProjectsItemV0?,
+        v0Created: identical(
+          v0Created,
+          sdkOmittedValue,
+        )
+            ? this.v0Created
+            : v0Created
+                as GetMicrofrontendsInGroupResponseProjectsItemV0Created?,
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics
+                as GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItem(
-    accountId: sdkRequired<String>(json['accountId'] as String?, 'accountId'),
-    alias: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemAliasItem>>(
-      (json['alias'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemAliasItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'alias',
-    ),
-    analytics: json['analytics'] != null ? GetMicrofrontendsInGroupResponseProjectsItemAnalytics.fromJson(
-      json['analytics'] as Map<String, dynamic>
-    ) : null,
-    appliedCve55182Migration: json['appliedCve55182Migration'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemAppliedCve55182Migration.fromJson(
-      json['appliedCve55182Migration'] as bool
-    ) : null,
-    autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemAutoAssignCustomDomains.fromJson(json['autoAssignCustomDomains'] as bool)
-      : null,
-    autoAssignCustomDomainsUpdatedBy: json['autoAssignCustomDomainsUpdatedBy'] as String?,
-    autoExposeSystemEnvs: json['autoExposeSystemEnvs'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemAutoExposeSystemEnvs.fromJson(json['autoExposeSystemEnvs'] as bool)
-      : null,
-    avatar: json['avatar'] as String?,
-    avatarDarkMode: json['avatarDarkMode'] as String?,
-    blobs: json['blobs'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemBlobs.fromJson(json['blobs'] as Map<String, dynamic>)
-      : null,
-    buildCommand: json['buildCommand'] as String?,
-    commandForIgnoringBuildStep: json['commandForIgnoringBuildStep'] as String?,
-    concurrencyBucketName: json['concurrencyBucketName'] as String?,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    connectConfigurations: (json['connectConfigurations'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    creator: json['creator'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemCreator.fromJson(json['creator'])
-      : null,
-    crons: json['crons'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemCrons.fromJson(json['crons'] as Map<String, dynamic>)
-      : null,
-    customEnvironments: (json['customEnvironments'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    customerSupportCodeVisibility: json['customerSupportCodeVisibility'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemCustomerSupportCodeVisibility.fromJson(
-      json['customerSupportCodeVisibility'] as bool
-    ) : null,
-    dataCache: json['dataCache'] != null ? GetMicrofrontendsInGroupResponseProjectsItemDataCache.fromJson(
-      json['dataCache'] as Map<String, dynamic>
-    ) : null,
-    defaultResourceConfig: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig>(
-      json['defaultResourceConfig'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig.fromJson(
-        json['defaultResourceConfig'] as Map<String, dynamic>
-      ) : null,
-      'defaultResourceConfig',
-    ),
-    deploymentExpiration: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration>(
-      json['deploymentExpiration'] != null ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration.fromJson(
-        json['deploymentExpiration'] as Map<String, dynamic>
-      ) : null,
-      'deploymentExpiration',
-    ),
-    deploymentPolicy: json['deploymentPolicy'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy.fromJson(
-      json['deploymentPolicy'] as Map<String, dynamic>
-    ) : null,
-    devCommand: json['devCommand'] as String?,
-    directoryListing: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing>(
-      json['directoryListing'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing.fromJson(json['directoryListing'] as bool)
-        : null,
-      'directoryListing',
-    ),
-    dismissedToasts: (json['dismissedToasts'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    enableAffectedProjectsDeployments: json['enableAffectedProjectsDeployments'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments.fromJson(
-      json['enableAffectedProjectsDeployments'] as bool
-    ) : null,
-    enableExternalRewriteCaching: json['enableExternalRewriteCaching'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching.fromJson(
-      json['enableExternalRewriteCaching'] as bool
-    ) : null,
-    enablePreviewFeedback: json['enablePreviewFeedback'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback.fromJson(json['enablePreviewFeedback'] as bool)
-      : null,
-    enableProductionFeedback: json['enableProductionFeedback'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback.fromJson(
-      json['enableProductionFeedback'] as bool
-    ) : null,
-    env: (json['env'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemEnvItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    expiration: json['expiration'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemExpiration.fromJson(json['expiration'])
-      : null,
-    features: json['features'] != null ? GetMicrofrontendsInGroupResponseProjectsItemFeatures.fromJson(
-      json['features'] as Map<String, dynamic>
-    ) : null,
-    framework: json['framework'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemFramework.fromJson(json['framework'] as String)
-      : null,
-    gitComments: json['gitComments'] != null ? GetMicrofrontendsInGroupResponseProjectsItemGitComments.fromJson(
-      json['gitComments'] as Map<String, dynamic>
-    ) : null,
-    gitForkProtection: json['gitForkProtection'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemGitForkProtection.fromJson(json['gitForkProtection'] as bool)
-      : null,
-    gitLfs: json['gitLFS'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemGitLFS.fromJson(json['gitLFS'] as bool)
-      : null,
-    gitProviderOptions: json['gitProviderOptions'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemGitProviderOptions.fromJson(
-      json['gitProviderOptions'] as Map<String, dynamic>
-    ) : null,
-    hasActiveBranches: json['hasActiveBranches'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemHasActiveBranches.fromJson(json['hasActiveBranches'] as bool)
-      : null,
-    hasDeployments: json['hasDeployments'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemHasDeployments.fromJson(json['hasDeployments'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    installCommand: json['installCommand'] as String?,
-    internalRoutes: (json['internalRoutes'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem.fromJson(e)
-    ).toList(),
-    ipBuckets: (json['ipBuckets'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemIpBucketsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    jobs: json['jobs'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemJobs.fromJson(json['jobs'] as Map<String, dynamic>)
-      : null,
-    lastAliasRequest: json['lastAliasRequest'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest.fromJson(
-      json['lastAliasRequest'] as Map<String, dynamic>
-    ) : null,
-    lastRollbackTarget: json['lastRollbackTarget'] == null ? null : json['lastRollbackTarget'] as Map<String, dynamic>,
-    latestDeployments: (json['latestDeployments'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    link: json['link'] != null ? GetMicrofrontendsInGroupResponseProjectsItemLink.fromJson(json['link']) : null,
-    live: json['live'] != null ? GetMicrofrontendsInGroupResponseProjectsItemLive.fromJson(json['live'] as bool) : null,
-    microfrontends: json['microfrontends'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends.fromJson(json['microfrontends'])
-      : null,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nodeVersion: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemNodeVersion>(
-      json['nodeVersion'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemNodeVersion.fromJson(json['nodeVersion'] as String)
-        : null,
-      'nodeVersion',
-    ),
-    oidcTokenConfig: json['oidcTokenConfig'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig.fromJson(
-      json['oidcTokenConfig'] as Map<String, dynamic>
-    ) : null,
-    optionsAllowlist: json['optionsAllowlist'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist.fromJson(
-      json['optionsAllowlist'] as Map<String, dynamic>
-    ) : null,
-    outputDirectory: json['outputDirectory'] as String?,
-    passiveConnectConfigurationId: json['passiveConnectConfigurationId'] as String?,
-    passport: json['passport'] != null ? GetMicrofrontendsInGroupResponseProjectsItemPassport.fromJson(
-      json['passport'] as Map<String, dynamic>
-    ) : null,
-    passwordProtection: json['passwordProtection'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection.fromJson(
-      json['passwordProtection'] as Map<String, dynamic>
-    ) : null,
-    paused: json['paused'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemPaused.fromJson(json['paused'] as bool)
-      : null,
-    permissions: json['permissions'] != null ? GetMicrofrontendsInGroupResponseProjectsItemPermissions.fromJson(
-      json['permissions'] as Map<String, dynamic>
-    ) : null,
-    productionDeploymentsFastLane: json['productionDeploymentsFastLane'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemProductionDeploymentsFastLane.fromJson(
-      json['productionDeploymentsFastLane'] as bool
-    ) : null,
-    protectedSourcemaps: json['protectedSourcemaps'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemProtectedSourcemaps.fromJson(json['protectedSourcemaps'] as bool)
-      : null,
-    protectionBypass: json['protectionBypass'] == null
-      ? null
-      : Map<String, dynamic>.from(json['protectionBypass'] as Map).map(
-      (key, value) => MapEntry(key, GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue.fromJson(value))
-    ),
-    protectionConfig: json['protectionConfig'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemProtectionConfig.fromJson(
-      json['protectionConfig'] as Map<String, dynamic>
-    ) : null,
-    resourceConfig: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemResourceConfig>(
-      json['resourceConfig'] != null ? GetMicrofrontendsInGroupResponseProjectsItemResourceConfig.fromJson(
-        json['resourceConfig'] as Map<String, dynamic>
-      ) : null,
-      'resourceConfig',
-    ),
-    rollbackDescription: json['rollbackDescription'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemRollbackDescription.fromJson(
-      json['rollbackDescription'] as Map<String, dynamic>
-    ) : null,
-    rollingRelease: json['rollingRelease'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemRollingRelease.fromJson(
-      json['rollingRelease'] as Map<String, dynamic>
-    ) : null,
-    rootDirectory: json['rootDirectory'] as String?,
-    sandbox: json['sandbox'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSandbox.fromJson(json['sandbox'] as Map<String, dynamic>)
-      : null,
-    security: json['security'] != null ? GetMicrofrontendsInGroupResponseProjectsItemSecurity.fromJson(
-      json['security'] as Map<String, dynamic>
-    ) : null,
-    serverlessFunctionZeroConfigFailover: json['serverlessFunctionZeroConfigFailover'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover.fromJson(
-      json['serverlessFunctionZeroConfigFailover'] as bool
-    ) : null,
-    services: (json['services'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemServicesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    skewProtectionAllowedDomains: (json['skewProtectionAllowedDomains'] as List?)?.map((e) => e as String).toList(),
-    skewProtectionBoundaryAt: (json['skewProtectionBoundaryAt'] as num?)?.toDouble(),
-    skewProtectionMaxAge: (json['skewProtectionMaxAge'] as num?)?.toDouble(),
-    skipGitConnectDuringLink: json['skipGitConnectDuringLink'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSkipGitConnectDuringLink.fromJson(
-      json['skipGitConnectDuringLink'] as bool
-    ) : null,
-    sourceFilesOutsideRootDirectory: json['sourceFilesOutsideRootDirectory'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSourceFilesOutsideRootDirectory.fromJson(
-      json['sourceFilesOutsideRootDirectory'] as bool
-    ) : null,
-    speedInsights: json['speedInsights'] != null ? GetMicrofrontendsInGroupResponseProjectsItemSpeedInsights.fromJson(
-      json['speedInsights'] as Map<String, dynamic>
-    ) : null,
-    ssoProtection: json['ssoProtection'] != null ? GetMicrofrontendsInGroupResponseProjectsItemSsoProtection.fromJson(
-      json['ssoProtection'] as Map<String, dynamic>
-    ) : null,
-    staticIps: json['staticIps'] != null ? GetMicrofrontendsInGroupResponseProjectsItemStaticIps.fromJson(
-      json['staticIps'] as Map<String, dynamic>
-    ) : null,
-    targets: json['targets'] == null ? null : Map<String, dynamic>.from(json['targets'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        value == null
-          ? null
-          : GetMicrofrontendsInGroupResponseProjectsItemTargetsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    tier: json['tier'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemTier.fromJson(json['tier'] as String)
-      : null,
-    tracing: json['tracing'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemTracing.fromJson(json['tracing'] as Map<String, dynamic>)
-      : null,
-    transferCompletedAt: (json['transferCompletedAt'] as num?)?.toDouble(),
-    transferredFromAccountId: json['transferredFromAccountId'] as String?,
-    transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
-    transferToAccountId: json['transferToAccountId'] as String?,
-    trustedIps: json['trustedIps'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemTrustedIps.fromJson(json['trustedIps'])
-      : null,
-    trustedSources: json['trustedSources'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemTrustedSources.fromJson(
-      json['trustedSources'] as Map<String, dynamic>
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    usageStatus: json['usageStatus'] != null ? GetMicrofrontendsInGroupResponseProjectsItemUsageStatus.fromJson(
-      json['usageStatus'] as Map<String, dynamic>
-    ) : null,
-    v0: json['v0'] != null ? GetMicrofrontendsInGroupResponseProjectsItemV0.fromJson(json['v0'] as bool) : null,
-    v0Created: json['v0Created'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemV0Created.fromJson(json['v0Created'] as bool)
-      : null,
-    webAnalytics: json['webAnalytics'] != null ? GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics.fromJson(
-      json['webAnalytics'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItem(
+            accountId:
+                sdkRequired<String>(json['accountId'] as String?, 'accountId'),
+            alias: sdkRequired<
+                List<GetMicrofrontendsInGroupResponseProjectsItemAliasItem>>(
+              (json['alias'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemAliasItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'alias',
+            ),
+            analytics: json['analytics'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemAnalytics
+                    .fromJson(json['analytics'] as Map<String, dynamic>)
+                : null,
+            appliedCve55182Migration: json['appliedCve55182Migration'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemAppliedCve55182Migration
+                    .fromJson(json['appliedCve55182Migration'] as bool)
+                : null,
+            autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemAutoAssignCustomDomains
+                    .fromJson(json['autoAssignCustomDomains'] as bool)
+                : null,
+            autoAssignCustomDomainsUpdatedBy:
+                json['autoAssignCustomDomainsUpdatedBy'] as String?,
+            autoExposeSystemEnvs: json['autoExposeSystemEnvs'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemAutoExposeSystemEnvs
+                    .fromJson(json['autoExposeSystemEnvs'] as bool)
+                : null,
+            avatar: json['avatar'] as String?,
+            avatarDarkMode: json['avatarDarkMode'] as String?,
+            blobs: json['blobs'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemBlobs.fromJson(
+                    json['blobs'] as Map<String, dynamic>)
+                : null,
+            buildCommand: json['buildCommand'] as String?,
+            commandForIgnoringBuildStep:
+                json['commandForIgnoringBuildStep'] as String?,
+            concurrencyBucketName: json['concurrencyBucketName'] as String?,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemConnectBuildsEnabled
+                    .fromJson(json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            connectConfigurations: (json['connectConfigurations'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            creator: json['creator'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemCreator.fromJson(
+                    json['creator'])
+                : null,
+            crons: json['crons'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemCrons.fromJson(
+                    json['crons'] as Map<String, dynamic>)
+                : null,
+            customEnvironments: (json['customEnvironments'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            customerSupportCodeVisibility: json[
+                        'customerSupportCodeVisibility'] !=
+                    null
+                ? GetMicrofrontendsInGroupResponseProjectsItemCustomerSupportCodeVisibility
+                    .fromJson(json['customerSupportCodeVisibility'] as bool)
+                : null,
+            dataCache: json['dataCache'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemDataCache
+                    .fromJson(json['dataCache'] as Map<String, dynamic>)
+                : null,
+            defaultResourceConfig: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig>(
+              json['defaultResourceConfig'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemDefaultResourceConfig
+                      .fromJson(
+                          json['defaultResourceConfig'] as Map<String, dynamic>)
+                  : null,
+              'defaultResourceConfig',
+            ),
+            deploymentExpiration: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration>(
+              json['deploymentExpiration'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentExpiration
+                      .fromJson(
+                          json['deploymentExpiration'] as Map<String, dynamic>)
+                  : null,
+              'deploymentExpiration',
+            ),
+            deploymentPolicy: json['deploymentPolicy'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicy
+                    .fromJson(json['deploymentPolicy'] as Map<String, dynamic>)
+                : null,
+            devCommand: json['devCommand'] as String?,
+            directoryListing: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing>(
+              json['directoryListing'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing
+                      .fromJson(json['directoryListing'] as bool)
+                  : null,
+              'directoryListing',
+            ),
+            dismissedToasts: (json['dismissedToasts'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            enableAffectedProjectsDeployments: json[
+                        'enableAffectedProjectsDeployments'] !=
+                    null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments
+                    .fromJson(json['enableAffectedProjectsDeployments'] as bool)
+                : null,
+            enableExternalRewriteCaching: json[
+                        'enableExternalRewriteCaching'] !=
+                    null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching
+                    .fromJson(json['enableExternalRewriteCaching'] as bool)
+                : null,
+            enablePreviewFeedback: json['enablePreviewFeedback'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback
+                    .fromJson(json['enablePreviewFeedback'] as bool)
+                : null,
+            enableProductionFeedback: json['enableProductionFeedback'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback
+                    .fromJson(json['enableProductionFeedback'] as bool)
+                : null,
+            env: (json['env'] as List?)
+                ?.map((e) => GetMicrofrontendsInGroupResponseProjectsItemEnvItem
+                    .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            expiration: json['expiration'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemExpiration
+                    .fromJson(json['expiration'])
+                : null,
+            features: json['features'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemFeatures.fromJson(
+                    json['features'] as Map<String, dynamic>)
+                : null,
+            framework: json['framework'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemFramework
+                    .fromJson(json['framework'] as String)
+                : null,
+            gitComments: json['gitComments'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemGitComments
+                    .fromJson(json['gitComments'] as Map<String, dynamic>)
+                : null,
+            gitForkProtection: json['gitForkProtection'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemGitForkProtection
+                    .fromJson(json['gitForkProtection'] as bool)
+                : null,
+            gitLfs: json['gitLFS'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemGitLFS.fromJson(
+                    json['gitLFS'] as bool)
+                : null,
+            gitProviderOptions: json['gitProviderOptions'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemGitProviderOptions
+                    .fromJson(
+                        json['gitProviderOptions'] as Map<String, dynamic>)
+                : null,
+            hasActiveBranches: json['hasActiveBranches'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemHasActiveBranches
+                    .fromJson(json['hasActiveBranches'] as bool)
+                : null,
+            hasDeployments: json['hasDeployments'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemHasDeployments
+                    .fromJson(json['hasDeployments'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            installCommand: json['installCommand'] as String?,
+            internalRoutes: (json['internalRoutes'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem
+                        .fromJson(e))
+                .toList(),
+            ipBuckets: (json['ipBuckets'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemIpBucketsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            jobs: json['jobs'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemJobs.fromJson(
+                    json['jobs'] as Map<String, dynamic>)
+                : null,
+            lastAliasRequest: json['lastAliasRequest'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest
+                    .fromJson(json['lastAliasRequest'] as Map<String, dynamic>)
+                : null,
+            lastRollbackTarget: json['lastRollbackTarget'] == null
+                ? null
+                : json['lastRollbackTarget'] as Map<String, dynamic>,
+            latestDeployments: (json['latestDeployments'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            link: json['link'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLink.fromJson(
+                    json['link'])
+                : null,
+            live: json['live'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLive.fromJson(
+                    json['live'] as bool)
+                : null,
+            microfrontends: json['microfrontends'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends
+                    .fromJson(json['microfrontends'])
+                : null,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nodeVersion: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemNodeVersion>(
+              json['nodeVersion'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemNodeVersion
+                      .fromJson(json['nodeVersion'] as String)
+                  : null,
+              'nodeVersion',
+            ),
+            oidcTokenConfig: json['oidcTokenConfig'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig
+                    .fromJson(json['oidcTokenConfig'] as Map<String, dynamic>)
+                : null,
+            optionsAllowlist: json['optionsAllowlist'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist
+                    .fromJson(json['optionsAllowlist'] as Map<String, dynamic>)
+                : null,
+            outputDirectory: json['outputDirectory'] as String?,
+            passiveConnectConfigurationId:
+                json['passiveConnectConfigurationId'] as String?,
+            passport: json['passport'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemPassport.fromJson(
+                    json['passport'] as Map<String, dynamic>)
+                : null,
+            passwordProtection: json['passwordProtection'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection
+                    .fromJson(
+                        json['passwordProtection'] as Map<String, dynamic>)
+                : null,
+            paused: json['paused'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemPaused.fromJson(
+                    json['paused'] as bool)
+                : null,
+            permissions: json['permissions'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemPermissions
+                    .fromJson(json['permissions'] as Map<String, dynamic>)
+                : null,
+            productionDeploymentsFastLane: json[
+                        'productionDeploymentsFastLane'] !=
+                    null
+                ? GetMicrofrontendsInGroupResponseProjectsItemProductionDeploymentsFastLane
+                    .fromJson(json['productionDeploymentsFastLane'] as bool)
+                : null,
+            protectedSourcemaps: json['protectedSourcemaps'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemProtectedSourcemaps
+                    .fromJson(json['protectedSourcemaps'] as bool)
+                : null,
+            protectionBypass: json['protectionBypass'] == null
+                ? null
+                : Map<String, dynamic>.from(json['protectionBypass'] as Map)
+                    .map((key, value) => MapEntry(
+                        key,
+                        GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue
+                            .fromJson(value))),
+            protectionConfig: json['protectionConfig'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemProtectionConfig
+                    .fromJson(json['protectionConfig'] as Map<String, dynamic>)
+                : null,
+            resourceConfig: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemResourceConfig>(
+              json['resourceConfig'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemResourceConfig
+                      .fromJson(json['resourceConfig'] as Map<String, dynamic>)
+                  : null,
+              'resourceConfig',
+            ),
+            rollbackDescription: json['rollbackDescription'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemRollbackDescription
+                    .fromJson(
+                        json['rollbackDescription'] as Map<String, dynamic>)
+                : null,
+            rollingRelease: json['rollingRelease'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemRollingRelease
+                    .fromJson(json['rollingRelease'] as Map<String, dynamic>)
+                : null,
+            rootDirectory: json['rootDirectory'] as String?,
+            sandbox: json['sandbox'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSandbox.fromJson(
+                    json['sandbox'] as Map<String, dynamic>)
+                : null,
+            security: json['security'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurity.fromJson(
+                    json['security'] as Map<String, dynamic>)
+                : null,
+            serverlessFunctionZeroConfigFailover: json[
+                        'serverlessFunctionZeroConfigFailover'] !=
+                    null
+                ? GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover
+                    .fromJson(
+                        json['serverlessFunctionZeroConfigFailover'] as bool)
+                : null,
+            services: (json['services'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemServicesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            skewProtectionAllowedDomains:
+                (json['skewProtectionAllowedDomains'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+            skewProtectionBoundaryAt:
+                (json['skewProtectionBoundaryAt'] as num?)?.toDouble(),
+            skewProtectionMaxAge:
+                (json['skewProtectionMaxAge'] as num?)?.toDouble(),
+            skipGitConnectDuringLink: json['skipGitConnectDuringLink'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSkipGitConnectDuringLink
+                    .fromJson(json['skipGitConnectDuringLink'] as bool)
+                : null,
+            sourceFilesOutsideRootDirectory: json[
+                        'sourceFilesOutsideRootDirectory'] !=
+                    null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSourceFilesOutsideRootDirectory
+                    .fromJson(json['sourceFilesOutsideRootDirectory'] as bool)
+                : null,
+            speedInsights: json['speedInsights'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSpeedInsights
+                    .fromJson(json['speedInsights'] as Map<String, dynamic>)
+                : null,
+            ssoProtection: json['ssoProtection'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSsoProtection
+                    .fromJson(json['ssoProtection'] as Map<String, dynamic>)
+                : null,
+            staticIps: json['staticIps'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemStaticIps
+                    .fromJson(json['staticIps'] as Map<String, dynamic>)
+                : null,
+            targets: json['targets'] == null
+                ? null
+                : Map<String, dynamic>.from(json['targets'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          value == null
+                              ? null
+                              : GetMicrofrontendsInGroupResponseProjectsItemTargetsValue
+                                  .fromJson(value as Map<String, dynamic>),
+                        )),
+            tier: json['tier'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemTier.fromJson(
+                    json['tier'] as String)
+                : null,
+            tracing: json['tracing'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemTracing.fromJson(
+                    json['tracing'] as Map<String, dynamic>)
+                : null,
+            transferCompletedAt:
+                (json['transferCompletedAt'] as num?)?.toDouble(),
+            transferredFromAccountId:
+                json['transferredFromAccountId'] as String?,
+            transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
+            transferToAccountId: json['transferToAccountId'] as String?,
+            trustedIps: json['trustedIps'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemTrustedIps
+                    .fromJson(json['trustedIps'])
+                : null,
+            trustedSources: json['trustedSources'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemTrustedSources
+                    .fromJson(json['trustedSources'] as Map<String, dynamic>)
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            usageStatus: json['usageStatus'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemUsageStatus
+                    .fromJson(json['usageStatus'] as Map<String, dynamic>)
+                : null,
+            v0: json['v0'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemV0.fromJson(
+                    json['v0'] as bool)
+                : null,
+            v0Created: json['v0Created'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemV0Created
+                    .fromJson(json['v0Created'] as bool)
+                : null,
+            webAnalytics: json['webAnalytics'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics
+                    .fromJson(json['webAnalytics'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accountId': accountId,
-    'alias': alias.map((item) => item.toJson()).toList(),
-    if (analytics case final value?) 'analytics': value.toJson(),
-    if (appliedCve55182Migration case final value?) 'appliedCve55182Migration': value.toJson(),
-    if (autoAssignCustomDomains case final value?) 'autoAssignCustomDomains': value.toJson(),
-    if (autoAssignCustomDomainsUpdatedBy case final value?) 'autoAssignCustomDomainsUpdatedBy': value,
-    if (autoExposeSystemEnvs case final value?) 'autoExposeSystemEnvs': value.toJson(),
-    if (avatar case final value?) 'avatar': value,
-    if (avatarDarkMode case final value?) 'avatarDarkMode': value,
-    if (blobs case final value?) 'blobs': value.toJson(),
-    if (buildCommand case final value?) 'buildCommand': value,
-    if (commandForIgnoringBuildStep case final value?) 'commandForIgnoringBuildStep': value,
-    if (concurrencyBucketName case final value?) 'concurrencyBucketName': value,
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    if (connectConfigurations case final value?) 'connectConfigurations': value.map((item) => item.toJson()).toList(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (creator case final value?) 'creator': value.toJson(),
-    if (crons case final value?) 'crons': value.toJson(),
-    if (customEnvironments case final value?) 'customEnvironments': value.map((item) => item.toJson()).toList(),
-    if (customerSupportCodeVisibility case final value?) 'customerSupportCodeVisibility': value.toJson(),
-    if (dataCache case final value?) 'dataCache': value.toJson(),
-    'defaultResourceConfig': defaultResourceConfig.toJson(),
-    'deploymentExpiration': deploymentExpiration.toJson(),
-    if (deploymentPolicy case final value?) 'deploymentPolicy': value.toJson(),
-    if (devCommand case final value?) 'devCommand': value,
-    'directoryListing': directoryListing.toJson(),
-    if (dismissedToasts case final value?) 'dismissedToasts': value.map((item) => item.toJson()).toList(),
-    if (enableAffectedProjectsDeployments case final value?) 'enableAffectedProjectsDeployments': value.toJson(),
-    if (enableExternalRewriteCaching case final value?) 'enableExternalRewriteCaching': value.toJson(),
-    if (enablePreviewFeedback case final value?) 'enablePreviewFeedback': value.toJson(),
-    if (enableProductionFeedback case final value?) 'enableProductionFeedback': value.toJson(),
-    if (env case final value?) 'env': value.map((item) => item.toJson()).toList(),
-    if (expiration case final value?) 'expiration': value.toJson(),
-    if (features case final value?) 'features': value.toJson(),
-    if (framework case final value?) 'framework': value.toJson(),
-    if (gitComments case final value?) 'gitComments': value.toJson(),
-    if (gitForkProtection case final value?) 'gitForkProtection': value.toJson(),
-    if (gitLfs case final value?) 'gitLFS': value.toJson(),
-    if (gitProviderOptions case final value?) 'gitProviderOptions': value.toJson(),
-    if (hasActiveBranches case final value?) 'hasActiveBranches': value.toJson(),
-    if (hasDeployments case final value?) 'hasDeployments': value.toJson(),
-    'id': id,
-    if (installCommand case final value?) 'installCommand': value,
-    if (internalRoutes case final value?) 'internalRoutes': value.map((item) => item.toJson()).toList(),
-    if (ipBuckets case final value?) 'ipBuckets': value.map((item) => item.toJson()).toList(),
-    if (jobs case final value?) 'jobs': value.toJson(),
-    if (lastAliasRequest case final value?) 'lastAliasRequest': value.toJson(),
-    if (lastRollbackTarget case final value?) 'lastRollbackTarget': value,
-    if (latestDeployments case final value?) 'latestDeployments': value.map((item) => item.toJson()).toList(),
-    if (link case final value?) 'link': value.toJson(),
-    if (live case final value?) 'live': value.toJson(),
-    if (microfrontends case final value?) 'microfrontends': value.toJson(),
-    'name': name,
-    'nodeVersion': nodeVersion.toJson(),
-    if (oidcTokenConfig case final value?) 'oidcTokenConfig': value.toJson(),
-    if (optionsAllowlist case final value?) 'optionsAllowlist': value.toJson(),
-    if (outputDirectory case final value?) 'outputDirectory': value,
-    if (passiveConnectConfigurationId case final value?) 'passiveConnectConfigurationId': value,
-    if (passport case final value?) 'passport': value.toJson(),
-    if (passwordProtection case final value?) 'passwordProtection': value.toJson(),
-    if (paused case final value?) 'paused': value.toJson(),
-    if (permissions case final value?) 'permissions': value.toJson(),
-    if (productionDeploymentsFastLane case final value?) 'productionDeploymentsFastLane': value.toJson(),
-    if (protectedSourcemaps case final value?) 'protectedSourcemaps': value.toJson(),
-    if (protectionBypass case final value?) 'protectionBypass': value.map(
-      (key, value) => MapEntry(key, value.toJson())
-    ),
-    if (protectionConfig case final value?) 'protectionConfig': value.toJson(),
-    'resourceConfig': resourceConfig.toJson(),
-    if (rollbackDescription case final value?) 'rollbackDescription': value.toJson(),
-    if (rollingRelease case final value?) 'rollingRelease': value.toJson(),
-    if (rootDirectory case final value?) 'rootDirectory': value,
-    if (sandbox case final value?) 'sandbox': value.toJson(),
-    if (security case final value?) 'security': value.toJson(),
-    if (serverlessFunctionZeroConfigFailover case final value?) 'serverlessFunctionZeroConfigFailover': value.toJson(),
-    if (services case final value?) 'services': value.map((item) => item.toJson()).toList(),
-    if (skewProtectionAllowedDomains case final value?) 'skewProtectionAllowedDomains': value,
-    if (skewProtectionBoundaryAt case final value?) 'skewProtectionBoundaryAt': value,
-    if (skewProtectionMaxAge case final value?) 'skewProtectionMaxAge': value,
-    if (skipGitConnectDuringLink case final value?) 'skipGitConnectDuringLink': value.toJson(),
-    if (sourceFilesOutsideRootDirectory case final value?) 'sourceFilesOutsideRootDirectory': value.toJson(),
-    if (speedInsights case final value?) 'speedInsights': value.toJson(),
-    if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
-    if (staticIps case final value?) 'staticIps': value.toJson(),
-    if (targets case final value?) 'targets': value.map((key, value) => MapEntry(key, value?.toJson())),
-    if (tier case final value?) 'tier': value.toJson(),
-    if (tracing case final value?) 'tracing': value.toJson(),
-    if (transferCompletedAt case final value?) 'transferCompletedAt': value,
-    if (transferredFromAccountId case final value?) 'transferredFromAccountId': value,
-    if (transferStartedAt case final value?) 'transferStartedAt': value,
-    if (transferToAccountId case final value?) 'transferToAccountId': value,
-    if (trustedIps case final value?) 'trustedIps': value.toJson(),
-    if (trustedSources case final value?) 'trustedSources': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (usageStatus case final value?) 'usageStatus': value.toJson(),
-    if (v0 case final value?) 'v0': value.toJson(),
-    if (v0Created case final value?) 'v0Created': value.toJson(),
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        'accountId': accountId,
+        'alias': alias.map((item) => item.toJson()).toList(),
+        if (analytics case final value?) 'analytics': value.toJson(),
+        if (appliedCve55182Migration case final value?)
+          'appliedCve55182Migration': value.toJson(),
+        if (autoAssignCustomDomains case final value?)
+          'autoAssignCustomDomains': value.toJson(),
+        if (autoAssignCustomDomainsUpdatedBy case final value?)
+          'autoAssignCustomDomainsUpdatedBy': value,
+        if (autoExposeSystemEnvs case final value?)
+          'autoExposeSystemEnvs': value.toJson(),
+        if (avatar case final value?) 'avatar': value,
+        if (avatarDarkMode case final value?) 'avatarDarkMode': value,
+        if (blobs case final value?) 'blobs': value.toJson(),
+        if (buildCommand case final value?) 'buildCommand': value,
+        if (commandForIgnoringBuildStep case final value?)
+          'commandForIgnoringBuildStep': value,
+        if (concurrencyBucketName case final value?)
+          'concurrencyBucketName': value,
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        if (connectConfigurations case final value?)
+          'connectConfigurations': value.map((item) => item.toJson()).toList(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (creator case final value?) 'creator': value.toJson(),
+        if (crons case final value?) 'crons': value.toJson(),
+        if (customEnvironments case final value?)
+          'customEnvironments': value.map((item) => item.toJson()).toList(),
+        if (customerSupportCodeVisibility case final value?)
+          'customerSupportCodeVisibility': value.toJson(),
+        if (dataCache case final value?) 'dataCache': value.toJson(),
+        'defaultResourceConfig': defaultResourceConfig.toJson(),
+        'deploymentExpiration': deploymentExpiration.toJson(),
+        if (deploymentPolicy case final value?)
+          'deploymentPolicy': value.toJson(),
+        if (devCommand case final value?) 'devCommand': value,
+        'directoryListing': directoryListing.toJson(),
+        if (dismissedToasts case final value?)
+          'dismissedToasts': value.map((item) => item.toJson()).toList(),
+        if (enableAffectedProjectsDeployments case final value?)
+          'enableAffectedProjectsDeployments': value.toJson(),
+        if (enableExternalRewriteCaching case final value?)
+          'enableExternalRewriteCaching': value.toJson(),
+        if (enablePreviewFeedback case final value?)
+          'enablePreviewFeedback': value.toJson(),
+        if (enableProductionFeedback case final value?)
+          'enableProductionFeedback': value.toJson(),
+        if (env case final value?)
+          'env': value.map((item) => item.toJson()).toList(),
+        if (expiration case final value?) 'expiration': value.toJson(),
+        if (features case final value?) 'features': value.toJson(),
+        if (framework case final value?) 'framework': value.toJson(),
+        if (gitComments case final value?) 'gitComments': value.toJson(),
+        if (gitForkProtection case final value?)
+          'gitForkProtection': value.toJson(),
+        if (gitLfs case final value?) 'gitLFS': value.toJson(),
+        if (gitProviderOptions case final value?)
+          'gitProviderOptions': value.toJson(),
+        if (hasActiveBranches case final value?)
+          'hasActiveBranches': value.toJson(),
+        if (hasDeployments case final value?) 'hasDeployments': value.toJson(),
+        'id': id,
+        if (installCommand case final value?) 'installCommand': value,
+        if (internalRoutes case final value?)
+          'internalRoutes': value.map((item) => item.toJson()).toList(),
+        if (ipBuckets case final value?)
+          'ipBuckets': value.map((item) => item.toJson()).toList(),
+        if (jobs case final value?) 'jobs': value.toJson(),
+        if (lastAliasRequest case final value?)
+          'lastAliasRequest': value.toJson(),
+        if (lastRollbackTarget case final value?) 'lastRollbackTarget': value,
+        if (latestDeployments case final value?)
+          'latestDeployments': value.map((item) => item.toJson()).toList(),
+        if (link case final value?) 'link': value.toJson(),
+        if (live case final value?) 'live': value.toJson(),
+        if (microfrontends case final value?) 'microfrontends': value.toJson(),
+        'name': name,
+        'nodeVersion': nodeVersion.toJson(),
+        if (oidcTokenConfig case final value?)
+          'oidcTokenConfig': value.toJson(),
+        if (optionsAllowlist case final value?)
+          'optionsAllowlist': value.toJson(),
+        if (outputDirectory case final value?) 'outputDirectory': value,
+        if (passiveConnectConfigurationId case final value?)
+          'passiveConnectConfigurationId': value,
+        if (passport case final value?) 'passport': value.toJson(),
+        if (passwordProtection case final value?)
+          'passwordProtection': value.toJson(),
+        if (paused case final value?) 'paused': value.toJson(),
+        if (permissions case final value?) 'permissions': value.toJson(),
+        if (productionDeploymentsFastLane case final value?)
+          'productionDeploymentsFastLane': value.toJson(),
+        if (protectedSourcemaps case final value?)
+          'protectedSourcemaps': value.toJson(),
+        if (protectionBypass case final value?)
+          'protectionBypass':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+        if (protectionConfig case final value?)
+          'protectionConfig': value.toJson(),
+        'resourceConfig': resourceConfig.toJson(),
+        if (rollbackDescription case final value?)
+          'rollbackDescription': value.toJson(),
+        if (rollingRelease case final value?) 'rollingRelease': value.toJson(),
+        if (rootDirectory case final value?) 'rootDirectory': value,
+        if (sandbox case final value?) 'sandbox': value.toJson(),
+        if (security case final value?) 'security': value.toJson(),
+        if (serverlessFunctionZeroConfigFailover case final value?)
+          'serverlessFunctionZeroConfigFailover': value.toJson(),
+        if (services case final value?)
+          'services': value.map((item) => item.toJson()).toList(),
+        if (skewProtectionAllowedDomains case final value?)
+          'skewProtectionAllowedDomains': value,
+        if (skewProtectionBoundaryAt case final value?)
+          'skewProtectionBoundaryAt': value,
+        if (skewProtectionMaxAge case final value?)
+          'skewProtectionMaxAge': value,
+        if (skipGitConnectDuringLink case final value?)
+          'skipGitConnectDuringLink': value.toJson(),
+        if (sourceFilesOutsideRootDirectory case final value?)
+          'sourceFilesOutsideRootDirectory': value.toJson(),
+        if (speedInsights case final value?) 'speedInsights': value.toJson(),
+        if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
+        if (staticIps case final value?) 'staticIps': value.toJson(),
+        if (targets case final value?)
+          'targets': value.map((key, value) => MapEntry(key, value?.toJson())),
+        if (tier case final value?) 'tier': value.toJson(),
+        if (tracing case final value?) 'tracing': value.toJson(),
+        if (transferCompletedAt case final value?) 'transferCompletedAt': value,
+        if (transferredFromAccountId case final value?)
+          'transferredFromAccountId': value,
+        if (transferStartedAt case final value?) 'transferStartedAt': value,
+        if (transferToAccountId case final value?) 'transferToAccountId': value,
+        if (trustedIps case final value?) 'trustedIps': value.toJson(),
+        if (trustedSources case final value?) 'trustedSources': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (usageStatus case final value?) 'usageStatus': value.toJson(),
+        if (v0 case final value?) 'v0': value.toJson(),
+        if (v0Created case final value?) 'v0Created': value.toJson(),
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }

@@ -6,16 +6,20 @@ part of 'inline.dart';
 // Inline operation models
 class DeleteProjectAvatarResponseAliasItemDeployment implements SdkJsonModel {
   final List<String>? alias;
-  final DeleteProjectAvatarResponseAliasItemDeploymentAliasAssigned? aliasAssigned;
+  final DeleteProjectAvatarResponseAliasItemDeploymentAliasAssigned?
+      aliasAssigned;
   final DeleteProjectAvatarResponseAliasItemDeploymentAliasError? aliasError;
   final String? aliasFinal;
   final List<String>? automaticAliases;
-  final DeleteProjectAvatarResponseAliasItemDeploymentBranchMatcher? branchMatcher;
+  final DeleteProjectAvatarResponseAliasItemDeploymentBranchMatcher?
+      branchMatcher;
   final double? buildingAt;
   final List<DeleteProjectAvatarResponseAliasItemDeploymentBuildsItem>? builds;
-  final DeleteProjectAvatarResponseAliasItemDeploymentChecksConclusion? checksConclusion;
+  final DeleteProjectAvatarResponseAliasItemDeploymentChecksConclusion?
+      checksConclusion;
   final DeleteProjectAvatarResponseAliasItemDeploymentChecksState? checksState;
-  final DeleteProjectAvatarResponseAliasItemDeploymentConnectBuildsEnabled? connectBuildsEnabled;
+  final DeleteProjectAvatarResponseAliasItemDeploymentConnectBuildsEnabled?
+      connectBuildsEnabled;
   final String? connectConfigurationId;
   final double createdAt;
   final String createdIn;
@@ -27,19 +31,24 @@ class DeleteProjectAvatarResponseAliasItemDeployment implements SdkJsonModel {
   final Map<String, String>? meta;
   final String? monorepoManager;
   final String name;
-  final DeleteProjectAvatarResponseAliasItemDeploymentOidcTokenClaims? oidcTokenClaims;
+  final DeleteProjectAvatarResponseAliasItemDeploymentOidcTokenClaims?
+      oidcTokenClaims;
   final DeleteProjectAvatarResponseAliasItemDeploymentPlan plan;
+
   /// Whether or not preview comments are enabled for the deployment
-  final DeleteProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled? previewCommentsEnabled;
+  final DeleteProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled?
+      previewCommentsEnabled;
   final DeleteProjectAvatarResponseAliasItemDeploymentPrivate private;
   final double? readyAt;
   final DeleteProjectAvatarResponseAliasItemDeploymentReadyState readyState;
-  final DeleteProjectAvatarResponseAliasItemDeploymentReadySubstate? readySubstate;
+  final DeleteProjectAvatarResponseAliasItemDeploymentReadySubstate?
+      readySubstate;
   final double? requestedAt;
   final String? target;
   final String? teamId;
   final DeleteProjectAvatarResponseAliasItemDeploymentType type;
   final String url;
+
   /// Present for user creators; omitted for app/integration/system creators.
   final String? userId;
   final DeleteProjectAvatarResponseAliasItemDeploymentWithCache? withCache;
@@ -92,9 +101,11 @@ class DeleteProjectAvatarResponseAliasItemDeployment implements SdkJsonModel {
     DeleteProjectAvatarResponseAliasItemDeploymentBranchMatcher? branchMatcher,
     double? buildingAt,
     List<DeleteProjectAvatarResponseAliasItemDeploymentBuildsItem>? builds,
-    DeleteProjectAvatarResponseAliasItemDeploymentChecksConclusion? checksConclusion,
+    DeleteProjectAvatarResponseAliasItemDeploymentChecksConclusion?
+        checksConclusion,
     DeleteProjectAvatarResponseAliasItemDeploymentChecksState? checksState,
-    DeleteProjectAvatarResponseAliasItemDeploymentConnectBuildsEnabled? connectBuildsEnabled,
+    DeleteProjectAvatarResponseAliasItemDeploymentConnectBuildsEnabled?
+        connectBuildsEnabled,
     String? connectConfigurationId,
     double createdAt,
     String createdIn,
@@ -106,9 +117,11 @@ class DeleteProjectAvatarResponseAliasItemDeployment implements SdkJsonModel {
     Map<String, String>? meta,
     String? monorepoManager,
     String name,
-    DeleteProjectAvatarResponseAliasItemDeploymentOidcTokenClaims? oidcTokenClaims,
+    DeleteProjectAvatarResponseAliasItemDeploymentOidcTokenClaims?
+        oidcTokenClaims,
     DeleteProjectAvatarResponseAliasItemDeploymentPlan plan,
-    DeleteProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled? previewCommentsEnabled,
+    DeleteProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled?
+        previewCommentsEnabled,
     DeleteProjectAvatarResponseAliasItemDeploymentPrivate private,
     double? readyAt,
     DeleteProjectAvatarResponseAliasItemDeploymentReadyState readyState,
@@ -159,227 +172,342 @@ class DeleteProjectAvatarResponseAliasItemDeployment implements SdkJsonModel {
     Object? url = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? withCache = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseAliasItemDeployment(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    aliasAssigned: identical(
-      aliasAssigned,
-      sdkOmittedValue,
-    ) ? this.aliasAssigned : aliasAssigned as DeleteProjectAvatarResponseAliasItemDeploymentAliasAssigned?,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as DeleteProjectAvatarResponseAliasItemDeploymentAliasError?,
-    aliasFinal: identical(aliasFinal, sdkOmittedValue) ? this.aliasFinal : aliasFinal as String?,
-    automaticAliases: identical(
-      automaticAliases,
-      sdkOmittedValue,
-    ) ? this.automaticAliases : automaticAliases as List<String>?,
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as DeleteProjectAvatarResponseAliasItemDeploymentBranchMatcher?,
-    buildingAt: identical(buildingAt, sdkOmittedValue) ? this.buildingAt : buildingAt as double?,
-    builds: identical(
-      builds,
-      sdkOmittedValue,
-    ) ? this.builds : builds as List<DeleteProjectAvatarResponseAliasItemDeploymentBuildsItem>?,
-    checksConclusion: identical(
-      checksConclusion,
-      sdkOmittedValue,
-    ) ? this.checksConclusion : checksConclusion as DeleteProjectAvatarResponseAliasItemDeploymentChecksConclusion?,
-    checksState: identical(
-      checksState,
-      sdkOmittedValue,
-    ) ? this.checksState : checksState as DeleteProjectAvatarResponseAliasItemDeploymentChecksState?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.connectBuildsEnabled
-      : connectBuildsEnabled as DeleteProjectAvatarResponseAliasItemDeploymentConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdIn: identical(createdIn, sdkOmittedValue) ? this.createdIn : createdIn as String,
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as DeleteProjectAvatarResponseAliasItemDeploymentCreator?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deploymentHostname: identical(
-      deploymentHostname,
-      sdkOmittedValue,
-    ) ? this.deploymentHostname : deploymentHostname as String,
-    forced: identical(
-      forced,
-      sdkOmittedValue,
-    ) ? this.forced : forced as DeleteProjectAvatarResponseAliasItemDeploymentForced?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>?,
-    monorepoManager: identical(monorepoManager, sdkOmittedValue) ? this.monorepoManager : monorepoManager as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    oidcTokenClaims: identical(
-      oidcTokenClaims,
-      sdkOmittedValue,
-    ) ? this.oidcTokenClaims : oidcTokenClaims as DeleteProjectAvatarResponseAliasItemDeploymentOidcTokenClaims?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as DeleteProjectAvatarResponseAliasItemDeploymentPlan,
-    previewCommentsEnabled: identical(
-      previewCommentsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.previewCommentsEnabled
-      : previewCommentsEnabled as DeleteProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled?,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as DeleteProjectAvatarResponseAliasItemDeploymentPrivate,
-    readyAt: identical(readyAt, sdkOmittedValue) ? this.readyAt : readyAt as double?,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as DeleteProjectAvatarResponseAliasItemDeploymentReadyState,
-    readySubstate: identical(
-      readySubstate,
-      sdkOmittedValue,
-    ) ? this.readySubstate : readySubstate as DeleteProjectAvatarResponseAliasItemDeploymentReadySubstate?,
-    requestedAt: identical(requestedAt, sdkOmittedValue) ? this.requestedAt : requestedAt as double?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as DeleteProjectAvatarResponseAliasItemDeploymentType,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    withCache: identical(
-      withCache,
-      sdkOmittedValue,
-    ) ? this.withCache : withCache as DeleteProjectAvatarResponseAliasItemDeploymentWithCache?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseAliasItemDeployment(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        aliasAssigned: identical(
+          aliasAssigned,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssigned
+            : aliasAssigned
+                as DeleteProjectAvatarResponseAliasItemDeploymentAliasAssigned?,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError
+                as DeleteProjectAvatarResponseAliasItemDeploymentAliasError?,
+        aliasFinal: identical(aliasFinal, sdkOmittedValue)
+            ? this.aliasFinal
+            : aliasFinal as String?,
+        automaticAliases: identical(
+          automaticAliases,
+          sdkOmittedValue,
+        )
+            ? this.automaticAliases
+            : automaticAliases as List<String>?,
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as DeleteProjectAvatarResponseAliasItemDeploymentBranchMatcher?,
+        buildingAt: identical(buildingAt, sdkOmittedValue)
+            ? this.buildingAt
+            : buildingAt as double?,
+        builds: identical(
+          builds,
+          sdkOmittedValue,
+        )
+            ? this.builds
+            : builds as List<
+                DeleteProjectAvatarResponseAliasItemDeploymentBuildsItem>?,
+        checksConclusion: identical(
+          checksConclusion,
+          sdkOmittedValue,
+        )
+            ? this.checksConclusion
+            : checksConclusion
+                as DeleteProjectAvatarResponseAliasItemDeploymentChecksConclusion?,
+        checksState: identical(
+          checksState,
+          sdkOmittedValue,
+        )
+            ? this.checksState
+            : checksState
+                as DeleteProjectAvatarResponseAliasItemDeploymentChecksState?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as DeleteProjectAvatarResponseAliasItemDeploymentConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdIn: identical(createdIn, sdkOmittedValue)
+            ? this.createdIn
+            : createdIn as String,
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator as DeleteProjectAvatarResponseAliasItemDeploymentCreator?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deploymentHostname: identical(
+          deploymentHostname,
+          sdkOmittedValue,
+        )
+            ? this.deploymentHostname
+            : deploymentHostname as String,
+        forced: identical(
+          forced,
+          sdkOmittedValue,
+        )
+            ? this.forced
+            : forced as DeleteProjectAvatarResponseAliasItemDeploymentForced?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>?,
+        monorepoManager: identical(monorepoManager, sdkOmittedValue)
+            ? this.monorepoManager
+            : monorepoManager as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        oidcTokenClaims: identical(
+          oidcTokenClaims,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenClaims
+            : oidcTokenClaims
+                as DeleteProjectAvatarResponseAliasItemDeploymentOidcTokenClaims?,
+        plan: identical(plan, sdkOmittedValue)
+            ? this.plan
+            : plan as DeleteProjectAvatarResponseAliasItemDeploymentPlan,
+        previewCommentsEnabled: identical(
+          previewCommentsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.previewCommentsEnabled
+            : previewCommentsEnabled
+                as DeleteProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled?,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as DeleteProjectAvatarResponseAliasItemDeploymentPrivate,
+        readyAt: identical(readyAt, sdkOmittedValue)
+            ? this.readyAt
+            : readyAt as double?,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState
+                as DeleteProjectAvatarResponseAliasItemDeploymentReadyState,
+        readySubstate: identical(
+          readySubstate,
+          sdkOmittedValue,
+        )
+            ? this.readySubstate
+            : readySubstate
+                as DeleteProjectAvatarResponseAliasItemDeploymentReadySubstate?,
+        requestedAt: identical(requestedAt, sdkOmittedValue)
+            ? this.requestedAt
+            : requestedAt as double?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as DeleteProjectAvatarResponseAliasItemDeploymentType,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        withCache: identical(
+          withCache,
+          sdkOmittedValue,
+        )
+            ? this.withCache
+            : withCache
+                as DeleteProjectAvatarResponseAliasItemDeploymentWithCache?,
+      );
 
-  factory DeleteProjectAvatarResponseAliasItemDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseAliasItemDeployment(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    aliasAssigned: json['aliasAssigned'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentAliasAssigned.fromJson(json['aliasAssigned'])
-      : null,
-    aliasError: json['aliasError'] != null ? DeleteProjectAvatarResponseAliasItemDeploymentAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasFinal: json['aliasFinal'] as String?,
-    automaticAliases: (json['automaticAliases'] as List?)?.map((e) => e as String).toList(),
-    branchMatcher: json['branchMatcher'] != null ? DeleteProjectAvatarResponseAliasItemDeploymentBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    buildingAt: (json['buildingAt'] as num?)?.toDouble(),
-    builds: (json['builds'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseAliasItemDeploymentBuildsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    checksConclusion: json['checksConclusion'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentChecksConclusion.fromJson(json['checksConclusion'] as String)
-      : null,
-    checksState: json['checksState'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentChecksState.fromJson(json['checksState'] as String)
-      : null,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdIn: sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
-    creator: json['creator'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentCreator.fromJson(json['creator'] as Map<String, dynamic>)
-      : null,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deploymentHostname: sdkRequired<String>(json['deploymentHostname'] as String?, 'deploymentHostname'),
-    forced: json['forced'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentForced.fromJson(json['forced'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    monorepoManager: json['monorepoManager'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    oidcTokenClaims: json['oidcTokenClaims'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentOidcTokenClaims.fromJson(
-      json['oidcTokenClaims'] as Map<String, dynamic>
-    ) : null,
-    plan: sdkRequired<DeleteProjectAvatarResponseAliasItemDeploymentPlan>(
-      json['plan'] != null ? DeleteProjectAvatarResponseAliasItemDeploymentPlan.fromJson(json['plan'] as String) : null,
-      'plan',
-    ),
-    previewCommentsEnabled: json['previewCommentsEnabled'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled.fromJson(json['previewCommentsEnabled'] as bool)
-      : null,
-    private: sdkRequired<DeleteProjectAvatarResponseAliasItemDeploymentPrivate>(
-      json['private'] != null
-        ? DeleteProjectAvatarResponseAliasItemDeploymentPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    readyAt: (json['readyAt'] as num?)?.toDouble(),
-    readyState: sdkRequired<DeleteProjectAvatarResponseAliasItemDeploymentReadyState>(
-      json['readyState'] != null
-        ? DeleteProjectAvatarResponseAliasItemDeploymentReadyState.fromJson(json['readyState'] as String)
-        : null,
-      'readyState',
-    ),
-    readySubstate: json['readySubstate'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentReadySubstate.fromJson(json['readySubstate'] as String)
-      : null,
-    requestedAt: (json['requestedAt'] as num?)?.toDouble(),
-    target: json['target'] as String?,
-    teamId: json['teamId'] as String?,
-    type: sdkRequired<DeleteProjectAvatarResponseAliasItemDeploymentType>(
-      json['type'] != null ? DeleteProjectAvatarResponseAliasItemDeploymentType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    userId: json['userId'] as String?,
-    withCache: json['withCache'] != null
-      ? DeleteProjectAvatarResponseAliasItemDeploymentWithCache.fromJson(json['withCache'] as bool)
-      : null,
-  ), json);
+  factory DeleteProjectAvatarResponseAliasItemDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseAliasItemDeployment(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            aliasAssigned: json['aliasAssigned'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentAliasAssigned
+                    .fromJson(json['aliasAssigned'])
+                : null,
+            aliasError: json['aliasError'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentAliasError
+                    .fromJson(json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasFinal: json['aliasFinal'] as String?,
+            automaticAliases: (json['automaticAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            branchMatcher: json['branchMatcher'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            buildingAt: (json['buildingAt'] as num?)?.toDouble(),
+            builds: (json['builds'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseAliasItemDeploymentBuildsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            checksConclusion: json['checksConclusion'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentChecksConclusion
+                    .fromJson(json['checksConclusion'] as String)
+                : null,
+            checksState: json['checksState'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentChecksState
+                    .fromJson(json['checksState'] as String)
+                : null,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentConnectBuildsEnabled
+                    .fromJson(json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdIn:
+                sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
+            creator: json['creator'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentCreator
+                    .fromJson(json['creator'] as Map<String, dynamic>)
+                : null,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deploymentHostname: sdkRequired<String>(
+                json['deploymentHostname'] as String?, 'deploymentHostname'),
+            forced: json['forced'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentForced.fromJson(
+                    json['forced'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: json['meta'] == null
+                ? null
+                : Map<String, dynamic>.from(json['meta'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            monorepoManager: json['monorepoManager'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            oidcTokenClaims: json['oidcTokenClaims'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentOidcTokenClaims
+                    .fromJson(json['oidcTokenClaims'] as Map<String, dynamic>)
+                : null,
+            plan:
+                sdkRequired<DeleteProjectAvatarResponseAliasItemDeploymentPlan>(
+              json['plan'] != null
+                  ? DeleteProjectAvatarResponseAliasItemDeploymentPlan.fromJson(
+                      json['plan'] as String)
+                  : null,
+              'plan',
+            ),
+            previewCommentsEnabled: json['previewCommentsEnabled'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled
+                    .fromJson(json['previewCommentsEnabled'] as bool)
+                : null,
+            private: sdkRequired<
+                DeleteProjectAvatarResponseAliasItemDeploymentPrivate>(
+              json['private'] != null
+                  ? DeleteProjectAvatarResponseAliasItemDeploymentPrivate
+                      .fromJson(json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            readyAt: (json['readyAt'] as num?)?.toDouble(),
+            readyState: sdkRequired<
+                DeleteProjectAvatarResponseAliasItemDeploymentReadyState>(
+              json['readyState'] != null
+                  ? DeleteProjectAvatarResponseAliasItemDeploymentReadyState
+                      .fromJson(json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readySubstate: json['readySubstate'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentReadySubstate
+                    .fromJson(json['readySubstate'] as String)
+                : null,
+            requestedAt: (json['requestedAt'] as num?)?.toDouble(),
+            target: json['target'] as String?,
+            teamId: json['teamId'] as String?,
+            type:
+                sdkRequired<DeleteProjectAvatarResponseAliasItemDeploymentType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseAliasItemDeploymentType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            userId: json['userId'] as String?,
+            withCache: json['withCache'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeploymentWithCache
+                    .fromJson(json['withCache'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
-    if (aliasError case final value?) 'aliasError': value.toJson(),
-    if (aliasFinal case final value?) 'aliasFinal': value,
-    if (automaticAliases case final value?) 'automaticAliases': value,
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    if (buildingAt case final value?) 'buildingAt': value,
-    if (builds case final value?) 'builds': value.map((item) => item.toJson()).toList(),
-    if (checksConclusion case final value?) 'checksConclusion': value.toJson(),
-    if (checksState case final value?) 'checksState': value.toJson(),
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    'createdAt': createdAt,
-    'createdIn': createdIn,
-    'creator': creator?.toJson(),
-    if (deletedAt case final value?) 'deletedAt': value,
-    'deploymentHostname': deploymentHostname,
-    if (forced case final value?) 'forced': value.toJson(),
-    'id': id,
-    if (meta case final value?) 'meta': value,
-    if (monorepoManager case final value?) 'monorepoManager': value,
-    'name': name,
-    if (oidcTokenClaims case final value?) 'oidcTokenClaims': value.toJson(),
-    'plan': plan.toJson(),
-    if (previewCommentsEnabled case final value?) 'previewCommentsEnabled': value.toJson(),
-    'private': private.toJson(),
-    if (readyAt case final value?) 'readyAt': value,
-    'readyState': readyState.toJson(),
-    if (readySubstate case final value?) 'readySubstate': value.toJson(),
-    if (requestedAt case final value?) 'requestedAt': value,
-    if (target case final value?) 'target': value,
-    if (teamId case final value?) 'teamId': value,
-    'type': type.toJson(),
-    'url': url,
-    if (userId case final value?) 'userId': value,
-    if (withCache case final value?) 'withCache': value.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
+        if (aliasError case final value?) 'aliasError': value.toJson(),
+        if (aliasFinal case final value?) 'aliasFinal': value,
+        if (automaticAliases case final value?) 'automaticAliases': value,
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        if (buildingAt case final value?) 'buildingAt': value,
+        if (builds case final value?)
+          'builds': value.map((item) => item.toJson()).toList(),
+        if (checksConclusion case final value?)
+          'checksConclusion': value.toJson(),
+        if (checksState case final value?) 'checksState': value.toJson(),
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        'createdAt': createdAt,
+        'createdIn': createdIn,
+        'creator': creator?.toJson(),
+        if (deletedAt case final value?) 'deletedAt': value,
+        'deploymentHostname': deploymentHostname,
+        if (forced case final value?) 'forced': value.toJson(),
+        'id': id,
+        if (meta case final value?) 'meta': value,
+        if (monorepoManager case final value?) 'monorepoManager': value,
+        'name': name,
+        if (oidcTokenClaims case final value?)
+          'oidcTokenClaims': value.toJson(),
+        'plan': plan.toJson(),
+        if (previewCommentsEnabled case final value?)
+          'previewCommentsEnabled': value.toJson(),
+        'private': private.toJson(),
+        if (readyAt case final value?) 'readyAt': value,
+        'readyState': readyState.toJson(),
+        if (readySubstate case final value?) 'readySubstate': value.toJson(),
+        if (requestedAt case final value?) 'requestedAt': value,
+        if (target case final value?) 'target': value,
+        if (teamId case final value?) 'teamId': value,
+        'type': type.toJson(),
+        'url': url,
+        if (userId case final value?) 'userId': value,
+        if (withCache case final value?) 'withCache': value.toJson(),
+      };
 }
 
 class DeleteProjectAvatarResponseAliasItem implements SdkJsonModel {
@@ -391,7 +519,8 @@ class DeleteProjectAvatarResponseAliasItem implements SdkJsonModel {
   final DeleteProjectAvatarResponseAliasItemEnvironment environment;
   final String? gitBranch;
   final String? redirect;
-  final DeleteProjectAvatarResponseAliasItemRedirectStatusCode? redirectStatusCode;
+  final DeleteProjectAvatarResponseAliasItemRedirectStatusCode?
+      redirectStatusCode;
   final DeleteProjectAvatarResponseAliasItemTarget target;
 
   const DeleteProjectAvatarResponseAliasItem({
@@ -431,76 +560,109 @@ class DeleteProjectAvatarResponseAliasItem implements SdkJsonModel {
     Object? redirect = sdkOmittedValue,
     Object? redirectStatusCode = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseAliasItem(
-    configuredBy: identical(
-      configuredBy,
-      sdkOmittedValue,
-    ) ? this.configuredBy : configuredBy as DeleteProjectAvatarResponseAliasItemConfiguredBy?,
-    configuredChangedAt: identical(
-      configuredChangedAt,
-      sdkOmittedValue,
-    ) ? this.configuredChangedAt : configuredChangedAt as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    ) ? this.deployment : deployment as DeleteProjectAvatarResponseAliasItemDeployment?,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    environment: identical(
-      environment,
-      sdkOmittedValue,
-    ) ? this.environment : environment as DeleteProjectAvatarResponseAliasItemEnvironment,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as DeleteProjectAvatarResponseAliasItemRedirectStatusCode?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as DeleteProjectAvatarResponseAliasItemTarget,
-  );
+  }) =>
+      DeleteProjectAvatarResponseAliasItem(
+        configuredBy: identical(
+          configuredBy,
+          sdkOmittedValue,
+        )
+            ? this.configuredBy
+            : configuredBy as DeleteProjectAvatarResponseAliasItemConfiguredBy?,
+        configuredChangedAt: identical(
+          configuredChangedAt,
+          sdkOmittedValue,
+        )
+            ? this.configuredChangedAt
+            : configuredChangedAt as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        deployment: identical(
+          deployment,
+          sdkOmittedValue,
+        )
+            ? this.deployment
+            : deployment as DeleteProjectAvatarResponseAliasItemDeployment?,
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        environment: identical(
+          environment,
+          sdkOmittedValue,
+        )
+            ? this.environment
+            : environment as DeleteProjectAvatarResponseAliasItemEnvironment,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as DeleteProjectAvatarResponseAliasItemRedirectStatusCode?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as DeleteProjectAvatarResponseAliasItemTarget,
+      );
 
-  factory DeleteProjectAvatarResponseAliasItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseAliasItem(
-    configuredBy: json['configuredBy'] != null
-      ? DeleteProjectAvatarResponseAliasItemConfiguredBy.fromJson(json['configuredBy'] as String)
-      : null,
-    configuredChangedAt: (json['configuredChangedAt'] as num?)?.toDouble(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    deployment: json['deployment'] != null ? DeleteProjectAvatarResponseAliasItemDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    environment: sdkRequired<DeleteProjectAvatarResponseAliasItemEnvironment>(
-      json['environment'] != null
-        ? DeleteProjectAvatarResponseAliasItemEnvironment.fromJson(json['environment'] as String)
-        : null,
-      'environment',
-    ),
-    gitBranch: json['gitBranch'] as String?,
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? DeleteProjectAvatarResponseAliasItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    target: sdkRequired<DeleteProjectAvatarResponseAliasItemTarget>(
-      json['target'] != null ? DeleteProjectAvatarResponseAliasItemTarget.fromJson(json['target'] as String) : null,
-      'target',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseAliasItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseAliasItem(
+            configuredBy: json['configuredBy'] != null
+                ? DeleteProjectAvatarResponseAliasItemConfiguredBy.fromJson(
+                    json['configuredBy'] as String)
+                : null,
+            configuredChangedAt:
+                (json['configuredChangedAt'] as num?)?.toDouble(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            deployment: json['deployment'] != null
+                ? DeleteProjectAvatarResponseAliasItemDeployment.fromJson(
+                    json['deployment'] as Map<String, dynamic>)
+                : null,
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            environment:
+                sdkRequired<DeleteProjectAvatarResponseAliasItemEnvironment>(
+              json['environment'] != null
+                  ? DeleteProjectAvatarResponseAliasItemEnvironment.fromJson(
+                      json['environment'] as String)
+                  : null,
+              'environment',
+            ),
+            gitBranch: json['gitBranch'] as String?,
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? DeleteProjectAvatarResponseAliasItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            target: sdkRequired<DeleteProjectAvatarResponseAliasItemTarget>(
+              json['target'] != null
+                  ? DeleteProjectAvatarResponseAliasItemTarget.fromJson(
+                      json['target'] as String)
+                  : null,
+              'target',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuredBy case final value?) 'configuredBy': value.toJson(),
-    if (configuredChangedAt case final value?) 'configuredChangedAt': value,
-    if (createdAt case final value?) 'createdAt': value,
-    'deployment': deployment?.toJson(),
-    'domain': domain,
-    'environment': environment.toJson(),
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    'target': target.toJson(),
-  };
+        if (configuredBy case final value?) 'configuredBy': value.toJson(),
+        if (configuredChangedAt case final value?) 'configuredChangedAt': value,
+        if (createdAt case final value?) 'createdAt': value,
+        'deployment': deployment?.toJson(),
+        'domain': domain,
+        'environment': environment.toJson(),
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        'target': target.toJson(),
+      };
 }
 
 class DeleteProjectAvatarResponseAnalytics implements SdkJsonModel {
@@ -540,43 +702,62 @@ class DeleteProjectAvatarResponseAnalytics implements SdkJsonModel {
     Object? paidAt = sdkOmittedValue,
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseAnalytics(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        paidAt: identical(paidAt, sdkOmittedValue)
+            ? this.paidAt
+            : paidAt as double?,
+        sampleRatePercent: identical(
+          sampleRatePercent,
+          sdkOmittedValue,
+        )
+            ? this.sampleRatePercent
+            : sampleRatePercent as double?,
+        spendLimitInDollars: identical(
+          spendLimitInDollars,
+          sdkOmittedValue,
+        )
+            ? this.spendLimitInDollars
+            : spendLimitInDollars as double?,
+      );
 
-  factory DeleteProjectAvatarResponseAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: sdkRequired<double>((json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+  factory DeleteProjectAvatarResponseAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: sdkRequired<double>(
+                (json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-    if (sampleRatePercent case final value?) 'sampleRatePercent': value,
-    if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+        if (sampleRatePercent case final value?) 'sampleRatePercent': value,
+        if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
+      };
 }
 
 class DeleteProjectAvatarResponseBlobs implements SdkJsonModel {
@@ -588,28 +769,34 @@ class DeleteProjectAvatarResponseBlobs implements SdkJsonModel {
 
   const DeleteProjectAvatarResponseBlobs({this.isDefaultApp});
 
-  DeleteProjectAvatarResponseBlobs Function({
-    DeleteProjectAvatarResponseBlobsIsDefaultApp? isDefaultApp
-  }) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseBlobs Function(
+          {DeleteProjectAvatarResponseBlobsIsDefaultApp? isDefaultApp})
+      get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseBlobs _copyWith(
-    {Object? isDefaultApp = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseBlobs(
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    ) ? this.isDefaultApp : isDefaultApp as DeleteProjectAvatarResponseBlobsIsDefaultApp?,
-  );
+          {Object? isDefaultApp = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseBlobs(
+        isDefaultApp: identical(
+          isDefaultApp,
+          sdkOmittedValue,
+        )
+            ? this.isDefaultApp
+            : isDefaultApp as DeleteProjectAvatarResponseBlobsIsDefaultApp?,
+      );
 
-  factory DeleteProjectAvatarResponseBlobs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseBlobs(
-    isDefaultApp: json['isDefaultApp'] != null
-      ? DeleteProjectAvatarResponseBlobsIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-      : null,
-  ), json);
+  factory DeleteProjectAvatarResponseBlobs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseBlobs(
+            isDefaultApp: json['isDefaultApp'] != null
+                ? DeleteProjectAvatarResponseBlobsIsDefaultApp.fromJson(
+                    json['isDefaultApp'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
-  };
+        if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
+      };
 }

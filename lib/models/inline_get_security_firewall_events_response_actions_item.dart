@@ -53,62 +53,89 @@ class GetSecurityFirewallEventsResponseActionsItem implements SdkJsonModel {
     Object? ruleId = sdkOmittedValue,
     Object? ruleName = sdkOmittedValue,
     Object? startTime = sdkOmittedValue,
-  }) => GetSecurityFirewallEventsResponseActionsItem(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String,
-    actionType: identical(actionType, sdkOmittedValue) ? this.actionType : actionType as String,
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    endTime: identical(endTime, sdkOmittedValue) ? this.endTime : endTime as String,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-    isActive: identical(
-      isActive,
-      sdkOmittedValue,
-    ) ? this.isActive : isActive as GetSecurityFirewallEventsResponseActionsItemIsActive,
-    publicIp: identical(publicIp, sdkOmittedValue) ? this.publicIp : publicIp as String,
-    ruleId: identical(ruleId, sdkOmittedValue) ? this.ruleId : ruleId as String?,
-    ruleName: identical(ruleName, sdkOmittedValue) ? this.ruleName : ruleName as String?,
-    startTime: identical(startTime, sdkOmittedValue) ? this.startTime : startTime as String,
-  );
+  }) =>
+      GetSecurityFirewallEventsResponseActionsItem(
+        action:
+            identical(action, sdkOmittedValue) ? this.action : action as String,
+        actionType: identical(actionType, sdkOmittedValue)
+            ? this.actionType
+            : actionType as String,
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        endTime: identical(endTime, sdkOmittedValue)
+            ? this.endTime
+            : endTime as String,
+        host: identical(host, sdkOmittedValue) ? this.host : host as String,
+        isActive: identical(
+          isActive,
+          sdkOmittedValue,
+        )
+            ? this.isActive
+            : isActive as GetSecurityFirewallEventsResponseActionsItemIsActive,
+        publicIp: identical(publicIp, sdkOmittedValue)
+            ? this.publicIp
+            : publicIp as String,
+        ruleId: identical(ruleId, sdkOmittedValue)
+            ? this.ruleId
+            : ruleId as String?,
+        ruleName: identical(ruleName, sdkOmittedValue)
+            ? this.ruleName
+            : ruleName as String?,
+        startTime: identical(startTime, sdkOmittedValue)
+            ? this.startTime
+            : startTime as String,
+      );
 
-  factory GetSecurityFirewallEventsResponseActionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallEventsResponseActionsItem(
-    action: sdkRequired<String>(json['action'] as String?, 'action'),
-    actionType: sdkRequired<String>(json['action_type'] as String?, 'action_type'),
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    endTime: sdkRequired<String>(json['endTime'] as String?, 'endTime'),
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-    isActive: sdkRequired<GetSecurityFirewallEventsResponseActionsItemIsActive>(
-      json['isActive'] != null
-        ? GetSecurityFirewallEventsResponseActionsItemIsActive.fromJson(json['isActive'] as bool)
-        : null,
-      'isActive',
-    ),
-    publicIp: sdkRequired<String>(json['public_ip'] as String?, 'public_ip'),
-    ruleId: json['ruleId'] as String?,
-    ruleName: json['ruleName'] as String?,
-    startTime: sdkRequired<String>(json['startTime'] as String?, 'startTime'),
-  ), json);
+  factory GetSecurityFirewallEventsResponseActionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallEventsResponseActionsItem(
+            action: sdkRequired<String>(json['action'] as String?, 'action'),
+            actionType: sdkRequired<String>(
+                json['action_type'] as String?, 'action_type'),
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            endTime: sdkRequired<String>(json['endTime'] as String?, 'endTime'),
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+            isActive: sdkRequired<
+                GetSecurityFirewallEventsResponseActionsItemIsActive>(
+              json['isActive'] != null
+                  ? GetSecurityFirewallEventsResponseActionsItemIsActive
+                      .fromJson(json['isActive'] as bool)
+                  : null,
+              'isActive',
+            ),
+            publicIp:
+                sdkRequired<String>(json['public_ip'] as String?, 'public_ip'),
+            ruleId: json['ruleId'] as String?,
+            ruleName: json['ruleName'] as String?,
+            startTime:
+                sdkRequired<String>(json['startTime'] as String?, 'startTime'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action,
-    'action_type': actionType,
-    'count': count,
-    'endTime': endTime,
-    'host': host,
-    'isActive': isActive.toJson(),
-    'public_ip': publicIp,
-    'ruleId': ruleId,
-    'ruleName': ruleName,
-    'startTime': startTime,
-  };
+        'action': action,
+        'action_type': actionType,
+        'count': count,
+        'endTime': endTime,
+        'host': host,
+        'isActive': isActive.toJson(),
+        'public_ip': publicIp,
+        'ruleId': ruleId,
+        'ruleName': ruleName,
+        'startTime': startTime,
+      };
 }
 
 class GetSecurityFirewallEventsResponsePagination implements SdkJsonModel {
   final GetSecurityFirewallEventsResponsePaginationHasMore hasMore;
+
   /// Pass as `cursor` to fetch the next page; null when there are no more.
   final String? next;
 
-  const GetSecurityFirewallEventsResponsePagination({required this.hasMore, required this.next});
+  const GetSecurityFirewallEventsResponsePagination(
+      {required this.hasMore, required this.next});
 
   GetSecurityFirewallEventsResponsePagination Function({
     GetSecurityFirewallEventsResponsePaginationHasMore hasMore,
@@ -118,37 +145,46 @@ class GetSecurityFirewallEventsResponsePagination implements SdkJsonModel {
   GetSecurityFirewallEventsResponsePagination _copyWith({
     Object? hasMore = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => GetSecurityFirewallEventsResponsePagination(
-    hasMore: identical(
-      hasMore,
-      sdkOmittedValue,
-    ) ? this.hasMore : hasMore as GetSecurityFirewallEventsResponsePaginationHasMore,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+      GetSecurityFirewallEventsResponsePagination(
+        hasMore: identical(
+          hasMore,
+          sdkOmittedValue,
+        )
+            ? this.hasMore
+            : hasMore as GetSecurityFirewallEventsResponsePaginationHasMore,
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
-  factory GetSecurityFirewallEventsResponsePagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallEventsResponsePagination(
-    hasMore: sdkRequired<GetSecurityFirewallEventsResponsePaginationHasMore>(
-      json['hasMore'] != null
-        ? GetSecurityFirewallEventsResponsePaginationHasMore.fromJson(json['hasMore'] as bool)
-        : null,
-      'hasMore',
-    ),
-    next: json['next'] as String?,
-  ), json);
+  factory GetSecurityFirewallEventsResponsePagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallEventsResponsePagination(
+            hasMore:
+                sdkRequired<GetSecurityFirewallEventsResponsePaginationHasMore>(
+              json['hasMore'] != null
+                  ? GetSecurityFirewallEventsResponsePaginationHasMore.fromJson(
+                      json['hasMore'] as bool)
+                  : null,
+              'hasMore',
+            ),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'hasMore': hasMore.toJson(),
-    'next': next,
-  };
+        'hasMore': hasMore.toJson(),
+        'next': next,
+      };
 }
 
 class GetSecurityFirewallEventsResponse implements SdkJsonModel {
   final List<GetSecurityFirewallEventsResponseActionsItem> actions;
   final GetSecurityFirewallEventsResponsePagination pagination;
 
-  const GetSecurityFirewallEventsResponse({required this.actions, required this.pagination});
+  const GetSecurityFirewallEventsResponse(
+      {required this.actions, required this.pagination});
 
   GetSecurityFirewallEventsResponse Function({
     List<GetSecurityFirewallEventsResponseActionsItem> actions,
@@ -158,38 +194,51 @@ class GetSecurityFirewallEventsResponse implements SdkJsonModel {
   GetSecurityFirewallEventsResponse _copyWith({
     Object? actions = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => GetSecurityFirewallEventsResponse(
-    actions: identical(
-      actions,
-      sdkOmittedValue,
-    ) ? this.actions : actions as List<GetSecurityFirewallEventsResponseActionsItem>,
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as GetSecurityFirewallEventsResponsePagination,
-  );
+  }) =>
+      GetSecurityFirewallEventsResponse(
+        actions: identical(
+          actions,
+          sdkOmittedValue,
+        )
+            ? this.actions
+            : actions as List<GetSecurityFirewallEventsResponseActionsItem>,
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as GetSecurityFirewallEventsResponsePagination,
+      );
 
-  factory GetSecurityFirewallEventsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallEventsResponse(
-    actions: sdkRequired<List<GetSecurityFirewallEventsResponseActionsItem>>(
-      (json['actions'] as List?)?.map(
-        (e) => GetSecurityFirewallEventsResponseActionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'actions',
-    ),
-    pagination: sdkRequired<GetSecurityFirewallEventsResponsePagination>(
-      json['pagination'] != null ? GetSecurityFirewallEventsResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-  ), json);
+  factory GetSecurityFirewallEventsResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallEventsResponse(
+            actions:
+                sdkRequired<List<GetSecurityFirewallEventsResponseActionsItem>>(
+              (json['actions'] as List?)
+                  ?.map((e) =>
+                      GetSecurityFirewallEventsResponseActionsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'actions',
+            ),
+            pagination:
+                sdkRequired<GetSecurityFirewallEventsResponsePagination>(
+              json['pagination'] != null
+                  ? GetSecurityFirewallEventsResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'actions': actions.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'actions': actions.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 class GetSecurityFirewallEventsSummaryResponse implements SdkJsonModel {
@@ -225,47 +274,66 @@ class GetSecurityFirewallEventsSummaryResponse implements SdkJsonModel {
     Object? challengingIps = sdkOmittedValue,
     Object? other = sdkOmittedValue,
     Object? total = sdkOmittedValue,
-  }) => GetSecurityFirewallEventsSummaryResponse(
-    blockingIps: identical(blockingIps, sdkOmittedValue) ? this.blockingIps : blockingIps as double,
-    byAction: identical(byAction, sdkOmittedValue) ? this.byAction : byAction as Map<String, double>,
-    byActionType: identical(byActionType, sdkOmittedValue) ? this.byActionType : byActionType as Map<String, double>,
-    challengingIps: identical(challengingIps, sdkOmittedValue) ? this.challengingIps : challengingIps as double,
-    other: identical(other, sdkOmittedValue) ? this.other : other as double,
-    total: identical(total, sdkOmittedValue) ? this.total : total as double,
-  );
+  }) =>
+      GetSecurityFirewallEventsSummaryResponse(
+        blockingIps: identical(blockingIps, sdkOmittedValue)
+            ? this.blockingIps
+            : blockingIps as double,
+        byAction: identical(byAction, sdkOmittedValue)
+            ? this.byAction
+            : byAction as Map<String, double>,
+        byActionType: identical(byActionType, sdkOmittedValue)
+            ? this.byActionType
+            : byActionType as Map<String, double>,
+        challengingIps: identical(challengingIps, sdkOmittedValue)
+            ? this.challengingIps
+            : challengingIps as double,
+        other: identical(other, sdkOmittedValue) ? this.other : other as double,
+        total: identical(total, sdkOmittedValue) ? this.total : total as double,
+      );
 
-  factory GetSecurityFirewallEventsSummaryResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallEventsSummaryResponse(
-    blockingIps: sdkRequired<double>((json['blockingIps'] as num?)?.toDouble(), 'blockingIps'),
-    byAction: sdkRequired<Map<String, double>>(
-      json['byAction'] == null ? null : Map<String, dynamic>.from(json['byAction'] as Map).map(
-        (key, value) => MapEntry(key, (value as num).toDouble())
-      ),
-      'byAction',
-    ),
-    byActionType: sdkRequired<Map<String, double>>(
-      json['byActionType'] == null ? null : Map<String, dynamic>.from(json['byActionType'] as Map).map(
-        (key, value) => MapEntry(key, (value as num).toDouble())
-      ),
-      'byActionType',
-    ),
-    challengingIps: sdkRequired<double>((json['challengingIps'] as num?)?.toDouble(), 'challengingIps'),
-    other: sdkRequired<double>((json['other'] as num?)?.toDouble(), 'other'),
-    total: sdkRequired<double>((json['total'] as num?)?.toDouble(), 'total'),
-  ), json);
+  factory GetSecurityFirewallEventsSummaryResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallEventsSummaryResponse(
+            blockingIps: sdkRequired<double>(
+                (json['blockingIps'] as num?)?.toDouble(), 'blockingIps'),
+            byAction: sdkRequired<Map<String, double>>(
+              json['byAction'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['byAction'] as Map).map(
+                      (key, value) => MapEntry(key, (value as num).toDouble())),
+              'byAction',
+            ),
+            byActionType: sdkRequired<Map<String, double>>(
+              json['byActionType'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['byActionType'] as Map).map(
+                      (key, value) => MapEntry(key, (value as num).toDouble())),
+              'byActionType',
+            ),
+            challengingIps: sdkRequired<double>(
+                (json['challengingIps'] as num?)?.toDouble(), 'challengingIps'),
+            other: sdkRequired<double>(
+                (json['other'] as num?)?.toDouble(), 'other'),
+            total: sdkRequired<double>(
+                (json['total'] as num?)?.toDouble(), 'total'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'blockingIps': blockingIps,
-    'byAction': byAction,
-    'byActionType': byActionType,
-    'challengingIps': challengingIps,
-    'other': other,
-    'total': total,
-  };
+        'blockingIps': blockingIps,
+        'byAction': byAction,
+        'byActionType': byActionType,
+        'challengingIps': challengingIps,
+        'other': other,
+        'total': total,
+      };
 }
 
-class GenerateFirewallRuleResponseRuleActionMitigateRateLimit implements SdkJsonModel {
+class GenerateFirewallRuleResponseRuleActionMitigateRateLimit
+    implements SdkJsonModel {
   final String? action;
   final String algo;
   final List<String> keys;
@@ -294,38 +362,53 @@ class GenerateFirewallRuleResponseRuleActionMitigateRateLimit implements SdkJson
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => GenerateFirewallRuleResponseRuleActionMitigateRateLimit(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String?,
-    algo: identical(algo, sdkOmittedValue) ? this.algo : algo as String,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+      GenerateFirewallRuleResponseRuleActionMitigateRateLimit(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as String?,
+        algo: identical(algo, sdkOmittedValue) ? this.algo : algo as String,
+        keys:
+            identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+        window:
+            identical(window, sdkOmittedValue) ? this.window : window as double,
+      );
 
-  factory GenerateFirewallRuleResponseRuleActionMitigateRateLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GenerateFirewallRuleResponseRuleActionMitigateRateLimit(
-    action: json['action'] as String?,
-    algo: sdkRequired<String>(json['algo'] as String?, 'algo'),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory GenerateFirewallRuleResponseRuleActionMitigateRateLimit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GenerateFirewallRuleResponseRuleActionMitigateRateLimit(
+            action: json['action'] as String?,
+            algo: sdkRequired<String>(json['algo'] as String?, 'algo'),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value,
-    'algo': algo,
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        if (action case final value?) 'action': value,
+        'algo': algo,
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
-class GenerateFirewallRuleResponseRuleActionMitigateRedirect implements SdkJsonModel {
+class GenerateFirewallRuleResponseRuleActionMitigateRedirect
+    implements SdkJsonModel {
   final String location;
-  final GenerateFirewallRuleResponseRuleActionMitigateRedirectPermanent permanent;
+  final GenerateFirewallRuleResponseRuleActionMitigateRedirectPermanent
+      permanent;
 
-  const GenerateFirewallRuleResponseRuleActionMitigateRedirect({required this.location, required this.permanent});
+  const GenerateFirewallRuleResponseRuleActionMitigateRedirect(
+      {required this.location, required this.permanent});
 
   GenerateFirewallRuleResponseRuleActionMitigateRedirect Function({
     String location,
@@ -335,30 +418,42 @@ class GenerateFirewallRuleResponseRuleActionMitigateRedirect implements SdkJsonM
   GenerateFirewallRuleResponseRuleActionMitigateRedirect _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => GenerateFirewallRuleResponseRuleActionMitigateRedirect(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    ) ? this.permanent : permanent as GenerateFirewallRuleResponseRuleActionMitigateRedirectPermanent,
-  );
+  }) =>
+      GenerateFirewallRuleResponseRuleActionMitigateRedirect(
+        location: identical(location, sdkOmittedValue)
+            ? this.location
+            : location as String,
+        permanent: identical(
+          permanent,
+          sdkOmittedValue,
+        )
+            ? this.permanent
+            : permanent
+                as GenerateFirewallRuleResponseRuleActionMitigateRedirectPermanent,
+      );
 
-  factory GenerateFirewallRuleResponseRuleActionMitigateRedirect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GenerateFirewallRuleResponseRuleActionMitigateRedirect(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<GenerateFirewallRuleResponseRuleActionMitigateRedirectPermanent>(
-      json['permanent'] != null
-        ? GenerateFirewallRuleResponseRuleActionMitigateRedirectPermanent.fromJson(json['permanent'] as bool)
-        : null,
-      'permanent',
-    ),
-  ), json);
+  factory GenerateFirewallRuleResponseRuleActionMitigateRedirect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GenerateFirewallRuleResponseRuleActionMitigateRedirect(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent: sdkRequired<
+                GenerateFirewallRuleResponseRuleActionMitigateRedirectPermanent>(
+              json['permanent'] != null
+                  ? GenerateFirewallRuleResponseRuleActionMitigateRedirectPermanent
+                      .fromJson(json['permanent'] as bool)
+                  : null,
+              'permanent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent.toJson(),
-  };
+        'location': location,
+        'permanent': permanent.toJson(),
+      };
 }
 
 class GenerateFirewallRuleResponseRuleActionMitigate implements SdkJsonModel {
@@ -386,38 +481,53 @@ class GenerateFirewallRuleResponseRuleActionMitigate implements SdkJsonModel {
     Object? actionDuration = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => GenerateFirewallRuleResponseRuleActionMitigate(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    ) ? this.rateLimit : rateLimit as GenerateFirewallRuleResponseRuleActionMitigateRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    ) ? this.redirect : redirect as GenerateFirewallRuleResponseRuleActionMitigateRedirect?,
-  );
+  }) =>
+      GenerateFirewallRuleResponseRuleActionMitigate(
+        action:
+            identical(action, sdkOmittedValue) ? this.action : action as String,
+        actionDuration: identical(actionDuration, sdkOmittedValue)
+            ? this.actionDuration
+            : actionDuration as String?,
+        rateLimit: identical(
+          rateLimit,
+          sdkOmittedValue,
+        )
+            ? this.rateLimit
+            : rateLimit
+                as GenerateFirewallRuleResponseRuleActionMitigateRateLimit?,
+        redirect: identical(
+          redirect,
+          sdkOmittedValue,
+        )
+            ? this.redirect
+            : redirect
+                as GenerateFirewallRuleResponseRuleActionMitigateRedirect?,
+      );
 
-  factory GenerateFirewallRuleResponseRuleActionMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GenerateFirewallRuleResponseRuleActionMitigate(
-    action: sdkRequired<String>(json['action'] as String?, 'action'),
-    actionDuration: json['actionDuration'] as String?,
-    rateLimit: json['rateLimit'] != null ? GenerateFirewallRuleResponseRuleActionMitigateRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null ? GenerateFirewallRuleResponseRuleActionMitigateRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GenerateFirewallRuleResponseRuleActionMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GenerateFirewallRuleResponseRuleActionMitigate(
+            action: sdkRequired<String>(json['action'] as String?, 'action'),
+            actionDuration: json['actionDuration'] as String?,
+            rateLimit: json['rateLimit'] != null
+                ? GenerateFirewallRuleResponseRuleActionMitigateRateLimit
+                    .fromJson(json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? GenerateFirewallRuleResponseRuleActionMitigateRedirect
+                    .fromJson(json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action,
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action,
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }
 
 class GenerateFirewallRuleResponseRuleAction implements SdkJsonModel {
@@ -425,28 +535,34 @@ class GenerateFirewallRuleResponseRuleAction implements SdkJsonModel {
 
   const GenerateFirewallRuleResponseRuleAction({this.mitigate});
 
-  GenerateFirewallRuleResponseRuleAction Function({
-    GenerateFirewallRuleResponseRuleActionMitigate? mitigate
-  }) get copyWith => _copyWith;
+  GenerateFirewallRuleResponseRuleAction Function(
+          {GenerateFirewallRuleResponseRuleActionMitigate? mitigate})
+      get copyWith => _copyWith;
 
   GenerateFirewallRuleResponseRuleAction _copyWith(
-    {Object? mitigate = sdkOmittedValue}
-  ) => GenerateFirewallRuleResponseRuleAction(
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    ) ? this.mitigate : mitigate as GenerateFirewallRuleResponseRuleActionMitigate?,
-  );
+          {Object? mitigate = sdkOmittedValue}) =>
+      GenerateFirewallRuleResponseRuleAction(
+        mitigate: identical(
+          mitigate,
+          sdkOmittedValue,
+        )
+            ? this.mitigate
+            : mitigate as GenerateFirewallRuleResponseRuleActionMitigate?,
+      );
 
-  factory GenerateFirewallRuleResponseRuleAction.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GenerateFirewallRuleResponseRuleAction(
-    mitigate: json['mitigate'] != null ? GenerateFirewallRuleResponseRuleActionMitigate.fromJson(
-      json['mitigate'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GenerateFirewallRuleResponseRuleAction.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GenerateFirewallRuleResponseRuleAction(
+            mitigate: json['mitigate'] != null
+                ? GenerateFirewallRuleResponseRuleActionMitigate.fromJson(
+                    json['mitigate'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (mitigate case final value?) 'mitigate': value.toJson(),
-  };
+        if (mitigate case final value?) 'mitigate': value.toJson(),
+      };
 }

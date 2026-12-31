@@ -5,303 +5,375 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode {
-
   final bool value;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode._(this.value);
+  const GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode.fromJson(bool value) =>
-    GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode._(value);
+  factory GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode.fromJson(
+          bool value) =>
+      GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode
+          ._(value);
 
-  static const false_ = GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode._(false);
-  static const true_ = GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode._(true);
+  static const false_ =
+      GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode
+          ._(false);
+  static const true_ =
+      GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemProtocolsStorageStatus {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsStorageStatus._(this.value);
+  const GetConfigurationProductsResponseProductsItemProtocolsStorageStatus._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsStorageStatus.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemProtocolsStorageStatus._(value);
+  factory GetConfigurationProductsResponseProductsItemProtocolsStorageStatus.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemProtocolsStorageStatus._(
+          value);
 
-  static const disabled = GetConfigurationProductsResponseProductsItemProtocolsStorageStatus._('disabled');
-  static const enabled = GetConfigurationProductsResponseProductsItemProtocolsStorageStatus._('enabled');
+  static const disabled =
+      GetConfigurationProductsResponseProductsItemProtocolsStorageStatus._(
+          'disabled');
+  static const enabled =
+      GetConfigurationProductsResponseProductsItemProtocolsStorageStatus._(
+          'enabled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemProtocolsStorageStatus && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemProtocolsStorageStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat._(this.value);
+  const GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat._(value);
+  factory GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat._(
+          value);
 
-  static const json = GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat._('json');
-  static const proto = GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat._('proto');
+  static const json =
+      GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat._(
+          'json');
+  static const proto =
+      GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat._(
+          'proto');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus._(this.value);
+  const GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus._(value);
+  factory GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus._(
+          value);
 
-  static const disabled = GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus._('disabled');
-  static const enabled = GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus._('enabled');
+  static const disabled =
+      GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus._(
+          'disabled');
+  static const enabled =
+      GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus._(
+          'enabled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemProtocolsVideoStatus {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsVideoStatus._(this.value);
+  const GetConfigurationProductsResponseProductsItemProtocolsVideoStatus._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsVideoStatus.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemProtocolsVideoStatus._(value);
+  factory GetConfigurationProductsResponseProductsItemProtocolsVideoStatus.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemProtocolsVideoStatus._(value);
 
-  static const disabled = GetConfigurationProductsResponseProductsItemProtocolsVideoStatus._('disabled');
-  static const enabled = GetConfigurationProductsResponseProductsItemProtocolsVideoStatus._('enabled');
+  static const disabled =
+      GetConfigurationProductsResponseProductsItemProtocolsVideoStatus._(
+          'disabled');
+  static const enabled =
+      GetConfigurationProductsResponseProductsItemProtocolsVideoStatus._(
+          'enabled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemProtocolsVideoStatus && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemProtocolsVideoStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus._(this.value);
+  const GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus._(value);
+  factory GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus._(
+          value);
 
-  static const disabled = GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus._('disabled');
-  static const enabled = GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus._('enabled');
+  static const disabled =
+      GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus._(
+          'disabled');
+  static const enabled =
+      GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus._(
+          'enabled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GitNamespacesResponseItemIsAccessRestricted {
-
   final bool value;
 
   const GitNamespacesResponseItemIsAccessRestricted._(this.value);
 
   factory GitNamespacesResponseItemIsAccessRestricted.fromJson(bool value) =>
-    GitNamespacesResponseItemIsAccessRestricted._(value);
+      GitNamespacesResponseItemIsAccessRestricted._(value);
 
   static const false_ = GitNamespacesResponseItemIsAccessRestricted._(false);
   static const true_ = GitNamespacesResponseItemIsAccessRestricted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GitNamespacesResponseItemIsAccessRestricted && other.value == value;
+  bool operator ==(Object other) =>
+      other is GitNamespacesResponseItemIsAccessRestricted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GitNamespacesResponseItemRequireReauth {
-
   final bool value;
 
   const GitNamespacesResponseItemRequireReauth._(this.value);
 
   factory GitNamespacesResponseItemRequireReauth.fromJson(bool value) =>
-    GitNamespacesResponseItemRequireReauth._(value);
+      GitNamespacesResponseItemRequireReauth._(value);
 
   static const false_ = GitNamespacesResponseItemRequireReauth._(false);
   static const true_ = GitNamespacesResponseItemRequireReauth._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GitNamespacesResponseItemRequireReauth && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GitNamespacesResponseItemRequireReauth && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GitNamespacesResponseItemViewerCanCreateApp {
-
   final bool value;
 
   const GitNamespacesResponseItemViewerCanCreateApp._(this.value);
 
   factory GitNamespacesResponseItemViewerCanCreateApp.fromJson(bool value) =>
-    GitNamespacesResponseItemViewerCanCreateApp._(value);
+      GitNamespacesResponseItemViewerCanCreateApp._(value);
 
   static const false_ = GitNamespacesResponseItemViewerCanCreateApp._(false);
   static const true_ = GitNamespacesResponseItemViewerCanCreateApp._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GitNamespacesResponseItemViewerCanCreateApp && other.value == value;
+  bool operator ==(Object other) =>
+      other is GitNamespacesResponseItemViewerCanCreateApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetBillingPlansResponsePlansItemDisabled {
-
   final bool value;
 
   const GetBillingPlansResponsePlansItemDisabled._(this.value);
 
   factory GetBillingPlansResponsePlansItemDisabled.fromJson(bool value) =>
-    GetBillingPlansResponsePlansItemDisabled._(value);
+      GetBillingPlansResponsePlansItemDisabled._(value);
 
   static const false_ = GetBillingPlansResponsePlansItemDisabled._(false);
   static const true_ = GetBillingPlansResponsePlansItemDisabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetBillingPlansResponsePlansItemDisabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetBillingPlansResponsePlansItemDisabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetBillingPlansResponsePlansItemPaymentMethodRequired {
-
   final bool value;
 
   const GetBillingPlansResponsePlansItemPaymentMethodRequired._(this.value);
 
-  factory GetBillingPlansResponsePlansItemPaymentMethodRequired.fromJson(bool value) =>
-    GetBillingPlansResponsePlansItemPaymentMethodRequired._(value);
+  factory GetBillingPlansResponsePlansItemPaymentMethodRequired.fromJson(
+          bool value) =>
+      GetBillingPlansResponsePlansItemPaymentMethodRequired._(value);
 
-  static const false_ = GetBillingPlansResponsePlansItemPaymentMethodRequired._(false);
-  static const true_ = GetBillingPlansResponsePlansItemPaymentMethodRequired._(true);
+  static const false_ =
+      GetBillingPlansResponsePlansItemPaymentMethodRequired._(false);
+  static const true_ =
+      GetBillingPlansResponsePlansItemPaymentMethodRequired._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetBillingPlansResponsePlansItemPaymentMethodRequired && other.value == value;
+      other is GetBillingPlansResponsePlansItemPaymentMethodRequired &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetBillingPlansResponsePlansItemScope {
-
   final String value;
 
   const GetBillingPlansResponsePlansItemScope._(this.value);
 
   factory GetBillingPlansResponsePlansItemScope.fromJson(String value) =>
-    GetBillingPlansResponsePlansItemScope._(value);
+      GetBillingPlansResponsePlansItemScope._(value);
 
-  static const installation = GetBillingPlansResponsePlansItemScope._('installation');
+  static const installation =
+      GetBillingPlansResponsePlansItemScope._('installation');
   static const resource = GetBillingPlansResponsePlansItemScope._('resource');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetBillingPlansResponsePlansItemScope && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetBillingPlansResponsePlansItemScope && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetBillingPlansResponsePlansItemType {
-
   final String value;
 
   const GetBillingPlansResponsePlansItemType._(this.value);
 
-  factory GetBillingPlansResponsePlansItemType.fromJson(String value) => GetBillingPlansResponsePlansItemType._(value);
+  factory GetBillingPlansResponsePlansItemType.fromJson(String value) =>
+      GetBillingPlansResponsePlansItemType._(value);
 
-  static const prepayment = GetBillingPlansResponsePlansItemType._('prepayment');
-  static const subscription = GetBillingPlansResponsePlansItemType._('subscription');
+  static const prepayment =
+      GetBillingPlansResponsePlansItemType._('prepayment');
+  static const subscription =
+      GetBillingPlansResponsePlansItemType._('subscription');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetBillingPlansResponsePlansItemType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetBillingPlansResponsePlansItemType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

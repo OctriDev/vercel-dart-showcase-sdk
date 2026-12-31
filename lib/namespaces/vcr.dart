@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class VcrNamespace {
   final ClientConfig _config;
   VcrNamespace(ClientConfig config) : _config = config;
+
   /// Creates a container registry repository for a project. Supply `projectId` and `name` in the request body; the name
   /// must follow the allowed lowercase repository-name format. The `teamId` or `slug` query parameter selects the team
   /// to act on behalf of.
@@ -484,7 +485,8 @@ class VcrNamespace {
       required String repositoryName,
       required String digest,
       RequestOptions? requestOptions}) async {
-    return vcr_methods.deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
+    return vcr_methods
+        .deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -506,7 +508,8 @@ class VcrNamespace {
       required String repositoryName,
       required String uuid,
       RequestOptions? requestOptions}) async {
-    return vcr_methods.getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    return vcr_methods
+        .getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -528,7 +531,8 @@ class VcrNamespace {
       required String repositoryName,
       required String uuid,
       RequestOptions? requestOptions}) async {
-    return vcr_methods.deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    return vcr_methods
+        .deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -552,7 +556,8 @@ class VcrNamespace {
           required String repositoryName,
           required String uuid,
           RequestOptions? requestOptions}) async {
-    return vcr_methods.updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    return vcr_methods
+        .updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -577,7 +582,8 @@ class VcrNamespace {
           required String uuid,
           required String digest,
           RequestOptions? requestOptions}) async {
-    return vcr_methods.replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    return vcr_methods
+        .replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -602,7 +608,8 @@ class VcrNamespace {
       String? mount,
       String? from,
       RequestOptions? requestOptions}) async {
-    return vcr_methods.createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads(
+    return vcr_methods
+        .createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -626,7 +633,8 @@ class VcrNamespace {
           required String repositoryName,
           required String reference,
           RequestOptions? requestOptions}) async {
-    return vcr_methods.replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    return vcr_methods
+        .replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -648,7 +656,8 @@ class VcrNamespace {
       required String repositoryName,
       required String reference,
       RequestOptions? requestOptions}) async {
-    return vcr_methods.headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    return vcr_methods
+        .headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -669,7 +678,8 @@ class VcrNamespace {
       required String repositoryName,
       required String reference,
       RequestOptions? requestOptions}) async {
-    return vcr_methods.getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    return vcr_methods
+        .getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -690,7 +700,8 @@ class VcrNamespace {
           required String repositoryName,
           required String reference,
           RequestOptions? requestOptions}) async {
-    return vcr_methods.deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    return vcr_methods
+        .deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
       _config,
       teamSlug: teamSlug,
       projectSlug: projectSlug,
@@ -725,5 +736,4 @@ class VcrNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

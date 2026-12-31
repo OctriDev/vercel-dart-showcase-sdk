@@ -4,27 +4,38 @@
 part of 'user.dart';
 
 // user domain models
-sealed class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId extends SdkUnion {
+sealed class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId
+    extends SdkUnion {
   const UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId();
-  factory UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId.fromJson(Object? json) {
-    if (json is String) { return UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdString(json); }
-    if (json is num) {
-      return UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdDouble(json.toDouble());
+  factory UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdString(
+          json);
     }
-    throw FormatException("No variant matched for UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId");
+    if (json is num) {
+      return UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId");
   }
 }
 
 final class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdString
-  extends UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId {
+    extends UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId {
   final String value;
-  const UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdDouble
-  extends UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId {
+    extends UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId {
   final double value;
-  const UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

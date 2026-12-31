@@ -8,36 +8,44 @@ class ListSessionSnapshotsResponseObjectPagination implements SdkJsonModel {
   final double count;
   final String? next;
 
-  const ListSessionSnapshotsResponseObjectPagination({required this.count, required this.next});
+  const ListSessionSnapshotsResponseObjectPagination(
+      {required this.count, required this.next});
 
-  ListSessionSnapshotsResponseObjectPagination Function({double count, String? next}) get copyWith => _copyWith;
+  ListSessionSnapshotsResponseObjectPagination Function(
+      {double count, String? next}) get copyWith => _copyWith;
 
   ListSessionSnapshotsResponseObjectPagination _copyWith({
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => ListSessionSnapshotsResponseObjectPagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+      ListSessionSnapshotsResponseObjectPagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
-  factory ListSessionSnapshotsResponseObjectPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListSessionSnapshotsResponseObjectPagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: json['next'] as String?,
-  ), json);
+  factory ListSessionSnapshotsResponseObjectPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListSessionSnapshotsResponseObjectPagination(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-  };
+        'count': count,
+        'next': next,
+      };
 }
 
 class ListSessionSnapshotsResponseObject implements SdkJsonModel {
   final ListSessionSnapshotsResponseObjectPagination pagination;
   final List<Snapshot> snapshots;
 
-  const ListSessionSnapshotsResponseObject({required this.pagination, required this.snapshots});
+  const ListSessionSnapshotsResponseObject(
+      {required this.pagination, required this.snapshots});
 
   ListSessionSnapshotsResponseObject Function({
     ListSessionSnapshotsResponseObjectPagination pagination,
@@ -47,33 +55,45 @@ class ListSessionSnapshotsResponseObject implements SdkJsonModel {
   ListSessionSnapshotsResponseObject _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? snapshots = sdkOmittedValue,
-  }) => ListSessionSnapshotsResponseObject(
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListSessionSnapshotsResponseObjectPagination,
-    snapshots: identical(snapshots, sdkOmittedValue) ? this.snapshots : snapshots as List<Snapshot>,
-  );
+  }) =>
+      ListSessionSnapshotsResponseObject(
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as ListSessionSnapshotsResponseObjectPagination,
+        snapshots: identical(snapshots, sdkOmittedValue)
+            ? this.snapshots
+            : snapshots as List<Snapshot>,
+      );
 
-  factory ListSessionSnapshotsResponseObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListSessionSnapshotsResponseObject(
-    pagination: sdkRequired<ListSessionSnapshotsResponseObjectPagination>(
-      json['pagination'] != null ? ListSessionSnapshotsResponseObjectPagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-    snapshots: sdkRequired<List<Snapshot>>(
-      (json['snapshots'] as List?)?.map((e) => Snapshot.fromJson(e as Map<String, dynamic>)).toList(),
-      'snapshots',
-    ),
-  ), json);
+  factory ListSessionSnapshotsResponseObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListSessionSnapshotsResponseObject(
+            pagination:
+                sdkRequired<ListSessionSnapshotsResponseObjectPagination>(
+              json['pagination'] != null
+                  ? ListSessionSnapshotsResponseObjectPagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            snapshots: sdkRequired<List<Snapshot>>(
+              (json['snapshots'] as List?)
+                  ?.map((e) => Snapshot.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'snapshots',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'snapshots': snapshots.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'snapshots': snapshots.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class ListSessionSnapshotsResponse extends SdkUnion {
@@ -82,49 +102,61 @@ sealed class ListSessionSnapshotsResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = ListSessionSnapshotsResponseObject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListSessionSnapshotsResponseObjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListSessionSnapshotsResponseObjectModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return ListSessionSnapshotsResponseMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return ListSessionSnapshotsResponseMap(Map<String, Object?>.from(json));
+    }
     try {
       return ListSessionSnapshotsResponseObjectModel(
-        ListSessionSnapshotsResponseObject.fromJson(json as Map<String, dynamic>)
-      );
+          ListSessionSnapshotsResponseObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for ListSessionSnapshotsResponse");
+    throw FormatException(
+        "No variant matched for ListSessionSnapshotsResponse");
   }
 }
 
-final class ListSessionSnapshotsResponseMap extends ListSessionSnapshotsResponse {
+final class ListSessionSnapshotsResponseMap
+    extends ListSessionSnapshotsResponse {
   final Map<String, Object?> value;
   const ListSessionSnapshotsResponseMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class ListSessionSnapshotsResponseObjectModel extends ListSessionSnapshotsResponse {
+final class ListSessionSnapshotsResponseObjectModel
+    extends ListSessionSnapshotsResponse {
   final ListSessionSnapshotsResponseObject value;
   const ListSessionSnapshotsResponseObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// Sort direction for results by creation time.
 final class ListSessionSnapshotsSortOrder {
-
   final String value;
 
   const ListSessionSnapshotsSortOrder._(this.value);
 
-  factory ListSessionSnapshotsSortOrder.fromJson(String value) => ListSessionSnapshotsSortOrder._(value);
+  factory ListSessionSnapshotsSortOrder.fromJson(String value) =>
+      ListSessionSnapshotsSortOrder._(value);
 
   static const asc = ListSessionSnapshotsSortOrder._('asc');
   static const desc = ListSessionSnapshotsSortOrder._('desc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListSessionSnapshotsSortOrder && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListSessionSnapshotsSortOrder && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

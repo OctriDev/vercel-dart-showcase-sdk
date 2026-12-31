@@ -4,29 +4,38 @@
 part of 'projects_delete.dart';
 
 // projects_delete domain models
-sealed class DeleteProjectAvatarResponseTargetsValueAliasAssigned extends SdkUnion {
+sealed class DeleteProjectAvatarResponseTargetsValueAliasAssigned
+    extends SdkUnion {
   const DeleteProjectAvatarResponseTargetsValueAliasAssigned();
-  factory DeleteProjectAvatarResponseTargetsValueAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return DeleteProjectAvatarResponseTargetsValueAliasAssignedDouble(json.toDouble()); }
+  factory DeleteProjectAvatarResponseTargetsValueAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return DeleteProjectAvatarResponseTargetsValueAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return DeleteProjectAvatarResponseTargetsValueAliasAssignedPresetModel(
-        DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset.fromJson(json as bool)
-      );
+          DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseTargetsValueAliasAssigned");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseTargetsValueAliasAssigned");
   }
 }
 
 final class DeleteProjectAvatarResponseTargetsValueAliasAssignedDouble
-  extends DeleteProjectAvatarResponseTargetsValueAliasAssigned {
+    extends DeleteProjectAvatarResponseTargetsValueAliasAssigned {
   final double value;
   const DeleteProjectAvatarResponseTargetsValueAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteProjectAvatarResponseTargetsValueAliasAssignedPresetModel
-  extends DeleteProjectAvatarResponseTargetsValueAliasAssigned {
+    extends DeleteProjectAvatarResponseTargetsValueAliasAssigned {
   final DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset value;
-  const DeleteProjectAvatarResponseTargetsValueAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseTargetsValueAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

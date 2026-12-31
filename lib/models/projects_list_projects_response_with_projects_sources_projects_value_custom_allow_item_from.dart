@@ -6,8 +6,10 @@ part of 'projects_list_projects_response.dart';
 // projects_list_projects_response domain models
 /// The source envs on the trusted project that are allowed to access `to`.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
@@ -17,43 +19,58 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrust
     required this.slugs,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    )
-      ? this.preset
-      : preset as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
-    preset: json['preset'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
+            preset: json['preset'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The source envs on the trusted project that are allowed to access `to`.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset preset;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
@@ -63,86 +80,110 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrust
     this.slugs,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset preset,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    )
-      ? this.preset
-      : preset as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
-    preset: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset>(
-      json['preset'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
+            preset: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset>(
+              json['preset'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
 sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom
-  extends SdkUnion {
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset(value);
+          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

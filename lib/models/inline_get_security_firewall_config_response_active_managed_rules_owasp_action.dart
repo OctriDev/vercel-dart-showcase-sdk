@@ -5,316 +5,491 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction {
-
   final String value;
 
-  const GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._(this.value);
+  const GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._(value);
+  factory GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._(value);
 
-  static const challenge = GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._('challenge');
-  static const deny = GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._('log');
+  static const challenge =
+      GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._(
+          'challenge');
+  static const deny =
+      GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._('deny');
+  static const log =
+      GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction && other.value == value;
+      other is GetSecurityFirewallConfigResponseActiveManagedRulesOwaspAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive {
-
   final bool value;
 
-  const GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive._(this.value);
+  const GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive._(value);
+  factory GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive && other.value == value;
+      other is GetSecurityFirewallConfigResponseActiveManagedRulesOwaspActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction {
-
   final String value;
 
-  const GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._(this.value);
+  const GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._(value);
+  factory GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._(
+          value);
 
-  static const challenge = GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._('challenge');
-  static const deny = GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._('log');
+  static const challenge =
+      GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._(
+          'challenge');
+  static const deny =
+      GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._(
+          'deny');
+  static const log =
+      GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction._(
+          'log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction && other.value == value;
+      other
+          is GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive {
-
   final bool value;
 
-  const GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive._(this.value);
+  const GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive._(value);
+  factory GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive._(
+          value);
 
-  static const false_ = GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive._(
+          false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive && other.value == value;
+      other
+          is GetSecurityFirewallConfigResponseActiveManagedRulesTrafficSourcesActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction {
-
   final String value;
 
-  const GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._(this.value);
+  const GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._(value);
+  factory GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._(
+          value);
 
-  static const challenge = GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._('challenge');
-  static const deny = GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._('log');
+  static const challenge =
+      GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._(
+          'challenge');
+  static const deny =
+      GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._(
+          'deny');
+  static const log =
+      GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction._(
+          'log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction && other.value == value;
+      other
+          is GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive {
-
   final bool value;
 
-  const GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive._(this.value);
+  const GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive._(value);
+  factory GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive._(
+          value);
 
-  static const false_ = GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive._(
+          false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive && other.value == value;
+      other
+          is GetSecurityFirewallConfigResponseActiveManagedRulesVercelRulesetActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseDraftBotIdEnabled {
-
   final bool value;
 
   const GetSecurityFirewallConfigResponseDraftBotIdEnabled._(this.value);
 
-  factory GetSecurityFirewallConfigResponseDraftBotIdEnabled.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseDraftBotIdEnabled._(value);
+  factory GetSecurityFirewallConfigResponseDraftBotIdEnabled.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseDraftBotIdEnabled._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseDraftBotIdEnabled._(false);
-  static const true_ = GetSecurityFirewallConfigResponseDraftBotIdEnabled._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseDraftBotIdEnabled._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseDraftBotIdEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetSecurityFirewallConfigResponseDraftBotIdEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetSecurityFirewallConfigResponseDraftBotIdEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseDraftConditionsItemActive {
-
   final bool value;
 
-  const GetSecurityFirewallConfigResponseDraftConditionsItemActive._(this.value);
+  const GetSecurityFirewallConfigResponseDraftConditionsItemActive._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseDraftConditionsItemActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseDraftConditionsItemActive._(value);
+  factory GetSecurityFirewallConfigResponseDraftConditionsItemActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseDraftConditionsItemActive._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseDraftConditionsItemActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseDraftConditionsItemActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseDraftConditionsItemActive._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseDraftConditionsItemActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseDraftConditionsItemActive && other.value == value;
+      other is GetSecurityFirewallConfigResponseDraftConditionsItemActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg {
-
   final bool value;
 
-  const GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg._(this.value);
+  const GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg._(value);
+  factory GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg
+          ._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg._(false);
-  static const true_ = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg
+          ._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg
-      && other.value == value;
+      other
+          is GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemNeg &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp {
-
   final String value;
 
-  const GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._(this.value);
+  const GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._(value);
+  factory GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._(value);
 
-  static const eq = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('eq');
-  static const ex = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('ex');
-  static const gt = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('gt');
-  static const gte = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('gte');
-  static const inc = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('inc');
-  static const list = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('list');
-  static const lt = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('lt');
-  static const lte = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('lte');
-  static const neq = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('neq');
-  static const nex = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('nex');
-  static const ninc = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('ninc');
-  static const pre = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('pre');
-  static const re = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('re');
-  static const sub = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('sub');
-  static const suf = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp._('suf');
+  static const eq =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('eq');
+  static const ex =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('ex');
+  static const gt =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('gt');
+  static const gte =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('gte');
+  static const inc =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('inc');
+  static const list =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('list');
+  static const lt =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('lt');
+  static const lte =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('lte');
+  static const neq =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('neq');
+  static const nex =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('nex');
+  static const ninc =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('ninc');
+  static const pre =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('pre');
+  static const re =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('re');
+  static const sub =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('sub');
+  static const suf =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
+          ._('suf');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp
-      && other.value == value;
+      other
+          is GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType {
-
   final String value;
 
-  const GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._(this.value);
+  const GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._(value);
+  factory GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._(value);
 
-  static const botCategory = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('bot_category');
-  static const botName = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('bot_name');
-  static const botProtection = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('bot_protection');
-  static const botStatus = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('bot_status');
-  static const cookie = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('cookie');
+  static const botCategory =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('bot_category');
+  static const botName =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('bot_name');
+  static const botProtection =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('bot_protection');
+  static const botStatus =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('bot_status');
+  static const cookie =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('cookie');
   static const domainEnvironment =
-    GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('domain_environment');
-  static const environment = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('environment');
-  static const geoAsNumber = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('geo_as_number');
-  static const geoCity = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('geo_city');
-  static const geoContinent = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('geo_continent');
-  static const geoCountry = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('geo_country');
-  static const geoCountryRegion = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('geo_country_region');
-  static const header = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('header');
-  static const host = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('host');
-  static const ipAddress = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('ip_address');
-  static const ja3Digest = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('ja3_digest');
-  static const ja4Digest = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('ja4_digest');
-  static const method = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('method');
-  static const path = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('path');
-  static const protocol = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('protocol');
-  static const query = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('query');
-  static const rateLimitApiId = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('rate_limit_api_id');
-  static const rawPath = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('raw_path');
-  static const region = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('region');
-  static const responseCode = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('response_code');
-  static const route = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('route');
-  static const ruleset = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('ruleset');
-  static const scheme = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('scheme');
-  static const serverAction = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('server_action');
-  static const sharedCondition = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('shared_condition');
-  static const targetPath = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('target_path');
-  static const trafficSource = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('traffic_source');
-  static const trustedSource = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('trusted_source');
-  static const userAgent = GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType._('user_agent');
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('domain_environment');
+  static const environment =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('environment');
+  static const geoAsNumber =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('geo_as_number');
+  static const geoCity =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('geo_city');
+  static const geoContinent =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('geo_continent');
+  static const geoCountry =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('geo_country');
+  static const geoCountryRegion =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('geo_country_region');
+  static const header =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('header');
+  static const host =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('host');
+  static const ipAddress =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('ip_address');
+  static const ja3Digest =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('ja3_digest');
+  static const ja4Digest =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('ja4_digest');
+  static const method =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('method');
+  static const path =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('path');
+  static const protocol =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('protocol');
+  static const query =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('query');
+  static const rateLimitApiId =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('rate_limit_api_id');
+  static const rawPath =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('raw_path');
+  static const region =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('region');
+  static const responseCode =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('response_code');
+  static const route =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('route');
+  static const ruleset =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('ruleset');
+  static const scheme =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('scheme');
+  static const serverAction =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('server_action');
+  static const sharedCondition =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('shared_condition');
+  static const targetPath =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('target_path');
+  static const trafficSource =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('traffic_source');
+  static const trustedSource =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('trusted_source');
+  static const userAgent =
+      GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
+          ._('user_agent');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType
-      && other.value == value;
+      other
+          is GetSecurityFirewallConfigResponseDraftConditionsItemConditionGroupItemConditionsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -55,7 +55,6 @@ Future<CreateDrainResponse> createDrain(ClientConfig config,
       .data;
 }
 
-
 /// Lists drains owned by the authenticated team. Use `projectId` to filter the results and `includeMetadata` to control
 /// whether metadata is included; metadata is excluded by default.
 ///
@@ -78,11 +77,11 @@ Future<GetDrainsResponse> getDrains(ClientConfig config,
             'slug': slug
           },
           operationId: 'getDrains',
-          fromJsonRaw: (value) => GetDrainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDrainsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a specific Drain identified by its path parameter. Use `teamId` or `slug` to perform the request on behalf
 /// of a team. The successful response has no content.
@@ -106,7 +105,6 @@ Future<void> deleteDrain(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a Drain by its identifier. Use `id` in the path to select the Drain, and use `teamId` or `slug` to make
 /// the request on behalf of a team.
 ///
@@ -128,7 +126,6 @@ Future<GetDrainResponse> getDrain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates the configuration of an existing Drain. Send only the fields you want to change, such as `name`, `delivery`,
 /// or `status`; `status` can be `enabled` or `disabled`. You can also update its project scope, schemas, sampling
@@ -182,7 +179,6 @@ Future<UpdateDrainResponse> updateDrain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Validates a Drain delivery configuration by sending sample events. Provide `schemas` and `delivery` to check the
 /// configuration without creating or updating a Drain. The response reports the validation result.

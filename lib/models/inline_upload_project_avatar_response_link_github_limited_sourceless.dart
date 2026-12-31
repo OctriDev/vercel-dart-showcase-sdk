@@ -5,42 +5,51 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UploadProjectAvatarResponseLinkGithubLimitedSourceless {
-
   final bool value;
 
   const UploadProjectAvatarResponseLinkGithubLimitedSourceless._(this.value);
 
-  factory UploadProjectAvatarResponseLinkGithubLimitedSourceless.fromJson(bool value) =>
-    UploadProjectAvatarResponseLinkGithubLimitedSourceless._(value);
+  factory UploadProjectAvatarResponseLinkGithubLimitedSourceless.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLinkGithubLimitedSourceless._(value);
 
-  static const false_ = UploadProjectAvatarResponseLinkGithubLimitedSourceless._(false);
-  static const true_ = UploadProjectAvatarResponseLinkGithubLimitedSourceless._(true);
+  static const false_ =
+      UploadProjectAvatarResponseLinkGithubLimitedSourceless._(false);
+  static const true_ =
+      UploadProjectAvatarResponseLinkGithubLimitedSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLinkGithubLimitedSourceless && other.value == value;
+      other is UploadProjectAvatarResponseLinkGithubLimitedSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseLinkGithubLimitedType {
   githubLimited;
 
-  static UploadProjectAvatarResponseLinkGithubLimitedType fromJson(String value) {
+  static UploadProjectAvatarResponseLinkGithubLimitedType fromJson(
+      String value) {
     switch (value) {
-      case 'github-limited': return UploadProjectAvatarResponseLinkGithubLimitedType.githubLimited;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseLinkGithubLimitedType: $value');
+      case 'github-limited':
+        return UploadProjectAvatarResponseLinkGithubLimitedType.githubLimited;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseLinkGithubLimitedType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseLinkGithubLimitedType.githubLimited: return 'github-limited';
+      case UploadProjectAvatarResponseLinkGithubLimitedType.githubLimited:
+        return 'github-limited';
     }
   }
 
@@ -49,42 +58,52 @@ enum UploadProjectAvatarResponseLinkGithubLimitedType {
 }
 
 final class UploadProjectAvatarResponseLinkGithubCustomHostSourceless {
-
   final bool value;
 
   const UploadProjectAvatarResponseLinkGithubCustomHostSourceless._(this.value);
 
-  factory UploadProjectAvatarResponseLinkGithubCustomHostSourceless.fromJson(bool value) =>
-    UploadProjectAvatarResponseLinkGithubCustomHostSourceless._(value);
+  factory UploadProjectAvatarResponseLinkGithubCustomHostSourceless.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLinkGithubCustomHostSourceless._(value);
 
-  static const false_ = UploadProjectAvatarResponseLinkGithubCustomHostSourceless._(false);
-  static const true_ = UploadProjectAvatarResponseLinkGithubCustomHostSourceless._(true);
+  static const false_ =
+      UploadProjectAvatarResponseLinkGithubCustomHostSourceless._(false);
+  static const true_ =
+      UploadProjectAvatarResponseLinkGithubCustomHostSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLinkGithubCustomHostSourceless && other.value == value;
+      other is UploadProjectAvatarResponseLinkGithubCustomHostSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseLinkGithubCustomHostType {
   githubCustomHost;
 
-  static UploadProjectAvatarResponseLinkGithubCustomHostType fromJson(String value) {
+  static UploadProjectAvatarResponseLinkGithubCustomHostType fromJson(
+      String value) {
     switch (value) {
-      case 'github-custom-host': return UploadProjectAvatarResponseLinkGithubCustomHostType.githubCustomHost;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseLinkGithubCustomHostType: $value');
+      case 'github-custom-host':
+        return UploadProjectAvatarResponseLinkGithubCustomHostType
+            .githubCustomHost;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseLinkGithubCustomHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseLinkGithubCustomHostType.githubCustomHost: return 'github-custom-host';
+      case UploadProjectAvatarResponseLinkGithubCustomHostType.githubCustomHost:
+        return 'github-custom-host';
     }
   }
 
@@ -93,26 +112,30 @@ enum UploadProjectAvatarResponseLinkGithubCustomHostType {
 }
 
 final class UploadProjectAvatarResponseLinkGitlabSourceless {
-
   final bool value;
 
   const UploadProjectAvatarResponseLinkGitlabSourceless._(this.value);
 
-  factory UploadProjectAvatarResponseLinkGitlabSourceless.fromJson(bool value) =>
-    UploadProjectAvatarResponseLinkGitlabSourceless._(value);
+  factory UploadProjectAvatarResponseLinkGitlabSourceless.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLinkGitlabSourceless._(value);
 
-  static const false_ = UploadProjectAvatarResponseLinkGitlabSourceless._(false);
+  static const false_ =
+      UploadProjectAvatarResponseLinkGitlabSourceless._(false);
   static const true_ = UploadProjectAvatarResponseLinkGitlabSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseLinkGitlabSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseLinkGitlabSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseLinkGitlabType {
@@ -120,14 +143,18 @@ enum UploadProjectAvatarResponseLinkGitlabType {
 
   static UploadProjectAvatarResponseLinkGitlabType fromJson(String value) {
     switch (value) {
-      case 'gitlab': return UploadProjectAvatarResponseLinkGitlabType.gitlab;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseLinkGitlabType: $value');
+      case 'gitlab':
+        return UploadProjectAvatarResponseLinkGitlabType.gitlab;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseLinkGitlabType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseLinkGitlabType.gitlab: return 'gitlab';
+      case UploadProjectAvatarResponseLinkGitlabType.gitlab:
+        return 'gitlab';
     }
   }
 
@@ -136,26 +163,31 @@ enum UploadProjectAvatarResponseLinkGitlabType {
 }
 
 final class UploadProjectAvatarResponseLinkBitbucketSourceless {
-
   final bool value;
 
   const UploadProjectAvatarResponseLinkBitbucketSourceless._(this.value);
 
-  factory UploadProjectAvatarResponseLinkBitbucketSourceless.fromJson(bool value) =>
-    UploadProjectAvatarResponseLinkBitbucketSourceless._(value);
+  factory UploadProjectAvatarResponseLinkBitbucketSourceless.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLinkBitbucketSourceless._(value);
 
-  static const false_ = UploadProjectAvatarResponseLinkBitbucketSourceless._(false);
-  static const true_ = UploadProjectAvatarResponseLinkBitbucketSourceless._(true);
+  static const false_ =
+      UploadProjectAvatarResponseLinkBitbucketSourceless._(false);
+  static const true_ =
+      UploadProjectAvatarResponseLinkBitbucketSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseLinkBitbucketSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseLinkBitbucketSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseLinkBitbucketType {
@@ -163,14 +195,18 @@ enum UploadProjectAvatarResponseLinkBitbucketType {
 
   static UploadProjectAvatarResponseLinkBitbucketType fromJson(String value) {
     switch (value) {
-      case 'bitbucket': return UploadProjectAvatarResponseLinkBitbucketType.bitbucket;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseLinkBitbucketType: $value');
+      case 'bitbucket':
+        return UploadProjectAvatarResponseLinkBitbucketType.bitbucket;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseLinkBitbucketType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseLinkBitbucketType.bitbucket: return 'bitbucket';
+      case UploadProjectAvatarResponseLinkBitbucketType.bitbucket:
+        return 'bitbucket';
     }
   }
 
@@ -179,26 +215,30 @@ enum UploadProjectAvatarResponseLinkBitbucketType {
 }
 
 final class UploadProjectAvatarResponseLinkVercelSourceless {
-
   final bool value;
 
   const UploadProjectAvatarResponseLinkVercelSourceless._(this.value);
 
-  factory UploadProjectAvatarResponseLinkVercelSourceless.fromJson(bool value) =>
-    UploadProjectAvatarResponseLinkVercelSourceless._(value);
+  factory UploadProjectAvatarResponseLinkVercelSourceless.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLinkVercelSourceless._(value);
 
-  static const false_ = UploadProjectAvatarResponseLinkVercelSourceless._(false);
+  static const false_ =
+      UploadProjectAvatarResponseLinkVercelSourceless._(false);
   static const true_ = UploadProjectAvatarResponseLinkVercelSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseLinkVercelSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseLinkVercelSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseLinkVercelType {
@@ -206,14 +246,18 @@ enum UploadProjectAvatarResponseLinkVercelType {
 
   static UploadProjectAvatarResponseLinkVercelType fromJson(String value) {
     switch (value) {
-      case 'vercel': return UploadProjectAvatarResponseLinkVercelType.vercel;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseLinkVercelType: $value');
+      case 'vercel':
+        return UploadProjectAvatarResponseLinkVercelType.vercel;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseLinkVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseLinkVercelType.vercel: return 'vercel';
+      case UploadProjectAvatarResponseLinkVercelType.vercel:
+        return 'vercel';
     }
   }
 
@@ -222,26 +266,28 @@ enum UploadProjectAvatarResponseLinkVercelType {
 }
 
 final class UploadProjectAvatarResponseLinkV0Sourceless {
-
   final bool value;
 
   const UploadProjectAvatarResponseLinkV0Sourceless._(this.value);
 
   factory UploadProjectAvatarResponseLinkV0Sourceless.fromJson(bool value) =>
-    UploadProjectAvatarResponseLinkV0Sourceless._(value);
+      UploadProjectAvatarResponseLinkV0Sourceless._(value);
 
   static const false_ = UploadProjectAvatarResponseLinkV0Sourceless._(false);
   static const true_ = UploadProjectAvatarResponseLinkV0Sourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseLinkV0Sourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseLinkV0Sourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseLinkV0Type {
@@ -249,14 +295,18 @@ enum UploadProjectAvatarResponseLinkV0Type {
 
   static UploadProjectAvatarResponseLinkV0Type fromJson(String value) {
     switch (value) {
-      case 'v0': return UploadProjectAvatarResponseLinkV0Type.v0;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseLinkV0Type: $value');
+      case 'v0':
+        return UploadProjectAvatarResponseLinkV0Type.v0;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseLinkV0Type: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseLinkV0Type.v0: return 'v0';
+      case UploadProjectAvatarResponseLinkV0Type.v0:
+        return 'v0';
     }
   }
 
@@ -265,42 +315,51 @@ enum UploadProjectAvatarResponseLinkV0Type {
 }
 
 final class UploadProjectAvatarResponseLinkCursorOriginSourceless {
-
   final bool value;
 
   const UploadProjectAvatarResponseLinkCursorOriginSourceless._(this.value);
 
-  factory UploadProjectAvatarResponseLinkCursorOriginSourceless.fromJson(bool value) =>
-    UploadProjectAvatarResponseLinkCursorOriginSourceless._(value);
+  factory UploadProjectAvatarResponseLinkCursorOriginSourceless.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLinkCursorOriginSourceless._(value);
 
-  static const false_ = UploadProjectAvatarResponseLinkCursorOriginSourceless._(false);
-  static const true_ = UploadProjectAvatarResponseLinkCursorOriginSourceless._(true);
+  static const false_ =
+      UploadProjectAvatarResponseLinkCursorOriginSourceless._(false);
+  static const true_ =
+      UploadProjectAvatarResponseLinkCursorOriginSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLinkCursorOriginSourceless && other.value == value;
+      other is UploadProjectAvatarResponseLinkCursorOriginSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseLinkCursorOriginType {
   cursorOrigin;
 
-  static UploadProjectAvatarResponseLinkCursorOriginType fromJson(String value) {
+  static UploadProjectAvatarResponseLinkCursorOriginType fromJson(
+      String value) {
     switch (value) {
-      case 'cursor-origin': return UploadProjectAvatarResponseLinkCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseLinkCursorOriginType: $value');
+      case 'cursor-origin':
+        return UploadProjectAvatarResponseLinkCursorOriginType.cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseLinkCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseLinkCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case UploadProjectAvatarResponseLinkCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 

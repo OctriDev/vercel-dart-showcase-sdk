@@ -4,7 +4,8 @@
 part of 'project_routes_edit.dart';
 
 // project_routes_edit domain models
-class EditRouteResponseRouteRouteMissingItemWithKeyValueObject implements SdkJsonModel {
+class EditRouteResponseRouteRouteMissingItemWithKeyValueObject
+    implements SdkJsonModel {
   final EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq? eq;
   final double? gt;
   final double? gte;
@@ -57,74 +58,93 @@ class EditRouteResponseRouteRouteMissingItemWithKeyValueObject implements SdkJso
     Object? pre = sdkOmittedValue,
     Object? re = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => EditRouteResponseRouteRouteMissingItemWithKeyValueObject(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    re: identical(re, sdkOmittedValue) ? this.re : re as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+      EditRouteResponseRouteRouteMissingItemWithKeyValueObject(
+        eq: identical(eq, sdkOmittedValue)
+            ? this.eq
+            : eq as EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq?,
+        gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+        gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+        inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
+        lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+        lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+        neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+        ninc: identical(ninc, sdkOmittedValue)
+            ? this.ninc
+            : ninc as List<String>?,
+        pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+        re: identical(re, sdkOmittedValue) ? this.re : re as String?,
+        suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+      );
 
-  factory EditRouteResponseRouteRouteMissingItemWithKeyValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteResponseRouteRouteMissingItemWithKeyValueObject(
-    eq: json['eq'] != null ? EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq.fromJson(json['eq']) : null,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    re: json['re'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory EditRouteResponseRouteRouteMissingItemWithKeyValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteResponseRouteRouteMissingItemWithKeyValueObject(
+            eq: json['eq'] != null
+                ? EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq
+                    .fromJson(json['eq'])
+                : null,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            re: json['re'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value.toJson(),
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (re case final value?) 're': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value.toJson(),
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (re case final value?) 're': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
-sealed class EditRouteResponseRouteRouteMissingItemWithKeyValue extends SdkUnion {
+sealed class EditRouteResponseRouteRouteMissingItemWithKeyValue
+    extends SdkUnion {
   const EditRouteResponseRouteRouteMissingItemWithKeyValue();
-  factory EditRouteResponseRouteRouteMissingItemWithKeyValue.fromJson(Object? json) {
-    if (json is String) { return EditRouteResponseRouteRouteMissingItemWithKeyValueString(json); }
+  factory EditRouteResponseRouteRouteMissingItemWithKeyValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return EditRouteResponseRouteRouteMissingItemWithKeyValueString(json);
+    }
     try {
       return EditRouteResponseRouteRouteMissingItemWithKeyValueObjectModel(
-        EditRouteResponseRouteRouteMissingItemWithKeyValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          EditRouteResponseRouteRouteMissingItemWithKeyValueObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for EditRouteResponseRouteRouteMissingItemWithKeyValue");
+    throw FormatException(
+        "No variant matched for EditRouteResponseRouteRouteMissingItemWithKeyValue");
   }
 }
 
 final class EditRouteResponseRouteRouteMissingItemWithKeyValueString
-  extends EditRouteResponseRouteRouteMissingItemWithKeyValue {
+    extends EditRouteResponseRouteRouteMissingItemWithKeyValue {
   final String value;
   const EditRouteResponseRouteRouteMissingItemWithKeyValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class EditRouteResponseRouteRouteMissingItemWithKeyValueObjectModel
-  extends EditRouteResponseRouteRouteMissingItemWithKeyValue {
+    extends EditRouteResponseRouteRouteMissingItemWithKeyValue {
   final EditRouteResponseRouteRouteMissingItemWithKeyValueObject value;
-  const EditRouteResponseRouteRouteMissingItemWithKeyValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const EditRouteResponseRouteRouteMissingItemWithKeyValueObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

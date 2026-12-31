@@ -8,14 +8,19 @@ part of 'global_config.dart';
 class GlobalConfigItem implements SdkJsonModel {
   /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
+
   /// Optional `string` value serialized in the `description` wire field.
   final String? description;
+
   /// Required `string` value serialized in the `edgeConfigId` wire field.
   final String edgeConfigId;
+
   /// Required `string` value serialized in the `key` wire field.
   final String key;
+
   /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
+
   /// Required API value serialized in the `value` wire field.
   final GlobalConfigItemValue? value;
 
@@ -44,45 +49,68 @@ class GlobalConfigItem implements SdkJsonModel {
     Object? key = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GlobalConfigItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    value: identical(value, sdkOmittedValue) ? this.value : value as GlobalConfigItemValue?,
-  );
+  }) =>
+      GlobalConfigItem(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as GlobalConfigItemValue?,
+      );
 
-  factory GlobalConfigItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GlobalConfigItem(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    description: json['description'] as String?,
-    edgeConfigId: sdkRequired<String>(json['edgeConfigId'] as String?, 'edgeConfigId'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    value: json['value'] != null ? GlobalConfigItemValue.fromJson(json['value']) : null,
-  ), json);
+  factory GlobalConfigItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GlobalConfigItem(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            description: json['description'] as String?,
+            edgeConfigId: sdkRequired<String>(
+                json['edgeConfigId'] as String?, 'edgeConfigId'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            value: json['value'] != null
+                ? GlobalConfigItemValue.fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (description case final value?) 'description': value,
-    'edgeConfigId': edgeConfigId,
-    'key': key,
-    'updatedAt': updatedAt,
-    'value': value?.toJson(),
-  };
+        'createdAt': createdAt,
+        if (description case final value?) 'description': value,
+        'edgeConfigId': edgeConfigId,
+        'key': key,
+        'updatedAt': updatedAt,
+        'value': value?.toJson(),
+      };
 }
 
 /// The Global Config.
 class GlobalConfigToken implements SdkJsonModel {
   /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
+
   /// Required `string` value serialized in the `edgeConfigId` wire field.
   final String edgeConfigId;
+
   /// This is not the token itself, but rather an id to identify the token by
   final String id;
+
   /// Required `string` value serialized in the `label` wire field.
   final String label;
+
   /// A partially-masked representation of the token, safe to display in UIs. The format is the first 3 characters of
   /// the token followed by a fixed 8-character `*` mask (e.g. `550e8400-e29b-41d4-a716-446655440000` → `550********`).
   /// The mask length is intentionally fixed (not proportional to the original token length) to avoid leaking the token
@@ -90,6 +118,7 @@ class GlobalConfigToken implements SdkJsonModel {
   /// at creation time via `POST /v1/edge-config/:edgeConfigId/token`; use `id` to reference a token in subsequent calls
   /// (e.g. when deleting).
   final String partialToken;
+
   /// Deprecated: the full, plaintext token. - Returned once by `POST /v1/edge-config/:edgeConfigId/token` (create). -
   /// Still returned by `GET /v1/edge-config/:edgeConfigId/token/:token` (detail) for backwards compatibility, but
   /// scheduled for removal. - **Not** returned by `GET /v1/edge-config/:edgeConfigId/tokens` (list); use `partialToken`
@@ -122,31 +151,45 @@ class GlobalConfigToken implements SdkJsonModel {
     Object? label = sdkOmittedValue,
     Object? partialToken = sdkOmittedValue,
     Object? token = sdkOmittedValue,
-  }) => GlobalConfigToken(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    partialToken: identical(partialToken, sdkOmittedValue) ? this.partialToken : partialToken as String,
-    token: identical(token, sdkOmittedValue) ? this.token : token as String?,
-  );
+  }) =>
+      GlobalConfigToken(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        partialToken: identical(partialToken, sdkOmittedValue)
+            ? this.partialToken
+            : partialToken as String,
+        token:
+            identical(token, sdkOmittedValue) ? this.token : token as String?,
+      );
 
-  factory GlobalConfigToken.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GlobalConfigToken(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    edgeConfigId: sdkRequired<String>(json['edgeConfigId'] as String?, 'edgeConfigId'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    partialToken: sdkRequired<String>(json['partialToken'] as String?, 'partialToken'),
-    token: json['token'] as String?,
-  ), json);
+  factory GlobalConfigToken.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GlobalConfigToken(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            edgeConfigId: sdkRequired<String>(
+                json['edgeConfigId'] as String?, 'edgeConfigId'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            partialToken: sdkRequired<String>(
+                json['partialToken'] as String?, 'partialToken'),
+            token: json['token'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'edgeConfigId': edgeConfigId,
-    'id': id,
-    'label': label,
-    'partialToken': partialToken,
-    if (token case final value?) 'token': value,
-  };
+        'createdAt': createdAt,
+        'edgeConfigId': edgeConfigId,
+        'id': id,
+        'label': label,
+        'partialToken': partialToken,
+        if (token case final value?) 'token': value,
+      };
 }

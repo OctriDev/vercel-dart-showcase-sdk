@@ -5,33 +5,37 @@ part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
 sealed class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles();
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles.fromJson(Object? json) {
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesString(json);
+      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesString(
+          json);
     }
     if (json is List) {
       return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles");
   }
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesString
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles {
   final String value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesList
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFiles {
   final List<String> value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesList(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigIncludeFilesList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

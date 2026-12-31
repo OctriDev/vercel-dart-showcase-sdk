@@ -4,21 +4,29 @@
 part of 'projects_delete.dart';
 
 // projects_delete domain models
-class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp implements SdkJsonModel {
+class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp
+    implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI. Includes the leading slash, e.g. `/docs`
   final String? defaultRoute;
+
   /// Whether microfrontends are enabled for this project.
-  final DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled enabled;
+  final DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled
+      enabled;
+
   /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
   /// only set when the team is upgraded to a paid plan and we are backfilling the subscription status. We cap the
   /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
   /// charged for and we do not call any billing APIs for this project.
-  final DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits? freeProjectForLegacyLimits;
+  final DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits?
+      freeProjectForLegacyLimits;
+
   /// The group IDs of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  final DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp isDefaultApp;
+  final DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp
+      isDefaultApp;
+
   /// Timestamp when the microfrontends settings were last updated.
   final double updatedAt;
 
@@ -34,9 +42,11 @@ class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp implements SdkJs
   DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp Function({
     String? defaultRoute,
     DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled enabled,
-    DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits? freeProjectForLegacyLimits,
+    DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits?
+        freeProjectForLegacyLimits,
     List<String> groupIds,
-    DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp isDefaultApp,
+    DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp
+        isDefaultApp,
     double updatedAt,
   }) get copyWith => _copyWith;
 
@@ -47,80 +57,118 @@ class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp implements SdkJs
     Object? groupIds = sdkOmittedValue,
     Object? isDefaultApp = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp(
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled,
-    freeProjectForLegacyLimits: identical(
-      freeProjectForLegacyLimits,
-      sdkOmittedValue,
-    )
-      ? this.freeProjectForLegacyLimits
-      : freeProjectForLegacyLimits as DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<String>,
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    ) ? this.isDefaultApp : isDefaultApp as DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp(
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled,
+        freeProjectForLegacyLimits: identical(
+          freeProjectForLegacyLimits,
+          sdkOmittedValue,
+        )
+            ? this.freeProjectForLegacyLimits
+            : freeProjectForLegacyLimits
+                as DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits?,
+        groupIds: identical(groupIds, sdkOmittedValue)
+            ? this.groupIds
+            : groupIds as List<String>,
+        isDefaultApp: identical(
+          isDefaultApp,
+          sdkOmittedValue,
+        )
+            ? this.isDefaultApp
+            : isDefaultApp
+                as DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp(
-    defaultRoute: json['defaultRoute'] as String?,
-    enabled: sdkRequired<DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled>(
-      json['enabled'] != null
-        ? DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] != null
-      ? DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits.fromJson(
-      json['freeProjectForLegacyLimits'] as bool
-    ) : null,
-    groupIds: sdkRequired<List<String>>((json['groupIds'] as List?)?.map((e) => e as String).toList(), 'groupIds'),
-    isDefaultApp: sdkRequired<DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp>(
-      json['isDefaultApp'] != null
-        ? DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-        : null,
-      'isDefaultApp',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp(
+            defaultRoute: json['defaultRoute'] as String?,
+            enabled: sdkRequired<
+                DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled>(
+              json['enabled'] != null
+                  ? DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] !=
+                    null
+                ? DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+                    .fromJson(json['freeProjectForLegacyLimits'] as bool)
+                : null,
+            groupIds: sdkRequired<List<String>>(
+                (json['groupIds'] as List?)?.map((e) => e as String).toList(),
+                'groupIds'),
+            isDefaultApp: sdkRequired<
+                DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp>(
+              json['isDefaultApp'] != null
+                  ? DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp
+                      .fromJson(json['isDefaultApp'] as bool)
+                  : null,
+              'isDefaultApp',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    'enabled': enabled.toJson(),
-    if (freeProjectForLegacyLimits case final value?) 'freeProjectForLegacyLimits': value.toJson(),
-    'groupIds': groupIds,
-    'isDefaultApp': isDefaultApp.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        'enabled': enabled.toJson(),
+        if (freeProjectForLegacyLimits case final value?)
+          'freeProjectForLegacyLimits': value.toJson(),
+        'groupIds': groupIds,
+        'isDefaultApp': isDefaultApp.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
-class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting implements SdkJsonModel {
+class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+    implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI. Includes the leading slash, e.g. `/docs`
   final String? defaultRoute;
+
   /// Whether to add microfrontends routing to aliases. This means domains in this project will route as a
   /// microfrontend.
-  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting? doNotRouteWithMicrofrontendsRouting;
+  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting?
+      doNotRouteWithMicrofrontendsRouting;
+
   /// Whether microfrontends are enabled for this project.
-  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled enabled;
+  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+      enabled;
+
   /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
   /// only set when the team is upgraded to a paid plan and we are backfilling the subscription status. We cap the
   /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
   /// charged for and we do not call any billing APIs for this project.
-  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits? freeProjectForLegacyLimits;
+  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits?
+      freeProjectForLegacyLimits;
+
   /// The group IDs of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp? isDefaultApp;
+  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp?
+      isDefaultApp;
+
   /// Whether observability data should be routed to this microfrontend project or a root project.
-  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject? routeObservabilityToThisProject;
+  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject?
+      routeObservabilityToThisProject;
+
   /// Timestamp when the microfrontends settings were last updated.
   final double updatedAt;
 
@@ -135,18 +183,25 @@ class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsR
     required this.updatedAt,
   });
 
-  DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting Function({
+  DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+      Function({
     String? defaultRoute,
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting? doNotRouteWithMicrofrontendsRouting,
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled enabled,
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits? freeProjectForLegacyLimits,
+    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting?
+        doNotRouteWithMicrofrontendsRouting,
+    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+        enabled,
+    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits?
+        freeProjectForLegacyLimits,
     List<String> groupIds,
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp? isDefaultApp,
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject? routeObservabilityToThisProject,
+    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp?
+        isDefaultApp,
+    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject?
+        routeObservabilityToThisProject,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting _copyWith({
+  DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+      _copyWith({
     Object? defaultRoute = sdkOmittedValue,
     Object? doNotRouteWithMicrofrontendsRouting = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
@@ -155,86 +210,119 @@ class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsR
     Object? isDefaultApp = sdkOmittedValue,
     Object? routeObservabilityToThisProject = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting(
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    doNotRouteWithMicrofrontendsRouting: identical(
-      doNotRouteWithMicrofrontendsRouting,
-      sdkOmittedValue,
-    )
-      ? this.doNotRouteWithMicrofrontendsRouting
-      : doNotRouteWithMicrofrontendsRouting as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    )
-      ? this.enabled
-      : enabled as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled,
-    freeProjectForLegacyLimits: identical(
-      freeProjectForLegacyLimits,
-      sdkOmittedValue,
-    )
-      ? this.freeProjectForLegacyLimits
-      : freeProjectForLegacyLimits as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<String>,
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    )
-      ? this.isDefaultApp
-      : isDefaultApp as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp?,
-    routeObservabilityToThisProject: identical(
-      routeObservabilityToThisProject,
-      sdkOmittedValue,
-    )
-      ? this.routeObservabilityToThisProject
-      : routeObservabilityToThisProject as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting(
+            defaultRoute: identical(defaultRoute, sdkOmittedValue)
+                ? this.defaultRoute
+                : defaultRoute as String?,
+            doNotRouteWithMicrofrontendsRouting: identical(
+              doNotRouteWithMicrofrontendsRouting,
+              sdkOmittedValue,
+            )
+                ? this.doNotRouteWithMicrofrontendsRouting
+                : doNotRouteWithMicrofrontendsRouting
+                    as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting?,
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled,
+            freeProjectForLegacyLimits: identical(
+              freeProjectForLegacyLimits,
+              sdkOmittedValue,
+            )
+                ? this.freeProjectForLegacyLimits
+                : freeProjectForLegacyLimits
+                    as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits?,
+            groupIds: identical(groupIds, sdkOmittedValue)
+                ? this.groupIds
+                : groupIds as List<String>,
+            isDefaultApp: identical(
+              isDefaultApp,
+              sdkOmittedValue,
+            )
+                ? this.isDefaultApp
+                : isDefaultApp
+                    as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp?,
+            routeObservabilityToThisProject: identical(
+              routeObservabilityToThisProject,
+              sdkOmittedValue,
+            )
+                ? this.routeObservabilityToThisProject
+                : routeObservabilityToThisProject
+                    as DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting(
-    defaultRoute: json['defaultRoute'] as String?,
-    doNotRouteWithMicrofrontendsRouting: json['doNotRouteWithMicrofrontendsRouting'] != null
-      ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting.fromJson(
-      json['doNotRouteWithMicrofrontendsRouting'] as bool
-    ) : null,
-    enabled: sdkRequired<DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled>(
-      json['enabled'] != null
-        ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] != null
-      ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits.fromJson(
-      json['freeProjectForLegacyLimits'] as bool
-    ) : null,
-    groupIds: sdkRequired<List<String>>((json['groupIds'] as List?)?.map((e) => e as String).toList(), 'groupIds'),
-    isDefaultApp: json['isDefaultApp'] != null
-      ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-      : null,
-    routeObservabilityToThisProject: json['routeObservabilityToThisProject'] != null
-      ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject.fromJson(
-      json['routeObservabilityToThisProject'] as bool
-    ) : null,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting(
+            defaultRoute: json['defaultRoute'] as String?,
+            doNotRouteWithMicrofrontendsRouting: json[
+                        'doNotRouteWithMicrofrontendsRouting'] !=
+                    null
+                ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+                    .fromJson(
+                        json['doNotRouteWithMicrofrontendsRouting'] as bool)
+                : null,
+            enabled: sdkRequired<
+                DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled>(
+              json['enabled'] != null
+                  ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] !=
+                    null
+                ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+                    .fromJson(json['freeProjectForLegacyLimits'] as bool)
+                : null,
+            groupIds: sdkRequired<List<String>>(
+                (json['groupIds'] as List?)?.map((e) => e as String).toList(),
+                'groupIds'),
+            isDefaultApp: json['isDefaultApp'] != null
+                ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
+                    .fromJson(json['isDefaultApp'] as bool)
+                : null,
+            routeObservabilityToThisProject: json[
+                        'routeObservabilityToThisProject'] !=
+                    null
+                ? DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+                    .fromJson(json['routeObservabilityToThisProject'] as bool)
+                : null,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    if (doNotRouteWithMicrofrontendsRouting case final value?) 'doNotRouteWithMicrofrontendsRouting': value.toJson(),
-    'enabled': enabled.toJson(),
-    if (freeProjectForLegacyLimits case final value?) 'freeProjectForLegacyLimits': value.toJson(),
-    'groupIds': groupIds,
-    if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
-    if (routeObservabilityToThisProject case final value?) 'routeObservabilityToThisProject': value.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        if (doNotRouteWithMicrofrontendsRouting case final value?)
+          'doNotRouteWithMicrofrontendsRouting': value.toJson(),
+        'enabled': enabled.toJson(),
+        if (freeProjectForLegacyLimits case final value?)
+          'freeProjectForLegacyLimits': value.toJson(),
+        'groupIds': groupIds,
+        if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
+        if (routeObservabilityToThisProject case final value?)
+          'routeObservabilityToThisProject': value.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
-class DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse implements SdkJsonModel {
-  final DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled enabled;
-  final DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits? freeProjectForLegacyLimits;
+class DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled
+      enabled;
+  final DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits?
+      freeProjectForLegacyLimits;
   final List<dynamic> groupIds;
   final double updatedAt;
 
@@ -247,7 +335,8 @@ class DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse implements SdkJs
 
   DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse Function({
     DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled enabled,
-    DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits? freeProjectForLegacyLimits,
+    DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits?
+        freeProjectForLegacyLimits,
     List<dynamic> groupIds,
     double updatedAt,
   }) get copyWith => _copyWith;
@@ -257,44 +346,63 @@ class DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse implements SdkJs
     Object? freeProjectForLegacyLimits = sdkOmittedValue,
     Object? groupIds = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled,
-    freeProjectForLegacyLimits: identical(
-      freeProjectForLegacyLimits,
-      sdkOmittedValue,
-    )
-      ? this.freeProjectForLegacyLimits
-      : freeProjectForLegacyLimits as DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<dynamic>,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled,
+        freeProjectForLegacyLimits: identical(
+          freeProjectForLegacyLimits,
+          sdkOmittedValue,
+        )
+            ? this.freeProjectForLegacyLimits
+            : freeProjectForLegacyLimits
+                as DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits?,
+        groupIds: identical(groupIds, sdkOmittedValue)
+            ? this.groupIds
+            : groupIds as List<dynamic>,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse(
-    enabled: sdkRequired<DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled>(
-      json['enabled'] != null
-        ? DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] != null
-      ? DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(
-      json['freeProjectForLegacyLimits'] as bool
-    ) : null,
-    groupIds: sdkRequired<List<dynamic>>((json['groupIds'] as List?)?.map((e) => e).toList(), 'groupIds'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse(
+            enabled: sdkRequired<
+                DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled>(
+              json['enabled'] != null
+                  ? DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] !=
+                    null
+                ? DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+                    .fromJson(json['freeProjectForLegacyLimits'] as bool)
+                : null,
+            groupIds: sdkRequired<List<dynamic>>(
+                (json['groupIds'] as List?)?.map((e) => e).toList(),
+                'groupIds'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    if (freeProjectForLegacyLimits case final value?) 'freeProjectForLegacyLimits': value.toJson(),
-    'groupIds': groupIds,
-    'updatedAt': updatedAt,
-  };
+        'enabled': enabled.toJson(),
+        if (freeProjectForLegacyLimits case final value?)
+          'freeProjectForLegacyLimits': value.toJson(),
+        'groupIds': groupIds,
+        'updatedAt': updatedAt,
+      };
 }
 
 sealed class DeleteProjectAvatarResponseMicrofrontends extends SdkUnion {
@@ -302,60 +410,77 @@ sealed class DeleteProjectAvatarResponseMicrofrontends extends SdkUnion {
   factory DeleteProjectAvatarResponseMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel(value);
+          return DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting(value);
+          return DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting(
+              value);
         }
       } catch (_) {}
       try {
-        final value = DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(json);
+        final value =
+            DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel(value);
+          return DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel(
-        DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting(
-        DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel(
-        DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseMicrofrontends");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseMicrofrontends");
   }
 }
 
 final class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel
-  extends DeleteProjectAvatarResponseMicrofrontends {
+    extends DeleteProjectAvatarResponseMicrofrontends {
   final DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp value;
-  const DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting
-  extends DeleteProjectAvatarResponseMicrofrontends {
-  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting value;
-  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseMicrofrontends {
+  final DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+      value;
+  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel
-  extends DeleteProjectAvatarResponseMicrofrontends {
+    extends DeleteProjectAvatarResponseMicrofrontends {
   final DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse value;
-  const DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

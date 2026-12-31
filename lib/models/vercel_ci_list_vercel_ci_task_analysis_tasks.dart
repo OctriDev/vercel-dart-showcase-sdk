@@ -5,13 +5,16 @@ part of 'vercel_ci_list_vercel_ci.dart';
 
 // vercel_ci_list_vercel_ci domain models
 /// Required object value serialized in the `error` wire field.
-class ListVercelCiTaskAnalysisTasksInternalServerErrorError implements SdkJsonModel {
+class ListVercelCiTaskAnalysisTasksInternalServerErrorError
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const ListVercelCiTaskAnalysisTasksInternalServerErrorError({required this.code, required this.message});
+  const ListVercelCiTaskAnalysisTasksInternalServerErrorError(
+      {required this.code, required this.message});
 
   ListVercelCiTaskAnalysisTasksInternalServerErrorError Function({
     String code,
@@ -21,22 +24,28 @@ class ListVercelCiTaskAnalysisTasksInternalServerErrorError implements SdkJsonMo
   ListVercelCiTaskAnalysisTasksInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiTaskAnalysisTasksInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiTaskAnalysisTasksInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiTaskAnalysisTasksInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskAnalysisTasksInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiTaskAnalysisTasksInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskAnalysisTasksInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `ListVercelCiTaskAnalysisTasksInternalServerError` API schema.
@@ -46,43 +55,53 @@ class ListVercelCiTaskAnalysisTasksInternalServerError implements SdkJsonModel {
 
   const ListVercelCiTaskAnalysisTasksInternalServerError({required this.error});
 
-  ListVercelCiTaskAnalysisTasksInternalServerError Function({
-    ListVercelCiTaskAnalysisTasksInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskAnalysisTasksInternalServerError Function(
+          {ListVercelCiTaskAnalysisTasksInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskAnalysisTasksInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskAnalysisTasksInternalServerError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as ListVercelCiTaskAnalysisTasksInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskAnalysisTasksInternalServerError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as ListVercelCiTaskAnalysisTasksInternalServerErrorError,
+      );
 
-  factory ListVercelCiTaskAnalysisTasksInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskAnalysisTasksInternalServerError(
-    error: sdkRequired<ListVercelCiTaskAnalysisTasksInternalServerErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskAnalysisTasksInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskAnalysisTasksInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskAnalysisTasksInternalServerError(
+            error: sdkRequired<
+                ListVercelCiTaskAnalysisTasksInternalServerErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskAnalysisTasksInternalServerErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
-class ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError implements SdkJsonModel {
+class ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError({required this.code, required this.message});
+  const ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
   ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError Function({
     String code,
@@ -92,68 +111,86 @@ class ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError implements SdkJson
   ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `ListVercelCiTaskAnalysisTasksPermissionDeniedError` API schema.
-class ListVercelCiTaskAnalysisTasksPermissionDeniedError implements SdkJsonModel {
+class ListVercelCiTaskAnalysisTasksPermissionDeniedError
+    implements SdkJsonModel {
   /// Required object value serialized in the `error` wire field.
   final ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError error;
 
-  const ListVercelCiTaskAnalysisTasksPermissionDeniedError({required this.error});
+  const ListVercelCiTaskAnalysisTasksPermissionDeniedError(
+      {required this.error});
 
-  ListVercelCiTaskAnalysisTasksPermissionDeniedError Function({
-    ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskAnalysisTasksPermissionDeniedError Function(
+          {ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskAnalysisTasksPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskAnalysisTasksPermissionDeniedError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskAnalysisTasksPermissionDeniedError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError,
+      );
 
-  factory ListVercelCiTaskAnalysisTasksPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskAnalysisTasksPermissionDeniedError(
-    error: sdkRequired<ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskAnalysisTasksPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskAnalysisTasksPermissionDeniedError(
+            error: sdkRequired<
+                ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
 class ListVercelCiTaskAnalysisTasksRateLimitErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
+
   /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
@@ -176,28 +213,35 @@ class ListVercelCiTaskAnalysisTasksRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => ListVercelCiTaskAnalysisTasksRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      ListVercelCiTaskAnalysisTasksRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory ListVercelCiTaskAnalysisTasksRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskAnalysisTasksRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory ListVercelCiTaskAnalysisTasksRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskAnalysisTasksRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 /// Typed representation of the `ListVercelCiTaskAnalysisTasksRateLimitError` API schema.
@@ -207,62 +251,79 @@ class ListVercelCiTaskAnalysisTasksRateLimitError implements SdkJsonModel {
 
   const ListVercelCiTaskAnalysisTasksRateLimitError({required this.error});
 
-  ListVercelCiTaskAnalysisTasksRateLimitError Function({
-    ListVercelCiTaskAnalysisTasksRateLimitErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskAnalysisTasksRateLimitError Function(
+          {ListVercelCiTaskAnalysisTasksRateLimitErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskAnalysisTasksRateLimitError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskAnalysisTasksRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiTaskAnalysisTasksRateLimitErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskAnalysisTasksRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiTaskAnalysisTasksRateLimitErrorError,
+      );
 
-  factory ListVercelCiTaskAnalysisTasksRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskAnalysisTasksRateLimitError(
-    error: sdkRequired<ListVercelCiTaskAnalysisTasksRateLimitErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskAnalysisTasksRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskAnalysisTasksRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskAnalysisTasksRateLimitError(
+            error:
+                sdkRequired<ListVercelCiTaskAnalysisTasksRateLimitErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskAnalysisTasksRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
-class ListVercelCiTaskAnalysisTasksUnauthorizedErrorError implements SdkJsonModel {
+class ListVercelCiTaskAnalysisTasksUnauthorizedErrorError
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const ListVercelCiTaskAnalysisTasksUnauthorizedErrorError({required this.code, required this.message});
+  const ListVercelCiTaskAnalysisTasksUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiTaskAnalysisTasksUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiTaskAnalysisTasksUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiTaskAnalysisTasksUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiTaskAnalysisTasksUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiTaskAnalysisTasksUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiTaskAnalysisTasksUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskAnalysisTasksUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiTaskAnalysisTasksUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskAnalysisTasksUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `ListVercelCiTaskAnalysisTasksUnauthorizedError` API schema.
@@ -272,31 +333,38 @@ class ListVercelCiTaskAnalysisTasksUnauthorizedError implements SdkJsonModel {
 
   const ListVercelCiTaskAnalysisTasksUnauthorizedError({required this.error});
 
-  ListVercelCiTaskAnalysisTasksUnauthorizedError Function({
-    ListVercelCiTaskAnalysisTasksUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskAnalysisTasksUnauthorizedError Function(
+          {ListVercelCiTaskAnalysisTasksUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskAnalysisTasksUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskAnalysisTasksUnauthorizedError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as ListVercelCiTaskAnalysisTasksUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskAnalysisTasksUnauthorizedError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as ListVercelCiTaskAnalysisTasksUnauthorizedErrorError,
+      );
 
-  factory ListVercelCiTaskAnalysisTasksUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskAnalysisTasksUnauthorizedError(
-    error: sdkRequired<ListVercelCiTaskAnalysisTasksUnauthorizedErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskAnalysisTasksUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskAnalysisTasksUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskAnalysisTasksUnauthorizedError(
+            error: sdkRequired<
+                ListVercelCiTaskAnalysisTasksUnauthorizedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskAnalysisTasksUnauthorizedErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

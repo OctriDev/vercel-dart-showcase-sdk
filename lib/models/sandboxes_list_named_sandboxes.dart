@@ -6,58 +6,65 @@ part of 'sandboxes_list.dart';
 // sandboxes_list domain models
 /// Field to sort by.
 final class ListNamedSandboxesSortBy {
-
   final String value;
 
   const ListNamedSandboxesSortBy._(this.value);
 
-  factory ListNamedSandboxesSortBy.fromJson(String value) => ListNamedSandboxesSortBy._(value);
+  factory ListNamedSandboxesSortBy.fromJson(String value) =>
+      ListNamedSandboxesSortBy._(value);
 
   static const createdat = ListNamedSandboxesSortBy._('createdAt');
   static const name2 = ListNamedSandboxesSortBy._('name');
   static const statusupdatedat = ListNamedSandboxesSortBy._('statusUpdatedAt');
-  static const currentsnapshotid = ListNamedSandboxesSortBy._('currentSnapshotId');
+  static const currentsnapshotid =
+      ListNamedSandboxesSortBy._('currentSnapshotId');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListNamedSandboxesSortBy && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListNamedSandboxesSortBy && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Sort direction. Defaults to desc.
 final class ListNamedSandboxesSortOrder {
-
   final String value;
 
   const ListNamedSandboxesSortOrder._(this.value);
 
-  factory ListNamedSandboxesSortOrder.fromJson(String value) => ListNamedSandboxesSortOrder._(value);
+  factory ListNamedSandboxesSortOrder.fromJson(String value) =>
+      ListNamedSandboxesSortOrder._(value);
 
   static const asc = ListNamedSandboxesSortOrder._('asc');
   static const desc = ListNamedSandboxesSortOrder._('desc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListNamedSandboxesSortOrder && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListNamedSandboxesSortOrder && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Filter named sandboxes by status. Only valid when sortBy is createdAt.
 final class ListNamedSandboxesStatus {
-
   final String value;
 
   const ListNamedSandboxesStatus._(this.value);
 
-  factory ListNamedSandboxesStatus.fromJson(String value) => ListNamedSandboxesStatus._(value);
+  factory ListNamedSandboxesStatus.fromJson(String value) =>
+      ListNamedSandboxesStatus._(value);
 
   static const running = ListNamedSandboxesStatus._('running');
   static const stopping = ListNamedSandboxesStatus._('stopping');
@@ -65,19 +72,27 @@ final class ListNamedSandboxesStatus {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListNamedSandboxesStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListNamedSandboxesStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 sealed class ListNamedSandboxesTags extends SdkUnion {
   const ListNamedSandboxesTags();
   factory ListNamedSandboxesTags.fromJson(Object? json) {
-    if (json is String) { return ListNamedSandboxesTagsString(json); }
-    if (json is List) { return ListNamedSandboxesTagsList(json.map((item) => item as String).toList()); }
+    if (json is String) {
+      return ListNamedSandboxesTagsString(json);
+    }
+    if (json is List) {
+      return ListNamedSandboxesTagsList(
+          json.map((item) => item as String).toList());
+    }
     throw FormatException("No variant matched for ListNamedSandboxesTags");
   }
 }
@@ -85,11 +100,13 @@ sealed class ListNamedSandboxesTags extends SdkUnion {
 final class ListNamedSandboxesTagsString extends ListNamedSandboxesTags {
   final String value;
   const ListNamedSandboxesTagsString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class ListNamedSandboxesTagsList extends ListNamedSandboxesTags {
   final List<String> value;
   const ListNamedSandboxesTagsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

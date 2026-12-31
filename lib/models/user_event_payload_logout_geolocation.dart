@@ -8,10 +8,14 @@ part of 'user.dart';
 class UserEventPayloadLogoutGeolocation implements SdkJsonModel {
   /// Optional object value serialized in the `city` wire field.
   final UserEventPayloadLogoutGeolocationCity? city;
+
   /// Required object value serialized in the `country` wire field.
   final UserEventPayloadLogoutGeolocationCountry country;
+
   /// Optional object value serialized in the `most_specific_subdivision` wire field.
-  final UserEventPayloadLogoutGeolocationMostSpecificSubdivision? mostSpecificSubdivision;
+  final UserEventPayloadLogoutGeolocationMostSpecificSubdivision?
+      mostSpecificSubdivision;
+
   /// Optional `string` value serialized in the `regionName` wire field.
   final String? regionName;
 
@@ -25,7 +29,8 @@ class UserEventPayloadLogoutGeolocation implements SdkJsonModel {
   UserEventPayloadLogoutGeolocation Function({
     UserEventPayloadLogoutGeolocationCity? city,
     UserEventPayloadLogoutGeolocationCountry country,
-    UserEventPayloadLogoutGeolocationMostSpecificSubdivision? mostSpecificSubdivision,
+    UserEventPayloadLogoutGeolocationMostSpecificSubdivision?
+        mostSpecificSubdivision,
     String? regionName,
   }) get copyWith => _copyWith;
 
@@ -34,83 +39,116 @@ class UserEventPayloadLogoutGeolocation implements SdkJsonModel {
     Object? country = sdkOmittedValue,
     Object? mostSpecificSubdivision = sdkOmittedValue,
     Object? regionName = sdkOmittedValue,
-  }) => UserEventPayloadLogoutGeolocation(
-    city: identical(city, sdkOmittedValue) ? this.city : city as UserEventPayloadLogoutGeolocationCity?,
-    country: identical(country, sdkOmittedValue) ? this.country : country as UserEventPayloadLogoutGeolocationCountry,
-    mostSpecificSubdivision: identical(
-      mostSpecificSubdivision,
-      sdkOmittedValue,
-    )
-      ? this.mostSpecificSubdivision
-      : mostSpecificSubdivision as UserEventPayloadLogoutGeolocationMostSpecificSubdivision?,
-    regionName: identical(regionName, sdkOmittedValue) ? this.regionName : regionName as String?,
-  );
+  }) =>
+      UserEventPayloadLogoutGeolocation(
+        city: identical(city, sdkOmittedValue)
+            ? this.city
+            : city as UserEventPayloadLogoutGeolocationCity?,
+        country: identical(country, sdkOmittedValue)
+            ? this.country
+            : country as UserEventPayloadLogoutGeolocationCountry,
+        mostSpecificSubdivision: identical(
+          mostSpecificSubdivision,
+          sdkOmittedValue,
+        )
+            ? this.mostSpecificSubdivision
+            : mostSpecificSubdivision
+                as UserEventPayloadLogoutGeolocationMostSpecificSubdivision?,
+        regionName: identical(regionName, sdkOmittedValue)
+            ? this.regionName
+            : regionName as String?,
+      );
 
-  factory UserEventPayloadLogoutGeolocation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadLogoutGeolocation(
-    city: json['city'] != null
-      ? UserEventPayloadLogoutGeolocationCity.fromJson(json['city'] as Map<String, dynamic>)
-      : null,
-    country: sdkRequired<UserEventPayloadLogoutGeolocationCountry>(
-      json['country'] != null
-        ? UserEventPayloadLogoutGeolocationCountry.fromJson(json['country'] as Map<String, dynamic>)
-        : null,
-      'country',
-    ),
-    mostSpecificSubdivision: json['most_specific_subdivision'] != null
-      ? UserEventPayloadLogoutGeolocationMostSpecificSubdivision.fromJson(
-      json['most_specific_subdivision'] as Map<String, dynamic>
-    ) : null,
-    regionName: json['regionName'] as String?,
-  ), json);
+  factory UserEventPayloadLogoutGeolocation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadLogoutGeolocation(
+            city: json['city'] != null
+                ? UserEventPayloadLogoutGeolocationCity.fromJson(
+                    json['city'] as Map<String, dynamic>)
+                : null,
+            country: sdkRequired<UserEventPayloadLogoutGeolocationCountry>(
+              json['country'] != null
+                  ? UserEventPayloadLogoutGeolocationCountry.fromJson(
+                      json['country'] as Map<String, dynamic>)
+                  : null,
+              'country',
+            ),
+            mostSpecificSubdivision: json['most_specific_subdivision'] != null
+                ? UserEventPayloadLogoutGeolocationMostSpecificSubdivision
+                    .fromJson(json['most_specific_subdivision']
+                        as Map<String, dynamic>)
+                : null,
+            regionName: json['regionName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (city case final value?) 'city': value.toJson(),
-    'country': country.toJson(),
-    if (mostSpecificSubdivision case final value?) 'most_specific_subdivision': value.toJson(),
-    if (regionName case final value?) 'regionName': value,
-  };
+        if (city case final value?) 'city': value.toJson(),
+        'country': country.toJson(),
+        if (mostSpecificSubdivision case final value?)
+          'most_specific_subdivision': value.toJson(),
+        if (regionName case final value?) 'regionName': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadLogout implements SdkJsonModel {
   /// The token's public ID.
   final String actorTokenId;
+
   /// Optional `string` value serialized in the `createdByParentTeamId` wire field.
   final String? createdByParentTeamId;
+
   /// Optional enumerated value serialized in the `expired` wire field.
   final UserEventPayloadLogoutExpired? expired;
+
   /// Optional object value serialized in the `geolocation` wire field.
   final UserEventPayloadLogoutGeolocation? geolocation;
+
   /// Optional `string` value serialized in the `ip` wire field.
   final String? ip;
+
   /// Optional enumerated value serialized in the `leaked` wire field.
   final UserEventPayloadLogoutLeaked? leaked;
+
   /// Optional enumerated value serialized in the `logoutSource` wire field.
   final UserEventPayloadLogoutLogoutSource? logoutSource;
+
   /// Optional enumerated value serialized in the `origin` wire field.
   final UserEventPayloadLogoutOrigin? origin;
+
   /// Optional enumerated value serialized in the `reason` wire field.
   final UserEventPayloadLogoutReason? reason;
+
   /// Optional `string` value serialized in the `reqId` wire field.
   final String? reqId;
+
   /// Optional `string` value serialized in the `reqUrl` wire field.
   final String? reqUrl;
+
   /// Optional enumerated value serialized in the `revoked` wire field.
   final UserEventPayloadLogoutRevoked? revoked;
+
   /// Optional enumerated value serialized in the `scope` wire field.
   final UserEventPayloadLogoutScope? scope;
+
   /// Optional enumerated value serialized in the `source` wire field.
   final UserEventPayloadLogoutSource? source;
+
   /// Optional `string` value serialized in the `teamId` wire field.
   final String? teamId;
+
   /// Required `string` value serialized in the `tokenId` wire field.
   final String tokenId;
+
   /// Required `string` value serialized in the `tokenName` wire field.
   final String tokenName;
+
   /// Required `string` value serialized in the `tokenType` wire field.
   final String tokenType;
+
   /// Optional `string` value serialized in the `userAgent` wire field.
   final String? userAgent;
 
@@ -178,273 +216,384 @@ class UserEventPayloadLogout implements SdkJsonModel {
     Object? tokenName = sdkOmittedValue,
     Object? tokenType = sdkOmittedValue,
     Object? userAgent = sdkOmittedValue,
-  }) => UserEventPayloadLogout(
-    actorTokenId: identical(actorTokenId, sdkOmittedValue) ? this.actorTokenId : actorTokenId as String,
-    createdByParentTeamId: identical(
-      createdByParentTeamId,
-      sdkOmittedValue,
-    ) ? this.createdByParentTeamId : createdByParentTeamId as String?,
-    expired: identical(expired, sdkOmittedValue) ? this.expired : expired as UserEventPayloadLogoutExpired?,
-    geolocation: identical(
-      geolocation,
-      sdkOmittedValue,
-    ) ? this.geolocation : geolocation as UserEventPayloadLogoutGeolocation?,
-    ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String?,
-    leaked: identical(leaked, sdkOmittedValue) ? this.leaked : leaked as UserEventPayloadLogoutLeaked?,
-    logoutSource: identical(
-      logoutSource,
-      sdkOmittedValue,
-    ) ? this.logoutSource : logoutSource as UserEventPayloadLogoutLogoutSource?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as UserEventPayloadLogoutOrigin?,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as UserEventPayloadLogoutReason?,
-    reqId: identical(reqId, sdkOmittedValue) ? this.reqId : reqId as String?,
-    reqUrl: identical(reqUrl, sdkOmittedValue) ? this.reqUrl : reqUrl as String?,
-    revoked: identical(revoked, sdkOmittedValue) ? this.revoked : revoked as UserEventPayloadLogoutRevoked?,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as UserEventPayloadLogoutScope?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as UserEventPayloadLogoutSource?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    tokenId: identical(tokenId, sdkOmittedValue) ? this.tokenId : tokenId as String,
-    tokenName: identical(tokenName, sdkOmittedValue) ? this.tokenName : tokenName as String,
-    tokenType: identical(tokenType, sdkOmittedValue) ? this.tokenType : tokenType as String,
-    userAgent: identical(userAgent, sdkOmittedValue) ? this.userAgent : userAgent as String?,
-  );
+  }) =>
+      UserEventPayloadLogout(
+        actorTokenId: identical(actorTokenId, sdkOmittedValue)
+            ? this.actorTokenId
+            : actorTokenId as String,
+        createdByParentTeamId: identical(
+          createdByParentTeamId,
+          sdkOmittedValue,
+        )
+            ? this.createdByParentTeamId
+            : createdByParentTeamId as String?,
+        expired: identical(expired, sdkOmittedValue)
+            ? this.expired
+            : expired as UserEventPayloadLogoutExpired?,
+        geolocation: identical(
+          geolocation,
+          sdkOmittedValue,
+        )
+            ? this.geolocation
+            : geolocation as UserEventPayloadLogoutGeolocation?,
+        ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String?,
+        leaked: identical(leaked, sdkOmittedValue)
+            ? this.leaked
+            : leaked as UserEventPayloadLogoutLeaked?,
+        logoutSource: identical(
+          logoutSource,
+          sdkOmittedValue,
+        )
+            ? this.logoutSource
+            : logoutSource as UserEventPayloadLogoutLogoutSource?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as UserEventPayloadLogoutOrigin?,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as UserEventPayloadLogoutReason?,
+        reqId:
+            identical(reqId, sdkOmittedValue) ? this.reqId : reqId as String?,
+        reqUrl: identical(reqUrl, sdkOmittedValue)
+            ? this.reqUrl
+            : reqUrl as String?,
+        revoked: identical(revoked, sdkOmittedValue)
+            ? this.revoked
+            : revoked as UserEventPayloadLogoutRevoked?,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as UserEventPayloadLogoutScope?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as UserEventPayloadLogoutSource?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        tokenId: identical(tokenId, sdkOmittedValue)
+            ? this.tokenId
+            : tokenId as String,
+        tokenName: identical(tokenName, sdkOmittedValue)
+            ? this.tokenName
+            : tokenName as String,
+        tokenType: identical(tokenType, sdkOmittedValue)
+            ? this.tokenType
+            : tokenType as String,
+        userAgent: identical(userAgent, sdkOmittedValue)
+            ? this.userAgent
+            : userAgent as String?,
+      );
 
-  factory UserEventPayloadLogout.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadLogout(
-    actorTokenId: sdkRequired<String>(json['actorTokenId'] as String?, 'actorTokenId'),
-    createdByParentTeamId: json['createdByParentTeamId'] as String?,
-    expired: json['expired'] != null ? UserEventPayloadLogoutExpired.fromJson(json['expired'] as bool) : null,
-    geolocation: json['geolocation'] != null ? UserEventPayloadLogoutGeolocation.fromJson(
-      json['geolocation'] as Map<String, dynamic>
-    ) : null,
-    ip: json['ip'] as String?,
-    leaked: json['leaked'] != null ? UserEventPayloadLogoutLeaked.fromJson(json['leaked'] as bool) : null,
-    logoutSource: json['logoutSource'] != null
-      ? UserEventPayloadLogoutLogoutSource.fromJson(json['logoutSource'] as String)
-      : null,
-    origin: json['origin'] != null ? UserEventPayloadLogoutOrigin.fromJson(json['origin'] as String) : null,
-    reason: json['reason'] != null ? UserEventPayloadLogoutReason.fromJson(json['reason'] as String) : null,
-    reqId: json['reqId'] as String?,
-    reqUrl: json['reqUrl'] as String?,
-    revoked: json['revoked'] != null ? UserEventPayloadLogoutRevoked.fromJson(json['revoked'] as bool) : null,
-    scope: json['scope'] != null ? UserEventPayloadLogoutScope.fromJson(json['scope'] as String) : null,
-    source: json['source'] != null ? UserEventPayloadLogoutSource.fromJson(json['source'] as String) : null,
-    teamId: json['teamId'] as String?,
-    tokenId: sdkRequired<String>(json['tokenId'] as String?, 'tokenId'),
-    tokenName: sdkRequired<String>(json['tokenName'] as String?, 'tokenName'),
-    tokenType: sdkRequired<String>(json['tokenType'] as String?, 'tokenType'),
-    userAgent: json['userAgent'] as String?,
-  ), json);
+  factory UserEventPayloadLogout.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadLogout(
+            actorTokenId: sdkRequired<String>(
+                json['actorTokenId'] as String?, 'actorTokenId'),
+            createdByParentTeamId: json['createdByParentTeamId'] as String?,
+            expired: json['expired'] != null
+                ? UserEventPayloadLogoutExpired.fromJson(
+                    json['expired'] as bool)
+                : null,
+            geolocation: json['geolocation'] != null
+                ? UserEventPayloadLogoutGeolocation.fromJson(
+                    json['geolocation'] as Map<String, dynamic>)
+                : null,
+            ip: json['ip'] as String?,
+            leaked: json['leaked'] != null
+                ? UserEventPayloadLogoutLeaked.fromJson(json['leaked'] as bool)
+                : null,
+            logoutSource: json['logoutSource'] != null
+                ? UserEventPayloadLogoutLogoutSource.fromJson(
+                    json['logoutSource'] as String)
+                : null,
+            origin: json['origin'] != null
+                ? UserEventPayloadLogoutOrigin.fromJson(
+                    json['origin'] as String)
+                : null,
+            reason: json['reason'] != null
+                ? UserEventPayloadLogoutReason.fromJson(
+                    json['reason'] as String)
+                : null,
+            reqId: json['reqId'] as String?,
+            reqUrl: json['reqUrl'] as String?,
+            revoked: json['revoked'] != null
+                ? UserEventPayloadLogoutRevoked.fromJson(
+                    json['revoked'] as bool)
+                : null,
+            scope: json['scope'] != null
+                ? UserEventPayloadLogoutScope.fromJson(json['scope'] as String)
+                : null,
+            source: json['source'] != null
+                ? UserEventPayloadLogoutSource.fromJson(
+                    json['source'] as String)
+                : null,
+            teamId: json['teamId'] as String?,
+            tokenId: sdkRequired<String>(json['tokenId'] as String?, 'tokenId'),
+            tokenName:
+                sdkRequired<String>(json['tokenName'] as String?, 'tokenName'),
+            tokenType:
+                sdkRequired<String>(json['tokenType'] as String?, 'tokenType'),
+            userAgent: json['userAgent'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'actorTokenId': actorTokenId,
-    if (createdByParentTeamId case final value?) 'createdByParentTeamId': value,
-    if (expired case final value?) 'expired': value.toJson(),
-    if (geolocation case final value?) 'geolocation': value.toJson(),
-    if (ip case final value?) 'ip': value,
-    if (leaked case final value?) 'leaked': value.toJson(),
-    if (logoutSource case final value?) 'logoutSource': value.toJson(),
-    if (origin case final value?) 'origin': value.toJson(),
-    if (reason case final value?) 'reason': value.toJson(),
-    if (reqId case final value?) 'reqId': value,
-    if (reqUrl case final value?) 'reqUrl': value,
-    if (revoked case final value?) 'revoked': value.toJson(),
-    if (scope case final value?) 'scope': value.toJson(),
-    if (source case final value?) 'source': value.toJson(),
-    if (teamId case final value?) 'teamId': value,
-    'tokenId': tokenId,
-    'tokenName': tokenName,
-    'tokenType': tokenType,
-    if (userAgent case final value?) 'userAgent': value,
-  };
+        'actorTokenId': actorTokenId,
+        if (createdByParentTeamId case final value?)
+          'createdByParentTeamId': value,
+        if (expired case final value?) 'expired': value.toJson(),
+        if (geolocation case final value?) 'geolocation': value.toJson(),
+        if (ip case final value?) 'ip': value,
+        if (leaked case final value?) 'leaked': value.toJson(),
+        if (logoutSource case final value?) 'logoutSource': value.toJson(),
+        if (origin case final value?) 'origin': value.toJson(),
+        if (reason case final value?) 'reason': value.toJson(),
+        if (reqId case final value?) 'reqId': value,
+        if (reqUrl case final value?) 'reqUrl': value,
+        if (revoked case final value?) 'revoked': value.toJson(),
+        if (scope case final value?) 'scope': value.toJson(),
+        if (source case final value?) 'source': value.toJson(),
+        if (teamId case final value?) 'teamId': value,
+        'tokenId': tokenId,
+        'tokenName': tokenName,
+        'tokenType': tokenType,
+        if (userAgent case final value?) 'userAgent': value,
+      };
 }
 
 /// Required object value serialized in the `names` wire field.
-class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames implements SdkJsonModel {
+class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `en` wire field.
   final String en;
 
-  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames({required this.en});
+  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames(
+      {required this.en});
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames Function({String en}) get copyWith => _copyWith;
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames Function(
+      {String en}) get copyWith => _copyWith;
 
   UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+          {Object? en = sdkOmittedValue}) =>
+      UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames(
+        en: identical(en, sdkOmittedValue) ? this.en : en as String,
+      );
 
-  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
 /// Optional object value serialized in the `city` wire field.
-class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity implements SdkJsonModel {
+class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity
+    implements SdkJsonModel {
   /// Required object value serialized in the `names` wire field.
-  final UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames names;
+  final UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames
+      names;
 
-  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity({required this.names});
+  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity(
+      {required this.names});
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity Function({
-    UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity Function(
+      {UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames
+          names}) get copyWith => _copyWith;
 
   UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity _copyWith(
-    {Object? names = sdkOmittedValue}
-  ) => UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity(
-    names: identical(
-      names,
-      sdkOmittedValue,
-    ) ? this.names : names as UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames,
-  );
+          {Object? names = sdkOmittedValue}) =>
+      UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity(
+        names: identical(
+          names,
+          sdkOmittedValue,
+        )
+            ? this.names
+            : names
+                as UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames,
+      );
 
-  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity(
-    names: sdkRequired<UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames>(
-      json['names'] != null
-        ? UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCity(
+            names: sdkRequired<
+                UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames>(
+              json['names'] != null
+                  ? UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCityNames
+                      .fromJson(json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }
 
 /// Required object value serialized in the `names` wire field.
-class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames implements SdkJsonModel {
+class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `en` wire field.
   final String en;
 
-  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames({required this.en});
+  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames(
+      {required this.en});
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames Function(
-    {String en}
-  ) get copyWith => _copyWith;
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames
+      Function({String en}) get copyWith => _copyWith;
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames
+      _copyWith({Object? en = sdkOmittedValue}) =>
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames(
+            en: identical(en, sdkOmittedValue) ? this.en : en as String,
+          );
 
-  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
 /// Required object value serialized in the `country` wire field.
-class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry implements SdkJsonModel {
+class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry
+    implements SdkJsonModel {
   /// Required object value serialized in the `names` wire field.
-  final UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames names;
+  final UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames
+      names;
 
-  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry({required this.names});
+  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry(
+      {required this.names});
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry Function({
-    UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry Function(
+      {UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames
+          names}) get copyWith => _copyWith;
 
   UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry _copyWith(
-    {Object? names = sdkOmittedValue}
-  ) => UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry(
-    names: identical(
-      names,
-      sdkOmittedValue,
-    ) ? this.names : names as UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames,
-  );
+          {Object? names = sdkOmittedValue}) =>
+      UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry(
+        names: identical(
+          names,
+          sdkOmittedValue,
+        )
+            ? this.names
+            : names
+                as UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames,
+      );
 
-  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry(
-    names: sdkRequired<UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames>(
-      json['names'] != null
-        ? UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountry(
+            names: sdkRequired<
+                UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames>(
+              json['names'] != null
+                  ? UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationCountryNames
+                      .fromJson(json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }
 
 /// Required object value serialized in the `names` wire field.
-class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames implements SdkJsonModel {
+class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `en` wire field.
   final String en;
 
-  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames({required this.en});
+  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames(
+      {required this.en});
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames Function(
-    {String en}
-  ) get copyWith => _copyWith;
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames
+      Function({String en}) get copyWith => _copyWith;
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames
+      _copyWith({Object? en = sdkOmittedValue}) =>
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames(
+            en: identical(en, sdkOmittedValue) ? this.en : en as String,
+          );
 
-  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
 /// Optional object value serialized in the `most_specific_subdivision` wire field.
-class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision implements SdkJsonModel {
+class UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision
+    implements SdkJsonModel {
   /// Required object value serialized in the `names` wire field.
-  final UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames names;
+  final UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames
+      names;
 
-  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision({required this.names});
+  const UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision(
+      {required this.names});
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision Function({
-    UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision Function(
+      {UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames
+          names}) get copyWith => _copyWith;
 
-  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision _copyWith(
-    {Object? names = sdkOmittedValue}
-  ) => UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision(
-    names: identical(
-      names,
-      sdkOmittedValue,
-    ) ? this.names : names as UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames,
-  );
+  UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision
+      _copyWith({Object? names = sdkOmittedValue}) =>
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision(
+            names: identical(
+              names,
+              sdkOmittedValue,
+            )
+                ? this.names
+                : names
+                    as UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames,
+          );
 
-  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision(
-    names: sdkRequired<UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames>(
-      json['names'] != null
-        ? UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivision(
+            names: sdkRequired<
+                UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames>(
+              json['names'] != null
+                  ? UserEventPayloadWithActorTokenIdAndDeletedCountGeolocationMostSpecificSubdivisionNames
+                      .fromJson(json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }

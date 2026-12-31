@@ -5,43 +5,50 @@ part of 'security_get_security.dart';
 
 // security_get_security domain models
 sealed class GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue
-  extends SdkUnion {
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue();
-  factory GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueString(json);
+      return GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue");
   }
 }
 
 final class GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueString
-  extends GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final String value;
-  const GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble
-  extends GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final double value;
-  const GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueList
-  extends GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseActiveRulesetsObjectListItemConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

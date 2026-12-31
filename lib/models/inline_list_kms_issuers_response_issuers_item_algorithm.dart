@@ -5,13 +5,12 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListKmsIssuersResponseIssuersItemAlgorithm {
-
   final String value;
 
   const ListKmsIssuersResponseIssuersItemAlgorithm._(this.value);
 
   factory ListKmsIssuersResponseIssuersItemAlgorithm.fromJson(String value) =>
-    ListKmsIssuersResponseIssuersItemAlgorithm._(value);
+      ListKmsIssuersResponseIssuersItemAlgorithm._(value);
 
   static const es256 = ListKmsIssuersResponseIssuersItemAlgorithm._('ES256');
   static const es384 = ListKmsIssuersResponseIssuersItemAlgorithm._('ES384');
@@ -25,70 +24,81 @@ final class ListKmsIssuersResponseIssuersItemAlgorithm {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListKmsIssuersResponseIssuersItemAlgorithm && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListKmsIssuersResponseIssuersItemAlgorithm &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListKmsIssuersResponseIssuersItemOrigin {
-
   final String value;
 
   const ListKmsIssuersResponseIssuersItemOrigin._(this.value);
 
   factory ListKmsIssuersResponseIssuersItemOrigin.fromJson(String value) =>
-    ListKmsIssuersResponseIssuersItemOrigin._(value);
+      ListKmsIssuersResponseIssuersItemOrigin._(value);
 
-  static const external_ = ListKmsIssuersResponseIssuersItemOrigin._('external');
+  static const external_ =
+      ListKmsIssuersResponseIssuersItemOrigin._('external');
   static const vercel = ListKmsIssuersResponseIssuersItemOrigin._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListKmsIssuersResponseIssuersItemOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListKmsIssuersResponseIssuersItemOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListKmsIssuersResponseIssuersItemSigningKeysItemStatus {
-
   final String value;
 
   const ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._(this.value);
 
-  factory ListKmsIssuersResponseIssuersItemSigningKeysItemStatus.fromJson(String value) =>
-    ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._(value);
+  factory ListKmsIssuersResponseIssuersItemSigningKeysItemStatus.fromJson(
+          String value) =>
+      ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._(value);
 
-  static const active = ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._('active');
-  static const pending = ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._('pending');
-  static const revoking = ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._('revoking');
+  static const active =
+      ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._('active');
+  static const pending =
+      ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._('pending');
+  static const revoking =
+      ListKmsIssuersResponseIssuersItemSigningKeysItemStatus._('revoking');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListKmsIssuersResponseIssuersItemSigningKeysItemStatus && other.value == value;
+      other is ListKmsIssuersResponseIssuersItemSigningKeysItemStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The signing algorithm to use for the issuer.
 final class CreateKmsIssuerRequestBodyAlgorithm {
-
   final String value;
 
   const CreateKmsIssuerRequestBodyAlgorithm._(this.value);
 
-  factory CreateKmsIssuerRequestBodyAlgorithm.fromJson(String value) => CreateKmsIssuerRequestBodyAlgorithm._(value);
+  factory CreateKmsIssuerRequestBodyAlgorithm.fromJson(String value) =>
+      CreateKmsIssuerRequestBodyAlgorithm._(value);
 
   static const rs256 = CreateKmsIssuerRequestBodyAlgorithm._('RS256');
   static const rs384 = CreateKmsIssuerRequestBodyAlgorithm._('RS384');
@@ -102,21 +112,24 @@ final class CreateKmsIssuerRequestBodyAlgorithm {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateKmsIssuerRequestBodyAlgorithm && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateKmsIssuerRequestBodyAlgorithm && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateKmsIssuerResponseAlgorithm {
-
   final String value;
 
   const CreateKmsIssuerResponseAlgorithm._(this.value);
 
-  factory CreateKmsIssuerResponseAlgorithm.fromJson(String value) => CreateKmsIssuerResponseAlgorithm._(value);
+  factory CreateKmsIssuerResponseAlgorithm.fromJson(String value) =>
+      CreateKmsIssuerResponseAlgorithm._(value);
 
   static const es256 = CreateKmsIssuerResponseAlgorithm._('ES256');
   static const es384 = CreateKmsIssuerResponseAlgorithm._('ES384');
@@ -130,66 +143,77 @@ final class CreateKmsIssuerResponseAlgorithm {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateKmsIssuerResponseAlgorithm && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateKmsIssuerResponseAlgorithm && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateKmsIssuerResponseOrigin {
-
   final String value;
 
   const CreateKmsIssuerResponseOrigin._(this.value);
 
-  factory CreateKmsIssuerResponseOrigin.fromJson(String value) => CreateKmsIssuerResponseOrigin._(value);
+  factory CreateKmsIssuerResponseOrigin.fromJson(String value) =>
+      CreateKmsIssuerResponseOrigin._(value);
 
   static const external_ = CreateKmsIssuerResponseOrigin._('external');
   static const vercel = CreateKmsIssuerResponseOrigin._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateKmsIssuerResponseOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateKmsIssuerResponseOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateKmsIssuerResponseSigningKeysItemStatus {
-
   final String value;
 
   const CreateKmsIssuerResponseSigningKeysItemStatus._(this.value);
 
   factory CreateKmsIssuerResponseSigningKeysItemStatus.fromJson(String value) =>
-    CreateKmsIssuerResponseSigningKeysItemStatus._(value);
+      CreateKmsIssuerResponseSigningKeysItemStatus._(value);
 
-  static const active = CreateKmsIssuerResponseSigningKeysItemStatus._('active');
-  static const pending = CreateKmsIssuerResponseSigningKeysItemStatus._('pending');
-  static const revoking = CreateKmsIssuerResponseSigningKeysItemStatus._('revoking');
+  static const active =
+      CreateKmsIssuerResponseSigningKeysItemStatus._('active');
+  static const pending =
+      CreateKmsIssuerResponseSigningKeysItemStatus._('pending');
+  static const revoking =
+      CreateKmsIssuerResponseSigningKeysItemStatus._('revoking');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateKmsIssuerResponseSigningKeysItemStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateKmsIssuerResponseSigningKeysItemStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetKmsIssuerResponseAlgorithm {
-
   final String value;
 
   const GetKmsIssuerResponseAlgorithm._(this.value);
 
-  factory GetKmsIssuerResponseAlgorithm.fromJson(String value) => GetKmsIssuerResponseAlgorithm._(value);
+  factory GetKmsIssuerResponseAlgorithm.fromJson(String value) =>
+      GetKmsIssuerResponseAlgorithm._(value);
 
   static const es256 = GetKmsIssuerResponseAlgorithm._('ES256');
   static const es384 = GetKmsIssuerResponseAlgorithm._('ES384');
@@ -203,66 +227,75 @@ final class GetKmsIssuerResponseAlgorithm {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetKmsIssuerResponseAlgorithm && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetKmsIssuerResponseAlgorithm && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetKmsIssuerResponseOrigin {
-
   final String value;
 
   const GetKmsIssuerResponseOrigin._(this.value);
 
-  factory GetKmsIssuerResponseOrigin.fromJson(String value) => GetKmsIssuerResponseOrigin._(value);
+  factory GetKmsIssuerResponseOrigin.fromJson(String value) =>
+      GetKmsIssuerResponseOrigin._(value);
 
   static const external_ = GetKmsIssuerResponseOrigin._('external');
   static const vercel = GetKmsIssuerResponseOrigin._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetKmsIssuerResponseOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetKmsIssuerResponseOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetKmsIssuerResponseSigningKeysItemStatus {
-
   final String value;
 
   const GetKmsIssuerResponseSigningKeysItemStatus._(this.value);
 
   factory GetKmsIssuerResponseSigningKeysItemStatus.fromJson(String value) =>
-    GetKmsIssuerResponseSigningKeysItemStatus._(value);
+      GetKmsIssuerResponseSigningKeysItemStatus._(value);
 
   static const active = GetKmsIssuerResponseSigningKeysItemStatus._('active');
   static const pending = GetKmsIssuerResponseSigningKeysItemStatus._('pending');
-  static const revoking = GetKmsIssuerResponseSigningKeysItemStatus._('revoking');
+  static const revoking =
+      GetKmsIssuerResponseSigningKeysItemStatus._('revoking');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetKmsIssuerResponseSigningKeysItemStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetKmsIssuerResponseSigningKeysItemStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateKmsIssuerResponseAlgorithm {
-
   final String value;
 
   const UpdateKmsIssuerResponseAlgorithm._(this.value);
 
-  factory UpdateKmsIssuerResponseAlgorithm.fromJson(String value) => UpdateKmsIssuerResponseAlgorithm._(value);
+  factory UpdateKmsIssuerResponseAlgorithm.fromJson(String value) =>
+      UpdateKmsIssuerResponseAlgorithm._(value);
 
   static const es256 = UpdateKmsIssuerResponseAlgorithm._('ES256');
   static const es384 = UpdateKmsIssuerResponseAlgorithm._('ES384');
@@ -276,10 +309,13 @@ final class UpdateKmsIssuerResponseAlgorithm {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateKmsIssuerResponseAlgorithm && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateKmsIssuerResponseAlgorithm && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

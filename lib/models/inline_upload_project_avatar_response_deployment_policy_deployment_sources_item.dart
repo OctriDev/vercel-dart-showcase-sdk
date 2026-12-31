@@ -5,10 +5,16 @@ part of 'inline.dart';
 
 // Inline operation models
 /// `enabled: true` with empty `sources` is deny-all.
-class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
-  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled;
-  final List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments;
-  final List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources;
+class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled
+      enabled;
+  final List<
+          UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+      sources;
 
   const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem({
     required this.enabled,
@@ -17,67 +23,97 @@ class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem implement
   });
 
   UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem Function({
-    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled,
-    List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments,
-    List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources,
+    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled
+        enabled,
+    List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+        environments,
+    List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
-  );
+  }) =>
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
+      );
 
-  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: sdkRequired<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
-      json['enabled'] != null
-        ? UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(e as String)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem(
+            enabled: sdkRequired<
+                UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
-class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem implements SdkJsonModel {
-  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled enabled;
-  final List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments;
-  final List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem> sources;
+class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled
+      enabled;
+  final List<
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>
+      sources;
 
   const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem({
     required this.enabled,
@@ -87,112 +123,154 @@ class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem implements SdkJs
 
   UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem Function({
     UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled enabled,
-    List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments,
-    List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem> sources,
+    List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+        environments,
+    List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>,
-  );
+  }) =>
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>,
+      );
 
-  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem(
-    enabled: sdkRequired<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled>(
-      json['enabled'] != null
-        ? UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(e)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem(
+            enabled: sdkRequired<
+                UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem
+                          .fromJson(e))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Project shape. `null` on a rule list clears the project's override for that rule type (fall back to team for every
 /// env); omitting is equivalent. Setting `deploymentPolicy` itself to `null` clears every override at once. Kept
 /// structurally distinct from {@link TeamDeploymentPolicy} so the two storage locations don't share a type by accident.
 class UploadProjectAvatarResponseDeploymentPolicy implements SdkJsonModel {
-  final List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources;
-  final List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem>? gitSources;
+  final List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>?
+      deploymentSources;
+  final List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem>?
+      gitSources;
 
-  const UploadProjectAvatarResponseDeploymentPolicy({this.deploymentSources, this.gitSources});
+  const UploadProjectAvatarResponseDeploymentPolicy(
+      {this.deploymentSources, this.gitSources});
 
   UploadProjectAvatarResponseDeploymentPolicy Function({
-    List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources,
+    List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>?
+        deploymentSources,
     List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem>? gitSources,
   }) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseDeploymentPolicy _copyWith({
     Object? deploymentSources = sdkOmittedValue,
     Object? gitSources = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseDeploymentPolicy(
-    deploymentSources: identical(
-      deploymentSources,
-      sdkOmittedValue,
-    )
-      ? this.deploymentSources
-      : deploymentSources as List<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>?,
-    gitSources: identical(
-      gitSources,
-      sdkOmittedValue,
-    ) ? this.gitSources : gitSources as List<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem>?,
-  );
+  }) =>
+      UploadProjectAvatarResponseDeploymentPolicy(
+        deploymentSources: identical(
+          deploymentSources,
+          sdkOmittedValue,
+        )
+            ? this.deploymentSources
+            : deploymentSources as List<
+                UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>?,
+        gitSources: identical(
+          gitSources,
+          sdkOmittedValue,
+        )
+            ? this.gitSources
+            : gitSources as List<
+                UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem>?,
+      );
 
-  factory UploadProjectAvatarResponseDeploymentPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseDeploymentPolicy(
-    deploymentSources: (json['deploymentSources'] as List?)?.map(
-      (e) => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    gitSources: (json['gitSources'] as List?)?.map(
-      (e) => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory UploadProjectAvatarResponseDeploymentPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseDeploymentPolicy(
+            deploymentSources: (json['deploymentSources'] as List?)
+                ?.map((e) =>
+                    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            gitSources: (json['gitSources'] as List?)
+                ?.map((e) =>
+                    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentSources case final value?) 'deploymentSources': value.map((item) => item.toJson()).toList(),
-    if (gitSources case final value?) 'gitSources': value.map((item) => item.toJson()).toList(),
-  };
+        if (deploymentSources case final value?)
+          'deploymentSources': value.map((item) => item.toJson()).toList(),
+        if (gitSources case final value?)
+          'gitSources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UploadProjectAvatarResponseDismissedToastsItem implements SdkJsonModel {
   final UploadProjectAvatarResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
+
   /// Typed representation of the `UploadProjectAvatarResponseDismissedToastsItemValue` API schema.
   final UploadProjectAvatarResponseDismissedToastsItemValue? value;
 
@@ -215,49 +293,67 @@ class UploadProjectAvatarResponseDismissedToastsItem implements SdkJsonModel {
     Object? dismissedAt = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseDismissedToastsItem(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UploadProjectAvatarResponseDismissedToastsItemAction,
-    dismissedAt: identical(dismissedAt, sdkOmittedValue) ? this.dismissedAt : dismissedAt as double,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as UploadProjectAvatarResponseDismissedToastsItemValue?,
-  );
+  }) =>
+      UploadProjectAvatarResponseDismissedToastsItem(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as UploadProjectAvatarResponseDismissedToastsItemAction,
+        dismissedAt: identical(dismissedAt, sdkOmittedValue)
+            ? this.dismissedAt
+            : dismissedAt as double,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value as UploadProjectAvatarResponseDismissedToastsItemValue?,
+      );
 
-  factory UploadProjectAvatarResponseDismissedToastsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseDismissedToastsItem(
-    action: sdkRequired<UploadProjectAvatarResponseDismissedToastsItemAction>(
-      json['action'] != null
-        ? UploadProjectAvatarResponseDismissedToastsItemAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    dismissedAt: sdkRequired<double>((json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'] != null ? UploadProjectAvatarResponseDismissedToastsItemValue.fromJson(json['value']) : null,
-  ), json);
+  factory UploadProjectAvatarResponseDismissedToastsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseDismissedToastsItem(
+            action: sdkRequired<
+                UploadProjectAvatarResponseDismissedToastsItemAction>(
+              json['action'] != null
+                  ? UploadProjectAvatarResponseDismissedToastsItemAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            dismissedAt: sdkRequired<double>(
+                (json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'] != null
+                ? UploadProjectAvatarResponseDismissedToastsItemValue.fromJson(
+                    json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'dismissedAt': dismissedAt,
-    'key': key,
-    'value': value?.toJson(),
-  };
+        'action': action.toJson(),
+        'dismissedAt': dismissedAt,
+        'key': key,
+        'value': value?.toJson(),
+      };
 }
 
 /// Similar to `contentHints`, but should not be exposed to the user.
-class UploadProjectAvatarResponseEnvItemInternalContentHint implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemInternalContentHint
+    implements SdkJsonModel {
   /// Contains the `value` of the env variable, encrypted with a special key to make decryption possible in the
   /// subscriber Lambda.
   final String encryptedValue;
   final UploadProjectAvatarResponseEnvItemInternalContentHintType type;
 
-  const UploadProjectAvatarResponseEnvItemInternalContentHint({required this.encryptedValue, required this.type});
+  const UploadProjectAvatarResponseEnvItemInternalContentHint(
+      {required this.encryptedValue, required this.type});
 
   UploadProjectAvatarResponseEnvItemInternalContentHint Function({
     String encryptedValue,
@@ -267,35 +363,47 @@ class UploadProjectAvatarResponseEnvItemInternalContentHint implements SdkJsonMo
   UploadProjectAvatarResponseEnvItemInternalContentHint _copyWith({
     Object? encryptedValue = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemInternalContentHint(
-    encryptedValue: identical(encryptedValue, sdkOmittedValue) ? this.encryptedValue : encryptedValue as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemInternalContentHintType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemInternalContentHint(
+        encryptedValue: identical(encryptedValue, sdkOmittedValue)
+            ? this.encryptedValue
+            : encryptedValue as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as UploadProjectAvatarResponseEnvItemInternalContentHintType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemInternalContentHint(
-    encryptedValue: sdkRequired<String>(json['encryptedValue'] as String?, 'encryptedValue'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemInternalContentHintType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemInternalContentHintType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemInternalContentHint(
+            encryptedValue: sdkRequired<String>(
+                json['encryptedValue'] as String?, 'encryptedValue'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemInternalContentHintType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemInternalContentHintType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encryptedValue': encryptedValue,
-    'type': type.toJson(),
-  };
+        'encryptedValue': encryptedValue,
+        'type': type.toJson(),
+      };
 }
 
 class UploadProjectAvatarResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
+
   /// Typed representation of the `UploadProjectAvatarResponseEnvItemContentHint` API schema.
   final UploadProjectAvatarResponseEnvItemContentHint? contentHint;
   final double? createdAt;
@@ -306,11 +414,15 @@ class UploadProjectAvatarResponseEnvItem implements SdkJsonModel {
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
-  final UploadProjectAvatarResponseEnvItemInternalContentHint? internalContentHint;
+  final UploadProjectAvatarResponseEnvItemInternalContentHint?
+      internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final UploadProjectAvatarResponseEnvItemTarget? target;
@@ -318,6 +430,7 @@ class UploadProjectAvatarResponseEnvItem implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final UploadProjectAvatarResponseEnvItemVisibility? visibility;
@@ -396,112 +509,169 @@ class UploadProjectAvatarResponseEnvItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
     Object? vsmValue = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as UploadProjectAvatarResponseEnvItemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as UploadProjectAvatarResponseEnvItemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    ) ? this.internalContentHint : internalContentHint as UploadProjectAvatarResponseEnvItemInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as UploadProjectAvatarResponseEnvItemTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UploadProjectAvatarResponseEnvItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as UploadProjectAvatarResponseEnvItemVisibility?,
-    vsmValue: identical(vsmValue, sdkOmittedValue) ? this.vsmValue : vsmValue as String?,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint as UploadProjectAvatarResponseEnvItemContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as UploadProjectAvatarResponseEnvItemDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint
+                as UploadProjectAvatarResponseEnvItemInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as UploadProjectAvatarResponseEnvItemTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UploadProjectAvatarResponseEnvItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility as UploadProjectAvatarResponseEnvItemVisibility?,
+        vsmValue: identical(vsmValue, sdkOmittedValue)
+            ? this.vsmValue
+            : vsmValue as String?,
+      );
 
-  factory UploadProjectAvatarResponseEnvItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? UploadProjectAvatarResponseEnvItemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? UploadProjectAvatarResponseEnvItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null
-      ? UploadProjectAvatarResponseEnvItemInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? UploadProjectAvatarResponseEnvItemTarget.fromJson(json['target']) : null,
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemType>(
-      json['type'] != null ? UploadProjectAvatarResponseEnvItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? UploadProjectAvatarResponseEnvItemVisibility.fromJson(json['visibility'] as String)
-      : null,
-    vsmValue: json['vsmValue'] as String?,
-  ), json);
+  factory UploadProjectAvatarResponseEnvItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? UploadProjectAvatarResponseEnvItemContentHint.fromJson(
+                    json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? UploadProjectAvatarResponseEnvItemDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? UploadProjectAvatarResponseEnvItemInternalContentHint
+                    .fromJson(
+                        json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? UploadProjectAvatarResponseEnvItemTarget.fromJson(
+                    json['target'])
+                : null,
+            type: sdkRequired<UploadProjectAvatarResponseEnvItemType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? UploadProjectAvatarResponseEnvItemVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+            vsmValue: json['vsmValue'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-    if (vsmValue case final value?) 'vsmValue': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+        if (vsmValue case final value?) 'vsmValue': value,
+      };
 }
 
 class UploadProjectAvatarResponseFeatures implements SdkJsonModel {
@@ -509,28 +679,34 @@ class UploadProjectAvatarResponseFeatures implements SdkJsonModel {
 
   const UploadProjectAvatarResponseFeatures({this.webAnalytics});
 
-  UploadProjectAvatarResponseFeatures Function({
-    UploadProjectAvatarResponseFeaturesWebAnalytics? webAnalytics
-  }) get copyWith => _copyWith;
+  UploadProjectAvatarResponseFeatures Function(
+          {UploadProjectAvatarResponseFeaturesWebAnalytics? webAnalytics})
+      get copyWith => _copyWith;
 
   UploadProjectAvatarResponseFeatures _copyWith(
-    {Object? webAnalytics = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseFeatures(
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as UploadProjectAvatarResponseFeaturesWebAnalytics?,
-  );
+          {Object? webAnalytics = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseFeatures(
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics as UploadProjectAvatarResponseFeaturesWebAnalytics?,
+      );
 
-  factory UploadProjectAvatarResponseFeatures.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseFeatures(
-    webAnalytics: json['webAnalytics'] != null
-      ? UploadProjectAvatarResponseFeaturesWebAnalytics.fromJson(json['webAnalytics'] as bool)
-      : null,
-  ), json);
+  factory UploadProjectAvatarResponseFeatures.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseFeatures(
+            webAnalytics: json['webAnalytics'] != null
+                ? UploadProjectAvatarResponseFeaturesWebAnalytics.fromJson(
+                    json['webAnalytics'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }

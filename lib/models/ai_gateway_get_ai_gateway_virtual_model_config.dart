@@ -11,37 +11,44 @@ sealed class GetAiGatewayVirtualModelConfigResponse extends SdkUnion {
       try {
         final value = AiGatewayVirtualModelConfig.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(value);
+          return GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(
+              value);
         }
       } catch (_) {}
       try {
         final value = AiGatewayVirtualModelConfigList.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAiGatewayVirtualModelConfigResponseList(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetAiGatewayVirtualModelConfigResponseList(value);
+        }
       } catch (_) {}
     }
     try {
       return GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(
-        AiGatewayVirtualModelConfig.fromJson(json as Map<String, dynamic>)
-      );
+          AiGatewayVirtualModelConfig.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetAiGatewayVirtualModelConfigResponseList(
-        AiGatewayVirtualModelConfigList.fromJson(json as Map<String, dynamic>)
-      );
+          AiGatewayVirtualModelConfigList.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetAiGatewayVirtualModelConfigResponse");
+    throw FormatException(
+        "No variant matched for GetAiGatewayVirtualModelConfigResponse");
   }
 }
 
 final class GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig
-  extends GetAiGatewayVirtualModelConfigResponse {
+    extends GetAiGatewayVirtualModelConfigResponse {
   final AiGatewayVirtualModelConfig value;
-  const GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetAiGatewayVirtualModelConfigResponseList extends GetAiGatewayVirtualModelConfigResponse {
+final class GetAiGatewayVirtualModelConfigResponseList
+    extends GetAiGatewayVirtualModelConfigResponse {
   final AiGatewayVirtualModelConfigList value;
   const GetAiGatewayVirtualModelConfigResponseList(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

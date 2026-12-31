@@ -24,11 +24,11 @@ Future<GetCertByIdResponse> getCertById(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCertById',
-          fromJsonRaw: (value) => GetCertByIdResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetCertByIdResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a certificate identified by its certificate ID. Use `teamId` or `slug` to scope the request to a team. The
 /// response object confirms the removal.
@@ -53,7 +53,6 @@ Future<Map<String, dynamic>> removeCert(ClientConfig config,
       .data;
 }
 
-
 /// Lists certificates available to the authenticated user or team. Use `teamId` or `slug` to scope the request to a
 /// team. The response includes certificate details and pagination information.
 ///
@@ -67,11 +66,11 @@ Future<GetCertsResponse> getCerts(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCerts',
-          fromJsonRaw: (value) => GetCertsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetCertsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Issues a new certificate for the common names you provide. Supply `cns` to specify the common names for which the
 /// certificate should be issued. The response includes the certificate identifier, common names, and certificate dates.
@@ -91,11 +90,11 @@ Future<IssueCertResponse> issueCert(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'cns': SdkUtils.optional(cns)},
           operationId: 'issueCert',
-          fromJsonRaw: (value) => IssueCertResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              IssueCertResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads a certificate using its certificate authority, key, and certificate data. Provide `ca`, `key`, and `cert` in
 /// the request body; you can also set `skipValidation` to control certificate validation. The response includes the
@@ -127,7 +126,8 @@ Future<UploadCertResponse> uploadCert(ClientConfig config,
             'skipValidation': SdkUtils.optional(skipValidation)
           },
           operationId: 'uploadCert',
-          fromJsonRaw: (value) => UploadCertResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UploadCertResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

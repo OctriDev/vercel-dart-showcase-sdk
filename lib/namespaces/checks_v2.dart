@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ChecksV2Namespace {
   final ClientConfig _config;
   ChecksV2Namespace(ClientConfig config) : _config = config;
+
   /// Lists the checks configured for a project, with an optional filter for the deployment target that a check blocks.
   /// Use `blocks` to select a target, or omit it to retrieve checks without that filter.
   ///
@@ -246,5 +247,4 @@ class ChecksV2Namespace {
       requestOptions: requestOptions,
     );
   }
-
 }

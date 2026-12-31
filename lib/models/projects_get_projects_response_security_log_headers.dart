@@ -7,24 +7,31 @@ part of 'projects_get.dart';
 sealed class GetProjectsResponseSecurityLogHeaders extends SdkUnion {
   const GetProjectsResponseSecurityLogHeaders();
   factory GetProjectsResponseSecurityLogHeaders.fromJson(Object? json) {
-    if (json is List) { return GetProjectsResponseSecurityLogHeadersList(json.map((item) => item as String).toList()); }
+    if (json is List) {
+      return GetProjectsResponseSecurityLogHeadersList(
+          json.map((item) => item as String).toList());
+    }
     try {
       return GetProjectsResponseSecurityLogHeadersPresetModel(
-        GetProjectsResponseSecurityLogHeadersPreset.fromJson(json as String)
-      );
+          GetProjectsResponseSecurityLogHeadersPreset.fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetProjectsResponseSecurityLogHeaders");
+    throw FormatException(
+        "No variant matched for GetProjectsResponseSecurityLogHeaders");
   }
 }
 
-final class GetProjectsResponseSecurityLogHeadersList extends GetProjectsResponseSecurityLogHeaders {
+final class GetProjectsResponseSecurityLogHeadersList
+    extends GetProjectsResponseSecurityLogHeaders {
   final List<String> value;
   const GetProjectsResponseSecurityLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetProjectsResponseSecurityLogHeadersPresetModel extends GetProjectsResponseSecurityLogHeaders {
+final class GetProjectsResponseSecurityLogHeadersPresetModel
+    extends GetProjectsResponseSecurityLogHeaders {
   final GetProjectsResponseSecurityLogHeadersPreset value;
   const GetProjectsResponseSecurityLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

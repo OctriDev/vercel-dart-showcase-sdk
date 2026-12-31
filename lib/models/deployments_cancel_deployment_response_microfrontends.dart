@@ -4,16 +4,20 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
-class CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse implements SdkJsonModel {
+class CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse
+    implements SdkJsonModel {
   /// The project name of the default app of this deployment's microfrontends group.
   final String defaultAppProjectName;
+
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI.
   final String? defaultRoute;
+
   /// The group of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  final CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp? isDefaultApp;
+  final CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp?
+      isDefaultApp;
 
   const CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse({
     required this.defaultAppProjectName,
@@ -26,7 +30,8 @@ class CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse implements Sdk
     String defaultAppProjectName,
     String? defaultRoute,
     List<String> groupIds,
-    CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp? isDefaultApp,
+    CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp?
+        isDefaultApp,
   }) get copyWith => _copyWith;
 
   CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse _copyWith({
@@ -34,48 +39,71 @@ class CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse implements Sdk
     Object? defaultRoute = sdkOmittedValue,
     Object? groupIds = sdkOmittedValue,
     Object? isDefaultApp = sdkOmittedValue,
-  }) => CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse(
-    defaultAppProjectName: identical(
-      defaultAppProjectName,
-      sdkOmittedValue,
-    ) ? this.defaultAppProjectName : defaultAppProjectName as String,
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<String>,
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    ) ? this.isDefaultApp : isDefaultApp as CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp?,
-  );
+  }) =>
+      CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse(
+        defaultAppProjectName: identical(
+          defaultAppProjectName,
+          sdkOmittedValue,
+        )
+            ? this.defaultAppProjectName
+            : defaultAppProjectName as String,
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+        groupIds: identical(groupIds, sdkOmittedValue)
+            ? this.groupIds
+            : groupIds as List<String>,
+        isDefaultApp: identical(
+          isDefaultApp,
+          sdkOmittedValue,
+        )
+            ? this.isDefaultApp
+            : isDefaultApp
+                as CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp?,
+      );
 
-  factory CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse(
-    defaultAppProjectName: sdkRequired<String>(json['defaultAppProjectName'] as String?, 'defaultAppProjectName'),
-    defaultRoute: json['defaultRoute'] as String?,
-    groupIds: sdkRequired<List<String>>((json['groupIds'] as List?)?.map((e) => e as String).toList(), 'groupIds'),
-    isDefaultApp: json['isDefaultApp'] != null
-      ? CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse(
+            defaultAppProjectName: sdkRequired<String>(
+                json['defaultAppProjectName'] as String?,
+                'defaultAppProjectName'),
+            defaultRoute: json['defaultRoute'] as String?,
+            groupIds: sdkRequired<List<String>>(
+                (json['groupIds'] as List?)?.map((e) => e as String).toList(),
+                'groupIds'),
+            isDefaultApp: json['isDefaultApp'] != null
+                ? CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp
+                    .fromJson(json['isDefaultApp'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultAppProjectName': defaultAppProjectName,
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    'groupIds': groupIds,
-    if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
-  };
+        'defaultAppProjectName': defaultAppProjectName,
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        'groupIds': groupIds,
+        if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
+      };
 }
 
-class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState implements SdkJsonModel {
+class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState
+    implements SdkJsonModel {
   /// The project name of the default app of this deployment's microfrontends group.
   final String defaultAppProjectName;
+
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI.
   final String? defaultRoute;
+
   /// The group of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  final CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp isDefaultApp;
+  final CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+      isDefaultApp;
+
   /// The result of the microfrontends config upload during deployment creation / build. Only set for default app
   /// deployments. The config upload is attempted during deployment create, and then again during the build. If the
   /// config is not in the root directory, or the deployment is prebuilt, the config cannot be uploaded during
@@ -88,7 +116,8 @@ class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState implements 
   /// will be attempted again during the build. - `no_config` - No config was found. Only set once the build has not
   /// found the config in any of the deployment's files. - `undefined` - Legacy deployments, or there was an error
   /// uploading the config during deployment create.
-  final CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState? mfeConfigUploadState;
+  final CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState?
+      mfeConfigUploadState;
 
   const CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState({
     required this.defaultAppProjectName,
@@ -102,8 +131,10 @@ class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState implements 
     String defaultAppProjectName,
     String? defaultRoute,
     List<String> groupIds,
-    CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp isDefaultApp,
-    CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState? mfeConfigUploadState,
+    CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+        isDefaultApp,
+    CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState?
+        mfeConfigUploadState,
   }) get copyWith => _copyWith;
 
   CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState _copyWith({
@@ -112,49 +143,71 @@ class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState implements 
     Object? groupIds = sdkOmittedValue,
     Object? isDefaultApp = sdkOmittedValue,
     Object? mfeConfigUploadState = sdkOmittedValue,
-  }) => CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState(
-    defaultAppProjectName: identical(
-      defaultAppProjectName,
-      sdkOmittedValue,
-    ) ? this.defaultAppProjectName : defaultAppProjectName as String,
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<String>,
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    ) ? this.isDefaultApp : isDefaultApp as CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp,
-    mfeConfigUploadState: identical(
-      mfeConfigUploadState,
-      sdkOmittedValue,
-    )
-      ? this.mfeConfigUploadState
-      : mfeConfigUploadState as CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState?,
-  );
+  }) =>
+      CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState(
+        defaultAppProjectName: identical(
+          defaultAppProjectName,
+          sdkOmittedValue,
+        )
+            ? this.defaultAppProjectName
+            : defaultAppProjectName as String,
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+        groupIds: identical(groupIds, sdkOmittedValue)
+            ? this.groupIds
+            : groupIds as List<String>,
+        isDefaultApp: identical(
+          isDefaultApp,
+          sdkOmittedValue,
+        )
+            ? this.isDefaultApp
+            : isDefaultApp
+                as CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp,
+        mfeConfigUploadState: identical(
+          mfeConfigUploadState,
+          sdkOmittedValue,
+        )
+            ? this.mfeConfigUploadState
+            : mfeConfigUploadState
+                as CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState?,
+      );
 
-  factory CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState(
-    defaultAppProjectName: sdkRequired<String>(json['defaultAppProjectName'] as String?, 'defaultAppProjectName'),
-    defaultRoute: json['defaultRoute'] as String?,
-    groupIds: sdkRequired<List<String>>((json['groupIds'] as List?)?.map((e) => e as String).toList(), 'groupIds'),
-    isDefaultApp: sdkRequired<CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp>(
-      json['isDefaultApp'] != null
-        ? CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-        : null,
-      'isDefaultApp',
-    ),
-    mfeConfigUploadState: json['mfeConfigUploadState'] != null
-      ? CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState.fromJson(json['mfeConfigUploadState'] as String)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState(
+            defaultAppProjectName: sdkRequired<String>(
+                json['defaultAppProjectName'] as String?,
+                'defaultAppProjectName'),
+            defaultRoute: json['defaultRoute'] as String?,
+            groupIds: sdkRequired<List<String>>(
+                (json['groupIds'] as List?)?.map((e) => e as String).toList(),
+                'groupIds'),
+            isDefaultApp: sdkRequired<
+                CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp>(
+              json['isDefaultApp'] != null
+                  ? CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+                      .fromJson(json['isDefaultApp'] as bool)
+                  : null,
+              'isDefaultApp',
+            ),
+            mfeConfigUploadState: json['mfeConfigUploadState'] != null
+                ? CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+                    .fromJson(json['mfeConfigUploadState'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultAppProjectName': defaultAppProjectName,
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    'groupIds': groupIds,
-    'isDefaultApp': isDefaultApp.toJson(),
-    if (mfeConfigUploadState case final value?) 'mfeConfigUploadState': value.toJson(),
-  };
+        'defaultAppProjectName': defaultAppProjectName,
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        'groupIds': groupIds,
+        'isDefaultApp': isDefaultApp.toJson(),
+        if (mfeConfigUploadState case final value?)
+          'mfeConfigUploadState': value.toJson(),
+      };
 }
 
 sealed class CancelDeploymentResponseMicrofrontends extends SdkUnion {
@@ -162,42 +215,53 @@ sealed class CancelDeploymentResponseMicrofrontends extends SdkUnion {
   factory CancelDeploymentResponseMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse.fromJson(json);
+        final value =
+            CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel(value);
+          return CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState.fromJson(json);
+        final value =
+            CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel(value);
+          return CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel(
-        CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel(
-        CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CancelDeploymentResponseMicrofrontends");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseMicrofrontends");
   }
 }
 
 final class CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel
-  extends CancelDeploymentResponseMicrofrontends {
+    extends CancelDeploymentResponseMicrofrontends {
   final CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse value;
-  const CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel
-  extends CancelDeploymentResponseMicrofrontends {
+    extends CancelDeploymentResponseMicrofrontends {
   final CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState value;
-  const CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

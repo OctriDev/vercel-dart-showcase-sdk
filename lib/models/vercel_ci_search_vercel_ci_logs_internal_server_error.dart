@@ -8,32 +8,41 @@ part of 'vercel_ci_search.dart';
 class SearchVercelCiLogsInternalServerErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const SearchVercelCiLogsInternalServerErrorError({required this.code, required this.message});
+  const SearchVercelCiLogsInternalServerErrorError(
+      {required this.code, required this.message});
 
-  SearchVercelCiLogsInternalServerErrorError Function({String code, String message}) get copyWith => _copyWith;
+  SearchVercelCiLogsInternalServerErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   SearchVercelCiLogsInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => SearchVercelCiLogsInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      SearchVercelCiLogsInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory SearchVercelCiLogsInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchVercelCiLogsInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory SearchVercelCiLogsInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchVercelCiLogsInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `SearchVercelCiLogsInternalServerError` API schema.
@@ -43,28 +52,34 @@ class SearchVercelCiLogsInternalServerError implements SdkJsonModel {
 
   const SearchVercelCiLogsInternalServerError({required this.error});
 
-  SearchVercelCiLogsInternalServerError Function({
-    SearchVercelCiLogsInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  SearchVercelCiLogsInternalServerError Function(
+          {SearchVercelCiLogsInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   SearchVercelCiLogsInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => SearchVercelCiLogsInternalServerError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as SearchVercelCiLogsInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      SearchVercelCiLogsInternalServerError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as SearchVercelCiLogsInternalServerErrorError,
+      );
 
-  factory SearchVercelCiLogsInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchVercelCiLogsInternalServerError(
-    error: sdkRequired<SearchVercelCiLogsInternalServerErrorError>(
-      json['error'] != null
-        ? SearchVercelCiLogsInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory SearchVercelCiLogsInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchVercelCiLogsInternalServerError(
+            error: sdkRequired<SearchVercelCiLogsInternalServerErrorError>(
+              json['error'] != null
+                  ? SearchVercelCiLogsInternalServerErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

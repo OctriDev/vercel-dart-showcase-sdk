@@ -4,14 +4,17 @@
 part of 'microfrontends.dart';
 
 // microfrontends domain models
-class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp
+    implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
   final String? clientId;
+
   /// The internal ID of the Vercel App backing this principal.
   final String id;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp({this.clientId, required this.id});
+  const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp(
+      {this.clientId, required this.id});
 
   GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp Function({
     String? clientId,
@@ -21,32 +24,40 @@ class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp implement
   GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp _copyWith({
     Object? clientId = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp(
-    clientId: json['clientId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp(
+            clientId: json['clientId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    'id': id,
-  };
+        if (clientId case final value?) 'clientId': value,
+        'id': id,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
 /// the ACL layer may inspect to evaluate scope restrictions. This is NOT for impersonation or token-exchange provenance
 /// — those live on `auth.token`, not on the principal.
-class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp
+    implements SdkJsonModel {
   final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp app;
   final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType type;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp({required this.app, required this.type});
+  const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp(
+      {required this.app, required this.type});
 
   GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp Function({
     GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp app,
@@ -56,41 +67,56 @@ class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp implements S
   GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp _copyWith({
     Object? app = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp(
-    app: identical(
-      app,
-      sdkOmittedValue,
-    ) ? this.app : app as GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp(
+        app: identical(
+          app,
+          sdkOmittedValue,
+        )
+            ? this.app
+            : app
+                as GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp(
-    app: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp>(
-      json['app'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp.fromJson(json['app'] as Map<String, dynamic>)
-        : null,
-      'app',
-    ),
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp(
+            app: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp>(
+              json['app'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp
+                      .fromJson(json['app'] as Map<String, dynamic>)
+                  : null,
+              'app',
+            ),
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'app': app.toJson(),
-    'type': type.toJson(),
-  };
+        'app': app.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration
+    implements SdkJsonModel {
   final String configurationId;
   final String integrationId;
 
@@ -99,130 +125,174 @@ class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationInteg
     required this.integrationId,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration Function({
+  GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration
+      Function({
     String configurationId,
     String integrationId,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration
+      _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration(
+            configurationId: identical(configurationId, sdkOmittedValue)
+                ? this.configurationId
+                : configurationId as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'integrationId': integrationId,
-  };
+        'configurationId': configurationId,
+        'integrationId': integrationId,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
 /// the ACL layer may inspect to evaluate scope restrictions. This is NOT for impersonation or token-exchange provenance
 /// — those live on `auth.token`, not on the principal.
-class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration integration;
-  final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType type;
+class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration
+      integration;
+  final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType
+      type;
 
   const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration({
     required this.integration,
     required this.type,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration Function({
-    GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration integration,
-    GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType type,
+  GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration
+      Function({
+    GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration
+        integration,
+    GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType
+        type,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration
+      _copyWith({
     Object? integration = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration(
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    )
-      ? this.integration
-      : integration as GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration(
+            integration: identical(
+              integration,
+              sdkOmittedValue,
+            )
+                ? this.integration
+                : integration
+                    as GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration(
-    integration: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration>(
-      json['integration'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration(
+            integration: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration>(
+              json['integration'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationIntegration
+                      .fromJson(json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integration': integration.toJson(),
-    'type': type.toJson(),
-  };
+        'integration': integration.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-sealed class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia();
-  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp.fromJson(json);
+        final value =
+            GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel(value);
+          return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration.fromJson(json);
+        final value =
+            GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel(value);
+          return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel(
-        GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel(
-        GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia");
+    throw FormatException(
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia {
+    extends GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia {
   final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp value;
-  const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia {
-  final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration value;
-  const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia {
+  final GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

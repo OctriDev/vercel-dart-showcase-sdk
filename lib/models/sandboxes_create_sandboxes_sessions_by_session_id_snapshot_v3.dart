@@ -4,17 +4,25 @@
 part of 'sandboxes_create.dart';
 
 // sandboxes_create domain models
-sealed class CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration extends SdkUnion {
+sealed class CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration
+    extends SdkUnion {
   const CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration();
-  factory CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration.fromJson(Object? json) {
-    if (json is num) { return CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpirationInt(json.toInt()); }
-    throw FormatException("No variant matched for CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration");
+  factory CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration.fromJson(
+      Object? json) {
+    if (json is num) {
+      return CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpirationInt(
+          json.toInt());
+    }
+    throw FormatException(
+        "No variant matched for CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration");
   }
 }
 
 final class CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpirationInt
-  extends CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration {
+    extends CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpiration {
   final int value;
-  const CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpirationInt(this.value);
-  @override Object? toJson() => value;
+  const CreateSandboxesSessionsBySessionIdSnapshotV3BodyExpirationInt(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

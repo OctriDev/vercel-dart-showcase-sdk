@@ -38,11 +38,11 @@ Future<CreateWebhookResponse> createWebhook(ClientConfig config,
             'projectIds': SdkUtils.optional(projectIds)
           },
           operationId: 'createWebhook',
-          fromJsonRaw: (value) => CreateWebhookResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateWebhookResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists webhooks, optionally scoped to a project. Use `projectId` to retrieve webhooks associated with a specific
 /// project; omit it to list webhooks without that project filter. The project identifier must match the documented
@@ -70,7 +70,6 @@ Future<GetWebhooksResponse> getWebhooks(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a webhook by its identifier. Use `teamId` or `slug` to specify the team context for the request. The
 /// response includes the webhook URL, subscribed events, associated project IDs, and timestamps.
 ///
@@ -88,11 +87,11 @@ Future<GetWebhookResponse> getWebhook(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getWebhook',
-          fromJsonRaw: (value) => GetWebhookResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetWebhookResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a webhook by its identifier. Use `teamId` or `slug` to specify the team context for the request. The
 /// operation returns no response body when the deletion succeeds.

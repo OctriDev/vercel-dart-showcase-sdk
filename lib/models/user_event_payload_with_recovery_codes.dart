@@ -8,14 +8,19 @@ part of 'user.dart';
 class UserEventPayloadWithRecoveryCodes implements SdkJsonModel {
   /// Optional `string` value serialized in the `actorId` wire field.
   final String? actorId;
+
   /// Human-readable admin who performed the removal.
   final String? actorName;
+
   /// Optional enumerated value serialized in the `actorType` wire field.
   final UserEventPayloadWithRecoveryCodesActorType? actorType;
+
   /// Optional `string` value serialized in the `reason` wire field.
   final String? reason;
+
   /// Required `number` value serialized in the `recoveryCodes` wire field.
   final double recoveryCodes;
+
   /// Required enumerated value serialized in the `totp` wire field.
   final UserEventPayloadWithRecoveryCodesTotp totp;
 
@@ -44,86 +49,123 @@ class UserEventPayloadWithRecoveryCodes implements SdkJsonModel {
     Object? reason = sdkOmittedValue,
     Object? recoveryCodes = sdkOmittedValue,
     Object? totp = sdkOmittedValue,
-  }) => UserEventPayloadWithRecoveryCodes(
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String?,
-    actorName: identical(actorName, sdkOmittedValue) ? this.actorName : actorName as String?,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    ) ? this.actorType : actorType as UserEventPayloadWithRecoveryCodesActorType?,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-    recoveryCodes: identical(recoveryCodes, sdkOmittedValue) ? this.recoveryCodes : recoveryCodes as double,
-    totp: identical(totp, sdkOmittedValue) ? this.totp : totp as UserEventPayloadWithRecoveryCodesTotp,
-  );
+  }) =>
+      UserEventPayloadWithRecoveryCodes(
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String?,
+        actorName: identical(actorName, sdkOmittedValue)
+            ? this.actorName
+            : actorName as String?,
+        actorType: identical(
+          actorType,
+          sdkOmittedValue,
+        )
+            ? this.actorType
+            : actorType as UserEventPayloadWithRecoveryCodesActorType?,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+        recoveryCodes: identical(recoveryCodes, sdkOmittedValue)
+            ? this.recoveryCodes
+            : recoveryCodes as double,
+        totp: identical(totp, sdkOmittedValue)
+            ? this.totp
+            : totp as UserEventPayloadWithRecoveryCodesTotp,
+      );
 
-  factory UserEventPayloadWithRecoveryCodes.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRecoveryCodes(
-    actorId: json['actorId'] as String?,
-    actorName: json['actorName'] as String?,
-    actorType: json['actorType'] != null
-      ? UserEventPayloadWithRecoveryCodesActorType.fromJson(json['actorType'] as String)
-      : null,
-    reason: json['reason'] as String?,
-    recoveryCodes: sdkRequired<double>((json['recoveryCodes'] as num?)?.toDouble(), 'recoveryCodes'),
-    totp: sdkRequired<UserEventPayloadWithRecoveryCodesTotp>(
-      json['totp'] != null ? UserEventPayloadWithRecoveryCodesTotp.fromJson(json['totp'] as bool) : null,
-      'totp',
-    ),
-  ), json);
+  factory UserEventPayloadWithRecoveryCodes.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRecoveryCodes(
+            actorId: json['actorId'] as String?,
+            actorName: json['actorName'] as String?,
+            actorType: json['actorType'] != null
+                ? UserEventPayloadWithRecoveryCodesActorType.fromJson(
+                    json['actorType'] as String)
+                : null,
+            reason: json['reason'] as String?,
+            recoveryCodes: sdkRequired<double>(
+                (json['recoveryCodes'] as num?)?.toDouble(), 'recoveryCodes'),
+            totp: sdkRequired<UserEventPayloadWithRecoveryCodesTotp>(
+              json['totp'] != null
+                  ? UserEventPayloadWithRecoveryCodesTotp.fromJson(
+                      json['totp'] as bool)
+                  : null,
+              'totp',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (actorId case final value?) 'actorId': value,
-    if (actorName case final value?) 'actorName': value,
-    if (actorType case final value?) 'actorType': value.toJson(),
-    if (reason case final value?) 'reason': value,
-    'recoveryCodes': recoveryCodes,
-    'totp': totp.toJson(),
-  };
+        if (actorId case final value?) 'actorId': value,
+        if (actorName case final value?) 'actorName': value,
+        if (actorType case final value?) 'actorType': value.toJson(),
+        if (reason case final value?) 'reason': value,
+        'recoveryCodes': recoveryCodes,
+        'totp': totp.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyUsernameAndDeletedAt implements SdkJsonModel {
   /// Optional `number` value serialized in the `deletedAt` wire field.
   final double? deletedAt;
+
   /// Required `string` value serialized in the `username` wire field.
   final String username;
 
-  const UserEventPayloadWithOnlyUsernameAndDeletedAt({this.deletedAt, required this.username});
+  const UserEventPayloadWithOnlyUsernameAndDeletedAt(
+      {this.deletedAt, required this.username});
 
-  UserEventPayloadWithOnlyUsernameAndDeletedAt Function({double? deletedAt, String username}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyUsernameAndDeletedAt Function(
+      {double? deletedAt, String username}) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyUsernameAndDeletedAt _copyWith({
     Object? deletedAt = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyUsernameAndDeletedAt(
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyUsernameAndDeletedAt(
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UserEventPayloadWithOnlyUsernameAndDeletedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyUsernameAndDeletedAt(
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UserEventPayloadWithOnlyUsernameAndDeletedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyUsernameAndDeletedAt(
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deletedAt case final value?) 'deletedAt': value,
-    'username': username,
-  };
+        if (deletedAt case final value?) 'deletedAt': value,
+        'username': username,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadAdminWithDeletedAt implements SdkJsonModel {
   /// Optional `number` value serialized in the `deletedAt` wire field.
   final double? deletedAt;
+
   /// Required `string` value serialized in the `username` wire field.
   final String username;
+
   /// Okta user id.
   final String actorId;
+
   /// Optional `string` value serialized in the `actorName` wire field.
   final String? actorName;
+
   /// Required enumerated value serialized in the `actorType` wire field.
   final UserEventPayloadAdminWithDeletedAtActorType actorType;
 
@@ -149,39 +191,55 @@ class UserEventPayloadAdminWithDeletedAt implements SdkJsonModel {
     Object? actorId = sdkOmittedValue,
     Object? actorName = sdkOmittedValue,
     Object? actorType = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithDeletedAt(
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String,
-    actorName: identical(actorName, sdkOmittedValue) ? this.actorName : actorName as String?,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    ) ? this.actorType : actorType as UserEventPayloadAdminWithDeletedAtActorType,
-  );
+  }) =>
+      UserEventPayloadAdminWithDeletedAt(
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String,
+        actorName: identical(actorName, sdkOmittedValue)
+            ? this.actorName
+            : actorName as String?,
+        actorType: identical(
+          actorType,
+          sdkOmittedValue,
+        )
+            ? this.actorType
+            : actorType as UserEventPayloadAdminWithDeletedAtActorType,
+      );
 
-  factory UserEventPayloadAdminWithDeletedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithDeletedAt(
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-    actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
-    actorName: json['actorName'] as String?,
-    actorType: sdkRequired<UserEventPayloadAdminWithDeletedAtActorType>(
-      json['actorType'] != null
-        ? UserEventPayloadAdminWithDeletedAtActorType.fromJson(json['actorType'] as String)
-        : null,
-      'actorType',
-    ),
-  ), json);
+  factory UserEventPayloadAdminWithDeletedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithDeletedAt(
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+            actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
+            actorName: json['actorName'] as String?,
+            actorType: sdkRequired<UserEventPayloadAdminWithDeletedAtActorType>(
+              json['actorType'] != null
+                  ? UserEventPayloadAdminWithDeletedAtActorType.fromJson(
+                      json['actorType'] as String)
+                  : null,
+              'actorType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deletedAt case final value?) 'deletedAt': value,
-    'username': username,
-    'actorId': actorId,
-    if (actorName case final value?) 'actorName': value,
-    'actorType': actorType.toJson(),
-  };
+        if (deletedAt case final value?) 'deletedAt': value,
+        'username': username,
+        'actorId': actorId,
+        if (actorName case final value?) 'actorName': value,
+        'actorType': actorType.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -191,21 +249,30 @@ class UserEventPayloadWithOnlyUsername implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyUsername({required this.username});
 
-  UserEventPayloadWithOnlyUsername Function({String username}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyUsername Function({String username}) get copyWith =>
+      _copyWith;
 
-  UserEventPayloadWithOnlyUsername _copyWith({Object? username = sdkOmittedValue}) => UserEventPayloadWithOnlyUsername(
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  UserEventPayloadWithOnlyUsername _copyWith(
+          {Object? username = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyUsername(
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UserEventPayloadWithOnlyUsername.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyUsername(
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UserEventPayloadWithOnlyUsername.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyUsername(
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'username': username,
-  };
+        'username': username,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -215,63 +282,85 @@ class UserEventPayloadWithOnlyTeamNameAndTeamName implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyTeamNameAndTeamName({required this.teamName});
 
-  UserEventPayloadWithOnlyTeamNameAndTeamName Function({String teamName}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyTeamNameAndTeamName Function({String teamName})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyTeamNameAndTeamName _copyWith(
-    {Object? teamName = sdkOmittedValue}
-  ) => UserEventPayloadWithOnlyTeamNameAndTeamName(
-    teamName: identical(teamName, sdkOmittedValue) ? this.teamName : teamName as String,
-  );
+          {Object? teamName = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyTeamNameAndTeamName(
+        teamName: identical(teamName, sdkOmittedValue)
+            ? this.teamName
+            : teamName as String,
+      );
 
-  factory UserEventPayloadWithOnlyTeamNameAndTeamName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyTeamNameAndTeamName(
-    teamName: sdkRequired<String>(json['teamName'] as String?, 'teamName'),
-  ), json);
+  factory UserEventPayloadWithOnlyTeamNameAndTeamName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyTeamNameAndTeamName(
+            teamName:
+                sdkRequired<String>(json['teamName'] as String?, 'teamName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'teamName': teamName,
-  };
+        'teamName': teamName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyTeamIdAndTeamName implements SdkJsonModel {
   /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
+
   /// Required `string` value serialized in the `teamName` wire field.
   final String teamName;
 
-  const UserEventPayloadWithOnlyTeamIdAndTeamName({required this.teamId, required this.teamName});
+  const UserEventPayloadWithOnlyTeamIdAndTeamName(
+      {required this.teamId, required this.teamName});
 
-  UserEventPayloadWithOnlyTeamIdAndTeamName Function({String teamId, String teamName}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyTeamIdAndTeamName Function(
+      {String teamId, String teamName}) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyTeamIdAndTeamName _copyWith({
     Object? teamId = sdkOmittedValue,
     Object? teamName = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyTeamIdAndTeamName(
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    teamName: identical(teamName, sdkOmittedValue) ? this.teamName : teamName as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyTeamIdAndTeamName(
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        teamName: identical(teamName, sdkOmittedValue)
+            ? this.teamName
+            : teamName as String,
+      );
 
-  factory UserEventPayloadWithOnlyTeamIdAndTeamName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyTeamIdAndTeamName(
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    teamName: sdkRequired<String>(json['teamName'] as String?, 'teamName'),
-  ), json);
+  factory UserEventPayloadWithOnlyTeamIdAndTeamName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyTeamIdAndTeamName(
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            teamName:
+                sdkRequired<String>(json['teamName'] as String?, 'teamName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'teamId': teamId,
-    'teamName': teamName,
-  };
+        'teamId': teamId,
+        'teamName': teamName,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented implements SdkJsonModel {
+class UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `actorId` wire field.
   final String actorId;
+
   /// Required enumerated value serialized in the `actorType` wire field.
-  final UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType actorType;
+  final UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType
+      actorType;
+
   /// Optional `string` value serialized in the `reason` wire field.
   final String? reason;
 
@@ -281,55 +370,71 @@ class UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevente
     this.reason,
   });
 
-  UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented Function({
+  UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented
+      Function({
     String actorId,
-    UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType actorType,
+    UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType
+        actorType,
     String? reason,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented _copyWith({
+  UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented
+      _copyWith({
     Object? actorId = sdkOmittedValue,
     Object? actorType = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented(
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    )
-      ? this.actorType
-      : actorType as UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-  );
+  }) =>
+          UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented(
+            actorId: identical(actorId, sdkOmittedValue)
+                ? this.actorId
+                : actorId as String,
+            actorType: identical(
+              actorType,
+              sdkOmittedValue,
+            )
+                ? this.actorType
+                : actorType
+                    as UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String?,
+          );
 
-  factory UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented(
-    actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
-    actorType: sdkRequired<UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType>(
-      json['actorType'] != null
-        ? UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType.fromJson(json['actorType'] as String)
-        : null,
-      'actorType',
-    ),
-    reason: json['reason'] as String?,
-  ), json);
+  factory UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented(
+            actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
+            actorType: sdkRequired<
+                UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType>(
+              json['actorType'] != null
+                  ? UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType
+                      .fromJson(json['actorType'] as String)
+                  : null,
+              'actorType',
+            ),
+            reason: json['reason'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'actorId': actorId,
-    'actorType': actorType.toJson(),
-    if (reason case final value?) 'reason': value,
-  };
+        'actorId': actorId,
+        'actorType': actorType.toJson(),
+        if (reason case final value?) 'reason': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadAdminWithOnlyActorIdAndActorType implements SdkJsonModel {
   /// Required `string` value serialized in the `actorId` wire field.
   final String actorId;
+
   /// Required enumerated value serialized in the `actorType` wire field.
   final UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType actorType;
 
-  const UserEventPayloadAdminWithOnlyActorIdAndActorType({required this.actorId, required this.actorType});
+  const UserEventPayloadAdminWithOnlyActorIdAndActorType(
+      {required this.actorId, required this.actorType});
 
   UserEventPayloadAdminWithOnlyActorIdAndActorType Function({
     String actorId,
@@ -339,42 +444,56 @@ class UserEventPayloadAdminWithOnlyActorIdAndActorType implements SdkJsonModel {
   UserEventPayloadAdminWithOnlyActorIdAndActorType _copyWith({
     Object? actorId = sdkOmittedValue,
     Object? actorType = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithOnlyActorIdAndActorType(
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    ) ? this.actorType : actorType as UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType,
-  );
+  }) =>
+      UserEventPayloadAdminWithOnlyActorIdAndActorType(
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String,
+        actorType: identical(
+          actorType,
+          sdkOmittedValue,
+        )
+            ? this.actorType
+            : actorType
+                as UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType,
+      );
 
-  factory UserEventPayloadAdminWithOnlyActorIdAndActorType.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithOnlyActorIdAndActorType(
-    actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
-    actorType: sdkRequired<UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType>(
-      json['actorType'] != null
-        ? UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType.fromJson(json['actorType'] as String)
-        : null,
-      'actorType',
-    ),
-  ), json);
+  factory UserEventPayloadAdminWithOnlyActorIdAndActorType.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithOnlyActorIdAndActorType(
+            actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
+            actorType: sdkRequired<
+                UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType>(
+              json['actorType'] != null
+                  ? UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType
+                      .fromJson(json['actorType'] as String)
+                  : null,
+              'actorType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'actorId': actorId,
-    'actorType': actorType.toJson(),
-  };
+        'actorId': actorId,
+        'actorType': actorType.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadAdminWithEnabled implements SdkJsonModel {
   /// Required `string` value serialized in the `actorId` wire field.
   final String actorId;
+
   /// Required enumerated value serialized in the `actorType` wire field.
   final UserEventPayloadAdminWithEnabledActorType actorType;
+
   /// Required enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadAdminWithEnabledEnabled enabled;
 
-  const UserEventPayloadAdminWithEnabled({required this.actorId, required this.actorType, required this.enabled});
+  const UserEventPayloadAdminWithEnabled(
+      {required this.actorId, required this.actorType, required this.enabled});
 
   UserEventPayloadAdminWithEnabled Function({
     String actorId,
@@ -386,34 +505,48 @@ class UserEventPayloadAdminWithEnabled implements SdkJsonModel {
     Object? actorId = sdkOmittedValue,
     Object? actorType = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithEnabled(
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    ) ? this.actorType : actorType as UserEventPayloadAdminWithEnabledActorType,
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as UserEventPayloadAdminWithEnabledEnabled,
-  );
+  }) =>
+      UserEventPayloadAdminWithEnabled(
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String,
+        actorType: identical(
+          actorType,
+          sdkOmittedValue,
+        )
+            ? this.actorType
+            : actorType as UserEventPayloadAdminWithEnabledActorType,
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as UserEventPayloadAdminWithEnabledEnabled,
+      );
 
-  factory UserEventPayloadAdminWithEnabled.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithEnabled(
-    actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
-    actorType: sdkRequired<UserEventPayloadAdminWithEnabledActorType>(
-      json['actorType'] != null
-        ? UserEventPayloadAdminWithEnabledActorType.fromJson(json['actorType'] as String)
-        : null,
-      'actorType',
-    ),
-    enabled: sdkRequired<UserEventPayloadAdminWithEnabledEnabled>(
-      json['enabled'] != null ? UserEventPayloadAdminWithEnabledEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-  ), json);
+  factory UserEventPayloadAdminWithEnabled.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithEnabled(
+            actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
+            actorType: sdkRequired<UserEventPayloadAdminWithEnabledActorType>(
+              json['actorType'] != null
+                  ? UserEventPayloadAdminWithEnabledActorType.fromJson(
+                      json['actorType'] as String)
+                  : null,
+              'actorType',
+            ),
+            enabled: sdkRequired<UserEventPayloadAdminWithEnabledEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadAdminWithEnabledEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'actorId': actorId,
-    'actorType': actorType.toJson(),
-    'enabled': enabled.toJson(),
-  };
+        'actorId': actorId,
+        'actorType': actorType.toJson(),
+        'enabled': enabled.toJson(),
+      };
 }

@@ -5,296 +5,338 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetProjectsResponseTargetsValueReadySubstate {
-
   final String value;
 
   const GetProjectsResponseTargetsValueReadySubstate._(this.value);
 
   factory GetProjectsResponseTargetsValueReadySubstate.fromJson(String value) =>
-    GetProjectsResponseTargetsValueReadySubstate._(value);
+      GetProjectsResponseTargetsValueReadySubstate._(value);
 
-  static const promoted = GetProjectsResponseTargetsValueReadySubstate._('PROMOTED');
-  static const rolling = GetProjectsResponseTargetsValueReadySubstate._('ROLLING');
-  static const staged = GetProjectsResponseTargetsValueReadySubstate._('STAGED');
+  static const promoted =
+      GetProjectsResponseTargetsValueReadySubstate._('PROMOTED');
+  static const rolling =
+      GetProjectsResponseTargetsValueReadySubstate._('ROLLING');
+  static const staged =
+      GetProjectsResponseTargetsValueReadySubstate._('STAGED');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseTargetsValueReadySubstate && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueReadySubstate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValueType {
-
   final String value;
 
   const GetProjectsResponseTargetsValueType._(this.value);
 
-  factory GetProjectsResponseTargetsValueType.fromJson(String value) => GetProjectsResponseTargetsValueType._(value);
+  factory GetProjectsResponseTargetsValueType.fromJson(String value) =>
+      GetProjectsResponseTargetsValueType._(value);
 
   static const lambdas = GetProjectsResponseTargetsValueType._('LAMBDAS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseTargetsValueType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValueWithCache {
-
   final bool value;
 
   const GetProjectsResponseTargetsValueWithCache._(this.value);
 
   factory GetProjectsResponseTargetsValueWithCache.fromJson(bool value) =>
-    GetProjectsResponseTargetsValueWithCache._(value);
+      GetProjectsResponseTargetsValueWithCache._(value);
 
   static const false_ = GetProjectsResponseTargetsValueWithCache._(false);
   static const true_ = GetProjectsResponseTargetsValueWithCache._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseTargetsValueWithCache && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueWithCache && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTier {
-
   final String value;
 
   const GetProjectsResponseTier._(this.value);
 
-  factory GetProjectsResponseTier.fromJson(String value) => GetProjectsResponseTier._(value);
+  factory GetProjectsResponseTier.fromJson(String value) =>
+      GetProjectsResponseTier._(value);
 
   static const priority = GetProjectsResponseTier._('priority');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseTier && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTier && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Which tracing destination this rule applies to. `internal` is the hidden Vercel production-tracing drain (internal
 /// delivery); `external` is any customer-configured drain. Derived from the owning drain's delivery type when project
 /// tracing is computed; absent on configs persisted before this field existed.
 final class GetProjectsResponseTracingSamplingRulesItemDestination {
-
   final String value;
 
   const GetProjectsResponseTracingSamplingRulesItemDestination._(this.value);
 
-  factory GetProjectsResponseTracingSamplingRulesItemDestination.fromJson(String value) =>
-    GetProjectsResponseTracingSamplingRulesItemDestination._(value);
+  factory GetProjectsResponseTracingSamplingRulesItemDestination.fromJson(
+          String value) =>
+      GetProjectsResponseTracingSamplingRulesItemDestination._(value);
 
-  static const external_ = GetProjectsResponseTracingSamplingRulesItemDestination._('external');
-  static const internal = GetProjectsResponseTracingSamplingRulesItemDestination._('internal');
+  static const external_ =
+      GetProjectsResponseTracingSamplingRulesItemDestination._('external');
+  static const internal =
+      GetProjectsResponseTracingSamplingRulesItemDestination._('internal');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTracingSamplingRulesItemDestination && other.value == value;
+      other is GetProjectsResponseTracingSamplingRulesItemDestination &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTracingSamplingRulesItemEnv {
-
   final String value;
 
   const GetProjectsResponseTracingSamplingRulesItemEnv._(this.value);
 
-  factory GetProjectsResponseTracingSamplingRulesItemEnv.fromJson(String value) =>
-    GetProjectsResponseTracingSamplingRulesItemEnv._(value);
+  factory GetProjectsResponseTracingSamplingRulesItemEnv.fromJson(
+          String value) =>
+      GetProjectsResponseTracingSamplingRulesItemEnv._(value);
 
-  static const preview = GetProjectsResponseTracingSamplingRulesItemEnv._('preview');
-  static const production = GetProjectsResponseTracingSamplingRulesItemEnv._('production');
+  static const preview =
+      GetProjectsResponseTracingSamplingRulesItemEnv._('preview');
+  static const production =
+      GetProjectsResponseTracingSamplingRulesItemEnv._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseTracingSamplingRulesItemEnv && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTracingSamplingRulesItemEnv &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Allow same-team Vercel CI access to preview and production deployments built from the CI run's repository, using the
 /// deployment source rather than the current project repository link. Defaults to enabled when not stored; omitted or
 /// null Trusted Sources updates preserve the stored value.
 final class GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository {
-
   final bool value;
 
-  const GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository._(this.value);
+  const GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository._(
+      this.value);
 
-  factory GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository.fromJson(bool value) =>
-    GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository._(value);
+  factory GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository.fromJson(
+          bool value) =>
+      GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository._(value);
 
-  static const false_ = GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository._(false);
-  static const true_ = GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository._(true);
+  static const false_ =
+      GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository._(false);
+  static const true_ =
+      GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository && other.value == value;
+      other is GetProjectsResponseTrustedSourcesEnableVercelCiSameRepository &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Billing mode. Always 'flat' for flat-rate projects.
 final class GetProjectsResponseUsageStatusKind {
-
   final String value;
 
   const GetProjectsResponseUsageStatusKind._(this.value);
 
-  factory GetProjectsResponseUsageStatusKind.fromJson(String value) => GetProjectsResponseUsageStatusKind._(value);
+  factory GetProjectsResponseUsageStatusKind.fromJson(String value) =>
+      GetProjectsResponseUsageStatusKind._(value);
 
   static const flat = GetProjectsResponseUsageStatusKind._('flat');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseUsageStatusKind && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseUsageStatusKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Synced from `team.billing.usageStatus.throttled`. When `true`, the team has throttled all of its projects regardless
 /// of `throttled`. The effective throttle the CDN enforces is `throttled || teamThrottled`.
 final class GetProjectsResponseUsageStatusTeamThrottled {
-
   final bool value;
 
   const GetProjectsResponseUsageStatusTeamThrottled._(this.value);
 
   factory GetProjectsResponseUsageStatusTeamThrottled.fromJson(bool value) =>
-    GetProjectsResponseUsageStatusTeamThrottled._(value);
+      GetProjectsResponseUsageStatusTeamThrottled._(value);
 
   static const false_ = GetProjectsResponseUsageStatusTeamThrottled._(false);
   static const true_ = GetProjectsResponseUsageStatusTeamThrottled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseUsageStatusTeamThrottled && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseUsageStatusTeamThrottled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Per-project throttle, set explicitly for this project (e.g. via the per-project Flat Rate CDN endpoint).
 final class GetProjectsResponseUsageStatusThrottled {
-
   final bool value;
 
   const GetProjectsResponseUsageStatusThrottled._(this.value);
 
   factory GetProjectsResponseUsageStatusThrottled.fromJson(bool value) =>
-    GetProjectsResponseUsageStatusThrottled._(value);
+      GetProjectsResponseUsageStatusThrottled._(value);
 
   static const false_ = GetProjectsResponseUsageStatusThrottled._(false);
   static const true_ = GetProjectsResponseUsageStatusThrottled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseUsageStatusThrottled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseUsageStatusThrottled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseV0 {
-
   final bool value;
 
   const GetProjectsResponseV0._(this.value);
 
-  factory GetProjectsResponseV0.fromJson(bool value) => GetProjectsResponseV0._(value);
+  factory GetProjectsResponseV0.fromJson(bool value) =>
+      GetProjectsResponseV0._(value);
 
   static const false_ = GetProjectsResponseV0._(false);
   static const true_ = GetProjectsResponseV0._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseV0 && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseV0 && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseV0Created {
-
   final bool value;
 
   const GetProjectsResponseV0Created._(this.value);
 
-  factory GetProjectsResponseV0Created.fromJson(bool value) => GetProjectsResponseV0Created._(value);
+  factory GetProjectsResponseV0Created.fromJson(bool value) =>
+      GetProjectsResponseV0Created._(value);
 
   static const false_ = GetProjectsResponseV0Created._(false);
   static const true_ = GetProjectsResponseV0Created._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseV0Created && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseV0Created && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseWebAnalyticsHasData {
-
   final bool value;
 
   const GetProjectsResponseWebAnalyticsHasData._(this.value);
 
   factory GetProjectsResponseWebAnalyticsHasData.fromJson(bool value) =>
-    GetProjectsResponseWebAnalyticsHasData._(value);
+      GetProjectsResponseWebAnalyticsHasData._(value);
 
   static const true_ = GetProjectsResponseWebAnalyticsHasData._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseWebAnalyticsHasData && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseWebAnalyticsHasData && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

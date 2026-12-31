@@ -7,16 +7,22 @@ part of 'inline.dart';
 enum UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType {
   redisUrl;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-url': return UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType: $value');
+      case 'redis-url':
+        return UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType.redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -27,16 +33,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType: $value');
+      case 'redis-rest-api-url':
+        return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -47,16 +60,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType {
   postgresUser;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-user': return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType: $value');
+      case 'postgres-user':
+        return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -67,16 +87,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType {
   postgresHost;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-host': return UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType: $value');
+      case 'postgres-host':
+        return UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType
+            .postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -87,18 +114,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType {
   postgresPassword;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-password': return UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType: $value'
-      );
+      case 'postgres-password':
+        return UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -109,18 +141,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-database': return UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType: $value'
-      );
+      case 'postgres-database':
+        return UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -131,18 +168,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType {
   postgresUrlNoSsl;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType: $value'
-      );
+      case 'postgres-url-no-ssl':
+        return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -153,18 +195,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType {
   integrationStoreSecret;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType: $value'
-      );
+      case 'integration-store-secret':
+        return UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -175,18 +222,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType {
   flagsConnectionString;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -197,18 +249,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -219,18 +276,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType {
   redisRestApiReadOnlyToken;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -241,18 +303,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
 enum UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-read-write-token': return UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType: $value'
-      );
+      case 'blob-read-write-token':
+        return UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -263,16 +330,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType {
   blobStoreId;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType fromJson(
+      String value) {
     switch (value) {
-      case 'blob-store-id': return UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType: $value');
+      case 'blob-store-id':
+        return UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType
+            .blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -283,18 +357,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType: $value'
-      );
+      case 'blob-webhook-public-key':
+        return UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 

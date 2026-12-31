@@ -5,10 +5,16 @@ part of 'inline.dart';
 
 // Inline operation models
 /// `enabled: true` with empty `sources` is deny-all.
-class UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled;
-  final List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments;
-  final List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources;
+class UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled
+      enabled;
+  final List<
+          UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+      sources;
 
   const UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem({
     required this.enabled,
@@ -17,67 +23,97 @@ class UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem implemen
   });
 
   UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem Function({
-    UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled,
-    List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments,
-    List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources,
+    UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled
+        enabled,
+    List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+        environments,
+    List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
+      );
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: sdkRequired<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
-      json['enabled'] != null
-        ? UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(e as String)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem(
+            enabled: sdkRequired<
+                UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
-class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled enabled;
-  final List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments;
-  final List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem> sources;
+class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled
+      enabled;
+  final List<
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem>
+      sources;
 
   const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem({
     required this.enabled,
@@ -87,112 +123,155 @@ class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem implements SdkJ
 
   UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem Function({
     UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled enabled,
-    List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments,
-    List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem> sources,
+    List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+        environments,
+    List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem>,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem>,
+      );
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem(
-    enabled: sdkRequired<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled>(
-      json['enabled'] != null
-        ? UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(e)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem(
+            enabled: sdkRequired<
+                UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem
+                          .fromJson(e))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Project shape. `null` on a rule list clears the project's override for that rule type (fall back to team for every
 /// env); omitting is equivalent. Setting `deploymentPolicy` itself to `null` clears every override at once. Kept
 /// structurally distinct from {@link TeamDeploymentPolicy} so the two storage locations don't share a type by accident.
 class UpdateMicrofrontendsResponseDeploymentPolicy implements SdkJsonModel {
-  final List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources;
-  final List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem>? gitSources;
+  final List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem>?
+      deploymentSources;
+  final List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem>?
+      gitSources;
 
-  const UpdateMicrofrontendsResponseDeploymentPolicy({this.deploymentSources, this.gitSources});
+  const UpdateMicrofrontendsResponseDeploymentPolicy(
+      {this.deploymentSources, this.gitSources});
 
   UpdateMicrofrontendsResponseDeploymentPolicy Function({
-    List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources,
-    List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem>? gitSources,
+    List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem>?
+        deploymentSources,
+    List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem>?
+        gitSources,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseDeploymentPolicy _copyWith({
     Object? deploymentSources = sdkOmittedValue,
     Object? gitSources = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseDeploymentPolicy(
-    deploymentSources: identical(
-      deploymentSources,
-      sdkOmittedValue,
-    )
-      ? this.deploymentSources
-      : deploymentSources as List<UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem>?,
-    gitSources: identical(
-      gitSources,
-      sdkOmittedValue,
-    ) ? this.gitSources : gitSources as List<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem>?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseDeploymentPolicy(
+        deploymentSources: identical(
+          deploymentSources,
+          sdkOmittedValue,
+        )
+            ? this.deploymentSources
+            : deploymentSources as List<
+                UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem>?,
+        gitSources: identical(
+          gitSources,
+          sdkOmittedValue,
+        )
+            ? this.gitSources
+            : gitSources as List<
+                UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem>?,
+      );
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseDeploymentPolicy(
-    deploymentSources: (json['deploymentSources'] as List?)?.map(
-      (e) => UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    gitSources: (json['gitSources'] as List?)?.map(
-      (e) => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory UpdateMicrofrontendsResponseDeploymentPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseDeploymentPolicy(
+            deploymentSources: (json['deploymentSources'] as List?)
+                ?.map((e) =>
+                    UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            gitSources: (json['gitSources'] as List?)
+                ?.map((e) =>
+                    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentSources case final value?) 'deploymentSources': value.map((item) => item.toJson()).toList(),
-    if (gitSources case final value?) 'gitSources': value.map((item) => item.toJson()).toList(),
-  };
+        if (deploymentSources case final value?)
+          'deploymentSources': value.map((item) => item.toJson()).toList(),
+        if (gitSources case final value?)
+          'gitSources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UpdateMicrofrontendsResponseDismissedToastsItem implements SdkJsonModel {
   final UpdateMicrofrontendsResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
+
   /// Typed representation of the `UpdateMicrofrontendsResponseDismissedToastsItemValue` API schema.
   final UpdateMicrofrontendsResponseDismissedToastsItemValue? value;
 
@@ -215,49 +294,67 @@ class UpdateMicrofrontendsResponseDismissedToastsItem implements SdkJsonModel {
     Object? dismissedAt = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseDismissedToastsItem(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateMicrofrontendsResponseDismissedToastsItemAction,
-    dismissedAt: identical(dismissedAt, sdkOmittedValue) ? this.dismissedAt : dismissedAt as double,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as UpdateMicrofrontendsResponseDismissedToastsItemValue?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseDismissedToastsItem(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as UpdateMicrofrontendsResponseDismissedToastsItemAction,
+        dismissedAt: identical(dismissedAt, sdkOmittedValue)
+            ? this.dismissedAt
+            : dismissedAt as double,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value as UpdateMicrofrontendsResponseDismissedToastsItemValue?,
+      );
 
-  factory UpdateMicrofrontendsResponseDismissedToastsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseDismissedToastsItem(
-    action: sdkRequired<UpdateMicrofrontendsResponseDismissedToastsItemAction>(
-      json['action'] != null
-        ? UpdateMicrofrontendsResponseDismissedToastsItemAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    dismissedAt: sdkRequired<double>((json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'] != null ? UpdateMicrofrontendsResponseDismissedToastsItemValue.fromJson(json['value']) : null,
-  ), json);
+  factory UpdateMicrofrontendsResponseDismissedToastsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseDismissedToastsItem(
+            action: sdkRequired<
+                UpdateMicrofrontendsResponseDismissedToastsItemAction>(
+              json['action'] != null
+                  ? UpdateMicrofrontendsResponseDismissedToastsItemAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            dismissedAt: sdkRequired<double>(
+                (json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'] != null
+                ? UpdateMicrofrontendsResponseDismissedToastsItemValue.fromJson(
+                    json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'dismissedAt': dismissedAt,
-    'key': key,
-    'value': value?.toJson(),
-  };
+        'action': action.toJson(),
+        'dismissedAt': dismissedAt,
+        'key': key,
+        'value': value?.toJson(),
+      };
 }
 
 /// Similar to `contentHints`, but should not be exposed to the user.
-class UpdateMicrofrontendsResponseEnvItemInternalContentHint implements SdkJsonModel {
+class UpdateMicrofrontendsResponseEnvItemInternalContentHint
+    implements SdkJsonModel {
   /// Contains the `value` of the env variable, encrypted with a special key to make decryption possible in the
   /// subscriber Lambda.
   final String encryptedValue;
   final UpdateMicrofrontendsResponseEnvItemInternalContentHintType type;
 
-  const UpdateMicrofrontendsResponseEnvItemInternalContentHint({required this.encryptedValue, required this.type});
+  const UpdateMicrofrontendsResponseEnvItemInternalContentHint(
+      {required this.encryptedValue, required this.type});
 
   UpdateMicrofrontendsResponseEnvItemInternalContentHint Function({
     String encryptedValue,
@@ -267,35 +364,48 @@ class UpdateMicrofrontendsResponseEnvItemInternalContentHint implements SdkJsonM
   UpdateMicrofrontendsResponseEnvItemInternalContentHint _copyWith({
     Object? encryptedValue = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseEnvItemInternalContentHint(
-    encryptedValue: identical(encryptedValue, sdkOmittedValue) ? this.encryptedValue : encryptedValue as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseEnvItemInternalContentHintType,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseEnvItemInternalContentHint(
+        encryptedValue: identical(encryptedValue, sdkOmittedValue)
+            ? this.encryptedValue
+            : encryptedValue as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateMicrofrontendsResponseEnvItemInternalContentHintType,
+      );
 
-  factory UpdateMicrofrontendsResponseEnvItemInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseEnvItemInternalContentHint(
-    encryptedValue: sdkRequired<String>(json['encryptedValue'] as String?, 'encryptedValue'),
-    type: sdkRequired<UpdateMicrofrontendsResponseEnvItemInternalContentHintType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseEnvItemInternalContentHintType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseEnvItemInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseEnvItemInternalContentHint(
+            encryptedValue: sdkRequired<String>(
+                json['encryptedValue'] as String?, 'encryptedValue'),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseEnvItemInternalContentHintType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseEnvItemInternalContentHintType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encryptedValue': encryptedValue,
-    'type': type.toJson(),
-  };
+        'encryptedValue': encryptedValue,
+        'type': type.toJson(),
+      };
 }
 
 class UpdateMicrofrontendsResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
+
   /// Typed representation of the `UpdateMicrofrontendsResponseEnvItemContentHint` API schema.
   final UpdateMicrofrontendsResponseEnvItemContentHint? contentHint;
   final double? createdAt;
@@ -306,11 +416,15 @@ class UpdateMicrofrontendsResponseEnvItem implements SdkJsonModel {
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
-  final UpdateMicrofrontendsResponseEnvItemInternalContentHint? internalContentHint;
+  final UpdateMicrofrontendsResponseEnvItemInternalContentHint?
+      internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final UpdateMicrofrontendsResponseEnvItemTarget? target;
@@ -318,6 +432,7 @@ class UpdateMicrofrontendsResponseEnvItem implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final UpdateMicrofrontendsResponseEnvItemVisibility? visibility;
@@ -396,112 +511,169 @@ class UpdateMicrofrontendsResponseEnvItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
     Object? vsmValue = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseEnvItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as UpdateMicrofrontendsResponseEnvItemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as UpdateMicrofrontendsResponseEnvItemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    ) ? this.internalContentHint : internalContentHint as UpdateMicrofrontendsResponseEnvItemInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as UpdateMicrofrontendsResponseEnvItemTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateMicrofrontendsResponseEnvItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as UpdateMicrofrontendsResponseEnvItemVisibility?,
-    vsmValue: identical(vsmValue, sdkOmittedValue) ? this.vsmValue : vsmValue as String?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseEnvItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint as UpdateMicrofrontendsResponseEnvItemContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as UpdateMicrofrontendsResponseEnvItemDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint
+                as UpdateMicrofrontendsResponseEnvItemInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as UpdateMicrofrontendsResponseEnvItemTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateMicrofrontendsResponseEnvItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility as UpdateMicrofrontendsResponseEnvItemVisibility?,
+        vsmValue: identical(vsmValue, sdkOmittedValue)
+            ? this.vsmValue
+            : vsmValue as String?,
+      );
 
-  factory UpdateMicrofrontendsResponseEnvItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseEnvItem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? UpdateMicrofrontendsResponseEnvItemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? UpdateMicrofrontendsResponseEnvItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null
-      ? UpdateMicrofrontendsResponseEnvItemInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? UpdateMicrofrontendsResponseEnvItemTarget.fromJson(json['target']) : null,
-    type: sdkRequired<UpdateMicrofrontendsResponseEnvItemType>(
-      json['type'] != null ? UpdateMicrofrontendsResponseEnvItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? UpdateMicrofrontendsResponseEnvItemVisibility.fromJson(json['visibility'] as String)
-      : null,
-    vsmValue: json['vsmValue'] as String?,
-  ), json);
+  factory UpdateMicrofrontendsResponseEnvItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseEnvItem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? UpdateMicrofrontendsResponseEnvItemContentHint.fromJson(
+                    json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? UpdateMicrofrontendsResponseEnvItemDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? UpdateMicrofrontendsResponseEnvItemInternalContentHint
+                    .fromJson(
+                        json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? UpdateMicrofrontendsResponseEnvItemTarget.fromJson(
+                    json['target'])
+                : null,
+            type: sdkRequired<UpdateMicrofrontendsResponseEnvItemType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseEnvItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? UpdateMicrofrontendsResponseEnvItemVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+            vsmValue: json['vsmValue'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-    if (vsmValue case final value?) 'vsmValue': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+        if (vsmValue case final value?) 'vsmValue': value,
+      };
 }
 
 class UpdateMicrofrontendsResponseFeatures implements SdkJsonModel {
@@ -509,28 +681,34 @@ class UpdateMicrofrontendsResponseFeatures implements SdkJsonModel {
 
   const UpdateMicrofrontendsResponseFeatures({this.webAnalytics});
 
-  UpdateMicrofrontendsResponseFeatures Function({
-    UpdateMicrofrontendsResponseFeaturesWebAnalytics? webAnalytics
-  }) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseFeatures Function(
+          {UpdateMicrofrontendsResponseFeaturesWebAnalytics? webAnalytics})
+      get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseFeatures _copyWith(
-    {Object? webAnalytics = sdkOmittedValue}
-  ) => UpdateMicrofrontendsResponseFeatures(
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as UpdateMicrofrontendsResponseFeaturesWebAnalytics?,
-  );
+          {Object? webAnalytics = sdkOmittedValue}) =>
+      UpdateMicrofrontendsResponseFeatures(
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics as UpdateMicrofrontendsResponseFeaturesWebAnalytics?,
+      );
 
-  factory UpdateMicrofrontendsResponseFeatures.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseFeatures(
-    webAnalytics: json['webAnalytics'] != null
-      ? UpdateMicrofrontendsResponseFeaturesWebAnalytics.fromJson(json['webAnalytics'] as bool)
-      : null,
-  ), json);
+  factory UpdateMicrofrontendsResponseFeatures.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseFeatures(
+            webAnalytics: json['webAnalytics'] != null
+                ? UpdateMicrofrontendsResponseFeaturesWebAnalytics.fromJson(
+                    json['webAnalytics'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }

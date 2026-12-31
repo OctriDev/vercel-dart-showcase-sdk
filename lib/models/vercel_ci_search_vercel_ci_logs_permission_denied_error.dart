@@ -8,32 +8,41 @@ part of 'vercel_ci_search.dart';
 class SearchVercelCiLogsPermissionDeniedErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const SearchVercelCiLogsPermissionDeniedErrorError({required this.code, required this.message});
+  const SearchVercelCiLogsPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
-  SearchVercelCiLogsPermissionDeniedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  SearchVercelCiLogsPermissionDeniedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   SearchVercelCiLogsPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => SearchVercelCiLogsPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      SearchVercelCiLogsPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory SearchVercelCiLogsPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchVercelCiLogsPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory SearchVercelCiLogsPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchVercelCiLogsPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `SearchVercelCiLogsPermissionDeniedError` API schema.
@@ -43,28 +52,34 @@ class SearchVercelCiLogsPermissionDeniedError implements SdkJsonModel {
 
   const SearchVercelCiLogsPermissionDeniedError({required this.error});
 
-  SearchVercelCiLogsPermissionDeniedError Function({
-    SearchVercelCiLogsPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  SearchVercelCiLogsPermissionDeniedError Function(
+          {SearchVercelCiLogsPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
   SearchVercelCiLogsPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => SearchVercelCiLogsPermissionDeniedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as SearchVercelCiLogsPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      SearchVercelCiLogsPermissionDeniedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as SearchVercelCiLogsPermissionDeniedErrorError,
+      );
 
-  factory SearchVercelCiLogsPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchVercelCiLogsPermissionDeniedError(
-    error: sdkRequired<SearchVercelCiLogsPermissionDeniedErrorError>(
-      json['error'] != null
-        ? SearchVercelCiLogsPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory SearchVercelCiLogsPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchVercelCiLogsPermissionDeniedError(
+            error: sdkRequired<SearchVercelCiLogsPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? SearchVercelCiLogsPermissionDeniedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

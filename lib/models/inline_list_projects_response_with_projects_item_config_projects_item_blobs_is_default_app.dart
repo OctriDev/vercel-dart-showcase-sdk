@@ -9,336 +9,446 @@ part of 'inline.dart';
 /// creation — guards rely on it to protect the connected stores from being lost when the project is deleted or
 /// transferred.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId
+          ._(value);
 
-  static const preview = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId._('preview');
-  static const production = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId._('production');
+  static const preview =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId
+          ._('preview');
+  static const production =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the host was inferred from the production deployment URL rather than explicitly provided.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The origin of this definition. 'api' means created via the API. Undefined means it originated from a deployment
 /// (vercel.json).
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource
+          ._(value);
 
-  static const api = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource._('api');
+  static const api =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource
+          ._('api');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of matching to perform
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType
+          ._(value);
 
-  static const endswith = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType._('endsWith');
-  static const equals = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType._('equals');
-  static const startswith = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType._('startsWith');
+  static const endswith =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType
+          ._('endsWith');
+  static const equals =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType
+          ._('equals');
+  static const startswith =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType
+          ._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode {
-
   final double value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode.fromJson(double value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode.fromJson(
+          double value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(value);
 
-  static const v301 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode._(301);
-  static const v302 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode._(302);
-  static const v307 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode._(307);
-  static const v308 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode._(308);
+  static const v301 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(301);
+  static const v302 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(302);
+  static const v307 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(307);
+  static const v308 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode
+          ._(308);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
 /// project until the challenge in `verification` is completed.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of environment (production, preview, or development)
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType
+          ._(value);
 
-  static const development = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType._('development');
-  static const preview = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType._('preview');
-  static const production = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType._('production');
+  static const development =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType
+          ._('development');
+  static const preview =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType
+          ._('preview');
+  static const production =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomerSupportCodeVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

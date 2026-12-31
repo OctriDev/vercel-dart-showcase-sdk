@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType {
   postgresUrl;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-url': return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType.postgresUrl;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType: $value');
+      case 'postgres-url':
+        return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType
+            .postgresUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType.postgresUrl: return 'postgres-url';
+      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType
+            .postgresUrl:
+        return 'postgres-url';
     }
   }
 
@@ -27,18 +34,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType {
   postgresUrlNonPooling;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-non-pooling': return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType: $value'
-      );
+      case 'postgres-url-non-pooling':
+        return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling: return 'postgres-url-non-pooling';
+      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling:
+        return 'postgres-url-non-pooling';
     }
   }
 
@@ -49,18 +61,23 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingType {
 enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType {
   postgresPrismaUrl;
 
-  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType fromJson(String value) {
+  static UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-prisma-url': return UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType.postgresPrismaUrl;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType: $value'
-      );
+      case 'postgres-prisma-url':
+        return UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType.postgresPrismaUrl: return 'postgres-prisma-url';
+      case UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl:
+        return 'postgres-prisma-url';
     }
   }
 
@@ -69,114 +86,145 @@ enum UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlType {
 }
 
 final class UpdateMicrofrontendsResponseEnvItemTargetItem {
-
   final String value;
 
   const UpdateMicrofrontendsResponseEnvItemTargetItem._(this.value);
 
-  factory UpdateMicrofrontendsResponseEnvItemTargetItem.fromJson(String value) =>
-    UpdateMicrofrontendsResponseEnvItemTargetItem._(value);
+  factory UpdateMicrofrontendsResponseEnvItemTargetItem.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseEnvItemTargetItem._(value);
 
-  static const development = UpdateMicrofrontendsResponseEnvItemTargetItem._('development');
-  static const preview = UpdateMicrofrontendsResponseEnvItemTargetItem._('preview');
-  static const production = UpdateMicrofrontendsResponseEnvItemTargetItem._('production');
+  static const development =
+      UpdateMicrofrontendsResponseEnvItemTargetItem._('development');
+  static const preview =
+      UpdateMicrofrontendsResponseEnvItemTargetItem._('preview');
+  static const production =
+      UpdateMicrofrontendsResponseEnvItemTargetItem._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseEnvItemTargetItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseEnvItemTargetItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseEnvItemTargetPreset {
-
   final String value;
 
   const UpdateMicrofrontendsResponseEnvItemTargetPreset._(this.value);
 
-  factory UpdateMicrofrontendsResponseEnvItemTargetPreset.fromJson(String value) =>
-    UpdateMicrofrontendsResponseEnvItemTargetPreset._(value);
+  factory UpdateMicrofrontendsResponseEnvItemTargetPreset.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseEnvItemTargetPreset._(value);
 
-  static const development = UpdateMicrofrontendsResponseEnvItemTargetPreset._('development');
-  static const preview = UpdateMicrofrontendsResponseEnvItemTargetPreset._('preview');
-  static const production = UpdateMicrofrontendsResponseEnvItemTargetPreset._('production');
+  static const development =
+      UpdateMicrofrontendsResponseEnvItemTargetPreset._('development');
+  static const preview =
+      UpdateMicrofrontendsResponseEnvItemTargetPreset._('preview');
+  static const production =
+      UpdateMicrofrontendsResponseEnvItemTargetPreset._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseEnvItemTargetPreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseEnvItemTargetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction._(this.value);
+  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction.fromJson(String value) =>
-    UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction._(value);
+  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction._(
+          value);
 
-  static const blockLegalCwc = UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction._('block_legal_cwc');
+  static const blockLegalCwc =
+      UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction._(
+          'block_legal_cwc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseInternalRoutesItemWithHasMitigateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey._(this.value);
+  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey.fromJson(String value) =>
-    UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey._(value);
+  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey._(
+          value);
 
-  static const xVercelIpCountry = UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey._('x-vercel-ip-country');
+  static const xVercelIpCountry =
+      UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey._(
+          'x-vercel-ip-country');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType {
   header;
 
-  static UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType fromJson(String value) {
+  static UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType
+      fromJson(String value) {
     switch (value) {
-      case 'header': return UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType.header;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType: $value'
-      );
+      case 'header':
+        return UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType
+            .header;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType.header: return 'header';
+      case UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType
+            .header:
+        return 'header';
     }
   }
 
@@ -187,18 +235,23 @@ enum UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType {
 enum UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType {
   host;
 
-  static UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType fromJson(String value) {
+  static UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType
+      fromJson(String value) {
     switch (value) {
-      case 'host': return UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType.host;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType: $value'
-      );
+      case 'host':
+        return UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType
+            .host;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType.host: return 'host';
+      case UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType
+            .host:
+        return 'host';
     }
   }
 
@@ -207,50 +260,63 @@ enum UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType {
 }
 
 final class UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset._(this.value);
+  const UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset._(value);
+  factory UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset._(
+          value);
 
-  static const false_ = UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset._(false);
-  static const true_ = UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset._(
+          false);
+  static const true_ =
+      UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseLinkGithubSourceless {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseLinkGithubSourceless._(this.value);
 
-  factory UpdateMicrofrontendsResponseLinkGithubSourceless.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLinkGithubSourceless._(value);
+  factory UpdateMicrofrontendsResponseLinkGithubSourceless.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseLinkGithubSourceless._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseLinkGithubSourceless._(false);
+  static const false_ =
+      UpdateMicrofrontendsResponseLinkGithubSourceless._(false);
   static const true_ = UpdateMicrofrontendsResponseLinkGithubSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseLinkGithubSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseLinkGithubSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseLinkGithubType {
@@ -258,14 +324,18 @@ enum UpdateMicrofrontendsResponseLinkGithubType {
 
   static UpdateMicrofrontendsResponseLinkGithubType fromJson(String value) {
     switch (value) {
-      case 'github': return UpdateMicrofrontendsResponseLinkGithubType.github;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseLinkGithubType: $value');
+      case 'github':
+        return UpdateMicrofrontendsResponseLinkGithubType.github;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseLinkGithubType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseLinkGithubType.github: return 'github';
+      case UpdateMicrofrontendsResponseLinkGithubType.github:
+        return 'github';
     }
   }
 
@@ -274,42 +344,51 @@ enum UpdateMicrofrontendsResponseLinkGithubType {
 }
 
 final class UpdateMicrofrontendsResponseLinkGithubLimitedSourceless {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseLinkGithubLimitedSourceless._(this.value);
 
-  factory UpdateMicrofrontendsResponseLinkGithubLimitedSourceless.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLinkGithubLimitedSourceless._(value);
+  factory UpdateMicrofrontendsResponseLinkGithubLimitedSourceless.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseLinkGithubLimitedSourceless._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseLinkGithubLimitedSourceless._(false);
-  static const true_ = UpdateMicrofrontendsResponseLinkGithubLimitedSourceless._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseLinkGithubLimitedSourceless._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseLinkGithubLimitedSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseLinkGithubLimitedSourceless && other.value == value;
+      other is UpdateMicrofrontendsResponseLinkGithubLimitedSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseLinkGithubLimitedType {
   githubLimited;
 
-  static UpdateMicrofrontendsResponseLinkGithubLimitedType fromJson(String value) {
+  static UpdateMicrofrontendsResponseLinkGithubLimitedType fromJson(
+      String value) {
     switch (value) {
-      case 'github-limited': return UpdateMicrofrontendsResponseLinkGithubLimitedType.githubLimited;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseLinkGithubLimitedType: $value');
+      case 'github-limited':
+        return UpdateMicrofrontendsResponseLinkGithubLimitedType.githubLimited;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseLinkGithubLimitedType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseLinkGithubLimitedType.githubLimited: return 'github-limited';
+      case UpdateMicrofrontendsResponseLinkGithubLimitedType.githubLimited:
+        return 'github-limited';
     }
   }
 

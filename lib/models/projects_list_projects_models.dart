@@ -6,89 +6,102 @@ part of 'projects_list_projects.dart';
 // projects_list_projects domain models
 /// Filter results by build queue configuration. SKIP_NAMESPACE_QUEUE includes projects without a configuration set.
 final class ListProjectsBuildQueueConfiguration {
-
   final String value;
 
   const ListProjectsBuildQueueConfiguration._(this.value);
 
-  factory ListProjectsBuildQueueConfiguration.fromJson(String value) => ListProjectsBuildQueueConfiguration._(value);
+  factory ListProjectsBuildQueueConfiguration.fromJson(String value) =>
+      ListProjectsBuildQueueConfiguration._(value);
 
-  static const skipNamespaceQueue = ListProjectsBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
-  static const waitForNamespaceQueue = ListProjectsBuildQueueConfiguration._('WAIT_FOR_NAMESPACE_QUEUE');
+  static const skipNamespaceQueue =
+      ListProjectsBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
+  static const waitForNamespaceQueue =
+      ListProjectsBuildQueueConfiguration._('WAIT_FOR_NAMESPACE_QUEUE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsBuildQueueConfiguration && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsBuildQueueConfiguration && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Filter results by projects with elastic concurrency enabled
 final class ListProjectsElasticConcurrencyEnabled {
-
   final String value;
 
   const ListProjectsElasticConcurrencyEnabled._(this.value);
 
   factory ListProjectsElasticConcurrencyEnabled.fromJson(String value) =>
-    ListProjectsElasticConcurrencyEnabled._(value);
+      ListProjectsElasticConcurrencyEnabled._(value);
 
   static const v1 = ListProjectsElasticConcurrencyEnabled._('1');
   static const v0 = ListProjectsElasticConcurrencyEnabled._('0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsElasticConcurrencyEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsElasticConcurrencyEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Specifies whether PRs from Git forks should require a team member's authorization before it can be deployed
 final class ListProjectsGitForkProtection {
-
   final String value;
 
   const ListProjectsGitForkProtection._(this.value);
 
-  factory ListProjectsGitForkProtection.fromJson(String value) => ListProjectsGitForkProtection._(value);
+  factory ListProjectsGitForkProtection.fromJson(String value) =>
+      ListProjectsGitForkProtection._(value);
 
   static const v1 = ListProjectsGitForkProtection._('1');
   static const v0 = ListProjectsGitForkProtection._('0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsGitForkProtection && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsGitForkProtection && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Filter results by projects with Static IPs enabled
 final class ListProjectsStaticIpsEnabled {
-
   final String value;
 
   const ListProjectsStaticIpsEnabled._(this.value);
 
-  factory ListProjectsStaticIpsEnabled.fromJson(String value) => ListProjectsStaticIpsEnabled._(value);
+  factory ListProjectsStaticIpsEnabled.fromJson(String value) =>
+      ListProjectsStaticIpsEnabled._(value);
 
   static const v0 = ListProjectsStaticIpsEnabled._('0');
   static const v1 = ListProjectsStaticIpsEnabled._('1');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsStaticIpsEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsStaticIpsEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -4,11 +4,13 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
-class CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem implements SdkJsonModel {
+class CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem
+    implements SdkJsonModel {
   final String? label;
   final FlagJSONValue? value;
 
-  const CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem({this.label, required this.value});
+  const CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem(
+      {this.label, required this.value});
 
   CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem Function({
     String? label,
@@ -18,34 +20,47 @@ class CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem implements 
   CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as FlagJSONValue?,
-  );
+  }) =>
+      CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem(
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as FlagJSONValue?,
+      );
 
-  factory CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem(
-    label: json['label'] as String?,
-    value: json['value'] != null ? FlagJSONValue.fromJson(json['value']) : null,
-  ), json);
+  factory CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem(
+            label: json['label'] as String?,
+            value: json['value'] != null
+                ? FlagJSONValue.fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    'value': value?.toJson(),
-  };
+        if (label case final value?) 'label': value,
+        'value': value?.toJson(),
+      };
 }
 
-class CancelDeploymentResponseFlagsObjectDefinitionsValue implements SdkJsonModel {
+class CancelDeploymentResponseFlagsObjectDefinitionsValue
+    implements SdkJsonModel {
   final String? description;
-  final List<CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem>? options;
+  final List<CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem>?
+      options;
   final String? url;
 
-  const CancelDeploymentResponseFlagsObjectDefinitionsValue({this.description, this.options, this.url});
+  const CancelDeploymentResponseFlagsObjectDefinitionsValue(
+      {this.description, this.options, this.url});
 
   CancelDeploymentResponseFlagsObjectDefinitionsValue Function({
     String? description,
-    List<CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem>? options,
+    List<CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem>?
+        options,
     String? url,
   }) get copyWith => _copyWith;
 
@@ -53,94 +68,124 @@ class CancelDeploymentResponseFlagsObjectDefinitionsValue implements SdkJsonMode
     Object? description = sdkOmittedValue,
     Object? options = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => CancelDeploymentResponseFlagsObjectDefinitionsValue(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    options: identical(
-      options,
-      sdkOmittedValue,
-    ) ? this.options : options as List<CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem>?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String?,
-  );
+  }) =>
+      CancelDeploymentResponseFlagsObjectDefinitionsValue(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        options: identical(
+          options,
+          sdkOmittedValue,
+        )
+            ? this.options
+            : options as List<
+                CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem>?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String?,
+      );
 
-  factory CancelDeploymentResponseFlagsObjectDefinitionsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseFlagsObjectDefinitionsValue(
-    description: json['description'] as String?,
-    options: (json['options'] as List?)?.map(
-      (e) => CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    url: json['url'] as String?,
-  ), json);
+  factory CancelDeploymentResponseFlagsObjectDefinitionsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseFlagsObjectDefinitionsValue(
+            description: json['description'] as String?,
+            options: (json['options'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseFlagsObjectDefinitionsValueOptionsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            url: json['url'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    if (options case final value?) 'options': value.map((item) => item.toJson()).toList(),
-    if (url case final value?) 'url': value,
-  };
+        if (description case final value?) 'description': value,
+        if (options case final value?)
+          'options': value.map((item) => item.toJson()).toList(),
+        if (url case final value?) 'url': value,
+      };
 }
 
 /// Flags defined in the Build Output API, used by this deployment. Primarily used by the Toolbar to know about the used
 /// flags.
 class CancelDeploymentResponseFlagsObject implements SdkJsonModel {
-  final Map<String, CancelDeploymentResponseFlagsObjectDefinitionsValue> definitions;
+  final Map<String, CancelDeploymentResponseFlagsObjectDefinitionsValue>
+      definitions;
 
   const CancelDeploymentResponseFlagsObject({required this.definitions});
 
-  CancelDeploymentResponseFlagsObject Function({
-    Map<String, CancelDeploymentResponseFlagsObjectDefinitionsValue> definitions
-  }) get copyWith => _copyWith;
+  CancelDeploymentResponseFlagsObject Function(
+      {Map<String, CancelDeploymentResponseFlagsObjectDefinitionsValue>
+          definitions}) get copyWith => _copyWith;
 
   CancelDeploymentResponseFlagsObject _copyWith(
-    {Object? definitions = sdkOmittedValue}
-  ) => CancelDeploymentResponseFlagsObject(
-    definitions: identical(
-      definitions,
-      sdkOmittedValue,
-    ) ? this.definitions : definitions as Map<String, CancelDeploymentResponseFlagsObjectDefinitionsValue>,
-  );
-
-  factory CancelDeploymentResponseFlagsObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseFlagsObject(
-    definitions: sdkRequired<Map<String, CancelDeploymentResponseFlagsObjectDefinitionsValue>>(
-      json['definitions'] == null ? null : Map<String, dynamic>.from(json['definitions'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          CancelDeploymentResponseFlagsObjectDefinitionsValue.fromJson(value as Map<String, dynamic>),
+          {Object? definitions = sdkOmittedValue}) =>
+      CancelDeploymentResponseFlagsObject(
+        definitions: identical(
+          definitions,
+          sdkOmittedValue,
         )
-      ),
-      'definitions',
-    ),
-  ), json);
+            ? this.definitions
+            : definitions as Map<String,
+                CancelDeploymentResponseFlagsObjectDefinitionsValue>,
+      );
+
+  factory CancelDeploymentResponseFlagsObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseFlagsObject(
+            definitions: sdkRequired<
+                Map<String,
+                    CancelDeploymentResponseFlagsObjectDefinitionsValue>>(
+              json['definitions'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['definitions'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            CancelDeploymentResponseFlagsObjectDefinitionsValue
+                                .fromJson(value as Map<String, dynamic>),
+                          )),
+              'definitions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'definitions': definitions.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        'definitions':
+            definitions.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 sealed class CancelDeploymentResponseFlags extends SdkUnion {
   const CancelDeploymentResponseFlags();
   factory CancelDeploymentResponseFlags.fromJson(Object? json) {
     if (json is List) {
-      return CancelDeploymentResponseFlagsList(json.map((item) => item as Map<String, dynamic>).toList());
+      return CancelDeploymentResponseFlagsList(
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
     try {
       return CancelDeploymentResponseFlagsObjectModel(
-        CancelDeploymentResponseFlagsObject.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseFlagsObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CancelDeploymentResponseFlags");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseFlags");
   }
 }
 
-final class CancelDeploymentResponseFlagsObjectModel extends CancelDeploymentResponseFlags {
+final class CancelDeploymentResponseFlagsObjectModel
+    extends CancelDeploymentResponseFlags {
   final CancelDeploymentResponseFlagsObject value;
   const CancelDeploymentResponseFlagsObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseFlagsList extends CancelDeploymentResponseFlags {
+final class CancelDeploymentResponseFlagsList
+    extends CancelDeploymentResponseFlags {
   final List<Map<String, dynamic>> value;
   const CancelDeploymentResponseFlagsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

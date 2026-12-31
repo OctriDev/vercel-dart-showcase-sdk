@@ -5,78 +5,94 @@ part of 'user.dart';
 
 // user domain models
 /// Required object value serialized in the `next` wire field.
-class UserEventPayloadWithNextFunctionDefaultTimeoutNext implements SdkJsonModel {
+class UserEventPayloadWithNextFunctionDefaultTimeoutNext
+    implements SdkJsonModel {
   /// Required `number` value serialized in the `functionDefaultTimeout` wire field.
   final double functionDefaultTimeout;
 
-  const UserEventPayloadWithNextFunctionDefaultTimeoutNext({required this.functionDefaultTimeout});
+  const UserEventPayloadWithNextFunctionDefaultTimeoutNext(
+      {required this.functionDefaultTimeout});
 
   UserEventPayloadWithNextFunctionDefaultTimeoutNext Function(
-    {double functionDefaultTimeout}
-  ) get copyWith => _copyWith;
+      {double functionDefaultTimeout}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextFunctionDefaultTimeoutNext _copyWith({
-    Object? functionDefaultTimeout = sdkOmittedValue
-  }) => UserEventPayloadWithNextFunctionDefaultTimeoutNext(
-    functionDefaultTimeout: identical(
-      functionDefaultTimeout,
-      sdkOmittedValue,
-    ) ? this.functionDefaultTimeout : functionDefaultTimeout as double,
-  );
+  UserEventPayloadWithNextFunctionDefaultTimeoutNext _copyWith(
+          {Object? functionDefaultTimeout = sdkOmittedValue}) =>
+      UserEventPayloadWithNextFunctionDefaultTimeoutNext(
+        functionDefaultTimeout: identical(
+          functionDefaultTimeout,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultTimeout
+            : functionDefaultTimeout as double,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultTimeoutNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultTimeoutNext(
-    functionDefaultTimeout: sdkRequired<double>(
-      (json['functionDefaultTimeout'] as num?)?.toDouble(),
-      'functionDefaultTimeout',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultTimeoutNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultTimeoutNext(
+            functionDefaultTimeout: sdkRequired<double>(
+              (json['functionDefaultTimeout'] as num?)?.toDouble(),
+              'functionDefaultTimeout',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionDefaultTimeout': functionDefaultTimeout,
-  };
+        'functionDefaultTimeout': functionDefaultTimeout,
+      };
 }
 
 /// Required object value serialized in the `previous` wire field.
-class UserEventPayloadWithNextFunctionDefaultTimeoutPrevious implements SdkJsonModel {
+class UserEventPayloadWithNextFunctionDefaultTimeoutPrevious
+    implements SdkJsonModel {
   /// Required `number` value serialized in the `functionDefaultTimeout` wire field.
   final double? functionDefaultTimeout;
 
-  const UserEventPayloadWithNextFunctionDefaultTimeoutPrevious({required this.functionDefaultTimeout});
+  const UserEventPayloadWithNextFunctionDefaultTimeoutPrevious(
+      {required this.functionDefaultTimeout});
 
   UserEventPayloadWithNextFunctionDefaultTimeoutPrevious Function(
-    {double? functionDefaultTimeout}
-  ) get copyWith => _copyWith;
+      {double? functionDefaultTimeout}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextFunctionDefaultTimeoutPrevious _copyWith({
-    Object? functionDefaultTimeout = sdkOmittedValue
-  }) => UserEventPayloadWithNextFunctionDefaultTimeoutPrevious(
-    functionDefaultTimeout: identical(
-      functionDefaultTimeout,
-      sdkOmittedValue,
-    ) ? this.functionDefaultTimeout : functionDefaultTimeout as double?,
-  );
+  UserEventPayloadWithNextFunctionDefaultTimeoutPrevious _copyWith(
+          {Object? functionDefaultTimeout = sdkOmittedValue}) =>
+      UserEventPayloadWithNextFunctionDefaultTimeoutPrevious(
+        functionDefaultTimeout: identical(
+          functionDefaultTimeout,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultTimeout
+            : functionDefaultTimeout as double?,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultTimeoutPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultTimeoutPrevious(
-    functionDefaultTimeout: (json['functionDefaultTimeout'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultTimeoutPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultTimeoutPrevious(
+            functionDefaultTimeout:
+                (json['functionDefaultTimeout'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionDefaultTimeout': functionDefaultTimeout,
-  };
+        'functionDefaultTimeout': functionDefaultTimeout,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithNextFunctionDefaultTimeout implements SdkJsonModel {
   /// Required object value serialized in the `next` wire field.
   final UserEventPayloadWithNextFunctionDefaultTimeoutNext next;
+
   /// Required object value serialized in the `previous` wire field.
   final UserEventPayloadWithNextFunctionDefaultTimeoutPrevious previous;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -99,116 +115,152 @@ class UserEventPayloadWithNextFunctionDefaultTimeout implements SdkJsonModel {
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextFunctionDefaultTimeout(
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextFunctionDefaultTimeoutNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextFunctionDefaultTimeoutPrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextFunctionDefaultTimeout(
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextFunctionDefaultTimeoutNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous
+                as UserEventPayloadWithNextFunctionDefaultTimeoutPrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultTimeout.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultTimeout(
-    next: sdkRequired<UserEventPayloadWithNextFunctionDefaultTimeoutNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextFunctionDefaultTimeoutNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextFunctionDefaultTimeoutPrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextFunctionDefaultTimeoutPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultTimeout.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultTimeout(
+            next:
+                sdkRequired<UserEventPayloadWithNextFunctionDefaultTimeoutNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextFunctionDefaultTimeoutNext.fromJson(
+                      json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<
+                UserEventPayloadWithNextFunctionDefaultTimeoutPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextFunctionDefaultTimeoutPrevious
+                      .fromJson(json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// Required object value serialized in the `next` wire field.
-class UserEventPayloadWithNextFunctionDefaultMemoryTypeNext implements SdkJsonModel {
+class UserEventPayloadWithNextFunctionDefaultMemoryTypeNext
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `functionDefaultMemoryType` wire field.
   final String functionDefaultMemoryType;
 
-  const UserEventPayloadWithNextFunctionDefaultMemoryTypeNext({required this.functionDefaultMemoryType});
+  const UserEventPayloadWithNextFunctionDefaultMemoryTypeNext(
+      {required this.functionDefaultMemoryType});
 
   UserEventPayloadWithNextFunctionDefaultMemoryTypeNext Function(
-    {String functionDefaultMemoryType}
-  ) get copyWith => _copyWith;
+      {String functionDefaultMemoryType}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextFunctionDefaultMemoryTypeNext _copyWith({
-    Object? functionDefaultMemoryType = sdkOmittedValue
-  }) => UserEventPayloadWithNextFunctionDefaultMemoryTypeNext(
-    functionDefaultMemoryType: identical(
-      functionDefaultMemoryType,
-      sdkOmittedValue,
-    ) ? this.functionDefaultMemoryType : functionDefaultMemoryType as String,
-  );
+  UserEventPayloadWithNextFunctionDefaultMemoryTypeNext _copyWith(
+          {Object? functionDefaultMemoryType = sdkOmittedValue}) =>
+      UserEventPayloadWithNextFunctionDefaultMemoryTypeNext(
+        functionDefaultMemoryType: identical(
+          functionDefaultMemoryType,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultMemoryType
+            : functionDefaultMemoryType as String,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultMemoryTypeNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultMemoryTypeNext(
-    functionDefaultMemoryType: sdkRequired<String>(
-      json['functionDefaultMemoryType'] as String?,
-      'functionDefaultMemoryType',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultMemoryTypeNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultMemoryTypeNext(
+            functionDefaultMemoryType: sdkRequired<String>(
+              json['functionDefaultMemoryType'] as String?,
+              'functionDefaultMemoryType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionDefaultMemoryType': functionDefaultMemoryType,
-  };
+        'functionDefaultMemoryType': functionDefaultMemoryType,
+      };
 }
 
 /// Required object value serialized in the `previous` wire field.
-class UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious implements SdkJsonModel {
+class UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `functionDefaultMemoryType` wire field.
   final String? functionDefaultMemoryType;
 
-  const UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious({required this.functionDefaultMemoryType});
+  const UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious(
+      {required this.functionDefaultMemoryType});
 
   UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious Function(
-    {String? functionDefaultMemoryType}
-  ) get copyWith => _copyWith;
+      {String? functionDefaultMemoryType}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious _copyWith({
-    Object? functionDefaultMemoryType = sdkOmittedValue
-  }) => UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious(
-    functionDefaultMemoryType: identical(
-      functionDefaultMemoryType,
-      sdkOmittedValue,
-    ) ? this.functionDefaultMemoryType : functionDefaultMemoryType as String?,
-  );
+  UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious _copyWith(
+          {Object? functionDefaultMemoryType = sdkOmittedValue}) =>
+      UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious(
+        functionDefaultMemoryType: identical(
+          functionDefaultMemoryType,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultMemoryType
+            : functionDefaultMemoryType as String?,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious(
-    functionDefaultMemoryType: json['functionDefaultMemoryType'] as String?,
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious(
+            functionDefaultMemoryType:
+                json['functionDefaultMemoryType'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionDefaultMemoryType': functionDefaultMemoryType,
-  };
+        'functionDefaultMemoryType': functionDefaultMemoryType,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithNextFunctionDefaultMemoryType implements SdkJsonModel {
+class UserEventPayloadWithNextFunctionDefaultMemoryType
+    implements SdkJsonModel {
   /// Required object value serialized in the `next` wire field.
   final UserEventPayloadWithNextFunctionDefaultMemoryTypeNext next;
+
   /// Required object value serialized in the `previous` wire field.
   final UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious previous;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -231,116 +283,154 @@ class UserEventPayloadWithNextFunctionDefaultMemoryType implements SdkJsonModel 
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextFunctionDefaultMemoryType(
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextFunctionDefaultMemoryTypeNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextFunctionDefaultMemoryType(
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextFunctionDefaultMemoryTypeNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous
+                as UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultMemoryType.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultMemoryType(
-    next: sdkRequired<UserEventPayloadWithNextFunctionDefaultMemoryTypeNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextFunctionDefaultMemoryTypeNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultMemoryType.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultMemoryType(
+            next: sdkRequired<
+                UserEventPayloadWithNextFunctionDefaultMemoryTypeNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextFunctionDefaultMemoryTypeNext
+                      .fromJson(json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<
+                UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextFunctionDefaultMemoryTypePrevious
+                      .fromJson(json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// Required object value serialized in the `next` wire field.
-class UserEventPayloadWithNextFunctionDefaultRegionsNext implements SdkJsonModel {
+class UserEventPayloadWithNextFunctionDefaultRegionsNext
+    implements SdkJsonModel {
   /// Required array value serialized in the `functionDefaultRegions` wire field.
   final List<String> functionDefaultRegions;
 
-  const UserEventPayloadWithNextFunctionDefaultRegionsNext({required this.functionDefaultRegions});
+  const UserEventPayloadWithNextFunctionDefaultRegionsNext(
+      {required this.functionDefaultRegions});
 
   UserEventPayloadWithNextFunctionDefaultRegionsNext Function(
-    {List<String> functionDefaultRegions}
-  ) get copyWith => _copyWith;
+      {List<String> functionDefaultRegions}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextFunctionDefaultRegionsNext _copyWith({
-    Object? functionDefaultRegions = sdkOmittedValue
-  }) => UserEventPayloadWithNextFunctionDefaultRegionsNext(
-    functionDefaultRegions: identical(
-      functionDefaultRegions,
-      sdkOmittedValue,
-    ) ? this.functionDefaultRegions : functionDefaultRegions as List<String>,
-  );
+  UserEventPayloadWithNextFunctionDefaultRegionsNext _copyWith(
+          {Object? functionDefaultRegions = sdkOmittedValue}) =>
+      UserEventPayloadWithNextFunctionDefaultRegionsNext(
+        functionDefaultRegions: identical(
+          functionDefaultRegions,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultRegions
+            : functionDefaultRegions as List<String>,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultRegionsNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultRegionsNext(
-    functionDefaultRegions: sdkRequired<List<String>>(
-      (json['functionDefaultRegions'] as List?)?.map((e) => e as String).toList(),
-      'functionDefaultRegions',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultRegionsNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultRegionsNext(
+            functionDefaultRegions: sdkRequired<List<String>>(
+              (json['functionDefaultRegions'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'functionDefaultRegions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionDefaultRegions': functionDefaultRegions,
-  };
+        'functionDefaultRegions': functionDefaultRegions,
+      };
 }
 
 /// Required object value serialized in the `previous` wire field.
-class UserEventPayloadWithNextFunctionDefaultRegionsPrevious implements SdkJsonModel {
+class UserEventPayloadWithNextFunctionDefaultRegionsPrevious
+    implements SdkJsonModel {
   /// Required array value serialized in the `functionDefaultRegions` wire field.
   final List<String>? functionDefaultRegions;
 
-  const UserEventPayloadWithNextFunctionDefaultRegionsPrevious({required this.functionDefaultRegions});
+  const UserEventPayloadWithNextFunctionDefaultRegionsPrevious(
+      {required this.functionDefaultRegions});
 
   UserEventPayloadWithNextFunctionDefaultRegionsPrevious Function(
-    {List<String>? functionDefaultRegions}
-  ) get copyWith => _copyWith;
+      {List<String>? functionDefaultRegions}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextFunctionDefaultRegionsPrevious _copyWith({
-    Object? functionDefaultRegions = sdkOmittedValue
-  }) => UserEventPayloadWithNextFunctionDefaultRegionsPrevious(
-    functionDefaultRegions: identical(
-      functionDefaultRegions,
-      sdkOmittedValue,
-    ) ? this.functionDefaultRegions : functionDefaultRegions as List<String>?,
-  );
+  UserEventPayloadWithNextFunctionDefaultRegionsPrevious _copyWith(
+          {Object? functionDefaultRegions = sdkOmittedValue}) =>
+      UserEventPayloadWithNextFunctionDefaultRegionsPrevious(
+        functionDefaultRegions: identical(
+          functionDefaultRegions,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultRegions
+            : functionDefaultRegions as List<String>?,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultRegionsPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultRegionsPrevious(
-    functionDefaultRegions: (json['functionDefaultRegions'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultRegionsPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultRegionsPrevious(
+            functionDefaultRegions: (json['functionDefaultRegions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionDefaultRegions': functionDefaultRegions,
-  };
+        'functionDefaultRegions': functionDefaultRegions,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithNextFunctionDefaultRegions implements SdkJsonModel {
   /// Required object value serialized in the `next` wire field.
   final UserEventPayloadWithNextFunctionDefaultRegionsNext next;
+
   /// Required object value serialized in the `previous` wire field.
   final UserEventPayloadWithNextFunctionDefaultRegionsPrevious previous;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -363,78 +453,105 @@ class UserEventPayloadWithNextFunctionDefaultRegions implements SdkJsonModel {
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextFunctionDefaultRegions(
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextFunctionDefaultRegionsNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextFunctionDefaultRegionsPrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextFunctionDefaultRegions(
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextFunctionDefaultRegionsNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous
+                as UserEventPayloadWithNextFunctionDefaultRegionsPrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithNextFunctionDefaultRegions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionDefaultRegions(
-    next: sdkRequired<UserEventPayloadWithNextFunctionDefaultRegionsNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextFunctionDefaultRegionsNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextFunctionDefaultRegionsPrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextFunctionDefaultRegionsPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithNextFunctionDefaultRegions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionDefaultRegions(
+            next:
+                sdkRequired<UserEventPayloadWithNextFunctionDefaultRegionsNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextFunctionDefaultRegionsNext.fromJson(
+                      json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<
+                UserEventPayloadWithNextFunctionDefaultRegionsPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextFunctionDefaultRegionsPrevious
+                      .fromJson(json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// Required object value serialized in the `next` wire field.
-class UserEventPayloadWithNextFunctionZeroConfigFailoverNext implements SdkJsonModel {
+class UserEventPayloadWithNextFunctionZeroConfigFailoverNext
+    implements SdkJsonModel {
   /// Required enumerated value serialized in the `functionZeroConfigFailover` wire field.
-  final UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover functionZeroConfigFailover;
+  final UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover
+      functionZeroConfigFailover;
 
-  const UserEventPayloadWithNextFunctionZeroConfigFailoverNext({required this.functionZeroConfigFailover});
+  const UserEventPayloadWithNextFunctionZeroConfigFailoverNext(
+      {required this.functionZeroConfigFailover});
 
-  UserEventPayloadWithNextFunctionZeroConfigFailoverNext Function({
-    UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover functionZeroConfigFailover
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithNextFunctionZeroConfigFailoverNext Function(
+      {UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover
+          functionZeroConfigFailover}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextFunctionZeroConfigFailoverNext _copyWith({
-    Object? functionZeroConfigFailover = sdkOmittedValue
-  }) => UserEventPayloadWithNextFunctionZeroConfigFailoverNext(
-    functionZeroConfigFailover: identical(
-      functionZeroConfigFailover,
-      sdkOmittedValue,
-    )
-      ? this.functionZeroConfigFailover
-      : functionZeroConfigFailover as UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover,
-  );
+  UserEventPayloadWithNextFunctionZeroConfigFailoverNext _copyWith(
+          {Object? functionZeroConfigFailover = sdkOmittedValue}) =>
+      UserEventPayloadWithNextFunctionZeroConfigFailoverNext(
+        functionZeroConfigFailover: identical(
+          functionZeroConfigFailover,
+          sdkOmittedValue,
+        )
+            ? this.functionZeroConfigFailover
+            : functionZeroConfigFailover
+                as UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover,
+      );
 
-  factory UserEventPayloadWithNextFunctionZeroConfigFailoverNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextFunctionZeroConfigFailoverNext(
-    functionZeroConfigFailover: sdkRequired<UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover>(
-      json['functionZeroConfigFailover'] != null
-        ? UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover.fromJson(
-        json['functionZeroConfigFailover'] as bool
-      ) : null,
-      'functionZeroConfigFailover',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextFunctionZeroConfigFailoverNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextFunctionZeroConfigFailoverNext(
+            functionZeroConfigFailover: sdkRequired<
+                UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover>(
+              json['functionZeroConfigFailover'] != null
+                  ? UserEventPayloadWithNextFunctionZeroConfigFailoverNextFunctionZeroConfigFailover
+                      .fromJson(json['functionZeroConfigFailover'] as bool)
+                  : null,
+              'functionZeroConfigFailover',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionZeroConfigFailover': functionZeroConfigFailover.toJson(),
-  };
+        'functionZeroConfigFailover': functionZeroConfigFailover.toJson(),
+      };
 }

@@ -10,120 +10,169 @@ sealed class GetBulkPriceBadRequestError extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = BadRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetBulkPriceBadRequestErrorBadRequest(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetBulkPriceBadRequestErrorBadRequest(value);
+        }
       } catch (_) {}
       try {
         final value = DomainTooShort.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetBulkPriceBadRequestErrorDomainTooShort(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetBulkPriceBadRequestErrorDomainTooShort(value);
+        }
       } catch (_) {}
       try {
         final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetBulkPriceBadRequestErrorTldNotSupported(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetBulkPriceBadRequestErrorTldNotSupported(value);
+        }
       } catch (_) {}
       try {
         final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetBulkPriceBadRequestErrorHttpApiDecode(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetBulkPriceBadRequestErrorHttpApiDecode(value);
+        }
       } catch (_) {}
     }
     try {
-      return GetBulkPriceBadRequestErrorBadRequest(BadRequest.fromJson(json as Map<String, dynamic>));
+      return GetBulkPriceBadRequestErrorBadRequest(
+          BadRequest.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return GetBulkPriceBadRequestErrorDomainTooShort(DomainTooShort.fromJson(json as Map<String, dynamic>));
+      return GetBulkPriceBadRequestErrorDomainTooShort(
+          DomainTooShort.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return GetBulkPriceBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
+      return GetBulkPriceBadRequestErrorTldNotSupported(
+          TldNotSupported.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return GetBulkPriceBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
+      return GetBulkPriceBadRequestErrorHttpApiDecode(
+          HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for GetBulkPriceBadRequestError");
   }
 }
 
-final class GetBulkPriceBadRequestErrorBadRequest extends GetBulkPriceBadRequestError {
+final class GetBulkPriceBadRequestErrorBadRequest
+    extends GetBulkPriceBadRequestError {
   final BadRequest value;
   const GetBulkPriceBadRequestErrorBadRequest(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetBulkPriceBadRequestErrorDomainTooShort extends GetBulkPriceBadRequestError {
+final class GetBulkPriceBadRequestErrorDomainTooShort
+    extends GetBulkPriceBadRequestError {
   final DomainTooShort value;
   const GetBulkPriceBadRequestErrorDomainTooShort(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetBulkPriceBadRequestErrorTldNotSupported extends GetBulkPriceBadRequestError {
+final class GetBulkPriceBadRequestErrorTldNotSupported
+    extends GetBulkPriceBadRequestError {
   final TldNotSupported value;
   const GetBulkPriceBadRequestErrorTldNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetBulkPriceBadRequestErrorHttpApiDecode extends GetBulkPriceBadRequestError {
+final class GetBulkPriceBadRequestErrorHttpApiDecode
+    extends GetBulkPriceBadRequestError {
   final HttpApiDecodeError value;
   const GetBulkPriceBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class GetBulkPriceResponseResultsItemPurchasePrice extends SdkUnion {
   const GetBulkPriceResponseResultsItemPurchasePrice();
   factory GetBulkPriceResponseResultsItemPurchasePrice.fromJson(Object? json) {
-    if (json is String) { return GetBulkPriceResponseResultsItemPurchasePriceString(json); }
-    if (json is num) { return GetBulkPriceResponseResultsItemPurchasePriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetBulkPriceResponseResultsItemPurchasePrice");
+    if (json is String) {
+      return GetBulkPriceResponseResultsItemPurchasePriceString(json);
+    }
+    if (json is num) {
+      return GetBulkPriceResponseResultsItemPurchasePriceDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetBulkPriceResponseResultsItemPurchasePrice");
   }
 }
 
-final class GetBulkPriceResponseResultsItemPurchasePriceDouble extends GetBulkPriceResponseResultsItemPurchasePrice {
+final class GetBulkPriceResponseResultsItemPurchasePriceDouble
+    extends GetBulkPriceResponseResultsItemPurchasePrice {
   final double value;
   const GetBulkPriceResponseResultsItemPurchasePriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetBulkPriceResponseResultsItemPurchasePriceString extends GetBulkPriceResponseResultsItemPurchasePrice {
+final class GetBulkPriceResponseResultsItemPurchasePriceString
+    extends GetBulkPriceResponseResultsItemPurchasePrice {
   final String value;
   const GetBulkPriceResponseResultsItemPurchasePriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class GetBulkPriceResponseResultsItemRenewalPrice extends SdkUnion {
   const GetBulkPriceResponseResultsItemRenewalPrice();
   factory GetBulkPriceResponseResultsItemRenewalPrice.fromJson(Object? json) {
-    if (json is String) { return GetBulkPriceResponseResultsItemRenewalPriceString(json); }
-    if (json is num) { return GetBulkPriceResponseResultsItemRenewalPriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetBulkPriceResponseResultsItemRenewalPrice");
+    if (json is String) {
+      return GetBulkPriceResponseResultsItemRenewalPriceString(json);
+    }
+    if (json is num) {
+      return GetBulkPriceResponseResultsItemRenewalPriceDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetBulkPriceResponseResultsItemRenewalPrice");
   }
 }
 
-final class GetBulkPriceResponseResultsItemRenewalPriceDouble extends GetBulkPriceResponseResultsItemRenewalPrice {
+final class GetBulkPriceResponseResultsItemRenewalPriceDouble
+    extends GetBulkPriceResponseResultsItemRenewalPrice {
   final double value;
   const GetBulkPriceResponseResultsItemRenewalPriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetBulkPriceResponseResultsItemRenewalPriceString extends GetBulkPriceResponseResultsItemRenewalPrice {
+final class GetBulkPriceResponseResultsItemRenewalPriceString
+    extends GetBulkPriceResponseResultsItemRenewalPrice {
   final String value;
   const GetBulkPriceResponseResultsItemRenewalPriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class GetBulkPriceResponseResultsItemTransferPrice extends SdkUnion {
   const GetBulkPriceResponseResultsItemTransferPrice();
   factory GetBulkPriceResponseResultsItemTransferPrice.fromJson(Object? json) {
-    if (json is String) { return GetBulkPriceResponseResultsItemTransferPriceString(json); }
-    if (json is num) { return GetBulkPriceResponseResultsItemTransferPriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetBulkPriceResponseResultsItemTransferPrice");
+    if (json is String) {
+      return GetBulkPriceResponseResultsItemTransferPriceString(json);
+    }
+    if (json is num) {
+      return GetBulkPriceResponseResultsItemTransferPriceDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetBulkPriceResponseResultsItemTransferPrice");
   }
 }
 
-final class GetBulkPriceResponseResultsItemTransferPriceDouble extends GetBulkPriceResponseResultsItemTransferPrice {
+final class GetBulkPriceResponseResultsItemTransferPriceDouble
+    extends GetBulkPriceResponseResultsItemTransferPrice {
   final double value;
   const GetBulkPriceResponseResultsItemTransferPriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetBulkPriceResponseResultsItemTransferPriceString extends GetBulkPriceResponseResultsItemTransferPrice {
+final class GetBulkPriceResponseResultsItemTransferPriceString
+    extends GetBulkPriceResponseResultsItemTransferPrice {
   final String value;
   const GetBulkPriceResponseResultsItemTransferPriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

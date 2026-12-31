@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ProjectMembersNamespace {
   final ClientConfig _config;
   ProjectMembersNamespace(ClientConfig config) : _config = config;
+
   /// Lists members of a project, with pagination and optional filtering by addition time or member details. Use `limit`
   /// to control the number of members returned and `search` to match names, usernames, or email addresses.
   ///
@@ -77,5 +78,4 @@ class ProjectMembersNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

@@ -69,61 +69,86 @@ class GetRecordsResponseWithOnlyRecordsRecordsItem implements SdkJsonModel {
     Object? updated = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetRecordsResponseWithOnlyRecordsRecordsItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    created: identical(created, sdkOmittedValue) ? this.created : created as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    mxPriority: identical(mxPriority, sdkOmittedValue) ? this.mxPriority : mxPriority as double?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    priority: identical(priority, sdkOmittedValue) ? this.priority : priority as double?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetRecordsResponseWithOnlyRecordsRecordsItemType,
-    updated: identical(updated, sdkOmittedValue) ? this.updated : updated as double?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      GetRecordsResponseWithOnlyRecordsRecordsItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        mxPriority: identical(mxPriority, sdkOmittedValue)
+            ? this.mxPriority
+            : mxPriority as double?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        priority: identical(priority, sdkOmittedValue)
+            ? this.priority
+            : priority as double?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetRecordsResponseWithOnlyRecordsRecordsItemType,
+        updated: identical(updated, sdkOmittedValue)
+            ? this.updated
+            : updated as double?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory GetRecordsResponseWithOnlyRecordsRecordsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRecordsResponseWithOnlyRecordsRecordsItem(
-    comment: json['comment'] as String?,
-    created: (json['created'] as num?)?.toDouble(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    creator: sdkRequired<String>(json['creator'] as String?, 'creator'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    mxPriority: (json['mxPriority'] as num?)?.toDouble(),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    priority: (json['priority'] as num?)?.toDouble(),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    type: sdkRequired<GetRecordsResponseWithOnlyRecordsRecordsItemType>(
-      json['type'] != null ? GetRecordsResponseWithOnlyRecordsRecordsItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updated: (json['updated'] as num?)?.toDouble(),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetRecordsResponseWithOnlyRecordsRecordsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRecordsResponseWithOnlyRecordsRecordsItem(
+            comment: json['comment'] as String?,
+            created: (json['created'] as num?)?.toDouble(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            creator: sdkRequired<String>(json['creator'] as String?, 'creator'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            mxPriority: (json['mxPriority'] as num?)?.toDouble(),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            priority: (json['priority'] as num?)?.toDouble(),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            type: sdkRequired<GetRecordsResponseWithOnlyRecordsRecordsItemType>(
+              json['type'] != null
+                  ? GetRecordsResponseWithOnlyRecordsRecordsItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updated: (json['updated'] as num?)?.toDouble(),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    'created': created,
-    'createdAt': createdAt,
-    'creator': creator,
-    'id': id,
-    if (mxPriority case final value?) 'mxPriority': value,
-    'name': name,
-    if (priority case final value?) 'priority': value,
-    'slug': slug,
-    if (ttl case final value?) 'ttl': value,
-    'type': type.toJson(),
-    'updated': updated,
-    'updatedAt': updatedAt,
-    'value': value,
-  };
+        if (comment case final value?) 'comment': value,
+        'created': created,
+        'createdAt': createdAt,
+        'creator': creator,
+        'id': id,
+        if (mxPriority case final value?) 'mxPriority': value,
+        'name': name,
+        if (priority case final value?) 'priority': value,
+        'slug': slug,
+        if (ttl case final value?) 'ttl': value,
+        'type': type.toJson(),
+        'updated': updated,
+        'updatedAt': updatedAt,
+        'value': value,
+      };
 }
 
 class GetRecordsResponseWithOnlyRecords implements SdkJsonModel {
@@ -131,31 +156,41 @@ class GetRecordsResponseWithOnlyRecords implements SdkJsonModel {
 
   const GetRecordsResponseWithOnlyRecords({required this.records});
 
-  GetRecordsResponseWithOnlyRecords Function({
-    List<GetRecordsResponseWithOnlyRecordsRecordsItem> records
-  }) get copyWith => _copyWith;
+  GetRecordsResponseWithOnlyRecords Function(
+          {List<GetRecordsResponseWithOnlyRecordsRecordsItem> records})
+      get copyWith => _copyWith;
 
-  GetRecordsResponseWithOnlyRecords _copyWith({Object? records = sdkOmittedValue}) => GetRecordsResponseWithOnlyRecords(
-    records: identical(
-      records,
-      sdkOmittedValue,
-    ) ? this.records : records as List<GetRecordsResponseWithOnlyRecordsRecordsItem>,
-  );
+  GetRecordsResponseWithOnlyRecords _copyWith(
+          {Object? records = sdkOmittedValue}) =>
+      GetRecordsResponseWithOnlyRecords(
+        records: identical(
+          records,
+          sdkOmittedValue,
+        )
+            ? this.records
+            : records as List<GetRecordsResponseWithOnlyRecordsRecordsItem>,
+      );
 
-  factory GetRecordsResponseWithOnlyRecords.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRecordsResponseWithOnlyRecords(
-    records: sdkRequired<List<GetRecordsResponseWithOnlyRecordsRecordsItem>>(
-      (json['records'] as List?)?.map(
-        (e) => GetRecordsResponseWithOnlyRecordsRecordsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'records',
-    ),
-  ), json);
+  factory GetRecordsResponseWithOnlyRecords.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRecordsResponseWithOnlyRecords(
+            records:
+                sdkRequired<List<GetRecordsResponseWithOnlyRecordsRecordsItem>>(
+              (json['records'] as List?)
+                  ?.map((e) =>
+                      GetRecordsResponseWithOnlyRecordsRecordsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'records',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'records': records.map((item) => item.toJson()).toList(),
-  };
+        'records': records.map((item) => item.toJson()).toList(),
+      };
 }
 
 class GetRecordsResponseWithPaginationRecordsItem implements SdkJsonModel {
@@ -223,61 +258,86 @@ class GetRecordsResponseWithPaginationRecordsItem implements SdkJsonModel {
     Object? updated = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetRecordsResponseWithPaginationRecordsItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    created: identical(created, sdkOmittedValue) ? this.created : created as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    mxPriority: identical(mxPriority, sdkOmittedValue) ? this.mxPriority : mxPriority as double?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    priority: identical(priority, sdkOmittedValue) ? this.priority : priority as double?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetRecordsResponseWithPaginationRecordsItemType,
-    updated: identical(updated, sdkOmittedValue) ? this.updated : updated as double?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      GetRecordsResponseWithPaginationRecordsItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        mxPriority: identical(mxPriority, sdkOmittedValue)
+            ? this.mxPriority
+            : mxPriority as double?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        priority: identical(priority, sdkOmittedValue)
+            ? this.priority
+            : priority as double?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetRecordsResponseWithPaginationRecordsItemType,
+        updated: identical(updated, sdkOmittedValue)
+            ? this.updated
+            : updated as double?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory GetRecordsResponseWithPaginationRecordsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRecordsResponseWithPaginationRecordsItem(
-    comment: json['comment'] as String?,
-    created: (json['created'] as num?)?.toDouble(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    creator: sdkRequired<String>(json['creator'] as String?, 'creator'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    mxPriority: (json['mxPriority'] as num?)?.toDouble(),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    priority: (json['priority'] as num?)?.toDouble(),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    type: sdkRequired<GetRecordsResponseWithPaginationRecordsItemType>(
-      json['type'] != null ? GetRecordsResponseWithPaginationRecordsItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updated: (json['updated'] as num?)?.toDouble(),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetRecordsResponseWithPaginationRecordsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRecordsResponseWithPaginationRecordsItem(
+            comment: json['comment'] as String?,
+            created: (json['created'] as num?)?.toDouble(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            creator: sdkRequired<String>(json['creator'] as String?, 'creator'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            mxPriority: (json['mxPriority'] as num?)?.toDouble(),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            priority: (json['priority'] as num?)?.toDouble(),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            type: sdkRequired<GetRecordsResponseWithPaginationRecordsItemType>(
+              json['type'] != null
+                  ? GetRecordsResponseWithPaginationRecordsItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updated: (json['updated'] as num?)?.toDouble(),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    'created': created,
-    'createdAt': createdAt,
-    'creator': creator,
-    'id': id,
-    if (mxPriority case final value?) 'mxPriority': value,
-    'name': name,
-    if (priority case final value?) 'priority': value,
-    'slug': slug,
-    if (ttl case final value?) 'ttl': value,
-    'type': type.toJson(),
-    'updated': updated,
-    'updatedAt': updatedAt,
-    'value': value,
-  };
+        if (comment case final value?) 'comment': value,
+        'created': created,
+        'createdAt': createdAt,
+        'creator': creator,
+        'id': id,
+        if (mxPriority case final value?) 'mxPriority': value,
+        'name': name,
+        if (priority case final value?) 'priority': value,
+        'slug': slug,
+        if (ttl case final value?) 'ttl': value,
+        'type': type.toJson(),
+        'updated': updated,
+        'updatedAt': updatedAt,
+        'value': value,
+      };
 }
 
 /// Successful response retrieving a list of paginated DNS records.
@@ -287,7 +347,8 @@ class GetRecordsResponseWithPagination implements SdkJsonModel {
   final Pagination pagination;
   final List<GetRecordsResponseWithPaginationRecordsItem> records;
 
-  const GetRecordsResponseWithPagination({required this.pagination, required this.records});
+  const GetRecordsResponseWithPagination(
+      {required this.pagination, required this.records});
 
   GetRecordsResponseWithPagination Function({
     Pagination pagination,
@@ -297,56 +358,78 @@ class GetRecordsResponseWithPagination implements SdkJsonModel {
   GetRecordsResponseWithPagination _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? records = sdkOmittedValue,
-  }) => GetRecordsResponseWithPagination(
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as Pagination,
-    records: identical(
-      records,
-      sdkOmittedValue,
-    ) ? this.records : records as List<GetRecordsResponseWithPaginationRecordsItem>,
-  );
+  }) =>
+      GetRecordsResponseWithPagination(
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as Pagination,
+        records: identical(
+          records,
+          sdkOmittedValue,
+        )
+            ? this.records
+            : records as List<GetRecordsResponseWithPaginationRecordsItem>,
+      );
 
-  factory GetRecordsResponseWithPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRecordsResponseWithPagination(
-    pagination: sdkRequired<Pagination>(
-      json['pagination'] != null ? Pagination.fromJson(json['pagination'] as Map<String, dynamic>) : null,
-      'pagination',
-    ),
-    records: sdkRequired<List<GetRecordsResponseWithPaginationRecordsItem>>(
-      (json['records'] as List?)?.map(
-        (e) => GetRecordsResponseWithPaginationRecordsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'records',
-    ),
-  ), json);
+  factory GetRecordsResponseWithPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRecordsResponseWithPagination(
+            pagination: sdkRequired<Pagination>(
+              json['pagination'] != null
+                  ? Pagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            records:
+                sdkRequired<List<GetRecordsResponseWithPaginationRecordsItem>>(
+              (json['records'] as List?)
+                  ?.map((e) =>
+                      GetRecordsResponseWithPaginationRecordsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'records',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'records': records.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'records': records.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class GetRecordsResponse extends SdkUnion {
   const GetRecordsResponse();
   factory GetRecordsResponse.fromJson(Object? json) {
-    if (json is String) { return GetRecordsResponseString(json); }
+    if (json is String) {
+      return GetRecordsResponseString(json);
+    }
     if (json is Map<String, dynamic>) {
       try {
         final value = GetRecordsResponseWithOnlyRecords.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetRecordsResponseWithOnly(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetRecordsResponseWithOnly(value);
+        }
       } catch (_) {}
       try {
         final value = GetRecordsResponseWithPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetRecordsResponseWithPaginationModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetRecordsResponseWithPaginationModel(value);
+        }
       } catch (_) {}
     }
     try {
-      return GetRecordsResponseWithOnly(GetRecordsResponseWithOnlyRecords.fromJson(json as Map<String, dynamic>));
+      return GetRecordsResponseWithOnly(
+          GetRecordsResponseWithOnlyRecords.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetRecordsResponseWithPaginationModel(
-        GetRecordsResponseWithPagination.fromJson(json as Map<String, dynamic>)
-      );
+          GetRecordsResponseWithPagination.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for GetRecordsResponse");
   }
@@ -355,17 +438,20 @@ sealed class GetRecordsResponse extends SdkUnion {
 final class GetRecordsResponseString extends GetRecordsResponse {
   final String value;
   const GetRecordsResponseString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRecordsResponseWithOnly extends GetRecordsResponse {
   final GetRecordsResponseWithOnlyRecords value;
   const GetRecordsResponseWithOnly(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetRecordsResponseWithPaginationModel extends GetRecordsResponse {
   final GetRecordsResponseWithPagination value;
   const GetRecordsResponseWithPaginationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

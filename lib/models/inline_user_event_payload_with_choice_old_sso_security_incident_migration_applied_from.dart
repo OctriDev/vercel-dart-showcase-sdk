@@ -6,161 +6,208 @@ part of 'inline.dart';
 // Inline operation models
 /// Optional enumerated value serialized in the `april2026SecurityIncidentMigrationAppliedFrom` wire field.
 final class UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._(this.value);
+  const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._(value);
+  factory UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._('preview');
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
-      && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `cve55182MigrationAppliedFrom` wire field.
 final class UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom._(this.value);
+  const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom._(value);
+  factory UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom._('preview');
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom
-      && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `deploymentType` wire field.
 final class UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType._(this.value);
+  const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType._(value);
+  factory UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType
+          ._(value);
 
-  static const all = UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType
+          ._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType._('preview');
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType
+          ._('all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType
+          ._('prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType && other.value == value;
+      other
+          is UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `ssoProtection` wire field.
 final class UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset {
-
   final String value;
 
-  const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._(this.value);
+  const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset.fromJson(String value) =>
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._(value);
+  factory UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._(value);
 
-  static const all = UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._('all');
+  static const all =
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._('all');
   static const allExceptCustomDomains =
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._('all_except_custom_domains');
-  static const preview = UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._('preview');
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._(
+          'all_except_custom_domains');
+  static const preview =
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._('prod_deployment_urls_and_all_previews');
+      UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset && other.value == value;
+      other is UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `projectIds` wire field.
 final class UserEventPayloadWithChoiceProjectIdsProjectIdsAll {
-
   final String value;
 
   const UserEventPayloadWithChoiceProjectIdsProjectIdsAll._(this.value);
 
-  factory UserEventPayloadWithChoiceProjectIdsProjectIdsAll.fromJson(String value) =>
-    UserEventPayloadWithChoiceProjectIdsProjectIdsAll._(value);
+  factory UserEventPayloadWithChoiceProjectIdsProjectIdsAll.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceProjectIdsProjectIdsAll._(value);
 
   static const all = UserEventPayloadWithChoiceProjectIdsProjectIdsAll._('all');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithChoiceProjectIdsProjectIdsAll && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithChoiceProjectIdsProjectIdsAll &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 enum UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType {
   user;
 
-  static UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType fromJson(String value) {
+  static UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType
+      fromJson(String value) {
     switch (value) {
-      case 'user': return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType.user;
-      default: throw ArgumentError(
-        'Unknown UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType: $value'
-      );
+      case 'user':
+        return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType
+            .user;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType.user: return 'user';
+      case UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType
+            .user:
+        return 'user';
     }
   }
 
@@ -172,18 +219,23 @@ enum UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType {
 enum UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType {
   app;
 
-  static UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType fromJson(String value) {
+  static UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType
+      fromJson(String value) {
     switch (value) {
-      case 'app': return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType.app;
-      default: throw ArgumentError(
-        'Unknown UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType: $value'
-      );
+      case 'app':
+        return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType
+            .app;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType.app: return 'app';
+      case UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType
+            .app:
+        return 'app';
     }
   }
 
@@ -195,18 +247,23 @@ enum UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType {
 enum UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType {
   user;
 
-  static UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType fromJson(String value) {
+  static UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType
+      fromJson(String value) {
     switch (value) {
-      case 'user': return UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType.user;
-      default: throw ArgumentError(
-        'Unknown UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType: $value'
-      );
+      case 'user':
+        return UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType
+            .user;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType.user: return 'user';
+      case UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType
+            .user:
+        return 'user';
     }
   }
 
@@ -218,18 +275,23 @@ enum UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalUserType {
 enum UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType {
   app;
 
-  static UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType fromJson(String value) {
+  static UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType
+      fromJson(String value) {
     switch (value) {
-      case 'app': return UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType.app;
-      default: throw ArgumentError(
-        'Unknown UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType: $value'
-      );
+      case 'app':
+        return UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType
+            .app;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType.app: return 'app';
+      case UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType
+            .app:
+        return 'app';
     }
   }
 
@@ -239,26 +301,33 @@ enum UserEventPayloadWithNewEnvVarOldEnvVarLastEditedByPrincipalAppType {
 
 /// Whether microfrontends are enabled for this project.
 final class UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled._(this.value);
+  const UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled.fromJson(bool value) =>
-    UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled._(value);
+  factory UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled
+          ._(value);
 
-  static const true_ = UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled._(true);
+  static const true_ =
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled && other.value == value;
+      other
+          is UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
@@ -266,77 +335,99 @@ final class UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaul
 /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
 /// charged for and we do not call any billing APIs for this project.
 final class UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(this.value);
+  const UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits.fromJson(bool value) =>
-    UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(value);
+  factory UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(false);
-  static const true_ = UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
-      && other.value == value;
+      other
+          is UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `isDefaultApp` wire field.
 final class UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp {
-
   final bool value;
 
-  const UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp._(this.value);
+  const UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp._(
+      this.value);
 
-  factory UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp.fromJson(bool value) =>
-    UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp._(value);
+  factory UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp
+          ._(value);
 
-  static const true_ = UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp._(true);
+  static const true_ =
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp
-      && other.value == value;
+      other
+          is UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithIsDefaultAppIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to add microfrontends routing to aliases. This means domains in this project will route as a microfrontend.
 final class UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting {
-
   final bool value;
 
-  const UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(this.value);
+  const UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(
+      this.value);
 
-  factory UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting.fromJson(bool value) =>
-    UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(value);
+  factory UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(value);
 
-  static const false_ = UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(false);
-  static const true_ = UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(true);
+  static const false_ =
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
-      && other.value == value;
+      other
+          is UserEventPayloadWithPrevProjectPrevProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

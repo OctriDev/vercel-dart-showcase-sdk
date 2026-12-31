@@ -10,35 +10,43 @@ sealed class CreateDeploymentResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = CreateDeploymentResponseWithoutBootedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentResponseWithoutBootedAtModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return CreateDeploymentResponseWithoutBootedAtModel(value);
+        }
       } catch (_) {}
       try {
         final value = CreateDeploymentResponseLambdas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentResponseLambdasModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return CreateDeploymentResponseLambdasModel(value);
+        }
       } catch (_) {}
     }
     try {
       return CreateDeploymentResponseWithoutBootedAtModel(
-        CreateDeploymentResponseWithoutBootedAt.fromJson(json as Map<String, dynamic>)
-      );
+          CreateDeploymentResponseWithoutBootedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateDeploymentResponseLambdasModel(
-        CreateDeploymentResponseLambdas.fromJson(json as Map<String, dynamic>)
-      );
+          CreateDeploymentResponseLambdas.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentResponse");
   }
 }
 
-final class CreateDeploymentResponseWithoutBootedAtModel extends CreateDeploymentResponse {
+final class CreateDeploymentResponseWithoutBootedAtModel
+    extends CreateDeploymentResponse {
   final CreateDeploymentResponseWithoutBootedAt value;
   const CreateDeploymentResponseWithoutBootedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasModel extends CreateDeploymentResponse {
+final class CreateDeploymentResponseLambdasModel
+    extends CreateDeploymentResponse {
   final CreateDeploymentResponseLambdas value;
   const CreateDeploymentResponseLambdasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

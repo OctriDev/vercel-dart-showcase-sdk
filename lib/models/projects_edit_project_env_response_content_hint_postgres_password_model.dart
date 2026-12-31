@@ -4,32 +4,43 @@
 part of 'projects_edit.dart';
 
 // projects_edit domain models
-final class EditProjectEnvResponseContentHintPostgresPasswordModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintPostgresPasswordModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresPassword value;
   const EditProjectEnvResponseContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintPostgresDatabaseModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintPostgresDatabaseModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresDatabase value;
   const EditProjectEnvResponseContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintPostgresUrlNoSslModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintPostgresUrlNoSslModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresUrlNoSsl value;
   const EditProjectEnvResponseContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintIntegrationStoreSecretModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintIntegrationStoreSecretModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintIntegrationStoreSecret value;
-  const EditProjectEnvResponseContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const EditProjectEnvResponseContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class EditProjectEnvResponseContentHintFlagsConnectionStringModel extends EditProjectEnvResponseContentHint {
+final class EditProjectEnvResponseContentHintFlagsConnectionStringModel
+    extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintFlagsConnectionString value;
   const EditProjectEnvResponseContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

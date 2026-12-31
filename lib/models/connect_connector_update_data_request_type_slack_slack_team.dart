@@ -5,15 +5,19 @@ part of 'connect.dart';
 
 // connect domain models
 /// Slack workspace metadata.
-class ConnectConnectorUpdateDataRequestTypeSlackSlackTeam implements SdkJsonModel {
+class ConnectConnectorUpdateDataRequestTypeSlackSlackTeam
+    implements SdkJsonModel {
   /// Slack workspace ID.
   final String id;
+
   /// Slack workspace name.
   final String? name;
+
   /// Slack workspace domain.
   final String? domain;
 
-  const ConnectConnectorUpdateDataRequestTypeSlackSlackTeam({required this.id, this.name, this.domain});
+  const ConnectConnectorUpdateDataRequestTypeSlackSlackTeam(
+      {required this.id, this.name, this.domain});
 
   ConnectConnectorUpdateDataRequestTypeSlackSlackTeam Function({
     String id,
@@ -25,34 +29,44 @@ class ConnectConnectorUpdateDataRequestTypeSlackSlackTeam implements SdkJsonMode
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? domain = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataRequestTypeSlackSlackTeam(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataRequestTypeSlackSlackTeam(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        domain: identical(domain, sdkOmittedValue)
+            ? this.domain
+            : domain as String?,
+      );
 
-  factory ConnectConnectorUpdateDataRequestTypeSlackSlackTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataRequestTypeSlackSlackTeam(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    domain: json['domain'] as String?,
-  ), json);
+  factory ConnectConnectorUpdateDataRequestTypeSlackSlackTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataRequestTypeSlackSlackTeam(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            domain: json['domain'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (name case final value?) 'name': value,
-    if (domain case final value?) 'domain': value,
-  };
+        'id': id,
+        if (name case final value?) 'name': value,
+        if (domain case final value?) 'domain': value,
+      };
 }
 
-class ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem implements SdkJsonModel {
+class ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem
+    implements SdkJsonModel {
   /// Slash command including its leading slash.
   final String command;
+
   /// Description shown for the slash command in Slack.
   final String description;
+
   /// Optional usage hint shown for the slash command.
   final String? usageHint;
+
   /// Whether Slack should escape command arguments.
   final bool? shouldEscape;
 
@@ -75,37 +89,54 @@ class ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem implements Sdk
     Object? description = sdkOmittedValue,
     Object? usageHint = sdkOmittedValue,
     Object? shouldEscape = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem(
-    command: identical(command, sdkOmittedValue) ? this.command : command as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    usageHint: identical(usageHint, sdkOmittedValue) ? this.usageHint : usageHint as String?,
-    shouldEscape: identical(shouldEscape, sdkOmittedValue) ? this.shouldEscape : shouldEscape as bool?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem(
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        usageHint: identical(usageHint, sdkOmittedValue)
+            ? this.usageHint
+            : usageHint as String?,
+        shouldEscape: identical(shouldEscape, sdkOmittedValue)
+            ? this.shouldEscape
+            : shouldEscape as bool?,
+      );
 
-  factory ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem(
-    command: sdkRequired<String>(json['command'] as String?, 'command'),
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    usageHint: json['usageHint'] as String?,
-    shouldEscape: json['shouldEscape'] as bool?,
-  ), json);
+  factory ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem(
+            command: sdkRequired<String>(json['command'] as String?, 'command'),
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            usageHint: json['usageHint'] as String?,
+            shouldEscape: json['shouldEscape'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'command': command,
-    'description': description,
-    if (usageHint case final value?) 'usageHint': value,
-    if (shouldEscape case final value?) 'shouldEscape': value,
-  };
+        'command': command,
+        'description': description,
+        if (usageHint case final value?) 'usageHint': value,
+        if (shouldEscape case final value?) 'shouldEscape': value,
+      };
 }
 
-class ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem implements SdkJsonModel {
+class ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem
+    implements SdkJsonModel {
   /// Where Slack exposes the shortcut.
   final ConnectConnectorUpdateDataRequestTypeSlackShortcutsItemType type;
+
   /// Shortcut display name.
   final String name;
+
   /// Identifier included in the shortcut callback.
   final String callbackId;
+
   /// Description shown for the shortcut in Slack.
   final String description;
 
@@ -128,61 +159,89 @@ class ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem implements SdkJson
     Object? name = sdkOmittedValue,
     Object? callbackId = sdkOmittedValue,
     Object? description = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ConnectConnectorUpdateDataRequestTypeSlackShortcutsItemType,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    callbackId: identical(callbackId, sdkOmittedValue) ? this.callbackId : callbackId as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-  );
+  }) =>
+      ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as ConnectConnectorUpdateDataRequestTypeSlackShortcutsItemType,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        callbackId: identical(callbackId, sdkOmittedValue)
+            ? this.callbackId
+            : callbackId as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+      );
 
-  factory ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem(
-    type: sdkRequired<ConnectConnectorUpdateDataRequestTypeSlackShortcutsItemType>(
-      json['type'] != null
-        ? ConnectConnectorUpdateDataRequestTypeSlackShortcutsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    callbackId: sdkRequired<String>(json['callbackId'] as String?, 'callbackId'),
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-  ), json);
+  factory ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem(
+            type: sdkRequired<
+                ConnectConnectorUpdateDataRequestTypeSlackShortcutsItemType>(
+              json['type'] != null
+                  ? ConnectConnectorUpdateDataRequestTypeSlackShortcutsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            callbackId: sdkRequired<String>(
+                json['callbackId'] as String?, 'callbackId'),
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'name': name,
-    'callbackId': callbackId,
-    'description': description,
-  };
+        'type': type.toJson(),
+        'name': name,
+        'callbackId': callbackId,
+        'description': description,
+      };
 }
 
 class ConnectConnectorUpdateDataRequestTypeSlack implements SdkJsonModel {
   /// Slack app ID.
   final String? appId;
+
   /// Slack app display name.
   final String? appName;
+
   /// Slack app OAuth client ID.
   final String? clientId;
+
   /// Slack app OAuth client secret.
   final String? clientSecret;
+
   /// Slack workspace metadata.
   final ConnectConnectorUpdateDataRequestTypeSlackSlackTeam? slackTeam;
+
   /// Slack request signing secret.
   final String? signingSecret;
+
   /// Legacy Slack webhook verification token.
   final String? verificationToken;
+
   /// OAuth scopes requested for Slack bot tokens.
   final List<String>? botScopes;
+
   /// OAuth scopes requested for Slack user tokens.
   final List<String>? userScopes;
+
   /// Slash commands configured for the managed Slack app.
-  final List<ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem>? slashCommands;
+  final List<ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem>?
+      slashCommands;
+
   /// Global and message shortcuts configured for the Slack app.
-  final List<ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem>? shortcuts;
+  final List<ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem>?
+      shortcuts;
+
   /// Additional provider metadata stored with the connector.
   final Map<String, dynamic>? extras;
 
@@ -211,7 +270,8 @@ class ConnectConnectorUpdateDataRequestTypeSlack implements SdkJsonModel {
     String? verificationToken,
     List<String>? botScopes,
     List<String>? userScopes,
-    List<ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem>? slashCommands,
+    List<ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem>?
+        slashCommands,
     List<ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem>? shortcuts,
     Map<String, dynamic>? extras,
   }) get copyWith => _copyWith;
@@ -229,79 +289,121 @@ class ConnectConnectorUpdateDataRequestTypeSlack implements SdkJsonModel {
     Object? slashCommands = sdkOmittedValue,
     Object? shortcuts = sdkOmittedValue,
     Object? extras = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataRequestTypeSlack(
-    appId: identical(appId, sdkOmittedValue) ? this.appId : appId as String?,
-    appName: identical(appName, sdkOmittedValue) ? this.appName : appName as String?,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    clientSecret: identical(clientSecret, sdkOmittedValue) ? this.clientSecret : clientSecret as String?,
-    slackTeam: identical(
-      slackTeam,
-      sdkOmittedValue,
-    ) ? this.slackTeam : slackTeam as ConnectConnectorUpdateDataRequestTypeSlackSlackTeam?,
-    signingSecret: identical(signingSecret, sdkOmittedValue) ? this.signingSecret : signingSecret as String?,
-    verificationToken: identical(
-      verificationToken,
-      sdkOmittedValue,
-    ) ? this.verificationToken : verificationToken as String?,
-    botScopes: identical(botScopes, sdkOmittedValue) ? this.botScopes : botScopes as List<String>?,
-    userScopes: identical(userScopes, sdkOmittedValue) ? this.userScopes : userScopes as List<String>?,
-    slashCommands: identical(
-      slashCommands,
-      sdkOmittedValue,
-    ) ? this.slashCommands : slashCommands as List<ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem>?,
-    shortcuts: identical(
-      shortcuts,
-      sdkOmittedValue,
-    ) ? this.shortcuts : shortcuts as List<ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem>?,
-    extras: identical(extras, sdkOmittedValue) ? this.extras : extras as Map<String, dynamic>?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataRequestTypeSlack(
+        appId:
+            identical(appId, sdkOmittedValue) ? this.appId : appId as String?,
+        appName: identical(appName, sdkOmittedValue)
+            ? this.appName
+            : appName as String?,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        clientSecret: identical(clientSecret, sdkOmittedValue)
+            ? this.clientSecret
+            : clientSecret as String?,
+        slackTeam: identical(
+          slackTeam,
+          sdkOmittedValue,
+        )
+            ? this.slackTeam
+            : slackTeam as ConnectConnectorUpdateDataRequestTypeSlackSlackTeam?,
+        signingSecret: identical(signingSecret, sdkOmittedValue)
+            ? this.signingSecret
+            : signingSecret as String?,
+        verificationToken: identical(
+          verificationToken,
+          sdkOmittedValue,
+        )
+            ? this.verificationToken
+            : verificationToken as String?,
+        botScopes: identical(botScopes, sdkOmittedValue)
+            ? this.botScopes
+            : botScopes as List<String>?,
+        userScopes: identical(userScopes, sdkOmittedValue)
+            ? this.userScopes
+            : userScopes as List<String>?,
+        slashCommands: identical(
+          slashCommands,
+          sdkOmittedValue,
+        )
+            ? this.slashCommands
+            : slashCommands as List<
+                ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem>?,
+        shortcuts: identical(
+          shortcuts,
+          sdkOmittedValue,
+        )
+            ? this.shortcuts
+            : shortcuts as List<
+                ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem>?,
+        extras: identical(extras, sdkOmittedValue)
+            ? this.extras
+            : extras as Map<String, dynamic>?,
+      );
 
-  factory ConnectConnectorUpdateDataRequestTypeSlack.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataRequestTypeSlack(
-    appId: json['appId'] as String?,
-    appName: json['appName'] as String?,
-    clientId: json['clientId'] as String?,
-    clientSecret: json['clientSecret'] as String?,
-    slackTeam: json['slackTeam'] != null ? ConnectConnectorUpdateDataRequestTypeSlackSlackTeam.fromJson(
-      json['slackTeam'] as Map<String, dynamic>
-    ) : null,
-    signingSecret: json['signingSecret'] as String?,
-    verificationToken: json['verificationToken'] as String?,
-    botScopes: (json['botScopes'] as List?)?.map((e) => e as String).toList(),
-    userScopes: (json['userScopes'] as List?)?.map((e) => e as String).toList(),
-    slashCommands: (json['slashCommands'] as List?)?.map(
-      (e) => ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    shortcuts: (json['shortcuts'] as List?)?.map(
-      (e) => ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    extras: json['extras'] == null ? null : json['extras'] as Map<String, dynamic>,
-  ), json);
+  factory ConnectConnectorUpdateDataRequestTypeSlack.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataRequestTypeSlack(
+            appId: json['appId'] as String?,
+            appName: json['appName'] as String?,
+            clientId: json['clientId'] as String?,
+            clientSecret: json['clientSecret'] as String?,
+            slackTeam: json['slackTeam'] != null
+                ? ConnectConnectorUpdateDataRequestTypeSlackSlackTeam.fromJson(
+                    json['slackTeam'] as Map<String, dynamic>)
+                : null,
+            signingSecret: json['signingSecret'] as String?,
+            verificationToken: json['verificationToken'] as String?,
+            botScopes:
+                (json['botScopes'] as List?)?.map((e) => e as String).toList(),
+            userScopes:
+                (json['userScopes'] as List?)?.map((e) => e as String).toList(),
+            slashCommands: (json['slashCommands'] as List?)
+                ?.map((e) =>
+                    ConnectConnectorUpdateDataRequestTypeSlackSlashCommandsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            shortcuts: (json['shortcuts'] as List?)
+                ?.map((e) =>
+                    ConnectConnectorUpdateDataRequestTypeSlackShortcutsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            extras: json['extras'] == null
+                ? null
+                : json['extras'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (appId case final value?) 'appId': value,
-    if (appName case final value?) 'appName': value,
-    if (clientId case final value?) 'clientId': value,
-    if (clientSecret case final value?) 'clientSecret': value,
-    if (slackTeam case final value?) 'slackTeam': value.toJson(),
-    if (signingSecret case final value?) 'signingSecret': value,
-    if (verificationToken case final value?) 'verificationToken': value,
-    if (botScopes case final value?) 'botScopes': value,
-    if (userScopes case final value?) 'userScopes': value,
-    if (slashCommands case final value?) 'slashCommands': value.map((item) => item.toJson()).toList(),
-    if (shortcuts case final value?) 'shortcuts': value.map((item) => item.toJson()).toList(),
-    if (extras case final value?) 'extras': value,
-  };
+        if (appId case final value?) 'appId': value,
+        if (appName case final value?) 'appName': value,
+        if (clientId case final value?) 'clientId': value,
+        if (clientSecret case final value?) 'clientSecret': value,
+        if (slackTeam case final value?) 'slackTeam': value.toJson(),
+        if (signingSecret case final value?) 'signingSecret': value,
+        if (verificationToken case final value?) 'verificationToken': value,
+        if (botScopes case final value?) 'botScopes': value,
+        if (userScopes case final value?) 'userScopes': value,
+        if (slashCommands case final value?)
+          'slashCommands': value.map((item) => item.toJson()).toList(),
+        if (shortcuts case final value?)
+          'shortcuts': value.map((item) => item.toJson()).toList(),
+        if (extras case final value?) 'extras': value,
+      };
 }
 
 class ConnectConnectorUpdateDataRequestTypeSnowflake implements SdkJsonModel {
   /// Snowflake account identifier.
   final String? accountIdentifier;
+
   /// Default Snowflake role for created sessions.
   final String? defaultSessionRole;
 
-  const ConnectConnectorUpdateDataRequestTypeSnowflake({this.accountIdentifier, this.defaultSessionRole});
+  const ConnectConnectorUpdateDataRequestTypeSnowflake(
+      {this.accountIdentifier, this.defaultSessionRole});
 
   ConnectConnectorUpdateDataRequestTypeSnowflake Function({
     String? accountIdentifier,
@@ -311,56 +413,72 @@ class ConnectConnectorUpdateDataRequestTypeSnowflake implements SdkJsonModel {
   ConnectConnectorUpdateDataRequestTypeSnowflake _copyWith({
     Object? accountIdentifier = sdkOmittedValue,
     Object? defaultSessionRole = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataRequestTypeSnowflake(
-    accountIdentifier: identical(
-      accountIdentifier,
-      sdkOmittedValue,
-    ) ? this.accountIdentifier : accountIdentifier as String?,
-    defaultSessionRole: identical(
-      defaultSessionRole,
-      sdkOmittedValue,
-    ) ? this.defaultSessionRole : defaultSessionRole as String?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataRequestTypeSnowflake(
+        accountIdentifier: identical(
+          accountIdentifier,
+          sdkOmittedValue,
+        )
+            ? this.accountIdentifier
+            : accountIdentifier as String?,
+        defaultSessionRole: identical(
+          defaultSessionRole,
+          sdkOmittedValue,
+        )
+            ? this.defaultSessionRole
+            : defaultSessionRole as String?,
+      );
 
-  factory ConnectConnectorUpdateDataRequestTypeSnowflake.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataRequestTypeSnowflake(
-    accountIdentifier: json['accountIdentifier'] as String?,
-    defaultSessionRole: json['defaultSessionRole'] as String?,
-  ), json);
+  factory ConnectConnectorUpdateDataRequestTypeSnowflake.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataRequestTypeSnowflake(
+            accountIdentifier: json['accountIdentifier'] as String?,
+            defaultSessionRole: json['defaultSessionRole'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (accountIdentifier case final value?) 'accountIdentifier': value,
-    if (defaultSessionRole case final value?) 'defaultSessionRole': value,
-  };
+        if (accountIdentifier case final value?) 'accountIdentifier': value,
+        if (defaultSessionRole case final value?) 'defaultSessionRole': value,
+      };
 }
 
-class ConnectConnectorUpdateDataRequestTypeSnowflakeWif implements SdkJsonModel {
+class ConnectConnectorUpdateDataRequestTypeSnowflakeWif
+    implements SdkJsonModel {
   /// Snowflake account identifier.
   final String? accountIdentifier;
 
-  const ConnectConnectorUpdateDataRequestTypeSnowflakeWif({this.accountIdentifier});
+  const ConnectConnectorUpdateDataRequestTypeSnowflakeWif(
+      {this.accountIdentifier});
 
-  ConnectConnectorUpdateDataRequestTypeSnowflakeWif Function({String? accountIdentifier}) get copyWith => _copyWith;
+  ConnectConnectorUpdateDataRequestTypeSnowflakeWif Function(
+      {String? accountIdentifier}) get copyWith => _copyWith;
 
-  ConnectConnectorUpdateDataRequestTypeSnowflakeWif _copyWith({
-    Object? accountIdentifier = sdkOmittedValue
-  }) => ConnectConnectorUpdateDataRequestTypeSnowflakeWif(
-    accountIdentifier: identical(
-      accountIdentifier,
-      sdkOmittedValue,
-    ) ? this.accountIdentifier : accountIdentifier as String?,
-  );
+  ConnectConnectorUpdateDataRequestTypeSnowflakeWif _copyWith(
+          {Object? accountIdentifier = sdkOmittedValue}) =>
+      ConnectConnectorUpdateDataRequestTypeSnowflakeWif(
+        accountIdentifier: identical(
+          accountIdentifier,
+          sdkOmittedValue,
+        )
+            ? this.accountIdentifier
+            : accountIdentifier as String?,
+      );
 
-  factory ConnectConnectorUpdateDataRequestTypeSnowflakeWif.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataRequestTypeSnowflakeWif(
-    accountIdentifier: json['accountIdentifier'] as String?,
-  ), json);
+  factory ConnectConnectorUpdateDataRequestTypeSnowflakeWif.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataRequestTypeSnowflakeWif(
+            accountIdentifier: json['accountIdentifier'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (accountIdentifier case final value?) 'accountIdentifier': value,
-  };
+        if (accountIdentifier case final value?) 'accountIdentifier': value,
+      };
 }
 
 class ConnectConnectorUpdateDataRequestTypeLinq implements SdkJsonModel {
@@ -368,7 +486,8 @@ class ConnectConnectorUpdateDataRequestTypeLinq implements SdkJsonModel {
   final String? apiToken;
   final List<String>? phoneNumbers;
 
-  const ConnectConnectorUpdateDataRequestTypeLinq({this.apiToken, this.phoneNumbers});
+  const ConnectConnectorUpdateDataRequestTypeLinq(
+      {this.apiToken, this.phoneNumbers});
 
   ConnectConnectorUpdateDataRequestTypeLinq Function({
     String? apiToken,
@@ -378,34 +497,47 @@ class ConnectConnectorUpdateDataRequestTypeLinq implements SdkJsonModel {
   ConnectConnectorUpdateDataRequestTypeLinq _copyWith({
     Object? apiToken = sdkOmittedValue,
     Object? phoneNumbers = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataRequestTypeLinq(
-    apiToken: identical(apiToken, sdkOmittedValue) ? this.apiToken : apiToken as String?,
-    phoneNumbers: identical(phoneNumbers, sdkOmittedValue) ? this.phoneNumbers : phoneNumbers as List<String>?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataRequestTypeLinq(
+        apiToken: identical(apiToken, sdkOmittedValue)
+            ? this.apiToken
+            : apiToken as String?,
+        phoneNumbers: identical(phoneNumbers, sdkOmittedValue)
+            ? this.phoneNumbers
+            : phoneNumbers as List<String>?,
+      );
 
-  factory ConnectConnectorUpdateDataRequestTypeLinq.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataRequestTypeLinq(
-    apiToken: json['apiToken'] as String?,
-    phoneNumbers: (json['phoneNumbers'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ConnectConnectorUpdateDataRequestTypeLinq.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataRequestTypeLinq(
+            apiToken: json['apiToken'] as String?,
+            phoneNumbers: (json['phoneNumbers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (apiToken case final value?) 'apiToken': value,
-    if (phoneNumbers case final value?) 'phoneNumbers': value,
-  };
+        if (apiToken case final value?) 'apiToken': value,
+        if (phoneNumbers case final value?) 'phoneNumbers': value,
+      };
 }
 
 class ConnectConnectorUpdateDataRequestTypeSendblue implements SdkJsonModel {
   /// Sendblue API key id (`sb-api-key-id`).
   final String? apiKeyId;
+
   /// Sendblue API secret key (`sb-api-secret-key`).
   final String? apiSecretKey;
+
   /// E.164 Sendblue lines this connector sends and receives on. Used as the connector's display name, and the only
   /// lines its webhooks are registered for; an empty array clears them, which also removes the webhook subscription.
   final List<String>? phoneNumbers;
 
-  const ConnectConnectorUpdateDataRequestTypeSendblue({this.apiKeyId, this.apiSecretKey, this.phoneNumbers});
+  const ConnectConnectorUpdateDataRequestTypeSendblue(
+      {this.apiKeyId, this.apiSecretKey, this.phoneNumbers});
 
   ConnectConnectorUpdateDataRequestTypeSendblue Function({
     String? apiKeyId,
@@ -417,23 +549,35 @@ class ConnectConnectorUpdateDataRequestTypeSendblue implements SdkJsonModel {
     Object? apiKeyId = sdkOmittedValue,
     Object? apiSecretKey = sdkOmittedValue,
     Object? phoneNumbers = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataRequestTypeSendblue(
-    apiKeyId: identical(apiKeyId, sdkOmittedValue) ? this.apiKeyId : apiKeyId as String?,
-    apiSecretKey: identical(apiSecretKey, sdkOmittedValue) ? this.apiSecretKey : apiSecretKey as String?,
-    phoneNumbers: identical(phoneNumbers, sdkOmittedValue) ? this.phoneNumbers : phoneNumbers as List<String>?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataRequestTypeSendblue(
+        apiKeyId: identical(apiKeyId, sdkOmittedValue)
+            ? this.apiKeyId
+            : apiKeyId as String?,
+        apiSecretKey: identical(apiSecretKey, sdkOmittedValue)
+            ? this.apiSecretKey
+            : apiSecretKey as String?,
+        phoneNumbers: identical(phoneNumbers, sdkOmittedValue)
+            ? this.phoneNumbers
+            : phoneNumbers as List<String>?,
+      );
 
-  factory ConnectConnectorUpdateDataRequestTypeSendblue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataRequestTypeSendblue(
-    apiKeyId: json['apiKeyId'] as String?,
-    apiSecretKey: json['apiSecretKey'] as String?,
-    phoneNumbers: (json['phoneNumbers'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ConnectConnectorUpdateDataRequestTypeSendblue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataRequestTypeSendblue(
+            apiKeyId: json['apiKeyId'] as String?,
+            apiSecretKey: json['apiSecretKey'] as String?,
+            phoneNumbers: (json['phoneNumbers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (apiKeyId case final value?) 'apiKeyId': value,
-    if (apiSecretKey case final value?) 'apiSecretKey': value,
-    if (phoneNumbers case final value?) 'phoneNumbers': value,
-  };
+        if (apiKeyId case final value?) 'apiKeyId': value,
+        if (apiSecretKey case final value?) 'apiSecretKey': value,
+        if (phoneNumbers case final value?) 'phoneNumbers': value,
+      };
 }

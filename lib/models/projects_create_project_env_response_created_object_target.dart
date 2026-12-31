@@ -8,27 +8,34 @@ sealed class CreateProjectEnvResponseCreatedObjectTarget extends SdkUnion {
   const CreateProjectEnvResponseCreatedObjectTarget();
   factory CreateProjectEnvResponseCreatedObjectTarget.fromJson(Object? json) {
     if (json is List) {
-      return CreateProjectEnvResponseCreatedObjectTargetList(
-        json.map((item) => CreateProjectEnvResponseCreatedObjectTargetItem.fromJson(item as String)).toList()
-      );
+      return CreateProjectEnvResponseCreatedObjectTargetList(json
+          .map((item) =>
+              CreateProjectEnvResponseCreatedObjectTargetItem.fromJson(
+                  item as String))
+          .toList());
     }
     try {
       return CreateProjectEnvResponseCreatedObjectTargetPresetModel(
-        CreateProjectEnvResponseCreatedObjectTargetPreset.fromJson(json as String)
-      );
+          CreateProjectEnvResponseCreatedObjectTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateProjectEnvResponseCreatedObjectTarget");
+    throw FormatException(
+        "No variant matched for CreateProjectEnvResponseCreatedObjectTarget");
   }
 }
 
-final class CreateProjectEnvResponseCreatedObjectTargetList extends CreateProjectEnvResponseCreatedObjectTarget {
+final class CreateProjectEnvResponseCreatedObjectTargetList
+    extends CreateProjectEnvResponseCreatedObjectTarget {
   final List<CreateProjectEnvResponseCreatedObjectTargetItem> value;
   const CreateProjectEnvResponseCreatedObjectTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class CreateProjectEnvResponseCreatedObjectTargetPresetModel extends CreateProjectEnvResponseCreatedObjectTarget {
+final class CreateProjectEnvResponseCreatedObjectTargetPresetModel
+    extends CreateProjectEnvResponseCreatedObjectTarget {
   final CreateProjectEnvResponseCreatedObjectTargetPreset value;
   const CreateProjectEnvResponseCreatedObjectTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

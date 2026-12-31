@@ -18,32 +18,43 @@ class ListTeamFlagsV2Response implements SdkJsonModel {
   ListTeamFlagsV2Response _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? data = sdkOmittedValue,
-  }) => ListTeamFlagsV2Response(
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListTeamFlagsV2ResponsePagination,
-    data: identical(data, sdkOmittedValue) ? this.data : data as List<ListTeamFlagsV2ResponseDataItem>,
-  );
+  }) =>
+      ListTeamFlagsV2Response(
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as ListTeamFlagsV2ResponsePagination,
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as List<ListTeamFlagsV2ResponseDataItem>,
+      );
 
-  factory ListTeamFlagsV2Response.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListTeamFlagsV2Response(
-    pagination: sdkRequired<ListTeamFlagsV2ResponsePagination>(
-      json['pagination'] != null ? ListTeamFlagsV2ResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-    data: sdkRequired<List<ListTeamFlagsV2ResponseDataItem>>(
-      (json['data'] as List?)?.map((e) => ListTeamFlagsV2ResponseDataItem.fromJson(e)).toList(),
-      'data',
-    ),
-  ), json);
+  factory ListTeamFlagsV2Response.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListTeamFlagsV2Response(
+            pagination: sdkRequired<ListTeamFlagsV2ResponsePagination>(
+              json['pagination'] != null
+                  ? ListTeamFlagsV2ResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            data: sdkRequired<List<ListTeamFlagsV2ResponseDataItem>>(
+              (json['data'] as List?)
+                  ?.map((e) => ListTeamFlagsV2ResponseDataItem.fromJson(e))
+                  .toList(),
+              'data',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'data': data.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'data': data.map((item) => item.toJson()).toList(),
+      };
 }
 
 class ListTeamFlagsResponsePagination implements SdkJsonModel {
@@ -51,21 +62,25 @@ class ListTeamFlagsResponsePagination implements SdkJsonModel {
 
   const ListTeamFlagsResponsePagination({required this.next});
 
-  ListTeamFlagsResponsePagination Function({String? next}) get copyWith => _copyWith;
+  ListTeamFlagsResponsePagination Function({String? next}) get copyWith =>
+      _copyWith;
 
-  ListTeamFlagsResponsePagination _copyWith({Object? next = sdkOmittedValue}) => ListTeamFlagsResponsePagination(
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  ListTeamFlagsResponsePagination _copyWith({Object? next = sdkOmittedValue}) =>
+      ListTeamFlagsResponsePagination(
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
   factory ListTeamFlagsResponsePagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListTeamFlagsResponsePagination(
-    next: json['next'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          ListTeamFlagsResponsePagination(
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next,
-  };
+        'next': next,
+      };
 }
 
 class ListTeamFlagsResponse implements SdkJsonModel {
@@ -82,67 +97,85 @@ class ListTeamFlagsResponse implements SdkJsonModel {
   ListTeamFlagsResponse _copyWith({
     Object? data = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => ListTeamFlagsResponse(
-    data: identical(data, sdkOmittedValue) ? this.data : data as List<Flag>,
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListTeamFlagsResponsePagination,
-  );
+  }) =>
+      ListTeamFlagsResponse(
+        data: identical(data, sdkOmittedValue) ? this.data : data as List<Flag>,
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as ListTeamFlagsResponsePagination,
+      );
 
-  factory ListTeamFlagsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListTeamFlagsResponse(
-    data: sdkRequired<List<Flag>>(
-      (json['data'] as List?)?.map((e) => Flag.fromJson(e as Map<String, dynamic>)).toList(),
-      'data',
-    ),
-    pagination: sdkRequired<ListTeamFlagsResponsePagination>(
-      json['pagination'] != null ? ListTeamFlagsResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-  ), json);
+  factory ListTeamFlagsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListTeamFlagsResponse(
+            data: sdkRequired<List<Flag>>(
+              (json['data'] as List?)
+                  ?.map((e) => Flag.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'data',
+            ),
+            pagination: sdkRequired<ListTeamFlagsResponsePagination>(
+              json['pagination'] != null
+                  ? ListTeamFlagsResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'data': data.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
-class CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions implements SdkJsonModel {
+class CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions
+    implements SdkJsonModel {
   final bool? ignoreCase;
 
-  const CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions({this.ignoreCase});
+  const CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions(
+      {this.ignoreCase});
 
   CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions Function(
-    {bool? ignoreCase}
-  ) get copyWith => _copyWith;
+      {bool? ignoreCase}) get copyWith => _copyWith;
 
   CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions _copyWith(
-    {Object? ignoreCase = sdkOmittedValue}
-  ) => CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions(
-    ignoreCase: identical(ignoreCase, sdkOmittedValue) ? this.ignoreCase : ignoreCase as bool?,
-  );
+          {Object? ignoreCase = sdkOmittedValue}) =>
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions(
+        ignoreCase: identical(ignoreCase, sdkOmittedValue)
+            ? this.ignoreCase
+            : ignoreCase as bool?,
+      );
 
-  factory CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions(
-    ignoreCase: json['ignoreCase'] as bool?,
-  ), json);
+  factory CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions(
+            ignoreCase: json['ignoreCase'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ignoreCase case final value?) 'ignoreCase': value,
-  };
+        if (ignoreCase case final value?) 'ignoreCase': value,
+      };
 }
 
-class CreateFlagSegmentRequestBodyDataRulesItemConditionsItem implements SdkJsonModel {
+class CreateFlagSegmentRequestBodyDataRulesItemConditionsItem
+    implements SdkJsonModel {
   /// Typed representation of the `CreateFlagSegmentRequestDataRulesItemConditionsItemLhs` API schema.
   final CreateFlagSegmentRequestDataRulesItemConditionsItemLhs lhs;
   final CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp cmp;
+
   /// Typed representation of the `CreateFlagSegmentRequestDataRulesItemConditionsItemRhs` API schema.
   final CreateFlagSegmentRequestDataRulesItemConditionsItemRhs? rhs;
-  final CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions? cmpOptions;
+  final CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions?
+      cmpOptions;
 
   const CreateFlagSegmentRequestBodyDataRulesItemConditionsItem({
     required this.lhs,
@@ -155,7 +188,8 @@ class CreateFlagSegmentRequestBodyDataRulesItemConditionsItem implements SdkJson
     CreateFlagSegmentRequestDataRulesItemConditionsItemLhs lhs,
     CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp cmp,
     CreateFlagSegmentRequestDataRulesItemConditionsItemRhs? rhs,
-    CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions? cmpOptions,
+    CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions?
+        cmpOptions,
   }) get copyWith => _copyWith;
 
   CreateFlagSegmentRequestBodyDataRulesItemConditionsItem _copyWith({
@@ -163,50 +197,76 @@ class CreateFlagSegmentRequestBodyDataRulesItemConditionsItem implements SdkJson
     Object? cmp = sdkOmittedValue,
     Object? rhs = sdkOmittedValue,
     Object? cmpOptions = sdkOmittedValue,
-  }) => CreateFlagSegmentRequestBodyDataRulesItemConditionsItem(
-    lhs: identical(lhs, sdkOmittedValue) ? this.lhs : lhs as CreateFlagSegmentRequestDataRulesItemConditionsItemLhs,
-    cmp: identical(cmp, sdkOmittedValue) ? this.cmp : cmp as CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp,
-    rhs: identical(rhs, sdkOmittedValue) ? this.rhs : rhs as CreateFlagSegmentRequestDataRulesItemConditionsItemRhs?,
-    cmpOptions: identical(
-      cmpOptions,
-      sdkOmittedValue,
-    ) ? this.cmpOptions : cmpOptions as CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions?,
-  );
+  }) =>
+      CreateFlagSegmentRequestBodyDataRulesItemConditionsItem(
+        lhs: identical(lhs, sdkOmittedValue)
+            ? this.lhs
+            : lhs as CreateFlagSegmentRequestDataRulesItemConditionsItemLhs,
+        cmp: identical(cmp, sdkOmittedValue)
+            ? this.cmp
+            : cmp as CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp,
+        rhs: identical(rhs, sdkOmittedValue)
+            ? this.rhs
+            : rhs as CreateFlagSegmentRequestDataRulesItemConditionsItemRhs?,
+        cmpOptions: identical(
+          cmpOptions,
+          sdkOmittedValue,
+        )
+            ? this.cmpOptions
+            : cmpOptions
+                as CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions?,
+      );
 
-  factory CreateFlagSegmentRequestBodyDataRulesItemConditionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestBodyDataRulesItemConditionsItem(
-    lhs: sdkRequired<CreateFlagSegmentRequestDataRulesItemConditionsItemLhs>(
-      json['lhs'] != null ? CreateFlagSegmentRequestDataRulesItemConditionsItemLhs.fromJson(json['lhs']) : null,
-      'lhs',
-    ),
-    cmp: sdkRequired<CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp>(
-      json['cmp'] != null
-        ? CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp.fromJson(json['cmp'] as String)
-        : null,
-      'cmp',
-    ),
-    rhs: json['rhs'] != null ? CreateFlagSegmentRequestDataRulesItemConditionsItemRhs.fromJson(json['rhs']) : null,
-    cmpOptions: json['cmpOptions'] != null ? CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions.fromJson(
-      json['cmpOptions'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory CreateFlagSegmentRequestBodyDataRulesItemConditionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestBodyDataRulesItemConditionsItem(
+            lhs: sdkRequired<
+                CreateFlagSegmentRequestDataRulesItemConditionsItemLhs>(
+              json['lhs'] != null
+                  ? CreateFlagSegmentRequestDataRulesItemConditionsItemLhs
+                      .fromJson(json['lhs'])
+                  : null,
+              'lhs',
+            ),
+            cmp: sdkRequired<
+                CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp>(
+              json['cmp'] != null
+                  ? CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp
+                      .fromJson(json['cmp'] as String)
+                  : null,
+              'cmp',
+            ),
+            rhs: json['rhs'] != null
+                ? CreateFlagSegmentRequestDataRulesItemConditionsItemRhs
+                    .fromJson(json['rhs'])
+                : null,
+            cmpOptions: json['cmpOptions'] != null
+                ? CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions
+                    .fromJson(json['cmpOptions'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'lhs': lhs.toJson(),
-    'cmp': cmp.toJson(),
-    if (rhs case final value?) 'rhs': value.toJson(),
-    if (cmpOptions case final value?) 'cmpOptions': value.toJson(),
-  };
+        'lhs': lhs.toJson(),
+        'cmp': cmp.toJson(),
+        if (rhs case final value?) 'rhs': value.toJson(),
+        if (cmpOptions case final value?) 'cmpOptions': value.toJson(),
+      };
 }
 
 class CreateFlagSegmentRequestBodyDataRulesItem implements SdkJsonModel {
   final String id;
-  final List<CreateFlagSegmentRequestBodyDataRulesItemConditionsItem> conditions;
+  final List<CreateFlagSegmentRequestBodyDataRulesItemConditionsItem>
+      conditions;
+
   /// Typed representation of the `CreateFlagSegmentRequestDataRulesItemOutcome` API schema.
   final CreateFlagSegmentRequestDataRulesItemOutcome outcome;
 
-  const CreateFlagSegmentRequestBodyDataRulesItem({required this.id, required this.conditions, required this.outcome});
+  const CreateFlagSegmentRequestBodyDataRulesItem(
+      {required this.id, required this.conditions, required this.outcome});
 
   CreateFlagSegmentRequestBodyDataRulesItem Function({
     String id,
@@ -218,46 +278,63 @@ class CreateFlagSegmentRequestBodyDataRulesItem implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? conditions = sdkOmittedValue,
     Object? outcome = sdkOmittedValue,
-  }) => CreateFlagSegmentRequestBodyDataRulesItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    ) ? this.conditions : conditions as List<CreateFlagSegmentRequestBodyDataRulesItemConditionsItem>,
-    outcome: identical(
-      outcome,
-      sdkOmittedValue,
-    ) ? this.outcome : outcome as CreateFlagSegmentRequestDataRulesItemOutcome,
-  );
+  }) =>
+      CreateFlagSegmentRequestBodyDataRulesItem(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        conditions: identical(
+          conditions,
+          sdkOmittedValue,
+        )
+            ? this.conditions
+            : conditions as List<
+                CreateFlagSegmentRequestBodyDataRulesItemConditionsItem>,
+        outcome: identical(
+          outcome,
+          sdkOmittedValue,
+        )
+            ? this.outcome
+            : outcome as CreateFlagSegmentRequestDataRulesItemOutcome,
+      );
 
-  factory CreateFlagSegmentRequestBodyDataRulesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestBodyDataRulesItem(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    conditions: sdkRequired<List<CreateFlagSegmentRequestBodyDataRulesItemConditionsItem>>(
-      (json['conditions'] as List?)?.map(
-        (e) => CreateFlagSegmentRequestBodyDataRulesItemConditionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditions',
-    ),
-    outcome: sdkRequired<CreateFlagSegmentRequestDataRulesItemOutcome>(
-      json['outcome'] != null ? CreateFlagSegmentRequestDataRulesItemOutcome.fromJson(json['outcome']) : null,
-      'outcome',
-    ),
-  ), json);
+  factory CreateFlagSegmentRequestBodyDataRulesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestBodyDataRulesItem(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            conditions: sdkRequired<
+                List<CreateFlagSegmentRequestBodyDataRulesItemConditionsItem>>(
+              (json['conditions'] as List?)
+                  ?.map((e) =>
+                      CreateFlagSegmentRequestBodyDataRulesItemConditionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditions',
+            ),
+            outcome: sdkRequired<CreateFlagSegmentRequestDataRulesItemOutcome>(
+              json['outcome'] != null
+                  ? CreateFlagSegmentRequestDataRulesItemOutcome.fromJson(
+                      json['outcome'])
+                  : null,
+              'outcome',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-    'outcome': outcome.toJson(),
-  };
+        'id': id,
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+        'outcome': outcome.toJson(),
+      };
 }
 
-class CreateFlagSegmentRequestBodyDataIncludeValueValueItem implements SdkJsonModel {
+class CreateFlagSegmentRequestBodyDataIncludeValueValueItem
+    implements SdkJsonModel {
   final String? note;
   final String value;
 
-  const CreateFlagSegmentRequestBodyDataIncludeValueValueItem({this.note, required this.value});
+  const CreateFlagSegmentRequestBodyDataIncludeValueValueItem(
+      {this.note, required this.value});
 
   CreateFlagSegmentRequestBodyDataIncludeValueValueItem Function({
     String? note,
@@ -267,29 +344,35 @@ class CreateFlagSegmentRequestBodyDataIncludeValueValueItem implements SdkJsonMo
   CreateFlagSegmentRequestBodyDataIncludeValueValueItem _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateFlagSegmentRequestBodyDataIncludeValueValueItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      CreateFlagSegmentRequestBodyDataIncludeValueValueItem(
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory CreateFlagSegmentRequestBodyDataIncludeValueValueItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestBodyDataIncludeValueValueItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CreateFlagSegmentRequestBodyDataIncludeValueValueItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestBodyDataIncludeValueValueItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-class CreateFlagSegmentRequestBodyDataExcludeValueValueItem implements SdkJsonModel {
+class CreateFlagSegmentRequestBodyDataExcludeValueValueItem
+    implements SdkJsonModel {
   final String? note;
   final String value;
 
-  const CreateFlagSegmentRequestBodyDataExcludeValueValueItem({this.note, required this.value});
+  const CreateFlagSegmentRequestBodyDataExcludeValueValueItem(
+      {this.note, required this.value});
 
   CreateFlagSegmentRequestBodyDataExcludeValueValueItem Function({
     String? note,
@@ -299,115 +382,162 @@ class CreateFlagSegmentRequestBodyDataExcludeValueValueItem implements SdkJsonMo
   CreateFlagSegmentRequestBodyDataExcludeValueValueItem _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateFlagSegmentRequestBodyDataExcludeValueValueItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      CreateFlagSegmentRequestBodyDataExcludeValueValueItem(
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory CreateFlagSegmentRequestBodyDataExcludeValueValueItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestBodyDataExcludeValueValueItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CreateFlagSegmentRequestBodyDataExcludeValueValueItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestBodyDataExcludeValueValueItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
 /// The data of the segment
 class CreateFlagSegmentRequestBodyData implements SdkJsonModel {
   final List<CreateFlagSegmentRequestBodyDataRulesItem>? rules;
-  final Map<String, Map<String, List<CreateFlagSegmentRequestBodyDataIncludeValueValueItem>>>? include;
-  final Map<String, Map<String, List<CreateFlagSegmentRequestBodyDataExcludeValueValueItem>>>? exclude;
+  final Map<
+          String,
+          Map<String,
+              List<CreateFlagSegmentRequestBodyDataIncludeValueValueItem>>>?
+      include;
+  final Map<
+          String,
+          Map<String,
+              List<CreateFlagSegmentRequestBodyDataExcludeValueValueItem>>>?
+      exclude;
 
-  const CreateFlagSegmentRequestBodyData({this.rules, this.include, this.exclude});
+  const CreateFlagSegmentRequestBodyData(
+      {this.rules, this.include, this.exclude});
 
   CreateFlagSegmentRequestBodyData Function({
     List<CreateFlagSegmentRequestBodyDataRulesItem>? rules,
-    Map<String, Map<String, List<CreateFlagSegmentRequestBodyDataIncludeValueValueItem>>>? include,
-    Map<String, Map<String, List<CreateFlagSegmentRequestBodyDataExcludeValueValueItem>>>? exclude,
+    Map<
+            String,
+            Map<String,
+                List<CreateFlagSegmentRequestBodyDataIncludeValueValueItem>>>?
+        include,
+    Map<
+            String,
+            Map<String,
+                List<CreateFlagSegmentRequestBodyDataExcludeValueValueItem>>>?
+        exclude,
   }) get copyWith => _copyWith;
 
   CreateFlagSegmentRequestBodyData _copyWith({
     Object? rules = sdkOmittedValue,
     Object? include = sdkOmittedValue,
     Object? exclude = sdkOmittedValue,
-  }) => CreateFlagSegmentRequestBodyData(
-    rules: identical(rules, sdkOmittedValue) ? this.rules : rules as List<CreateFlagSegmentRequestBodyDataRulesItem>?,
-    include: identical(
-      include,
-      sdkOmittedValue,
-    )
-      ? this.include
-      : include as Map<String, Map<String, List<CreateFlagSegmentRequestBodyDataIncludeValueValueItem>>>?,
-    exclude: identical(
-      exclude,
-      sdkOmittedValue,
-    )
-      ? this.exclude
-      : exclude as Map<String, Map<String, List<CreateFlagSegmentRequestBodyDataExcludeValueValueItem>>>?,
-  );
+  }) =>
+      CreateFlagSegmentRequestBodyData(
+        rules: identical(rules, sdkOmittedValue)
+            ? this.rules
+            : rules as List<CreateFlagSegmentRequestBodyDataRulesItem>?,
+        include: identical(
+          include,
+          sdkOmittedValue,
+        )
+            ? this.include
+            : include as Map<
+                String,
+                Map<
+                    String,
+                    List<
+                        CreateFlagSegmentRequestBodyDataIncludeValueValueItem>>>?,
+        exclude: identical(
+          exclude,
+          sdkOmittedValue,
+        )
+            ? this.exclude
+            : exclude as Map<
+                String,
+                Map<
+                    String,
+                    List<
+                        CreateFlagSegmentRequestBodyDataExcludeValueValueItem>>>?,
+      );
 
-  factory CreateFlagSegmentRequestBodyData.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestBodyData(
-    rules: (json['rules'] as List?)?.map(
-      (e) => CreateFlagSegmentRequestBodyDataRulesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    include: json['include'] == null ? null : Map<String, dynamic>.from(json['include'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        Map<String, dynamic>.from(value as Map).map(
-          (key, value) => MapEntry(
-            key,
-            (value as List).map(
-              (item) => CreateFlagSegmentRequestBodyDataIncludeValueValueItem.fromJson(item as Map<String, dynamic>)
-            ).toList(),
-          )
-        ),
-      )
-    ),
-    exclude: json['exclude'] == null ? null : Map<String, dynamic>.from(json['exclude'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        Map<String, dynamic>.from(value as Map).map(
-          (key, value) => MapEntry(
-            key,
-            (value as List).map(
-              (item) => CreateFlagSegmentRequestBodyDataExcludeValueValueItem.fromJson(item as Map<String, dynamic>)
-            ).toList(),
-          )
-        ),
-      )
-    ),
-  ), json);
+  factory CreateFlagSegmentRequestBodyData.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestBodyData(
+            rules: (json['rules'] as List?)
+                ?.map((e) => CreateFlagSegmentRequestBodyDataRulesItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            include: json['include'] == null
+                ? null
+                : Map<String, dynamic>.from(json['include'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          Map<String, dynamic>.from(value as Map)
+                              .map((key, value) => MapEntry(
+                                    key,
+                                    (value as List)
+                                        .map((item) =>
+                                            CreateFlagSegmentRequestBodyDataIncludeValueValueItem
+                                                .fromJson(item
+                                                    as Map<String, dynamic>))
+                                        .toList(),
+                                  )),
+                        )),
+            exclude: json['exclude'] == null
+                ? null
+                : Map<String, dynamic>.from(json['exclude'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          Map<String, dynamic>.from(value as Map)
+                              .map((key, value) => MapEntry(
+                                    key,
+                                    (value as List)
+                                        .map((item) =>
+                                            CreateFlagSegmentRequestBodyDataExcludeValueValueItem
+                                                .fromJson(item
+                                                    as Map<String, dynamic>))
+                                        .toList(),
+                                  )),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (rules case final value?) 'rules': value.map((item) => item.toJson()).toList(),
-    if (include case final value?) 'include': value.map(
-      (key, value) => MapEntry(
-        key,
-        value.map((key, value) => MapEntry(key, value.map((item) => item.toJson()).toList())),
-      )
-    ),
-    if (exclude case final value?) 'exclude': value.map(
-      (key, value) => MapEntry(
-        key,
-        value.map((key, value) => MapEntry(key, value.map((item) => item.toJson()).toList())),
-      )
-    ),
-  };
+        if (rules case final value?)
+          'rules': value.map((item) => item.toJson()).toList(),
+        if (include case final value?)
+          'include': value.map((key, value) => MapEntry(
+                key,
+                value.map((key, value) =>
+                    MapEntry(key, value.map((item) => item.toJson()).toList())),
+              )),
+        if (exclude case final value?)
+          'exclude': value.map((key, value) => MapEntry(
+                key,
+                value.map((key, value) =>
+                    MapEntry(key, value.map((item) => item.toJson()).toList())),
+              )),
+      };
 }
 
 class CreateFlagSegmentRequestBody implements SdkJsonModel {
   final String slug;
+
   /// The entity who created the segment
   final String? createdBy;
   final String label;
   final String? description;
+
   /// The data of the segment
   final CreateFlagSegmentRequestBodyData data;
   final String hint;
@@ -437,35 +567,47 @@ class CreateFlagSegmentRequestBody implements SdkJsonModel {
     Object? description = sdkOmittedValue,
     Object? data = sdkOmittedValue,
     Object? hint = sdkOmittedValue,
-  }) => CreateFlagSegmentRequestBody(
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    data: identical(data, sdkOmittedValue) ? this.data : data as CreateFlagSegmentRequestBodyData,
-    hint: identical(hint, sdkOmittedValue) ? this.hint : hint as String,
-  );
+  }) =>
+      CreateFlagSegmentRequestBody(
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as CreateFlagSegmentRequestBodyData,
+        hint: identical(hint, sdkOmittedValue) ? this.hint : hint as String,
+      );
 
   factory CreateFlagSegmentRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestBody(
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    createdBy: json['createdBy'] as String?,
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    description: json['description'] as String?,
-    data: sdkRequired<CreateFlagSegmentRequestBodyData>(
-      json['data'] != null ? CreateFlagSegmentRequestBodyData.fromJson(json['data'] as Map<String, dynamic>) : null,
-      'data',
-    ),
-    hint: sdkRequired<String>(json['hint'] as String?, 'hint'),
-  ), json);
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestBody(
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            createdBy: json['createdBy'] as String?,
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            description: json['description'] as String?,
+            data: sdkRequired<CreateFlagSegmentRequestBodyData>(
+              json['data'] != null
+                  ? CreateFlagSegmentRequestBodyData.fromJson(
+                      json['data'] as Map<String, dynamic>)
+                  : null,
+              'data',
+            ),
+            hint: sdkRequired<String>(json['hint'] as String?, 'hint'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'slug': slug,
-    if (createdBy case final value?) 'createdBy': value,
-    'label': label,
-    if (description case final value?) 'description': value,
-    'data': data.toJson(),
-    'hint': hint,
-  };
+        'slug': slug,
+        if (createdBy case final value?) 'createdBy': value,
+        'label': label,
+        if (description case final value?) 'description': value,
+        'data': data.toJson(),
+        'hint': hint,
+      };
 }

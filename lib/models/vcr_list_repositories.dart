@@ -8,32 +8,46 @@ part of 'vcr.dart';
 class VcrRepositoryList implements SdkJsonModel {
   /// Cursor to fetch the next page of results, when more are available.
   final String? nextCursor;
+
   /// Required array value serialized in the `repositories` wire field.
   final List<VcrRepository> repositories;
 
   const VcrRepositoryList({this.nextCursor, required this.repositories});
 
-  VcrRepositoryList Function({String? nextCursor, List<VcrRepository> repositories}) get copyWith => _copyWith;
+  VcrRepositoryList Function(
+      {String? nextCursor,
+      List<VcrRepository> repositories}) get copyWith => _copyWith;
 
   VcrRepositoryList _copyWith({
     Object? nextCursor = sdkOmittedValue,
     Object? repositories = sdkOmittedValue,
-  }) => VcrRepositoryList(
-    nextCursor: identical(nextCursor, sdkOmittedValue) ? this.nextCursor : nextCursor as String?,
-    repositories: identical(repositories, sdkOmittedValue) ? this.repositories : repositories as List<VcrRepository>,
-  );
+  }) =>
+      VcrRepositoryList(
+        nextCursor: identical(nextCursor, sdkOmittedValue)
+            ? this.nextCursor
+            : nextCursor as String?,
+        repositories: identical(repositories, sdkOmittedValue)
+            ? this.repositories
+            : repositories as List<VcrRepository>,
+      );
 
-  factory VcrRepositoryList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrRepositoryList(
-    nextCursor: json['nextCursor'] as String?,
-    repositories: sdkRequired<List<VcrRepository>>(
-      (json['repositories'] as List?)?.map((e) => VcrRepository.fromJson(e as Map<String, dynamic>)).toList(),
-      'repositories',
-    ),
-  ), json);
+  factory VcrRepositoryList.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VcrRepositoryList(
+            nextCursor: json['nextCursor'] as String?,
+            repositories: sdkRequired<List<VcrRepository>>(
+              (json['repositories'] as List?)
+                  ?.map(
+                      (e) => VcrRepository.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'repositories',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (nextCursor case final value?) 'nextCursor': value,
-    'repositories': repositories.map((item) => item.toJson()).toList(),
-  };
+        if (nextCursor case final value?) 'nextCursor': value,
+        'repositories': repositories.map((item) => item.toJson()).toList(),
+      };
 }

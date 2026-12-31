@@ -4,29 +4,38 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
-sealed class CancelDeploymentResponseFunctionsValueMaxDuration extends SdkUnion {
+sealed class CancelDeploymentResponseFunctionsValueMaxDuration
+    extends SdkUnion {
   const CancelDeploymentResponseFunctionsValueMaxDuration();
-  factory CancelDeploymentResponseFunctionsValueMaxDuration.fromJson(Object? json) {
-    if (json is num) { return CancelDeploymentResponseFunctionsValueMaxDurationDouble(json.toDouble()); }
+  factory CancelDeploymentResponseFunctionsValueMaxDuration.fromJson(
+      Object? json) {
+    if (json is num) {
+      return CancelDeploymentResponseFunctionsValueMaxDurationDouble(
+          json.toDouble());
+    }
     try {
       return CancelDeploymentResponseFunctionsValueMaxDurationCancelDeploymentResponseFunctionsValueMaxDurationMax(
-        CancelDeploymentResponseFunctionsValueMaxDurationMax.fromJson(json as String)
-      );
+          CancelDeploymentResponseFunctionsValueMaxDurationMax.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for CancelDeploymentResponseFunctionsValueMaxDuration");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseFunctionsValueMaxDuration");
   }
 }
 
 final class CancelDeploymentResponseFunctionsValueMaxDurationDouble
-  extends CancelDeploymentResponseFunctionsValueMaxDuration {
+    extends CancelDeploymentResponseFunctionsValueMaxDuration {
   final double value;
   const CancelDeploymentResponseFunctionsValueMaxDurationDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseFunctionsValueMaxDurationCancelDeploymentResponseFunctionsValueMaxDurationMax
-  extends CancelDeploymentResponseFunctionsValueMaxDuration {
+    extends CancelDeploymentResponseFunctionsValueMaxDuration {
   final CancelDeploymentResponseFunctionsValueMaxDurationMax value;
-  const CancelDeploymentResponseFunctionsValueMaxDurationCancelDeploymentResponseFunctionsValueMaxDurationMax(this.value);
-  @override Object? toJson() => value.toJson();
+  const CancelDeploymentResponseFunctionsValueMaxDurationCancelDeploymentResponseFunctionsValueMaxDurationMax(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

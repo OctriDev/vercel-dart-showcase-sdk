@@ -5,33 +5,39 @@ part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
 sealed class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration();
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration.fromJson(Object? json) {
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration.fromJson(
+      Object? json) {
     if (json is num) {
-      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationDouble(json.toDouble());
+      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationDouble(
+          json.toDouble());
     }
     try {
       return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationCreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax(
-        CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax.fromJson(json as String)
-      );
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration");
   }
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationDouble
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration {
   final double value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationCreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration {
-  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationCreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration {
+  final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
+      value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationCreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

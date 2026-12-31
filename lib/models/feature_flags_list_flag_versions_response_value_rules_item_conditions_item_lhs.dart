@@ -5,49 +5,56 @@ part of 'feature_flags_list.dart';
 
 // feature_flags_list domain models
 class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment
-  implements SdkJsonModel {
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType type;
+    implements SdkJsonModel {
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType
+      type;
 
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment(
-    {required this.type}
-  );
+      {required this.type});
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment Function({
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType type
-  }) get copyWith => _copyWith;
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment Function(
+      {ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType
+          type}) get copyWith => _copyWith;
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType,
-  );
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment
+      _copyWith({Object? type = sdkOmittedValue}) =>
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType,
+          );
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment(
-    type: sdkRequired<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType>(
-      json['type'] != null
-        ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment(
+            type: sdkRequired<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType>(
+              json['type'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
 class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String attribute;
   final String kind;
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType type;
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType
+      type;
 
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity({
     required this.attribute,
@@ -55,90 +62,116 @@ class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditio
     required this.type,
   });
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity Function({
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity
+      Function({
     String attribute,
     String kind,
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType type,
+    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType
+        type,
   }) get copyWith => _copyWith;
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity _copyWith({
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity
+      _copyWith({
     Object? attribute = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity(
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType,
-  );
+  }) =>
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity(
+            attribute: identical(attribute, sdkOmittedValue)
+                ? this.attribute
+                : attribute as String,
+            kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType,
+          );
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity(
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    type: sdkRequired<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType>(
-      json['type'] != null
-        ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity(
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            type: sdkRequired<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType>(
+              json['type'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attribute': attribute,
-    'kind': kind,
-    'type': type.toJson(),
-  };
+        'attribute': attribute,
+        'kind': kind,
+        'type': type.toJson(),
+      };
 }
 
-sealed class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs extends SdkUnion {
+sealed class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs
+    extends SdkUnion {
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs();
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs.fromJson(Object? json) {
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json);
+        final value =
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(value);
+          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json);
+        final value =
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityModel(value);
+          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json as Map<String, dynamic>)
-      );
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json as Map<String, dynamic>)
-      );
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs"
-    );
+        "No variant matched for ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs");
   }
 }
 
 final class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentModel
-  extends ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs {
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment value;
-  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs {
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegment
+      value;
+  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityModel
-  extends ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs {
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity value;
-  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs {
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntity
+      value;
+  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,85 +5,109 @@ part of 'inline.dart';
 
 // Inline operation models
 /// Build resource configuration snapshot for this deployment.
-class CancelDeploymentResponseConfigResourceConfigBuildQueue implements SdkJsonModel {
+class CancelDeploymentResponseConfigResourceConfigBuildQueue
+    implements SdkJsonModel {
   /// Build resource configuration snapshot for this deployment.
-  final CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration? configuration;
+  final CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration?
+      configuration;
 
-  const CancelDeploymentResponseConfigResourceConfigBuildQueue({this.configuration});
+  const CancelDeploymentResponseConfigResourceConfigBuildQueue(
+      {this.configuration});
 
-  CancelDeploymentResponseConfigResourceConfigBuildQueue Function({
-    CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  CancelDeploymentResponseConfigResourceConfigBuildQueue Function(
+      {CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
   CancelDeploymentResponseConfigResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => CancelDeploymentResponseConfigResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration?,
-  );
+          {Object? configuration = sdkOmittedValue}) =>
+      CancelDeploymentResponseConfigResourceConfigBuildQueue(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration?,
+      );
 
-  factory CancelDeploymentResponseConfigResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseConfigResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseConfigResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseConfigResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }
 
-class CancelDeploymentResponseConfigResourceConfigBuildMachine implements SdkJsonModel {
+class CancelDeploymentResponseConfigResourceConfigBuildMachine
+    implements SdkJsonModel {
   /// Machine type that was used for the build.
-  final CancelDeploymentResponseConfigResourceConfigBuildMachinePurchaseType? purchaseType;
+  final CancelDeploymentResponseConfigResourceConfigBuildMachinePurchaseType?
+      purchaseType;
 
-  const CancelDeploymentResponseConfigResourceConfigBuildMachine({this.purchaseType});
+  const CancelDeploymentResponseConfigResourceConfigBuildMachine(
+      {this.purchaseType});
 
-  CancelDeploymentResponseConfigResourceConfigBuildMachine Function({
-    CancelDeploymentResponseConfigResourceConfigBuildMachinePurchaseType? purchaseType
-  }) get copyWith => _copyWith;
+  CancelDeploymentResponseConfigResourceConfigBuildMachine Function(
+      {CancelDeploymentResponseConfigResourceConfigBuildMachinePurchaseType?
+          purchaseType}) get copyWith => _copyWith;
 
   CancelDeploymentResponseConfigResourceConfigBuildMachine _copyWith(
-    {Object? purchaseType = sdkOmittedValue}
-  ) => CancelDeploymentResponseConfigResourceConfigBuildMachine(
-    purchaseType: identical(
-      purchaseType,
-      sdkOmittedValue,
-    ) ? this.purchaseType : purchaseType as CancelDeploymentResponseConfigResourceConfigBuildMachinePurchaseType?,
-  );
+          {Object? purchaseType = sdkOmittedValue}) =>
+      CancelDeploymentResponseConfigResourceConfigBuildMachine(
+        purchaseType: identical(
+          purchaseType,
+          sdkOmittedValue,
+        )
+            ? this.purchaseType
+            : purchaseType
+                as CancelDeploymentResponseConfigResourceConfigBuildMachinePurchaseType?,
+      );
 
-  factory CancelDeploymentResponseConfigResourceConfigBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseConfigResourceConfigBuildMachine(
-    purchaseType: json['purchaseType'] != null
-      ? CancelDeploymentResponseConfigResourceConfigBuildMachinePurchaseType.fromJson(json['purchaseType'] as String)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseConfigResourceConfigBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseConfigResourceConfigBuildMachine(
+            purchaseType: json['purchaseType'] != null
+                ? CancelDeploymentResponseConfigResourceConfigBuildMachinePurchaseType
+                    .fromJson(json['purchaseType'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (purchaseType case final value?) 'purchaseType': value.toJson(),
-  };
+        if (purchaseType case final value?) 'purchaseType': value.toJson(),
+      };
 }
 
 /// Build resource configuration snapshot for this deployment.
 class CancelDeploymentResponseConfigResourceConfig implements SdkJsonModel {
   /// Build resource configuration snapshot for this deployment.
   final CancelDeploymentResponseConfigResourceConfigBuildQueue? buildQueue;
+
   /// When elastic concurrency is used for this deployment, a value is set. The value tells the reason where the setting
   /// was coming from. - TEAM_SETTING: Inherited from team settings - PROJECT_SETTING: Inherited from project settings -
   /// SKIP_QUEUE: Manually triggered by user to skip the queues
-  final CancelDeploymentResponseConfigResourceConfigElasticConcurrency? elasticConcurrency;
+  final CancelDeploymentResponseConfigResourceConfigElasticConcurrency?
+      elasticConcurrency;
   final CancelDeploymentResponseConfigResourceConfigBuildMachine? buildMachine;
 
-  const CancelDeploymentResponseConfigResourceConfig({this.buildQueue, this.elasticConcurrency, this.buildMachine});
+  const CancelDeploymentResponseConfigResourceConfig(
+      {this.buildQueue, this.elasticConcurrency, this.buildMachine});
 
   CancelDeploymentResponseConfigResourceConfig Function({
     CancelDeploymentResponseConfigResourceConfigBuildQueue? buildQueue,
-    CancelDeploymentResponseConfigResourceConfigElasticConcurrency? elasticConcurrency,
+    CancelDeploymentResponseConfigResourceConfigElasticConcurrency?
+        elasticConcurrency,
     CancelDeploymentResponseConfigResourceConfigBuildMachine? buildMachine,
   }) get copyWith => _copyWith;
 
@@ -91,40 +115,57 @@ class CancelDeploymentResponseConfigResourceConfig implements SdkJsonModel {
     Object? buildQueue = sdkOmittedValue,
     Object? elasticConcurrency = sdkOmittedValue,
     Object? buildMachine = sdkOmittedValue,
-  }) => CancelDeploymentResponseConfigResourceConfig(
-    buildQueue: identical(
-      buildQueue,
-      sdkOmittedValue,
-    ) ? this.buildQueue : buildQueue as CancelDeploymentResponseConfigResourceConfigBuildQueue?,
-    elasticConcurrency: identical(
-      elasticConcurrency,
-      sdkOmittedValue,
-    ) ? this.elasticConcurrency : elasticConcurrency as CancelDeploymentResponseConfigResourceConfigElasticConcurrency?,
-    buildMachine: identical(
-      buildMachine,
-      sdkOmittedValue,
-    ) ? this.buildMachine : buildMachine as CancelDeploymentResponseConfigResourceConfigBuildMachine?,
-  );
+  }) =>
+      CancelDeploymentResponseConfigResourceConfig(
+        buildQueue: identical(
+          buildQueue,
+          sdkOmittedValue,
+        )
+            ? this.buildQueue
+            : buildQueue
+                as CancelDeploymentResponseConfigResourceConfigBuildQueue?,
+        elasticConcurrency: identical(
+          elasticConcurrency,
+          sdkOmittedValue,
+        )
+            ? this.elasticConcurrency
+            : elasticConcurrency
+                as CancelDeploymentResponseConfigResourceConfigElasticConcurrency?,
+        buildMachine: identical(
+          buildMachine,
+          sdkOmittedValue,
+        )
+            ? this.buildMachine
+            : buildMachine
+                as CancelDeploymentResponseConfigResourceConfigBuildMachine?,
+      );
 
-  factory CancelDeploymentResponseConfigResourceConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseConfigResourceConfig(
-    buildQueue: json['buildQueue'] != null ? CancelDeploymentResponseConfigResourceConfigBuildQueue.fromJson(
-      json['buildQueue'] as Map<String, dynamic>
-    ) : null,
-    elasticConcurrency: json['elasticConcurrency'] != null
-      ? CancelDeploymentResponseConfigResourceConfigElasticConcurrency.fromJson(json['elasticConcurrency'] as String)
-      : null,
-    buildMachine: json['buildMachine'] != null ? CancelDeploymentResponseConfigResourceConfigBuildMachine.fromJson(
-      json['buildMachine'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory CancelDeploymentResponseConfigResourceConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseConfigResourceConfig(
+            buildQueue: json['buildQueue'] != null
+                ? CancelDeploymentResponseConfigResourceConfigBuildQueue
+                    .fromJson(json['buildQueue'] as Map<String, dynamic>)
+                : null,
+            elasticConcurrency: json['elasticConcurrency'] != null
+                ? CancelDeploymentResponseConfigResourceConfigElasticConcurrency
+                    .fromJson(json['elasticConcurrency'] as String)
+                : null,
+            buildMachine: json['buildMachine'] != null
+                ? CancelDeploymentResponseConfigResourceConfigBuildMachine
+                    .fromJson(json['buildMachine'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildQueue case final value?) 'buildQueue': value.toJson(),
-    if (elasticConcurrency case final value?) 'elasticConcurrency': value.toJson(),
-    if (buildMachine case final value?) 'buildMachine': value.toJson(),
-  };
+        if (buildQueue case final value?) 'buildQueue': value.toJson(),
+        if (elasticConcurrency case final value?)
+          'elasticConcurrency': value.toJson(),
+        if (buildMachine case final value?) 'buildMachine': value.toJson(),
+      };
 }
 
 /// Since February 2025 the configuration must include snapshot data at the time of deployment creation to capture
@@ -135,6 +176,7 @@ class CancelDeploymentResponseConfig implements SdkJsonModel {
   final double? functionTimeout;
   final CancelDeploymentResponseConfigFunctionType functionType;
   final CancelDeploymentResponseConfigIsUsingActiveCPU? isUsingActiveCpu;
+
   /// Build resource configuration snapshot for this deployment.
   final CancelDeploymentResponseConfigResourceConfig? resourceConfig;
   final String? secureComputeFallbackRegion;
@@ -172,86 +214,120 @@ class CancelDeploymentResponseConfig implements SdkJsonModel {
     Object? secureComputeFallbackRegion = sdkOmittedValue,
     Object? secureComputePrimaryRegion = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => CancelDeploymentResponseConfig(
-    functionMemoryType: identical(
-      functionMemoryType,
-      sdkOmittedValue,
-    ) ? this.functionMemoryType : functionMemoryType as CancelDeploymentResponseConfigFunctionMemoryType,
-    functionTimeout: identical(functionTimeout, sdkOmittedValue) ? this.functionTimeout : functionTimeout as double?,
-    functionType: identical(
-      functionType,
-      sdkOmittedValue,
-    ) ? this.functionType : functionType as CancelDeploymentResponseConfigFunctionType,
-    isUsingActiveCpu: identical(
-      isUsingActiveCpu,
-      sdkOmittedValue,
-    ) ? this.isUsingActiveCpu : isUsingActiveCpu as CancelDeploymentResponseConfigIsUsingActiveCPU?,
-    resourceConfig: identical(
-      resourceConfig,
-      sdkOmittedValue,
-    ) ? this.resourceConfig : resourceConfig as CancelDeploymentResponseConfigResourceConfig?,
-    secureComputeFallbackRegion: identical(
-      secureComputeFallbackRegion,
-      sdkOmittedValue,
-    ) ? this.secureComputeFallbackRegion : secureComputeFallbackRegion as String?,
-    secureComputePrimaryRegion: identical(
-      secureComputePrimaryRegion,
-      sdkOmittedValue,
-    ) ? this.secureComputePrimaryRegion : secureComputePrimaryRegion as String?,
-    version: identical(version, sdkOmittedValue) ? this.version : version as double?,
-  );
+  }) =>
+      CancelDeploymentResponseConfig(
+        functionMemoryType: identical(
+          functionMemoryType,
+          sdkOmittedValue,
+        )
+            ? this.functionMemoryType
+            : functionMemoryType
+                as CancelDeploymentResponseConfigFunctionMemoryType,
+        functionTimeout: identical(functionTimeout, sdkOmittedValue)
+            ? this.functionTimeout
+            : functionTimeout as double?,
+        functionType: identical(
+          functionType,
+          sdkOmittedValue,
+        )
+            ? this.functionType
+            : functionType as CancelDeploymentResponseConfigFunctionType,
+        isUsingActiveCpu: identical(
+          isUsingActiveCpu,
+          sdkOmittedValue,
+        )
+            ? this.isUsingActiveCpu
+            : isUsingActiveCpu
+                as CancelDeploymentResponseConfigIsUsingActiveCPU?,
+        resourceConfig: identical(
+          resourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.resourceConfig
+            : resourceConfig as CancelDeploymentResponseConfigResourceConfig?,
+        secureComputeFallbackRegion: identical(
+          secureComputeFallbackRegion,
+          sdkOmittedValue,
+        )
+            ? this.secureComputeFallbackRegion
+            : secureComputeFallbackRegion as String?,
+        secureComputePrimaryRegion: identical(
+          secureComputePrimaryRegion,
+          sdkOmittedValue,
+        )
+            ? this.secureComputePrimaryRegion
+            : secureComputePrimaryRegion as String?,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as double?,
+      );
 
   factory CancelDeploymentResponseConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseConfig(
-    functionMemoryType: sdkRequired<CancelDeploymentResponseConfigFunctionMemoryType>(
-      json['functionMemoryType'] != null
-        ? CancelDeploymentResponseConfigFunctionMemoryType.fromJson(json['functionMemoryType'] as String)
-        : null,
-      'functionMemoryType',
-    ),
-    functionTimeout: (json['functionTimeout'] as num?)?.toDouble(),
-    functionType: sdkRequired<CancelDeploymentResponseConfigFunctionType>(
-      json['functionType'] != null
-        ? CancelDeploymentResponseConfigFunctionType.fromJson(json['functionType'] as String)
-        : null,
-      'functionType',
-    ),
-    isUsingActiveCpu: json['isUsingActiveCPU'] != null
-      ? CancelDeploymentResponseConfigIsUsingActiveCPU.fromJson(json['isUsingActiveCPU'] as bool)
-      : null,
-    resourceConfig: json['resourceConfig'] != null ? CancelDeploymentResponseConfigResourceConfig.fromJson(
-      json['resourceConfig'] as Map<String, dynamic>
-    ) : null,
-    secureComputeFallbackRegion: json['secureComputeFallbackRegion'] as String?,
-    secureComputePrimaryRegion: json['secureComputePrimaryRegion'] as String?,
-    version: (json['version'] as num?)?.toDouble(),
-  ), json);
+      sdkKeepRawJson(
+          CancelDeploymentResponseConfig(
+            functionMemoryType:
+                sdkRequired<CancelDeploymentResponseConfigFunctionMemoryType>(
+              json['functionMemoryType'] != null
+                  ? CancelDeploymentResponseConfigFunctionMemoryType.fromJson(
+                      json['functionMemoryType'] as String)
+                  : null,
+              'functionMemoryType',
+            ),
+            functionTimeout: (json['functionTimeout'] as num?)?.toDouble(),
+            functionType:
+                sdkRequired<CancelDeploymentResponseConfigFunctionType>(
+              json['functionType'] != null
+                  ? CancelDeploymentResponseConfigFunctionType.fromJson(
+                      json['functionType'] as String)
+                  : null,
+              'functionType',
+            ),
+            isUsingActiveCpu: json['isUsingActiveCPU'] != null
+                ? CancelDeploymentResponseConfigIsUsingActiveCPU.fromJson(
+                    json['isUsingActiveCPU'] as bool)
+                : null,
+            resourceConfig: json['resourceConfig'] != null
+                ? CancelDeploymentResponseConfigResourceConfig.fromJson(
+                    json['resourceConfig'] as Map<String, dynamic>)
+                : null,
+            secureComputeFallbackRegion:
+                json['secureComputeFallbackRegion'] as String?,
+            secureComputePrimaryRegion:
+                json['secureComputePrimaryRegion'] as String?,
+            version: (json['version'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionMemoryType': functionMemoryType.toJson(),
-    'functionTimeout': functionTimeout,
-    'functionType': functionType.toJson(),
-    if (isUsingActiveCpu case final value?) 'isUsingActiveCPU': value.toJson(),
-    if (resourceConfig case final value?) 'resourceConfig': value.toJson(),
-    'secureComputeFallbackRegion': secureComputeFallbackRegion,
-    'secureComputePrimaryRegion': secureComputePrimaryRegion,
-    if (version case final value?) 'version': value,
-  };
+        'functionMemoryType': functionMemoryType.toJson(),
+        'functionTimeout': functionTimeout,
+        'functionType': functionType.toJson(),
+        if (isUsingActiveCpu case final value?)
+          'isUsingActiveCPU': value.toJson(),
+        if (resourceConfig case final value?) 'resourceConfig': value.toJson(),
+        'secureComputeFallbackRegion': secureComputeFallbackRegion,
+        'secureComputePrimaryRegion': secureComputePrimaryRegion,
+        if (version case final value?) 'version': value,
+      };
 }
 
 /// Information about the deployment creator
 class CancelDeploymentResponseCreator implements SdkJsonModel {
   /// The avatar of the user that created the deployment
   final String? avatar;
+
   /// Principal type of the deployment creator.
   final CancelDeploymentResponseCreatorType? type;
+
   /// Stable creator id across principal types (user id, app id, integration configuration id, or `system`).
   final String uid;
+
   /// The username of the user that created the deployment
   final String? username;
 
-  const CancelDeploymentResponseCreator({this.avatar, this.type, required this.uid, this.username});
+  const CancelDeploymentResponseCreator(
+      {this.avatar, this.type, required this.uid, this.username});
 
   CancelDeploymentResponseCreator Function({
     String? avatar,
@@ -265,73 +341,100 @@ class CancelDeploymentResponseCreator implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => CancelDeploymentResponseCreator(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseCreatorType?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      CancelDeploymentResponseCreator(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseCreatorType?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
   factory CancelDeploymentResponseCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseCreator(
-    avatar: json['avatar'] as String?,
-    type: json['type'] != null ? CancelDeploymentResponseCreatorType.fromJson(json['type'] as String) : null,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: json['username'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          CancelDeploymentResponseCreator(
+            avatar: json['avatar'] as String?,
+            type: json['type'] != null
+                ? CancelDeploymentResponseCreatorType.fromJson(
+                    json['type'] as String)
+                : null,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    if (type case final value?) 'type': value.toJson(),
-    'uid': uid,
-    if (username case final value?) 'username': value,
-  };
+        if (avatar case final value?) 'avatar': value,
+        if (type case final value?) 'type': value.toJson(),
+        'uid': uid,
+        if (username case final value?) 'username': value,
+      };
 }
 
 class CancelDeploymentResponseCronsItem implements SdkJsonModel {
   final String path;
   final String schedule;
 
-  const CancelDeploymentResponseCronsItem({required this.path, required this.schedule});
+  const CancelDeploymentResponseCronsItem(
+      {required this.path, required this.schedule});
 
-  CancelDeploymentResponseCronsItem Function({String path, String schedule}) get copyWith => _copyWith;
+  CancelDeploymentResponseCronsItem Function({String path, String schedule})
+      get copyWith => _copyWith;
 
   CancelDeploymentResponseCronsItem _copyWith({
     Object? path = sdkOmittedValue,
     Object? schedule = sdkOmittedValue,
-  }) => CancelDeploymentResponseCronsItem(
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    schedule: identical(schedule, sdkOmittedValue) ? this.schedule : schedule as String,
-  );
+  }) =>
+      CancelDeploymentResponseCronsItem(
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        schedule: identical(schedule, sdkOmittedValue)
+            ? this.schedule
+            : schedule as String,
+      );
 
-  factory CancelDeploymentResponseCronsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseCronsItem(
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    schedule: sdkRequired<String>(json['schedule'] as String?, 'schedule'),
-  ), json);
+  factory CancelDeploymentResponseCronsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseCronsItem(
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            schedule:
+                sdkRequired<String>(json['schedule'] as String?, 'schedule'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'path': path,
-    'schedule': schedule,
-  };
+        'path': path,
+        'schedule': schedule,
+      };
 }
 
 class CancelDeploymentResponseDuration implements SdkJsonModel {
   /// Unix timestamp in milliseconds when the build container exited.
   final double? endTime;
+
   /// Build-container exit Unix timestamp in milliseconds, capped at 45 minutes after `startTime`.
   final double? endTimeCapped;
+
   /// Unix timestamp in milliseconds when the deployment entered BUILDING.
   final double? startTime;
+
   /// Billable build-container duration in milliseconds, capped at 45 minutes, rounded up to a whole minute, with a
   /// one-minute minimum.
   final double? timeForBilling;
+
   /// Milliseconds from entering BUILDING until the build container exited, without the billing cap.
   final double? timeToContainerExit;
+
   /// Build-container duration in milliseconds, capped at 45 minutes and without billing rounding.
   final double? timeToContainerExitCapped;
+
   /// Milliseconds from entering BUILDING until the deployment reached its current ready state.
   final double? timeToReady;
 
@@ -363,43 +466,64 @@ class CancelDeploymentResponseDuration implements SdkJsonModel {
     Object? timeToContainerExit = sdkOmittedValue,
     Object? timeToContainerExitCapped = sdkOmittedValue,
     Object? timeToReady = sdkOmittedValue,
-  }) => CancelDeploymentResponseDuration(
-    endTime: identical(endTime, sdkOmittedValue) ? this.endTime : endTime as double?,
-    endTimeCapped: identical(endTimeCapped, sdkOmittedValue) ? this.endTimeCapped : endTimeCapped as double?,
-    startTime: identical(startTime, sdkOmittedValue) ? this.startTime : startTime as double?,
-    timeForBilling: identical(timeForBilling, sdkOmittedValue) ? this.timeForBilling : timeForBilling as double?,
-    timeToContainerExit: identical(
-      timeToContainerExit,
-      sdkOmittedValue,
-    ) ? this.timeToContainerExit : timeToContainerExit as double?,
-    timeToContainerExitCapped: identical(
-      timeToContainerExitCapped,
-      sdkOmittedValue,
-    ) ? this.timeToContainerExitCapped : timeToContainerExitCapped as double?,
-    timeToReady: identical(timeToReady, sdkOmittedValue) ? this.timeToReady : timeToReady as double?,
-  );
+  }) =>
+      CancelDeploymentResponseDuration(
+        endTime: identical(endTime, sdkOmittedValue)
+            ? this.endTime
+            : endTime as double?,
+        endTimeCapped: identical(endTimeCapped, sdkOmittedValue)
+            ? this.endTimeCapped
+            : endTimeCapped as double?,
+        startTime: identical(startTime, sdkOmittedValue)
+            ? this.startTime
+            : startTime as double?,
+        timeForBilling: identical(timeForBilling, sdkOmittedValue)
+            ? this.timeForBilling
+            : timeForBilling as double?,
+        timeToContainerExit: identical(
+          timeToContainerExit,
+          sdkOmittedValue,
+        )
+            ? this.timeToContainerExit
+            : timeToContainerExit as double?,
+        timeToContainerExitCapped: identical(
+          timeToContainerExitCapped,
+          sdkOmittedValue,
+        )
+            ? this.timeToContainerExitCapped
+            : timeToContainerExitCapped as double?,
+        timeToReady: identical(timeToReady, sdkOmittedValue)
+            ? this.timeToReady
+            : timeToReady as double?,
+      );
 
-  factory CancelDeploymentResponseDuration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseDuration(
-    endTime: (json['endTime'] as num?)?.toDouble(),
-    endTimeCapped: (json['endTimeCapped'] as num?)?.toDouble(),
-    startTime: (json['startTime'] as num?)?.toDouble(),
-    timeForBilling: (json['timeForBilling'] as num?)?.toDouble(),
-    timeToContainerExit: (json['timeToContainerExit'] as num?)?.toDouble(),
-    timeToContainerExitCapped: (json['timeToContainerExitCapped'] as num?)?.toDouble(),
-    timeToReady: (json['timeToReady'] as num?)?.toDouble(),
-  ), json);
+  factory CancelDeploymentResponseDuration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseDuration(
+            endTime: (json['endTime'] as num?)?.toDouble(),
+            endTimeCapped: (json['endTimeCapped'] as num?)?.toDouble(),
+            startTime: (json['startTime'] as num?)?.toDouble(),
+            timeForBilling: (json['timeForBilling'] as num?)?.toDouble(),
+            timeToContainerExit:
+                (json['timeToContainerExit'] as num?)?.toDouble(),
+            timeToContainerExitCapped:
+                (json['timeToContainerExitCapped'] as num?)?.toDouble(),
+            timeToReady: (json['timeToReady'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (endTime case final value?) 'endTime': value,
-    if (endTimeCapped case final value?) 'endTimeCapped': value,
-    if (startTime case final value?) 'startTime': value,
-    if (timeForBilling case final value?) 'timeForBilling': value,
-    if (timeToContainerExit case final value?) 'timeToContainerExit': value,
-    if (timeToContainerExitCapped case final value?) 'timeToContainerExitCapped': value,
-    if (timeToReady case final value?) 'timeToReady': value,
-  };
+        if (endTime case final value?) 'endTime': value,
+        if (endTimeCapped case final value?) 'endTimeCapped': value,
+        if (startTime case final value?) 'startTime': value,
+        if (timeForBilling case final value?) 'timeForBilling': value,
+        if (timeToContainerExit case final value?) 'timeToContainerExit': value,
+        if (timeToContainerExitCapped case final value?)
+          'timeToContainerExitCapped': value,
+        if (timeToReady case final value?) 'timeToReady': value,
+      };
 }
 
 class CancelDeploymentResponseFunctionsValueAffinity implements SdkJsonModel {
@@ -407,26 +531,35 @@ class CancelDeploymentResponseFunctionsValueAffinity implements SdkJsonModel {
 
   const CancelDeploymentResponseFunctionsValueAffinity({required this.mode});
 
-  CancelDeploymentResponseFunctionsValueAffinity Function({
-    CancelDeploymentResponseFunctionsValueAffinityMode mode
-  }) get copyWith => _copyWith;
+  CancelDeploymentResponseFunctionsValueAffinity Function(
+          {CancelDeploymentResponseFunctionsValueAffinityMode mode})
+      get copyWith => _copyWith;
 
   CancelDeploymentResponseFunctionsValueAffinity _copyWith(
-    {Object? mode = sdkOmittedValue}
-  ) => CancelDeploymentResponseFunctionsValueAffinity(
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as CancelDeploymentResponseFunctionsValueAffinityMode,
-  );
+          {Object? mode = sdkOmittedValue}) =>
+      CancelDeploymentResponseFunctionsValueAffinity(
+        mode: identical(mode, sdkOmittedValue)
+            ? this.mode
+            : mode as CancelDeploymentResponseFunctionsValueAffinityMode,
+      );
 
-  factory CancelDeploymentResponseFunctionsValueAffinity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseFunctionsValueAffinity(
-    mode: sdkRequired<CancelDeploymentResponseFunctionsValueAffinityMode>(
-      json['mode'] != null ? CancelDeploymentResponseFunctionsValueAffinityMode.fromJson(json['mode'] as String) : null,
-      'mode',
-    ),
-  ), json);
+  factory CancelDeploymentResponseFunctionsValueAffinity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseFunctionsValueAffinity(
+            mode:
+                sdkRequired<CancelDeploymentResponseFunctionsValueAffinityMode>(
+              json['mode'] != null
+                  ? CancelDeploymentResponseFunctionsValueAffinityMode.fromJson(
+                      json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mode': mode.toJson(),
-  };
+        'mode': mode.toJson(),
+      };
 }

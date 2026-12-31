@@ -7,16 +7,22 @@ part of 'inline.dart';
 enum ListAliasesResponseAliasesItemProtectionBypassValueUserScope {
   user;
 
-  static ListAliasesResponseAliasesItemProtectionBypassValueUserScope fromJson(String value) {
+  static ListAliasesResponseAliasesItemProtectionBypassValueUserScope fromJson(
+      String value) {
     switch (value) {
-      case 'user': return ListAliasesResponseAliasesItemProtectionBypassValueUserScope.user;
-      default: throw ArgumentError('Unknown ListAliasesResponseAliasesItemProtectionBypassValueUserScope: $value');
+      case 'user':
+        return ListAliasesResponseAliasesItemProtectionBypassValueUserScope
+            .user;
+      default:
+        throw ArgumentError(
+            'Unknown ListAliasesResponseAliasesItemProtectionBypassValueUserScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListAliasesResponseAliasesItemProtectionBypassValueUserScope.user: return 'user';
+      case ListAliasesResponseAliasesItemProtectionBypassValueUserScope.user:
+        return 'user';
     }
   }
 
@@ -27,18 +33,23 @@ enum ListAliasesResponseAliasesItemProtectionBypassValueUserScope {
 enum ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope {
   aliasProtectionOverride;
 
-  static ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope fromJson(String value) {
+  static ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
+      fromJson(String value) {
     switch (value) {
-      case 'alias-protection-override': return ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope.aliasProtectionOverride;
-      default: throw ArgumentError(
-        'Unknown ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope: $value'
-      );
+      case 'alias-protection-override':
+        return ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
+            .aliasProtectionOverride;
+      default:
+        throw ArgumentError(
+            'Unknown ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope.aliasProtectionOverride: return 'alias-protection-override';
+      case ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
+            .aliasProtectionOverride:
+        return 'alias-protection-override';
     }
   }
 
@@ -49,18 +60,23 @@ enum ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideS
 enum ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope {
   emailInvite;
 
-  static ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope fromJson(String value) {
+  static ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope
+      fromJson(String value) {
     switch (value) {
-      case 'email_invite': return ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope.emailInvite;
-      default: throw ArgumentError(
-        'Unknown ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope: $value'
-      );
+      case 'email_invite':
+        return ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope
+            .emailInvite;
+      default:
+        throw ArgumentError(
+            'Unknown ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope.emailInvite: return 'email_invite';
+      case ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope
+            .emailInvite:
+        return 'email_invite';
     }
   }
 
@@ -69,251 +85,315 @@ enum ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope {
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdBlocks {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithCheckIdBlocks._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdBlocks.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdBlocks._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdBlocks.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdBlocks._(value);
 
-  static const buildStart = ListCheckRunsResponseRunsItemWithCheckIdBlocks._('build-start');
-  static const deploymentAlias = ListCheckRunsResponseRunsItemWithCheckIdBlocks._('deployment-alias');
-  static const deploymentPromotion = ListCheckRunsResponseRunsItemWithCheckIdBlocks._('deployment-promotion');
-  static const deploymentStart = ListCheckRunsResponseRunsItemWithCheckIdBlocks._('deployment-start');
+  static const buildStart =
+      ListCheckRunsResponseRunsItemWithCheckIdBlocks._('build-start');
+  static const deploymentAlias =
+      ListCheckRunsResponseRunsItemWithCheckIdBlocks._('deployment-alias');
+  static const deploymentPromotion =
+      ListCheckRunsResponseRunsItemWithCheckIdBlocks._('deployment-promotion');
+  static const deploymentStart =
+      ListCheckRunsResponseRunsItemWithCheckIdBlocks._('deployment-start');
   static const none = ListCheckRunsResponseRunsItemWithCheckIdBlocks._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListCheckRunsResponseRunsItemWithCheckIdBlocks && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListCheckRunsResponseRunsItemWithCheckIdBlocks &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdConclusion {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithCheckIdConclusion._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdConclusion.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdConclusion._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdConclusion.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdConclusion._(value);
 
-  static const canceled = ListCheckRunsResponseRunsItemWithCheckIdConclusion._('canceled');
-  static const failed = ListCheckRunsResponseRunsItemWithCheckIdConclusion._('failed');
-  static const neutral = ListCheckRunsResponseRunsItemWithCheckIdConclusion._('neutral');
-  static const skipped = ListCheckRunsResponseRunsItemWithCheckIdConclusion._('skipped');
-  static const succeeded = ListCheckRunsResponseRunsItemWithCheckIdConclusion._('succeeded');
-  static const timeout = ListCheckRunsResponseRunsItemWithCheckIdConclusion._('timeout');
+  static const canceled =
+      ListCheckRunsResponseRunsItemWithCheckIdConclusion._('canceled');
+  static const failed =
+      ListCheckRunsResponseRunsItemWithCheckIdConclusion._('failed');
+  static const neutral =
+      ListCheckRunsResponseRunsItemWithCheckIdConclusion._('neutral');
+  static const skipped =
+      ListCheckRunsResponseRunsItemWithCheckIdConclusion._('skipped');
+  static const succeeded =
+      ListCheckRunsResponseRunsItemWithCheckIdConclusion._('succeeded');
+  static const timeout =
+      ListCheckRunsResponseRunsItemWithCheckIdConclusion._('timeout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListCheckRunsResponseRunsItemWithCheckIdConclusion && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListCheckRunsResponseRunsItemWithCheckIdConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdRequires {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithCheckIdRequires._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdRequires.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdRequires._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdRequires.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdRequires._(value);
 
-  static const buildReady = ListCheckRunsResponseRunsItemWithCheckIdRequires._('build-ready');
-  static const deploymentUrl = ListCheckRunsResponseRunsItemWithCheckIdRequires._('deployment-url');
-  static const none = ListCheckRunsResponseRunsItemWithCheckIdRequires._('none');
+  static const buildReady =
+      ListCheckRunsResponseRunsItemWithCheckIdRequires._('build-ready');
+  static const deploymentUrl =
+      ListCheckRunsResponseRunsItemWithCheckIdRequires._('deployment-url');
+  static const none =
+      ListCheckRunsResponseRunsItemWithCheckIdRequires._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListCheckRunsResponseRunsItemWithCheckIdRequires && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListCheckRunsResponseRunsItemWithCheckIdRequires &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdStatus {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithCheckIdStatus._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdStatus.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdStatus._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdStatus.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdStatus._(value);
 
-  static const completed = ListCheckRunsResponseRunsItemWithCheckIdStatus._('completed');
-  static const queued = ListCheckRunsResponseRunsItemWithCheckIdStatus._('queued');
-  static const running = ListCheckRunsResponseRunsItemWithCheckIdStatus._('running');
+  static const completed =
+      ListCheckRunsResponseRunsItemWithCheckIdStatus._('completed');
+  static const queued =
+      ListCheckRunsResponseRunsItemWithCheckIdStatus._('queued');
+  static const running =
+      ListCheckRunsResponseRunsItemWithCheckIdStatus._('running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListCheckRunsResponseRunsItemWithCheckIdStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListCheckRunsResponseRunsItemWithCheckIdStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithoutCheckIdBlocks {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithoutCheckIdBlocks.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._(value);
+  factory ListCheckRunsResponseRunsItemWithoutCheckIdBlocks.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._(value);
 
-  static const buildStart = ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('build-start');
-  static const deploymentAlias = ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('deployment-alias');
-  static const deploymentPromotion = ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('deployment-promotion');
-  static const deploymentStart = ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('deployment-start');
-  static const none = ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('none');
+  static const buildStart =
+      ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('build-start');
+  static const deploymentAlias =
+      ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('deployment-alias');
+  static const deploymentPromotion =
+      ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._(
+          'deployment-promotion');
+  static const deploymentStart =
+      ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('deployment-start');
+  static const none =
+      ListCheckRunsResponseRunsItemWithoutCheckIdBlocks._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListCheckRunsResponseRunsItemWithoutCheckIdBlocks && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListCheckRunsResponseRunsItemWithoutCheckIdBlocks &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithoutCheckIdConclusion {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithoutCheckIdConclusion.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._(value);
+  factory ListCheckRunsResponseRunsItemWithoutCheckIdConclusion.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._(value);
 
-  static const canceled = ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('canceled');
-  static const failed = ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('failed');
-  static const neutral = ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('neutral');
-  static const skipped = ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('skipped');
-  static const succeeded = ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('succeeded');
-  static const timeout = ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('timeout');
+  static const canceled =
+      ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('canceled');
+  static const failed =
+      ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('failed');
+  static const neutral =
+      ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('neutral');
+  static const skipped =
+      ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('skipped');
+  static const succeeded =
+      ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('succeeded');
+  static const timeout =
+      ListCheckRunsResponseRunsItemWithoutCheckIdConclusion._('timeout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithoutCheckIdConclusion && other.value == value;
+      other is ListCheckRunsResponseRunsItemWithoutCheckIdConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithoutCheckIdRequires {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithoutCheckIdRequires._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithoutCheckIdRequires.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithoutCheckIdRequires._(value);
+  factory ListCheckRunsResponseRunsItemWithoutCheckIdRequires.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithoutCheckIdRequires._(value);
 
-  static const buildReady = ListCheckRunsResponseRunsItemWithoutCheckIdRequires._('build-ready');
-  static const deploymentUrl = ListCheckRunsResponseRunsItemWithoutCheckIdRequires._('deployment-url');
-  static const none = ListCheckRunsResponseRunsItemWithoutCheckIdRequires._('none');
+  static const buildReady =
+      ListCheckRunsResponseRunsItemWithoutCheckIdRequires._('build-ready');
+  static const deploymentUrl =
+      ListCheckRunsResponseRunsItemWithoutCheckIdRequires._('deployment-url');
+  static const none =
+      ListCheckRunsResponseRunsItemWithoutCheckIdRequires._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithoutCheckIdRequires && other.value == value;
+      other is ListCheckRunsResponseRunsItemWithoutCheckIdRequires &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithoutCheckIdStatus {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithoutCheckIdStatus._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithoutCheckIdStatus.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithoutCheckIdStatus._(value);
+  factory ListCheckRunsResponseRunsItemWithoutCheckIdStatus.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithoutCheckIdStatus._(value);
 
-  static const completed = ListCheckRunsResponseRunsItemWithoutCheckIdStatus._('completed');
-  static const queued = ListCheckRunsResponseRunsItemWithoutCheckIdStatus._('queued');
-  static const running = ListCheckRunsResponseRunsItemWithoutCheckIdStatus._('running');
+  static const completed =
+      ListCheckRunsResponseRunsItemWithoutCheckIdStatus._('completed');
+  static const queued =
+      ListCheckRunsResponseRunsItemWithoutCheckIdStatus._('queued');
+  static const running =
+      ListCheckRunsResponseRunsItemWithoutCheckIdStatus._('running');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListCheckRunsResponseRunsItemWithoutCheckIdStatus && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind {
-
-  final String value;
-
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind._(this.value);
-
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind._(value);
-
-  static const integration = ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind._('integration');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind && other.value == value;
+      other is ListCheckRunsResponseRunsItemWithoutCheckIdStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind {
+  final String value;
+
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind._(
+      this.value);
+
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind._(value);
+
+  static const integration =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind._(
+          'integration');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind {
-
   final String value;
 
   const ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind._(this.value);
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind.fromJson(String value) =>
-    ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind._(value);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind.fromJson(
+          String value) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind._(value);
 
-  static const webhook = ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind._('webhook');
+  static const webhook =
+      ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind._('webhook');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind && other.value == value;
+      other is ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

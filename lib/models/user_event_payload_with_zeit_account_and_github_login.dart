@@ -8,10 +8,13 @@ part of 'user.dart';
 class UserEventPayloadWithZeitAccountAndGithubLogin implements SdkJsonModel {
   /// Required `string` value serialized in the `email` wire field.
   final String email;
+
   /// Required `string` value serialized in the `githubLogin` wire field.
   final String githubLogin;
+
   /// Required `string` value serialized in the `zeitAccount` wire field.
   final String zeitAccount;
+
   /// Required `string` value serialized in the `zeitAccountType` wire field.
   final String zeitAccountType;
 
@@ -34,42 +37,60 @@ class UserEventPayloadWithZeitAccountAndGithubLogin implements SdkJsonModel {
     Object? githubLogin = sdkOmittedValue,
     Object? zeitAccount = sdkOmittedValue,
     Object? zeitAccountType = sdkOmittedValue,
-  }) => UserEventPayloadWithZeitAccountAndGithubLogin(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String,
-    zeitAccount: identical(zeitAccount, sdkOmittedValue) ? this.zeitAccount : zeitAccount as String,
-    zeitAccountType: identical(zeitAccountType, sdkOmittedValue) ? this.zeitAccountType : zeitAccountType as String,
-  );
+  }) =>
+      UserEventPayloadWithZeitAccountAndGithubLogin(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        githubLogin: identical(githubLogin, sdkOmittedValue)
+            ? this.githubLogin
+            : githubLogin as String,
+        zeitAccount: identical(zeitAccount, sdkOmittedValue)
+            ? this.zeitAccount
+            : zeitAccount as String,
+        zeitAccountType: identical(zeitAccountType, sdkOmittedValue)
+            ? this.zeitAccountType
+            : zeitAccountType as String,
+      );
 
-  factory UserEventPayloadWithZeitAccountAndGithubLogin.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithZeitAccountAndGithubLogin(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    githubLogin: sdkRequired<String>(json['githubLogin'] as String?, 'githubLogin'),
-    zeitAccount: sdkRequired<String>(json['zeitAccount'] as String?, 'zeitAccount'),
-    zeitAccountType: sdkRequired<String>(json['zeitAccountType'] as String?, 'zeitAccountType'),
-  ), json);
+  factory UserEventPayloadWithZeitAccountAndGithubLogin.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithZeitAccountAndGithubLogin(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            githubLogin: sdkRequired<String>(
+                json['githubLogin'] as String?, 'githubLogin'),
+            zeitAccount: sdkRequired<String>(
+                json['zeitAccount'] as String?, 'zeitAccount'),
+            zeitAccountType: sdkRequired<String>(
+                json['zeitAccountType'] as String?, 'zeitAccountType'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'githubLogin': githubLogin,
-    'zeitAccount': zeitAccount,
-    'zeitAccountType': zeitAccountType,
-  };
+        'email': email,
+        'githubLogin': githubLogin,
+        'zeitAccount': zeitAccount,
+        'zeitAccountType': zeitAccountType,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithGitlabName implements SdkJsonModel {
   /// Required `string` value serialized in the `email` wire field.
   final String email;
+
   /// Required `string` value serialized in the `gitlabEmail` wire field.
   final String gitlabEmail;
+
   /// Required `string` value serialized in the `gitlabLogin` wire field.
   final String gitlabLogin;
+
   /// Required `string` value serialized in the `gitlabName` wire field.
   final String gitlabName;
+
   /// Required `string` value serialized in the `zeitAccount` wire field.
   final String zeitAccount;
+
   /// Required `string` value serialized in the `zeitAccountType` wire field.
   final String zeitAccountType;
 
@@ -98,40 +119,59 @@ class UserEventPayloadWithGitlabName implements SdkJsonModel {
     Object? gitlabName = sdkOmittedValue,
     Object? zeitAccount = sdkOmittedValue,
     Object? zeitAccountType = sdkOmittedValue,
-  }) => UserEventPayloadWithGitlabName(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    gitlabEmail: identical(gitlabEmail, sdkOmittedValue) ? this.gitlabEmail : gitlabEmail as String,
-    gitlabLogin: identical(gitlabLogin, sdkOmittedValue) ? this.gitlabLogin : gitlabLogin as String,
-    gitlabName: identical(gitlabName, sdkOmittedValue) ? this.gitlabName : gitlabName as String,
-    zeitAccount: identical(zeitAccount, sdkOmittedValue) ? this.zeitAccount : zeitAccount as String,
-    zeitAccountType: identical(zeitAccountType, sdkOmittedValue) ? this.zeitAccountType : zeitAccountType as String,
-  );
+  }) =>
+      UserEventPayloadWithGitlabName(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        gitlabEmail: identical(gitlabEmail, sdkOmittedValue)
+            ? this.gitlabEmail
+            : gitlabEmail as String,
+        gitlabLogin: identical(gitlabLogin, sdkOmittedValue)
+            ? this.gitlabLogin
+            : gitlabLogin as String,
+        gitlabName: identical(gitlabName, sdkOmittedValue)
+            ? this.gitlabName
+            : gitlabName as String,
+        zeitAccount: identical(zeitAccount, sdkOmittedValue)
+            ? this.zeitAccount
+            : zeitAccount as String,
+        zeitAccountType: identical(zeitAccountType, sdkOmittedValue)
+            ? this.zeitAccountType
+            : zeitAccountType as String,
+      );
 
   factory UserEventPayloadWithGitlabName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithGitlabName(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    gitlabEmail: sdkRequired<String>(json['gitlabEmail'] as String?, 'gitlabEmail'),
-    gitlabLogin: sdkRequired<String>(json['gitlabLogin'] as String?, 'gitlabLogin'),
-    gitlabName: sdkRequired<String>(json['gitlabName'] as String?, 'gitlabName'),
-    zeitAccount: sdkRequired<String>(json['zeitAccount'] as String?, 'zeitAccount'),
-    zeitAccountType: sdkRequired<String>(json['zeitAccountType'] as String?, 'zeitAccountType'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithGitlabName(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            gitlabEmail: sdkRequired<String>(
+                json['gitlabEmail'] as String?, 'gitlabEmail'),
+            gitlabLogin: sdkRequired<String>(
+                json['gitlabLogin'] as String?, 'gitlabLogin'),
+            gitlabName: sdkRequired<String>(
+                json['gitlabName'] as String?, 'gitlabName'),
+            zeitAccount: sdkRequired<String>(
+                json['zeitAccount'] as String?, 'zeitAccount'),
+            zeitAccountType: sdkRequired<String>(
+                json['zeitAccountType'] as String?, 'zeitAccountType'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'gitlabEmail': gitlabEmail,
-    'gitlabLogin': gitlabLogin,
-    'gitlabName': gitlabName,
-    'zeitAccount': zeitAccount,
-    'zeitAccountType': zeitAccountType,
-  };
+        'email': email,
+        'gitlabEmail': gitlabEmail,
+        'gitlabLogin': gitlabLogin,
+        'gitlabName': gitlabName,
+        'zeitAccount': zeitAccount,
+        'zeitAccountType': zeitAccountType,
+      };
 }
 
 /// Required object value serialized in the `previous` wire field.
 class UserEventPayloadWithSampleRatePercentPrevious implements SdkJsonModel {
   /// Required `number` value serialized in the `sampleRatePercent` wire field.
   final double? sampleRatePercent;
+
   /// Required `number` value serialized in the `spendLimitInDollars` wire field.
   final double? spendLimitInDollars;
 
@@ -148,42 +188,56 @@ class UserEventPayloadWithSampleRatePercentPrevious implements SdkJsonModel {
   UserEventPayloadWithSampleRatePercentPrevious _copyWith({
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => UserEventPayloadWithSampleRatePercentPrevious(
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+      UserEventPayloadWithSampleRatePercentPrevious(
+        sampleRatePercent: identical(
+          sampleRatePercent,
+          sdkOmittedValue,
+        )
+            ? this.sampleRatePercent
+            : sampleRatePercent as double?,
+        spendLimitInDollars: identical(
+          spendLimitInDollars,
+          sdkOmittedValue,
+        )
+            ? this.spendLimitInDollars
+            : spendLimitInDollars as double?,
+      );
 
-  factory UserEventPayloadWithSampleRatePercentPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithSampleRatePercentPrevious(
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithSampleRatePercentPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithSampleRatePercentPrevious(
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'sampleRatePercent': sampleRatePercent,
-    'spendLimitInDollars': spendLimitInDollars,
-  };
+        'sampleRatePercent': sampleRatePercent,
+        'spendLimitInDollars': spendLimitInDollars,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithSampleRatePercent implements SdkJsonModel {
   /// Optional `string` value serialized in the `analyticsId` wire field.
   final String? analyticsId;
+
   /// Required object value serialized in the `previous` wire field.
   final UserEventPayloadWithSampleRatePercentPrevious previous;
+
   /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
+
   /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
+
   /// Required `number` value serialized in the `sampleRatePercent` wire field.
   final double? sampleRatePercent;
+
   /// Required `number` value serialized in the `spendLimitInDollars` wire field.
   final double? spendLimitInDollars;
 
@@ -212,83 +266,120 @@ class UserEventPayloadWithSampleRatePercent implements SdkJsonModel {
     Object? projectName = sdkOmittedValue,
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => UserEventPayloadWithSampleRatePercent(
-    analyticsId: identical(analyticsId, sdkOmittedValue) ? this.analyticsId : analyticsId as String?,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithSampleRatePercentPrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+      UserEventPayloadWithSampleRatePercent(
+        analyticsId: identical(analyticsId, sdkOmittedValue)
+            ? this.analyticsId
+            : analyticsId as String?,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous as UserEventPayloadWithSampleRatePercentPrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        sampleRatePercent: identical(
+          sampleRatePercent,
+          sdkOmittedValue,
+        )
+            ? this.sampleRatePercent
+            : sampleRatePercent as double?,
+        spendLimitInDollars: identical(
+          spendLimitInDollars,
+          sdkOmittedValue,
+        )
+            ? this.spendLimitInDollars
+            : spendLimitInDollars as double?,
+      );
 
-  factory UserEventPayloadWithSampleRatePercent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithSampleRatePercent(
-    analyticsId: json['analyticsId'] as String?,
-    previous: sdkRequired<UserEventPayloadWithSampleRatePercentPrevious>(
-      json['previous'] != null ? UserEventPayloadWithSampleRatePercentPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithSampleRatePercent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithSampleRatePercent(
+            analyticsId: json['analyticsId'] as String?,
+            previous:
+                sdkRequired<UserEventPayloadWithSampleRatePercentPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithSampleRatePercentPrevious.fromJson(
+                      json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (analyticsId case final value?) 'analyticsId': value,
-    'previous': previous.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    'sampleRatePercent': sampleRatePercent,
-    'spendLimitInDollars': spendLimitInDollars,
-  };
+        if (analyticsId case final value?) 'analyticsId': value,
+        'previous': previous.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        'sampleRatePercent': sampleRatePercent,
+        'spendLimitInDollars': spendLimitInDollars,
+      };
 }
 
 /// Represents a budget for tracking and notifying teams on their spending.
-class UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem implements SdkJsonModel {
+class UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem
+    implements SdkJsonModel {
   /// Date time when budget is created
   final double createdAt;
+
   /// Budget amount (USD / dollars)
   final double fixedBudget;
+
   /// Sort key that needs to be unique per teamId
   final String id;
+
   /// Is the budget currently active for a customer
   final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemIsActive isActive;
+
   /// Array of 50, 75, 100 to keep track of notifications sent out
   final List<double> notifiedAt;
+
   /// Should all projects be paused if budget is exceeded
-  final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPauseProjects? pauseProjects;
+  final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPauseProjects?
+      pauseProjects;
+
   /// Array of the last 3 months of spend data
   final List<double> previousSpend;
+
   /// The acive pricing plan the team is billed with
-  final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPricingPlan? pricingPlan;
+  final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPricingPlan?
+      pricingPlan;
+
   /// Which budget this is. Matches Copper SDK `BudgetScope`. Omitted on events published before team/org/project scopes
   /// existed (treat as team).
   final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemScope? scope;
+
   /// Project id when `scope` is `project`.
   final String? scopeId;
+
   /// Partition key
   final String teamId;
+
   /// The budget type
   final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemType type;
+
   /// Date time when budget is updated last
   final double? updatedAt;
+
   /// Webhook id that corresponds to a webhook in Cosmos webhook collection
   final String? webhookId;
+
   /// Keep track if the webhook has been called for the month
-  final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemWebhookNotified? webhookNotified;
+  final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemWebhookNotified?
+      webhookNotified;
 
   const UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem({
     required this.createdAt,
@@ -314,16 +405,19 @@ class UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem implements SdkJsonMod
     String id,
     UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemIsActive isActive,
     List<double> notifiedAt,
-    UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPauseProjects? pauseProjects,
+    UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPauseProjects?
+        pauseProjects,
     List<double> previousSpend,
-    UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPricingPlan? pricingPlan,
+    UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPricingPlan?
+        pricingPlan,
     UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemScope? scope,
     String? scopeId,
     String teamId,
     UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemType type,
     double? updatedAt,
     String? webhookId,
-    UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemWebhookNotified? webhookNotified,
+    UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemWebhookNotified?
+        webhookNotified,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem _copyWith({
@@ -342,103 +436,154 @@ class UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem implements SdkJsonMod
     Object? updatedAt = sdkOmittedValue,
     Object? webhookId = sdkOmittedValue,
     Object? webhookNotified = sdkOmittedValue,
-  }) => UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    fixedBudget: identical(fixedBudget, sdkOmittedValue) ? this.fixedBudget : fixedBudget as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isActive: identical(
-      isActive,
-      sdkOmittedValue,
-    ) ? this.isActive : isActive as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemIsActive,
-    notifiedAt: identical(notifiedAt, sdkOmittedValue) ? this.notifiedAt : notifiedAt as List<double>,
-    pauseProjects: identical(
-      pauseProjects,
-      sdkOmittedValue,
-    ) ? this.pauseProjects : pauseProjects as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPauseProjects?,
-    previousSpend: identical(previousSpend, sdkOmittedValue) ? this.previousSpend : previousSpend as List<double>,
-    pricingPlan: identical(
-      pricingPlan,
-      sdkOmittedValue,
-    ) ? this.pricingPlan : pricingPlan as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPricingPlan?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemScope?,
-    scopeId: identical(scopeId, sdkOmittedValue) ? this.scopeId : scopeId as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    webhookId: identical(webhookId, sdkOmittedValue) ? this.webhookId : webhookId as String?,
-    webhookNotified: identical(
-      webhookNotified,
-      sdkOmittedValue,
-    ) ? this.webhookNotified : webhookNotified as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemWebhookNotified?,
-  );
+  }) =>
+      UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        fixedBudget: identical(fixedBudget, sdkOmittedValue)
+            ? this.fixedBudget
+            : fixedBudget as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isActive: identical(
+          isActive,
+          sdkOmittedValue,
+        )
+            ? this.isActive
+            : isActive
+                as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemIsActive,
+        notifiedAt: identical(notifiedAt, sdkOmittedValue)
+            ? this.notifiedAt
+            : notifiedAt as List<double>,
+        pauseProjects: identical(
+          pauseProjects,
+          sdkOmittedValue,
+        )
+            ? this.pauseProjects
+            : pauseProjects
+                as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPauseProjects?,
+        previousSpend: identical(previousSpend, sdkOmittedValue)
+            ? this.previousSpend
+            : previousSpend as List<double>,
+        pricingPlan: identical(
+          pricingPlan,
+          sdkOmittedValue,
+        )
+            ? this.pricingPlan
+            : pricingPlan
+                as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPricingPlan?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemScope?,
+        scopeId: identical(scopeId, sdkOmittedValue)
+            ? this.scopeId
+            : scopeId as String?,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        webhookId: identical(webhookId, sdkOmittedValue)
+            ? this.webhookId
+            : webhookId as String?,
+        webhookNotified: identical(
+          webhookNotified,
+          sdkOmittedValue,
+        )
+            ? this.webhookNotified
+            : webhookNotified
+                as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemWebhookNotified?,
+      );
 
-  factory UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    fixedBudget: sdkRequired<double>((json['fixedBudget'] as num?)?.toDouble(), 'fixedBudget'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isActive: sdkRequired<UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemIsActive>(
-      json['isActive'] != null
-        ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemIsActive.fromJson(json['isActive'] as bool)
-        : null,
-      'isActive',
-    ),
-    notifiedAt: sdkRequired<List<double>>(
-      (json['notifiedAt'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'notifiedAt',
-    ),
-    pauseProjects: json['pauseProjects'] != null
-      ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPauseProjects.fromJson(json['pauseProjects'] as bool)
-      : null,
-    previousSpend: sdkRequired<List<double>>(
-      (json['previousSpend'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'previousSpend',
-    ),
-    pricingPlan: json['pricingPlan'] != null
-      ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPricingPlan.fromJson(json['pricingPlan'] as String)
-      : null,
-    scope: json['scope'] != null
-      ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemScope.fromJson(json['scope'] as String)
-      : null,
-    scopeId: json['scopeId'] as String?,
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    type: sdkRequired<UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemType>(
-      json['type'] != null
-        ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    webhookId: json['webhookId'] as String?,
-    webhookNotified: json['webhookNotified'] != null
-      ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemWebhookNotified.fromJson(json['webhookNotified'] as bool)
-      : null,
-  ), json);
+  factory UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            fixedBudget: sdkRequired<double>(
+                (json['fixedBudget'] as num?)?.toDouble(), 'fixedBudget'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isActive: sdkRequired<
+                UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemIsActive>(
+              json['isActive'] != null
+                  ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemIsActive
+                      .fromJson(json['isActive'] as bool)
+                  : null,
+              'isActive',
+            ),
+            notifiedAt: sdkRequired<List<double>>(
+              (json['notifiedAt'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'notifiedAt',
+            ),
+            pauseProjects: json['pauseProjects'] != null
+                ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPauseProjects
+                    .fromJson(json['pauseProjects'] as bool)
+                : null,
+            previousSpend: sdkRequired<List<double>>(
+              (json['previousSpend'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'previousSpend',
+            ),
+            pricingPlan: json['pricingPlan'] != null
+                ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemPricingPlan
+                    .fromJson(json['pricingPlan'] as String)
+                : null,
+            scope: json['scope'] != null
+                ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemScope
+                    .fromJson(json['scope'] as String)
+                : null,
+            scopeId: json['scopeId'] as String?,
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            type: sdkRequired<
+                UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemType>(
+              json['type'] != null
+                  ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            webhookId: json['webhookId'] as String?,
+            webhookNotified: json['webhookNotified'] != null
+                ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItemWebhookNotified
+                    .fromJson(json['webhookNotified'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'fixedBudget': fixedBudget,
-    'id': id,
-    'isActive': isActive.toJson(),
-    'notifiedAt': notifiedAt,
-    if (pauseProjects case final value?) 'pauseProjects': value.toJson(),
-    'previousSpend': previousSpend,
-    if (pricingPlan case final value?) 'pricingPlan': value.toJson(),
-    if (scope case final value?) 'scope': value.toJson(),
-    if (scopeId case final value?) 'scopeId': value,
-    'teamId': teamId,
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (webhookId case final value?) 'webhookId': value,
-    if (webhookNotified case final value?) 'webhookNotified': value.toJson(),
-  };
+        'createdAt': createdAt,
+        'fixedBudget': fixedBudget,
+        'id': id,
+        'isActive': isActive.toJson(),
+        'notifiedAt': notifiedAt,
+        if (pauseProjects case final value?) 'pauseProjects': value.toJson(),
+        'previousSpend': previousSpend,
+        if (pricingPlan case final value?) 'pricingPlan': value.toJson(),
+        if (scope case final value?) 'scope': value.toJson(),
+        if (scopeId case final value?) 'scopeId': value,
+        'teamId': teamId,
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (webhookId case final value?) 'webhookId': value,
+        if (webhookNotified case final value?)
+          'webhookNotified': value.toJson(),
+      };
 }
 
 /// Required object value serialized in the `budget` wire field.
@@ -448,31 +593,39 @@ class UserEventPayloadWithBudgetBudgetItemBudget implements SdkJsonModel {
 
   const UserEventPayloadWithBudgetBudgetItemBudget({required this.budgetItem});
 
-  UserEventPayloadWithBudgetBudgetItemBudget Function({
-    UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem budgetItem
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithBudgetBudgetItemBudget Function(
+          {UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem budgetItem})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithBudgetBudgetItemBudget _copyWith(
-    {Object? budgetItem = sdkOmittedValue}
-  ) => UserEventPayloadWithBudgetBudgetItemBudget(
-    budgetItem: identical(
-      budgetItem,
-      sdkOmittedValue,
-    ) ? this.budgetItem : budgetItem as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem,
-  );
+          {Object? budgetItem = sdkOmittedValue}) =>
+      UserEventPayloadWithBudgetBudgetItemBudget(
+        budgetItem: identical(
+          budgetItem,
+          sdkOmittedValue,
+        )
+            ? this.budgetItem
+            : budgetItem
+                as UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem,
+      );
 
-  factory UserEventPayloadWithBudgetBudgetItemBudget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBudgetBudgetItemBudget(
-    budgetItem: sdkRequired<UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem>(
-      json['budgetItem'] != null ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem.fromJson(
-        json['budgetItem'] as Map<String, dynamic>
-      ) : null,
-      'budgetItem',
-    ),
-  ), json);
+  factory UserEventPayloadWithBudgetBudgetItemBudget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBudgetBudgetItemBudget(
+            budgetItem: sdkRequired<
+                UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem>(
+              json['budgetItem'] != null
+                  ? UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem
+                      .fromJson(json['budgetItem'] as Map<String, dynamic>)
+                  : null,
+              'budgetItem',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'budgetItem': budgetItem.toJson(),
-  };
+        'budgetItem': budgetItem.toJson(),
+      };
 }

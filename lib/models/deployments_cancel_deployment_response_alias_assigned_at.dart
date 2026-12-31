@@ -7,24 +7,30 @@ part of 'deployments_cancel_deployment_response.dart';
 sealed class CancelDeploymentResponseAliasAssignedAt extends SdkUnion {
   const CancelDeploymentResponseAliasAssignedAt();
   factory CancelDeploymentResponseAliasAssignedAt.fromJson(Object? json) {
-    if (json is num) { return CancelDeploymentResponseAliasAssignedAtDouble(json.toDouble()); }
+    if (json is num) {
+      return CancelDeploymentResponseAliasAssignedAtDouble(json.toDouble());
+    }
     try {
       return CancelDeploymentResponseAliasAssignedAtPresetModel(
-        CancelDeploymentResponseAliasAssignedAtPreset.fromJson(json as bool)
-      );
+          CancelDeploymentResponseAliasAssignedAtPreset.fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for CancelDeploymentResponseAliasAssignedAt");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseAliasAssignedAt");
   }
 }
 
-final class CancelDeploymentResponseAliasAssignedAtDouble extends CancelDeploymentResponseAliasAssignedAt {
+final class CancelDeploymentResponseAliasAssignedAtDouble
+    extends CancelDeploymentResponseAliasAssignedAt {
   final double value;
   const CancelDeploymentResponseAliasAssignedAtDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class CancelDeploymentResponseAliasAssignedAtPresetModel extends CancelDeploymentResponseAliasAssignedAt {
+final class CancelDeploymentResponseAliasAssignedAtPresetModel
+    extends CancelDeploymentResponseAliasAssignedAt {
   final CancelDeploymentResponseAliasAssignedAtPreset value;
   const CancelDeploymentResponseAliasAssignedAtPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

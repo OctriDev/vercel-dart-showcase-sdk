@@ -9,14 +9,18 @@ enum UpdateMicrofrontendsResponseCreatorSystemType {
 
   static UpdateMicrofrontendsResponseCreatorSystemType fromJson(String value) {
     switch (value) {
-      case 'system': return UpdateMicrofrontendsResponseCreatorSystemType.system;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseCreatorSystemType: $value');
+      case 'system':
+        return UpdateMicrofrontendsResponseCreatorSystemType.system;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseCreatorSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseCreatorSystemType.system: return 'system';
+      case UpdateMicrofrontendsResponseCreatorSystemType.system:
+        return 'system';
     }
   }
 
@@ -27,16 +31,21 @@ enum UpdateMicrofrontendsResponseCreatorSystemType {
 enum UpdateMicrofrontendsResponseCreatorUserViaAppType {
   app;
 
-  static UpdateMicrofrontendsResponseCreatorUserViaAppType fromJson(String value) {
+  static UpdateMicrofrontendsResponseCreatorUserViaAppType fromJson(
+      String value) {
     switch (value) {
-      case 'app': return UpdateMicrofrontendsResponseCreatorUserViaAppType.app;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseCreatorUserViaAppType: $value');
+      case 'app':
+        return UpdateMicrofrontendsResponseCreatorUserViaAppType.app;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseCreatorUserViaAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseCreatorUserViaAppType.app: return 'app';
+      case UpdateMicrofrontendsResponseCreatorUserViaAppType.app:
+        return 'app';
     }
   }
 
@@ -47,16 +56,23 @@ enum UpdateMicrofrontendsResponseCreatorUserViaAppType {
 enum UpdateMicrofrontendsResponseCreatorUserViaIntegrationType {
   integration;
 
-  static UpdateMicrofrontendsResponseCreatorUserViaIntegrationType fromJson(String value) {
+  static UpdateMicrofrontendsResponseCreatorUserViaIntegrationType fromJson(
+      String value) {
     switch (value) {
-      case 'integration': return UpdateMicrofrontendsResponseCreatorUserViaIntegrationType.integration;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseCreatorUserViaIntegrationType: $value');
+      case 'integration':
+        return UpdateMicrofrontendsResponseCreatorUserViaIntegrationType
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseCreatorUserViaIntegrationType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseCreatorUserViaIntegrationType.integration: return 'integration';
+      case UpdateMicrofrontendsResponseCreatorUserViaIntegrationType
+            .integration:
+        return 'integration';
     }
   }
 
@@ -65,46 +81,58 @@ enum UpdateMicrofrontendsResponseCreatorUserViaIntegrationType {
 }
 
 final class UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const preview = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
+  static const production =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType {
   system;
 
   static UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'system': return UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -116,18 +144,22 @@ enum UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmen
   custom;
 
   static UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -136,45 +168,58 @@ enum UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmen
 }
 
 final class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const preview = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
+  static const production =
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType {
   system;
 
-  static UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType fromJson(String value) {
+  static UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+      fromJson(String value) {
     switch (value) {
-      case 'system': return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -185,18 +230,23 @@ enum UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemS
 enum UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType {
   custom;
 
-  static UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType fromJson(String value) {
+  static UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -205,122 +255,159 @@ enum UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemC
 }
 
 final class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(this.value);
+  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(String value) =>
-    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(value);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._(value);
 
-  static const bitbucket = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('bitbucket');
-  static const github = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('github');
+  static const bitbucket =
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._('bitbucket');
+  static const github =
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
-      && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(this.value);
+  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(String value) =>
-    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(value);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+          ._(value);
 
-  static const gitlab = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._('gitlab');
+  static const gitlab =
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+          ._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
-      && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValuePreset {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDismissedToastsItemValuePreset._(this.value);
+  const UpdateMicrofrontendsResponseDismissedToastsItemValuePreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDismissedToastsItemValuePreset.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDismissedToastsItemValuePreset._(value);
+  factory UpdateMicrofrontendsResponseDismissedToastsItemValuePreset.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDismissedToastsItemValuePreset._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseDismissedToastsItemValuePreset._(false);
-  static const true_ = UpdateMicrofrontendsResponseDismissedToastsItemValuePreset._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDismissedToastsItemValuePreset._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDismissedToastsItemValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDismissedToastsItemValuePreset && other.value == value;
+      other is UpdateMicrofrontendsResponseDismissedToastsItemValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset._(this.value);
+  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset._(value);
+  factory UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset._(false);
-  static const true_ = UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset._(this.value);
+  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset._(value);
+  factory UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset._(false);
-  static const true_ = UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

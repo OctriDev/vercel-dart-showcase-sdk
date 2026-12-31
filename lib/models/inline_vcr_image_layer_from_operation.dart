@@ -6,12 +6,12 @@ part of 'inline.dart';
 // Inline operation models
 /// Docker/OCI build instruction associated with an image layer.
 final class VcrImageLayerFromOperation {
-
   final String value;
 
   const VcrImageLayerFromOperation._(this.value);
 
-  factory VcrImageLayerFromOperation.fromJson(String value) => VcrImageLayerFromOperation._(value);
+  factory VcrImageLayerFromOperation.fromJson(String value) =>
+      VcrImageLayerFromOperation._(value);
 
   static const add = VcrImageLayerFromOperation._('ADD');
   static const arg = VcrImageLayerFromOperation._('ARG');
@@ -34,43 +34,49 @@ final class VcrImageLayerFromOperation {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageLayerFromOperation && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageLayerFromOperation && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 final class VcrImageLayerFromType {
-
   final String value;
 
   const VcrImageLayerFromType._(this.value);
 
-  factory VcrImageLayerFromType.fromJson(String value) => VcrImageLayerFromType._(value);
+  factory VcrImageLayerFromType.fromJson(String value) =>
+      VcrImageLayerFromType._(value);
 
   static const from = VcrImageLayerFromType._('FROM');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageLayerFromType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageLayerFromType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Docker/OCI build instruction associated with an image layer.
 final class VcrImageLayerRunOperation {
-
   final String value;
 
   const VcrImageLayerRunOperation._(this.value);
 
-  factory VcrImageLayerRunOperation.fromJson(String value) => VcrImageLayerRunOperation._(value);
+  factory VcrImageLayerRunOperation.fromJson(String value) =>
+      VcrImageLayerRunOperation._(value);
 
   static const add = VcrImageLayerRunOperation._('ADD');
   static const arg = VcrImageLayerRunOperation._('ARG');
@@ -93,43 +99,49 @@ final class VcrImageLayerRunOperation {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageLayerRunOperation && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageLayerRunOperation && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 final class VcrImageLayerRunType {
-
   final String value;
 
   const VcrImageLayerRunType._(this.value);
 
-  factory VcrImageLayerRunType.fromJson(String value) => VcrImageLayerRunType._(value);
+  factory VcrImageLayerRunType.fromJson(String value) =>
+      VcrImageLayerRunType._(value);
 
   static const run = VcrImageLayerRunType._('RUN');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageLayerRunType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageLayerRunType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Docker/OCI build instruction associated with an image layer.
 final class VcrImageLayerEnvOperation {
-
   final String value;
 
   const VcrImageLayerEnvOperation._(this.value);
 
-  factory VcrImageLayerEnvOperation.fromJson(String value) => VcrImageLayerEnvOperation._(value);
+  factory VcrImageLayerEnvOperation.fromJson(String value) =>
+      VcrImageLayerEnvOperation._(value);
 
   static const add = VcrImageLayerEnvOperation._('ADD');
   static const arg = VcrImageLayerEnvOperation._('ARG');
@@ -152,43 +164,49 @@ final class VcrImageLayerEnvOperation {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageLayerEnvOperation && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageLayerEnvOperation && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 final class VcrImageLayerEnvType {
-
   final String value;
 
   const VcrImageLayerEnvType._(this.value);
 
-  factory VcrImageLayerEnvType.fromJson(String value) => VcrImageLayerEnvType._(value);
+  factory VcrImageLayerEnvType.fromJson(String value) =>
+      VcrImageLayerEnvType._(value);
 
   static const env = VcrImageLayerEnvType._('ENV');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageLayerEnvType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageLayerEnvType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Docker/OCI build instruction associated with an image layer.
 final class VcrImageLayerWithValueOperation {
-
   final String value;
 
   const VcrImageLayerWithValueOperation._(this.value);
 
-  factory VcrImageLayerWithValueOperation.fromJson(String value) => VcrImageLayerWithValueOperation._(value);
+  factory VcrImageLayerWithValueOperation.fromJson(String value) =>
+      VcrImageLayerWithValueOperation._(value);
 
   static const add = VcrImageLayerWithValueOperation._('ADD');
   static const arg = VcrImageLayerWithValueOperation._('ARG');
@@ -211,22 +229,25 @@ final class VcrImageLayerWithValueOperation {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageLayerWithValueOperation && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageLayerWithValueOperation && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 final class VcrImageLayerWithValueType {
-
   final String value;
 
   const VcrImageLayerWithValueType._(this.value);
 
-  factory VcrImageLayerWithValueType.fromJson(String value) => VcrImageLayerWithValueType._(value);
+  factory VcrImageLayerWithValueType.fromJson(String value) =>
+      VcrImageLayerWithValueType._(value);
 
   static const add = VcrImageLayerWithValueType._('ADD');
   static const arg = VcrImageLayerWithValueType._('ARG');
@@ -246,22 +267,25 @@ final class VcrImageLayerWithValueType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageLayerWithValueType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageLayerWithValueType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the manifest is a multi-platform image index, a single-platform image manifest or an attestation.
 final class VcrImageListItemKind {
-
   final String value;
 
   const VcrImageListItemKind._(this.value);
 
-  factory VcrImageListItemKind.fromJson(String value) => VcrImageListItemKind._(value);
+  factory VcrImageListItemKind.fromJson(String value) =>
+      VcrImageListItemKind._(value);
 
   static const attestation = VcrImageListItemKind._('attestation');
   static const index2 = VcrImageListItemKind._('index');
@@ -269,10 +293,13 @@ final class VcrImageListItemKind {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageListItemKind && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageListItemKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -4,35 +4,43 @@
 part of 'microfrontends.dart';
 
 // microfrontends domain models
-sealed class GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget();
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetList(
-        json.map(
-          (item) => GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem.fromJson(item as String)
-        ).toList()
-      );
+      return GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetList(json
+          .map((item) =>
+              GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem
+                  .fromJson(item as String))
+          .toList());
     }
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPresetModel(
-        GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset.fromJson(json as String)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget");
+    throw FormatException(
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetList
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget {
-  final List<GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem> value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget {
+  final List<GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem>
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetList(
+      this.value);
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPresetModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget {
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget {
   final GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

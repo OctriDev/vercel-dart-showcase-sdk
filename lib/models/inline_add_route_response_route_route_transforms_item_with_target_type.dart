@@ -5,83 +5,96 @@ part of 'inline.dart';
 
 // Inline operation models
 final class AddRouteResponseRouteRouteTransformsItemWithTargetType {
-
   final String value;
 
   const AddRouteResponseRouteRouteTransformsItemWithTargetType._(this.value);
 
-  factory AddRouteResponseRouteRouteTransformsItemWithTargetType.fromJson(String value) =>
-    AddRouteResponseRouteRouteTransformsItemWithTargetType._(value);
+  factory AddRouteResponseRouteRouteTransformsItemWithTargetType.fromJson(
+          String value) =>
+      AddRouteResponseRouteRouteTransformsItemWithTargetType._(value);
 
-  static const requestHeaders = AddRouteResponseRouteRouteTransformsItemWithTargetType._('request.headers');
-  static const requestQuery = AddRouteResponseRouteRouteTransformsItemWithTargetType._('request.query');
-  static const responseHeaders = AddRouteResponseRouteRouteTransformsItemWithTargetType._('response.headers');
+  static const requestHeaders =
+      AddRouteResponseRouteRouteTransformsItemWithTargetType._(
+          'request.headers');
+  static const requestQuery =
+      AddRouteResponseRouteRouteTransformsItemWithTargetType._('request.query');
+  static const responseHeaders =
+      AddRouteResponseRouteRouteTransformsItemWithTargetType._(
+          'response.headers');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is AddRouteResponseRouteRouteTransformsItemWithTargetType && other.value == value;
+      other is AddRouteResponseRouteRouteTransformsItemWithTargetType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AddRouteResponseRouteRouteTransformsItemRequestPathOp {
-
   final String value;
 
   const AddRouteResponseRouteRouteTransformsItemRequestPathOp._(this.value);
 
-  factory AddRouteResponseRouteRouteTransformsItemRequestPathOp.fromJson(String value) =>
-    AddRouteResponseRouteRouteTransformsItemRequestPathOp._(value);
+  factory AddRouteResponseRouteRouteTransformsItemRequestPathOp.fromJson(
+          String value) =>
+      AddRouteResponseRouteRouteTransformsItemRequestPathOp._(value);
 
-  static const set = AddRouteResponseRouteRouteTransformsItemRequestPathOp._('set');
+  static const set =
+      AddRouteResponseRouteRouteTransformsItemRequestPathOp._('set');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is AddRouteResponseRouteRouteTransformsItemRequestPathOp && other.value == value;
+      other is AddRouteResponseRouteRouteTransformsItemRequestPathOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AddRouteResponseRouteRouteTransformsItemRequestPathType {
-
   final String value;
 
   const AddRouteResponseRouteRouteTransformsItemRequestPathType._(this.value);
 
-  factory AddRouteResponseRouteRouteTransformsItemRequestPathType.fromJson(String value) =>
-    AddRouteResponseRouteRouteTransformsItemRequestPathType._(value);
+  factory AddRouteResponseRouteRouteTransformsItemRequestPathType.fromJson(
+          String value) =>
+      AddRouteResponseRouteRouteTransformsItemRequestPathType._(value);
 
-  static const requestPath = AddRouteResponseRouteRouteTransformsItemRequestPathType._('request.path');
+  static const requestPath =
+      AddRouteResponseRouteRouteTransformsItemRequestPathType._('request.path');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is AddRouteResponseRouteRouteTransformsItemRequestPathType && other.value == value;
+      other is AddRouteResponseRouteRouteTransformsItemRequestPathType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AggregateEventsByPreset {
-
   final String value;
 
   const AggregateEventsByPreset._(this.value);
 
-  factory AggregateEventsByPreset.fromJson(String value) => AggregateEventsByPreset._(value);
+  factory AggregateEventsByPreset.fromJson(String value) =>
+      AggregateEventsByPreset._(value);
 
   static const hour = AggregateEventsByPreset._('hour');
   static const day = AggregateEventsByPreset._('day');
@@ -107,21 +120,24 @@ final class AggregateEventsByPreset {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AggregateEventsByPreset && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AggregateEventsByPreset && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AggregatePageviewsByPreset {
-
   final String value;
 
   const AggregatePageviewsByPreset._(this.value);
 
-  factory AggregatePageviewsByPreset.fromJson(String value) => AggregatePageviewsByPreset._(value);
+  factory AggregatePageviewsByPreset.fromJson(String value) =>
+      AggregatePageviewsByPreset._(value);
 
   static const hour = AggregatePageviewsByPreset._('hour');
   static const day = AggregatePageviewsByPreset._('day');
@@ -132,7 +148,8 @@ final class AggregatePageviewsByPreset {
   static const devicetype = AggregatePageviewsByPreset._('deviceType');
   static const environment = AggregatePageviewsByPreset._('environment');
   static const requestpath = AggregatePageviewsByPreset._('requestPath');
-  static const referrerhostname = AggregatePageviewsByPreset._('referrerHostname');
+  static const referrerhostname =
+      AggregatePageviewsByPreset._('referrerHostname');
   static const osname = AggregatePageviewsByPreset._('osName');
   static const browsername = AggregatePageviewsByPreset._('browserName');
   static const route = AggregatePageviewsByPreset._('route');
@@ -145,88 +162,100 @@ final class AggregatePageviewsByPreset {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AggregatePageviewsByPreset && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AggregatePageviewsByPreset && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `active` wire field.
 final class AiGatewayBudgetActive {
-
   final bool value;
 
   const AiGatewayBudgetActive._(this.value);
 
-  factory AiGatewayBudgetActive.fromJson(bool value) => AiGatewayBudgetActive._(value);
+  factory AiGatewayBudgetActive.fromJson(bool value) =>
+      AiGatewayBudgetActive._(value);
 
   static const false_ = AiGatewayBudgetActive._(false);
   static const true_ = AiGatewayBudgetActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayBudgetActive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayBudgetActive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `archived` wire field.
 final class AiGatewayBudgetArchived {
-
   final bool value;
 
   const AiGatewayBudgetArchived._(this.value);
 
-  factory AiGatewayBudgetArchived.fromJson(bool value) => AiGatewayBudgetArchived._(value);
+  factory AiGatewayBudgetArchived.fromJson(bool value) =>
+      AiGatewayBudgetArchived._(value);
 
   static const false_ = AiGatewayBudgetArchived._(false);
   static const true_ = AiGatewayBudgetArchived._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayBudgetArchived && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayBudgetArchived && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `includeByokInQuota` wire field.
 final class AiGatewayBudgetIncludeByokInQuota {
-
   final bool value;
 
   const AiGatewayBudgetIncludeByokInQuota._(this.value);
 
-  factory AiGatewayBudgetIncludeByokInQuota.fromJson(bool value) => AiGatewayBudgetIncludeByokInQuota._(value);
+  factory AiGatewayBudgetIncludeByokInQuota.fromJson(bool value) =>
+      AiGatewayBudgetIncludeByokInQuota._(value);
 
   static const false_ = AiGatewayBudgetIncludeByokInQuota._(false);
   static const true_ = AiGatewayBudgetIncludeByokInQuota._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayBudgetIncludeByokInQuota && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayBudgetIncludeByokInQuota && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `refreshPeriod` wire field.
 final class AiGatewayBudgetRefreshPeriod {
-
   final String value;
 
   const AiGatewayBudgetRefreshPeriod._(this.value);
 
-  factory AiGatewayBudgetRefreshPeriod.fromJson(String value) => AiGatewayBudgetRefreshPeriod._(value);
+  factory AiGatewayBudgetRefreshPeriod.fromJson(String value) =>
+      AiGatewayBudgetRefreshPeriod._(value);
 
   static const daily = AiGatewayBudgetRefreshPeriod._('daily');
   static const monthly = AiGatewayBudgetRefreshPeriod._('monthly');
@@ -235,22 +264,25 @@ final class AiGatewayBudgetRefreshPeriod {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayBudgetRefreshPeriod && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayBudgetRefreshPeriod && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `scopeType` wire field.
 final class AiGatewayBudgetScopeType {
-
   final String value;
 
   const AiGatewayBudgetScopeType._(this.value);
 
-  factory AiGatewayBudgetScopeType.fromJson(String value) => AiGatewayBudgetScopeType._(value);
+  factory AiGatewayBudgetScopeType.fromJson(String value) =>
+      AiGatewayBudgetScopeType._(value);
 
   static const apiKey = AiGatewayBudgetScopeType._('api-key');
   static const project = AiGatewayBudgetScopeType._('project');
@@ -259,31 +291,37 @@ final class AiGatewayBudgetScopeType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayBudgetScopeType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayBudgetScopeType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Set when the row is inherited from the team's budget default.
 final class AiGatewayBudgetSource {
-
   final String value;
 
   const AiGatewayBudgetSource._(this.value);
 
-  factory AiGatewayBudgetSource.fromJson(String value) => AiGatewayBudgetSource._(value);
+  factory AiGatewayBudgetSource.fromJson(String value) =>
+      AiGatewayBudgetSource._(value);
 
   static const default_ = AiGatewayBudgetSource._('default');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayBudgetSource && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayBudgetSource && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

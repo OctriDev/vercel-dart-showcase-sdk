@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ChecksNamespace {
   final ClientConfig _config;
   ChecksNamespace(ClientConfig config) : _config = config;
+
   /// Creates a check for a deployment. Provide `name` and `blocking` in the request body, and use OAuth2 authentication
   /// as required by this operation. This operation is closing down and will be removed on a date not specified in the
   /// API definition.
@@ -143,5 +144,4 @@ class ChecksNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

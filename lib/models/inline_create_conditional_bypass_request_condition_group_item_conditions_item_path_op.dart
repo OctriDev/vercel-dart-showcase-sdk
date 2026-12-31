@@ -5,317 +5,415 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp {
-
   final String value;
 
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._(this.value);
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._(
+      this.value);
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp.fromJson(String value) =>
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._(value);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp.fromJson(
+          String value) =>
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._(
+          value);
 
-  static const eq = CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._('eq');
-  static const pre = CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._('pre');
-  static const suf = CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._('suf');
-  static const sub = CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._('sub');
+  static const eq =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._(
+          'eq');
+  static const pre =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._(
+          'pre');
+  static const suf =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._(
+          'suf');
+  static const sub =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp._(
+          'sub');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp && other.value == value;
+      other
+          is CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType {
-
   final String value;
 
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType._(this.value);
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType._(
+      this.value);
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType.fromJson(String value) =>
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType._(value);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType.fromJson(
+          String value) =>
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType._(
+          value);
 
-  static const path = CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType._('path');
+  static const path =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType._(
+          'path');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType && other.value == value;
+      other
+          is CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp {
-
   final String value;
 
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._(this.value);
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._(
+      this.value);
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp.fromJson(String value) =>
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._(value);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp.fromJson(
+          String value) =>
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._(
+          value);
 
-  static const eq = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._('eq');
-  static const pre = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._('pre');
-  static const suf = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._('suf');
-  static const sub = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._('sub');
+  static const eq =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._(
+          'eq');
+  static const pre =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._(
+          'pre');
+  static const suf =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._(
+          'suf');
+  static const sub =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp._(
+          'sub');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp && other.value == value;
+      other
+          is CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType {
-
   final String value;
 
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType._(this.value);
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType._(
+      this.value);
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType.fromJson(String value) =>
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType._(value);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType.fromJson(
+          String value) =>
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType
+          ._(value);
 
-  static const header = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType._('header');
+  static const header =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType
+          ._('header');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType && other.value == value;
+      other
+          is CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp {
-
   final String value;
 
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp._(this.value);
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp._(
+      this.value);
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp.fromJson(String value) =>
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp._(value);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp.fromJson(
+          String value) =>
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp
+          ._(value);
 
-  static const ex = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp._('ex');
+  static const ex =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp
+          ._('ex');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp && other.value == value;
+      other
+          is CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType {
-
   final String value;
 
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType._(this.value);
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType._(
+      this.value);
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType.fromJson(String value) =>
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType._(value);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType.fromJson(
+          String value) =>
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType
+          ._(value);
 
-  static const header = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType._('header');
+  static const header =
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType
+          ._('header');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType && other.value == value;
+      other
+          is CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeAppType {
-
   final String value;
 
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeAppType._(this.value);
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeAppType._(
+      this.value);
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeAppType.fromJson(String value) =>
-    CreateConnectorAuthorizationRequestRequestSubjectTypeAppType._(value);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeAppType.fromJson(
+          String value) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeAppType._(value);
 
-  static const app = CreateConnectorAuthorizationRequestRequestSubjectTypeAppType._('app');
+  static const app =
+      CreateConnectorAuthorizationRequestRequestSubjectTypeAppType._('app');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConnectorAuthorizationRequestRequestSubjectTypeAppType && other.value == value;
+      other is CreateConnectorAuthorizationRequestRequestSubjectTypeAppType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeUserType {
-
   final String value;
 
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeUserType._(this.value);
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeUserType._(
+      this.value);
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeUserType.fromJson(String value) =>
-    CreateConnectorAuthorizationRequestRequestSubjectTypeUserType._(value);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeUserType.fromJson(
+          String value) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeUserType._(value);
 
-  static const user = CreateConnectorAuthorizationRequestRequestSubjectTypeUserType._('user');
+  static const user =
+      CreateConnectorAuthorizationRequestRequestSubjectTypeUserType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConnectorAuthorizationRequestRequestSubjectTypeUserType && other.value == value;
+      other is CreateConnectorAuthorizationRequestRequestSubjectTypeUserType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType {
-
   final String value;
 
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType._(this.value);
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType._(
+      this.value);
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType.fromJson(String value) =>
-    CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType._(value);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType.fromJson(
+          String value) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType._(
+          value);
 
-  static const jwtBearer = CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType._('jwt-bearer');
+  static const jwtBearer =
+      CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType._(
+          'jwt-bearer');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType && other.value == value;
+      other
+          is CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType {
-
   final String value;
 
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType._(this.value);
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType._(
+      this.value);
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType.fromJson(String value) =>
-    CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType._(value);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType.fromJson(
+          String value) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType._(value);
 
-  static const token = CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType._('token');
+  static const token =
+      CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType._('token');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType && other.value == value;
+      other is CreateConnectorAuthorizationRequestRequestSubjectTypeTokenType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType {
-
   final String value;
 
-  const CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._(this.value);
+  const CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._(
+      this.value);
 
-  factory CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType.fromJson(String value) =>
-    CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._(value);
+  factory CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType.fromJson(
+          String value) =>
+      CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._(value);
 
-  static const app = CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._('app');
-  static const user = CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._('user');
-  static const jwtBearer = CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._('jwt-bearer');
-  static const token = CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._('token');
+  static const app =
+      CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._('app');
+  static const user =
+      CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._('user');
+  static const jwtBearer =
+      CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._(
+          'jwt-bearer');
+  static const token =
+      CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType._('token');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType && other.value == value;
+      other is CreateConnectorAuthorizationRequestRequestSubjectTypeOtherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentCheckRunResponseWithCheckIdBlocks {
-
   final String value;
 
   const CreateDeploymentCheckRunResponseWithCheckIdBlocks._(this.value);
 
-  factory CreateDeploymentCheckRunResponseWithCheckIdBlocks.fromJson(String value) =>
-    CreateDeploymentCheckRunResponseWithCheckIdBlocks._(value);
+  factory CreateDeploymentCheckRunResponseWithCheckIdBlocks.fromJson(
+          String value) =>
+      CreateDeploymentCheckRunResponseWithCheckIdBlocks._(value);
 
-  static const buildStart = CreateDeploymentCheckRunResponseWithCheckIdBlocks._('build-start');
-  static const deploymentAlias = CreateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-alias');
-  static const deploymentPromotion = CreateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-promotion');
-  static const deploymentStart = CreateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-start');
-  static const none = CreateDeploymentCheckRunResponseWithCheckIdBlocks._('none');
+  static const buildStart =
+      CreateDeploymentCheckRunResponseWithCheckIdBlocks._('build-start');
+  static const deploymentAlias =
+      CreateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-alias');
+  static const deploymentPromotion =
+      CreateDeploymentCheckRunResponseWithCheckIdBlocks._(
+          'deployment-promotion');
+  static const deploymentStart =
+      CreateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-start');
+  static const none =
+      CreateDeploymentCheckRunResponseWithCheckIdBlocks._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateDeploymentCheckRunResponseWithCheckIdBlocks && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateDeploymentCheckRunResponseWithCheckIdBlocks &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentCheckRunResponseWithCheckIdConclusion {
-
   final String value;
 
   const CreateDeploymentCheckRunResponseWithCheckIdConclusion._(this.value);
 
-  factory CreateDeploymentCheckRunResponseWithCheckIdConclusion.fromJson(String value) =>
-    CreateDeploymentCheckRunResponseWithCheckIdConclusion._(value);
+  factory CreateDeploymentCheckRunResponseWithCheckIdConclusion.fromJson(
+          String value) =>
+      CreateDeploymentCheckRunResponseWithCheckIdConclusion._(value);
 
-  static const canceled = CreateDeploymentCheckRunResponseWithCheckIdConclusion._('canceled');
-  static const failed = CreateDeploymentCheckRunResponseWithCheckIdConclusion._('failed');
-  static const neutral = CreateDeploymentCheckRunResponseWithCheckIdConclusion._('neutral');
-  static const skipped = CreateDeploymentCheckRunResponseWithCheckIdConclusion._('skipped');
-  static const succeeded = CreateDeploymentCheckRunResponseWithCheckIdConclusion._('succeeded');
-  static const timeout = CreateDeploymentCheckRunResponseWithCheckIdConclusion._('timeout');
+  static const canceled =
+      CreateDeploymentCheckRunResponseWithCheckIdConclusion._('canceled');
+  static const failed =
+      CreateDeploymentCheckRunResponseWithCheckIdConclusion._('failed');
+  static const neutral =
+      CreateDeploymentCheckRunResponseWithCheckIdConclusion._('neutral');
+  static const skipped =
+      CreateDeploymentCheckRunResponseWithCheckIdConclusion._('skipped');
+  static const succeeded =
+      CreateDeploymentCheckRunResponseWithCheckIdConclusion._('succeeded');
+  static const timeout =
+      CreateDeploymentCheckRunResponseWithCheckIdConclusion._('timeout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentCheckRunResponseWithCheckIdConclusion && other.value == value;
+      other is CreateDeploymentCheckRunResponseWithCheckIdConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

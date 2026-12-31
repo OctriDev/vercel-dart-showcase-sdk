@@ -6,8 +6,10 @@ part of 'projects_list_projects_response.dart';
 // projects_list_projects_response domain models
 /// The target envs on the current project that may be accessed.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset? preset;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
@@ -17,43 +19,58 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTr
     required this.slugs,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset? preset,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    )
-      ? this.preset
-      : preset as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs(
-    preset: json['preset'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs(
+            preset: json['preset'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The target envs on the current project that may be accessed.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset preset;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
@@ -63,86 +80,110 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTr
     this.slugs,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset preset,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    )
-      ? this.preset
-      : preset as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset(
-    preset: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset>(
-      json['preset'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset(
+            preset: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset>(
+              json['preset'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
 sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo
-  extends SdkUnion {
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json);
+        final value =
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset(value);
+          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

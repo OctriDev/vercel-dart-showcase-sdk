@@ -5,31 +5,37 @@ part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
 sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq
-  extends SdkUnion {
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqString(json);
+      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqDouble(json.toDouble());
+      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqString
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq {
   final String value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqDouble
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEq {
   final double value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

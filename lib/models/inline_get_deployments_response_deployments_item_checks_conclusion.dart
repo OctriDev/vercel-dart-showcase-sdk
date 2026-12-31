@@ -6,250 +6,302 @@ part of 'inline.dart';
 // Inline operation models
 /// Conclusion for checks
 final class GetDeploymentsResponseDeploymentsItemChecksConclusion {
-
   final String value;
 
   const GetDeploymentsResponseDeploymentsItemChecksConclusion._(this.value);
 
-  factory GetDeploymentsResponseDeploymentsItemChecksConclusion.fromJson(String value) =>
-    GetDeploymentsResponseDeploymentsItemChecksConclusion._(value);
+  factory GetDeploymentsResponseDeploymentsItemChecksConclusion.fromJson(
+          String value) =>
+      GetDeploymentsResponseDeploymentsItemChecksConclusion._(value);
 
-  static const canceled = GetDeploymentsResponseDeploymentsItemChecksConclusion._('canceled');
-  static const failed = GetDeploymentsResponseDeploymentsItemChecksConclusion._('failed');
-  static const skipped = GetDeploymentsResponseDeploymentsItemChecksConclusion._('skipped');
-  static const succeeded = GetDeploymentsResponseDeploymentsItemChecksConclusion._('succeeded');
+  static const canceled =
+      GetDeploymentsResponseDeploymentsItemChecksConclusion._('canceled');
+  static const failed =
+      GetDeploymentsResponseDeploymentsItemChecksConclusion._('failed');
+  static const skipped =
+      GetDeploymentsResponseDeploymentsItemChecksConclusion._('skipped');
+  static const succeeded =
+      GetDeploymentsResponseDeploymentsItemChecksConclusion._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentsResponseDeploymentsItemChecksConclusion && other.value == value;
+      other is GetDeploymentsResponseDeploymentsItemChecksConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// State of all registered checks
 final class GetDeploymentsResponseDeploymentsItemChecksState {
-
   final String value;
 
   const GetDeploymentsResponseDeploymentsItemChecksState._(this.value);
 
-  factory GetDeploymentsResponseDeploymentsItemChecksState.fromJson(String value) =>
-    GetDeploymentsResponseDeploymentsItemChecksState._(value);
+  factory GetDeploymentsResponseDeploymentsItemChecksState.fromJson(
+          String value) =>
+      GetDeploymentsResponseDeploymentsItemChecksState._(value);
 
-  static const completed = GetDeploymentsResponseDeploymentsItemChecksState._('completed');
-  static const registered = GetDeploymentsResponseDeploymentsItemChecksState._('registered');
-  static const running = GetDeploymentsResponseDeploymentsItemChecksState._('running');
+  static const completed =
+      GetDeploymentsResponseDeploymentsItemChecksState._('completed');
+  static const registered =
+      GetDeploymentsResponseDeploymentsItemChecksState._('registered');
+  static const running =
+      GetDeploymentsResponseDeploymentsItemChecksState._('running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentsResponseDeploymentsItemChecksState && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentsResponseDeploymentsItemChecksState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The flag saying if Secure Compute network is used for builds
 final class GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled {
-
   final bool value;
 
   const GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled._(this.value);
 
-  factory GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled.fromJson(bool value) =>
-    GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled._(value);
+  factory GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled.fromJson(
+          bool value) =>
+      GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled._(value);
 
-  static const false_ = GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled._(false);
-  static const true_ = GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled._(true);
+  static const false_ =
+      GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled._(false);
+  static const true_ =
+      GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled && other.value == value;
+      other is GetDeploymentsResponseDeploymentsItemConnectBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Principal type of the deployment creator. Defaults to `"user"` if absent (legacy deployments created before
 /// principal attribution was recorded).
 final class GetDeploymentsResponseDeploymentsItemCreatorType {
-
   final String value;
 
   const GetDeploymentsResponseDeploymentsItemCreatorType._(this.value);
 
-  factory GetDeploymentsResponseDeploymentsItemCreatorType.fromJson(String value) =>
-    GetDeploymentsResponseDeploymentsItemCreatorType._(value);
+  factory GetDeploymentsResponseDeploymentsItemCreatorType.fromJson(
+          String value) =>
+      GetDeploymentsResponseDeploymentsItemCreatorType._(value);
 
   static const app = GetDeploymentsResponseDeploymentsItemCreatorType._('app');
-  static const integration = GetDeploymentsResponseDeploymentsItemCreatorType._('integration');
-  static const system = GetDeploymentsResponseDeploymentsItemCreatorType._('system');
-  static const user = GetDeploymentsResponseDeploymentsItemCreatorType._('user');
+  static const integration =
+      GetDeploymentsResponseDeploymentsItemCreatorType._('integration');
+  static const system =
+      GetDeploymentsResponseDeploymentsItemCreatorType._('system');
+  static const user =
+      GetDeploymentsResponseDeploymentsItemCreatorType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentsResponseDeploymentsItemCreatorType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentsResponseDeploymentsItemCreatorType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Deployment can be used for instant rollback
 final class GetDeploymentsResponseDeploymentsItemIsRollbackCandidate {
-
   final bool value;
 
   const GetDeploymentsResponseDeploymentsItemIsRollbackCandidate._(this.value);
 
-  factory GetDeploymentsResponseDeploymentsItemIsRollbackCandidate.fromJson(bool value) =>
-    GetDeploymentsResponseDeploymentsItemIsRollbackCandidate._(value);
+  factory GetDeploymentsResponseDeploymentsItemIsRollbackCandidate.fromJson(
+          bool value) =>
+      GetDeploymentsResponseDeploymentsItemIsRollbackCandidate._(value);
 
-  static const false_ = GetDeploymentsResponseDeploymentsItemIsRollbackCandidate._(false);
-  static const true_ = GetDeploymentsResponseDeploymentsItemIsRollbackCandidate._(true);
+  static const false_ =
+      GetDeploymentsResponseDeploymentsItemIsRollbackCandidate._(false);
+  static const true_ =
+      GetDeploymentsResponseDeploymentsItemIsRollbackCandidate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentsResponseDeploymentsItemIsRollbackCandidate && other.value == value;
+      other is GetDeploymentsResponseDeploymentsItemIsRollbackCandidate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Current provisioning state
 final class GetDeploymentsResponseDeploymentsItemManualProvisioningState {
-
   final String value;
 
-  const GetDeploymentsResponseDeploymentsItemManualProvisioningState._(this.value);
+  const GetDeploymentsResponseDeploymentsItemManualProvisioningState._(
+      this.value);
 
-  factory GetDeploymentsResponseDeploymentsItemManualProvisioningState.fromJson(String value) =>
-    GetDeploymentsResponseDeploymentsItemManualProvisioningState._(value);
+  factory GetDeploymentsResponseDeploymentsItemManualProvisioningState.fromJson(
+          String value) =>
+      GetDeploymentsResponseDeploymentsItemManualProvisioningState._(value);
 
-  static const complete = GetDeploymentsResponseDeploymentsItemManualProvisioningState._('COMPLETE');
-  static const pending = GetDeploymentsResponseDeploymentsItemManualProvisioningState._('PENDING');
-  static const timeout = GetDeploymentsResponseDeploymentsItemManualProvisioningState._('TIMEOUT');
+  static const complete =
+      GetDeploymentsResponseDeploymentsItemManualProvisioningState._(
+          'COMPLETE');
+  static const pending =
+      GetDeploymentsResponseDeploymentsItemManualProvisioningState._('PENDING');
+  static const timeout =
+      GetDeploymentsResponseDeploymentsItemManualProvisioningState._('TIMEOUT');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentsResponseDeploymentsItemManualProvisioningState && other.value == value;
+      other is GetDeploymentsResponseDeploymentsItemManualProvisioningState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Indicates if the deployment encountered an out-of-memory error.
 final class GetDeploymentsResponseDeploymentsItemOomReport {
-
   final String value;
 
   const GetDeploymentsResponseDeploymentsItemOomReport._(this.value);
 
-  factory GetDeploymentsResponseDeploymentsItemOomReport.fromJson(String value) =>
-    GetDeploymentsResponseDeploymentsItemOomReport._(value);
+  factory GetDeploymentsResponseDeploymentsItemOomReport.fromJson(
+          String value) =>
+      GetDeploymentsResponseDeploymentsItemOomReport._(value);
 
-  static const outOfMemory = GetDeploymentsResponseDeploymentsItemOomReport._('out-of-memory');
+  static const outOfMemory =
+      GetDeploymentsResponseDeploymentsItemOomReport._('out-of-memory');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentsResponseDeploymentsItemOomReport && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentsResponseDeploymentsItemOomReport &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the value is an opaque identifier or a URL.
 final class GetDeploymentsResponseDeploymentsItemPlatformOriginType {
-
   final String value;
 
   const GetDeploymentsResponseDeploymentsItemPlatformOriginType._(this.value);
 
-  factory GetDeploymentsResponseDeploymentsItemPlatformOriginType.fromJson(String value) =>
-    GetDeploymentsResponseDeploymentsItemPlatformOriginType._(value);
+  factory GetDeploymentsResponseDeploymentsItemPlatformOriginType.fromJson(
+          String value) =>
+      GetDeploymentsResponseDeploymentsItemPlatformOriginType._(value);
 
-  static const id = GetDeploymentsResponseDeploymentsItemPlatformOriginType._('id');
-  static const url = GetDeploymentsResponseDeploymentsItemPlatformOriginType._('url');
+  static const id =
+      GetDeploymentsResponseDeploymentsItemPlatformOriginType._('id');
+  static const url =
+      GetDeploymentsResponseDeploymentsItemPlatformOriginType._('url');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentsResponseDeploymentsItemPlatformOriginType && other.value == value;
+      other is GetDeploymentsResponseDeploymentsItemPlatformOriginType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentsResponseDeploymentsItemPrebuilt {
-
   final bool value;
 
   const GetDeploymentsResponseDeploymentsItemPrebuilt._(this.value);
 
   factory GetDeploymentsResponseDeploymentsItemPrebuilt.fromJson(bool value) =>
-    GetDeploymentsResponseDeploymentsItemPrebuilt._(value);
+      GetDeploymentsResponseDeploymentsItemPrebuilt._(value);
 
   static const false_ = GetDeploymentsResponseDeploymentsItemPrebuilt._(false);
   static const true_ = GetDeploymentsResponseDeploymentsItemPrebuilt._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is GetDeploymentsResponseDeploymentsItemPrebuilt && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility {
-
-  final bool value;
-
-  const GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility._(this.value);
-
-  factory GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility.fromJson(bool value) =>
-    GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility._(value);
-
-  static const false_ = GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility._(false);
-  static const true_ = GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility._(true);
-
-  bool toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility && other.value == value;
+      other is GetDeploymentsResponseDeploymentsItemPrebuilt &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility {
+  final bool value;
+
+  const GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility._(
+      this.value);
+
+  factory GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility.fromJson(
+          bool value) =>
+      GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility
+          ._(value);
+
+  static const false_ =
+      GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility
+          ._(false);
+  static const true_ =
+      GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility
+          ._(true);
+
+  bool toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is GetDeploymentsResponseDeploymentsItemProjectSettingsCustomerSupportCodeVisibility &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }

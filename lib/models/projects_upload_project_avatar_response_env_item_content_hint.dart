@@ -4,11 +4,13 @@
 part of 'projects_upload.dart';
 
 // projects_upload domain models
-class UploadProjectAvatarResponseEnvItemContentHintRedisUrl implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintRedisUrl
+    implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintRedisUrlType type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintRedisUrl({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintRedisUrl(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintRedisUrl Function({
     String storeId,
@@ -18,37 +20,49 @@ class UploadProjectAvatarResponseEnvItemContentHintRedisUrl implements SdkJsonMo
   UploadProjectAvatarResponseEnvItemContentHintRedisUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintRedisUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintRedisUrlType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintRedisUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as UploadProjectAvatarResponseEnvItemContentHintRedisUrlType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintRedisUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintRedisUrlType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintRedisUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintRedisUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintRedisUrlType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintRedisUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl
+    implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl Function({
     String storeId,
@@ -58,37 +72,50 @@ class UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl implements Sd
   UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken
+    implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken Function({
     String storeId,
@@ -98,80 +125,110 @@ class UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken implements 
   UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+    implements SdkJsonModel {
   final String storeId;
-  final UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType type;
+  final UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+      type;
 
   const UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken({
     required this.storeId,
     required this.type,
   });
 
-  UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken Function({
+  UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+      Function({
     String storeId,
-    UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType type,
+    UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+        type,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken _copyWith({
+  UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType,
-  );
+  }) =>
+          UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType,
+          );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken
+    implements SdkJsonModel {
   final String storeId;
-  final UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType type;
+  final UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+      type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken Function({
     String storeId,
@@ -181,37 +238,50 @@ class UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken implements
   UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintBlobStoreId implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintBlobStoreId
+    implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintBlobStoreId({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintBlobStoreId(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintBlobStoreId Function({
     String storeId,
@@ -221,37 +291,51 @@ class UploadProjectAvatarResponseEnvItemContentHintBlobStoreId implements SdkJso
   UploadProjectAvatarResponseEnvItemContentHintBlobStoreId _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintBlobStoreId(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintBlobStoreId(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintBlobStoreId(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintBlobStoreId(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey
+    implements SdkJsonModel {
   final String storeId;
-  final UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType type;
+  final UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+      type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey Function({
     String storeId,
@@ -261,37 +345,50 @@ class UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey implemen
   UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintPostgresUrl implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintPostgresUrl
+    implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintPostgresUrl({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresUrl(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintPostgresUrl Function({
     String storeId,
@@ -301,37 +398,51 @@ class UploadProjectAvatarResponseEnvItemContentHintPostgresUrl implements SdkJso
   UploadProjectAvatarResponseEnvItemContentHintPostgresUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintPostgresUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintPostgresUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintPostgresUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling
+    implements SdkJsonModel {
   final String storeId;
-  final UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType type;
+  final UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType
+      type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling Function({
     String storeId,
@@ -341,37 +452,50 @@ class UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling impleme
   UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl
+    implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl Function({
     String storeId,
@@ -381,37 +505,50 @@ class UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl implements 
   UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseEnvItemContentHintPostgresUser implements SdkJsonModel {
+class UploadProjectAvatarResponseEnvItemContentHintPostgresUser
+    implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintPostgresUserType type;
 
-  const UploadProjectAvatarResponseEnvItemContentHintPostgresUser({required this.storeId, required this.type});
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresUser(
+      {required this.storeId, required this.type});
 
   UploadProjectAvatarResponseEnvItemContentHintPostgresUser Function({
     String storeId,
@@ -421,28 +558,39 @@ class UploadProjectAvatarResponseEnvItemContentHintPostgresUser implements SdkJs
   UploadProjectAvatarResponseEnvItemContentHintPostgresUser _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseEnvItemContentHintPostgresUser(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseEnvItemContentHintPostgresUserType,
-  );
+  }) =>
+      UploadProjectAvatarResponseEnvItemContentHintPostgresUser(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseEnvItemContentHintPostgresUserType,
+      );
 
-  factory UploadProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseEnvItemContentHintPostgresUser(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UploadProjectAvatarResponseEnvItemContentHintPostgresUserType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseEnvItemContentHintPostgresUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresUser(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseEnvItemContentHintPostgresUserType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseEnvItemContentHintPostgresUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }

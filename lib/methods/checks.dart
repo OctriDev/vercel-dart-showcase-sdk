@@ -41,9 +41,10 @@ Future<CreateCheckResponse> createCheck(ClientConfig config,
     validateLength('path', path, max: 255);
   }
 
-  return (await sdkRequest<CreateCheckResponse>('POST',
+  return (await sdkRequest<CreateCheckResponse>(
+          'POST',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -55,11 +56,11 @@ Future<CreateCheckResponse> createCheck(ClientConfig config,
             'rerequestable': SdkUtils.optional(rerequestable)
           },
           operationId: 'createCheck',
-          fromJsonRaw: (value) => CreateCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateCheckResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the checks created for a deployment. Use `deploymentId` to select the deployment whose checks you want to
 /// inspect. This operation is closing down and will be removed on a date not specified in the API definition.
@@ -76,17 +77,18 @@ Future<ListChecksResponse> listChecks(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListChecksResponse>('GET',
+  return (await sdkRequest<ListChecksResponse>(
+          'GET',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listChecks',
-          fromJsonRaw: (value) => ListChecksResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListChecksResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the details of a single check for a deployment. Use `deploymentId` and `checkId` to identify the
 /// deployment and check. This operation is closing down and will be removed on a date not specified in the API
@@ -106,18 +108,19 @@ Future<GetCheckResponse> getCheck(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetCheckResponse>('GET',
+  return (await sdkRequest<GetCheckResponse>(
+          'GET',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCheck',
-          fromJsonRaw: (value) => GetCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetCheckResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates an existing check for a deployment. Supply the check fields you want to change, such as `status`,
 /// `conclusion`, or `output`; call the operation with OAuth2 authentication. A 200 response returns the updated check
@@ -158,10 +161,11 @@ Future<UpdateCheckResponse> updateCheck(ClientConfig config,
     validateLength('path', path, max: 255);
   }
 
-  return (await sdkRequest<UpdateCheckResponse>('PATCH',
+  return (await sdkRequest<UpdateCheckResponse>(
+          'PATCH',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -174,11 +178,11 @@ Future<UpdateCheckResponse> updateCheck(ClientConfig config,
             'externalId': SdkUtils.optional(externalId)
           },
           operationId: 'updateCheck',
-          fromJsonRaw: (value) => UpdateCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateCheckResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Triggers another run of a selected check that has failed. Use `deploymentId` and `checkId` to identify the
 /// deployment and check, and set `autoUpdate` to mark the check as running. This operation is closing down and will be
@@ -200,10 +204,11 @@ Future<Map<String, dynamic>> rerequestCheck(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Map<String, dynamic>>('POST',
+  return (await sdkRequest<Map<String, dynamic>>(
+          'POST',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}/rerequest',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}/rerequest',
           config: config,
           query: {'autoUpdate': autoUpdate, 'teamId': teamId, 'slug': slug},
           operationId: 'rerequestCheck',

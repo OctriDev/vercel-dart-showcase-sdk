@@ -4,35 +4,42 @@
 part of 'sandboxes_create.dart';
 
 // sandboxes_create domain models
-sealed class CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow extends SdkUnion {
+sealed class CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow
+    extends SdkUnion {
   const CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow();
-  factory CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow.fromJson(Object? json) {
+  factory CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow.fromJson(
+      Object? json) {
     if (json is List) {
       return CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     if (json is Map) {
       return CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowMap(
-        json.map(
-          (key, value) => MapEntry(key as String, (value as List).map((item) => item as Map<String, dynamic>).toList())
-        )
-      );
+          json.map((key, value) => MapEntry(
+              key as String,
+              (value as List)
+                  .map((item) => item as Map<String, dynamic>)
+                  .toList())));
     }
-    throw FormatException("No variant matched for CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow");
+    throw FormatException(
+        "No variant matched for CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow");
   }
 }
 
 final class CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowList
-  extends CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow {
+    extends CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow {
   final List<String> value;
-  const CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowList(this.value);
-  @override Object? toJson() => value;
+  const CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowMap
-  extends CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow {
+    extends CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllow {
   final Map<String, List<Map<String, dynamic>>> value;
-  const CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowMap(this.value);
-  @override Object? toJson() => value;
+  const CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowAllowMap(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

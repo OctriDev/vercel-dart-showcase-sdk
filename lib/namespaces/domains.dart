@@ -6,18 +6,21 @@ part of '../vercel.dart';
 class DomainsNamespace {
   final ClientConfig _config;
   DomainsNamespace(ClientConfig config) : _config = config;
+
   /// Replaces the DNS records associated with a domain. Use this operation when you need to stage a replacement set of
   /// records rather than update one record individually. The response returns the identifiers of the records involved.
   Future<ReplaceDomainsByDomainRecordsResponse> replaceByDomainRecords(
       {required String domain, RequestOptions? requestOptions}) async {
-    return domains_methods.replaceDomainsByDomainRecords(_config, domain: domain, requestOptions: requestOptions);
+    return domains_methods.replaceDomainsByDomainRecords(_config,
+        domain: domain, requestOptions: requestOptions);
   }
 
   /// Retrieves a DNS record by its unique identifier. Use this operation to inspect the record's domain, name, type,
   /// value, and other available properties. The response contains the requested record.
   Future<GetDomainsRecordsByRecordIdResponse> getRecordsByRecordId(
       {required String recordId, RequestOptions? requestOptions}) async {
-    return domains_methods.getDomainsRecordsByRecordId(_config, recordId: recordId, requestOptions: requestOptions);
+    return domains_methods.getDomainsRecordsByRecordId(_config,
+        recordId: recordId, requestOptions: requestOptions);
   }
 
   /// Retrieves configuration information for a domain, including its detected configuration and recommended DNS values.
@@ -218,5 +221,4 @@ class DomainsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

@@ -9,14 +9,18 @@ enum GetDeploymentResponseLambdasGitRepoVercelType {
 
   static GetDeploymentResponseLambdasGitRepoVercelType fromJson(String value) {
     switch (value) {
-      case 'vercel': return GetDeploymentResponseLambdasGitRepoVercelType.vercel;
-      default: throw ArgumentError('Unknown GetDeploymentResponseLambdasGitRepoVercelType: $value');
+      case 'vercel':
+        return GetDeploymentResponseLambdasGitRepoVercelType.vercel;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentResponseLambdasGitRepoVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentResponseLambdasGitRepoVercelType.vercel: return 'vercel';
+      case GetDeploymentResponseLambdasGitRepoVercelType.vercel:
+        return 'vercel';
     }
   }
 
@@ -25,66 +29,79 @@ enum GetDeploymentResponseLambdasGitRepoVercelType {
 }
 
 final class GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType._(value);
+  factory GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType._(value);
 
-  static const team = GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType._('team');
-  static const user = GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType._('user');
+  static const team =
+      GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType._('team');
+  static const user =
+      GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType && other.value == value;
+      other is GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitRepoCursorOriginPrivate {
-
   final bool value;
 
   const GetDeploymentResponseLambdasGitRepoCursorOriginPrivate._(this.value);
 
-  factory GetDeploymentResponseLambdasGitRepoCursorOriginPrivate.fromJson(bool value) =>
-    GetDeploymentResponseLambdasGitRepoCursorOriginPrivate._(value);
+  factory GetDeploymentResponseLambdasGitRepoCursorOriginPrivate.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasGitRepoCursorOriginPrivate._(value);
 
-  static const false_ = GetDeploymentResponseLambdasGitRepoCursorOriginPrivate._(false);
-  static const true_ = GetDeploymentResponseLambdasGitRepoCursorOriginPrivate._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasGitRepoCursorOriginPrivate._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasGitRepoCursorOriginPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitRepoCursorOriginPrivate && other.value == value;
+      other is GetDeploymentResponseLambdasGitRepoCursorOriginPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDeploymentResponseLambdasGitRepoCursorOriginType {
   cursorOrigin;
 
-  static GetDeploymentResponseLambdasGitRepoCursorOriginType fromJson(String value) {
+  static GetDeploymentResponseLambdasGitRepoCursorOriginType fromJson(
+      String value) {
     switch (value) {
-      case 'cursor-origin': return GetDeploymentResponseLambdasGitRepoCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown GetDeploymentResponseLambdasGitRepoCursorOriginType: $value');
+      case 'cursor-origin':
+        return GetDeploymentResponseLambdasGitRepoCursorOriginType.cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentResponseLambdasGitRepoCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentResponseLambdasGitRepoCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case GetDeploymentResponseLambdasGitRepoCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 
@@ -93,229 +110,266 @@ enum GetDeploymentResponseLambdasGitRepoCursorOriginType {
 }
 
 final class GetDeploymentResponseLambdasGitSourceGithubType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitSourceGithubType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceGithubType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceGithubType._(value);
+  factory GetDeploymentResponseLambdasGitSourceGithubType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceGithubType._(value);
 
-  static const github = GetDeploymentResponseLambdasGitSourceGithubType._('github');
+  static const github =
+      GetDeploymentResponseLambdasGitSourceGithubType._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasGitSourceGithubType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasGitSourceGithubType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceGithubWithOrgType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitSourceGithubWithOrgType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceGithubWithOrgType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceGithubWithOrgType._(value);
+  factory GetDeploymentResponseLambdasGitSourceGithubWithOrgType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceGithubWithOrgType._(value);
 
-  static const github = GetDeploymentResponseLambdasGitSourceGithubWithOrgType._('github');
+  static const github =
+      GetDeploymentResponseLambdasGitSourceGithubWithOrgType._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitSourceGithubWithOrgType && other.value == value;
+      other is GetDeploymentResponseLambdasGitSourceGithubWithOrgType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceCursorOriginType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitSourceCursorOriginType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceCursorOriginType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceCursorOriginType._(value);
+  factory GetDeploymentResponseLambdasGitSourceCursorOriginType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceCursorOriginType._(value);
 
-  static const cursorOrigin = GetDeploymentResponseLambdasGitSourceCursorOriginType._('cursor-origin');
+  static const cursorOrigin =
+      GetDeploymentResponseLambdasGitSourceCursorOriginType._('cursor-origin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitSourceCursorOriginType && other.value == value;
+      other is GetDeploymentResponseLambdasGitSourceCursorOriginType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceCustomType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitSourceCustomType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceCustomType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceCustomType._(value);
+  factory GetDeploymentResponseLambdasGitSourceCustomType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceCustomType._(value);
 
-  static const custom = GetDeploymentResponseLambdasGitSourceCustomType._('custom');
+  static const custom =
+      GetDeploymentResponseLambdasGitSourceCustomType._('custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasGitSourceCustomType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasGitSourceCustomType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceGithubWithRefType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitSourceGithubWithRefType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceGithubWithRefType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceGithubWithRefType._(value);
+  factory GetDeploymentResponseLambdasGitSourceGithubWithRefType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceGithubWithRefType._(value);
 
-  static const github = GetDeploymentResponseLambdasGitSourceGithubWithRefType._('github');
+  static const github =
+      GetDeploymentResponseLambdasGitSourceGithubWithRefType._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitSourceGithubWithRefType && other.value == value;
+      other is GetDeploymentResponseLambdasGitSourceGithubWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType {
-
   final String value;
 
-  const GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType._(this.value);
+  const GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType._(value);
+  factory GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType._(value);
 
-  static const githubCustomHost = GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType._('github-custom-host');
+  static const githubCustomHost =
+      GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType._(
+          'github-custom-host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType && other.value == value;
+      other
+          is GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType {
-
   final String value;
 
-  const GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType._(this.value);
+  const GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType._(value);
+  factory GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType._(value);
 
-  static const githubLimited = GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType._('github-limited');
+  static const githubLimited =
+      GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType._(
+          'github-limited');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType && other.value == value;
+      other is GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceGitlabWithRefType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitSourceGitlabWithRefType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceGitlabWithRefType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceGitlabWithRefType._(value);
+  factory GetDeploymentResponseLambdasGitSourceGitlabWithRefType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceGitlabWithRefType._(value);
 
-  static const gitlab = GetDeploymentResponseLambdasGitSourceGitlabWithRefType._('gitlab');
+  static const gitlab =
+      GetDeploymentResponseLambdasGitSourceGitlabWithRefType._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitSourceGitlabWithRefType && other.value == value;
+      other is GetDeploymentResponseLambdasGitSourceGitlabWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceBitbucketWithRefType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitSourceBitbucketWithRefType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceBitbucketWithRefType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceBitbucketWithRefType._(value);
+  factory GetDeploymentResponseLambdasGitSourceBitbucketWithRefType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceBitbucketWithRefType._(value);
 
-  static const bitbucket = GetDeploymentResponseLambdasGitSourceBitbucketWithRefType._('bitbucket');
+  static const bitbucket =
+      GetDeploymentResponseLambdasGitSourceBitbucketWithRefType._('bitbucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitSourceBitbucketWithRefType && other.value == value;
+      other is GetDeploymentResponseLambdasGitSourceBitbucketWithRefType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasGitSourceVercelWithOrgType {
-
   final String value;
 
   const GetDeploymentResponseLambdasGitSourceVercelWithOrgType._(this.value);
 
-  factory GetDeploymentResponseLambdasGitSourceVercelWithOrgType.fromJson(String value) =>
-    GetDeploymentResponseLambdasGitSourceVercelWithOrgType._(value);
+  factory GetDeploymentResponseLambdasGitSourceVercelWithOrgType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasGitSourceVercelWithOrgType._(value);
 
-  static const vercel = GetDeploymentResponseLambdasGitSourceVercelWithOrgType._('vercel');
+  static const vercel =
+      GetDeploymentResponseLambdasGitSourceVercelWithOrgType._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasGitSourceVercelWithOrgType && other.value == value;
+      other is GetDeploymentResponseLambdasGitSourceVercelWithOrgType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

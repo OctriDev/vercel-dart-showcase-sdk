@@ -11,21 +11,31 @@ class DeploymentCheckUpdatedPayloadNext implements SdkJsonModel {
 
   const DeploymentCheckUpdatedPayloadNext({required this.targets});
 
-  DeploymentCheckUpdatedPayloadNext Function({List<String> targets}) get copyWith => _copyWith;
+  DeploymentCheckUpdatedPayloadNext Function({List<String> targets})
+      get copyWith => _copyWith;
 
-  DeploymentCheckUpdatedPayloadNext _copyWith({Object? targets = sdkOmittedValue}) => DeploymentCheckUpdatedPayloadNext(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+  DeploymentCheckUpdatedPayloadNext _copyWith(
+          {Object? targets = sdkOmittedValue}) =>
+      DeploymentCheckUpdatedPayloadNext(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory DeploymentCheckUpdatedPayloadNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeploymentCheckUpdatedPayloadNext(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory DeploymentCheckUpdatedPayloadNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeploymentCheckUpdatedPayloadNext(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 /// Optional object value serialized in the `previous` wire field.
@@ -35,37 +45,50 @@ class DeploymentCheckUpdatedPayloadPrevious implements SdkJsonModel {
 
   const DeploymentCheckUpdatedPayloadPrevious({required this.targets});
 
-  DeploymentCheckUpdatedPayloadPrevious Function({List<String> targets}) get copyWith => _copyWith;
+  DeploymentCheckUpdatedPayloadPrevious Function({List<String> targets})
+      get copyWith => _copyWith;
 
   DeploymentCheckUpdatedPayloadPrevious _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => DeploymentCheckUpdatedPayloadPrevious(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      DeploymentCheckUpdatedPayloadPrevious(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory DeploymentCheckUpdatedPayloadPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeploymentCheckUpdatedPayloadPrevious(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory DeploymentCheckUpdatedPayloadPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeploymentCheckUpdatedPayloadPrevious(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 /// The payload of the event, if requested.
 class DeploymentCheckUpdatedPayload implements SdkJsonModel {
   /// Required `string` value serialized in the `checkId` wire field.
   final String checkId;
+
   /// Required `string` value serialized in the `checkName` wire field.
   final String checkName;
+
   /// Optional object value serialized in the `next` wire field.
   final DeploymentCheckUpdatedPayloadNext? next;
+
   /// Optional object value serialized in the `previous` wire field.
   final DeploymentCheckUpdatedPayloadPrevious? previous;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -94,36 +117,56 @@ class DeploymentCheckUpdatedPayload implements SdkJsonModel {
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => DeploymentCheckUpdatedPayload(
-    checkId: identical(checkId, sdkOmittedValue) ? this.checkId : checkId as String,
-    checkName: identical(checkName, sdkOmittedValue) ? this.checkName : checkName as String,
-    next: identical(next, sdkOmittedValue) ? this.next : next as DeploymentCheckUpdatedPayloadNext?,
-    previous: identical(previous, sdkOmittedValue) ? this.previous : previous as DeploymentCheckUpdatedPayloadPrevious?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      DeploymentCheckUpdatedPayload(
+        checkId: identical(checkId, sdkOmittedValue)
+            ? this.checkId
+            : checkId as String,
+        checkName: identical(checkName, sdkOmittedValue)
+            ? this.checkName
+            : checkName as String,
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as DeploymentCheckUpdatedPayloadNext?,
+        previous: identical(previous, sdkOmittedValue)
+            ? this.previous
+            : previous as DeploymentCheckUpdatedPayloadPrevious?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
   factory DeploymentCheckUpdatedPayload.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeploymentCheckUpdatedPayload(
-    checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
-    checkName: sdkRequired<String>(json['checkName'] as String?, 'checkName'),
-    next: json['next'] != null
-      ? DeploymentCheckUpdatedPayloadNext.fromJson(json['next'] as Map<String, dynamic>)
-      : null,
-    previous: json['previous'] != null ? DeploymentCheckUpdatedPayloadPrevious.fromJson(
-      json['previous'] as Map<String, dynamic>
-    ) : null,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+      sdkKeepRawJson(
+          DeploymentCheckUpdatedPayload(
+            checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
+            checkName:
+                sdkRequired<String>(json['checkName'] as String?, 'checkName'),
+            next: json['next'] != null
+                ? DeploymentCheckUpdatedPayloadNext.fromJson(
+                    json['next'] as Map<String, dynamic>)
+                : null,
+            previous: json['previous'] != null
+                ? DeploymentCheckUpdatedPayloadPrevious.fromJson(
+                    json['previous'] as Map<String, dynamic>)
+                : null,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'checkId': checkId,
-    'checkName': checkName,
-    if (next case final value?) 'next': value.toJson(),
-    if (previous case final value?) 'previous': value.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'checkId': checkId,
+        'checkName': checkName,
+        if (next case final value?) 'next': value.toJson(),
+        if (previous case final value?) 'previous': value.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }

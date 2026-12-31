@@ -4,57 +4,78 @@
 part of 'feature_flags_list.dart';
 
 // feature_flags_list domain models
-sealed class ListFlagVersionsResponseVersionsItemDataVariantsItemValue extends SdkUnion {
+sealed class ListFlagVersionsResponseVersionsItemDataVariantsItemValue
+    extends SdkUnion {
   const ListFlagVersionsResponseVersionsItemDataVariantsItemValue();
-  factory ListFlagVersionsResponseVersionsItemDataVariantsItemValue.fromJson(Object? json) {
-    if (json is String) { return ListFlagVersionsResponseVersionsItemDataVariantsItemValueString(json); }
-    if (json is num) { return ListFlagVersionsResponseVersionsItemDataVariantsItemValueDouble(json.toDouble()); }
+  factory ListFlagVersionsResponseVersionsItemDataVariantsItemValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return ListFlagVersionsResponseVersionsItemDataVariantsItemValueString(
+          json);
+    }
+    if (json is num) {
+      return ListFlagVersionsResponseVersionsItemDataVariantsItemValueDouble(
+          json.toDouble());
+    }
     if (json is List) {
-      return ListFlagVersionsResponseVersionsItemDataVariantsItemValueList(json.map((item) => item).toList());
+      return ListFlagVersionsResponseVersionsItemDataVariantsItemValueList(
+          json.map((item) => item).toList());
     }
     if (json is Map) {
-      return ListFlagVersionsResponseVersionsItemDataVariantsItemValueMap(Map<String, Object?>.from(json));
+      return ListFlagVersionsResponseVersionsItemDataVariantsItemValueMap(
+          Map<String, Object?>.from(json));
     }
     try {
       return ListFlagVersionsResponseVersionsItemDataVariantsItemValuePresetModel(
-        ListFlagVersionsResponseVersionsItemDataVariantsItemValuePreset.fromJson(json as bool)
-      );
+          ListFlagVersionsResponseVersionsItemDataVariantsItemValuePreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for ListFlagVersionsResponseVersionsItemDataVariantsItemValue");
+    throw FormatException(
+        "No variant matched for ListFlagVersionsResponseVersionsItemDataVariantsItemValue");
   }
 }
 
 final class ListFlagVersionsResponseVersionsItemDataVariantsItemValueString
-  extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
+    extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
   final String value;
-  const ListFlagVersionsResponseVersionsItemDataVariantsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const ListFlagVersionsResponseVersionsItemDataVariantsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataVariantsItemValueDouble
-  extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
+    extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
   final double value;
-  const ListFlagVersionsResponseVersionsItemDataVariantsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const ListFlagVersionsResponseVersionsItemDataVariantsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataVariantsItemValueMap
-  extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
+    extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
   final Map<String, Object?> value;
-  const ListFlagVersionsResponseVersionsItemDataVariantsItemValueMap(this.value);
-  @override Object? toJson() => value;
+  const ListFlagVersionsResponseVersionsItemDataVariantsItemValueMap(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataVariantsItemValueList
-  extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
+    extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
   final List<dynamic> value;
-  const ListFlagVersionsResponseVersionsItemDataVariantsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const ListFlagVersionsResponseVersionsItemDataVariantsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataVariantsItemValuePresetModel
-  extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
+    extends ListFlagVersionsResponseVersionsItemDataVariantsItemValue {
   final ListFlagVersionsResponseVersionsItemDataVariantsItemValuePreset value;
-  const ListFlagVersionsResponseVersionsItemDataVariantsItemValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListFlagVersionsResponseVersionsItemDataVariantsItemValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

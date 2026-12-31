@@ -5,12 +5,12 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetDeploymentResponseLambdasPlan {
-
   final String value;
 
   const GetDeploymentResponseLambdasPlan._(this.value);
 
-  factory GetDeploymentResponseLambdasPlan.fromJson(String value) => GetDeploymentResponseLambdasPlan._(value);
+  factory GetDeploymentResponseLambdasPlan.fromJson(String value) =>
+      GetDeploymentResponseLambdasPlan._(value);
 
   static const enterprise = GetDeploymentResponseLambdasPlan._('enterprise');
   static const hobby = GetDeploymentResponseLambdasPlan._('hobby');
@@ -18,276 +18,393 @@ final class GetDeploymentResponseLambdasPlan {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetDeploymentResponseLambdasPlan && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasPlan && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the value is an opaque identifier or a URL.
 final class GetDeploymentResponseLambdasPlatformOriginType {
-
   final String value;
 
   const GetDeploymentResponseLambdasPlatformOriginType._(this.value);
 
-  factory GetDeploymentResponseLambdasPlatformOriginType.fromJson(String value) =>
-    GetDeploymentResponseLambdasPlatformOriginType._(value);
+  factory GetDeploymentResponseLambdasPlatformOriginType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasPlatformOriginType._(value);
 
   static const id = GetDeploymentResponseLambdasPlatformOriginType._('id');
   static const url = GetDeploymentResponseLambdasPlatformOriginType._('url');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasPlatformOriginType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasPlatformOriginType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasPrebuilt {
-
   final bool value;
 
   const GetDeploymentResponseLambdasPrebuilt._(this.value);
 
-  factory GetDeploymentResponseLambdasPrebuilt.fromJson(bool value) => GetDeploymentResponseLambdasPrebuilt._(value);
+  factory GetDeploymentResponseLambdasPrebuilt.fromJson(bool value) =>
+      GetDeploymentResponseLambdasPrebuilt._(value);
 
   static const false_ = GetDeploymentResponseLambdasPrebuilt._(false);
   static const true_ = GetDeploymentResponseLambdasPrebuilt._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetDeploymentResponseLambdasPrebuilt && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasPrebuilt && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not preview comments are enabled for the deployment
 final class GetDeploymentResponseLambdasPreviewCommentsEnabled {
-
   final bool value;
 
   const GetDeploymentResponseLambdasPreviewCommentsEnabled._(this.value);
 
-  factory GetDeploymentResponseLambdasPreviewCommentsEnabled.fromJson(bool value) =>
-    GetDeploymentResponseLambdasPreviewCommentsEnabled._(value);
+  factory GetDeploymentResponseLambdasPreviewCommentsEnabled.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasPreviewCommentsEnabled._(value);
 
-  static const false_ = GetDeploymentResponseLambdasPreviewCommentsEnabled._(false);
-  static const true_ = GetDeploymentResponseLambdasPreviewCommentsEnabled._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasPreviewCommentsEnabled._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasPreviewCommentsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasPreviewCommentsEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasPreviewCommentsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasProjectSettingsFramework {
-
   final String value;
 
   const GetDeploymentResponseLambdasProjectSettingsFramework._(this.value);
 
-  factory GetDeploymentResponseLambdasProjectSettingsFramework.fromJson(String value) =>
-    GetDeploymentResponseLambdasProjectSettingsFramework._(value);
+  factory GetDeploymentResponseLambdasProjectSettingsFramework.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasProjectSettingsFramework._(value);
 
-  static const actixWeb = GetDeploymentResponseLambdasProjectSettingsFramework._('actix-web');
-  static const angular = GetDeploymentResponseLambdasProjectSettingsFramework._('angular');
-  static const ash = GetDeploymentResponseLambdasProjectSettingsFramework._('ash');
-  static const astro = GetDeploymentResponseLambdasProjectSettingsFramework._('astro');
-  static const axum = GetDeploymentResponseLambdasProjectSettingsFramework._('axum');
-  static const blitzjs = GetDeploymentResponseLambdasProjectSettingsFramework._('blitzjs');
-  static const brunch = GetDeploymentResponseLambdasProjectSettingsFramework._('brunch');
-  static const bun = GetDeploymentResponseLambdasProjectSettingsFramework._('bun');
-  static const container = GetDeploymentResponseLambdasProjectSettingsFramework._('container');
-  static const createReactApp = GetDeploymentResponseLambdasProjectSettingsFramework._('create-react-app');
-  static const django = GetDeploymentResponseLambdasProjectSettingsFramework._('django');
-  static const docusaurus = GetDeploymentResponseLambdasProjectSettingsFramework._('docusaurus');
-  static const docusaurus2 = GetDeploymentResponseLambdasProjectSettingsFramework._('docusaurus-2');
-  static const dojo = GetDeploymentResponseLambdasProjectSettingsFramework._('dojo');
-  static const eleventy = GetDeploymentResponseLambdasProjectSettingsFramework._('eleventy');
-  static const elysia = GetDeploymentResponseLambdasProjectSettingsFramework._('elysia');
-  static const ember = GetDeploymentResponseLambdasProjectSettingsFramework._('ember');
-  static const eve = GetDeploymentResponseLambdasProjectSettingsFramework._('eve');
-  static const express = GetDeploymentResponseLambdasProjectSettingsFramework._('express');
-  static const factoryEve = GetDeploymentResponseLambdasProjectSettingsFramework._('factory-eve');
-  static const fastapi = GetDeploymentResponseLambdasProjectSettingsFramework._('fastapi');
-  static const fasthtml = GetDeploymentResponseLambdasProjectSettingsFramework._('fasthtml');
-  static const fastify = GetDeploymentResponseLambdasProjectSettingsFramework._('fastify');
-  static const flask = GetDeploymentResponseLambdasProjectSettingsFramework._('flask');
-  static const gatsby = GetDeploymentResponseLambdasProjectSettingsFramework._('gatsby');
-  static const go = GetDeploymentResponseLambdasProjectSettingsFramework._('go');
-  static const gridsome = GetDeploymentResponseLambdasProjectSettingsFramework._('gridsome');
-  static const h3 = GetDeploymentResponseLambdasProjectSettingsFramework._('h3');
-  static const hexo = GetDeploymentResponseLambdasProjectSettingsFramework._('hexo');
-  static const hono = GetDeploymentResponseLambdasProjectSettingsFramework._('hono');
-  static const hugo = GetDeploymentResponseLambdasProjectSettingsFramework._('hugo');
-  static const hydrogen = GetDeploymentResponseLambdasProjectSettingsFramework._('hydrogen');
-  static const ionicAngular = GetDeploymentResponseLambdasProjectSettingsFramework._('ionic-angular');
-  static const ionicReact = GetDeploymentResponseLambdasProjectSettingsFramework._('ionic-react');
-  static const jekyll = GetDeploymentResponseLambdasProjectSettingsFramework._('jekyll');
-  static const koa = GetDeploymentResponseLambdasProjectSettingsFramework._('koa');
-  static const mastra = GetDeploymentResponseLambdasProjectSettingsFramework._('mastra');
-  static const middleman = GetDeploymentResponseLambdasProjectSettingsFramework._('middleman');
-  static const nestjs = GetDeploymentResponseLambdasProjectSettingsFramework._('nestjs');
-  static const nextjs = GetDeploymentResponseLambdasProjectSettingsFramework._('nextjs');
-  static const nitro = GetDeploymentResponseLambdasProjectSettingsFramework._('nitro');
-  static const node = GetDeploymentResponseLambdasProjectSettingsFramework._('node');
-  static const nuxtjs = GetDeploymentResponseLambdasProjectSettingsFramework._('nuxtjs');
-  static const parcel = GetDeploymentResponseLambdasProjectSettingsFramework._('parcel');
-  static const polymer = GetDeploymentResponseLambdasProjectSettingsFramework._('polymer');
-  static const preact = GetDeploymentResponseLambdasProjectSettingsFramework._('preact');
-  static const python = GetDeploymentResponseLambdasProjectSettingsFramework._('python');
-  static const reactRouter = GetDeploymentResponseLambdasProjectSettingsFramework._('react-router');
-  static const redwoodjs = GetDeploymentResponseLambdasProjectSettingsFramework._('redwoodjs');
-  static const remix = GetDeploymentResponseLambdasProjectSettingsFramework._('remix');
-  static const ruby = GetDeploymentResponseLambdasProjectSettingsFramework._('ruby');
-  static const rust = GetDeploymentResponseLambdasProjectSettingsFramework._('rust');
-  static const saber = GetDeploymentResponseLambdasProjectSettingsFramework._('saber');
-  static const sanity = GetDeploymentResponseLambdasProjectSettingsFramework._('sanity');
-  static const sanityV2 = GetDeploymentResponseLambdasProjectSettingsFramework._('sanity-v2');
-  static const sapper = GetDeploymentResponseLambdasProjectSettingsFramework._('sapper');
-  static const scully = GetDeploymentResponseLambdasProjectSettingsFramework._('scully');
-  static const services = GetDeploymentResponseLambdasProjectSettingsFramework._('services');
-  static const solidstart = GetDeploymentResponseLambdasProjectSettingsFramework._('solidstart');
-  static const solidstart1 = GetDeploymentResponseLambdasProjectSettingsFramework._('solidstart-1');
-  static const stencil = GetDeploymentResponseLambdasProjectSettingsFramework._('stencil');
-  static const storybook = GetDeploymentResponseLambdasProjectSettingsFramework._('storybook');
-  static const svelte = GetDeploymentResponseLambdasProjectSettingsFramework._('svelte');
-  static const sveltekit = GetDeploymentResponseLambdasProjectSettingsFramework._('sveltekit');
-  static const sveltekit1 = GetDeploymentResponseLambdasProjectSettingsFramework._('sveltekit-1');
-  static const tanstackStart = GetDeploymentResponseLambdasProjectSettingsFramework._('tanstack-start');
-  static const tanstackStartLovable = GetDeploymentResponseLambdasProjectSettingsFramework._('tanstack-start-lovable');
-  static const umijs = GetDeploymentResponseLambdasProjectSettingsFramework._('umijs');
-  static const vite = GetDeploymentResponseLambdasProjectSettingsFramework._('vite');
-  static const vitepress = GetDeploymentResponseLambdasProjectSettingsFramework._('vitepress');
-  static const vue = GetDeploymentResponseLambdasProjectSettingsFramework._('vue');
-  static const vuepress = GetDeploymentResponseLambdasProjectSettingsFramework._('vuepress');
-  static const xmcp = GetDeploymentResponseLambdasProjectSettingsFramework._('xmcp');
-  static const zola = GetDeploymentResponseLambdasProjectSettingsFramework._('zola');
+  static const actixWeb =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('actix-web');
+  static const angular =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('angular');
+  static const ash =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('ash');
+  static const astro =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('astro');
+  static const axum =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('axum');
+  static const blitzjs =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('blitzjs');
+  static const brunch =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('brunch');
+  static const bun =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('bun');
+  static const container =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('container');
+  static const createReactApp =
+      GetDeploymentResponseLambdasProjectSettingsFramework._(
+          'create-react-app');
+  static const django =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('django');
+  static const docusaurus =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('docusaurus');
+  static const docusaurus2 =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('docusaurus-2');
+  static const dojo =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('dojo');
+  static const eleventy =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('eleventy');
+  static const elysia =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('elysia');
+  static const ember =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('ember');
+  static const eve =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('eve');
+  static const express =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('express');
+  static const factoryEve =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('factory-eve');
+  static const fastapi =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('fastapi');
+  static const fasthtml =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('fasthtml');
+  static const fastify =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('fastify');
+  static const flask =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('flask');
+  static const gatsby =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('gatsby');
+  static const go =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('go');
+  static const gridsome =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('gridsome');
+  static const h3 =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('h3');
+  static const hexo =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('hexo');
+  static const hono =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('hono');
+  static const hugo =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('hugo');
+  static const hydrogen =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('hydrogen');
+  static const ionicAngular =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('ionic-angular');
+  static const ionicReact =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('ionic-react');
+  static const jekyll =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('jekyll');
+  static const koa =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('koa');
+  static const mastra =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('mastra');
+  static const middleman =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('middleman');
+  static const nestjs =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('nestjs');
+  static const nextjs =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('nextjs');
+  static const nitro =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('nitro');
+  static const node =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('node');
+  static const nuxtjs =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('nuxtjs');
+  static const parcel =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('parcel');
+  static const polymer =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('polymer');
+  static const preact =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('preact');
+  static const python =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('python');
+  static const reactRouter =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('react-router');
+  static const redwoodjs =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('redwoodjs');
+  static const remix =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('remix');
+  static const ruby =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('ruby');
+  static const rust =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('rust');
+  static const saber =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('saber');
+  static const sanity =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('sanity');
+  static const sanityV2 =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('sanity-v2');
+  static const sapper =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('sapper');
+  static const scully =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('scully');
+  static const services =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('services');
+  static const solidstart =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('solidstart');
+  static const solidstart1 =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('solidstart-1');
+  static const stencil =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('stencil');
+  static const storybook =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('storybook');
+  static const svelte =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('svelte');
+  static const sveltekit =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('sveltekit');
+  static const sveltekit1 =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('sveltekit-1');
+  static const tanstackStart =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('tanstack-start');
+  static const tanstackStartLovable =
+      GetDeploymentResponseLambdasProjectSettingsFramework._(
+          'tanstack-start-lovable');
+  static const umijs =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('umijs');
+  static const vite =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('vite');
+  static const vitepress =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('vitepress');
+  static const vue =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('vue');
+  static const vuepress =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('vuepress');
+  static const xmcp =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('xmcp');
+  static const zola =
+      GetDeploymentResponseLambdasProjectSettingsFramework._('zola');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasProjectSettingsFramework && other.value == value;
+      other is GetDeploymentResponseLambdasProjectSettingsFramework &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasProjectSettingsNodeVersion {
-
   final String value;
 
   const GetDeploymentResponseLambdasProjectSettingsNodeVersion._(this.value);
 
-  factory GetDeploymentResponseLambdasProjectSettingsNodeVersion.fromJson(String value) =>
-    GetDeploymentResponseLambdasProjectSettingsNodeVersion._(value);
+  factory GetDeploymentResponseLambdasProjectSettingsNodeVersion.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._(value);
 
-  static const v10X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('10.x');
-  static const v12X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('12.x');
-  static const v14X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('14.x');
-  static const v16X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('16.x');
-  static const v18X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('18.x');
-  static const v20X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('20.x');
-  static const v22X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('22.x');
-  static const v24X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('24.x');
-  static const v26X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('26.x');
-  static const v810X = GetDeploymentResponseLambdasProjectSettingsNodeVersion._('8.10.x');
+  static const v10X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('10.x');
+  static const v12X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('12.x');
+  static const v14X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('14.x');
+  static const v16X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('16.x');
+  static const v18X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('18.x');
+  static const v20X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('20.x');
+  static const v22X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('22.x');
+  static const v24X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('24.x');
+  static const v26X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('26.x');
+  static const v810X =
+      GetDeploymentResponseLambdasProjectSettingsNodeVersion._('8.10.x');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasProjectSettingsNodeVersion && other.value == value;
+      other is GetDeploymentResponseLambdasProjectSettingsNodeVersion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData {
-
   final bool value;
 
-  const GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData._(this.value);
+  const GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData.fromJson(bool value) =>
-    GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData._(value);
+  factory GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData._(value);
 
-  static const false_ = GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData._(false);
-  static const true_ = GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData && other.value == value;
+      other
+          is GetDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData {
-
   final bool value;
 
-  const GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData._(this.value);
+  const GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData.fromJson(bool value) =>
-    GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData._(value);
+  factory GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData._(value);
 
-  static const true_ = GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData._(true);
+  static const true_ =
+      GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData && other.value == value;
+      other is GetDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// A boolean representing if the deployment is public or not. By default this is `false`
 final class GetDeploymentResponseLambdasPublic {
-
   final bool value;
 
   const GetDeploymentResponseLambdasPublic._(this.value);
 
-  factory GetDeploymentResponseLambdasPublic.fromJson(bool value) => GetDeploymentResponseLambdasPublic._(value);
+  factory GetDeploymentResponseLambdasPublic.fromJson(bool value) =>
+      GetDeploymentResponseLambdasPublic._(value);
 
   static const false_ = GetDeploymentResponseLambdasPublic._(false);
   static const true_ = GetDeploymentResponseLambdasPublic._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetDeploymentResponseLambdasPublic && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasPublic && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

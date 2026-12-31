@@ -5,311 +5,357 @@ part of 'inline.dart';
 
 // Inline operation models
 final class PutFirewallConfigResponseActiveCrsSfActive {
-
   final bool value;
 
   const PutFirewallConfigResponseActiveCrsSfActive._(this.value);
 
   factory PutFirewallConfigResponseActiveCrsSfActive.fromJson(bool value) =>
-    PutFirewallConfigResponseActiveCrsSfActive._(value);
+      PutFirewallConfigResponseActiveCrsSfActive._(value);
 
   static const false_ = PutFirewallConfigResponseActiveCrsSfActive._(false);
   static const true_ = PutFirewallConfigResponseActiveCrsSfActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigResponseActiveCrsSfActive && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigResponseActiveCrsSfActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveCrsSqliAction {
-
   final String value;
 
   const PutFirewallConfigResponseActiveCrsSqliAction._(this.value);
 
   factory PutFirewallConfigResponseActiveCrsSqliAction.fromJson(String value) =>
-    PutFirewallConfigResponseActiveCrsSqliAction._(value);
+      PutFirewallConfigResponseActiveCrsSqliAction._(value);
 
   static const deny = PutFirewallConfigResponseActiveCrsSqliAction._('deny');
   static const log = PutFirewallConfigResponseActiveCrsSqliAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigResponseActiveCrsSqliAction && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigResponseActiveCrsSqliAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveCrsSqliActive {
-
   final bool value;
 
   const PutFirewallConfigResponseActiveCrsSqliActive._(this.value);
 
   factory PutFirewallConfigResponseActiveCrsSqliActive.fromJson(bool value) =>
-    PutFirewallConfigResponseActiveCrsSqliActive._(value);
+      PutFirewallConfigResponseActiveCrsSqliActive._(value);
 
   static const false_ = PutFirewallConfigResponseActiveCrsSqliActive._(false);
   static const true_ = PutFirewallConfigResponseActiveCrsSqliActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigResponseActiveCrsSqliActive && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigResponseActiveCrsSqliActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveCrsXssAction {
-
   final String value;
 
   const PutFirewallConfigResponseActiveCrsXssAction._(this.value);
 
   factory PutFirewallConfigResponseActiveCrsXssAction.fromJson(String value) =>
-    PutFirewallConfigResponseActiveCrsXssAction._(value);
+      PutFirewallConfigResponseActiveCrsXssAction._(value);
 
   static const deny = PutFirewallConfigResponseActiveCrsXssAction._('deny');
   static const log = PutFirewallConfigResponseActiveCrsXssAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigResponseActiveCrsXssAction && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigResponseActiveCrsXssAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveCrsXssActive {
-
   final bool value;
 
   const PutFirewallConfigResponseActiveCrsXssActive._(this.value);
 
   factory PutFirewallConfigResponseActiveCrsXssActive.fromJson(bool value) =>
-    PutFirewallConfigResponseActiveCrsXssActive._(value);
+      PutFirewallConfigResponseActiveCrsXssActive._(value);
 
   static const false_ = PutFirewallConfigResponseActiveCrsXssActive._(false);
   static const true_ = PutFirewallConfigResponseActiveCrsXssActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigResponseActiveCrsXssActive && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigResponseActiveCrsXssActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveFirewallEnabled {
-
   final bool value;
 
   const PutFirewallConfigResponseActiveFirewallEnabled._(this.value);
 
   factory PutFirewallConfigResponseActiveFirewallEnabled.fromJson(bool value) =>
-    PutFirewallConfigResponseActiveFirewallEnabled._(value);
+      PutFirewallConfigResponseActiveFirewallEnabled._(value);
 
   static const false_ = PutFirewallConfigResponseActiveFirewallEnabled._(false);
   static const true_ = PutFirewallConfigResponseActiveFirewallEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigResponseActiveFirewallEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigResponseActiveFirewallEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveIpsItemAction {
-
   final String value;
 
   const PutFirewallConfigResponseActiveIpsItemAction._(this.value);
 
   factory PutFirewallConfigResponseActiveIpsItemAction.fromJson(String value) =>
-    PutFirewallConfigResponseActiveIpsItemAction._(value);
+      PutFirewallConfigResponseActiveIpsItemAction._(value);
 
-  static const bypass = PutFirewallConfigResponseActiveIpsItemAction._('bypass');
-  static const challenge = PutFirewallConfigResponseActiveIpsItemAction._('challenge');
+  static const bypass =
+      PutFirewallConfigResponseActiveIpsItemAction._('bypass');
+  static const challenge =
+      PutFirewallConfigResponseActiveIpsItemAction._('challenge');
   static const deny = PutFirewallConfigResponseActiveIpsItemAction._('deny');
   static const log = PutFirewallConfigResponseActiveIpsItemAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigResponseActiveIpsItemAction && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigResponseActiveIpsItemAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveManagedRulesAiBotsAction {
-
   final String value;
 
   const PutFirewallConfigResponseActiveManagedRulesAiBotsAction._(this.value);
 
-  factory PutFirewallConfigResponseActiveManagedRulesAiBotsAction.fromJson(String value) =>
-    PutFirewallConfigResponseActiveManagedRulesAiBotsAction._(value);
+  factory PutFirewallConfigResponseActiveManagedRulesAiBotsAction.fromJson(
+          String value) =>
+      PutFirewallConfigResponseActiveManagedRulesAiBotsAction._(value);
 
-  static const challenge = PutFirewallConfigResponseActiveManagedRulesAiBotsAction._('challenge');
-  static const deny = PutFirewallConfigResponseActiveManagedRulesAiBotsAction._('deny');
-  static const log = PutFirewallConfigResponseActiveManagedRulesAiBotsAction._('log');
+  static const challenge =
+      PutFirewallConfigResponseActiveManagedRulesAiBotsAction._('challenge');
+  static const deny =
+      PutFirewallConfigResponseActiveManagedRulesAiBotsAction._('deny');
+  static const log =
+      PutFirewallConfigResponseActiveManagedRulesAiBotsAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PutFirewallConfigResponseActiveManagedRulesAiBotsAction && other.value == value;
+      other is PutFirewallConfigResponseActiveManagedRulesAiBotsAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveManagedRulesAiBotsActive {
-
   final bool value;
 
   const PutFirewallConfigResponseActiveManagedRulesAiBotsActive._(this.value);
 
-  factory PutFirewallConfigResponseActiveManagedRulesAiBotsActive.fromJson(bool value) =>
-    PutFirewallConfigResponseActiveManagedRulesAiBotsActive._(value);
+  factory PutFirewallConfigResponseActiveManagedRulesAiBotsActive.fromJson(
+          bool value) =>
+      PutFirewallConfigResponseActiveManagedRulesAiBotsActive._(value);
 
-  static const false_ = PutFirewallConfigResponseActiveManagedRulesAiBotsActive._(false);
-  static const true_ = PutFirewallConfigResponseActiveManagedRulesAiBotsActive._(true);
+  static const false_ =
+      PutFirewallConfigResponseActiveManagedRulesAiBotsActive._(false);
+  static const true_ =
+      PutFirewallConfigResponseActiveManagedRulesAiBotsActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PutFirewallConfigResponseActiveManagedRulesAiBotsActive && other.value == value;
+      other is PutFirewallConfigResponseActiveManagedRulesAiBotsActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveManagedRulesBotProtectionAction {
-
   final String value;
 
-  const PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._(this.value);
+  const PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._(
+      this.value);
 
-  factory PutFirewallConfigResponseActiveManagedRulesBotProtectionAction.fromJson(String value) =>
-    PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._(value);
+  factory PutFirewallConfigResponseActiveManagedRulesBotProtectionAction.fromJson(
+          String value) =>
+      PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._(value);
 
-  static const challenge = PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._('challenge');
-  static const deny = PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._('deny');
-  static const log = PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._('log');
+  static const challenge =
+      PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._(
+          'challenge');
+  static const deny =
+      PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._('deny');
+  static const log =
+      PutFirewallConfigResponseActiveManagedRulesBotProtectionAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PutFirewallConfigResponseActiveManagedRulesBotProtectionAction && other.value == value;
+      other is PutFirewallConfigResponseActiveManagedRulesBotProtectionAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveManagedRulesBotProtectionActive {
-
   final bool value;
 
-  const PutFirewallConfigResponseActiveManagedRulesBotProtectionActive._(this.value);
+  const PutFirewallConfigResponseActiveManagedRulesBotProtectionActive._(
+      this.value);
 
-  factory PutFirewallConfigResponseActiveManagedRulesBotProtectionActive.fromJson(bool value) =>
-    PutFirewallConfigResponseActiveManagedRulesBotProtectionActive._(value);
+  factory PutFirewallConfigResponseActiveManagedRulesBotProtectionActive.fromJson(
+          bool value) =>
+      PutFirewallConfigResponseActiveManagedRulesBotProtectionActive._(value);
 
-  static const false_ = PutFirewallConfigResponseActiveManagedRulesBotProtectionActive._(false);
-  static const true_ = PutFirewallConfigResponseActiveManagedRulesBotProtectionActive._(true);
+  static const false_ =
+      PutFirewallConfigResponseActiveManagedRulesBotProtectionActive._(false);
+  static const true_ =
+      PutFirewallConfigResponseActiveManagedRulesBotProtectionActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PutFirewallConfigResponseActiveManagedRulesBotProtectionActive && other.value == value;
+      other is PutFirewallConfigResponseActiveManagedRulesBotProtectionActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveManagedRulesOwaspAction {
-
   final String value;
 
   const PutFirewallConfigResponseActiveManagedRulesOwaspAction._(this.value);
 
-  factory PutFirewallConfigResponseActiveManagedRulesOwaspAction.fromJson(String value) =>
-    PutFirewallConfigResponseActiveManagedRulesOwaspAction._(value);
+  factory PutFirewallConfigResponseActiveManagedRulesOwaspAction.fromJson(
+          String value) =>
+      PutFirewallConfigResponseActiveManagedRulesOwaspAction._(value);
 
-  static const challenge = PutFirewallConfigResponseActiveManagedRulesOwaspAction._('challenge');
-  static const deny = PutFirewallConfigResponseActiveManagedRulesOwaspAction._('deny');
-  static const log = PutFirewallConfigResponseActiveManagedRulesOwaspAction._('log');
+  static const challenge =
+      PutFirewallConfigResponseActiveManagedRulesOwaspAction._('challenge');
+  static const deny =
+      PutFirewallConfigResponseActiveManagedRulesOwaspAction._('deny');
+  static const log =
+      PutFirewallConfigResponseActiveManagedRulesOwaspAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PutFirewallConfigResponseActiveManagedRulesOwaspAction && other.value == value;
+      other is PutFirewallConfigResponseActiveManagedRulesOwaspAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigResponseActiveManagedRulesOwaspActive {
-
   final bool value;
 
   const PutFirewallConfigResponseActiveManagedRulesOwaspActive._(this.value);
 
-  factory PutFirewallConfigResponseActiveManagedRulesOwaspActive.fromJson(bool value) =>
-    PutFirewallConfigResponseActiveManagedRulesOwaspActive._(value);
+  factory PutFirewallConfigResponseActiveManagedRulesOwaspActive.fromJson(
+          bool value) =>
+      PutFirewallConfigResponseActiveManagedRulesOwaspActive._(value);
 
-  static const false_ = PutFirewallConfigResponseActiveManagedRulesOwaspActive._(false);
-  static const true_ = PutFirewallConfigResponseActiveManagedRulesOwaspActive._(true);
+  static const false_ =
+      PutFirewallConfigResponseActiveManagedRulesOwaspActive._(false);
+  static const true_ =
+      PutFirewallConfigResponseActiveManagedRulesOwaspActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PutFirewallConfigResponseActiveManagedRulesOwaspActive && other.value == value;
+      other is PutFirewallConfigResponseActiveManagedRulesOwaspActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

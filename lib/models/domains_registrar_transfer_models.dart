@@ -10,19 +10,27 @@ sealed class TransferInDomainBadRequestError extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = BadRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorBadRequest(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TransferInDomainBadRequestErrorBadRequest(value);
+        }
       } catch (_) {}
       try {
         final value = DomainAlreadyOwned.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorAlreadyOwned(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TransferInDomainBadRequestErrorAlreadyOwned(value);
+        }
       } catch (_) {}
       try {
         final value = DomainTooShort.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorTooShort(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TransferInDomainBadRequestErrorTooShort(value);
+        }
       } catch (_) {}
       try {
         final value = DNSSECEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorDNSSECEnabled(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TransferInDomainBadRequestErrorDNSSECEnabled(value);
+        }
       } catch (_) {}
       try {
         final value = ExpectedPriceMismatch.fromJson(json);
@@ -32,93 +40,122 @@ sealed class TransferInDomainBadRequestError extends SdkUnion {
       } catch (_) {}
       try {
         final value = DomainNotAvailable.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorNotAvailable(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TransferInDomainBadRequestErrorNotAvailable(value);
+        }
       } catch (_) {}
       try {
         final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorTldNotSupported(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TransferInDomainBadRequestErrorTldNotSupported(value);
+        }
       } catch (_) {}
       try {
         final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorHttpApiDecode(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TransferInDomainBadRequestErrorHttpApiDecode(value);
+        }
       } catch (_) {}
     }
     try {
-      return TransferInDomainBadRequestErrorBadRequest(BadRequest.fromJson(json as Map<String, dynamic>));
+      return TransferInDomainBadRequestErrorBadRequest(
+          BadRequest.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return TransferInDomainBadRequestErrorAlreadyOwned(DomainAlreadyOwned.fromJson(json as Map<String, dynamic>));
+      return TransferInDomainBadRequestErrorAlreadyOwned(
+          DomainAlreadyOwned.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return TransferInDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json as Map<String, dynamic>));
+      return TransferInDomainBadRequestErrorTooShort(
+          DomainTooShort.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return TransferInDomainBadRequestErrorDNSSECEnabled(DNSSECEnabled.fromJson(json as Map<String, dynamic>));
+      return TransferInDomainBadRequestErrorDNSSECEnabled(
+          DNSSECEnabled.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return TransferInDomainBadRequestErrorExpectedPriceMismatch(
-        ExpectedPriceMismatch.fromJson(json as Map<String, dynamic>)
-      );
+          ExpectedPriceMismatch.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return TransferInDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json as Map<String, dynamic>));
+      return TransferInDomainBadRequestErrorNotAvailable(
+          DomainNotAvailable.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return TransferInDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
+      return TransferInDomainBadRequestErrorTldNotSupported(
+          TldNotSupported.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return TransferInDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
+      return TransferInDomainBadRequestErrorHttpApiDecode(
+          HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for TransferInDomainBadRequestError");
+    throw FormatException(
+        "No variant matched for TransferInDomainBadRequestError");
   }
 }
 
-final class TransferInDomainBadRequestErrorBadRequest extends TransferInDomainBadRequestError {
+final class TransferInDomainBadRequestErrorBadRequest
+    extends TransferInDomainBadRequestError {
   final BadRequest value;
   const TransferInDomainBadRequestErrorBadRequest(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TransferInDomainBadRequestErrorAlreadyOwned extends TransferInDomainBadRequestError {
+final class TransferInDomainBadRequestErrorAlreadyOwned
+    extends TransferInDomainBadRequestError {
   final DomainAlreadyOwned value;
   const TransferInDomainBadRequestErrorAlreadyOwned(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TransferInDomainBadRequestErrorTooShort extends TransferInDomainBadRequestError {
+final class TransferInDomainBadRequestErrorTooShort
+    extends TransferInDomainBadRequestError {
   final DomainTooShort value;
   const TransferInDomainBadRequestErrorTooShort(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TransferInDomainBadRequestErrorDNSSECEnabled extends TransferInDomainBadRequestError {
+final class TransferInDomainBadRequestErrorDNSSECEnabled
+    extends TransferInDomainBadRequestError {
   final DNSSECEnabled value;
   const TransferInDomainBadRequestErrorDNSSECEnabled(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TransferInDomainBadRequestErrorExpectedPriceMismatch extends TransferInDomainBadRequestError {
+final class TransferInDomainBadRequestErrorExpectedPriceMismatch
+    extends TransferInDomainBadRequestError {
   final ExpectedPriceMismatch value;
   const TransferInDomainBadRequestErrorExpectedPriceMismatch(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TransferInDomainBadRequestErrorNotAvailable extends TransferInDomainBadRequestError {
+final class TransferInDomainBadRequestErrorNotAvailable
+    extends TransferInDomainBadRequestError {
   final DomainNotAvailable value;
   const TransferInDomainBadRequestErrorNotAvailable(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TransferInDomainBadRequestErrorTldNotSupported extends TransferInDomainBadRequestError {
+final class TransferInDomainBadRequestErrorTldNotSupported
+    extends TransferInDomainBadRequestError {
   final TldNotSupported value;
   const TransferInDomainBadRequestErrorTldNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TransferInDomainBadRequestErrorHttpApiDecode extends TransferInDomainBadRequestError {
+final class TransferInDomainBadRequestErrorHttpApiDecode
+    extends TransferInDomainBadRequestError {
   final HttpApiDecodeError value;
   const TransferInDomainBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class TransferInDomainPermissionDeniedError extends SdkUnion {
@@ -127,51 +164,62 @@ sealed class TransferInDomainPermissionDeniedError extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = Forbidden.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainPermissionDeniedErrorForbidden(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return TransferInDomainPermissionDeniedErrorForbidden(value);
+        }
       } catch (_) {}
       try {
         final value = NotAuthorizedForScope.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return TransferInDomainPermissionDeniedErrorNotAuthorizedForScope(value);
+          return TransferInDomainPermissionDeniedErrorNotAuthorizedForScope(
+              value);
         }
       } catch (_) {}
     }
     try {
-      return TransferInDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
+      return TransferInDomainPermissionDeniedErrorForbidden(
+          Forbidden.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return TransferInDomainPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
+          NotAuthorizedForScope.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownTransferInDomainPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for TransferInDomainPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for TransferInDomainPermissionDeniedError");
   }
 }
 
-final class TransferInDomainPermissionDeniedErrorForbidden extends TransferInDomainPermissionDeniedError {
+final class TransferInDomainPermissionDeniedErrorForbidden
+    extends TransferInDomainPermissionDeniedError {
   final Forbidden value;
   const TransferInDomainPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class TransferInDomainPermissionDeniedErrorNotAuthorizedForScope extends TransferInDomainPermissionDeniedError {
+final class TransferInDomainPermissionDeniedErrorNotAuthorizedForScope
+    extends TransferInDomainPermissionDeniedError {
   final NotAuthorizedForScope value;
   const TransferInDomainPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [TransferInDomainPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownTransferInDomainPermissionDeniedError extends TransferInDomainPermissionDeniedError {
+final class UnknownTransferInDomainPermissionDeniedError
+    extends TransferInDomainPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownTransferInDomainPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

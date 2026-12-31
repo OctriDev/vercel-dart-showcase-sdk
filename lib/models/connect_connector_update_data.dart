@@ -10,177 +10,224 @@ sealed class ConnectConnectorUpdateData extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = ConnectConnectorUpdateDataTypeOauth.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeOauthModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeOauthModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeApiKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeApiKeyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeApiKeyModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeGithubModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeGithubModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeLinear.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeLinearModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeLinearModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeSalesforce.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSalesforceModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeSalesforceModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeSlack.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSlackModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeSlackModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeSnowflake.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSnowflakeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeSnowflakeModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeSnowflakeWif.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSnowflakeWifModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeSnowflakeWifModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeLinq.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeLinqModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeLinqModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypeSendblue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSendblueModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypeSendblueModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorUpdateDataTypePhoton.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypePhotonModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorUpdateDataTypePhotonModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return ConnectConnectorUpdateDataMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return ConnectConnectorUpdateDataMap(Map<String, Object?>.from(json));
+    }
     try {
       return ConnectConnectorUpdateDataTypeOauthModel(
-        ConnectConnectorUpdateDataTypeOauth.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeOauth.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeApiKeyModel(
-        ConnectConnectorUpdateDataTypeApiKey.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeApiKey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeGithubModel(
-        ConnectConnectorUpdateDataTypeGithub.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeGithub.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeLinearModel(
-        ConnectConnectorUpdateDataTypeLinear.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeLinear.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeSalesforceModel(
-        ConnectConnectorUpdateDataTypeSalesforce.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeSalesforce.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeSlackModel(
-        ConnectConnectorUpdateDataTypeSlack.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeSlack.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeSnowflakeModel(
-        ConnectConnectorUpdateDataTypeSnowflake.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeSnowflake.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeSnowflakeWifModel(
-        ConnectConnectorUpdateDataTypeSnowflakeWif.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeSnowflakeWif.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeLinqModel(
-        ConnectConnectorUpdateDataTypeLinq.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeLinq.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypeSendblueModel(
-        ConnectConnectorUpdateDataTypeSendblue.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypeSendblue.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorUpdateDataTypePhotonModel(
-        ConnectConnectorUpdateDataTypePhoton.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorUpdateDataTypePhoton.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for ConnectConnectorUpdateData");
   }
 }
 
-final class ConnectConnectorUpdateDataTypeOauthModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeOauthModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeOauth value;
   const ConnectConnectorUpdateDataTypeOauthModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeApiKeyModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeApiKeyModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeApiKey value;
   const ConnectConnectorUpdateDataTypeApiKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeGithubModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeGithubModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeGithub value;
   const ConnectConnectorUpdateDataTypeGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeLinearModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeLinearModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeLinear value;
   const ConnectConnectorUpdateDataTypeLinearModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeSalesforceModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeSalesforceModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeSalesforce value;
   const ConnectConnectorUpdateDataTypeSalesforceModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeSlackModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeSlackModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeSlack value;
   const ConnectConnectorUpdateDataTypeSlackModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeSnowflakeModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeSnowflakeModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeSnowflake value;
   const ConnectConnectorUpdateDataTypeSnowflakeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeSnowflakeWifModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeSnowflakeWifModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeSnowflakeWif value;
   const ConnectConnectorUpdateDataTypeSnowflakeWifModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeLinqModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeLinqModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeLinq value;
   const ConnectConnectorUpdateDataTypeLinqModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypeSendblueModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypeSendblueModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypeSendblue value;
   const ConnectConnectorUpdateDataTypeSendblueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorUpdateDataTypePhotonModel extends ConnectConnectorUpdateData {
+final class ConnectConnectorUpdateDataTypePhotonModel
+    extends ConnectConnectorUpdateData {
   final ConnectConnectorUpdateDataTypePhoton value;
   const ConnectConnectorUpdateDataTypePhotonModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ConnectConnectorUpdateDataMap extends ConnectConnectorUpdateData {
   final Map<String, Object?> value;
   const ConnectConnectorUpdateDataMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

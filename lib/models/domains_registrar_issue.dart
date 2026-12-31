@@ -8,26 +8,41 @@ part of 'domains_registrar.dart';
 class Issue implements SdkJsonModel {
   /// The path to the property where the issue occurred
   final List<PropertyKey> path;
+
   /// A descriptive message explaining the issue
   final String message;
 
   const Issue({required this.path, required this.message});
 
-  Issue Function({List<PropertyKey> path, String message}) get copyWith => _copyWith;
+  Issue Function({List<PropertyKey> path, String message}) get copyWith =>
+      _copyWith;
 
-  Issue _copyWith({Object? path = sdkOmittedValue, Object? message = sdkOmittedValue}) => Issue(
-    path: identical(path, sdkOmittedValue) ? this.path : path as List<PropertyKey>,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  Issue _copyWith(
+          {Object? path = sdkOmittedValue,
+          Object? message = sdkOmittedValue}) =>
+      Issue(
+        path: identical(path, sdkOmittedValue)
+            ? this.path
+            : path as List<PropertyKey>,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory Issue.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Issue(
-    path: sdkRequired<List<PropertyKey>>((json['path'] as List?)?.map((e) => PropertyKey.fromJson(e)).toList(), 'path'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory Issue.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Issue(
+        path: sdkRequired<List<PropertyKey>>(
+            (json['path'] as List?)
+                ?.map((e) => PropertyKey.fromJson(e))
+                .toList(),
+            'path'),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'path': path.map((item) => item.toJson()).toList(),
-    'message': message,
-  };
+        'path': path.map((item) => item.toJson()).toList(),
+        'message': message,
+      };
 }

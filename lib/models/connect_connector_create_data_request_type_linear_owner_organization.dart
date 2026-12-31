@@ -5,15 +5,20 @@ part of 'connect.dart';
 
 // connect domain models
 /// Linear organization that owns the OAuth application.
-class ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization implements SdkJsonModel {
+class ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization
+    implements SdkJsonModel {
   /// Linear organization ID.
   final String id;
+
   /// Linear organization slug.
   final String slug;
+
   /// Linear organization name.
   final String name;
+
   /// Linear organization logo URL.
   final String? logoUrl;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -37,62 +42,83 @@ class ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization implements Sd
     Object? slug = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? logoUrl = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    logoUrl: identical(logoUrl, sdkOmittedValue) ? this.logoUrl : logoUrl as String?,
-    clear: clear,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        logoUrl: identical(logoUrl, sdkOmittedValue)
+            ? this.logoUrl
+            : logoUrl as String?,
+        clear: clear,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    logoUrl: json['logoUrl'] as String?,
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            logoUrl: json['logoUrl'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'logoUrl'}),
-    'id': id,
-    'slug': slug,
-    'name': name,
-    if (logoUrl case final value?) 'logoUrl': value,
-  };
+        ...sdkClearedFields(clear, const {'logoUrl'}),
+        'id': id,
+        'slug': slug,
+        'name': name,
+        if (logoUrl case final value?) 'logoUrl': value,
+      };
 }
 
 /// Linear OAuth application metadata.
-class ConnectConnectorCreateDataRequestTypeLinearApplication implements SdkJsonModel {
+class ConnectConnectorCreateDataRequestTypeLinearApplication
+    implements SdkJsonModel {
   /// Linear OAuth application ID.
   final String id;
+
   /// Linear OAuth client ID.
   final String clientId;
+
   /// Linear OAuth application name.
   final String name;
+
   /// Linear OAuth application description.
   final String? description;
+
   /// Linear OAuth application developer name.
   final String? developer;
+
   /// Linear OAuth application developer URL.
   final String? developerUrl;
+
   /// Linear OAuth application image URL.
   final String? imageUrl;
+
   /// Registered redirect URIs for the Linear OAuth application.
   final List<String>? redirectUris;
+
   /// Linear OAuth application distribution mode.
   final String? distribution;
+
   /// Linear resource types delivered to the webhook.
   final List<String>? webhookResourceTypes;
+
   /// Linear webhook URL.
   final String? webhookUrl;
+
   /// Whether the Linear webhook is enabled.
   final bool? webhookEnabled;
+
   /// Linear OAuth application creation timestamp.
   final String? createdAt;
+
   /// Linear OAuth application update timestamp.
   final String? updatedAt;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -146,87 +172,138 @@ class ConnectConnectorCreateDataRequestTypeLinearApplication implements SdkJsonM
     Object? webhookEnabled = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeLinearApplication(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    developer: identical(developer, sdkOmittedValue) ? this.developer : developer as String?,
-    developerUrl: identical(developerUrl, sdkOmittedValue) ? this.developerUrl : developerUrl as String?,
-    imageUrl: identical(imageUrl, sdkOmittedValue) ? this.imageUrl : imageUrl as String?,
-    redirectUris: identical(redirectUris, sdkOmittedValue) ? this.redirectUris : redirectUris as List<String>?,
-    distribution: identical(distribution, sdkOmittedValue) ? this.distribution : distribution as String?,
-    webhookResourceTypes: identical(
-      webhookResourceTypes,
-      sdkOmittedValue,
-    ) ? this.webhookResourceTypes : webhookResourceTypes as List<String>?,
-    webhookUrl: identical(webhookUrl, sdkOmittedValue) ? this.webhookUrl : webhookUrl as String?,
-    webhookEnabled: identical(webhookEnabled, sdkOmittedValue) ? this.webhookEnabled : webhookEnabled as bool?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    clear: clear,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeLinearApplication(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        developer: identical(developer, sdkOmittedValue)
+            ? this.developer
+            : developer as String?,
+        developerUrl: identical(developerUrl, sdkOmittedValue)
+            ? this.developerUrl
+            : developerUrl as String?,
+        imageUrl: identical(imageUrl, sdkOmittedValue)
+            ? this.imageUrl
+            : imageUrl as String?,
+        redirectUris: identical(redirectUris, sdkOmittedValue)
+            ? this.redirectUris
+            : redirectUris as List<String>?,
+        distribution: identical(distribution, sdkOmittedValue)
+            ? this.distribution
+            : distribution as String?,
+        webhookResourceTypes: identical(
+          webhookResourceTypes,
+          sdkOmittedValue,
+        )
+            ? this.webhookResourceTypes
+            : webhookResourceTypes as List<String>?,
+        webhookUrl: identical(webhookUrl, sdkOmittedValue)
+            ? this.webhookUrl
+            : webhookUrl as String?,
+        webhookEnabled: identical(webhookEnabled, sdkOmittedValue)
+            ? this.webhookEnabled
+            : webhookEnabled as bool?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        clear: clear,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeLinearApplication.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeLinearApplication(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    description: json['description'] as String?,
-    developer: json['developer'] as String?,
-    developerUrl: json['developerUrl'] as String?,
-    imageUrl: json['imageUrl'] as String?,
-    redirectUris: (json['redirectUris'] as List?)?.map((e) => e as String).toList(),
-    distribution: json['distribution'] as String?,
-    webhookResourceTypes: (json['webhookResourceTypes'] as List?)?.map((e) => e as String).toList(),
-    webhookUrl: json['webhookUrl'] as String?,
-    webhookEnabled: json['webhookEnabled'] as bool?,
-    createdAt: json['createdAt'] as String?,
-    updatedAt: json['updatedAt'] as String?,
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeLinearApplication.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeLinearApplication(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            description: json['description'] as String?,
+            developer: json['developer'] as String?,
+            developerUrl: json['developerUrl'] as String?,
+            imageUrl: json['imageUrl'] as String?,
+            redirectUris: (json['redirectUris'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            distribution: json['distribution'] as String?,
+            webhookResourceTypes: (json['webhookResourceTypes'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            webhookUrl: json['webhookUrl'] as String?,
+            webhookEnabled: json['webhookEnabled'] as bool?,
+            createdAt: json['createdAt'] as String?,
+            updatedAt: json['updatedAt'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(
-      clear,
-      const {'description', 'developer', 'developerUrl', 'imageUrl', 'distribution', 'webhookUrl'},
-    ),
-    'id': id,
-    'clientId': clientId,
-    'name': name,
-    if (description case final value?) 'description': value,
-    if (developer case final value?) 'developer': value,
-    if (developerUrl case final value?) 'developerUrl': value,
-    if (imageUrl case final value?) 'imageUrl': value,
-    if (redirectUris case final value?) 'redirectUris': value,
-    if (distribution case final value?) 'distribution': value,
-    if (webhookResourceTypes case final value?) 'webhookResourceTypes': value,
-    if (webhookUrl case final value?) 'webhookUrl': value,
-    if (webhookEnabled case final value?) 'webhookEnabled': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (updatedAt case final value?) 'updatedAt': value,
-  };
+        ...sdkClearedFields(
+          clear,
+          const {
+            'description',
+            'developer',
+            'developerUrl',
+            'imageUrl',
+            'distribution',
+            'webhookUrl'
+          },
+        ),
+        'id': id,
+        'clientId': clientId,
+        'name': name,
+        if (description case final value?) 'description': value,
+        if (developer case final value?) 'developer': value,
+        if (developerUrl case final value?) 'developerUrl': value,
+        if (imageUrl case final value?) 'imageUrl': value,
+        if (redirectUris case final value?) 'redirectUris': value,
+        if (distribution case final value?) 'distribution': value,
+        if (webhookResourceTypes case final value?)
+          'webhookResourceTypes': value,
+        if (webhookUrl case final value?) 'webhookUrl': value,
+        if (webhookEnabled case final value?) 'webhookEnabled': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (updatedAt case final value?) 'updatedAt': value,
+      };
 }
 
 class ConnectConnectorCreateDataRequestTypeLinear implements SdkJsonModel {
   /// Linear application ID.
   final String? appId;
+
   /// Linear application name.
   final String? appName;
+
   /// OAuth client ID assigned by Linear.
   final String clientId;
+
   /// Linear OAuth client secret.
   final String clientSecret;
+
   /// Linear webhook verification secret.
   final String? webhookSecret;
+
   /// OAuth scopes requested for Linear application tokens.
   final List<String>? appScopes;
+
   /// OAuth scopes requested for Linear user tokens.
   final List<String>? userScopes;
+
   /// Linear organization that owns the OAuth application.
-  final ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization? ownerOrganization;
+  final ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization?
+      ownerOrganization;
+
   /// Linear OAuth application metadata.
   final ConnectConnectorCreateDataRequestTypeLinearApplication? application;
+
   /// Additional provider metadata stored with the connector.
   final Map<String, dynamic>? extras;
 
@@ -251,7 +328,8 @@ class ConnectConnectorCreateDataRequestTypeLinear implements SdkJsonModel {
     String? webhookSecret,
     List<String>? appScopes,
     List<String>? userScopes,
-    ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization? ownerOrganization,
+    ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization?
+        ownerOrganization,
     ConnectConnectorCreateDataRequestTypeLinearApplication? application,
     Map<String, dynamic>? extras,
   }) get copyWith => _copyWith;
@@ -267,57 +345,90 @@ class ConnectConnectorCreateDataRequestTypeLinear implements SdkJsonModel {
     Object? ownerOrganization = sdkOmittedValue,
     Object? application = sdkOmittedValue,
     Object? extras = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeLinear(
-    appId: identical(appId, sdkOmittedValue) ? this.appId : appId as String?,
-    appName: identical(appName, sdkOmittedValue) ? this.appName : appName as String?,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    clientSecret: identical(clientSecret, sdkOmittedValue) ? this.clientSecret : clientSecret as String,
-    webhookSecret: identical(webhookSecret, sdkOmittedValue) ? this.webhookSecret : webhookSecret as String?,
-    appScopes: identical(appScopes, sdkOmittedValue) ? this.appScopes : appScopes as List<String>?,
-    userScopes: identical(userScopes, sdkOmittedValue) ? this.userScopes : userScopes as List<String>?,
-    ownerOrganization: identical(
-      ownerOrganization,
-      sdkOmittedValue,
-    ) ? this.ownerOrganization : ownerOrganization as ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization?,
-    application: identical(
-      application,
-      sdkOmittedValue,
-    ) ? this.application : application as ConnectConnectorCreateDataRequestTypeLinearApplication?,
-    extras: identical(extras, sdkOmittedValue) ? this.extras : extras as Map<String, dynamic>?,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeLinear(
+        appId:
+            identical(appId, sdkOmittedValue) ? this.appId : appId as String?,
+        appName: identical(appName, sdkOmittedValue)
+            ? this.appName
+            : appName as String?,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        clientSecret: identical(clientSecret, sdkOmittedValue)
+            ? this.clientSecret
+            : clientSecret as String,
+        webhookSecret: identical(webhookSecret, sdkOmittedValue)
+            ? this.webhookSecret
+            : webhookSecret as String?,
+        appScopes: identical(appScopes, sdkOmittedValue)
+            ? this.appScopes
+            : appScopes as List<String>?,
+        userScopes: identical(userScopes, sdkOmittedValue)
+            ? this.userScopes
+            : userScopes as List<String>?,
+        ownerOrganization: identical(
+          ownerOrganization,
+          sdkOmittedValue,
+        )
+            ? this.ownerOrganization
+            : ownerOrganization
+                as ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization?,
+        application: identical(
+          application,
+          sdkOmittedValue,
+        )
+            ? this.application
+            : application
+                as ConnectConnectorCreateDataRequestTypeLinearApplication?,
+        extras: identical(extras, sdkOmittedValue)
+            ? this.extras
+            : extras as Map<String, dynamic>?,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeLinear.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeLinear(
-    appId: json['appId'] as String?,
-    appName: json['appName'] as String?,
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    clientSecret: sdkRequired<String>(json['clientSecret'] as String?, 'clientSecret'),
-    webhookSecret: json['webhookSecret'] as String?,
-    appScopes: (json['appScopes'] as List?)?.map((e) => e as String).toList(),
-    userScopes: (json['userScopes'] as List?)?.map((e) => e as String).toList(),
-    ownerOrganization: json['ownerOrganization'] != null
-      ? ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization.fromJson(
-      json['ownerOrganization'] as Map<String, dynamic>
-    ) : null,
-    application: json['application'] != null ? ConnectConnectorCreateDataRequestTypeLinearApplication.fromJson(
-      json['application'] as Map<String, dynamic>
-    ) : null,
-    extras: json['extras'] == null ? null : json['extras'] as Map<String, dynamic>,
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeLinear.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeLinear(
+            appId: json['appId'] as String?,
+            appName: json['appName'] as String?,
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            clientSecret: sdkRequired<String>(
+                json['clientSecret'] as String?, 'clientSecret'),
+            webhookSecret: json['webhookSecret'] as String?,
+            appScopes:
+                (json['appScopes'] as List?)?.map((e) => e as String).toList(),
+            userScopes:
+                (json['userScopes'] as List?)?.map((e) => e as String).toList(),
+            ownerOrganization: json['ownerOrganization'] != null
+                ? ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization
+                    .fromJson(json['ownerOrganization'] as Map<String, dynamic>)
+                : null,
+            application: json['application'] != null
+                ? ConnectConnectorCreateDataRequestTypeLinearApplication
+                    .fromJson(json['application'] as Map<String, dynamic>)
+                : null,
+            extras: json['extras'] == null
+                ? null
+                : json['extras'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (appId case final value?) 'appId': value,
-    if (appName case final value?) 'appName': value,
-    'clientId': clientId,
-    'clientSecret': clientSecret,
-    if (webhookSecret case final value?) 'webhookSecret': value,
-    if (appScopes case final value?) 'appScopes': value,
-    if (userScopes case final value?) 'userScopes': value,
-    if (ownerOrganization case final value?) 'ownerOrganization': value.toJson(),
-    if (application case final value?) 'application': value.toJson(),
-    if (extras case final value?) 'extras': value,
-  };
+        if (appId case final value?) 'appId': value,
+        if (appName case final value?) 'appName': value,
+        'clientId': clientId,
+        'clientSecret': clientSecret,
+        if (webhookSecret case final value?) 'webhookSecret': value,
+        if (appScopes case final value?) 'appScopes': value,
+        if (userScopes case final value?) 'userScopes': value,
+        if (ownerOrganization case final value?)
+          'ownerOrganization': value.toJson(),
+        if (application case final value?) 'application': value.toJson(),
+        if (extras case final value?) 'extras': value,
+      };
 }
 
 class ConnectConnectorCreateDataRequestTypeLinq implements SdkJsonModel {
@@ -325,7 +436,8 @@ class ConnectConnectorCreateDataRequestTypeLinq implements SdkJsonModel {
   final String apiToken;
   final List<String>? phoneNumbers;
 
-  const ConnectConnectorCreateDataRequestTypeLinq({required this.apiToken, this.phoneNumbers});
+  const ConnectConnectorCreateDataRequestTypeLinq(
+      {required this.apiToken, this.phoneNumbers});
 
   ConnectConnectorCreateDataRequestTypeLinq Function({
     String apiToken,
@@ -335,29 +447,42 @@ class ConnectConnectorCreateDataRequestTypeLinq implements SdkJsonModel {
   ConnectConnectorCreateDataRequestTypeLinq _copyWith({
     Object? apiToken = sdkOmittedValue,
     Object? phoneNumbers = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeLinq(
-    apiToken: identical(apiToken, sdkOmittedValue) ? this.apiToken : apiToken as String,
-    phoneNumbers: identical(phoneNumbers, sdkOmittedValue) ? this.phoneNumbers : phoneNumbers as List<String>?,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeLinq(
+        apiToken: identical(apiToken, sdkOmittedValue)
+            ? this.apiToken
+            : apiToken as String,
+        phoneNumbers: identical(phoneNumbers, sdkOmittedValue)
+            ? this.phoneNumbers
+            : phoneNumbers as List<String>?,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeLinq.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeLinq(
-    apiToken: sdkRequired<String>(json['apiToken'] as String?, 'apiToken'),
-    phoneNumbers: (json['phoneNumbers'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeLinq.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeLinq(
+            apiToken:
+                sdkRequired<String>(json['apiToken'] as String?, 'apiToken'),
+            phoneNumbers: (json['phoneNumbers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apiToken': apiToken,
-    if (phoneNumbers case final value?) 'phoneNumbers': value,
-  };
+        'apiToken': apiToken,
+        if (phoneNumbers case final value?) 'phoneNumbers': value,
+      };
 }
 
 class ConnectConnectorCreateDataRequestTypeSalesforce implements SdkJsonModel {
   /// Salesforce connected app consumer key.
   final String consumerKey;
+
   /// Salesforce connected app consumer secret.
   final String consumerSecret;
+
   /// Salesforce login host, such as login.salesforce.com.
   final String loginHost;
 
@@ -377,32 +502,47 @@ class ConnectConnectorCreateDataRequestTypeSalesforce implements SdkJsonModel {
     Object? consumerKey = sdkOmittedValue,
     Object? consumerSecret = sdkOmittedValue,
     Object? loginHost = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeSalesforce(
-    consumerKey: identical(consumerKey, sdkOmittedValue) ? this.consumerKey : consumerKey as String,
-    consumerSecret: identical(consumerSecret, sdkOmittedValue) ? this.consumerSecret : consumerSecret as String,
-    loginHost: identical(loginHost, sdkOmittedValue) ? this.loginHost : loginHost as String,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeSalesforce(
+        consumerKey: identical(consumerKey, sdkOmittedValue)
+            ? this.consumerKey
+            : consumerKey as String,
+        consumerSecret: identical(consumerSecret, sdkOmittedValue)
+            ? this.consumerSecret
+            : consumerSecret as String,
+        loginHost: identical(loginHost, sdkOmittedValue)
+            ? this.loginHost
+            : loginHost as String,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeSalesforce.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeSalesforce(
-    consumerKey: sdkRequired<String>(json['consumerKey'] as String?, 'consumerKey'),
-    consumerSecret: sdkRequired<String>(json['consumerSecret'] as String?, 'consumerSecret'),
-    loginHost: sdkRequired<String>(json['loginHost'] as String?, 'loginHost'),
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeSalesforce.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeSalesforce(
+            consumerKey: sdkRequired<String>(
+                json['consumerKey'] as String?, 'consumerKey'),
+            consumerSecret: sdkRequired<String>(
+                json['consumerSecret'] as String?, 'consumerSecret'),
+            loginHost:
+                sdkRequired<String>(json['loginHost'] as String?, 'loginHost'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'consumerKey': consumerKey,
-    'consumerSecret': consumerSecret,
-    'loginHost': loginHost,
-  };
+        'consumerKey': consumerKey,
+        'consumerSecret': consumerSecret,
+        'loginHost': loginHost,
+      };
 }
 
 class ConnectConnectorCreateDataRequestTypeSendblue implements SdkJsonModel {
   /// Sendblue API key id (`sb-api-key-id`).
   final String apiKeyId;
+
   /// Sendblue API secret key (`sb-api-secret-key`).
   final String apiSecretKey;
+
   /// E.164 Sendblue lines this connector sends and receives on. Used as the connector's display name, and the only
   /// lines its webhooks are registered for; an empty array clears them, which also removes the webhook subscription.
   final List<String>? phoneNumbers;
@@ -423,23 +563,37 @@ class ConnectConnectorCreateDataRequestTypeSendblue implements SdkJsonModel {
     Object? apiKeyId = sdkOmittedValue,
     Object? apiSecretKey = sdkOmittedValue,
     Object? phoneNumbers = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataRequestTypeSendblue(
-    apiKeyId: identical(apiKeyId, sdkOmittedValue) ? this.apiKeyId : apiKeyId as String,
-    apiSecretKey: identical(apiSecretKey, sdkOmittedValue) ? this.apiSecretKey : apiSecretKey as String,
-    phoneNumbers: identical(phoneNumbers, sdkOmittedValue) ? this.phoneNumbers : phoneNumbers as List<String>?,
-  );
+  }) =>
+      ConnectConnectorCreateDataRequestTypeSendblue(
+        apiKeyId: identical(apiKeyId, sdkOmittedValue)
+            ? this.apiKeyId
+            : apiKeyId as String,
+        apiSecretKey: identical(apiSecretKey, sdkOmittedValue)
+            ? this.apiSecretKey
+            : apiSecretKey as String,
+        phoneNumbers: identical(phoneNumbers, sdkOmittedValue)
+            ? this.phoneNumbers
+            : phoneNumbers as List<String>?,
+      );
 
-  factory ConnectConnectorCreateDataRequestTypeSendblue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataRequestTypeSendblue(
-    apiKeyId: sdkRequired<String>(json['apiKeyId'] as String?, 'apiKeyId'),
-    apiSecretKey: sdkRequired<String>(json['apiSecretKey'] as String?, 'apiSecretKey'),
-    phoneNumbers: (json['phoneNumbers'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ConnectConnectorCreateDataRequestTypeSendblue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataRequestTypeSendblue(
+            apiKeyId:
+                sdkRequired<String>(json['apiKeyId'] as String?, 'apiKeyId'),
+            apiSecretKey: sdkRequired<String>(
+                json['apiSecretKey'] as String?, 'apiSecretKey'),
+            phoneNumbers: (json['phoneNumbers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apiKeyId': apiKeyId,
-    'apiSecretKey': apiSecretKey,
-    if (phoneNumbers case final value?) 'phoneNumbers': value,
-  };
+        'apiKeyId': apiKeyId,
+        'apiSecretKey': apiSecretKey,
+        if (phoneNumbers case final value?) 'phoneNumbers': value,
+      };
 }

@@ -8,12 +8,16 @@ part of 'user.dart';
 class UserEventPayloadWithOnlyProjectProject implements SdkJsonModel {
   /// Optional `string` value serialized in the `id` wire field.
   final String? id;
+
   /// Optional `string` value serialized in the `invitedUserId` wire field.
   final String? invitedUserId;
+
   /// Required `string` value serialized in the `invitedUserName` wire field.
   final String invitedUserName;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Required enumerated value serialized in the `role` wire field.
   final UserEventPayloadWithOnlyProjectProjectRole role;
 
@@ -39,34 +43,48 @@ class UserEventPayloadWithOnlyProjectProject implements SdkJsonModel {
     Object? invitedUserName = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? role = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    invitedUserId: identical(invitedUserId, sdkOmittedValue) ? this.invitedUserId : invitedUserId as String?,
-    invitedUserName: identical(invitedUserName, sdkOmittedValue) ? this.invitedUserName : invitedUserName as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as UserEventPayloadWithOnlyProjectProjectRole,
-  );
+  }) =>
+      UserEventPayloadWithOnlyProjectProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        invitedUserId: identical(invitedUserId, sdkOmittedValue)
+            ? this.invitedUserId
+            : invitedUserId as String?,
+        invitedUserName: identical(invitedUserName, sdkOmittedValue)
+            ? this.invitedUserName
+            : invitedUserName as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as UserEventPayloadWithOnlyProjectProjectRole,
+      );
 
-  factory UserEventPayloadWithOnlyProjectProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectProject(
-    id: json['id'] as String?,
-    invitedUserId: json['invitedUserId'] as String?,
-    invitedUserName: sdkRequired<String>(json['invitedUserName'] as String?, 'invitedUserName'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    role: sdkRequired<UserEventPayloadWithOnlyProjectProjectRole>(
-      json['role'] != null ? UserEventPayloadWithOnlyProjectProjectRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectProject(
+            id: json['id'] as String?,
+            invitedUserId: json['invitedUserId'] as String?,
+            invitedUserName: sdkRequired<String>(
+                json['invitedUserName'] as String?, 'invitedUserName'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            role: sdkRequired<UserEventPayloadWithOnlyProjectProjectRole>(
+              json['role'] != null
+                  ? UserEventPayloadWithOnlyProjectProjectRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (id case final value?) 'id': value,
-    if (invitedUserId case final value?) 'invitedUserId': value,
-    'invitedUserName': invitedUserName,
-    'name': name,
-    'role': role.toJson(),
-  };
+        if (id case final value?) 'id': value,
+        if (invitedUserId case final value?) 'invitedUserId': value,
+        'invitedUserName': invitedUserName,
+        'name': name,
+        'role': role.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -76,68 +94,88 @@ class UserEventPayloadWithOnlyProject implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyProject({required this.project});
 
-  UserEventPayloadWithOnlyProject Function({UserEventPayloadWithOnlyProjectProject project}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyProject Function(
+          {UserEventPayloadWithOnlyProjectProject project})
+      get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyProject _copyWith({Object? project = sdkOmittedValue}) => UserEventPayloadWithOnlyProject(
-    project: identical(project, sdkOmittedValue) ? this.project : project as UserEventPayloadWithOnlyProjectProject,
-  );
+  UserEventPayloadWithOnlyProject _copyWith(
+          {Object? project = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyProject(
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as UserEventPayloadWithOnlyProjectProject,
+      );
 
   factory UserEventPayloadWithOnlyProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProject(
-    project: sdkRequired<UserEventPayloadWithOnlyProjectProject>(
-      json['project'] != null
-        ? UserEventPayloadWithOnlyProjectProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProject(
+            project: sdkRequired<UserEventPayloadWithOnlyProjectProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithOnlyProjectProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'project': project.toJson(),
-  };
+        'project': project.toJson(),
+      };
 }
 
 /// Required object value serialized in the `project` wire field.
 class UserEventPayloadWithRemovedMembershipProject implements SdkJsonModel {
   /// Optional `string` value serialized in the `id` wire field.
   final String? id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
-  const UserEventPayloadWithRemovedMembershipProject({this.id, required this.name});
+  const UserEventPayloadWithRemovedMembershipProject(
+      {this.id, required this.name});
 
-  UserEventPayloadWithRemovedMembershipProject Function({String? id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithRemovedMembershipProject Function(
+      {String? id, String name}) get copyWith => _copyWith;
 
   UserEventPayloadWithRemovedMembershipProject _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithRemovedMembershipProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithRemovedMembershipProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithRemovedMembershipProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRemovedMembershipProject(
-    id: json['id'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithRemovedMembershipProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRemovedMembershipProject(
+            id: json['id'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (id case final value?) 'id': value,
-    'name': name,
-  };
+        if (id case final value?) 'id': value,
+        'name': name,
+      };
 }
 
 /// Required object value serialized in the `removedMembership` wire field.
-class UserEventPayloadWithRemovedMembershipRemovedMembership implements SdkJsonModel {
+class UserEventPayloadWithRemovedMembershipRemovedMembership
+    implements SdkJsonModel {
   /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
+
   /// Required enumerated value serialized in the `role` wire field.
   final UserEventPayloadWithRemovedMembershipRemovedMembershipRole role;
+
   /// Required `string` value serialized in the `uid` wire field.
   final String uid;
+
   /// Optional `string` value serialized in the `username` wire field.
   final String? username;
 
@@ -160,46 +198,63 @@ class UserEventPayloadWithRemovedMembershipRemovedMembership implements SdkJsonM
     Object? role = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithRemovedMembershipRemovedMembership(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    role: identical(
-      role,
-      sdkOmittedValue,
-    ) ? this.role : role as UserEventPayloadWithRemovedMembershipRemovedMembershipRole,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithRemovedMembershipRemovedMembership(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        role: identical(
+          role,
+          sdkOmittedValue,
+        )
+            ? this.role
+            : role
+                as UserEventPayloadWithRemovedMembershipRemovedMembershipRole,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithRemovedMembershipRemovedMembership.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRemovedMembershipRemovedMembership(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    role: sdkRequired<UserEventPayloadWithRemovedMembershipRemovedMembershipRole>(
-      json['role'] != null
-        ? UserEventPayloadWithRemovedMembershipRemovedMembershipRole.fromJson(json['role'] as String)
-        : null,
-      'role',
-    ),
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithRemovedMembershipRemovedMembership.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRemovedMembershipRemovedMembership(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            role: sdkRequired<
+                UserEventPayloadWithRemovedMembershipRemovedMembershipRole>(
+              json['role'] != null
+                  ? UserEventPayloadWithRemovedMembershipRemovedMembershipRole
+                      .fromJson(json['role'] as String)
+                  : null,
+              'role',
+            ),
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'role': role.toJson(),
-    'uid': uid,
-    if (username case final value?) 'username': value,
-  };
+        'createdAt': createdAt,
+        'role': role.toJson(),
+        'uid': uid,
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithRemovedMembership implements SdkJsonModel {
   /// Required object value serialized in the `project` wire field.
   final UserEventPayloadWithRemovedMembershipProject project;
-  /// Required object value serialized in the `removedMembership` wire field.
-  final UserEventPayloadWithRemovedMembershipRemovedMembership removedMembership;
 
-  const UserEventPayloadWithRemovedMembership({required this.project, required this.removedMembership});
+  /// Required object value serialized in the `removedMembership` wire field.
+  final UserEventPayloadWithRemovedMembershipRemovedMembership
+      removedMembership;
+
+  const UserEventPayloadWithRemovedMembership(
+      {required this.project, required this.removedMembership});
 
   UserEventPayloadWithRemovedMembership Function({
     UserEventPayloadWithRemovedMembershipProject project,
@@ -209,82 +264,110 @@ class UserEventPayloadWithRemovedMembership implements SdkJsonModel {
   UserEventPayloadWithRemovedMembership _copyWith({
     Object? project = sdkOmittedValue,
     Object? removedMembership = sdkOmittedValue,
-  }) => UserEventPayloadWithRemovedMembership(
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as UserEventPayloadWithRemovedMembershipProject,
-    removedMembership: identical(
-      removedMembership,
-      sdkOmittedValue,
-    ) ? this.removedMembership : removedMembership as UserEventPayloadWithRemovedMembershipRemovedMembership,
-  );
+  }) =>
+      UserEventPayloadWithRemovedMembership(
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project as UserEventPayloadWithRemovedMembershipProject,
+        removedMembership: identical(
+          removedMembership,
+          sdkOmittedValue,
+        )
+            ? this.removedMembership
+            : removedMembership
+                as UserEventPayloadWithRemovedMembershipRemovedMembership,
+      );
 
-  factory UserEventPayloadWithRemovedMembership.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRemovedMembership(
-    project: sdkRequired<UserEventPayloadWithRemovedMembershipProject>(
-      json['project'] != null
-        ? UserEventPayloadWithRemovedMembershipProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-    removedMembership: sdkRequired<UserEventPayloadWithRemovedMembershipRemovedMembership>(
-      json['removedMembership'] != null ? UserEventPayloadWithRemovedMembershipRemovedMembership.fromJson(
-        json['removedMembership'] as Map<String, dynamic>
-      ) : null,
-      'removedMembership',
-    ),
-  ), json);
+  factory UserEventPayloadWithRemovedMembership.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRemovedMembership(
+            project: sdkRequired<UserEventPayloadWithRemovedMembershipProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithRemovedMembershipProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+            removedMembership: sdkRequired<
+                UserEventPayloadWithRemovedMembershipRemovedMembership>(
+              json['removedMembership'] != null
+                  ? UserEventPayloadWithRemovedMembershipRemovedMembership
+                      .fromJson(
+                          json['removedMembership'] as Map<String, dynamic>)
+                  : null,
+              'removedMembership',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'project': project.toJson(),
-    'removedMembership': removedMembership.toJson(),
-  };
+        'project': project.toJson(),
+        'removedMembership': removedMembership.toJson(),
+      };
 }
 
 /// Required object value serialized in the `project` wire field.
-class UserEventPayloadWithProjectMembershipPreviousRoleProject implements SdkJsonModel {
+class UserEventPayloadWithProjectMembershipPreviousRoleProject
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
-  const UserEventPayloadWithProjectMembershipPreviousRoleProject({required this.id, required this.name});
+  const UserEventPayloadWithProjectMembershipPreviousRoleProject(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithProjectMembershipPreviousRoleProject Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithProjectMembershipPreviousRoleProject Function(
+      {String id, String name}) get copyWith => _copyWith;
 
   UserEventPayloadWithProjectMembershipPreviousRoleProject _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithProjectMembershipPreviousRoleProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithProjectMembershipPreviousRoleProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithProjectMembershipPreviousRoleProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithProjectMembershipPreviousRoleProject(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithProjectMembershipPreviousRoleProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithProjectMembershipPreviousRoleProject(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// Required object value serialized in the `projectMembership` wire field.
-class UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership implements SdkJsonModel {
+class UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership
+    implements SdkJsonModel {
   /// Optional `number` value serialized in the `createdAt` wire field.
   final double? createdAt;
+
   /// Optional enumerated value serialized in the `role` wire field.
-  final UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole? role;
+  final UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole?
+      role;
+
   /// Optional `string` value serialized in the `uid` wire field.
   final String? uid;
+
   /// Optional enumerated value serialized in the `previousRole` wire field.
-  final UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole? previousRole;
+  final UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole?
+      previousRole;
+
   /// Optional `string` value serialized in the `username` wire field.
   final String? username;
 
@@ -298,9 +381,11 @@ class UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership impleme
 
   UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership Function({
     double? createdAt,
-    UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole? role,
+    UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole?
+        role,
     String? uid,
-    UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole? previousRole,
+    UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole?
+        previousRole,
     String? username,
   }) get copyWith => _copyWith;
 
@@ -310,94 +395,126 @@ class UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership impleme
     Object? uid = sdkOmittedValue,
     Object? previousRole = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    role: identical(
-      role,
-      sdkOmittedValue,
-    ) ? this.role : role as UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-    previousRole: identical(
-      previousRole,
-      sdkOmittedValue,
-    )
-      ? this.previousRole
-      : previousRole as UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        role: identical(
+          role,
+          sdkOmittedValue,
+        )
+            ? this.role
+            : role
+                as UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+        previousRole: identical(
+          previousRole,
+          sdkOmittedValue,
+        )
+            ? this.previousRole
+            : previousRole
+                as UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    role: json['role'] != null
-      ? UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole.fromJson(json['role'] as String)
-      : null,
-    uid: json['uid'] as String?,
-    previousRole: json['previousRole'] != null
-      ? UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole.fromJson(json['previousRole'] as String)
-      : null,
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            role: json['role'] != null
+                ? UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipRole
+                    .fromJson(json['role'] as String)
+                : null,
+            uid: json['uid'] as String?,
+            previousRole: json['previousRole'] != null
+                ? UserEventPayloadWithProjectMembershipPreviousRoleProjectMembershipPreviousRole
+                    .fromJson(json['previousRole'] as String)
+                : null,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    if (role case final value?) 'role': value.toJson(),
-    if (uid case final value?) 'uid': value,
-    if (previousRole case final value?) 'previousRole': value.toJson(),
-    if (username case final value?) 'username': value,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        if (role case final value?) 'role': value.toJson(),
+        if (uid case final value?) 'uid': value,
+        if (previousRole case final value?) 'previousRole': value.toJson(),
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithProjectMembershipPreviousRole implements SdkJsonModel {
+class UserEventPayloadWithProjectMembershipPreviousRole
+    implements SdkJsonModel {
   /// Required object value serialized in the `project` wire field.
   final UserEventPayloadWithProjectMembershipPreviousRoleProject project;
-  /// Required object value serialized in the `projectMembership` wire field.
-  final UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership projectMembership;
 
-  const UserEventPayloadWithProjectMembershipPreviousRole({required this.project, required this.projectMembership});
+  /// Required object value serialized in the `projectMembership` wire field.
+  final UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership
+      projectMembership;
+
+  const UserEventPayloadWithProjectMembershipPreviousRole(
+      {required this.project, required this.projectMembership});
 
   UserEventPayloadWithProjectMembershipPreviousRole Function({
     UserEventPayloadWithProjectMembershipPreviousRoleProject project,
-    UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership projectMembership,
+    UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership
+        projectMembership,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithProjectMembershipPreviousRole _copyWith({
     Object? project = sdkOmittedValue,
     Object? projectMembership = sdkOmittedValue,
-  }) => UserEventPayloadWithProjectMembershipPreviousRole(
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as UserEventPayloadWithProjectMembershipPreviousRoleProject,
-    projectMembership: identical(
-      projectMembership,
-      sdkOmittedValue,
-    )
-      ? this.projectMembership
-      : projectMembership as UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership,
-  );
+  }) =>
+      UserEventPayloadWithProjectMembershipPreviousRole(
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project
+                as UserEventPayloadWithProjectMembershipPreviousRoleProject,
+        projectMembership: identical(
+          projectMembership,
+          sdkOmittedValue,
+        )
+            ? this.projectMembership
+            : projectMembership
+                as UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership,
+      );
 
-  factory UserEventPayloadWithProjectMembershipPreviousRole.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithProjectMembershipPreviousRole(
-    project: sdkRequired<UserEventPayloadWithProjectMembershipPreviousRoleProject>(
-      json['project'] != null
-        ? UserEventPayloadWithProjectMembershipPreviousRoleProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-    projectMembership: sdkRequired<UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership>(
-      json['projectMembership'] != null ? UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership.fromJson(
-        json['projectMembership'] as Map<String, dynamic>
-      ) : null,
-      'projectMembership',
-    ),
-  ), json);
+  factory UserEventPayloadWithProjectMembershipPreviousRole.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithProjectMembershipPreviousRole(
+            project: sdkRequired<
+                UserEventPayloadWithProjectMembershipPreviousRoleProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithProjectMembershipPreviousRoleProject
+                      .fromJson(json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+            projectMembership: sdkRequired<
+                UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership>(
+              json['projectMembership'] != null
+                  ? UserEventPayloadWithProjectMembershipPreviousRoleProjectMembership
+                      .fromJson(
+                          json['projectMembership'] as Map<String, dynamic>)
+                  : null,
+              'projectMembership',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'project': project.toJson(),
-    'projectMembership': projectMembership.toJson(),
-  };
+        'project': project.toJson(),
+        'projectMembership': projectMembership.toJson(),
+      };
 }

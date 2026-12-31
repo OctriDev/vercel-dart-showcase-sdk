@@ -8,25 +8,31 @@ sealed class PutFirewallConfigResponseActiveLogHeaders extends SdkUnion {
   const PutFirewallConfigResponseActiveLogHeaders();
   factory PutFirewallConfigResponseActiveLogHeaders.fromJson(Object? json) {
     if (json is List) {
-      return PutFirewallConfigResponseActiveLogHeadersList(json.map((item) => item as String).toList());
+      return PutFirewallConfigResponseActiveLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return PutFirewallConfigResponseActiveLogHeadersPresetModel(
-        PutFirewallConfigResponseActiveLogHeadersPreset.fromJson(json as String)
-      );
+          PutFirewallConfigResponseActiveLogHeadersPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for PutFirewallConfigResponseActiveLogHeaders");
+    throw FormatException(
+        "No variant matched for PutFirewallConfigResponseActiveLogHeaders");
   }
 }
 
-final class PutFirewallConfigResponseActiveLogHeadersList extends PutFirewallConfigResponseActiveLogHeaders {
+final class PutFirewallConfigResponseActiveLogHeadersList
+    extends PutFirewallConfigResponseActiveLogHeaders {
   final List<String> value;
   const PutFirewallConfigResponseActiveLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class PutFirewallConfigResponseActiveLogHeadersPresetModel extends PutFirewallConfigResponseActiveLogHeaders {
+final class PutFirewallConfigResponseActiveLogHeadersPresetModel
+    extends PutFirewallConfigResponseActiveLogHeaders {
   final PutFirewallConfigResponseActiveLogHeadersPreset value;
   const PutFirewallConfigResponseActiveLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

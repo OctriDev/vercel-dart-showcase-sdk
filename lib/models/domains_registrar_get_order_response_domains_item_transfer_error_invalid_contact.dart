@@ -4,11 +4,13 @@
 part of 'domains_registrar_get.dart';
 
 // domains_registrar_get domain models
-class GetOrderResponseDomainsItemTransferErrorInvalidContact implements SdkJsonModel {
+class GetOrderResponseDomainsItemTransferErrorInvalidContact
+    implements SdkJsonModel {
   final GetOrderResponseDomainsItemTransferErrorInvalidContactCode code;
   final GetOrderResponseDomainsItemTransferErrorInvalidContactDetails details;
 
-  const GetOrderResponseDomainsItemTransferErrorInvalidContact({required this.code, required this.details});
+  const GetOrderResponseDomainsItemTransferErrorInvalidContact(
+      {required this.code, required this.details});
 
   GetOrderResponseDomainsItemTransferErrorInvalidContact Function({
     GetOrderResponseDomainsItemTransferErrorInvalidContactCode code,
@@ -18,45 +20,61 @@ class GetOrderResponseDomainsItemTransferErrorInvalidContact implements SdkJsonM
   GetOrderResponseDomainsItemTransferErrorInvalidContact _copyWith({
     Object? code = sdkOmittedValue,
     Object? details = sdkOmittedValue,
-  }) => GetOrderResponseDomainsItemTransferErrorInvalidContact(
-    code: identical(
-      code,
-      sdkOmittedValue,
-    ) ? this.code : code as GetOrderResponseDomainsItemTransferErrorInvalidContactCode,
-    details: identical(
-      details,
-      sdkOmittedValue,
-    ) ? this.details : details as GetOrderResponseDomainsItemTransferErrorInvalidContactDetails,
-  );
+  }) =>
+      GetOrderResponseDomainsItemTransferErrorInvalidContact(
+        code: identical(
+          code,
+          sdkOmittedValue,
+        )
+            ? this.code
+            : code
+                as GetOrderResponseDomainsItemTransferErrorInvalidContactCode,
+        details: identical(
+          details,
+          sdkOmittedValue,
+        )
+            ? this.details
+            : details
+                as GetOrderResponseDomainsItemTransferErrorInvalidContactDetails,
+      );
 
-  factory GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseDomainsItemTransferErrorInvalidContact(
-    code: sdkRequired<GetOrderResponseDomainsItemTransferErrorInvalidContactCode>(
-      json['code'] != null
-        ? GetOrderResponseDomainsItemTransferErrorInvalidContactCode.fromJson(json['code'] as String)
-        : null,
-      'code',
-    ),
-    details: sdkRequired<GetOrderResponseDomainsItemTransferErrorInvalidContactDetails>(
-      json['details'] != null
-        ? GetOrderResponseDomainsItemTransferErrorInvalidContactDetails.fromJson(json['details'] as Map<String, dynamic>)
-        : null,
-      'details',
-    ),
-  ), json);
+  factory GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseDomainsItemTransferErrorInvalidContact(
+            code: sdkRequired<
+                GetOrderResponseDomainsItemTransferErrorInvalidContactCode>(
+              json['code'] != null
+                  ? GetOrderResponseDomainsItemTransferErrorInvalidContactCode
+                      .fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            details: sdkRequired<
+                GetOrderResponseDomainsItemTransferErrorInvalidContactDetails>(
+              json['details'] != null
+                  ? GetOrderResponseDomainsItemTransferErrorInvalidContactDetails
+                      .fromJson(json['details'] as Map<String, dynamic>)
+                  : null,
+              'details',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-    'details': details.toJson(),
-  };
+        'code': code.toJson(),
+        'details': details.toJson(),
+      };
 }
 
-class GetOrderResponseDomainsItemTransferErrorWithStringCode implements SdkJsonModel {
+class GetOrderResponseDomainsItemTransferErrorWithStringCode
+    implements SdkJsonModel {
   final String code;
   final dynamic details;
 
-  const GetOrderResponseDomainsItemTransferErrorWithStringCode({required this.code, this.details});
+  const GetOrderResponseDomainsItemTransferErrorWithStringCode(
+      {required this.code, this.details});
 
   GetOrderResponseDomainsItemTransferErrorWithStringCode Function({
     String code,
@@ -66,22 +84,28 @@ class GetOrderResponseDomainsItemTransferErrorWithStringCode implements SdkJsonM
   GetOrderResponseDomainsItemTransferErrorWithStringCode _copyWith({
     Object? code = sdkOmittedValue,
     Object? details = sdkOmittedValue,
-  }) => GetOrderResponseDomainsItemTransferErrorWithStringCode(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    details: identical(details, sdkOmittedValue) ? this.details : details as dynamic,
-  );
+  }) =>
+      GetOrderResponseDomainsItemTransferErrorWithStringCode(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as dynamic,
+      );
 
-  factory GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseDomainsItemTransferErrorWithStringCode(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    details: json['details'],
-  ), json);
+  factory GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseDomainsItemTransferErrorWithStringCode(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            details: json['details'],
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    if (details case final value?) 'details': value,
-  };
+        'code': code,
+        if (details case final value?) 'details': value,
+      };
 }
 
 sealed class GetOrderResponseDomainsItemTransferError extends SdkUnion {
@@ -89,200 +113,251 @@ sealed class GetOrderResponseDomainsItemTransferError extends SdkUnion {
   factory GetOrderResponseDomainsItemTransferError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel(value);
+          return GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel(value);
+          return GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorClientTransferProhibited.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorClientTransferProhibited
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorClientProhibited(value);
+          return GetOrderResponseDomainsItemTransferErrorClientProhibited(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorIncorrectAuthCode.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorIncorrectAuthCode.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel(value);
+          return GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequired.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequired
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel(value);
+          return GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetOrderResponseDomainsItemTransferErrorCannotInUntil(value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorAccountTransferRequired.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorAccountTransferRequired
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetOrderResponseDomainsItemTransferErrorAccountRequired(value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorPriceChange.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorPriceChange.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorPriceChangeModel(value);
+          return GetOrderResponseDomainsItemTransferErrorPriceChangeModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorUnavailableLegal.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorUnavailableLegal.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel(value);
+          return GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorInvalidContactModel(value);
+          return GetOrderResponseDomainsItemTransferErrorInvalidContactModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(json);
+        final value =
+            GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorWithStringCodeModel(value);
+          return GetOrderResponseDomainsItemTransferErrorWithStringCodeModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel(
-        GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel(
-        GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorClientProhibited(
-        GetOrderResponseDomainsItemTransferErrorClientTransferProhibited.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorClientTransferProhibited
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel(
-        GetOrderResponseDomainsItemTransferErrorIncorrectAuthCode.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorIncorrectAuthCode.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel(
-        GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequired.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequired.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorCannotInUntil(
-        GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorAccountRequired(
-        GetOrderResponseDomainsItemTransferErrorAccountTransferRequired.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorAccountTransferRequired
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorPriceChangeModel(
-        GetOrderResponseDomainsItemTransferErrorPriceChange.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorPriceChange.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel(
-        GetOrderResponseDomainsItemTransferErrorUnavailableLegal.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorUnavailableLegal.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorInvalidContactModel(
-        GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetOrderResponseDomainsItemTransferErrorWithStringCodeModel(
-        GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(json as Map<String, dynamic>)
-      );
+          GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetOrderResponseDomainsItemTransferError");
+    throw FormatException(
+        "No variant matched for GetOrderResponseDomainsItemTransferError");
   }
 }
 
 final class GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel
-  extends GetOrderResponseDomainsItemTransferError {
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode value;
-  const GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel
-  extends GetOrderResponseDomainsItemTransferError {
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode value;
-  const GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemTransferErrorClientProhibited extends GetOrderResponseDomainsItemTransferError {
+final class GetOrderResponseDomainsItemTransferErrorClientProhibited
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorClientTransferProhibited value;
   const GetOrderResponseDomainsItemTransferErrorClientProhibited(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel
-  extends GetOrderResponseDomainsItemTransferError {
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorIncorrectAuthCode value;
-  const GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel
-  extends GetOrderResponseDomainsItemTransferError {
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequired value;
-  const GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemTransferErrorCannotInUntil extends GetOrderResponseDomainsItemTransferError {
+final class GetOrderResponseDomainsItemTransferErrorCannotInUntil
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil value;
   const GetOrderResponseDomainsItemTransferErrorCannotInUntil(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemTransferErrorAccountRequired extends GetOrderResponseDomainsItemTransferError {
+final class GetOrderResponseDomainsItemTransferErrorAccountRequired
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorAccountTransferRequired value;
   const GetOrderResponseDomainsItemTransferErrorAccountRequired(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemTransferErrorPriceChangeModel extends GetOrderResponseDomainsItemTransferError {
+final class GetOrderResponseDomainsItemTransferErrorPriceChangeModel
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorPriceChange value;
   const GetOrderResponseDomainsItemTransferErrorPriceChangeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel
-  extends GetOrderResponseDomainsItemTransferError {
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorUnavailableLegal value;
-  const GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemTransferErrorInvalidContactModel
-  extends GetOrderResponseDomainsItemTransferError {
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorInvalidContact value;
   const GetOrderResponseDomainsItemTransferErrorInvalidContactModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemTransferErrorWithStringCodeModel
-  extends GetOrderResponseDomainsItemTransferError {
+    extends GetOrderResponseDomainsItemTransferError {
   final GetOrderResponseDomainsItemTransferErrorWithStringCode value;
   const GetOrderResponseDomainsItemTransferErrorWithStringCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

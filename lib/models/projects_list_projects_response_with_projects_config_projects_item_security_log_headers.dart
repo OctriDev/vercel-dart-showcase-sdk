@@ -4,35 +4,40 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersPresetModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersPreset.fromJson(json as String)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersList
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders {
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders {
   final List<String> value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersPresetModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersPreset value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersPreset
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

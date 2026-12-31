@@ -6,16 +6,22 @@ part of 'inline.dart';
 // Inline operation models
 class UploadProjectAvatarResponseLatestDeploymentsItem implements SdkJsonModel {
   final List<String>? alias;
-  final UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned? aliasAssigned;
+  final UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned?
+      aliasAssigned;
   final UploadProjectAvatarResponseLatestDeploymentsItemAliasError? aliasError;
   final String? aliasFinal;
   final List<String>? automaticAliases;
-  final UploadProjectAvatarResponseLatestDeploymentsItemBranchMatcher? branchMatcher;
+  final UploadProjectAvatarResponseLatestDeploymentsItemBranchMatcher?
+      branchMatcher;
   final double? buildingAt;
-  final List<UploadProjectAvatarResponseLatestDeploymentsItemBuildsItem>? builds;
-  final UploadProjectAvatarResponseLatestDeploymentsItemChecksConclusion? checksConclusion;
-  final UploadProjectAvatarResponseLatestDeploymentsItemChecksState? checksState;
-  final UploadProjectAvatarResponseLatestDeploymentsItemConnectBuildsEnabled? connectBuildsEnabled;
+  final List<UploadProjectAvatarResponseLatestDeploymentsItemBuildsItem>?
+      builds;
+  final UploadProjectAvatarResponseLatestDeploymentsItemChecksConclusion?
+      checksConclusion;
+  final UploadProjectAvatarResponseLatestDeploymentsItemChecksState?
+      checksState;
+  final UploadProjectAvatarResponseLatestDeploymentsItemConnectBuildsEnabled?
+      connectBuildsEnabled;
   final String? connectConfigurationId;
   final double createdAt;
   final String createdIn;
@@ -27,19 +33,24 @@ class UploadProjectAvatarResponseLatestDeploymentsItem implements SdkJsonModel {
   final Map<String, String>? meta;
   final String? monorepoManager;
   final String name;
-  final UploadProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims? oidcTokenClaims;
+  final UploadProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims?
+      oidcTokenClaims;
   final UploadProjectAvatarResponseLatestDeploymentsItemPlan plan;
+
   /// Whether or not preview comments are enabled for the deployment
-  final UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled? previewCommentsEnabled;
+  final UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled?
+      previewCommentsEnabled;
   final UploadProjectAvatarResponseLatestDeploymentsItemPrivate private;
   final double? readyAt;
   final UploadProjectAvatarResponseLatestDeploymentsItemReadyState readyState;
-  final UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate? readySubstate;
+  final UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate?
+      readySubstate;
   final double? requestedAt;
   final String? target;
   final String? teamId;
   final UploadProjectAvatarResponseLatestDeploymentsItemType type;
   final String url;
+
   /// Present for user creators; omitted for app/integration/system creators.
   final String? userId;
   final UploadProjectAvatarResponseLatestDeploymentsItemWithCache? withCache;
@@ -85,16 +96,20 @@ class UploadProjectAvatarResponseLatestDeploymentsItem implements SdkJsonModel {
 
   UploadProjectAvatarResponseLatestDeploymentsItem Function({
     List<String>? alias,
-    UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned? aliasAssigned,
+    UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned?
+        aliasAssigned,
     UploadProjectAvatarResponseLatestDeploymentsItemAliasError? aliasError,
     String? aliasFinal,
     List<String>? automaticAliases,
-    UploadProjectAvatarResponseLatestDeploymentsItemBranchMatcher? branchMatcher,
+    UploadProjectAvatarResponseLatestDeploymentsItemBranchMatcher?
+        branchMatcher,
     double? buildingAt,
     List<UploadProjectAvatarResponseLatestDeploymentsItemBuildsItem>? builds,
-    UploadProjectAvatarResponseLatestDeploymentsItemChecksConclusion? checksConclusion,
+    UploadProjectAvatarResponseLatestDeploymentsItemChecksConclusion?
+        checksConclusion,
     UploadProjectAvatarResponseLatestDeploymentsItemChecksState? checksState,
-    UploadProjectAvatarResponseLatestDeploymentsItemConnectBuildsEnabled? connectBuildsEnabled,
+    UploadProjectAvatarResponseLatestDeploymentsItemConnectBuildsEnabled?
+        connectBuildsEnabled,
     String? connectConfigurationId,
     double createdAt,
     String createdIn,
@@ -106,13 +121,16 @@ class UploadProjectAvatarResponseLatestDeploymentsItem implements SdkJsonModel {
     Map<String, String>? meta,
     String? monorepoManager,
     String name,
-    UploadProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims? oidcTokenClaims,
+    UploadProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims?
+        oidcTokenClaims,
     UploadProjectAvatarResponseLatestDeploymentsItemPlan plan,
-    UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled? previewCommentsEnabled,
+    UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled?
+        previewCommentsEnabled,
     UploadProjectAvatarResponseLatestDeploymentsItemPrivate private,
     double? readyAt,
     UploadProjectAvatarResponseLatestDeploymentsItemReadyState readyState,
-    UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate? readySubstate,
+    UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate?
+        readySubstate,
     double? requestedAt,
     String? target,
     String? teamId,
@@ -159,241 +177,355 @@ class UploadProjectAvatarResponseLatestDeploymentsItem implements SdkJsonModel {
     Object? url = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? withCache = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseLatestDeploymentsItem(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    aliasAssigned: identical(
-      aliasAssigned,
-      sdkOmittedValue,
-    ) ? this.aliasAssigned : aliasAssigned as UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned?,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as UploadProjectAvatarResponseLatestDeploymentsItemAliasError?,
-    aliasFinal: identical(aliasFinal, sdkOmittedValue) ? this.aliasFinal : aliasFinal as String?,
-    automaticAliases: identical(
-      automaticAliases,
-      sdkOmittedValue,
-    ) ? this.automaticAliases : automaticAliases as List<String>?,
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as UploadProjectAvatarResponseLatestDeploymentsItemBranchMatcher?,
-    buildingAt: identical(buildingAt, sdkOmittedValue) ? this.buildingAt : buildingAt as double?,
-    builds: identical(
-      builds,
-      sdkOmittedValue,
-    ) ? this.builds : builds as List<UploadProjectAvatarResponseLatestDeploymentsItemBuildsItem>?,
-    checksConclusion: identical(
-      checksConclusion,
-      sdkOmittedValue,
-    ) ? this.checksConclusion : checksConclusion as UploadProjectAvatarResponseLatestDeploymentsItemChecksConclusion?,
-    checksState: identical(
-      checksState,
-      sdkOmittedValue,
-    ) ? this.checksState : checksState as UploadProjectAvatarResponseLatestDeploymentsItemChecksState?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.connectBuildsEnabled
-      : connectBuildsEnabled as UploadProjectAvatarResponseLatestDeploymentsItemConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdIn: identical(createdIn, sdkOmittedValue) ? this.createdIn : createdIn as String,
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as UploadProjectAvatarResponseLatestDeploymentsItemCreator?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deploymentHostname: identical(
-      deploymentHostname,
-      sdkOmittedValue,
-    ) ? this.deploymentHostname : deploymentHostname as String,
-    forced: identical(
-      forced,
-      sdkOmittedValue,
-    ) ? this.forced : forced as UploadProjectAvatarResponseLatestDeploymentsItemForced?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>?,
-    monorepoManager: identical(monorepoManager, sdkOmittedValue) ? this.monorepoManager : monorepoManager as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    oidcTokenClaims: identical(
-      oidcTokenClaims,
-      sdkOmittedValue,
-    ) ? this.oidcTokenClaims : oidcTokenClaims as UploadProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as UploadProjectAvatarResponseLatestDeploymentsItemPlan,
-    previewCommentsEnabled: identical(
-      previewCommentsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.previewCommentsEnabled
-      : previewCommentsEnabled as UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled?,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as UploadProjectAvatarResponseLatestDeploymentsItemPrivate,
-    readyAt: identical(readyAt, sdkOmittedValue) ? this.readyAt : readyAt as double?,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as UploadProjectAvatarResponseLatestDeploymentsItemReadyState,
-    readySubstate: identical(
-      readySubstate,
-      sdkOmittedValue,
-    ) ? this.readySubstate : readySubstate as UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate?,
-    requestedAt: identical(requestedAt, sdkOmittedValue) ? this.requestedAt : requestedAt as double?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UploadProjectAvatarResponseLatestDeploymentsItemType,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    withCache: identical(
-      withCache,
-      sdkOmittedValue,
-    ) ? this.withCache : withCache as UploadProjectAvatarResponseLatestDeploymentsItemWithCache?,
-  );
+  }) =>
+      UploadProjectAvatarResponseLatestDeploymentsItem(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        aliasAssigned: identical(
+          aliasAssigned,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssigned
+            : aliasAssigned
+                as UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned?,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError
+                as UploadProjectAvatarResponseLatestDeploymentsItemAliasError?,
+        aliasFinal: identical(aliasFinal, sdkOmittedValue)
+            ? this.aliasFinal
+            : aliasFinal as String?,
+        automaticAliases: identical(
+          automaticAliases,
+          sdkOmittedValue,
+        )
+            ? this.automaticAliases
+            : automaticAliases as List<String>?,
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as UploadProjectAvatarResponseLatestDeploymentsItemBranchMatcher?,
+        buildingAt: identical(buildingAt, sdkOmittedValue)
+            ? this.buildingAt
+            : buildingAt as double?,
+        builds: identical(
+          builds,
+          sdkOmittedValue,
+        )
+            ? this.builds
+            : builds as List<
+                UploadProjectAvatarResponseLatestDeploymentsItemBuildsItem>?,
+        checksConclusion: identical(
+          checksConclusion,
+          sdkOmittedValue,
+        )
+            ? this.checksConclusion
+            : checksConclusion
+                as UploadProjectAvatarResponseLatestDeploymentsItemChecksConclusion?,
+        checksState: identical(
+          checksState,
+          sdkOmittedValue,
+        )
+            ? this.checksState
+            : checksState
+                as UploadProjectAvatarResponseLatestDeploymentsItemChecksState?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as UploadProjectAvatarResponseLatestDeploymentsItemConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdIn: identical(createdIn, sdkOmittedValue)
+            ? this.createdIn
+            : createdIn as String,
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator
+                as UploadProjectAvatarResponseLatestDeploymentsItemCreator?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deploymentHostname: identical(
+          deploymentHostname,
+          sdkOmittedValue,
+        )
+            ? this.deploymentHostname
+            : deploymentHostname as String,
+        forced: identical(
+          forced,
+          sdkOmittedValue,
+        )
+            ? this.forced
+            : forced as UploadProjectAvatarResponseLatestDeploymentsItemForced?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>?,
+        monorepoManager: identical(monorepoManager, sdkOmittedValue)
+            ? this.monorepoManager
+            : monorepoManager as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        oidcTokenClaims: identical(
+          oidcTokenClaims,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenClaims
+            : oidcTokenClaims
+                as UploadProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims?,
+        plan: identical(plan, sdkOmittedValue)
+            ? this.plan
+            : plan as UploadProjectAvatarResponseLatestDeploymentsItemPlan,
+        previewCommentsEnabled: identical(
+          previewCommentsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.previewCommentsEnabled
+            : previewCommentsEnabled
+                as UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled?,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private
+                as UploadProjectAvatarResponseLatestDeploymentsItemPrivate,
+        readyAt: identical(readyAt, sdkOmittedValue)
+            ? this.readyAt
+            : readyAt as double?,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState
+                as UploadProjectAvatarResponseLatestDeploymentsItemReadyState,
+        readySubstate: identical(
+          readySubstate,
+          sdkOmittedValue,
+        )
+            ? this.readySubstate
+            : readySubstate
+                as UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate?,
+        requestedAt: identical(requestedAt, sdkOmittedValue)
+            ? this.requestedAt
+            : requestedAt as double?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UploadProjectAvatarResponseLatestDeploymentsItemType,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        withCache: identical(
+          withCache,
+          sdkOmittedValue,
+        )
+            ? this.withCache
+            : withCache
+                as UploadProjectAvatarResponseLatestDeploymentsItemWithCache?,
+      );
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseLatestDeploymentsItem(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    aliasAssigned: json['aliasAssigned'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned.fromJson(json['aliasAssigned'])
-      : null,
-    aliasError: json['aliasError'] != null ? UploadProjectAvatarResponseLatestDeploymentsItemAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasFinal: json['aliasFinal'] as String?,
-    automaticAliases: (json['automaticAliases'] as List?)?.map((e) => e as String).toList(),
-    branchMatcher: json['branchMatcher'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    buildingAt: (json['buildingAt'] as num?)?.toDouble(),
-    builds: (json['builds'] as List?)?.map(
-      (e) => UploadProjectAvatarResponseLatestDeploymentsItemBuildsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    checksConclusion: json['checksConclusion'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemChecksConclusion.fromJson(json['checksConclusion'] as String)
-      : null,
-    checksState: json['checksState'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemChecksState.fromJson(json['checksState'] as String)
-      : null,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdIn: sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
-    creator: json['creator'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemCreator.fromJson(json['creator'] as Map<String, dynamic>)
-      : null,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deploymentHostname: sdkRequired<String>(json['deploymentHostname'] as String?, 'deploymentHostname'),
-    forced: json['forced'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemForced.fromJson(json['forced'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    monorepoManager: json['monorepoManager'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    oidcTokenClaims: json['oidcTokenClaims'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims.fromJson(
-      json['oidcTokenClaims'] as Map<String, dynamic>
-    ) : null,
-    plan: sdkRequired<UploadProjectAvatarResponseLatestDeploymentsItemPlan>(
-      json['plan'] != null
-        ? UploadProjectAvatarResponseLatestDeploymentsItemPlan.fromJson(json['plan'] as String)
-        : null,
-      'plan',
-    ),
-    previewCommentsEnabled: json['previewCommentsEnabled'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled.fromJson(json['previewCommentsEnabled'] as bool)
-      : null,
-    private: sdkRequired<UploadProjectAvatarResponseLatestDeploymentsItemPrivate>(
-      json['private'] != null
-        ? UploadProjectAvatarResponseLatestDeploymentsItemPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    readyAt: (json['readyAt'] as num?)?.toDouble(),
-    readyState: sdkRequired<UploadProjectAvatarResponseLatestDeploymentsItemReadyState>(
-      json['readyState'] != null
-        ? UploadProjectAvatarResponseLatestDeploymentsItemReadyState.fromJson(json['readyState'] as String)
-        : null,
-      'readyState',
-    ),
-    readySubstate: json['readySubstate'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate.fromJson(json['readySubstate'] as String)
-      : null,
-    requestedAt: (json['requestedAt'] as num?)?.toDouble(),
-    target: json['target'] as String?,
-    teamId: json['teamId'] as String?,
-    type: sdkRequired<UploadProjectAvatarResponseLatestDeploymentsItemType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseLatestDeploymentsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    userId: json['userId'] as String?,
-    withCache: json['withCache'] != null
-      ? UploadProjectAvatarResponseLatestDeploymentsItemWithCache.fromJson(json['withCache'] as bool)
-      : null,
-  ), json);
+  factory UploadProjectAvatarResponseLatestDeploymentsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseLatestDeploymentsItem(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            aliasAssigned: json['aliasAssigned'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned
+                    .fromJson(json['aliasAssigned'])
+                : null,
+            aliasError: json['aliasError'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemAliasError
+                    .fromJson(json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasFinal: json['aliasFinal'] as String?,
+            automaticAliases: (json['automaticAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            branchMatcher: json['branchMatcher'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            buildingAt: (json['buildingAt'] as num?)?.toDouble(),
+            builds: (json['builds'] as List?)
+                ?.map((e) =>
+                    UploadProjectAvatarResponseLatestDeploymentsItemBuildsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            checksConclusion: json['checksConclusion'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemChecksConclusion
+                    .fromJson(json['checksConclusion'] as String)
+                : null,
+            checksState: json['checksState'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemChecksState
+                    .fromJson(json['checksState'] as String)
+                : null,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemConnectBuildsEnabled
+                    .fromJson(json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdIn:
+                sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
+            creator: json['creator'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemCreator
+                    .fromJson(json['creator'] as Map<String, dynamic>)
+                : null,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deploymentHostname: sdkRequired<String>(
+                json['deploymentHostname'] as String?, 'deploymentHostname'),
+            forced: json['forced'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemForced
+                    .fromJson(json['forced'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: json['meta'] == null
+                ? null
+                : Map<String, dynamic>.from(json['meta'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            monorepoManager: json['monorepoManager'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            oidcTokenClaims: json['oidcTokenClaims'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims
+                    .fromJson(json['oidcTokenClaims'] as Map<String, dynamic>)
+                : null,
+            plan: sdkRequired<
+                UploadProjectAvatarResponseLatestDeploymentsItemPlan>(
+              json['plan'] != null
+                  ? UploadProjectAvatarResponseLatestDeploymentsItemPlan
+                      .fromJson(json['plan'] as String)
+                  : null,
+              'plan',
+            ),
+            previewCommentsEnabled: json['previewCommentsEnabled'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled
+                    .fromJson(json['previewCommentsEnabled'] as bool)
+                : null,
+            private: sdkRequired<
+                UploadProjectAvatarResponseLatestDeploymentsItemPrivate>(
+              json['private'] != null
+                  ? UploadProjectAvatarResponseLatestDeploymentsItemPrivate
+                      .fromJson(json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            readyAt: (json['readyAt'] as num?)?.toDouble(),
+            readyState: sdkRequired<
+                UploadProjectAvatarResponseLatestDeploymentsItemReadyState>(
+              json['readyState'] != null
+                  ? UploadProjectAvatarResponseLatestDeploymentsItemReadyState
+                      .fromJson(json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readySubstate: json['readySubstate'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate
+                    .fromJson(json['readySubstate'] as String)
+                : null,
+            requestedAt: (json['requestedAt'] as num?)?.toDouble(),
+            target: json['target'] as String?,
+            teamId: json['teamId'] as String?,
+            type: sdkRequired<
+                UploadProjectAvatarResponseLatestDeploymentsItemType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseLatestDeploymentsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            userId: json['userId'] as String?,
+            withCache: json['withCache'] != null
+                ? UploadProjectAvatarResponseLatestDeploymentsItemWithCache
+                    .fromJson(json['withCache'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
-    if (aliasError case final value?) 'aliasError': value.toJson(),
-    if (aliasFinal case final value?) 'aliasFinal': value,
-    if (automaticAliases case final value?) 'automaticAliases': value,
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    if (buildingAt case final value?) 'buildingAt': value,
-    if (builds case final value?) 'builds': value.map((item) => item.toJson()).toList(),
-    if (checksConclusion case final value?) 'checksConclusion': value.toJson(),
-    if (checksState case final value?) 'checksState': value.toJson(),
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    'createdAt': createdAt,
-    'createdIn': createdIn,
-    'creator': creator?.toJson(),
-    if (deletedAt case final value?) 'deletedAt': value,
-    'deploymentHostname': deploymentHostname,
-    if (forced case final value?) 'forced': value.toJson(),
-    'id': id,
-    if (meta case final value?) 'meta': value,
-    if (monorepoManager case final value?) 'monorepoManager': value,
-    'name': name,
-    if (oidcTokenClaims case final value?) 'oidcTokenClaims': value.toJson(),
-    'plan': plan.toJson(),
-    if (previewCommentsEnabled case final value?) 'previewCommentsEnabled': value.toJson(),
-    'private': private.toJson(),
-    if (readyAt case final value?) 'readyAt': value,
-    'readyState': readyState.toJson(),
-    if (readySubstate case final value?) 'readySubstate': value.toJson(),
-    if (requestedAt case final value?) 'requestedAt': value,
-    if (target case final value?) 'target': value,
-    if (teamId case final value?) 'teamId': value,
-    'type': type.toJson(),
-    'url': url,
-    if (userId case final value?) 'userId': value,
-    if (withCache case final value?) 'withCache': value.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
+        if (aliasError case final value?) 'aliasError': value.toJson(),
+        if (aliasFinal case final value?) 'aliasFinal': value,
+        if (automaticAliases case final value?) 'automaticAliases': value,
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        if (buildingAt case final value?) 'buildingAt': value,
+        if (builds case final value?)
+          'builds': value.map((item) => item.toJson()).toList(),
+        if (checksConclusion case final value?)
+          'checksConclusion': value.toJson(),
+        if (checksState case final value?) 'checksState': value.toJson(),
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        'createdAt': createdAt,
+        'createdIn': createdIn,
+        'creator': creator?.toJson(),
+        if (deletedAt case final value?) 'deletedAt': value,
+        'deploymentHostname': deploymentHostname,
+        if (forced case final value?) 'forced': value.toJson(),
+        'id': id,
+        if (meta case final value?) 'meta': value,
+        if (monorepoManager case final value?) 'monorepoManager': value,
+        'name': name,
+        if (oidcTokenClaims case final value?)
+          'oidcTokenClaims': value.toJson(),
+        'plan': plan.toJson(),
+        if (previewCommentsEnabled case final value?)
+          'previewCommentsEnabled': value.toJson(),
+        'private': private.toJson(),
+        if (readyAt case final value?) 'readyAt': value,
+        'readyState': readyState.toJson(),
+        if (readySubstate case final value?) 'readySubstate': value.toJson(),
+        if (requestedAt case final value?) 'requestedAt': value,
+        if (target case final value?) 'target': value,
+        if (teamId case final value?) 'teamId': value,
+        'type': type.toJson(),
+        'url': url,
+        if (userId case final value?) 'userId': value,
+        if (withCache case final value?) 'withCache': value.toJson(),
+      };
 }
 
 class UploadProjectAvatarResponseOidcTokenConfig implements SdkJsonModel {
   /// Whether or not to generate OpenID Connect JSON Web Tokens.
   final UploadProjectAvatarResponseOidcTokenConfigEnabled? enabled;
+
   /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
   final UploadProjectAvatarResponseOidcTokenConfigIssuerMode? issuerMode;
 
-  const UploadProjectAvatarResponseOidcTokenConfig({this.enabled, this.issuerMode});
+  const UploadProjectAvatarResponseOidcTokenConfig(
+      {this.enabled, this.issuerMode});
 
   UploadProjectAvatarResponseOidcTokenConfig Function({
     UploadProjectAvatarResponseOidcTokenConfigEnabled? enabled,
@@ -403,56 +535,73 @@ class UploadProjectAvatarResponseOidcTokenConfig implements SdkJsonModel {
   UploadProjectAvatarResponseOidcTokenConfig _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? issuerMode = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseOidcTokenConfig(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UploadProjectAvatarResponseOidcTokenConfigEnabled?,
-    issuerMode: identical(
-      issuerMode,
-      sdkOmittedValue,
-    ) ? this.issuerMode : issuerMode as UploadProjectAvatarResponseOidcTokenConfigIssuerMode?,
-  );
+  }) =>
+      UploadProjectAvatarResponseOidcTokenConfig(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UploadProjectAvatarResponseOidcTokenConfigEnabled?,
+        issuerMode: identical(
+          issuerMode,
+          sdkOmittedValue,
+        )
+            ? this.issuerMode
+            : issuerMode
+                as UploadProjectAvatarResponseOidcTokenConfigIssuerMode?,
+      );
 
-  factory UploadProjectAvatarResponseOidcTokenConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseOidcTokenConfig(
-    enabled: json['enabled'] != null
-      ? UploadProjectAvatarResponseOidcTokenConfigEnabled.fromJson(json['enabled'] as bool)
-      : null,
-    issuerMode: json['issuerMode'] != null
-      ? UploadProjectAvatarResponseOidcTokenConfigIssuerMode.fromJson(json['issuerMode'] as String)
-      : null,
-  ), json);
+  factory UploadProjectAvatarResponseOidcTokenConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseOidcTokenConfig(
+            enabled: json['enabled'] != null
+                ? UploadProjectAvatarResponseOidcTokenConfigEnabled.fromJson(
+                    json['enabled'] as bool)
+                : null,
+            issuerMode: json['issuerMode'] != null
+                ? UploadProjectAvatarResponseOidcTokenConfigIssuerMode.fromJson(
+                    json['issuerMode'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value.toJson(),
-    if (issuerMode case final value?) 'issuerMode': value.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value.toJson(),
+        if (issuerMode case final value?) 'issuerMode': value.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseOptionsAllowlistPathsItem implements SdkJsonModel {
+class UploadProjectAvatarResponseOptionsAllowlistPathsItem
+    implements SdkJsonModel {
   final String value;
 
-  const UploadProjectAvatarResponseOptionsAllowlistPathsItem({required this.value});
+  const UploadProjectAvatarResponseOptionsAllowlistPathsItem(
+      {required this.value});
 
-  UploadProjectAvatarResponseOptionsAllowlistPathsItem Function({String value}) get copyWith => _copyWith;
+  UploadProjectAvatarResponseOptionsAllowlistPathsItem Function({String value})
+      get copyWith => _copyWith;
 
   UploadProjectAvatarResponseOptionsAllowlistPathsItem _copyWith(
-    {Object? value = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseOptionsAllowlistPathsItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+          {Object? value = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseOptionsAllowlistPathsItem(
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory UploadProjectAvatarResponseOptionsAllowlistPathsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseOptionsAllowlistPathsItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UploadProjectAvatarResponseOptionsAllowlistPathsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseOptionsAllowlistPathsItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-  };
+        'value': value,
+      };
 }
 
 class UploadProjectAvatarResponseOptionsAllowlist implements SdkJsonModel {
@@ -460,40 +609,50 @@ class UploadProjectAvatarResponseOptionsAllowlist implements SdkJsonModel {
 
   const UploadProjectAvatarResponseOptionsAllowlist({required this.paths});
 
-  UploadProjectAvatarResponseOptionsAllowlist Function({
-    List<UploadProjectAvatarResponseOptionsAllowlistPathsItem> paths
-  }) get copyWith => _copyWith;
+  UploadProjectAvatarResponseOptionsAllowlist Function(
+          {List<UploadProjectAvatarResponseOptionsAllowlistPathsItem> paths})
+      get copyWith => _copyWith;
 
   UploadProjectAvatarResponseOptionsAllowlist _copyWith(
-    {Object? paths = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseOptionsAllowlist(
-    paths: identical(
-      paths,
-      sdkOmittedValue,
-    ) ? this.paths : paths as List<UploadProjectAvatarResponseOptionsAllowlistPathsItem>,
-  );
+          {Object? paths = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseOptionsAllowlist(
+        paths: identical(
+          paths,
+          sdkOmittedValue,
+        )
+            ? this.paths
+            : paths
+                as List<UploadProjectAvatarResponseOptionsAllowlistPathsItem>,
+      );
 
-  factory UploadProjectAvatarResponseOptionsAllowlist.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseOptionsAllowlist(
-    paths: sdkRequired<List<UploadProjectAvatarResponseOptionsAllowlistPathsItem>>(
-      (json['paths'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseOptionsAllowlistPathsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'paths',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseOptionsAllowlist.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseOptionsAllowlist(
+            paths: sdkRequired<
+                List<UploadProjectAvatarResponseOptionsAllowlistPathsItem>>(
+              (json['paths'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseOptionsAllowlistPathsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'paths',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'paths': paths.map((item) => item.toJson()).toList(),
-  };
+        'paths': paths.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UploadProjectAvatarResponsePassport implements SdkJsonModel {
   final String connectorId;
   final UploadProjectAvatarResponsePassportDeploymentType deploymentType;
 
-  const UploadProjectAvatarResponsePassport({required this.connectorId, required this.deploymentType});
+  const UploadProjectAvatarResponsePassport(
+      {required this.connectorId, required this.deploymentType});
 
   UploadProjectAvatarResponsePassport Function({
     String connectorId,
@@ -503,63 +662,85 @@ class UploadProjectAvatarResponsePassport implements SdkJsonModel {
   UploadProjectAvatarResponsePassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => UploadProjectAvatarResponsePassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UploadProjectAvatarResponsePassportDeploymentType,
-  );
+  }) =>
+      UploadProjectAvatarResponsePassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UploadProjectAvatarResponsePassportDeploymentType,
+      );
 
-  factory UploadProjectAvatarResponsePassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponsePassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<UploadProjectAvatarResponsePassportDeploymentType>(
-      json['deploymentType'] != null
-        ? UploadProjectAvatarResponsePassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponsePassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponsePassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType:
+                sdkRequired<UploadProjectAvatarResponsePassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? UploadProjectAvatarResponsePassportDeploymentType.fromJson(
+                      json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Password protection settings returned without the secret password hash.
 class UploadProjectAvatarResponsePasswordProtection implements SdkJsonModel {
-  final UploadProjectAvatarResponsePasswordProtectionDeploymentType deploymentType;
+  final UploadProjectAvatarResponsePasswordProtectionDeploymentType
+      deploymentType;
 
-  const UploadProjectAvatarResponsePasswordProtection({required this.deploymentType});
+  const UploadProjectAvatarResponsePasswordProtection(
+      {required this.deploymentType});
 
-  UploadProjectAvatarResponsePasswordProtection Function({
-    UploadProjectAvatarResponsePasswordProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  UploadProjectAvatarResponsePasswordProtection Function(
+      {UploadProjectAvatarResponsePasswordProtectionDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponsePasswordProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => UploadProjectAvatarResponsePasswordProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UploadProjectAvatarResponsePasswordProtectionDeploymentType,
-  );
+  UploadProjectAvatarResponsePasswordProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      UploadProjectAvatarResponsePasswordProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UploadProjectAvatarResponsePasswordProtectionDeploymentType,
+      );
 
-  factory UploadProjectAvatarResponsePasswordProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponsePasswordProtection(
-    deploymentType: sdkRequired<UploadProjectAvatarResponsePasswordProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? UploadProjectAvatarResponsePasswordProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponsePasswordProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponsePasswordProtection(
+            deploymentType: sdkRequired<
+                UploadProjectAvatarResponsePasswordProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? UploadProjectAvatarResponsePasswordProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }

@@ -5,11 +5,14 @@ part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
 /// Configuration for matching git branches to this environment
-class CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher implements SdkJsonModel {
+class CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
-  final CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType type;
+  final CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType
+      type;
 
   const CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher({
     required this.pattern,
@@ -18,43 +21,57 @@ class CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher implem
 
   CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher Function({
     String pattern,
-    CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType type,
+    CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType
+        type,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher _copyWith({
+  CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher
+      _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType,
-  );
+  }) =>
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher(
+            pattern: identical(pattern, sdkOmittedValue)
+                ? this.pattern
+                : pattern as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType,
+          );
 
-  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType>(
-      json['type'] != null
-        ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
 /// the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
-class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem implements SdkJsonModel {
+class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -67,44 +84,57 @@ class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificat
     required this.value,
   });
 
-  CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem Function({
+  CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem
+      Function({
     String domain,
     String reason,
     String type,
     String value,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem _copyWith({
+  CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem
+      _copyWith({
     Object? domain = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem(
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String,
+            type: identical(type, sdkOmittedValue) ? this.type : type as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
 /// List of domains associated with this environment
-class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem implements SdkJsonModel {
+class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -112,16 +142,22 @@ class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem implemen
   final String name;
   final String projectId;
   final String? redirect;
-  final CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode? redirectStatusCode;
+  final CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>? verification;
+  final List<
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
-  final CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified verified;
+  final CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified
+      verified;
 
   const CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem({
     required this.apexName,
@@ -145,10 +181,13 @@ class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem implemen
     String name,
     String projectId,
     String? redirect,
-    CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode? redirectStatusCode,
+    CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>? verification,
-    CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified verified,
+    List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>?
+        verification,
+    CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified
+        verified,
   }) get copyWith => _copyWith;
 
   CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem _copyWith({
@@ -163,96 +202,138 @@ class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem implemen
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    )
-      ? this.verification
-      : verification as List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified,
-  );
+  }) =>
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification as List<
+                CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>?,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified
+                as CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified,
+      );
 
-  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified>(
-      json['verified'] != null
-        ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified>(
+              json['verified'] != null
+                  ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }
 
 /// If the deployment was created using a Custom Environment, then this property contains information regarding the
 /// environment used.
-class CancelDeploymentResponseCustomEnvironmentWithCreatedAt implements SdkJsonModel {
+class CancelDeploymentResponseCustomEnvironmentWithCreatedAt
+    implements SdkJsonModel {
   /// Configuration for matching git branches to this environment
-  final CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher? branchMatcher;
+  final CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher?
+      branchMatcher;
+
   /// Timestamp when the environment was created
   final double createdAt;
+
   /// List of aliases for the current deployment
   final List<String>? currentDeploymentAliases;
+
   /// Optional description of the environment's purpose
   final String? description;
+
   /// List of domains associated with this environment
-  final List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem>? domains;
+  final List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem>?
+      domains;
+
   /// Unique identifier for the custom environment (format: env_*)
   final String id;
+
   /// URL-friendly name of the environment
   final String slug;
+
   /// The type of environment (production, preview, or development)
   final CancelDeploymentResponseCustomEnvironmentWithCreatedAtType type;
+
   /// Timestamp when the environment was last updated
   final double updatedAt;
 
@@ -269,11 +350,13 @@ class CancelDeploymentResponseCustomEnvironmentWithCreatedAt implements SdkJsonM
   });
 
   CancelDeploymentResponseCustomEnvironmentWithCreatedAt Function({
-    CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher? branchMatcher,
+    CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher?
+        branchMatcher,
     double createdAt,
     List<String>? currentDeploymentAliases,
     String? description,
-    List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem>? domains,
+    List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem>?
+        domains,
     String id,
     String slug,
     CancelDeploymentResponseCustomEnvironmentWithCreatedAtType type,
@@ -290,91 +373,128 @@ class CancelDeploymentResponseCustomEnvironmentWithCreatedAt implements SdkJsonM
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CancelDeploymentResponseCustomEnvironmentWithCreatedAt(
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    currentDeploymentAliases: identical(
-      currentDeploymentAliases,
-      sdkOmittedValue,
-    ) ? this.currentDeploymentAliases : currentDeploymentAliases as List<String>?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    domains: identical(
-      domains,
-      sdkOmittedValue,
-    ) ? this.domains : domains as List<CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseCustomEnvironmentWithCreatedAtType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAt(
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        currentDeploymentAliases: identical(
+          currentDeploymentAliases,
+          sdkOmittedValue,
+        )
+            ? this.currentDeploymentAliases
+            : currentDeploymentAliases as List<String>?,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        domains: identical(
+          domains,
+          sdkOmittedValue,
+        )
+            ? this.domains
+            : domains as List<
+                CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem>?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CancelDeploymentResponseCustomEnvironmentWithCreatedAtType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseCustomEnvironmentWithCreatedAt(
-    branchMatcher: json['branchMatcher'] != null
-      ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    currentDeploymentAliases: (json['currentDeploymentAliases'] as List?)?.map((e) => e as String).toList(),
-    description: json['description'] as String?,
-    domains: (json['domains'] as List?)?.map(
-      (e) => CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<CancelDeploymentResponseCustomEnvironmentWithCreatedAtType>(
-      json['type'] != null
-        ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAt(
+            branchMatcher: json['branchMatcher'] != null
+                ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            currentDeploymentAliases:
+                (json['currentDeploymentAliases'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+            description: json['description'] as String?,
+            domains: (json['domains'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<
+                CancelDeploymentResponseCustomEnvironmentWithCreatedAtType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseCustomEnvironmentWithCreatedAtType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    'createdAt': createdAt,
-    if (currentDeploymentAliases case final value?) 'currentDeploymentAliases': value,
-    if (description case final value?) 'description': value,
-    if (domains case final value?) 'domains': value.map((item) => item.toJson()).toList(),
-    'id': id,
-    'slug': slug,
-    'type': type.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        'createdAt': createdAt,
+        if (currentDeploymentAliases case final value?)
+          'currentDeploymentAliases': value,
+        if (description case final value?) 'description': value,
+        if (domains case final value?)
+          'domains': value.map((item) => item.toJson()).toList(),
+        'id': id,
+        'slug': slug,
+        'type': type.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 /// If the deployment was created using a Custom Environment, then this property contains information regarding the
 /// environment used.
-class CancelDeploymentResponseCustomEnvironmentWithOnlyId implements SdkJsonModel {
+class CancelDeploymentResponseCustomEnvironmentWithOnlyId
+    implements SdkJsonModel {
   final String id;
 
   const CancelDeploymentResponseCustomEnvironmentWithOnlyId({required this.id});
 
-  CancelDeploymentResponseCustomEnvironmentWithOnlyId Function({String id}) get copyWith => _copyWith;
+  CancelDeploymentResponseCustomEnvironmentWithOnlyId Function({String id})
+      get copyWith => _copyWith;
 
   CancelDeploymentResponseCustomEnvironmentWithOnlyId _copyWith(
-    {Object? id = sdkOmittedValue}
-  ) => CancelDeploymentResponseCustomEnvironmentWithOnlyId(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+          {Object? id = sdkOmittedValue}) =>
+      CancelDeploymentResponseCustomEnvironmentWithOnlyId(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseCustomEnvironmentWithOnlyId(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseCustomEnvironmentWithOnlyId(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 sealed class CancelDeploymentResponseCustomEnvironment extends SdkUnion {
@@ -382,41 +502,50 @@ sealed class CancelDeploymentResponseCustomEnvironment extends SdkUnion {
   factory CancelDeploymentResponseCustomEnvironment.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(json);
+        final value =
+            CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseCustomEnvironmentWithCreatedAtModel(value);
+          return CancelDeploymentResponseCustomEnvironmentWithCreatedAtModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(json);
+        final value =
+            CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel(value);
+          return CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return CancelDeploymentResponseCustomEnvironmentWithCreatedAtModel(
-        CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel(
-        CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CancelDeploymentResponseCustomEnvironment");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseCustomEnvironment");
   }
 }
 
 final class CancelDeploymentResponseCustomEnvironmentWithCreatedAtModel
-  extends CancelDeploymentResponseCustomEnvironment {
+    extends CancelDeploymentResponseCustomEnvironment {
   final CancelDeploymentResponseCustomEnvironmentWithCreatedAt value;
   const CancelDeploymentResponseCustomEnvironmentWithCreatedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel extends CancelDeploymentResponseCustomEnvironment {
+final class CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel
+    extends CancelDeploymentResponseCustomEnvironment {
   final CancelDeploymentResponseCustomEnvironmentWithOnlyId value;
   const CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

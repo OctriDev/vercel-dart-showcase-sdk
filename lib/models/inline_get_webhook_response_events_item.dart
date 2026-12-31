@@ -6,160 +6,255 @@ part of 'inline.dart';
 // Inline operation models
 /// The webhooks events
 final class GetWebhookResponseEventsItem {
-
   final String value;
 
   const GetWebhookResponseEventsItem._(this.value);
 
-  factory GetWebhookResponseEventsItem.fromJson(String value) => GetWebhookResponseEventsItem._(value);
+  factory GetWebhookResponseEventsItem.fromJson(String value) =>
+      GetWebhookResponseEventsItem._(value);
 
-  static const aiGatewayAutoReloadLimitReached = GetWebhookResponseEventsItem._('ai-gateway.auto-reload.limit-reached');
-  static const aiGatewayBalanceDepleted = GetWebhookResponseEventsItem._('ai-gateway.balance-depleted');
-  static const alertsTriggered = GetWebhookResponseEventsItem._('alerts.triggered');
+  static const aiGatewayAutoReloadLimitReached =
+      GetWebhookResponseEventsItem._('ai-gateway.auto-reload.limit-reached');
+  static const aiGatewayBalanceDepleted =
+      GetWebhookResponseEventsItem._('ai-gateway.balance-depleted');
+  static const alertsTriggered =
+      GetWebhookResponseEventsItem._('alerts.triggered');
   static const botidAnomaly = GetWebhookResponseEventsItem._('botid.anomaly');
   static const budgetReached = GetWebhookResponseEventsItem._('budget.reached');
-  static const commentCreated = GetWebhookResponseEventsItem._('comment.created');
-  static const commentDeleted = GetWebhookResponseEventsItem._('comment.deleted');
-  static const commentMentioned = GetWebhookResponseEventsItem._('comment.mentioned');
-  static const commentReactionAdded = GetWebhookResponseEventsItem._('comment.reaction-added');
-  static const commentReactionRemoved = GetWebhookResponseEventsItem._('comment.reaction-removed');
-  static const commentResolved = GetWebhookResponseEventsItem._('comment.resolved');
-  static const commentUnresolved = GetWebhookResponseEventsItem._('comment.unresolved');
-  static const commentUpdated = GetWebhookResponseEventsItem._('comment.updated');
+  static const commentCreated =
+      GetWebhookResponseEventsItem._('comment.created');
+  static const commentDeleted =
+      GetWebhookResponseEventsItem._('comment.deleted');
+  static const commentMentioned =
+      GetWebhookResponseEventsItem._('comment.mentioned');
+  static const commentReactionAdded =
+      GetWebhookResponseEventsItem._('comment.reaction-added');
+  static const commentReactionRemoved =
+      GetWebhookResponseEventsItem._('comment.reaction-removed');
+  static const commentResolved =
+      GetWebhookResponseEventsItem._('comment.resolved');
+  static const commentUnresolved =
+      GetWebhookResponseEventsItem._('comment.unresolved');
+  static const commentUpdated =
+      GetWebhookResponseEventsItem._('comment.updated');
   static const deployment = GetWebhookResponseEventsItem._('deployment');
-  static const deploymentCanceled = GetWebhookResponseEventsItem._('deployment-canceled');
-  static const deploymentCheckRerequested = GetWebhookResponseEventsItem._('deployment-check-rerequested');
-  static const deploymentChecksCompleted = GetWebhookResponseEventsItem._('deployment-checks-completed');
-  static const deploymentError = GetWebhookResponseEventsItem._('deployment-error');
-  static const deploymentPrepared = GetWebhookResponseEventsItem._('deployment-prepared');
-  static const deploymentReady = GetWebhookResponseEventsItem._('deployment-ready');
-  static const deploymentBlocked = GetWebhookResponseEventsItem._('deployment.blocked');
-  static const deploymentBuildRequested = GetWebhookResponseEventsItem._('deployment.build-requested');
-  static const deploymentCanceled2 = GetWebhookResponseEventsItem._('deployment.canceled');
-  static const deploymentCheckRerequested2 = GetWebhookResponseEventsItem._('deployment.check-rerequested');
-  static const deploymentCheckrunCancel = GetWebhookResponseEventsItem._('deployment.checkrun.cancel');
-  static const deploymentCheckrunStart = GetWebhookResponseEventsItem._('deployment.checkrun.start');
-  static const deploymentChecksFailed = GetWebhookResponseEventsItem._('deployment.checks.failed');
-  static const deploymentChecksSucceeded = GetWebhookResponseEventsItem._('deployment.checks.succeeded');
-  static const deploymentCleanup = GetWebhookResponseEventsItem._('deployment.cleanup');
-  static const deploymentCreated = GetWebhookResponseEventsItem._('deployment.created');
-  static const deploymentError2 = GetWebhookResponseEventsItem._('deployment.error');
+  static const deploymentCanceled =
+      GetWebhookResponseEventsItem._('deployment-canceled');
+  static const deploymentCheckRerequested =
+      GetWebhookResponseEventsItem._('deployment-check-rerequested');
+  static const deploymentChecksCompleted =
+      GetWebhookResponseEventsItem._('deployment-checks-completed');
+  static const deploymentError =
+      GetWebhookResponseEventsItem._('deployment-error');
+  static const deploymentPrepared =
+      GetWebhookResponseEventsItem._('deployment-prepared');
+  static const deploymentReady =
+      GetWebhookResponseEventsItem._('deployment-ready');
+  static const deploymentBlocked =
+      GetWebhookResponseEventsItem._('deployment.blocked');
+  static const deploymentBuildRequested =
+      GetWebhookResponseEventsItem._('deployment.build-requested');
+  static const deploymentCanceled2 =
+      GetWebhookResponseEventsItem._('deployment.canceled');
+  static const deploymentCheckRerequested2 =
+      GetWebhookResponseEventsItem._('deployment.check-rerequested');
+  static const deploymentCheckrunCancel =
+      GetWebhookResponseEventsItem._('deployment.checkrun.cancel');
+  static const deploymentCheckrunStart =
+      GetWebhookResponseEventsItem._('deployment.checkrun.start');
+  static const deploymentChecksFailed =
+      GetWebhookResponseEventsItem._('deployment.checks.failed');
+  static const deploymentChecksSucceeded =
+      GetWebhookResponseEventsItem._('deployment.checks.succeeded');
+  static const deploymentCleanup =
+      GetWebhookResponseEventsItem._('deployment.cleanup');
+  static const deploymentCreated =
+      GetWebhookResponseEventsItem._('deployment.created');
+  static const deploymentError2 =
+      GetWebhookResponseEventsItem._('deployment.error');
   static const deploymentIntegrationActionCancel =
-    GetWebhookResponseEventsItem._('deployment.integration.action.cancel');
+      GetWebhookResponseEventsItem._('deployment.integration.action.cancel');
   static const deploymentIntegrationActionCleanup =
-    GetWebhookResponseEventsItem._('deployment.integration.action.cleanup');
-  static const deploymentIntegrationActionStart = GetWebhookResponseEventsItem._('deployment.integration.action.start');
-  static const deploymentPromoted = GetWebhookResponseEventsItem._('deployment.promoted');
-  static const deploymentReady2 = GetWebhookResponseEventsItem._('deployment.ready');
-  static const deploymentRollback = GetWebhookResponseEventsItem._('deployment.rollback');
-  static const deploymentSucceeded = GetWebhookResponseEventsItem._('deployment.succeeded');
+      GetWebhookResponseEventsItem._('deployment.integration.action.cleanup');
+  static const deploymentIntegrationActionStart =
+      GetWebhookResponseEventsItem._('deployment.integration.action.start');
+  static const deploymentPromoted =
+      GetWebhookResponseEventsItem._('deployment.promoted');
+  static const deploymentReady2 =
+      GetWebhookResponseEventsItem._('deployment.ready');
+  static const deploymentRollback =
+      GetWebhookResponseEventsItem._('deployment.rollback');
+  static const deploymentSucceeded =
+      GetWebhookResponseEventsItem._('deployment.succeeded');
   static const domainCreated = GetWebhookResponseEventsItem._('domain-created');
-  static const domainAutoRenewChanged = GetWebhookResponseEventsItem._('domain.auto-renew.changed');
-  static const domainCertificateAdd = GetWebhookResponseEventsItem._('domain.certificate.add');
-  static const domainCertificateAddFailed = GetWebhookResponseEventsItem._('domain.certificate.add.failed');
-  static const domainCertificateDeleted = GetWebhookResponseEventsItem._('domain.certificate.deleted');
-  static const domainCertificateRenew = GetWebhookResponseEventsItem._('domain.certificate.renew');
-  static const domainCertificateRenewFailed = GetWebhookResponseEventsItem._('domain.certificate.renew.failed');
-  static const domainCreated2 = GetWebhookResponseEventsItem._('domain.created');
-  static const domainDnsRecordsChanged = GetWebhookResponseEventsItem._('domain.dns.records.changed');
+  static const domainAutoRenewChanged =
+      GetWebhookResponseEventsItem._('domain.auto-renew.changed');
+  static const domainCertificateAdd =
+      GetWebhookResponseEventsItem._('domain.certificate.add');
+  static const domainCertificateAddFailed =
+      GetWebhookResponseEventsItem._('domain.certificate.add.failed');
+  static const domainCertificateDeleted =
+      GetWebhookResponseEventsItem._('domain.certificate.deleted');
+  static const domainCertificateRenew =
+      GetWebhookResponseEventsItem._('domain.certificate.renew');
+  static const domainCertificateRenewFailed =
+      GetWebhookResponseEventsItem._('domain.certificate.renew.failed');
+  static const domainCreated2 =
+      GetWebhookResponseEventsItem._('domain.created');
+  static const domainDnsRecordsChanged =
+      GetWebhookResponseEventsItem._('domain.dns.records.changed');
   static const domainRenewal = GetWebhookResponseEventsItem._('domain.renewal');
-  static const domainRenewalFailed = GetWebhookResponseEventsItem._('domain.renewal.failed');
-  static const domainTransferInCompleted = GetWebhookResponseEventsItem._('domain.transfer-in.completed');
-  static const domainTransferInFailed = GetWebhookResponseEventsItem._('domain.transfer-in.failed');
-  static const domainTransferInStarted = GetWebhookResponseEventsItem._('domain.transfer-in.started');
-  static const edgeConfigCreated = GetWebhookResponseEventsItem._('edge-config.created');
-  static const edgeConfigDeleted = GetWebhookResponseEventsItem._('edge-config.deleted');
-  static const edgeConfigItemsUpdated = GetWebhookResponseEventsItem._('edge-config.items.updated');
-  static const firewallAttack = GetWebhookResponseEventsItem._('firewall.attack');
-  static const firewallCustomRuleAnomaly = GetWebhookResponseEventsItem._('firewall.custom-rule-anomaly');
-  static const firewallSystemRuleAnomaly = GetWebhookResponseEventsItem._('firewall.system-rule-anomaly');
+  static const domainRenewalFailed =
+      GetWebhookResponseEventsItem._('domain.renewal.failed');
+  static const domainTransferInCompleted =
+      GetWebhookResponseEventsItem._('domain.transfer-in.completed');
+  static const domainTransferInFailed =
+      GetWebhookResponseEventsItem._('domain.transfer-in.failed');
+  static const domainTransferInStarted =
+      GetWebhookResponseEventsItem._('domain.transfer-in.started');
+  static const edgeConfigCreated =
+      GetWebhookResponseEventsItem._('edge-config.created');
+  static const edgeConfigDeleted =
+      GetWebhookResponseEventsItem._('edge-config.deleted');
+  static const edgeConfigItemsUpdated =
+      GetWebhookResponseEventsItem._('edge-config.items.updated');
+  static const firewallAttack =
+      GetWebhookResponseEventsItem._('firewall.attack');
+  static const firewallCustomRuleAnomaly =
+      GetWebhookResponseEventsItem._('firewall.custom-rule-anomaly');
+  static const firewallSystemRuleAnomaly =
+      GetWebhookResponseEventsItem._('firewall.system-rule-anomaly');
   static const flagCreated = GetWebhookResponseEventsItem._('flag.created');
   static const flagDeleted = GetWebhookResponseEventsItem._('flag.deleted');
-  static const flagSegmentCreated = GetWebhookResponseEventsItem._('flag.segment.created');
-  static const flagSegmentDeleted = GetWebhookResponseEventsItem._('flag.segment.deleted');
-  static const flagSegmentUpdated = GetWebhookResponseEventsItem._('flag.segment.updated');
+  static const flagSegmentCreated =
+      GetWebhookResponseEventsItem._('flag.segment.created');
+  static const flagSegmentDeleted =
+      GetWebhookResponseEventsItem._('flag.segment.deleted');
+  static const flagSegmentUpdated =
+      GetWebhookResponseEventsItem._('flag.segment.updated');
   static const flagUpdated = GetWebhookResponseEventsItem._('flag.updated');
-  static const functionArchivalRequired = GetWebhookResponseEventsItem._('function.archival-required');
-  static const functionRemovalRequired = GetWebhookResponseEventsItem._('function.removal-required');
-  static const integrationConfigurationPermissionUpdated = GetWebhookResponseEventsItem._(
-    'integration-configuration-permission-updated'
-  );
-  static const integrationConfigurationRemoved = GetWebhookResponseEventsItem._('integration-configuration-removed');
-  static const integrationConfigurationScopeChangeConfirmed = GetWebhookResponseEventsItem._(
-    'integration-configuration-scope-change-confirmed'
-  );
-  static const integrationConfigurationPermissionUpgraded = GetWebhookResponseEventsItem._(
-    'integration-configuration.permission-upgraded'
-  );
-  static const integrationConfigurationRemoved2 = GetWebhookResponseEventsItem._('integration-configuration.removed');
-  static const integrationConfigurationScopeChangeConfirmed2 = GetWebhookResponseEventsItem._(
-    'integration-configuration.scope-change-confirmed'
-  );
+  static const functionArchivalRequired =
+      GetWebhookResponseEventsItem._('function.archival-required');
+  static const functionRemovalRequired =
+      GetWebhookResponseEventsItem._('function.removal-required');
+  static const integrationConfigurationPermissionUpdated =
+      GetWebhookResponseEventsItem._(
+          'integration-configuration-permission-updated');
+  static const integrationConfigurationRemoved =
+      GetWebhookResponseEventsItem._('integration-configuration-removed');
+  static const integrationConfigurationScopeChangeConfirmed =
+      GetWebhookResponseEventsItem._(
+          'integration-configuration-scope-change-confirmed');
+  static const integrationConfigurationPermissionUpgraded =
+      GetWebhookResponseEventsItem._(
+          'integration-configuration.permission-upgraded');
+  static const integrationConfigurationRemoved2 =
+      GetWebhookResponseEventsItem._('integration-configuration.removed');
+  static const integrationConfigurationScopeChangeConfirmed2 =
+      GetWebhookResponseEventsItem._(
+          'integration-configuration.scope-change-confirmed');
   static const integrationConfigurationTransferred =
-    GetWebhookResponseEventsItem._('integration-configuration.transferred');
-  static const integrationResourceProjectConnected = GetWebhookResponseEventsItem._(
-    'integration-resource.project-connected'
-  );
-  static const integrationResourceProjectDisconnected = GetWebhookResponseEventsItem._(
-    'integration-resource.project-disconnected'
-  );
-  static const marketplaceInvoiceCreated = GetWebhookResponseEventsItem._('marketplace.invoice.created');
-  static const marketplaceInvoiceNotpaid = GetWebhookResponseEventsItem._('marketplace.invoice.notpaid');
-  static const marketplaceInvoiceOverdue = GetWebhookResponseEventsItem._('marketplace.invoice.overdue');
-  static const marketplaceInvoicePaid = GetWebhookResponseEventsItem._('marketplace.invoice.paid');
-  static const marketplaceInvoiceRefunded = GetWebhookResponseEventsItem._('marketplace.invoice.refunded');
-  static const marketplaceMemberChanged = GetWebhookResponseEventsItem._('marketplace.member.changed');
-  static const messageCreated = GetWebhookResponseEventsItem._('message.created');
-  static const messageDeleted = GetWebhookResponseEventsItem._('message.deleted');
-  static const messageMentioned = GetWebhookResponseEventsItem._('message.mentioned');
-  static const messageReactionAdded = GetWebhookResponseEventsItem._('message.reaction-added');
-  static const messageReactionRemoved = GetWebhookResponseEventsItem._('message.reaction-removed');
-  static const messageUpdated = GetWebhookResponseEventsItem._('message.updated');
-  static const observabilityAnomaly = GetWebhookResponseEventsItem._('observability.anomaly');
-  static const observabilityAnomalyError = GetWebhookResponseEventsItem._('observability.anomaly-error');
-  static const observabilityErrorAnomaly = GetWebhookResponseEventsItem._('observability.error-anomaly');
-  static const observabilityUsageAnomaly = GetWebhookResponseEventsItem._('observability.usage-anomaly');
-  static const projectCreated = GetWebhookResponseEventsItem._('project-created');
-  static const projectRemoved = GetWebhookResponseEventsItem._('project-removed');
-  static const projectCreated2 = GetWebhookResponseEventsItem._('project.created');
-  static const projectDomainCreated = GetWebhookResponseEventsItem._('project.domain.created');
-  static const projectDomainDeleted = GetWebhookResponseEventsItem._('project.domain.deleted');
-  static const projectDomainMoved = GetWebhookResponseEventsItem._('project.domain.moved');
-  static const projectDomainUnverified = GetWebhookResponseEventsItem._('project.domain.unverified');
-  static const projectDomainUpdated = GetWebhookResponseEventsItem._('project.domain.updated');
-  static const projectDomainVerified = GetWebhookResponseEventsItem._('project.domain.verified');
-  static const projectEnvVariableCreated = GetWebhookResponseEventsItem._('project.env-variable.created');
-  static const projectEnvVariableDeleted = GetWebhookResponseEventsItem._('project.env-variable.deleted');
-  static const projectEnvVariableUpdated = GetWebhookResponseEventsItem._('project.env-variable.updated');
-  static const projectRemoved2 = GetWebhookResponseEventsItem._('project.removed');
-  static const projectRenamed = GetWebhookResponseEventsItem._('project.renamed');
-  static const projectRollingReleaseAborted = GetWebhookResponseEventsItem._('project.rolling-release.aborted');
-  static const projectRollingReleaseApproved = GetWebhookResponseEventsItem._('project.rolling-release.approved');
-  static const projectRollingReleaseCompleted = GetWebhookResponseEventsItem._('project.rolling-release.completed');
-  static const projectRollingReleaseStarted = GetWebhookResponseEventsItem._('project.rolling-release.started');
+      GetWebhookResponseEventsItem._('integration-configuration.transferred');
+  static const integrationResourceProjectConnected =
+      GetWebhookResponseEventsItem._('integration-resource.project-connected');
+  static const integrationResourceProjectDisconnected =
+      GetWebhookResponseEventsItem._(
+          'integration-resource.project-disconnected');
+  static const marketplaceInvoiceCreated =
+      GetWebhookResponseEventsItem._('marketplace.invoice.created');
+  static const marketplaceInvoiceNotpaid =
+      GetWebhookResponseEventsItem._('marketplace.invoice.notpaid');
+  static const marketplaceInvoiceOverdue =
+      GetWebhookResponseEventsItem._('marketplace.invoice.overdue');
+  static const marketplaceInvoicePaid =
+      GetWebhookResponseEventsItem._('marketplace.invoice.paid');
+  static const marketplaceInvoiceRefunded =
+      GetWebhookResponseEventsItem._('marketplace.invoice.refunded');
+  static const marketplaceMemberChanged =
+      GetWebhookResponseEventsItem._('marketplace.member.changed');
+  static const messageCreated =
+      GetWebhookResponseEventsItem._('message.created');
+  static const messageDeleted =
+      GetWebhookResponseEventsItem._('message.deleted');
+  static const messageMentioned =
+      GetWebhookResponseEventsItem._('message.mentioned');
+  static const messageReactionAdded =
+      GetWebhookResponseEventsItem._('message.reaction-added');
+  static const messageReactionRemoved =
+      GetWebhookResponseEventsItem._('message.reaction-removed');
+  static const messageUpdated =
+      GetWebhookResponseEventsItem._('message.updated');
+  static const observabilityAnomaly =
+      GetWebhookResponseEventsItem._('observability.anomaly');
+  static const observabilityAnomalyError =
+      GetWebhookResponseEventsItem._('observability.anomaly-error');
+  static const observabilityErrorAnomaly =
+      GetWebhookResponseEventsItem._('observability.error-anomaly');
+  static const observabilityUsageAnomaly =
+      GetWebhookResponseEventsItem._('observability.usage-anomaly');
+  static const projectCreated =
+      GetWebhookResponseEventsItem._('project-created');
+  static const projectRemoved =
+      GetWebhookResponseEventsItem._('project-removed');
+  static const projectCreated2 =
+      GetWebhookResponseEventsItem._('project.created');
+  static const projectDomainCreated =
+      GetWebhookResponseEventsItem._('project.domain.created');
+  static const projectDomainDeleted =
+      GetWebhookResponseEventsItem._('project.domain.deleted');
+  static const projectDomainMoved =
+      GetWebhookResponseEventsItem._('project.domain.moved');
+  static const projectDomainUnverified =
+      GetWebhookResponseEventsItem._('project.domain.unverified');
+  static const projectDomainUpdated =
+      GetWebhookResponseEventsItem._('project.domain.updated');
+  static const projectDomainVerified =
+      GetWebhookResponseEventsItem._('project.domain.verified');
+  static const projectEnvVariableCreated =
+      GetWebhookResponseEventsItem._('project.env-variable.created');
+  static const projectEnvVariableDeleted =
+      GetWebhookResponseEventsItem._('project.env-variable.deleted');
+  static const projectEnvVariableUpdated =
+      GetWebhookResponseEventsItem._('project.env-variable.updated');
+  static const projectRemoved2 =
+      GetWebhookResponseEventsItem._('project.removed');
+  static const projectRenamed =
+      GetWebhookResponseEventsItem._('project.renamed');
+  static const projectRollingReleaseAborted =
+      GetWebhookResponseEventsItem._('project.rolling-release.aborted');
+  static const projectRollingReleaseApproved =
+      GetWebhookResponseEventsItem._('project.rolling-release.approved');
+  static const projectRollingReleaseCompleted =
+      GetWebhookResponseEventsItem._('project.rolling-release.completed');
+  static const projectRollingReleaseStarted =
+      GetWebhookResponseEventsItem._('project.rolling-release.started');
   static const testWebhook = GetWebhookResponseEventsItem._('test-webhook');
-  static const threadResolved = GetWebhookResponseEventsItem._('thread.resolved');
-  static const threadUnresolved = GetWebhookResponseEventsItem._('thread.unresolved');
+  static const threadResolved =
+      GetWebhookResponseEventsItem._('thread.resolved');
+  static const threadUnresolved =
+      GetWebhookResponseEventsItem._('thread.unresolved');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetWebhookResponseEventsItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetWebhookResponseEventsItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Status code for domain redirect
 final class AddProjectDomainRequestBodyRedirectStatusCode {
-
   final int value;
 
   const AddProjectDomainRequestBodyRedirectStatusCode._(this.value);
 
   factory AddProjectDomainRequestBodyRedirectStatusCode.fromJson(int value) =>
-    AddProjectDomainRequestBodyRedirectStatusCode._(value);
+      AddProjectDomainRequestBodyRedirectStatusCode._(value);
 
   static const v301 = AddProjectDomainRequestBodyRedirectStatusCode._(301);
   static const v302 = AddProjectDomainRequestBodyRedirectStatusCode._(302);
@@ -168,23 +263,25 @@ final class AddProjectDomainRequestBodyRedirectStatusCode {
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AddProjectDomainRequestBodyRedirectStatusCode && other.value == value;
+  bool operator ==(Object other) =>
+      other is AddProjectDomainRequestBodyRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AddProjectDomainResponseRedirectStatusCode {
-
   final double value;
 
   const AddProjectDomainResponseRedirectStatusCode._(this.value);
 
   factory AddProjectDomainResponseRedirectStatusCode.fromJson(double value) =>
-    AddProjectDomainResponseRedirectStatusCode._(value);
+      AddProjectDomainResponseRedirectStatusCode._(value);
 
   static const v301 = AddProjectDomainResponseRedirectStatusCode._(301);
   static const v302 = AddProjectDomainResponseRedirectStatusCode._(302);
@@ -193,114 +290,139 @@ final class AddProjectDomainResponseRedirectStatusCode {
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AddProjectDomainResponseRedirectStatusCode && other.value == value;
+  bool operator ==(Object other) =>
+      other is AddProjectDomainResponseRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
 /// project until the challenge in `verification` is completed.
 final class AddProjectDomainResponseVerified {
-
   final bool value;
 
   const AddProjectDomainResponseVerified._(this.value);
 
-  factory AddProjectDomainResponseVerified.fromJson(bool value) => AddProjectDomainResponseVerified._(value);
+  factory AddProjectDomainResponseVerified.fromJson(bool value) =>
+      AddProjectDomainResponseVerified._(value);
 
   static const false_ = AddProjectDomainResponseVerified._(false);
   static const true_ = AddProjectDomainResponseVerified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
-
-  @override bool operator ==(Object other) => other is AddProjectDomainResponseVerified && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class CreateProjectRequestBodyEnvironmentVariablesItemTargetItem {
-
-  final String value;
-
-  const CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._(this.value);
-
-  factory CreateProjectRequestBodyEnvironmentVariablesItemTargetItem.fromJson(String value) =>
-    CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._(value);
-
-  static const production = CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._('production');
-  static const preview = CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._('preview');
-  static const development = CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._('development');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectRequestBodyEnvironmentVariablesItemTargetItem && other.value == value;
+      other is AddProjectDomainResponseVerified && other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class CreateProjectRequestBodyEnvironmentVariablesItemTargetItem {
+  final String value;
+
+  const CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._(
+      this.value);
+
+  factory CreateProjectRequestBodyEnvironmentVariablesItemTargetItem.fromJson(
+          String value) =>
+      CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._(value);
+
+  static const production =
+      CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._(
+          'production');
+  static const preview =
+      CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._('preview');
+  static const development =
+      CreateProjectRequestBodyEnvironmentVariablesItemTargetItem._(
+          'development');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is CreateProjectRequestBodyEnvironmentVariablesItemTargetItem &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Type of the ENV variable
 final class CreateProjectRequestBodyEnvironmentVariablesItemType {
-
   final String value;
 
   const CreateProjectRequestBodyEnvironmentVariablesItemType._(this.value);
 
-  factory CreateProjectRequestBodyEnvironmentVariablesItemType.fromJson(String value) =>
-    CreateProjectRequestBodyEnvironmentVariablesItemType._(value);
+  factory CreateProjectRequestBodyEnvironmentVariablesItemType.fromJson(
+          String value) =>
+      CreateProjectRequestBodyEnvironmentVariablesItemType._(value);
 
-  static const system = CreateProjectRequestBodyEnvironmentVariablesItemType._('system');
-  static const encrypted = CreateProjectRequestBodyEnvironmentVariablesItemType._('encrypted');
-  static const plain = CreateProjectRequestBodyEnvironmentVariablesItemType._('plain');
-  static const sensitive = CreateProjectRequestBodyEnvironmentVariablesItemType._('sensitive');
+  static const system =
+      CreateProjectRequestBodyEnvironmentVariablesItemType._('system');
+  static const encrypted =
+      CreateProjectRequestBodyEnvironmentVariablesItemType._('encrypted');
+  static const plain =
+      CreateProjectRequestBodyEnvironmentVariablesItemType._('plain');
+  static const sensitive =
+      CreateProjectRequestBodyEnvironmentVariablesItemType._('sensitive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectRequestBodyEnvironmentVariablesItemType && other.value == value;
+      other is CreateProjectRequestBodyEnvironmentVariablesItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The Git Provider of the repository
 final class CreateProjectRequestBodyGitRepositoryType {
-
   final String value;
 
   const CreateProjectRequestBodyGitRepositoryType._(this.value);
 
   factory CreateProjectRequestBodyGitRepositoryType.fromJson(String value) =>
-    CreateProjectRequestBodyGitRepositoryType._(value);
+      CreateProjectRequestBodyGitRepositoryType._(value);
 
   static const github = CreateProjectRequestBodyGitRepositoryType._('github');
-  static const githubLimited = CreateProjectRequestBodyGitRepositoryType._('github-limited');
+  static const githubLimited =
+      CreateProjectRequestBodyGitRepositoryType._('github-limited');
   static const gitlab = CreateProjectRequestBodyGitRepositoryType._('gitlab');
-  static const bitbucket = CreateProjectRequestBodyGitRepositoryType._('bitbucket');
+  static const bitbucket =
+      CreateProjectRequestBodyGitRepositoryType._('bitbucket');
   static const vercel = CreateProjectRequestBodyGitRepositoryType._('vercel');
-  static const cursorOrigin = CreateProjectRequestBodyGitRepositoryType._('cursor-origin');
+  static const cursorOrigin =
+      CreateProjectRequestBodyGitRepositoryType._('cursor-origin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectRequestBodyGitRepositoryType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectRequestBodyGitRepositoryType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

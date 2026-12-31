@@ -6,32 +6,43 @@ part of 'inline.dart';
 // Inline operation models
 class CreateIntegrationStoreDirectResponseStore implements SdkJsonModel {
   final CreateIntegrationStoreDirectResponseStoreProjectFilter? projectFilter;
-  final List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem> projectsMetadata;
+  final List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem>
+      projectsMetadata;
   final CreateIntegrationStoreDirectResponseStoreStatus? status;
   final double? totalConnectedProjects;
-  final CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded usageQuotaExceeded;
+  final CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded
+      usageQuotaExceeded;
   final CreateIntegrationStoreDirectResponseStoreBillingPlan? billingPlan;
   final CreateIntegrationStoreDirectResponseStoreCapabilities? capabilities;
   final String? directPartnerConsoleUrl;
   final String externalResourceId;
-  final CreateIntegrationStoreDirectResponseStoreExternalResourceStatus? externalResourceStatus;
-  final Map<String, CreateIntegrationStoreDirectResponseStoreMetadataValue>? metadata;
+  final CreateIntegrationStoreDirectResponseStoreExternalResourceStatus?
+      externalResourceStatus;
+  final Map<String, CreateIntegrationStoreDirectResponseStoreMetadataValue>?
+      metadata;
   final CreateIntegrationStoreDirectResponseStoreNotification? notification;
   final CreateIntegrationStoreDirectResponseStoreOwnership? ownership;
+
   /// The ID of the parent resource. Used to establish a parent-child relationship between resources, such as sandbox
   /// resources linking to their owner account resource.
   final String? parentId;
   final CreateIntegrationStoreDirectResponseStoreProduct product;
-  final CreateIntegrationStoreDirectResponseStoreProtocolSettings? protocolSettings;
+  final CreateIntegrationStoreDirectResponseStoreProtocolSettings?
+      protocolSettings;
+
   /// The timestamp when secret rotation was completed.
   final double? secretRotationCompletedAt;
+
   /// The timestamp when secret rotation was requested.
   final double? secretRotationRequestedAt;
+
   /// The ID of the user/team who requested the secret rotation.
   final String? secretRotationRequestedBy;
+
   /// The reason for the secret rotation request.
   final String? secretRotationRequestedReason;
   final List<CreateIntegrationStoreDirectResponseStoreSecretsItem> secrets;
+
   /// The deployment targets that this resource is available for.
   final List<CreateIntegrationStoreDirectResponseStoreTargetsItem>? targets;
 
@@ -62,16 +73,20 @@ class CreateIntegrationStoreDirectResponseStore implements SdkJsonModel {
 
   CreateIntegrationStoreDirectResponseStore Function({
     CreateIntegrationStoreDirectResponseStoreProjectFilter? projectFilter,
-    List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem> projectsMetadata,
+    List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem>
+        projectsMetadata,
     CreateIntegrationStoreDirectResponseStoreStatus? status,
     double? totalConnectedProjects,
-    CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded usageQuotaExceeded,
+    CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded
+        usageQuotaExceeded,
     CreateIntegrationStoreDirectResponseStoreBillingPlan? billingPlan,
     CreateIntegrationStoreDirectResponseStoreCapabilities? capabilities,
     String? directPartnerConsoleUrl,
     String externalResourceId,
-    CreateIntegrationStoreDirectResponseStoreExternalResourceStatus? externalResourceStatus,
-    Map<String, CreateIntegrationStoreDirectResponseStoreMetadataValue>? metadata,
+    CreateIntegrationStoreDirectResponseStoreExternalResourceStatus?
+        externalResourceStatus,
+    Map<String, CreateIntegrationStoreDirectResponseStoreMetadataValue>?
+        metadata,
     CreateIntegrationStoreDirectResponseStoreNotification? notification,
     CreateIntegrationStoreDirectResponseStoreOwnership? ownership,
     String? parentId,
@@ -108,189 +123,286 @@ class CreateIntegrationStoreDirectResponseStore implements SdkJsonModel {
     Object? secretRotationRequestedReason = sdkOmittedValue,
     Object? secrets = sdkOmittedValue,
     Object? targets = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStore(
-    projectFilter: identical(
-      projectFilter,
-      sdkOmittedValue,
-    ) ? this.projectFilter : projectFilter as CreateIntegrationStoreDirectResponseStoreProjectFilter?,
-    projectsMetadata: identical(
-      projectsMetadata,
-      sdkOmittedValue,
-    ) ? this.projectsMetadata : projectsMetadata as List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem>,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as CreateIntegrationStoreDirectResponseStoreStatus?,
-    totalConnectedProjects: identical(
-      totalConnectedProjects,
-      sdkOmittedValue,
-    ) ? this.totalConnectedProjects : totalConnectedProjects as double?,
-    usageQuotaExceeded: identical(
-      usageQuotaExceeded,
-      sdkOmittedValue,
-    ) ? this.usageQuotaExceeded : usageQuotaExceeded as CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded,
-    billingPlan: identical(
-      billingPlan,
-      sdkOmittedValue,
-    ) ? this.billingPlan : billingPlan as CreateIntegrationStoreDirectResponseStoreBillingPlan?,
-    capabilities: identical(
-      capabilities,
-      sdkOmittedValue,
-    ) ? this.capabilities : capabilities as CreateIntegrationStoreDirectResponseStoreCapabilities?,
-    directPartnerConsoleUrl: identical(
-      directPartnerConsoleUrl,
-      sdkOmittedValue,
-    ) ? this.directPartnerConsoleUrl : directPartnerConsoleUrl as String?,
-    externalResourceId: identical(
-      externalResourceId,
-      sdkOmittedValue,
-    ) ? this.externalResourceId : externalResourceId as String,
-    externalResourceStatus: identical(
-      externalResourceStatus,
-      sdkOmittedValue,
-    )
-      ? this.externalResourceStatus
-      : externalResourceStatus as CreateIntegrationStoreDirectResponseStoreExternalResourceStatus?,
-    metadata: identical(
-      metadata,
-      sdkOmittedValue,
-    ) ? this.metadata : metadata as Map<String, CreateIntegrationStoreDirectResponseStoreMetadataValue>?,
-    notification: identical(
-      notification,
-      sdkOmittedValue,
-    ) ? this.notification : notification as CreateIntegrationStoreDirectResponseStoreNotification?,
-    ownership: identical(
-      ownership,
-      sdkOmittedValue,
-    ) ? this.ownership : ownership as CreateIntegrationStoreDirectResponseStoreOwnership?,
-    parentId: identical(parentId, sdkOmittedValue) ? this.parentId : parentId as String?,
-    product: identical(
-      product,
-      sdkOmittedValue,
-    ) ? this.product : product as CreateIntegrationStoreDirectResponseStoreProduct,
-    protocolSettings: identical(
-      protocolSettings,
-      sdkOmittedValue,
-    ) ? this.protocolSettings : protocolSettings as CreateIntegrationStoreDirectResponseStoreProtocolSettings?,
-    secretRotationCompletedAt: identical(
-      secretRotationCompletedAt,
-      sdkOmittedValue,
-    ) ? this.secretRotationCompletedAt : secretRotationCompletedAt as double?,
-    secretRotationRequestedAt: identical(
-      secretRotationRequestedAt,
-      sdkOmittedValue,
-    ) ? this.secretRotationRequestedAt : secretRotationRequestedAt as double?,
-    secretRotationRequestedBy: identical(
-      secretRotationRequestedBy,
-      sdkOmittedValue,
-    ) ? this.secretRotationRequestedBy : secretRotationRequestedBy as String?,
-    secretRotationRequestedReason: identical(
-      secretRotationRequestedReason,
-      sdkOmittedValue,
-    ) ? this.secretRotationRequestedReason : secretRotationRequestedReason as String?,
-    secrets: identical(
-      secrets,
-      sdkOmittedValue,
-    ) ? this.secrets : secrets as List<CreateIntegrationStoreDirectResponseStoreSecretsItem>,
-    targets: identical(
-      targets,
-      sdkOmittedValue,
-    ) ? this.targets : targets as List<CreateIntegrationStoreDirectResponseStoreTargetsItem>?,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStore(
+        projectFilter: identical(
+          projectFilter,
+          sdkOmittedValue,
+        )
+            ? this.projectFilter
+            : projectFilter
+                as CreateIntegrationStoreDirectResponseStoreProjectFilter?,
+        projectsMetadata: identical(
+          projectsMetadata,
+          sdkOmittedValue,
+        )
+            ? this.projectsMetadata
+            : projectsMetadata as List<
+                CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem>,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status as CreateIntegrationStoreDirectResponseStoreStatus?,
+        totalConnectedProjects: identical(
+          totalConnectedProjects,
+          sdkOmittedValue,
+        )
+            ? this.totalConnectedProjects
+            : totalConnectedProjects as double?,
+        usageQuotaExceeded: identical(
+          usageQuotaExceeded,
+          sdkOmittedValue,
+        )
+            ? this.usageQuotaExceeded
+            : usageQuotaExceeded
+                as CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded,
+        billingPlan: identical(
+          billingPlan,
+          sdkOmittedValue,
+        )
+            ? this.billingPlan
+            : billingPlan
+                as CreateIntegrationStoreDirectResponseStoreBillingPlan?,
+        capabilities: identical(
+          capabilities,
+          sdkOmittedValue,
+        )
+            ? this.capabilities
+            : capabilities
+                as CreateIntegrationStoreDirectResponseStoreCapabilities?,
+        directPartnerConsoleUrl: identical(
+          directPartnerConsoleUrl,
+          sdkOmittedValue,
+        )
+            ? this.directPartnerConsoleUrl
+            : directPartnerConsoleUrl as String?,
+        externalResourceId: identical(
+          externalResourceId,
+          sdkOmittedValue,
+        )
+            ? this.externalResourceId
+            : externalResourceId as String,
+        externalResourceStatus: identical(
+          externalResourceStatus,
+          sdkOmittedValue,
+        )
+            ? this.externalResourceStatus
+            : externalResourceStatus
+                as CreateIntegrationStoreDirectResponseStoreExternalResourceStatus?,
+        metadata: identical(
+          metadata,
+          sdkOmittedValue,
+        )
+            ? this.metadata
+            : metadata as Map<String,
+                CreateIntegrationStoreDirectResponseStoreMetadataValue>?,
+        notification: identical(
+          notification,
+          sdkOmittedValue,
+        )
+            ? this.notification
+            : notification
+                as CreateIntegrationStoreDirectResponseStoreNotification?,
+        ownership: identical(
+          ownership,
+          sdkOmittedValue,
+        )
+            ? this.ownership
+            : ownership as CreateIntegrationStoreDirectResponseStoreOwnership?,
+        parentId: identical(parentId, sdkOmittedValue)
+            ? this.parentId
+            : parentId as String?,
+        product: identical(
+          product,
+          sdkOmittedValue,
+        )
+            ? this.product
+            : product as CreateIntegrationStoreDirectResponseStoreProduct,
+        protocolSettings: identical(
+          protocolSettings,
+          sdkOmittedValue,
+        )
+            ? this.protocolSettings
+            : protocolSettings
+                as CreateIntegrationStoreDirectResponseStoreProtocolSettings?,
+        secretRotationCompletedAt: identical(
+          secretRotationCompletedAt,
+          sdkOmittedValue,
+        )
+            ? this.secretRotationCompletedAt
+            : secretRotationCompletedAt as double?,
+        secretRotationRequestedAt: identical(
+          secretRotationRequestedAt,
+          sdkOmittedValue,
+        )
+            ? this.secretRotationRequestedAt
+            : secretRotationRequestedAt as double?,
+        secretRotationRequestedBy: identical(
+          secretRotationRequestedBy,
+          sdkOmittedValue,
+        )
+            ? this.secretRotationRequestedBy
+            : secretRotationRequestedBy as String?,
+        secretRotationRequestedReason: identical(
+          secretRotationRequestedReason,
+          sdkOmittedValue,
+        )
+            ? this.secretRotationRequestedReason
+            : secretRotationRequestedReason as String?,
+        secrets: identical(
+          secrets,
+          sdkOmittedValue,
+        )
+            ? this.secrets
+            : secrets
+                as List<CreateIntegrationStoreDirectResponseStoreSecretsItem>,
+        targets: identical(
+          targets,
+          sdkOmittedValue,
+        )
+            ? this.targets
+            : targets
+                as List<CreateIntegrationStoreDirectResponseStoreTargetsItem>?,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStore.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStore(
-    projectFilter: json['projectFilter'] != null ? CreateIntegrationStoreDirectResponseStoreProjectFilter.fromJson(
-      json['projectFilter'] as Map<String, dynamic>
-    ) : null,
-    projectsMetadata: sdkRequired<List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem>>(
-      (json['projectsMetadata'] as List?)?.map(
-        (e) => CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'projectsMetadata',
-    ),
-    status: json['status'] != null
-      ? CreateIntegrationStoreDirectResponseStoreStatus.fromJson(json['status'] as String)
-      : null,
-    totalConnectedProjects: (json['totalConnectedProjects'] as num?)?.toDouble(),
-    usageQuotaExceeded: sdkRequired<CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded>(
-      json['usageQuotaExceeded'] != null
-        ? CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded.fromJson(json['usageQuotaExceeded'] as bool)
-        : null,
-      'usageQuotaExceeded',
-    ),
-    billingPlan: json['billingPlan'] != null ? CreateIntegrationStoreDirectResponseStoreBillingPlan.fromJson(
-      json['billingPlan'] as Map<String, dynamic>
-    ) : null,
-    capabilities: json['capabilities'] != null ? CreateIntegrationStoreDirectResponseStoreCapabilities.fromJson(
-      json['capabilities'] as Map<String, dynamic>
-    ) : null,
-    directPartnerConsoleUrl: json['directPartnerConsoleUrl'] as String?,
-    externalResourceId: sdkRequired<String>(json['externalResourceId'] as String?, 'externalResourceId'),
-    externalResourceStatus: json['externalResourceStatus'] != null
-      ? CreateIntegrationStoreDirectResponseStoreExternalResourceStatus.fromJson(
-      json['externalResourceStatus'] as String
-    ) : null,
-    metadata: json['metadata'] == null ? null : Map<String, dynamic>.from(json['metadata'] as Map).map(
-      (key, value) => MapEntry(key, CreateIntegrationStoreDirectResponseStoreMetadataValue.fromJson(value))
-    ),
-    notification: json['notification'] != null ? CreateIntegrationStoreDirectResponseStoreNotification.fromJson(
-      json['notification'] as Map<String, dynamic>
-    ) : null,
-    ownership: json['ownership'] != null
-      ? CreateIntegrationStoreDirectResponseStoreOwnership.fromJson(json['ownership'] as String)
-      : null,
-    parentId: json['parentId'] as String?,
-    product: sdkRequired<CreateIntegrationStoreDirectResponseStoreProduct>(
-      json['product'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProduct.fromJson(json['product'] as Map<String, dynamic>)
-        : null,
-      'product',
-    ),
-    protocolSettings: json['protocolSettings'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProtocolSettings.fromJson(
-      json['protocolSettings'] as Map<String, dynamic>
-    ) : null,
-    secretRotationCompletedAt: (json['secretRotationCompletedAt'] as num?)?.toDouble(),
-    secretRotationRequestedAt: (json['secretRotationRequestedAt'] as num?)?.toDouble(),
-    secretRotationRequestedBy: json['secretRotationRequestedBy'] as String?,
-    secretRotationRequestedReason: json['secretRotationRequestedReason'] as String?,
-    secrets: sdkRequired<List<CreateIntegrationStoreDirectResponseStoreSecretsItem>>(
-      (json['secrets'] as List?)?.map(
-        (e) => CreateIntegrationStoreDirectResponseStoreSecretsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'secrets',
-    ),
-    targets: (json['targets'] as List?)?.map(
-      (e) => CreateIntegrationStoreDirectResponseStoreTargetsItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStore.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStore(
+            projectFilter: json['projectFilter'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProjectFilter
+                    .fromJson(json['projectFilter'] as Map<String, dynamic>)
+                : null,
+            projectsMetadata: sdkRequired<
+                List<
+                    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem>>(
+              (json['projectsMetadata'] as List?)
+                  ?.map((e) =>
+                      CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'projectsMetadata',
+            ),
+            status: json['status'] != null
+                ? CreateIntegrationStoreDirectResponseStoreStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            totalConnectedProjects:
+                (json['totalConnectedProjects'] as num?)?.toDouble(),
+            usageQuotaExceeded: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded>(
+              json['usageQuotaExceeded'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreUsageQuotaExceeded
+                      .fromJson(json['usageQuotaExceeded'] as bool)
+                  : null,
+              'usageQuotaExceeded',
+            ),
+            billingPlan: json['billingPlan'] != null
+                ? CreateIntegrationStoreDirectResponseStoreBillingPlan.fromJson(
+                    json['billingPlan'] as Map<String, dynamic>)
+                : null,
+            capabilities: json['capabilities'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilities
+                    .fromJson(json['capabilities'] as Map<String, dynamic>)
+                : null,
+            directPartnerConsoleUrl: json['directPartnerConsoleUrl'] as String?,
+            externalResourceId: sdkRequired<String>(
+                json['externalResourceId'] as String?, 'externalResourceId'),
+            externalResourceStatus: json['externalResourceStatus'] != null
+                ? CreateIntegrationStoreDirectResponseStoreExternalResourceStatus
+                    .fromJson(json['externalResourceStatus'] as String)
+                : null,
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        CreateIntegrationStoreDirectResponseStoreMetadataValue
+                            .fromJson(value))),
+            notification: json['notification'] != null
+                ? CreateIntegrationStoreDirectResponseStoreNotification
+                    .fromJson(json['notification'] as Map<String, dynamic>)
+                : null,
+            ownership: json['ownership'] != null
+                ? CreateIntegrationStoreDirectResponseStoreOwnership.fromJson(
+                    json['ownership'] as String)
+                : null,
+            parentId: json['parentId'] as String?,
+            product:
+                sdkRequired<CreateIntegrationStoreDirectResponseStoreProduct>(
+              json['product'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProduct.fromJson(
+                      json['product'] as Map<String, dynamic>)
+                  : null,
+              'product',
+            ),
+            protocolSettings: json['protocolSettings'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProtocolSettings
+                    .fromJson(json['protocolSettings'] as Map<String, dynamic>)
+                : null,
+            secretRotationCompletedAt:
+                (json['secretRotationCompletedAt'] as num?)?.toDouble(),
+            secretRotationRequestedAt:
+                (json['secretRotationRequestedAt'] as num?)?.toDouble(),
+            secretRotationRequestedBy:
+                json['secretRotationRequestedBy'] as String?,
+            secretRotationRequestedReason:
+                json['secretRotationRequestedReason'] as String?,
+            secrets: sdkRequired<
+                List<CreateIntegrationStoreDirectResponseStoreSecretsItem>>(
+              (json['secrets'] as List?)
+                  ?.map((e) =>
+                      CreateIntegrationStoreDirectResponseStoreSecretsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'secrets',
+            ),
+            targets: (json['targets'] as List?)
+                ?.map((e) =>
+                    CreateIntegrationStoreDirectResponseStoreTargetsItem
+                        .fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (projectFilter case final value?) 'projectFilter': value.toJson(),
-    'projectsMetadata': projectsMetadata.map((item) => item.toJson()).toList(),
-    'status': status?.toJson(),
-    if (totalConnectedProjects case final value?) 'totalConnectedProjects': value,
-    'usageQuotaExceeded': usageQuotaExceeded.toJson(),
-    if (billingPlan case final value?) 'billingPlan': value.toJson(),
-    if (capabilities case final value?) 'capabilities': value.toJson(),
-    if (directPartnerConsoleUrl case final value?) 'directPartnerConsoleUrl': value,
-    'externalResourceId': externalResourceId,
-    if (externalResourceStatus case final value?) 'externalResourceStatus': value.toJson(),
-    if (metadata case final value?) 'metadata': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (notification case final value?) 'notification': value.toJson(),
-    if (ownership case final value?) 'ownership': value.toJson(),
-    if (parentId case final value?) 'parentId': value,
-    'product': product.toJson(),
-    if (protocolSettings case final value?) 'protocolSettings': value.toJson(),
-    if (secretRotationCompletedAt case final value?) 'secretRotationCompletedAt': value,
-    if (secretRotationRequestedAt case final value?) 'secretRotationRequestedAt': value,
-    if (secretRotationRequestedBy case final value?) 'secretRotationRequestedBy': value,
-    if (secretRotationRequestedReason case final value?) 'secretRotationRequestedReason': value,
-    'secrets': secrets.map((item) => item.toJson()).toList(),
-    if (targets case final value?) 'targets': value.map((item) => item.toJson()).toList(),
-  };
+        if (projectFilter case final value?) 'projectFilter': value.toJson(),
+        'projectsMetadata':
+            projectsMetadata.map((item) => item.toJson()).toList(),
+        'status': status?.toJson(),
+        if (totalConnectedProjects case final value?)
+          'totalConnectedProjects': value,
+        'usageQuotaExceeded': usageQuotaExceeded.toJson(),
+        if (billingPlan case final value?) 'billingPlan': value.toJson(),
+        if (capabilities case final value?) 'capabilities': value.toJson(),
+        if (directPartnerConsoleUrl case final value?)
+          'directPartnerConsoleUrl': value,
+        'externalResourceId': externalResourceId,
+        if (externalResourceStatus case final value?)
+          'externalResourceStatus': value.toJson(),
+        if (metadata case final value?)
+          'metadata': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (notification case final value?) 'notification': value.toJson(),
+        if (ownership case final value?) 'ownership': value.toJson(),
+        if (parentId case final value?) 'parentId': value,
+        'product': product.toJson(),
+        if (protocolSettings case final value?)
+          'protocolSettings': value.toJson(),
+        if (secretRotationCompletedAt case final value?)
+          'secretRotationCompletedAt': value,
+        if (secretRotationRequestedAt case final value?)
+          'secretRotationRequestedAt': value,
+        if (secretRotationRequestedBy case final value?)
+          'secretRotationRequestedBy': value,
+        if (secretRotationRequestedReason case final value?)
+          'secretRotationRequestedReason': value,
+        'secrets': secrets.map((item) => item.toJson()).toList(),
+        if (targets case final value?)
+          'targets': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateIntegrationStoreDirectResponse implements SdkJsonModel {
@@ -298,63 +410,79 @@ class CreateIntegrationStoreDirectResponse implements SdkJsonModel {
 
   const CreateIntegrationStoreDirectResponse({required this.store});
 
-  CreateIntegrationStoreDirectResponse Function({
-    CreateIntegrationStoreDirectResponseStore? store
-  }) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponse Function(
+          {CreateIntegrationStoreDirectResponseStore? store})
+      get copyWith => _copyWith;
 
   CreateIntegrationStoreDirectResponse _copyWith(
-    {Object? store = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponse(
-    store: identical(store, sdkOmittedValue) ? this.store : store as CreateIntegrationStoreDirectResponseStore?,
-  );
+          {Object? store = sdkOmittedValue}) =>
+      CreateIntegrationStoreDirectResponse(
+        store: identical(store, sdkOmittedValue)
+            ? this.store
+            : store as CreateIntegrationStoreDirectResponseStore?,
+      );
 
-  factory CreateIntegrationStoreDirectResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponse(
-    store: json['store'] != null
-      ? CreateIntegrationStoreDirectResponseStore.fromJson(json['store'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory CreateIntegrationStoreDirectResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponse(
+            store: json['store'] != null
+                ? CreateIntegrationStoreDirectResponseStore.fromJson(
+                    json['store'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'store': store?.toJson(),
-  };
+        'store': store?.toJson(),
+      };
 }
 
-class UpdateInstallationRequestBodyBillingPlanDetailsItem implements SdkJsonModel {
+class UpdateInstallationRequestBodyBillingPlanDetailsItem
+    implements SdkJsonModel {
   final String label;
   final String? value;
 
-  const UpdateInstallationRequestBodyBillingPlanDetailsItem({required this.label, this.value});
+  const UpdateInstallationRequestBodyBillingPlanDetailsItem(
+      {required this.label, this.value});
 
-  UpdateInstallationRequestBodyBillingPlanDetailsItem Function({String label, String? value}) get copyWith => _copyWith;
+  UpdateInstallationRequestBodyBillingPlanDetailsItem Function(
+      {String label, String? value}) get copyWith => _copyWith;
 
   UpdateInstallationRequestBodyBillingPlanDetailsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateInstallationRequestBodyBillingPlanDetailsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      UpdateInstallationRequestBodyBillingPlanDetailsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory UpdateInstallationRequestBodyBillingPlanDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateInstallationRequestBodyBillingPlanDetailsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: json['value'] as String?,
-  ), json);
+  factory UpdateInstallationRequestBodyBillingPlanDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateInstallationRequestBodyBillingPlanDetailsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    if (value case final value?) 'value': value,
-  };
+        'label': label,
+        if (value case final value?) 'value': value,
+      };
 }
 
-class UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem implements SdkJsonModel {
+class UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem
+    implements SdkJsonModel {
   final String label;
   final String? value;
 
-  const UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem({required this.label, this.value});
+  const UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem(
+      {required this.label, this.value});
 
   UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem Function({
     String label,
@@ -364,22 +492,27 @@ class UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem implements 
   UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: json['value'] as String?,
-  ), json);
+  factory UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    if (value case final value?) 'value': value,
-  };
+        'label': label,
+        if (value case final value?) 'value': value,
+      };
 }
 
 class UpdateInstallationRequestBodyBillingPlan implements SdkJsonModel {
@@ -390,7 +523,8 @@ class UpdateInstallationRequestBodyBillingPlan implements SdkJsonModel {
   final bool? paymentMethodRequired;
   final String? cost;
   final List<UpdateInstallationRequestBodyBillingPlanDetailsItem>? details;
-  final List<UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem>? highlightedDetails;
+  final List<UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem>?
+      highlightedDetails;
   final String? effectiveDate;
   final Map<String, dynamic> additionalProperties;
 
@@ -404,8 +538,7 @@ class UpdateInstallationRequestBodyBillingPlan implements SdkJsonModel {
     this.details,
     this.highlightedDetails,
     this.effectiveDate,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   UpdateInstallationRequestBodyBillingPlan Function({
@@ -416,7 +549,8 @@ class UpdateInstallationRequestBodyBillingPlan implements SdkJsonModel {
     bool? paymentMethodRequired,
     String? cost,
     List<UpdateInstallationRequestBodyBillingPlanDetailsItem>? details,
-    List<UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem>? highlightedDetails,
+    List<UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem>?
+        highlightedDetails,
     String? effectiveDate,
   }) get copyWith => _copyWith;
 
@@ -430,86 +564,112 @@ class UpdateInstallationRequestBodyBillingPlan implements SdkJsonModel {
     Object? details = sdkOmittedValue,
     Object? highlightedDetails = sdkOmittedValue,
     Object? effectiveDate = sdkOmittedValue,
-  }) => UpdateInstallationRequestBodyBillingPlan(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateInstallationRequestBodyBillingPlanType,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    paymentMethodRequired: identical(
-      paymentMethodRequired,
-      sdkOmittedValue,
-    ) ? this.paymentMethodRequired : paymentMethodRequired as bool?,
-    cost: identical(cost, sdkOmittedValue) ? this.cost : cost as String?,
-    details: identical(
-      details,
-      sdkOmittedValue,
-    ) ? this.details : details as List<UpdateInstallationRequestBodyBillingPlanDetailsItem>?,
-    highlightedDetails: identical(
-      highlightedDetails,
-      sdkOmittedValue,
-    )
-      ? this.highlightedDetails
-      : highlightedDetails as List<UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem>?,
-    effectiveDate: identical(effectiveDate, sdkOmittedValue) ? this.effectiveDate : effectiveDate as String?,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      UpdateInstallationRequestBodyBillingPlan(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateInstallationRequestBodyBillingPlanType,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        paymentMethodRequired: identical(
+          paymentMethodRequired,
+          sdkOmittedValue,
+        )
+            ? this.paymentMethodRequired
+            : paymentMethodRequired as bool?,
+        cost: identical(cost, sdkOmittedValue) ? this.cost : cost as String?,
+        details: identical(
+          details,
+          sdkOmittedValue,
+        )
+            ? this.details
+            : details
+                as List<UpdateInstallationRequestBodyBillingPlanDetailsItem>?,
+        highlightedDetails: identical(
+          highlightedDetails,
+          sdkOmittedValue,
+        )
+            ? this.highlightedDetails
+            : highlightedDetails as List<
+                UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem>?,
+        effectiveDate: identical(effectiveDate, sdkOmittedValue)
+            ? this.effectiveDate
+            : effectiveDate as String?,
+        additionalProperties: additionalProperties,
+      );
 
-  factory UpdateInstallationRequestBodyBillingPlan.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateInstallationRequestBodyBillingPlan(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    type: sdkRequired<UpdateInstallationRequestBodyBillingPlanType>(
-      json['type'] != null ? UpdateInstallationRequestBodyBillingPlanType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    description: json['description'] as String?,
-    paymentMethodRequired: json['paymentMethodRequired'] as bool?,
-    cost: json['cost'] as String?,
-    details: (json['details'] as List?)?.map(
-      (e) => UpdateInstallationRequestBodyBillingPlanDetailsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    highlightedDetails: (json['highlightedDetails'] as List?)?.map(
-      (e) => UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    effectiveDate: json['effectiveDate'] as String?,
-    additionalProperties: Map.of(json)..removeWhere(
-      (key, _) => const <String>{
-        'id',
-        'type',
-        'name',
-        'description',
-        'paymentMethodRequired',
-        'cost',
-        'details',
-        'highlightedDetails',
-        'effectiveDate',
-      }.contains(key)
-    ),
-  ), json);
+  factory UpdateInstallationRequestBodyBillingPlan.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateInstallationRequestBodyBillingPlan(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            type: sdkRequired<UpdateInstallationRequestBodyBillingPlanType>(
+              json['type'] != null
+                  ? UpdateInstallationRequestBodyBillingPlanType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            description: json['description'] as String?,
+            paymentMethodRequired: json['paymentMethodRequired'] as bool?,
+            cost: json['cost'] as String?,
+            details: (json['details'] as List?)
+                ?.map((e) => UpdateInstallationRequestBodyBillingPlanDetailsItem
+                    .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            highlightedDetails: (json['highlightedDetails'] as List?)
+                ?.map((e) =>
+                    UpdateInstallationRequestBodyBillingPlanHighlightedDetailsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            effectiveDate: json['effectiveDate'] as String?,
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{
+                    'id',
+                    'type',
+                    'name',
+                    'description',
+                    'paymentMethodRequired',
+                    'cost',
+                    'details',
+                    'highlightedDetails',
+                    'effectiveDate',
+                  }.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'id': id,
-    'type': type.toJson(),
-    'name': name,
-    if (description case final value?) 'description': value,
-    if (paymentMethodRequired case final value?) 'paymentMethodRequired': value,
-    if (cost case final value?) 'cost': value,
-    if (details case final value?) 'details': value.map((item) => item.toJson()).toList(),
-    if (highlightedDetails case final value?) 'highlightedDetails': value.map((item) => item.toJson()).toList(),
-    if (effectiveDate case final value?) 'effectiveDate': value,
-  };
+        ...additionalProperties,
+        'id': id,
+        'type': type.toJson(),
+        'name': name,
+        if (description case final value?) 'description': value,
+        if (paymentMethodRequired case final value?)
+          'paymentMethodRequired': value,
+        if (cost case final value?) 'cost': value,
+        if (details case final value?)
+          'details': value.map((item) => item.toJson()).toList(),
+        if (highlightedDetails case final value?)
+          'highlightedDetails': value.map((item) => item.toJson()).toList(),
+        if (effectiveDate case final value?) 'effectiveDate': value,
+      };
 }
 
 class UpdateInstallationRequestBody implements SdkJsonModel {
   final UpdateInstallationRequestBodyStatus? status;
   final String? externalId;
   final UpdateInstallationRequestBodyBillingPlan? billingPlan;
+
   /// A notification to display to your customer. Send `null` to clear the current notification.
   final UpdateInstallationRequestNotification? notification;
 
-  const UpdateInstallationRequestBody({this.status, this.externalId, this.billingPlan, this.notification});
+  const UpdateInstallationRequestBody(
+      {this.status, this.externalId, this.billingPlan, this.notification});
 
   UpdateInstallationRequestBody Function({
     UpdateInstallationRequestBodyStatus? status,
@@ -523,36 +683,52 @@ class UpdateInstallationRequestBody implements SdkJsonModel {
     Object? externalId = sdkOmittedValue,
     Object? billingPlan = sdkOmittedValue,
     Object? notification = sdkOmittedValue,
-  }) => UpdateInstallationRequestBody(
-    status: identical(status, sdkOmittedValue) ? this.status : status as UpdateInstallationRequestBodyStatus?,
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    billingPlan: identical(
-      billingPlan,
-      sdkOmittedValue,
-    ) ? this.billingPlan : billingPlan as UpdateInstallationRequestBodyBillingPlan?,
-    notification: identical(
-      notification,
-      sdkOmittedValue,
-    ) ? this.notification : notification as UpdateInstallationRequestNotification?,
-  );
+  }) =>
+      UpdateInstallationRequestBody(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as UpdateInstallationRequestBodyStatus?,
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        billingPlan: identical(
+          billingPlan,
+          sdkOmittedValue,
+        )
+            ? this.billingPlan
+            : billingPlan as UpdateInstallationRequestBodyBillingPlan?,
+        notification: identical(
+          notification,
+          sdkOmittedValue,
+        )
+            ? this.notification
+            : notification as UpdateInstallationRequestNotification?,
+      );
 
   factory UpdateInstallationRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateInstallationRequestBody(
-    status: json['status'] != null ? UpdateInstallationRequestBodyStatus.fromJson(json['status'] as String) : null,
-    externalId: json['externalId'] as String?,
-    billingPlan: json['billingPlan'] != null ? UpdateInstallationRequestBodyBillingPlan.fromJson(
-      json['billingPlan'] as Map<String, dynamic>
-    ) : null,
-    notification: json['notification'] != null
-      ? UpdateInstallationRequestNotification.fromJson(json['notification'])
-      : null,
-  ), json);
+      sdkKeepRawJson(
+          UpdateInstallationRequestBody(
+            status: json['status'] != null
+                ? UpdateInstallationRequestBodyStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            externalId: json['externalId'] as String?,
+            billingPlan: json['billingPlan'] != null
+                ? UpdateInstallationRequestBodyBillingPlan.fromJson(
+                    json['billingPlan'] as Map<String, dynamic>)
+                : null,
+            notification: json['notification'] != null
+                ? UpdateInstallationRequestNotification.fromJson(
+                    json['notification'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (status case final value?) 'status': value.toJson(),
-    if (externalId case final value?) 'externalId': value,
-    if (billingPlan case final value?) 'billingPlan': value.toJson(),
-    if (notification case final value?) 'notification': value.toJson(),
-  };
+        if (status case final value?) 'status': value.toJson(),
+        if (externalId case final value?) 'externalId': value,
+        if (billingPlan case final value?) 'billingPlan': value.toJson(),
+        if (notification case final value?) 'notification': value.toJson(),
+      };
 }

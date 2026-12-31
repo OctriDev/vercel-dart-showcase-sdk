@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/vercel_ci.dart' as vercel_ci_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -21,7 +22,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('createVercelCiTaskAnalysis answers 401 with its declared error body', () async {
+    test('createVercelCiTaskAnalysis answers 401 with its declared error body',
+        () async {
       final example = MethodExample('createVercelCiTaskAnalysis', '401');
       await example.expectError(
         401,
@@ -36,33 +38,38 @@ void main() {
     });
 
     test('createVercelCiTaskConfigurationPullRequest', () async {
-      final example = MethodExample('createVercelCiTaskConfigurationPullRequest');
-      final actual = await vercel_ci_methods.createVercelCiTaskConfigurationPullRequest(
+      final example =
+          MethodExample('createVercelCiTaskConfigurationPullRequest');
+      final actual =
+          await vercel_ci_methods.createVercelCiTaskConfigurationPullRequest(
         config,
         analysisId: 'analysis-1',
-        tasks: (example.argument('tasks') as List).map(
-          (element) => CreateVercelCiTaskConfigurationPullRequestRequestBodyTasksItem.fromJson(
-            (element as Map).cast<String, dynamic>()
-          )
-        ).toList(),
+        tasks: (example.argument('tasks') as List)
+            .map((element) =>
+                CreateVercelCiTaskConfigurationPullRequestRequestBodyTasksItem
+                    .fromJson((element as Map).cast<String, dynamic>()))
+            .toList(),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );
       example.expectAnswer(actual);
     });
 
-    test('createVercelCiTaskConfigurationPullRequest answers 401 with its declared error body', () async {
-      final example = MethodExample('createVercelCiTaskConfigurationPullRequest', '401');
+    test(
+        'createVercelCiTaskConfigurationPullRequest answers 401 with its declared error body',
+        () async {
+      final example =
+          MethodExample('createVercelCiTaskConfigurationPullRequest', '401');
       await example.expectError(
         401,
         () => vercel_ci_methods.createVercelCiTaskConfigurationPullRequest(
           config,
           analysisId: 'analysis-1',
-          tasks: (example.argument('tasks') as List).map(
-            (element) => CreateVercelCiTaskConfigurationPullRequestRequestBodyTasksItem.fromJson(
-              (element as Map).cast<String, dynamic>()
-            )
-          ).toList(),
+          tasks: (example.argument('tasks') as List)
+              .map((element) =>
+                  CreateVercelCiTaskConfigurationPullRequestRequestBodyTasksItem
+                      .fromJson((element as Map).cast<String, dynamic>()))
+              .toList(),
           teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
           slug: 'my-team-url-slug',
         ),
@@ -81,7 +88,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiInvocation answers 401 with its declared error body', () async {
+    test('getVercelCiInvocation answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiInvocation', '401');
       await example.expectError(
         401,
@@ -108,7 +116,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiInvocationLogs answers 401 with its declared error body', () async {
+    test('getVercelCiInvocationLogs answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiInvocationLogs', '401');
       await example.expectError(
         401,
@@ -136,7 +145,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiInvocationTree answers 401 with its declared error body', () async {
+    test('getVercelCiInvocationTree answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiInvocationTree', '401');
       await example.expectError(
         401,
@@ -164,7 +174,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiJobDefinition answers 401 with its declared error body', () async {
+    test('getVercelCiJobDefinition answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiJobDefinition', '401');
       await example.expectError(
         401,
@@ -193,7 +204,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiJobRun answers 401 with its declared error body', () async {
+    test('getVercelCiJobRun answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiJobRun', '401');
       await example.expectError(
         401,
@@ -226,7 +238,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiJobRunLogs answers 401 with its declared error body', () async {
+    test('getVercelCiJobRunLogs answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiJobRunLogs', '401');
       await example.expectError(
         401,
@@ -258,7 +271,9 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiRepositorySettings answers 401 with its declared error body', () async {
+    test(
+        'getVercelCiRepositorySettings answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiRepositorySettings', '401');
       await example.expectError(
         401,
@@ -284,7 +299,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiTaskAnalysis answers 401 with its declared error body', () async {
+    test('getVercelCiTaskAnalysis answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiTaskAnalysis', '401');
       await example.expectError(
         401,
@@ -314,7 +330,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiTaskLogs answers 401 with its declared error body', () async {
+    test('getVercelCiTaskLogs answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiTaskLogs', '401');
       await example.expectError(
         401,
@@ -352,7 +369,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getVercelCiTaskRunLogs answers 401 with its declared error body', () async {
+    test('getVercelCiTaskRunLogs answers 401 with its declared error body',
+        () async {
       final example = MethodExample('getVercelCiTaskRunLogs', '401');
       await example.expectError(
         401,
@@ -385,7 +403,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listVercelCiBranches answers 401 with its declared error body', () async {
+    test('listVercelCiBranches answers 401 with its declared error body',
+        () async {
       final example = MethodExample('listVercelCiBranches', '401');
       await example.expectError(
         401,
@@ -410,7 +429,9 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listVercelCiInvocationAttempts answers 401 with its declared error body', () async {
+    test(
+        'listVercelCiInvocationAttempts answers 401 with its declared error body',
+        () async {
       final example = MethodExample('listVercelCiInvocationAttempts', '401');
       await example.expectError(
         401,
@@ -446,7 +467,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listVercelCiInvocations answers 401 with its declared error body', () async {
+    test('listVercelCiInvocations answers 401 with its declared error body',
+        () async {
       final example = MethodExample('listVercelCiInvocations', '401');
       await example.expectError(
         401,
@@ -483,7 +505,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listVercelCiJobDefinitions answers 401 with its declared error body', () async {
+    test('listVercelCiJobDefinitions answers 401 with its declared error body',
+        () async {
       final example = MethodExample('listVercelCiJobDefinitions', '401');
       await example.expectError(
         401,
@@ -510,7 +533,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listVercelCiJobRuns answers 401 with its declared error body', () async {
+    test('listVercelCiJobRuns answers 401 with its declared error body',
+        () async {
       final example = MethodExample('listVercelCiJobRuns', '401');
       await example.expectError(
         401,
@@ -538,7 +562,9 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listVercelCiTaskAnalysisTasks answers 401 with its declared error body', () async {
+    test(
+        'listVercelCiTaskAnalysisTasks answers 401 with its declared error body',
+        () async {
       final example = MethodExample('listVercelCiTaskAnalysisTasks', '401');
       await example.expectError(
         401,
@@ -567,7 +593,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listVercelCiTaskDefinitions answers 401 with its declared error body', () async {
+    test('listVercelCiTaskDefinitions answers 401 with its declared error body',
+        () async {
       final example = MethodExample('listVercelCiTaskDefinitions', '401');
       await example.expectError(
         401,
@@ -598,7 +625,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listVercelCiTaskRuns answers 401 with its declared error body', () async {
+    test('listVercelCiTaskRuns answers 401 with its declared error body',
+        () async {
       final example = MethodExample('listVercelCiTaskRuns', '401');
       await example.expectError(
         401,
@@ -627,7 +655,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('retryVercelCiInvocation answers 401 with its declared error body', () async {
+    test('retryVercelCiInvocation answers 401 with its declared error body',
+        () async {
       final example = MethodExample('retryVercelCiInvocation', '401');
       await example.expectError(
         401,
@@ -654,7 +683,8 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('searchVercelCiLogs answers 401 with its declared error body', () async {
+    test('searchVercelCiLogs answers 401 with its declared error body',
+        () async {
       final example = MethodExample('searchVercelCiLogs', '401');
       await example.expectError(
         401,
@@ -673,7 +703,8 @@ void main() {
       final example = MethodExample('updateVercelCiRepositorySettings');
       final actual = await vercel_ci_methods.updateVercelCiRepositorySettings(
         config,
-        provider: UpdateVercelCiRepositorySettingsProvider.fromJson('bitbucket'),
+        provider:
+            UpdateVercelCiRepositorySettingsProvider.fromJson('bitbucket'),
         organizationId: 'organization-1',
         repository: 'repository',
         ciEnabled: false,
@@ -683,13 +714,16 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('updateVercelCiRepositorySettings answers 401 with its declared error body', () async {
+    test(
+        'updateVercelCiRepositorySettings answers 401 with its declared error body',
+        () async {
       final example = MethodExample('updateVercelCiRepositorySettings', '401');
       await example.expectError(
         401,
         () => vercel_ci_methods.updateVercelCiRepositorySettings(
           config,
-          provider: UpdateVercelCiRepositorySettingsProvider.fromJson('bitbucket'),
+          provider:
+              UpdateVercelCiRepositorySettingsProvider.fromJson('bitbucket'),
           organizationId: 'organization-1',
           repository: 'repository',
           ciEnabled: false,

@@ -9,14 +9,19 @@ part of 'inline.dart';
 class UpdateMicrofrontendsResponseRollingReleaseGate implements SdkJsonModel {
   /// What to do when the gate trips: pause the rollout, or roll it back.
   final UpdateMicrofrontendsResponseRollingReleaseGateAction action;
+
   /// The checks to evaluate. An empty array means nothing is evaluated.
   final List<UpdateMicrofrontendsResponseRollingReleaseGateChecksItem> checks;
+
   /// When true, a tripped gate is only reported — {@link action} is not taken.
   final UpdateMicrofrontendsResponseRollingReleaseGateDryRun dryRun;
+
   /// Whether automated gating is enabled for this project's rollouts.
   final UpdateMicrofrontendsResponseRollingReleaseGateEnabled enabled;
+
   /// How many failing evaluations within {@link windowSize} trip the gate. Defaults to `3` when omitted.
   final double? failureThreshold;
+
   /// How many of the most recent evaluations {@link failureThreshold} is counted against. Defaults to `5` when omitted.
   final double? windowSize;
 
@@ -45,80 +50,112 @@ class UpdateMicrofrontendsResponseRollingReleaseGate implements SdkJsonModel {
     Object? enabled = sdkOmittedValue,
     Object? failureThreshold = sdkOmittedValue,
     Object? windowSize = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseRollingReleaseGate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateMicrofrontendsResponseRollingReleaseGateAction,
-    checks: identical(
-      checks,
-      sdkOmittedValue,
-    ) ? this.checks : checks as List<UpdateMicrofrontendsResponseRollingReleaseGateChecksItem>,
-    dryRun: identical(
-      dryRun,
-      sdkOmittedValue,
-    ) ? this.dryRun : dryRun as UpdateMicrofrontendsResponseRollingReleaseGateDryRun,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UpdateMicrofrontendsResponseRollingReleaseGateEnabled,
-    failureThreshold: identical(
-      failureThreshold,
-      sdkOmittedValue,
-    ) ? this.failureThreshold : failureThreshold as double?,
-    windowSize: identical(windowSize, sdkOmittedValue) ? this.windowSize : windowSize as double?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseRollingReleaseGate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as UpdateMicrofrontendsResponseRollingReleaseGateAction,
+        checks: identical(
+          checks,
+          sdkOmittedValue,
+        )
+            ? this.checks
+            : checks as List<
+                UpdateMicrofrontendsResponseRollingReleaseGateChecksItem>,
+        dryRun: identical(
+          dryRun,
+          sdkOmittedValue,
+        )
+            ? this.dryRun
+            : dryRun as UpdateMicrofrontendsResponseRollingReleaseGateDryRun,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UpdateMicrofrontendsResponseRollingReleaseGateEnabled,
+        failureThreshold: identical(
+          failureThreshold,
+          sdkOmittedValue,
+        )
+            ? this.failureThreshold
+            : failureThreshold as double?,
+        windowSize: identical(windowSize, sdkOmittedValue)
+            ? this.windowSize
+            : windowSize as double?,
+      );
 
-  factory UpdateMicrofrontendsResponseRollingReleaseGate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseRollingReleaseGate(
-    action: sdkRequired<UpdateMicrofrontendsResponseRollingReleaseGateAction>(
-      json['action'] != null
-        ? UpdateMicrofrontendsResponseRollingReleaseGateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    checks: sdkRequired<List<UpdateMicrofrontendsResponseRollingReleaseGateChecksItem>>(
-      (json['checks'] as List?)?.map(
-        (e) => UpdateMicrofrontendsResponseRollingReleaseGateChecksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'checks',
-    ),
-    dryRun: sdkRequired<UpdateMicrofrontendsResponseRollingReleaseGateDryRun>(
-      json['dryRun'] != null
-        ? UpdateMicrofrontendsResponseRollingReleaseGateDryRun.fromJson(json['dryRun'] as bool)
-        : null,
-      'dryRun',
-    ),
-    enabled: sdkRequired<UpdateMicrofrontendsResponseRollingReleaseGateEnabled>(
-      json['enabled'] != null
-        ? UpdateMicrofrontendsResponseRollingReleaseGateEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
-    windowSize: (json['windowSize'] as num?)?.toDouble(),
-  ), json);
+  factory UpdateMicrofrontendsResponseRollingReleaseGate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseRollingReleaseGate(
+            action: sdkRequired<
+                UpdateMicrofrontendsResponseRollingReleaseGateAction>(
+              json['action'] != null
+                  ? UpdateMicrofrontendsResponseRollingReleaseGateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            checks: sdkRequired<
+                List<UpdateMicrofrontendsResponseRollingReleaseGateChecksItem>>(
+              (json['checks'] as List?)
+                  ?.map((e) =>
+                      UpdateMicrofrontendsResponseRollingReleaseGateChecksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'checks',
+            ),
+            dryRun: sdkRequired<
+                UpdateMicrofrontendsResponseRollingReleaseGateDryRun>(
+              json['dryRun'] != null
+                  ? UpdateMicrofrontendsResponseRollingReleaseGateDryRun
+                      .fromJson(json['dryRun'] as bool)
+                  : null,
+              'dryRun',
+            ),
+            enabled: sdkRequired<
+                UpdateMicrofrontendsResponseRollingReleaseGateEnabled>(
+              json['enabled'] != null
+                  ? UpdateMicrofrontendsResponseRollingReleaseGateEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
+            windowSize: (json['windowSize'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'checks': checks.map((item) => item.toJson()).toList(),
-    'dryRun': dryRun.toJson(),
-    'enabled': enabled.toJson(),
-    if (failureThreshold case final value?) 'failureThreshold': value,
-    if (windowSize case final value?) 'windowSize': value,
-  };
+        'action': action.toJson(),
+        'checks': checks.map((item) => item.toJson()).toList(),
+        'dryRun': dryRun.toJson(),
+        'enabled': enabled.toJson(),
+        if (failureThreshold case final value?) 'failureThreshold': value,
+        if (windowSize case final value?) 'windowSize': value,
+      };
 }
 
 /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
 /// advancement rules. The final stage must always have targetPercentage: 100.
-class UpdateMicrofrontendsResponseRollingReleaseStagesItem implements SdkJsonModel {
+class UpdateMicrofrontendsResponseRollingReleaseStagesItem
+    implements SdkJsonModel {
   /// Duration in minutes for automatic advancement to the next stage
   final double? duration;
+
   /// Whether to linearly shift traffic over the duration of this stage
-  final UpdateMicrofrontendsResponseRollingReleaseStagesItemLinearShift? linearShift;
+  final UpdateMicrofrontendsResponseRollingReleaseStagesItemLinearShift?
+      linearShift;
+
   /// Whether or not this stage requires manual approval to proceed
-  final UpdateMicrofrontendsResponseRollingReleaseStagesItemRequireApproval? requireApproval;
+  final UpdateMicrofrontendsResponseRollingReleaseStagesItemRequireApproval?
+      requireApproval;
+
   /// The percentage of traffic to serve to the canary deployment (0-100)
   final double targetPercentage;
 
@@ -131,8 +168,10 @@ class UpdateMicrofrontendsResponseRollingReleaseStagesItem implements SdkJsonMod
 
   UpdateMicrofrontendsResponseRollingReleaseStagesItem Function({
     double? duration,
-    UpdateMicrofrontendsResponseRollingReleaseStagesItemLinearShift? linearShift,
-    UpdateMicrofrontendsResponseRollingReleaseStagesItemRequireApproval? requireApproval,
+    UpdateMicrofrontendsResponseRollingReleaseStagesItemLinearShift?
+        linearShift,
+    UpdateMicrofrontendsResponseRollingReleaseStagesItemRequireApproval?
+        requireApproval,
     double targetPercentage,
   }) get copyWith => _copyWith;
 
@@ -141,51 +180,74 @@ class UpdateMicrofrontendsResponseRollingReleaseStagesItem implements SdkJsonMod
     Object? linearShift = sdkOmittedValue,
     Object? requireApproval = sdkOmittedValue,
     Object? targetPercentage = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseRollingReleaseStagesItem(
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-    linearShift: identical(
-      linearShift,
-      sdkOmittedValue,
-    ) ? this.linearShift : linearShift as UpdateMicrofrontendsResponseRollingReleaseStagesItemLinearShift?,
-    requireApproval: identical(
-      requireApproval,
-      sdkOmittedValue,
-    ) ? this.requireApproval : requireApproval as UpdateMicrofrontendsResponseRollingReleaseStagesItemRequireApproval?,
-    targetPercentage: identical(targetPercentage, sdkOmittedValue) ? this.targetPercentage : targetPercentage as double,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseRollingReleaseStagesItem(
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as double?,
+        linearShift: identical(
+          linearShift,
+          sdkOmittedValue,
+        )
+            ? this.linearShift
+            : linearShift
+                as UpdateMicrofrontendsResponseRollingReleaseStagesItemLinearShift?,
+        requireApproval: identical(
+          requireApproval,
+          sdkOmittedValue,
+        )
+            ? this.requireApproval
+            : requireApproval
+                as UpdateMicrofrontendsResponseRollingReleaseStagesItemRequireApproval?,
+        targetPercentage: identical(targetPercentage, sdkOmittedValue)
+            ? this.targetPercentage
+            : targetPercentage as double,
+      );
 
-  factory UpdateMicrofrontendsResponseRollingReleaseStagesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseRollingReleaseStagesItem(
-    duration: (json['duration'] as num?)?.toDouble(),
-    linearShift: json['linearShift'] != null
-      ? UpdateMicrofrontendsResponseRollingReleaseStagesItemLinearShift.fromJson(json['linearShift'] as bool)
-      : null,
-    requireApproval: json['requireApproval'] != null
-      ? UpdateMicrofrontendsResponseRollingReleaseStagesItemRequireApproval.fromJson(json['requireApproval'] as bool)
-      : null,
-    targetPercentage: sdkRequired<double>((json['targetPercentage'] as num?)?.toDouble(), 'targetPercentage'),
-  ), json);
+  factory UpdateMicrofrontendsResponseRollingReleaseStagesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseRollingReleaseStagesItem(
+            duration: (json['duration'] as num?)?.toDouble(),
+            linearShift: json['linearShift'] != null
+                ? UpdateMicrofrontendsResponseRollingReleaseStagesItemLinearShift
+                    .fromJson(json['linearShift'] as bool)
+                : null,
+            requireApproval: json['requireApproval'] != null
+                ? UpdateMicrofrontendsResponseRollingReleaseStagesItemRequireApproval
+                    .fromJson(json['requireApproval'] as bool)
+                : null,
+            targetPercentage: sdkRequired<double>(
+                (json['targetPercentage'] as num?)?.toDouble(),
+                'targetPercentage'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (duration case final value?) 'duration': value,
-    if (linearShift case final value?) 'linearShift': value.toJson(),
-    if (requireApproval case final value?) 'requireApproval': value.toJson(),
-    'targetPercentage': targetPercentage,
-  };
+        if (duration case final value?) 'duration': value,
+        if (linearShift case final value?) 'linearShift': value.toJson(),
+        if (requireApproval case final value?)
+          'requireApproval': value.toJson(),
+        'targetPercentage': targetPercentage,
+      };
 }
 
 /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
 class UpdateMicrofrontendsResponseRollingRelease implements SdkJsonModel {
   /// Whether the request served by a canary deployment should return a header indicating a canary was served. Defaults
   /// to `false` when omitted.
-  final UpdateMicrofrontendsResponseRollingReleaseCanaryResponseHeader? canaryResponseHeader;
+  final UpdateMicrofrontendsResponseRollingReleaseCanaryResponseHeader?
+      canaryResponseHeader;
+
   /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
   /// `enabled: false`.
   final UpdateMicrofrontendsResponseRollingReleaseGate? gate;
+
   /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
   /// advancement rules. The final stage must always have targetPercentage: 100.
   final List<UpdateMicrofrontendsResponseRollingReleaseStagesItem>? stages;
+
   /// The environment that the release targets, currently only supports production. Adding in case we want to configure
   /// with alias groups or custom environments.
   final String target;
@@ -198,7 +260,8 @@ class UpdateMicrofrontendsResponseRollingRelease implements SdkJsonModel {
   });
 
   UpdateMicrofrontendsResponseRollingRelease Function({
-    UpdateMicrofrontendsResponseRollingReleaseCanaryResponseHeader? canaryResponseHeader,
+    UpdateMicrofrontendsResponseRollingReleaseCanaryResponseHeader?
+        canaryResponseHeader,
     UpdateMicrofrontendsResponseRollingReleaseGate? gate,
     List<UpdateMicrofrontendsResponseRollingReleaseStagesItem>? stages,
     String target,
@@ -209,88 +272,123 @@ class UpdateMicrofrontendsResponseRollingRelease implements SdkJsonModel {
     Object? gate = sdkOmittedValue,
     Object? stages = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseRollingRelease(
-    canaryResponseHeader: identical(
-      canaryResponseHeader,
-      sdkOmittedValue,
-    )
-      ? this.canaryResponseHeader
-      : canaryResponseHeader as UpdateMicrofrontendsResponseRollingReleaseCanaryResponseHeader?,
-    gate: identical(gate, sdkOmittedValue) ? this.gate : gate as UpdateMicrofrontendsResponseRollingReleaseGate?,
-    stages: identical(
-      stages,
-      sdkOmittedValue,
-    ) ? this.stages : stages as List<UpdateMicrofrontendsResponseRollingReleaseStagesItem>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseRollingRelease(
+        canaryResponseHeader: identical(
+          canaryResponseHeader,
+          sdkOmittedValue,
+        )
+            ? this.canaryResponseHeader
+            : canaryResponseHeader
+                as UpdateMicrofrontendsResponseRollingReleaseCanaryResponseHeader?,
+        gate: identical(gate, sdkOmittedValue)
+            ? this.gate
+            : gate as UpdateMicrofrontendsResponseRollingReleaseGate?,
+        stages: identical(
+          stages,
+          sdkOmittedValue,
+        )
+            ? this.stages
+            : stages
+                as List<UpdateMicrofrontendsResponseRollingReleaseStagesItem>?,
+        target:
+            identical(target, sdkOmittedValue) ? this.target : target as String,
+      );
 
-  factory UpdateMicrofrontendsResponseRollingRelease.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseRollingRelease(
-    canaryResponseHeader: json['canaryResponseHeader'] != null
-      ? UpdateMicrofrontendsResponseRollingReleaseCanaryResponseHeader.fromJson(json['canaryResponseHeader'] as bool)
-      : null,
-    gate: json['gate'] != null
-      ? UpdateMicrofrontendsResponseRollingReleaseGate.fromJson(json['gate'] as Map<String, dynamic>)
-      : null,
-    stages: (json['stages'] as List?)?.map(
-      (e) => UpdateMicrofrontendsResponseRollingReleaseStagesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-  ), json);
+  factory UpdateMicrofrontendsResponseRollingRelease.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseRollingRelease(
+            canaryResponseHeader: json['canaryResponseHeader'] != null
+                ? UpdateMicrofrontendsResponseRollingReleaseCanaryResponseHeader
+                    .fromJson(json['canaryResponseHeader'] as bool)
+                : null,
+            gate: json['gate'] != null
+                ? UpdateMicrofrontendsResponseRollingReleaseGate.fromJson(
+                    json['gate'] as Map<String, dynamic>)
+                : null,
+            stages: (json['stages'] as List?)
+                ?.map((e) =>
+                    UpdateMicrofrontendsResponseRollingReleaseStagesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canaryResponseHeader case final value?) 'canaryResponseHeader': value.toJson(),
-    if (gate case final value?) 'gate': value.toJson(),
-    if (stages case final value?) 'stages': value.map((item) => item.toJson()).toList(),
-    'target': target,
-  };
+        if (canaryResponseHeader case final value?)
+          'canaryResponseHeader': value.toJson(),
+        if (gate case final value?) 'gate': value.toJson(),
+        if (stages case final value?)
+          'stages': value.map((item) => item.toJson()).toList(),
+        'target': target,
+      };
 }
 
 class UpdateMicrofrontendsResponseSandbox implements SdkJsonModel {
-  final List<UpdateMicrofrontendsResponseSandboxFailoverRegionsItem>? failoverRegions;
+  final List<UpdateMicrofrontendsResponseSandboxFailoverRegionsItem>?
+      failoverRegions;
   final UpdateMicrofrontendsResponseSandboxRegion? region;
 
-  const UpdateMicrofrontendsResponseSandbox({this.failoverRegions, this.region});
+  const UpdateMicrofrontendsResponseSandbox(
+      {this.failoverRegions, this.region});
 
   UpdateMicrofrontendsResponseSandbox Function({
-    List<UpdateMicrofrontendsResponseSandboxFailoverRegionsItem>? failoverRegions,
+    List<UpdateMicrofrontendsResponseSandboxFailoverRegionsItem>?
+        failoverRegions,
     UpdateMicrofrontendsResponseSandboxRegion? region,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseSandbox _copyWith({
     Object? failoverRegions = sdkOmittedValue,
     Object? region = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseSandbox(
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    ) ? this.failoverRegions : failoverRegions as List<UpdateMicrofrontendsResponseSandboxFailoverRegionsItem>?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as UpdateMicrofrontendsResponseSandboxRegion?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseSandbox(
+        failoverRegions: identical(
+          failoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.failoverRegions
+            : failoverRegions as List<
+                UpdateMicrofrontendsResponseSandboxFailoverRegionsItem>?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as UpdateMicrofrontendsResponseSandboxRegion?,
+      );
 
-  factory UpdateMicrofrontendsResponseSandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseSandbox(
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => UpdateMicrofrontendsResponseSandboxFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-    region: json['region'] != null
-      ? UpdateMicrofrontendsResponseSandboxRegion.fromJson(json['region'] as String)
-      : null,
-  ), json);
+  factory UpdateMicrofrontendsResponseSandbox.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseSandbox(
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    UpdateMicrofrontendsResponseSandboxFailoverRegionsItem
+                        .fromJson(e as String))
+                .toList(),
+            region: json['region'] != null
+                ? UpdateMicrofrontendsResponseSandboxRegion.fromJson(
+                    json['region'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-    if (region case final value?) 'region': value.toJson(),
-  };
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+        if (region case final value?) 'region': value.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseSecurityManagedRulesAiBots implements SdkJsonModel {
+class UpdateMicrofrontendsResponseSecurityManagedRulesAiBots
+    implements SdkJsonModel {
   final UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsAction? action;
   final UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsActive active;
 
-  const UpdateMicrofrontendsResponseSecurityManagedRulesAiBots({this.action, required this.active});
+  const UpdateMicrofrontendsResponseSecurityManagedRulesAiBots(
+      {this.action, required this.active});
 
   UpdateMicrofrontendsResponseSecurityManagedRulesAiBots Function({
     UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsAction? action,
@@ -300,42 +398,57 @@ class UpdateMicrofrontendsResponseSecurityManagedRulesAiBots implements SdkJsonM
   UpdateMicrofrontendsResponseSecurityManagedRulesAiBots _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseSecurityManagedRulesAiBots(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsActive,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseSecurityManagedRulesAiBots(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsActive,
+      );
 
-  factory UpdateMicrofrontendsResponseSecurityManagedRulesAiBots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseSecurityManagedRulesAiBots(
-    action: json['action'] != null
-      ? UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsActive>(
-      json['active'] != null
-        ? UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseSecurityManagedRulesAiBots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseSecurityManagedRulesAiBots(
+            action: json['action'] != null
+                ? UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsActive>(
+              json['active'] != null
+                  ? UpdateMicrofrontendsResponseSecurityManagedRulesAiBotsActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter implements SdkJsonModel {
+class UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter
+    implements SdkJsonModel {
   final UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterAction? action;
   final UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterActive active;
 
-  const UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter({this.action, required this.active});
+  const UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter(
+      {this.action, required this.active});
 
   UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter Function({
     UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterAction? action,
@@ -345,42 +458,57 @@ class UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter implements SdkJs
   UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterActive,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterActive,
+      );
 
-  factory UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter(
-    action: json['action'] != null
-      ? UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterActive>(
-      json['active'] != null
-        ? UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseSecurityManagedRulesBotFilter(
+            action: json['action'] != null
+                ? UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterActive>(
+              json['active'] != null
+                  ? UpdateMicrofrontendsResponseSecurityManagedRulesBotFilterActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseSecurityManagedRulesOwasp implements SdkJsonModel {
+class UpdateMicrofrontendsResponseSecurityManagedRulesOwasp
+    implements SdkJsonModel {
   final UpdateMicrofrontendsResponseSecurityManagedRulesOwaspAction? action;
   final UpdateMicrofrontendsResponseSecurityManagedRulesOwaspActive active;
 
-  const UpdateMicrofrontendsResponseSecurityManagedRulesOwasp({this.action, required this.active});
+  const UpdateMicrofrontendsResponseSecurityManagedRulesOwasp(
+      {this.action, required this.active});
 
   UpdateMicrofrontendsResponseSecurityManagedRulesOwasp Function({
     UpdateMicrofrontendsResponseSecurityManagedRulesOwaspAction? action,
@@ -390,87 +518,122 @@ class UpdateMicrofrontendsResponseSecurityManagedRulesOwasp implements SdkJsonMo
   UpdateMicrofrontendsResponseSecurityManagedRulesOwasp _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseSecurityManagedRulesOwasp(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateMicrofrontendsResponseSecurityManagedRulesOwaspAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateMicrofrontendsResponseSecurityManagedRulesOwaspActive,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseSecurityManagedRulesOwasp(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateMicrofrontendsResponseSecurityManagedRulesOwaspAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UpdateMicrofrontendsResponseSecurityManagedRulesOwaspActive,
+      );
 
-  factory UpdateMicrofrontendsResponseSecurityManagedRulesOwasp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseSecurityManagedRulesOwasp(
-    action: json['action'] != null
-      ? UpdateMicrofrontendsResponseSecurityManagedRulesOwaspAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateMicrofrontendsResponseSecurityManagedRulesOwaspActive>(
-      json['active'] != null
-        ? UpdateMicrofrontendsResponseSecurityManagedRulesOwaspActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseSecurityManagedRulesOwasp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseSecurityManagedRulesOwasp(
+            action: json['action'] != null
+                ? UpdateMicrofrontendsResponseSecurityManagedRulesOwaspAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateMicrofrontendsResponseSecurityManagedRulesOwaspActive>(
+              json['active'] != null
+                  ? UpdateMicrofrontendsResponseSecurityManagedRulesOwaspActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesAction? action;
-  final UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive active;
+class UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesAction?
+      action;
+  final UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive
+      active;
 
-  const UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources({this.action, required this.active});
+  const UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources(
+      {this.action, required this.active});
 
   UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources Function({
-    UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesAction? action,
+    UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesAction?
+        action,
     UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive active,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive,
+      );
 
-  factory UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources(
-    action: json['action'] != null
-      ? UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive>(
-      json['active'] != null
-        ? UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSources(
+            action: json['action'] != null
+                ? UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive>(
+              json['active'] != null
+                  ? UpdateMicrofrontendsResponseSecurityManagedRulesTrafficSourcesActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetAction? action;
-  final UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetActive active;
+class UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetAction?
+      action;
+  final UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetActive
+      active;
 
-  const UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset({this.action, required this.active});
+  const UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset(
+      {this.action, required this.active});
 
   UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset Function({
     UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetAction? action,
@@ -480,33 +643,46 @@ class UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset implements S
   UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetActive,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetActive,
+      );
 
-  factory UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset(
-    action: json['action'] != null
-      ? UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetActive>(
-      json['active'] != null
-        ? UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseSecurityManagedRulesVercelRuleset(
+            action: json['action'] != null
+                ? UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetActive>(
+              json['active'] != null
+                  ? UpdateMicrofrontendsResponseSecurityManagedRulesVercelRulesetActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }

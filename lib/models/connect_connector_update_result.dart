@@ -8,10 +8,13 @@ part of 'connect.dart';
 class ConnectConnectorUpdateResult implements SdkJsonModel {
   /// Updated connector.
   final ConnectConnector connector;
+
   /// Present when affected users must authorize the connector's new permissions.
   final ConnectReconsent? reconsentNeeded;
+
   /// When true, prompt a team owner or administrator to reinstall the connector before relying on the change.
   final ConnectConnectorUpdateResultReinstallNeeded? reinstallNeeded;
+
   /// Result of synchronizing the change with the external service.
   final ConnectServiceSync? serviceSync;
 
@@ -34,41 +37,60 @@ class ConnectConnectorUpdateResult implements SdkJsonModel {
     Object? reconsentNeeded = sdkOmittedValue,
     Object? reinstallNeeded = sdkOmittedValue,
     Object? serviceSync = sdkOmittedValue,
-  }) => ConnectConnectorUpdateResult(
-    connector: identical(connector, sdkOmittedValue) ? this.connector : connector as ConnectConnector,
-    reconsentNeeded: identical(
-      reconsentNeeded,
-      sdkOmittedValue,
-    ) ? this.reconsentNeeded : reconsentNeeded as ConnectReconsent?,
-    reinstallNeeded: identical(
-      reinstallNeeded,
-      sdkOmittedValue,
-    ) ? this.reinstallNeeded : reinstallNeeded as ConnectConnectorUpdateResultReinstallNeeded?,
-    serviceSync: identical(serviceSync, sdkOmittedValue) ? this.serviceSync : serviceSync as ConnectServiceSync?,
-  );
+  }) =>
+      ConnectConnectorUpdateResult(
+        connector: identical(connector, sdkOmittedValue)
+            ? this.connector
+            : connector as ConnectConnector,
+        reconsentNeeded: identical(
+          reconsentNeeded,
+          sdkOmittedValue,
+        )
+            ? this.reconsentNeeded
+            : reconsentNeeded as ConnectReconsent?,
+        reinstallNeeded: identical(
+          reinstallNeeded,
+          sdkOmittedValue,
+        )
+            ? this.reinstallNeeded
+            : reinstallNeeded as ConnectConnectorUpdateResultReinstallNeeded?,
+        serviceSync: identical(serviceSync, sdkOmittedValue)
+            ? this.serviceSync
+            : serviceSync as ConnectServiceSync?,
+      );
 
   factory ConnectConnectorUpdateResult.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateResult(
-    connector: sdkRequired<ConnectConnector>(
-      json['connector'] != null ? ConnectConnector.fromJson(json['connector'] as Map<String, dynamic>) : null,
-      'connector',
-    ),
-    reconsentNeeded: json['reconsentNeeded'] != null ? ConnectReconsent.fromJson(
-      json['reconsentNeeded'] as Map<String, dynamic>
-    ) : null,
-    reinstallNeeded: json['reinstallNeeded'] != null
-      ? ConnectConnectorUpdateResultReinstallNeeded.fromJson(json['reinstallNeeded'] as bool)
-      : null,
-    serviceSync: json['serviceSync'] != null ? ConnectServiceSync.fromJson(
-      json['serviceSync'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          ConnectConnectorUpdateResult(
+            connector: sdkRequired<ConnectConnector>(
+              json['connector'] != null
+                  ? ConnectConnector.fromJson(
+                      json['connector'] as Map<String, dynamic>)
+                  : null,
+              'connector',
+            ),
+            reconsentNeeded: json['reconsentNeeded'] != null
+                ? ConnectReconsent.fromJson(
+                    json['reconsentNeeded'] as Map<String, dynamic>)
+                : null,
+            reinstallNeeded: json['reinstallNeeded'] != null
+                ? ConnectConnectorUpdateResultReinstallNeeded.fromJson(
+                    json['reinstallNeeded'] as bool)
+                : null,
+            serviceSync: json['serviceSync'] != null
+                ? ConnectServiceSync.fromJson(
+                    json['serviceSync'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connector': connector.toJson(),
-    if (reconsentNeeded case final value?) 'reconsentNeeded': value.toJson(),
-    if (reinstallNeeded case final value?) 'reinstallNeeded': value.toJson(),
-    if (serviceSync case final value?) 'serviceSync': value.toJson(),
-  };
+        'connector': connector.toJson(),
+        if (reconsentNeeded case final value?)
+          'reconsentNeeded': value.toJson(),
+        if (reinstallNeeded case final value?)
+          'reinstallNeeded': value.toJson(),
+        if (serviceSync case final value?) 'serviceSync': value.toJson(),
+      };
 }

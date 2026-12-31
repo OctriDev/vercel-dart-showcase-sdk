@@ -64,20 +64,27 @@ Future<ConnectConnectorList> listConnectors(ClientConfig config,
             'slug': slug
           },
           operationId: 'listConnectors',
-          fromJsonRaw: (value) => ConnectConnectorList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ConnectConnectorList.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '422': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '422': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves a connector by its stable ID or team-scoped UID. Use a dashboard or team requester, or a deployment's
 /// project OIDC token; project requesters can read only connectors linked to their project and environment.
@@ -100,26 +107,34 @@ Future<ConnectConnector> getConnector(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ConnectConnector>('GET',
+  return (await sdkRequest<ConnectConnector>(
+          'GET',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}',
+              '/${SdkUtils.pathSegment('connector', connector)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getConnector',
-          fromJsonRaw: (value) => ConnectConnector.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ConnectConnector.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '422': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '422': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Deletes a connector and its project connections and installation records. Use this operation when you want to remove
 /// the connector and its associated connections and installations from the team.
@@ -141,27 +156,35 @@ Future<void> deleteConnector(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}',
+              '/${SdkUtils.pathSegment('connector', connector)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
           operationId: 'deleteConnector',
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '422': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '502': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '422': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '502': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Creates a connector with provider configuration or a service connection method, and can optionally link it to a
 /// project. Choose either full configuration with `type` or preset configuration with `service` and `connectionMethod`;
@@ -264,7 +287,8 @@ Future<ConnectConnectorCreateResult> createConnector(ClientConfig config,
     sdkValidatePattern('icon', icon, '^[0-9a-fA-F]{40}\$');
   }
   if (backgroundColor != null) {
-    sdkValidatePattern('backgroundColor', backgroundColor, '^#[0-9a-fA-F]{6}\$');
+    sdkValidatePattern(
+        'backgroundColor', backgroundColor, '^#[0-9a-fA-F]{6}\$');
   }
   if (accentColor != null) {
     sdkValidatePattern('accentColor', accentColor, '^#[0-9a-fA-F]{6}\$');
@@ -299,28 +323,39 @@ Future<ConnectConnectorCreateResult> createConnector(ClientConfig config,
             'environments': SdkUtils.optional(environments),
             'triggers': SdkUtils.optional(triggers),
             'triggerType': SdkUtils.optional(triggerType),
-            'triggerVerificationInput': SdkUtils.optional(triggerVerificationInput),
-            'triggerRegistrationInput': SdkUtils.optional(triggerRegistrationInput),
+            'triggerVerificationInput':
+                SdkUtils.optional(triggerVerificationInput),
+            'triggerRegistrationInput':
+                SdkUtils.optional(triggerRegistrationInput),
             'triggerDestination': SdkUtils.optional(triggerDestination),
             'events': SdkUtils.optional(events)
           },
           operationId: 'createConnector',
-          fromJsonRaw: (value) => ConnectConnectorCreateResult.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ConnectConnectorCreateResult.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '422': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '502': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '422': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '502': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Updates a connector and returns the connector with any service-side update signals you must handle. Supply at least
 /// one connector field to change; `teamId` and `slug` scope the request and cannot be sent together. Check the response
@@ -390,15 +425,18 @@ Future<ConnectConnectorUpdateResult> updateConnector(ClientConfig config,
     sdkValidatePattern('icon', icon, '^[0-9a-fA-F]{40}\$');
   }
 
-  return (await sdkRequest<ConnectConnectorUpdateResult>('PATCH',
+  return (await sdkRequest<ConnectConnectorUpdateResult>(
+          'PATCH',
           '/v2/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}',
+              '/${SdkUtils.pathSegment('connector', connector)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
             'triggers': SdkUtils.optional(triggers),
-            'triggerVerificationInput': SdkUtils.optional(triggerVerificationInput),
-            'triggerRegistrationInput': SdkUtils.optional(triggerRegistrationInput),
+            'triggerVerificationInput':
+                SdkUtils.optional(triggerVerificationInput),
+            'triggerRegistrationInput':
+                SdkUtils.optional(triggerRegistrationInput),
             'events': SdkUtils.optional(events),
             'data': SdkUtils.optional(data),
             'icon': SdkUtils.optional(icon),
@@ -408,22 +446,31 @@ Future<ConnectConnectorUpdateResult> updateConnector(ClientConfig config,
             'name': SdkUtils.optional(name)
           },
           operationId: 'updateConnector',
-          fromJsonRaw: (value) => ConnectConnectorUpdateResult.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ConnectConnectorUpdateResult.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '422': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '502': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '422': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '502': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Replaces the complete set of trigger destinations for a connector. Submit all destinations you want to retain in
 /// `destinations`; an empty array removes every destination, and the replacement can contain at most three entries.
@@ -443,37 +490,45 @@ Future<ConnectConnectorUpdateResult> updateConnector(ClientConfig config,
 ///   both are omitted, Vercel uses the team associated with the token or the
 ///   authenticated user's default team. The request returns 401 if no team can be
 ///   selected.
-Future<ConnectConnector>
-    replaceConnectorTriggerDestinations(ClientConfig config,
-        {required String connector,
-        required List<ConnectTriggerDestinationInput> destinations,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ConnectConnector> replaceConnectorTriggerDestinations(
+    ClientConfig config,
+    {required String connector,
+    required List<ConnectTriggerDestinationInput> destinations,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   validateItems('destinations', destinations, max: 3);
 
-  return (await sdkRequest<ConnectConnector>('PATCH',
+  return (await sdkRequest<ConnectConnector>(
+          'PATCH',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}'
-'/trigger-destinations',
+              '/${SdkUtils.pathSegment('connector', connector)}'
+              '/trigger-destinations',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'destinations': destinations},
           operationId: 'replaceConnectorTriggerDestinations',
-          fromJsonRaw: (value) => ConnectConnector.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ConnectConnector.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '422': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '422': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Disconnects a managed connector from its provider-side manager. Use this operation when you want the connector to
 /// stop being managed by that provider.
@@ -485,17 +540,18 @@ Future<ConnectConnector> ejectManagedConnector(ClientConfig config,
     {required String connector,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ConnectConnector>('POST',
+  return (await sdkRequest<ConnectConnector>(
+          'POST',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/managed/eject',
+              '/${SdkUtils.pathSegment('connector', connector)}/managed/eject',
           config: config,
           query: {'slug': slug},
           operationId: 'ejectManagedConnector',
-          fromJsonRaw: (value) => ConnectConnector.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ConnectConnector.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// List the projects connected to a connector and the environments where each connection is available.
 ///
@@ -511,21 +567,22 @@ Future<ConnectConnector> ejectManagedConnector(ClientConfig config,
 ///   both are omitted, Vercel uses the team associated with the token or the
 ///   authenticated user's default team. The request returns 401 if no team can be
 ///   selected.
-Future<ConnectConnectorProjectConnectionList>
-    listConnectorProjectConnections(ClientConfig config,
-        {required String connector,
-        int? limit,
-        String? cursor,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ConnectConnectorProjectConnectionList> listConnectorProjectConnections(
+    ClientConfig config,
+    {required String connector,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1, max: 100);
   }
 
-  return (await sdkRequest<ConnectConnectorProjectConnectionList>('GET',
+  return (await sdkRequest<ConnectConnectorProjectConnectionList>(
+          'GET',
           '/v2/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/projects',
+              '/${SdkUtils.pathSegment('connector', connector)}/projects',
           config: config,
           query: {
             'limit': limit,
@@ -534,19 +591,26 @@ Future<ConnectConnectorProjectConnectionList>
             'slug': slug
           },
           operationId: 'listConnectorProjectConnections',
-          fromJsonRaw: (value) => ConnectConnectorProjectConnectionList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ConnectConnectorProjectConnectionList.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Get the configuration that connects a connector to a project.
 ///
@@ -561,33 +625,40 @@ Future<ConnectConnectorProjectConnectionList>
 ///   both are omitted, Vercel uses the team associated with the token or the
 ///   authenticated user's default team. The request returns 401 if no team can be
 ///   selected.
-Future<ConnectProjectConnection>
-    getConnectorProjectConnection(ClientConfig config,
-        {required String connector,
-        required String projectId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ConnectProjectConnection>('GET',
+Future<ConnectProjectConnection> getConnectorProjectConnection(
+    ClientConfig config,
+    {required String connector,
+    required String projectId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<ConnectProjectConnection>(
+          'GET',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/projects'
-'/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('connector', connector)}/projects'
+              '/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getConnectorProjectConnection',
-          fromJsonRaw: (value) => ConnectProjectConnection.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ConnectProjectConnection.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Connect a connector to a project, or replace the environments on an existing project connection.
 ///
@@ -605,37 +676,44 @@ Future<ConnectProjectConnection>
 ///   both are omitted, Vercel uses the team associated with the token or the
 ///   authenticated user's default team. The request returns 401 if no team can be
 ///   selected.
-Future<ConnectProjectConnection>
-    upsertConnectorProjectConnection(ClientConfig config,
-        {required String connector,
-        required String projectId,
-        required List<String> environments,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ConnectProjectConnection> upsertConnectorProjectConnection(
+    ClientConfig config,
+    {required String connector,
+    required String projectId,
+    required List<String> environments,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   validateItems('environments', environments, min: 1);
 
-  return (await sdkRequest<ConnectProjectConnection>('POST',
+  return (await sdkRequest<ConnectProjectConnection>(
+          'POST',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/projects'
-'/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('connector', connector)}/projects'
+              '/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'environments': environments},
           operationId: 'upsertConnectorProjectConnection',
-          fromJsonRaw: (value) => ConnectProjectConnection.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ConnectProjectConnection.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Deletes the connection between a connector and a project. Supply the connector identifier or URL-encoded team-scoped
 /// UID in `connector` and the Vercel project ID in `projectId`. Use `teamId` or `slug` to select a team when the token
@@ -660,26 +738,32 @@ Future<void> deleteConnectorProjectConnection(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/projects'
-'/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('connector', connector)}/projects'
+              '/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
           operationId: 'deleteConnectorProjectConnection',
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '409': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '409': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// List the connectors connected to a project and the environments where each connection is available.
 ///
@@ -694,21 +778,22 @@ Future<void> deleteConnectorProjectConnection(ClientConfig config,
 ///   both are omitted, Vercel uses the team associated with the token or the
 ///   authenticated user's default team. The request returns 401 if no team can be
 ///   selected.
-Future<ConnectProjectConnectorConnectionList>
-    listProjectConnectorConnections(ClientConfig config,
-        {required String projectId,
-        int? limit,
-        String? cursor,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ConnectProjectConnectorConnectionList> listProjectConnectorConnections(
+    ClientConfig config,
+    {required String projectId,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1, max: 100);
   }
 
-  return (await sdkRequest<ConnectProjectConnectorConnectionList>('GET',
+  return (await sdkRequest<ConnectProjectConnectorConnectionList>(
+          'GET',
           '/v2/connect/projects/${SdkUtils.pathSegment('projectId', projectId)}'
-'/connectors',
+              '/connectors',
           config: config,
           query: {
             'limit': limit,
@@ -717,18 +802,24 @@ Future<ConnectProjectConnectorConnectionList>
             'slug': slug
           },
           operationId: 'listProjectConnectorConnections',
-          fromJsonRaw: (value) => ConnectProjectConnectorConnectionList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ConnectProjectConnectorConnectionList.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '404': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
-            '410': (value) => ConnectError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
+            '410': (value) =>
+                ConnectError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves an access token for a connector, scoped to the authenticated user or another subject specified in the
 /// request body. Supply the connector identifier in the path and optionally provide token settings such as `scopes`,
@@ -745,7 +836,8 @@ Future<GetConnectorTokenResponse> getConnectorToken(ClientConfig config,
     List<String>? audience,
     List<String>? scopes,
     List<String>? resources,
-    List<GetConnectorTokenRequestBodyAuthorizationDetailsItem>? authorizationDetails,
+    List<GetConnectorTokenRequestBodyAuthorizationDetailsItem>?
+        authorizationDetails,
     double? validityBufferMs,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetConnectorTokenResponse>('POST',
@@ -761,11 +853,11 @@ Future<GetConnectorTokenResponse> getConnectorToken(ClientConfig config,
             'validityBufferMs': SdkUtils.optional(validityBufferMs)
           },
           operationId: 'getConnectorToken',
-          fromJsonRaw: (value) => GetConnectorTokenResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetConnectorTokenResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates an authorization request for a connector and returns the URL and verifier details needed to complete the
 /// authorization flow. Supply the connector identifier and, if needed, settings such as `subject`, `scopes`,
@@ -783,7 +875,8 @@ Future<CreateConnectorAuthorizationRequestResponse>
         List<String>? audience,
         List<String>? scopes,
         List<String>? resources,
-        List<CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>? authorizationDetails,
+        List<CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>?
+            authorizationDetails,
         double? validityBufferMs,
         String? returnUrl,
         String? webhook,
@@ -792,9 +885,10 @@ Future<CreateConnectorAuthorizationRequestResponse>
         double? expiresInMs,
         Map<String, String>? additionalParams,
         RequestOptions? requestOptions}) async {
-  return (await sdkRequest<CreateConnectorAuthorizationRequestResponse>('POST',
+  return (await sdkRequest<CreateConnectorAuthorizationRequestResponse>(
+          'POST',
           '/v1/connect/authorize'
-'/${SdkUtils.pathSegment('connector', connector)}',
+              '/${SdkUtils.pathSegment('connector', connector)}',
           config: config,
           body: {
             'subject': SdkUtils.optional(subject),
@@ -812,7 +906,9 @@ Future<CreateConnectorAuthorizationRequestResponse>
             'additionalParams': SdkUtils.optional(additionalParams)
           },
           operationId: 'createConnectorAuthorizationRequest',
-          fromJsonRaw: (value) => CreateConnectorAuthorizationRequestResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateConnectorAuthorizationRequestResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

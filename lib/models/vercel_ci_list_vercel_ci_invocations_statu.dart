@@ -5,32 +5,40 @@ part of 'vercel_ci_list_vercel_ci.dart';
 
 // vercel_ci_list_vercel_ci domain models
 final class ListVercelCiInvocationsStatu {
-
   final String value;
 
   const ListVercelCiInvocationsStatu._(this.value);
 
-  factory ListVercelCiInvocationsStatu.fromJson(String value) => ListVercelCiInvocationsStatu._(value);
+  factory ListVercelCiInvocationsStatu.fromJson(String value) =>
+      ListVercelCiInvocationsStatu._(value);
 
   static const new_ = ListVercelCiInvocationsStatu._('new');
   static const skipped = ListVercelCiInvocationsStatu._('skipped');
   static const bootstrapping = ListVercelCiInvocationsStatu._('bootstrapping');
-  static const bootstrappingFailed = ListVercelCiInvocationsStatu._('bootstrapping_failed');
+  static const bootstrappingFailed =
+      ListVercelCiInvocationsStatu._('bootstrapping_failed');
   static const snapshotted = ListVercelCiInvocationsStatu._('snapshotted');
   static const sandboxNamed = ListVercelCiInvocationsStatu._('sandbox_named');
-  static const jobsOnHiveCloneDispatched = ListVercelCiInvocationsStatu._('jobs_on_hive_clone_dispatched');
-  static const jobsOnHiveDispatched = ListVercelCiInvocationsStatu._('jobs_on_hive_dispatched');
-  static const jobsOnHiveCompleted = ListVercelCiInvocationsStatu._('jobs_on_hive_completed');
-  static const jobsOnHiveFailed = ListVercelCiInvocationsStatu._('jobs_on_hive_failed');
+  static const jobsOnHiveCloneDispatched =
+      ListVercelCiInvocationsStatu._('jobs_on_hive_clone_dispatched');
+  static const jobsOnHiveDispatched =
+      ListVercelCiInvocationsStatu._('jobs_on_hive_dispatched');
+  static const jobsOnHiveCompleted =
+      ListVercelCiInvocationsStatu._('jobs_on_hive_completed');
+  static const jobsOnHiveFailed =
+      ListVercelCiInvocationsStatu._('jobs_on_hive_failed');
   static const awaitingJobs = ListVercelCiInvocationsStatu._('awaiting_jobs');
   static const completed = ListVercelCiInvocationsStatu._('completed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListVercelCiInvocationsStatu && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListVercelCiInvocationsStatu && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

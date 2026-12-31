@@ -4,25 +4,38 @@
 part of 'integrations_search.dart';
 
 // integrations_search domain models
-sealed class SearchRepoResponseWithGitAccountProviderBitbucketReposItemId extends SdkUnion {
+sealed class SearchRepoResponseWithGitAccountProviderBitbucketReposItemId
+    extends SdkUnion {
   const SearchRepoResponseWithGitAccountProviderBitbucketReposItemId();
-  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemId.fromJson(Object? json) {
-    if (json is String) { return SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdString(json); }
-    if (json is num) { return SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for SearchRepoResponseWithGitAccountProviderBitbucketReposItemId");
+  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdString(
+          json);
+    }
+    if (json is num) {
+      return SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for SearchRepoResponseWithGitAccountProviderBitbucketReposItemId");
   }
 }
 
 final class SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdString
-  extends SearchRepoResponseWithGitAccountProviderBitbucketReposItemId {
+    extends SearchRepoResponseWithGitAccountProviderBitbucketReposItemId {
   final String value;
-  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdString(this.value);
-  @override Object? toJson() => value;
+  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdDouble
-  extends SearchRepoResponseWithGitAccountProviderBitbucketReposItemId {
+    extends SearchRepoResponseWithGitAccountProviderBitbucketReposItemId {
   final double value;
-  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdDouble(this.value);
-  @override Object? toJson() => value;
+  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

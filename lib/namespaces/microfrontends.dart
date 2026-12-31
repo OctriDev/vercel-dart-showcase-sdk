@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class MicrofrontendsNamespace {
   final ClientConfig _config;
   MicrofrontendsNamespace(ClientConfig config) : _config = config;
+
   /// Lists the microfrontends group IDs for a team. Use `teamId` or `slug` to specify which team's groups to retrieve.
   ///
   /// Get the microfrontends group IDs for a team.
@@ -59,12 +60,11 @@ class MicrofrontendsNamespace {
   /// and use `teamId` or `slug` to scope the request to a team when needed.
   ///
   /// Get the microfrontends config for a project by ID or name.
-  Future<GetMicrofrontendsConfigForProjectResponse>
-      getConfigForProject(
-          {required String projectIdOrName,
-          String? teamId,
-          String? slug,
-          RequestOptions? requestOptions}) async {
+  Future<GetMicrofrontendsConfigForProjectResponse> getConfigForProject(
+      {required String projectIdOrName,
+      String? teamId,
+      String? slug,
+      RequestOptions? requestOptions}) async {
     return microfrontends_methods.getMicrofrontendsConfigForProject(
       _config,
       projectIdOrName: projectIdOrName,
@@ -81,8 +81,11 @@ class MicrofrontendsNamespace {
   Future<CreateMicrofrontendsGroupWithApplicationsResponse>
       createGroupWithApplications(
           {required String groupName,
-          required CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp defaultApp,
-          required List<CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem> otherApplications,
+          required CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp
+              defaultApp,
+          required List<
+                  CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem>
+              otherApplications,
           String? teamId,
           String? slug,
           RequestOptions? requestOptions}) async {
@@ -96,5 +99,4 @@ class MicrofrontendsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

@@ -5,75 +5,98 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover {
-
   final bool value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover.fromJson(bool value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover
+          ._(value);
 
-  static const false_ = UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover._(false);
-  static const true_ = UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover
+          ._(false);
+  static const true_ =
+      UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigFunctionZeroConfigFailover &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled {
-
   final bool value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled._(value);
 
-  static const false_ = UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled._(false);
-  static const true_ = UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled._(false);
+  static const true_ =
+      UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled && other.value == value;
+      other is UploadProjectAvatarResponseDefaultResourceConfigIsNSNBDisabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled {
-
   final bool value;
 
-  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled._(this.value);
+  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled._(value);
+  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled._(
+          value);
 
-  static const false_ = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled._(false);
-  static const true_ = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled._(
+          false);
+  static const true_ =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled && other.value == value;
+      other
+          is UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Customer-configurable deployment sources. Every deploy classifies to exactly one. JSON schema in
@@ -88,242 +111,295 @@ final class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnab
 /// They're not in this union because they aren't customer-configurable; they bypass `checkDeploymentSources` entirely.
 /// v0 is intentionally NOT among them: like the CLI, it's a real product surface and is policy-controllable.
 final class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem {
-
   final String value;
 
-  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(this.value);
+  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(String value) =>
-    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(value);
+  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._(value);
 
-  static const cli = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('cli');
-  static const deployHook = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('deploy-hook');
-  static const git = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('git');
-  static const integration = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('integration');
-  static const restApi = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('rest-api');
-  static const v0 = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('v0');
+  static const cli =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('cli');
+  static const deployHook =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('deploy-hook');
+  static const git =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('git');
+  static const integration =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('integration');
+  static const restApi =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('rest-api');
+  static const v0 =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem && other.value == value;
+      other
+          is UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled {
-
   final bool value;
 
-  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled._(this.value);
+  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled._(value);
+  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled._(value);
 
-  static const false_ = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled._(false);
-  static const true_ = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled._(false);
+  static const true_ =
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled && other.value == value;
+      other
+          is UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDirectoryListing {
-
   final bool value;
 
   const UploadProjectAvatarResponseDirectoryListing._(this.value);
 
   factory UploadProjectAvatarResponseDirectoryListing.fromJson(bool value) =>
-    UploadProjectAvatarResponseDirectoryListing._(value);
+      UploadProjectAvatarResponseDirectoryListing._(value);
 
   static const false_ = UploadProjectAvatarResponseDirectoryListing._(false);
   static const true_ = UploadProjectAvatarResponseDirectoryListing._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseDirectoryListing && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseDirectoryListing &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDismissedToastsItemAction {
-
   final String value;
 
   const UploadProjectAvatarResponseDismissedToastsItemAction._(this.value);
 
-  factory UploadProjectAvatarResponseDismissedToastsItemAction.fromJson(String value) =>
-    UploadProjectAvatarResponseDismissedToastsItemAction._(value);
+  factory UploadProjectAvatarResponseDismissedToastsItemAction.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDismissedToastsItemAction._(value);
 
-  static const accept = UploadProjectAvatarResponseDismissedToastsItemAction._('accept');
-  static const cancel = UploadProjectAvatarResponseDismissedToastsItemAction._('cancel');
-  static const delete = UploadProjectAvatarResponseDismissedToastsItemAction._('delete');
+  static const accept =
+      UploadProjectAvatarResponseDismissedToastsItemAction._('accept');
+  static const cancel =
+      UploadProjectAvatarResponseDismissedToastsItemAction._('cancel');
+  static const delete =
+      UploadProjectAvatarResponseDismissedToastsItemAction._('delete');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDismissedToastsItemAction && other.value == value;
+      other is UploadProjectAvatarResponseDismissedToastsItemAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseEnableAffectedProjectsDeployments {
-
   final bool value;
 
-  const UploadProjectAvatarResponseEnableAffectedProjectsDeployments._(this.value);
+  const UploadProjectAvatarResponseEnableAffectedProjectsDeployments._(
+      this.value);
 
-  factory UploadProjectAvatarResponseEnableAffectedProjectsDeployments.fromJson(bool value) =>
-    UploadProjectAvatarResponseEnableAffectedProjectsDeployments._(value);
+  factory UploadProjectAvatarResponseEnableAffectedProjectsDeployments.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseEnableAffectedProjectsDeployments._(value);
 
-  static const false_ = UploadProjectAvatarResponseEnableAffectedProjectsDeployments._(false);
-  static const true_ = UploadProjectAvatarResponseEnableAffectedProjectsDeployments._(true);
+  static const false_ =
+      UploadProjectAvatarResponseEnableAffectedProjectsDeployments._(false);
+  static const true_ =
+      UploadProjectAvatarResponseEnableAffectedProjectsDeployments._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseEnableAffectedProjectsDeployments && other.value == value;
+      other is UploadProjectAvatarResponseEnableAffectedProjectsDeployments &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseEnableExternalRewriteCaching {
-
   final bool value;
 
   const UploadProjectAvatarResponseEnableExternalRewriteCaching._(this.value);
 
-  factory UploadProjectAvatarResponseEnableExternalRewriteCaching.fromJson(bool value) =>
-    UploadProjectAvatarResponseEnableExternalRewriteCaching._(value);
+  factory UploadProjectAvatarResponseEnableExternalRewriteCaching.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseEnableExternalRewriteCaching._(value);
 
-  static const false_ = UploadProjectAvatarResponseEnableExternalRewriteCaching._(false);
-  static const true_ = UploadProjectAvatarResponseEnableExternalRewriteCaching._(true);
+  static const false_ =
+      UploadProjectAvatarResponseEnableExternalRewriteCaching._(false);
+  static const true_ =
+      UploadProjectAvatarResponseEnableExternalRewriteCaching._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseEnableExternalRewriteCaching && other.value == value;
+      other is UploadProjectAvatarResponseEnableExternalRewriteCaching &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseEnablePreviewFeedback {
-
   final bool value;
 
   const UploadProjectAvatarResponseEnablePreviewFeedback._(this.value);
 
-  factory UploadProjectAvatarResponseEnablePreviewFeedback.fromJson(bool value) =>
-    UploadProjectAvatarResponseEnablePreviewFeedback._(value);
+  factory UploadProjectAvatarResponseEnablePreviewFeedback.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseEnablePreviewFeedback._(value);
 
-  static const false_ = UploadProjectAvatarResponseEnablePreviewFeedback._(false);
+  static const false_ =
+      UploadProjectAvatarResponseEnablePreviewFeedback._(false);
   static const true_ = UploadProjectAvatarResponseEnablePreviewFeedback._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseEnablePreviewFeedback && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseEnablePreviewFeedback &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseEnableProductionFeedback {
-
   final bool value;
 
   const UploadProjectAvatarResponseEnableProductionFeedback._(this.value);
 
-  factory UploadProjectAvatarResponseEnableProductionFeedback.fromJson(bool value) =>
-    UploadProjectAvatarResponseEnableProductionFeedback._(value);
+  factory UploadProjectAvatarResponseEnableProductionFeedback.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseEnableProductionFeedback._(value);
 
-  static const false_ = UploadProjectAvatarResponseEnableProductionFeedback._(false);
-  static const true_ = UploadProjectAvatarResponseEnableProductionFeedback._(true);
+  static const false_ =
+      UploadProjectAvatarResponseEnableProductionFeedback._(false);
+  static const true_ =
+      UploadProjectAvatarResponseEnableProductionFeedback._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseEnableProductionFeedback && other.value == value;
+      other is UploadProjectAvatarResponseEnableProductionFeedback &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseEnvItemDecrypted {
-
   final bool value;
 
   const UploadProjectAvatarResponseEnvItemDecrypted._(this.value);
 
   factory UploadProjectAvatarResponseEnvItemDecrypted.fromJson(bool value) =>
-    UploadProjectAvatarResponseEnvItemDecrypted._(value);
+      UploadProjectAvatarResponseEnvItemDecrypted._(value);
 
   static const false_ = UploadProjectAvatarResponseEnvItemDecrypted._(false);
   static const true_ = UploadProjectAvatarResponseEnvItemDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseEnvItemDecrypted && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseEnvItemDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseEnvItemInternalContentHintType {
-
   final String value;
 
   const UploadProjectAvatarResponseEnvItemInternalContentHintType._(this.value);
 
-  factory UploadProjectAvatarResponseEnvItemInternalContentHintType.fromJson(String value) =>
-    UploadProjectAvatarResponseEnvItemInternalContentHintType._(value);
+  factory UploadProjectAvatarResponseEnvItemInternalContentHintType.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseEnvItemInternalContentHintType._(value);
 
-  static const flagsSecret = UploadProjectAvatarResponseEnvItemInternalContentHintType._('flags-secret');
+  static const flagsSecret =
+      UploadProjectAvatarResponseEnvItemInternalContentHintType._(
+          'flags-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseEnvItemInternalContentHintType && other.value == value;
+      other is UploadProjectAvatarResponseEnvItemInternalContentHintType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

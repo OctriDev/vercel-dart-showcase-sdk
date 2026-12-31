@@ -8,18 +8,23 @@ part of 'inline.dart';
 enum TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType {
   system;
 
-  static TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType fromJson(String value) {
+  static TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+      fromJson(String value) {
     switch (value) {
-      case 'system': return TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -31,18 +36,23 @@ enum TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType {
 enum TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType {
   custom;
 
-  static TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType fromJson(String value) {
+  static TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -52,43 +62,56 @@ enum TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType {
 
 /// Required enumerated value serialized in the `target` wire field.
 final class TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(value);
 
-  static const preview = TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(
+          'preview');
+  static const production =
+      TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget && other.value == value;
+      other is TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
 enum TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType {
   system;
 
-  static TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType fromJson(String value) {
+  static TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType fromJson(
+      String value) {
     switch (value) {
-      case 'system': return TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError('Unknown TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value');
+      case 'system':
+        return TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system:
+        return 'system';
     }
   }
 
@@ -100,16 +123,22 @@ enum TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType {
 enum TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType {
   custom;
 
-  static TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType fromJson(String value) {
+  static TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType fromJson(
+      String value) {
     switch (value) {
-      case 'custom': return TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError('Unknown TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value');
+      case 'custom':
+        return TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom:
+        return 'custom';
     }
   }
 
@@ -119,73 +148,86 @@ enum TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType {
 
 /// Required enumerated value serialized in the `provider` wire field.
 final class TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider {
-
   final String value;
 
-  const TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(this.value);
+  const TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(
+      this.value);
 
-  factory TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(String value) =>
-    TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(value);
+  factory TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(
+          String value) =>
+      TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(value);
 
-  static const bitbucket = TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('bitbucket');
-  static const github = TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('github');
+  static const bitbucket =
+      TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(
+          'bitbucket');
+  static const github =
+      TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider && other.value == value;
+      other is TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `provider` wire field.
 final class TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider {
-
   final String value;
 
-  const TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(this.value);
+  const TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(
+      this.value);
 
-  factory TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(String value) =>
-    TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(value);
+  factory TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(
+          String value) =>
+      TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(value);
 
-  static const gitlab = TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._('gitlab');
+  static const gitlab =
+      TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider && other.value == value;
+      other is TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `disableHardAutoBlocks` wire field.
 final class TeamDisableHardAutoBlocksPreset {
-
   final bool value;
 
   const TeamDisableHardAutoBlocksPreset._(this.value);
 
-  factory TeamDisableHardAutoBlocksPreset.fromJson(bool value) => TeamDisableHardAutoBlocksPreset._(value);
+  factory TeamDisableHardAutoBlocksPreset.fromJson(bool value) =>
+      TeamDisableHardAutoBlocksPreset._(value);
 
   static const false_ = TeamDisableHardAutoBlocksPreset._(false);
   static const true_ = TeamDisableHardAutoBlocksPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamDisableHardAutoBlocksPreset && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamDisableHardAutoBlocksPreset && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Property indicating that this Team data contains only limited information, due to the authentication token missing
@@ -197,14 +239,17 @@ enum TeamLimitedLimited {
 
   static TeamLimitedLimited fromJson(bool value) {
     switch (value) {
-      case true: return TeamLimitedLimited.true_;
-      default: throw ArgumentError('Unknown TeamLimitedLimited: $value');
+      case true:
+        return TeamLimitedLimited.true_;
+      default:
+        throw ArgumentError('Unknown TeamLimitedLimited: $value');
     }
   }
 
   bool toJson() {
     switch (this) {
-      case TeamLimitedLimited.true_: return true;
+      case TeamLimitedLimited.true_:
+        return true;
     }
   }
 
@@ -214,12 +259,12 @@ enum TeamLimitedLimited {
 
 /// Required enumerated value serialized in the `limitedBy[]` wire field.
 final class TeamLimitedLimitedByItem {
-
   final String value;
 
   const TeamLimitedLimitedByItem._(this.value);
 
-  factory TeamLimitedLimitedByItem.fromJson(String value) => TeamLimitedLimitedByItem._(value);
+  factory TeamLimitedLimitedByItem.fromJson(String value) =>
+      TeamLimitedLimitedByItem._(value);
 
   static const invalidated = TeamLimitedLimitedByItem._('invalidated');
   static const mfa = TeamLimitedLimitedByItem._('mfa');
@@ -227,55 +272,65 @@ final class TeamLimitedLimitedByItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedLimitedByItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedLimitedByItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `confirmed` wire field.
 final class TeamLimitedMembershipConfirmed {
-
   final bool value;
 
   const TeamLimitedMembershipConfirmed._(this.value);
 
-  factory TeamLimitedMembershipConfirmed.fromJson(bool value) => TeamLimitedMembershipConfirmed._(value);
+  factory TeamLimitedMembershipConfirmed.fromJson(bool value) =>
+      TeamLimitedMembershipConfirmed._(value);
 
   static const true_ = TeamLimitedMembershipConfirmed._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedMembershipConfirmed && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedMembershipConfirmed && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `isOrgBackingTeamMembership` wire field.
 final class TeamLimitedMembershipIsOrgBackingTeamMembership {
-
   final bool value;
 
   const TeamLimitedMembershipIsOrgBackingTeamMembership._(this.value);
 
-  factory TeamLimitedMembershipIsOrgBackingTeamMembership.fromJson(bool value) =>
-    TeamLimitedMembershipIsOrgBackingTeamMembership._(value);
+  factory TeamLimitedMembershipIsOrgBackingTeamMembership.fromJson(
+          bool value) =>
+      TeamLimitedMembershipIsOrgBackingTeamMembership._(value);
 
-  static const false_ = TeamLimitedMembershipIsOrgBackingTeamMembership._(false);
+  static const false_ =
+      TeamLimitedMembershipIsOrgBackingTeamMembership._(false);
   static const true_ = TeamLimitedMembershipIsOrgBackingTeamMembership._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is TeamLimitedMembershipIsOrgBackingTeamMembership && other.value == value;
+  bool operator ==(Object other) =>
+      other is TeamLimitedMembershipIsOrgBackingTeamMembership &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -4,7 +4,8 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics
+    implements SdkJsonModel {
   final double? canceledAt;
   final double disabledAt;
   final double enabledAt;
@@ -23,7 +24,8 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnaly
     this.spendLimitInDollars,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics
+      Function({
     double? canceledAt,
     double disabledAt,
     double enabledAt,
@@ -33,7 +35,8 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnaly
     double? spendLimitInDollars,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics
+      _copyWith({
     Object? canceledAt = sdkOmittedValue,
     Object? disabledAt = sdkOmittedValue,
     Object? enabledAt = sdkOmittedValue,
@@ -41,97 +44,131 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnaly
     Object? paidAt = sdkOmittedValue,
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics(
+            canceledAt: identical(canceledAt, sdkOmittedValue)
+                ? this.canceledAt
+                : canceledAt as double?,
+            disabledAt: identical(disabledAt, sdkOmittedValue)
+                ? this.disabledAt
+                : disabledAt as double,
+            enabledAt: identical(enabledAt, sdkOmittedValue)
+                ? this.enabledAt
+                : enabledAt as double,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            paidAt: identical(paidAt, sdkOmittedValue)
+                ? this.paidAt
+                : paidAt as double?,
+            sampleRatePercent: identical(
+              sampleRatePercent,
+              sdkOmittedValue,
+            )
+                ? this.sampleRatePercent
+                : sampleRatePercent as double?,
+            spendLimitInDollars: identical(
+              spendLimitInDollars,
+              sdkOmittedValue,
+            )
+                ? this.spendLimitInDollars
+                : spendLimitInDollars as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: sdkRequired<double>((json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: sdkRequired<double>(
+                (json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-    if (sampleRatePercent case final value?) 'sampleRatePercent': value,
-    if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+        if (sampleRatePercent case final value?) 'sampleRatePercent': value,
+        if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs
+    implements SdkJsonModel {
   /// Marks the team-level, Vercel-managed default blob project (`vercel-blob-default-project`) that orphan blob stores
   /// are scoped to when connected without an explicit project. Set only by internal storage flows and immutable after
   /// creation — guards rely on it to protect the connected stores from being lost when the project is deleted or
   /// transferred.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp? isDefaultApp;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp?
+      isDefaultApp;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs({this.isDefaultApp});
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs(
+      {this.isDefaultApp});
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp? isDefaultApp
-  }) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs Function(
+      {ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp?
+          isDefaultApp}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs _copyWith(
-    {Object? isDefaultApp = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs(
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    )
-      ? this.isDefaultApp
-      : isDefaultApp as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp?,
-  );
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs
+      _copyWith({Object? isDefaultApp = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs(
+            isDefaultApp: identical(
+              isDefaultApp,
+              sdkOmittedValue,
+            )
+                ? this.isDefaultApp
+                : isDefaultApp
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs(
-    isDefaultApp: json['isDefaultApp'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobs(
+            isDefaultApp: json['isDefaultApp'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemBlobsIsDefaultApp
+                    .fromJson(json['isDefaultApp'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
-  };
+        if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// A human-readable description of what this cron job does.
   final String? description;
+
   /// The hostname that should be used.
   final String host;
+
   /// Whether the host was inferred from the production deployment URL rather than explicitly provided.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred? hostInferred;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred?
+      hostInferred;
+
   /// The path that should be called for the cronjob.
   final String path;
+
   /// The cron expression.
   final String schedule;
+
   /// The origin of this definition. 'api' means created via the API. Undefined means it originated from a deployment
   /// (vercel.json).
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource? source;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource?
+      source;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem({
     this.description,
@@ -142,72 +179,95 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons
     this.source,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem
+      Function({
     String? description,
     String host,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred? hostInferred,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred?
+        hostInferred,
     String path,
     String schedule,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource? source,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource?
+        source,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem
+      _copyWith({
     Object? description = sdkOmittedValue,
     Object? host = sdkOmittedValue,
     Object? hostInferred = sdkOmittedValue,
     Object? path = sdkOmittedValue,
     Object? schedule = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-    hostInferred: identical(
-      hostInferred,
-      sdkOmittedValue,
-    )
-      ? this.hostInferred
-      : hostInferred as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    schedule: identical(schedule, sdkOmittedValue) ? this.schedule : schedule as String,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    )
-      ? this.source
-      : source as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem(
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            host: identical(host, sdkOmittedValue) ? this.host : host as String,
+            hostInferred: identical(
+              hostInferred,
+              sdkOmittedValue,
+            )
+                ? this.hostInferred
+                : hostInferred
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred?,
+            path: identical(path, sdkOmittedValue) ? this.path : path as String,
+            schedule: identical(schedule, sdkOmittedValue)
+                ? this.schedule
+                : schedule as String,
+            source: identical(
+              source,
+              sdkOmittedValue,
+            )
+                ? this.source
+                : source
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem(
-    description: json['description'] as String?,
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-    hostInferred: json['hostInferred'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred.fromJson(json['hostInferred'] as bool)
-      : null,
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    schedule: sdkRequired<String>(json['schedule'] as String?, 'schedule'),
-    source: json['source'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource.fromJson(json['source'] as String)
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem(
+            description: json['description'] as String?,
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+            hostInferred: json['hostInferred'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemHostInferred
+                    .fromJson(json['hostInferred'] as bool)
+                : null,
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            schedule:
+                sdkRequired<String>(json['schedule'] as String?, 'schedule'),
+            source: json['source'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItemSource
+                    .fromJson(json['source'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    'host': host,
-    if (hostInferred case final value?) 'hostInferred': value.toJson(),
-    'path': path,
-    'schedule': schedule,
-    if (source case final value?) 'source': value.toJson(),
-  };
+        if (description case final value?) 'description': value,
+        'host': host,
+        if (hostInferred case final value?) 'hostInferred': value.toJson(),
+        'path': path,
+        'schedule': schedule,
+        if (source case final value?) 'source': value.toJson(),
+      };
 }
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons implements SdkJsonModel {
-  final List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem> definitions;
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons
+    implements SdkJsonModel {
+  final List<
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem>
+      definitions;
+
   /// The ID of the Deployment from which the definitions originated.
   final String? deploymentId;
+
   /// The time the feature was disabled for this project.
   final double? disabledAt;
+
   /// The time the feature was enabled for this project. Note: It enables automatically with the first Deployment that
   /// outputs cronjobs.
   final double enabledAt;
@@ -221,61 +281,86 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons
     required this.updatedAt,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons Function({
-    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem> definitions,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons
+      Function({
+    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem>
+        definitions,
     String? deploymentId,
     double? disabledAt,
     double enabledAt,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons
+      _copyWith({
     Object? definitions = sdkOmittedValue,
     Object? deploymentId = sdkOmittedValue,
     Object? disabledAt = sdkOmittedValue,
     Object? enabledAt = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons(
-    definitions: identical(
-      definitions,
-      sdkOmittedValue,
-    )
-      ? this.definitions
-      : definitions as List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem>,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons(
+            definitions: identical(
+              definitions,
+              sdkOmittedValue,
+            )
+                ? this.definitions
+                : definitions as List<
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem>,
+            deploymentId: identical(deploymentId, sdkOmittedValue)
+                ? this.deploymentId
+                : deploymentId as String?,
+            disabledAt: identical(disabledAt, sdkOmittedValue)
+                ? this.disabledAt
+                : disabledAt as double?,
+            enabledAt: identical(enabledAt, sdkOmittedValue)
+                ? this.enabledAt
+                : enabledAt as double,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons(
-    definitions: sdkRequired<List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem>>(
-      (json['definitions'] as List?)?.map(
-        (e) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'definitions',
-    ),
-    deploymentId: json['deploymentId'] as String?,
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCrons(
+            definitions: sdkRequired<
+                List<
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem>>(
+              (json['definitions'] as List?)
+                  ?.map((e) =>
+                      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCronsDefinitionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'definitions',
+            ),
+            deploymentId: json['deploymentId'] as String?,
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'definitions': definitions.map((item) => item.toJson()).toList(),
-    'deploymentId': deploymentId,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'updatedAt': updatedAt,
-  };
+        'definitions': definitions.map((item) => item.toJson()).toList(),
+        'deploymentId': deploymentId,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'updatedAt': updatedAt,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache
+    implements SdkJsonModel {
   final double? storageSizeBytes;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited? unlimited;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled userDisabled;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited?
+      unlimited;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled
+      userDisabled;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache({
     this.storageSizeBytes,
@@ -283,62 +368,78 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataC
     required this.userDisabled,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache
+      Function({
     double? storageSizeBytes,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited? unlimited,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled userDisabled,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited?
+        unlimited,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled
+        userDisabled,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache
+      _copyWith({
     Object? storageSizeBytes = sdkOmittedValue,
     Object? unlimited = sdkOmittedValue,
     Object? userDisabled = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache(
-    storageSizeBytes: identical(
-      storageSizeBytes,
-      sdkOmittedValue,
-    ) ? this.storageSizeBytes : storageSizeBytes as double?,
-    unlimited: identical(
-      unlimited,
-      sdkOmittedValue,
-    )
-      ? this.unlimited
-      : unlimited as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited?,
-    userDisabled: identical(
-      userDisabled,
-      sdkOmittedValue,
-    )
-      ? this.userDisabled
-      : userDisabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache(
+            storageSizeBytes: identical(
+              storageSizeBytes,
+              sdkOmittedValue,
+            )
+                ? this.storageSizeBytes
+                : storageSizeBytes as double?,
+            unlimited: identical(
+              unlimited,
+              sdkOmittedValue,
+            )
+                ? this.unlimited
+                : unlimited
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited?,
+            userDisabled: identical(
+              userDisabled,
+              sdkOmittedValue,
+            )
+                ? this.userDisabled
+                : userDisabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache(
-    storageSizeBytes: (json['storageSizeBytes'] as num?)?.toDouble(),
-    unlimited: json['unlimited'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited.fromJson(json['unlimited'] as bool)
-      : null,
-    userDisabled: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled>(
-      json['userDisabled'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled.fromJson(json['userDisabled'] as bool)
-        : null,
-      'userDisabled',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCache(
+            storageSizeBytes: (json['storageSizeBytes'] as num?)?.toDouble(),
+            unlimited: json['unlimited'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUnlimited
+                    .fromJson(json['unlimited'] as bool)
+                : null,
+            userDisabled: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled>(
+              json['userDisabled'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDataCacheUserDisabled
+                      .fromJson(json['userDisabled'] as bool)
+                  : null,
+              'userDisabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (storageSizeBytes case final value?) 'storageSizeBytes': value,
-    if (unlimited case final value?) 'unlimited': value.toJson(),
-    'userDisabled': userDisabled.toJson(),
-  };
+        if (storageSizeBytes case final value?) 'storageSizeBytes': value,
+        if (unlimited case final value?) 'unlimited': value.toJson(),
+        'userDisabled': userDisabled.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String algorithmVersion;
   final double at;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection direction;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection
+      direction;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition({
     required this.algorithmVersion,
@@ -346,91 +447,111 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefau
     required this.direction,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition
+      Function({
     String algorithmVersion,
     double at,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection direction,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection
+        direction,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition
+      _copyWith({
     Object? algorithmVersion = sdkOmittedValue,
     Object? at = sdkOmittedValue,
     Object? direction = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: identical(algorithmVersion, sdkOmittedValue) ? this.algorithmVersion : algorithmVersion as String,
-    at: identical(at, sdkOmittedValue) ? this.at : at as double,
-    direction: identical(
-      direction,
-      sdkOmittedValue,
-    )
-      ? this.direction
-      : direction as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: identical(algorithmVersion, sdkOmittedValue)
+                ? this.algorithmVersion
+                : algorithmVersion as String,
+            at: identical(at, sdkOmittedValue) ? this.at : at as double,
+            direction: identical(
+              direction,
+              sdkOmittedValue,
+            )
+                ? this.direction
+                : direction
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: sdkRequired<String>(json['algorithmVersion'] as String?, 'algorithmVersion'),
-    at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
-    direction: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection>(
-      json['direction'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection.fromJson(json['direction'] as String)
-        : null,
-      'direction',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: sdkRequired<String>(
+                json['algorithmVersion'] as String?, 'algorithmVersion'),
+            at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
+            direction: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection>(
+              json['direction'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildMachineElasticTransitionDirection
+                      .fromJson(json['direction'] as String)
+                  : null,
+              'direction',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithmVersion': algorithmVersion,
-    'at': at,
-    'direction': direction.toJson(),
-  };
+        'algorithmVersion': algorithmVersion,
+        'at': at,
+        'direction': direction.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueueConfiguration? configuration;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueueConfiguration?
+      configuration;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue(
-    {this.configuration}
-  );
+      {this.configuration});
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue Function(
+      {ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    )
-      ? this.configuration
-      : configuration as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueueConfiguration?,
-  );
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue
+      _copyWith({Object? configuration = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue(
+            configuration: identical(
+              configuration,
+              sdkOmittedValue,
+            )
+                ? this.configuration
+                : configuration
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueueConfiguration?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }
 
 /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
 /// measured in MiB.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final double cores;
+
   /// Machine types an elastic decision can effectively apply or persist. The algorithm may consider Basic, but Basic is
   /// normalized to standard before an elastic decision becomes effective.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel label;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel
+      label;
   final double memory;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine({
@@ -439,43 +560,59 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefau
     required this.memory,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine
+      Function({
     double cores,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel label,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel
+        label,
     double memory,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine
+      _copyWith({
     Object? cores = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? memory = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine(
-    cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
-    label: identical(
-      label,
-      sdkOmittedValue,
-    )
-      ? this.label
-      : label as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine(
+            cores: identical(cores, sdkOmittedValue)
+                ? this.cores
+                : cores as double,
+            label: identical(
+              label,
+              sdkOmittedValue,
+            )
+                ? this.label
+                : label
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel,
+            memory: identical(memory, sdkOmittedValue)
+                ? this.memory
+                : memory as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine(
-    cores: sdkRequired<double>((json['cores'] as num?)?.toDouble(), 'cores'),
-    label: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel>(
-      json['label'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel.fromJson(json['label'] as String)
-        : null,
-      'label',
-    ),
-    memory: sdkRequired<double>((json['memory'] as num?)?.toDouble(), 'memory'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachine(
+            cores: sdkRequired<double>(
+                (json['cores'] as num?)?.toDouble(), 'cores'),
+            label: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel>(
+              json['label'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDefaultResourceConfigElasticBuildMachineLabel
+                      .fromJson(json['label'] as String)
+                  : null,
+              'label',
+            ),
+            memory: sdkRequired<double>(
+                (json['memory'] as num?)?.toDouble(), 'memory'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cores': cores,
-    'label': label.toJson(),
-    'memory': memory,
-  };
+        'cores': cores,
+        'label': label.toJson(),
+        'memory': memory,
+      };
 }

@@ -7,7 +7,10 @@ part of 'web_analytics.dart';
 sealed class AggregatePageviewsBy extends SdkUnion {
   const AggregatePageviewsBy();
   factory AggregatePageviewsBy.fromJson(Object? json) {
-    try { return AggregatePageviewsByPresetModel(AggregatePageviewsByPreset.fromJson(json as String)); } catch (_) {}
+    try {
+      return AggregatePageviewsByPresetModel(
+          AggregatePageviewsByPreset.fromJson(json as String));
+    } catch (_) {}
     throw FormatException("No variant matched for AggregatePageviewsBy");
   }
 }
@@ -15,10 +18,12 @@ sealed class AggregatePageviewsBy extends SdkUnion {
 final class AggregatePageviewsByPresetModel extends AggregatePageviewsBy {
   final AggregatePageviewsByPreset value;
   const AggregatePageviewsByPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-class AggregatePageviewsResponseDataObjectListWithItemTimestampItem implements SdkJsonModel {
+class AggregatePageviewsResponseDataObjectListWithItemTimestampItem
+    implements SdkJsonModel {
   final String? browserName;
   final String? country;
   final String? deviceType;
@@ -103,79 +108,121 @@ class AggregatePageviewsResponseDataObjectListWithItemTimestampItem implements S
     Object? utmTerm = sdkOmittedValue,
     Object? visitorId = sdkOmittedValue,
     Object? timestamp = sdkOmittedValue,
-  }) => AggregatePageviewsResponseDataObjectListWithItemTimestampItem(
-    browserName: identical(browserName, sdkOmittedValue) ? this.browserName : browserName as String?,
-    country: identical(country, sdkOmittedValue) ? this.country : country as String?,
-    deviceType: identical(deviceType, sdkOmittedValue) ? this.deviceType : deviceType as String?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String?,
-    flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String?,
-    osName: identical(osName, sdkOmittedValue) ? this.osName : osName as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    referrerHostname: identical(
-      referrerHostname,
-      sdkOmittedValue,
-    ) ? this.referrerHostname : referrerHostname as String?,
-    requestHostname: identical(requestHostname, sdkOmittedValue) ? this.requestHostname : requestHostname as String?,
-    requestPath: identical(requestPath, sdkOmittedValue) ? this.requestPath : requestPath as String?,
-    route: identical(route, sdkOmittedValue) ? this.route : route as String?,
-    utmCampaign: identical(utmCampaign, sdkOmittedValue) ? this.utmCampaign : utmCampaign as String?,
-    utmContent: identical(utmContent, sdkOmittedValue) ? this.utmContent : utmContent as String?,
-    utmMedium: identical(utmMedium, sdkOmittedValue) ? this.utmMedium : utmMedium as String?,
-    utmSource: identical(utmSource, sdkOmittedValue) ? this.utmSource : utmSource as String?,
-    utmTerm: identical(utmTerm, sdkOmittedValue) ? this.utmTerm : utmTerm as String?,
-    visitorId: identical(visitorId, sdkOmittedValue) ? this.visitorId : visitorId as String?,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as String,
-  );
+  }) =>
+      AggregatePageviewsResponseDataObjectListWithItemTimestampItem(
+        browserName: identical(browserName, sdkOmittedValue)
+            ? this.browserName
+            : browserName as String?,
+        country: identical(country, sdkOmittedValue)
+            ? this.country
+            : country as String?,
+        deviceType: identical(deviceType, sdkOmittedValue)
+            ? this.deviceType
+            : deviceType as String?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String?,
+        flags:
+            identical(flags, sdkOmittedValue) ? this.flags : flags as String?,
+        osName: identical(osName, sdkOmittedValue)
+            ? this.osName
+            : osName as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        referrerHostname: identical(
+          referrerHostname,
+          sdkOmittedValue,
+        )
+            ? this.referrerHostname
+            : referrerHostname as String?,
+        requestHostname: identical(requestHostname, sdkOmittedValue)
+            ? this.requestHostname
+            : requestHostname as String?,
+        requestPath: identical(requestPath, sdkOmittedValue)
+            ? this.requestPath
+            : requestPath as String?,
+        route:
+            identical(route, sdkOmittedValue) ? this.route : route as String?,
+        utmCampaign: identical(utmCampaign, sdkOmittedValue)
+            ? this.utmCampaign
+            : utmCampaign as String?,
+        utmContent: identical(utmContent, sdkOmittedValue)
+            ? this.utmContent
+            : utmContent as String?,
+        utmMedium: identical(utmMedium, sdkOmittedValue)
+            ? this.utmMedium
+            : utmMedium as String?,
+        utmSource: identical(utmSource, sdkOmittedValue)
+            ? this.utmSource
+            : utmSource as String?,
+        utmTerm: identical(utmTerm, sdkOmittedValue)
+            ? this.utmTerm
+            : utmTerm as String?,
+        visitorId: identical(visitorId, sdkOmittedValue)
+            ? this.visitorId
+            : visitorId as String?,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as String,
+      );
 
-  factory AggregatePageviewsResponseDataObjectListWithItemTimestampItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AggregatePageviewsResponseDataObjectListWithItemTimestampItem(
-    browserName: json['browserName'] as String?,
-    country: json['country'] as String?,
-    deviceType: json['deviceType'] as String?,
-    environment: json['environment'] as String?,
-    flags: json['flags'] as String?,
-    osName: json['osName'] as String?,
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    referrerHostname: json['referrerHostname'] as String?,
-    requestHostname: json['requestHostname'] as String?,
-    requestPath: json['requestPath'] as String?,
-    route: json['route'] as String?,
-    utmCampaign: json['utmCampaign'] as String?,
-    utmContent: json['utmContent'] as String?,
-    utmMedium: json['utmMedium'] as String?,
-    utmSource: json['utmSource'] as String?,
-    utmTerm: json['utmTerm'] as String?,
-    visitorId: json['visitorId'] as String?,
-    timestamp: sdkRequired<String>(json['timestamp'] as String?, 'timestamp'),
-  ), json);
+  factory AggregatePageviewsResponseDataObjectListWithItemTimestampItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AggregatePageviewsResponseDataObjectListWithItemTimestampItem(
+            browserName: json['browserName'] as String?,
+            country: json['country'] as String?,
+            deviceType: json['deviceType'] as String?,
+            environment: json['environment'] as String?,
+            flags: json['flags'] as String?,
+            osName: json['osName'] as String?,
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            referrerHostname: json['referrerHostname'] as String?,
+            requestHostname: json['requestHostname'] as String?,
+            requestPath: json['requestPath'] as String?,
+            route: json['route'] as String?,
+            utmCampaign: json['utmCampaign'] as String?,
+            utmContent: json['utmContent'] as String?,
+            utmMedium: json['utmMedium'] as String?,
+            utmSource: json['utmSource'] as String?,
+            utmTerm: json['utmTerm'] as String?,
+            visitorId: json['visitorId'] as String?,
+            timestamp:
+                sdkRequired<String>(json['timestamp'] as String?, 'timestamp'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (browserName case final value?) 'browserName': value,
-    if (country case final value?) 'country': value,
-    if (deviceType case final value?) 'deviceType': value,
-    if (environment case final value?) 'environment': value,
-    if (flags case final value?) 'flags': value,
-    if (osName case final value?) 'osName': value,
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    if (referrerHostname case final value?) 'referrerHostname': value,
-    if (requestHostname case final value?) 'requestHostname': value,
-    if (requestPath case final value?) 'requestPath': value,
-    if (route case final value?) 'route': value,
-    if (utmCampaign case final value?) 'utmCampaign': value,
-    if (utmContent case final value?) 'utmContent': value,
-    if (utmMedium case final value?) 'utmMedium': value,
-    if (utmSource case final value?) 'utmSource': value,
-    if (utmTerm case final value?) 'utmTerm': value,
-    if (visitorId case final value?) 'visitorId': value,
-    'timestamp': timestamp,
-  };
+        if (browserName case final value?) 'browserName': value,
+        if (country case final value?) 'country': value,
+        if (deviceType case final value?) 'deviceType': value,
+        if (environment case final value?) 'environment': value,
+        if (flags case final value?) 'flags': value,
+        if (osName case final value?) 'osName': value,
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        if (referrerHostname case final value?) 'referrerHostname': value,
+        if (requestHostname case final value?) 'requestHostname': value,
+        if (requestPath case final value?) 'requestPath': value,
+        if (route case final value?) 'route': value,
+        if (utmCampaign case final value?) 'utmCampaign': value,
+        if (utmContent case final value?) 'utmContent': value,
+        if (utmMedium case final value?) 'utmMedium': value,
+        if (utmSource case final value?) 'utmSource': value,
+        if (utmTerm case final value?) 'utmTerm': value,
+        if (visitorId case final value?) 'visitorId': value,
+        'timestamp': timestamp,
+      };
 }
 
-class AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem implements SdkJsonModel {
+class AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem
+    implements SdkJsonModel {
   final String browserName;
   final String country;
   final String deviceType;
@@ -215,8 +262,7 @@ class AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem implements
     required this.utmSource,
     required this.utmTerm,
     required this.visitorId,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem Function({
@@ -259,117 +305,172 @@ class AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem implements
     Object? utmSource = sdkOmittedValue,
     Object? utmTerm = sdkOmittedValue,
     Object? visitorId = sdkOmittedValue,
-  }) => AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem(
-    browserName: identical(browserName, sdkOmittedValue) ? this.browserName : browserName as String,
-    country: identical(country, sdkOmittedValue) ? this.country : country as String,
-    deviceType: identical(deviceType, sdkOmittedValue) ? this.deviceType : deviceType as String,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String,
-    osName: identical(osName, sdkOmittedValue) ? this.osName : osName as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    referrerHostname: identical(referrerHostname, sdkOmittedValue) ? this.referrerHostname : referrerHostname as String,
-    requestHostname: identical(requestHostname, sdkOmittedValue) ? this.requestHostname : requestHostname as String,
-    requestPath: identical(requestPath, sdkOmittedValue) ? this.requestPath : requestPath as String,
-    route: identical(route, sdkOmittedValue) ? this.route : route as String,
-    utmCampaign: identical(utmCampaign, sdkOmittedValue) ? this.utmCampaign : utmCampaign as String,
-    utmContent: identical(utmContent, sdkOmittedValue) ? this.utmContent : utmContent as String,
-    utmMedium: identical(utmMedium, sdkOmittedValue) ? this.utmMedium : utmMedium as String,
-    utmSource: identical(utmSource, sdkOmittedValue) ? this.utmSource : utmSource as String,
-    utmTerm: identical(utmTerm, sdkOmittedValue) ? this.utmTerm : utmTerm as String,
-    visitorId: identical(visitorId, sdkOmittedValue) ? this.visitorId : visitorId as String,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem(
+        browserName: identical(browserName, sdkOmittedValue)
+            ? this.browserName
+            : browserName as String,
+        country: identical(country, sdkOmittedValue)
+            ? this.country
+            : country as String,
+        deviceType: identical(deviceType, sdkOmittedValue)
+            ? this.deviceType
+            : deviceType as String,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String,
+        osName:
+            identical(osName, sdkOmittedValue) ? this.osName : osName as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        referrerHostname: identical(referrerHostname, sdkOmittedValue)
+            ? this.referrerHostname
+            : referrerHostname as String,
+        requestHostname: identical(requestHostname, sdkOmittedValue)
+            ? this.requestHostname
+            : requestHostname as String,
+        requestPath: identical(requestPath, sdkOmittedValue)
+            ? this.requestPath
+            : requestPath as String,
+        route: identical(route, sdkOmittedValue) ? this.route : route as String,
+        utmCampaign: identical(utmCampaign, sdkOmittedValue)
+            ? this.utmCampaign
+            : utmCampaign as String,
+        utmContent: identical(utmContent, sdkOmittedValue)
+            ? this.utmContent
+            : utmContent as String,
+        utmMedium: identical(utmMedium, sdkOmittedValue)
+            ? this.utmMedium
+            : utmMedium as String,
+        utmSource: identical(utmSource, sdkOmittedValue)
+            ? this.utmSource
+            : utmSource as String,
+        utmTerm: identical(utmTerm, sdkOmittedValue)
+            ? this.utmTerm
+            : utmTerm as String,
+        visitorId: identical(visitorId, sdkOmittedValue)
+            ? this.visitorId
+            : visitorId as String,
+        additionalProperties: additionalProperties,
+      );
 
-  factory AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem(
-    browserName: sdkRequired<String>(json['browserName'] as String?, 'browserName'),
-    country: sdkRequired<String>(json['country'] as String?, 'country'),
-    deviceType: sdkRequired<String>(json['deviceType'] as String?, 'deviceType'),
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    flags: sdkRequired<String>(json['flags'] as String?, 'flags'),
-    osName: sdkRequired<String>(json['osName'] as String?, 'osName'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    referrerHostname: sdkRequired<String>(json['referrerHostname'] as String?, 'referrerHostname'),
-    requestHostname: sdkRequired<String>(json['requestHostname'] as String?, 'requestHostname'),
-    requestPath: sdkRequired<String>(json['requestPath'] as String?, 'requestPath'),
-    route: sdkRequired<String>(json['route'] as String?, 'route'),
-    utmCampaign: sdkRequired<String>(json['utmCampaign'] as String?, 'utmCampaign'),
-    utmContent: sdkRequired<String>(json['utmContent'] as String?, 'utmContent'),
-    utmMedium: sdkRequired<String>(json['utmMedium'] as String?, 'utmMedium'),
-    utmSource: sdkRequired<String>(json['utmSource'] as String?, 'utmSource'),
-    utmTerm: sdkRequired<String>(json['utmTerm'] as String?, 'utmTerm'),
-    visitorId: sdkRequired<String>(json['visitorId'] as String?, 'visitorId'),
-    additionalProperties: Map.of(json)..removeWhere(
-      (key, _) => const <String>{
-        'browserName',
-        'country',
-        'deviceType',
-        'environment',
-        'flags',
-        'osName',
-        'projectId',
-        'projectName',
-        'referrerHostname',
-        'requestHostname',
-        'requestPath',
-        'route',
-        'utmCampaign',
-        'utmContent',
-        'utmMedium',
-        'utmSource',
-        'utmTerm',
-        'visitorId',
-      }.contains(key)
-    ),
-  ), json);
+  factory AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AggregatePageviewsResponseDataObjectListWithItemBrowserNameItem(
+            browserName: sdkRequired<String>(
+                json['browserName'] as String?, 'browserName'),
+            country: sdkRequired<String>(json['country'] as String?, 'country'),
+            deviceType: sdkRequired<String>(
+                json['deviceType'] as String?, 'deviceType'),
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            flags: sdkRequired<String>(json['flags'] as String?, 'flags'),
+            osName: sdkRequired<String>(json['osName'] as String?, 'osName'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            referrerHostname: sdkRequired<String>(
+                json['referrerHostname'] as String?, 'referrerHostname'),
+            requestHostname: sdkRequired<String>(
+                json['requestHostname'] as String?, 'requestHostname'),
+            requestPath: sdkRequired<String>(
+                json['requestPath'] as String?, 'requestPath'),
+            route: sdkRequired<String>(json['route'] as String?, 'route'),
+            utmCampaign: sdkRequired<String>(
+                json['utmCampaign'] as String?, 'utmCampaign'),
+            utmContent: sdkRequired<String>(
+                json['utmContent'] as String?, 'utmContent'),
+            utmMedium:
+                sdkRequired<String>(json['utmMedium'] as String?, 'utmMedium'),
+            utmSource:
+                sdkRequired<String>(json['utmSource'] as String?, 'utmSource'),
+            utmTerm: sdkRequired<String>(json['utmTerm'] as String?, 'utmTerm'),
+            visitorId:
+                sdkRequired<String>(json['visitorId'] as String?, 'visitorId'),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{
+                    'browserName',
+                    'country',
+                    'deviceType',
+                    'environment',
+                    'flags',
+                    'osName',
+                    'projectId',
+                    'projectName',
+                    'referrerHostname',
+                    'requestHostname',
+                    'requestPath',
+                    'route',
+                    'utmCampaign',
+                    'utmContent',
+                    'utmMedium',
+                    'utmSource',
+                    'utmTerm',
+                    'visitorId',
+                  }.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'browserName': browserName,
-    'country': country,
-    'deviceType': deviceType,
-    'environment': environment,
-    'flags': flags,
-    'osName': osName,
-    'projectId': projectId,
-    'projectName': projectName,
-    'referrerHostname': referrerHostname,
-    'requestHostname': requestHostname,
-    'requestPath': requestPath,
-    'route': route,
-    'utmCampaign': utmCampaign,
-    'utmContent': utmContent,
-    'utmMedium': utmMedium,
-    'utmSource': utmSource,
-    'utmTerm': utmTerm,
-    'visitorId': visitorId,
-  };
+        ...additionalProperties,
+        'browserName': browserName,
+        'country': country,
+        'deviceType': deviceType,
+        'environment': environment,
+        'flags': flags,
+        'osName': osName,
+        'projectId': projectId,
+        'projectName': projectName,
+        'referrerHostname': referrerHostname,
+        'requestHostname': requestHostname,
+        'requestPath': requestPath,
+        'route': route,
+        'utmCampaign': utmCampaign,
+        'utmContent': utmContent,
+        'utmMedium': utmMedium,
+        'utmSource': utmSource,
+        'utmTerm': utmTerm,
+        'visitorId': visitorId,
+      };
 }
 
 sealed class AggregatePageviewsResponseData extends SdkUnion {
   const AggregatePageviewsResponseData();
   factory AggregatePageviewsResponseData.fromJson(Object? json) {
     if (json is List) {
-      return AggregatePageviewsResponseDataList(json.map((item) => item as Map<String, dynamic>).toList());
+      return AggregatePageviewsResponseDataList(
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
-    throw FormatException("No variant matched for AggregatePageviewsResponseData");
+    throw FormatException(
+        "No variant matched for AggregatePageviewsResponseData");
   }
 }
 
-final class AggregatePageviewsResponseDataList extends AggregatePageviewsResponseData {
+final class AggregatePageviewsResponseDataList
+    extends AggregatePageviewsResponseData {
   final List<Map<String, dynamic>> value;
   const AggregatePageviewsResponseDataList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class AggregatePageviewsSince extends SdkUnion {
   const AggregatePageviewsSince();
   factory AggregatePageviewsSince.fromJson(Object? json) {
-    if (json is String) { return AggregatePageviewsSinceString(json); }
-    if (json is num) { return AggregatePageviewsSinceDouble(json.toDouble()); }
+    if (json is String) {
+      return AggregatePageviewsSinceString(json);
+    }
+    if (json is num) {
+      return AggregatePageviewsSinceDouble(json.toDouble());
+    }
     throw FormatException("No variant matched for AggregatePageviewsSince");
   }
 }
@@ -377,20 +478,26 @@ sealed class AggregatePageviewsSince extends SdkUnion {
 final class AggregatePageviewsSinceDouble extends AggregatePageviewsSince {
   final double value;
   const AggregatePageviewsSinceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class AggregatePageviewsSinceString extends AggregatePageviewsSince {
   final String value;
   const AggregatePageviewsSinceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class AggregatePageviewsUntil extends SdkUnion {
   const AggregatePageviewsUntil();
   factory AggregatePageviewsUntil.fromJson(Object? json) {
-    if (json is String) { return AggregatePageviewsUntilString(json); }
-    if (json is num) { return AggregatePageviewsUntilDouble(json.toDouble()); }
+    if (json is String) {
+      return AggregatePageviewsUntilString(json);
+    }
+    if (json is num) {
+      return AggregatePageviewsUntilDouble(json.toDouble());
+    }
     throw FormatException("No variant matched for AggregatePageviewsUntil");
   }
 }
@@ -398,11 +505,13 @@ sealed class AggregatePageviewsUntil extends SdkUnion {
 final class AggregatePageviewsUntilDouble extends AggregatePageviewsUntil {
   final double value;
   const AggregatePageviewsUntilDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class AggregatePageviewsUntilString extends AggregatePageviewsUntil {
   final String value;
   const AggregatePageviewsUntilString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

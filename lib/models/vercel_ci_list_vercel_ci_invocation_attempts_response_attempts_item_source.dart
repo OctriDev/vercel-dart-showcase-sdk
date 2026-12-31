@@ -4,42 +4,55 @@
 part of 'vercel_ci_list_vercel_ci.dart';
 
 // vercel_ci_list_vercel_ci domain models
-class ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi implements SdkJsonModel {
-  final ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType type;
+class ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi
+    implements SdkJsonModel {
+  final ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType
+      type;
 
-  const ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi({required this.type});
+  const ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(
+      {required this.type});
 
-  ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi Function({
-    ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType type
-  }) get copyWith => _copyWith;
+  ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi Function(
+      {ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType
+          type}) get copyWith => _copyWith;
 
   ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType,
+      );
 
-  factory ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(
-    type: sdkRequired<ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType>(
-      json['type'] != null
-        ? ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(
+            type: sdkRequired<
+                ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType>(
+              json['type'] != null
+                  ? ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
-class ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks implements SdkJsonModel {
-  final ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType type;
+class ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks
+    implements SdkJsonModel {
+  final ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType
+      type;
   final String deploymentId;
   final String projectId;
   final String deploymentTargetSlug;
@@ -51,94 +64,130 @@ class ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks
     required this.deploymentTargetSlug,
   });
 
-  ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks Function({
-    ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType type,
+  ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks
+      Function({
+    ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType
+        type,
     String deploymentId,
     String projectId,
     String deploymentTargetSlug,
   }) get copyWith => _copyWith;
 
-  ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks _copyWith({
+  ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? deploymentId = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? deploymentTargetSlug = sdkOmittedValue,
-  }) => ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    deploymentTargetSlug: identical(
-      deploymentTargetSlug,
-      sdkOmittedValue,
-    ) ? this.deploymentTargetSlug : deploymentTargetSlug as String,
-  );
+  }) =>
+          ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType,
+            deploymentId: identical(deploymentId, sdkOmittedValue)
+                ? this.deploymentId
+                : deploymentId as String,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            deploymentTargetSlug: identical(
+              deploymentTargetSlug,
+              sdkOmittedValue,
+            )
+                ? this.deploymentTargetSlug
+                : deploymentTargetSlug as String,
+          );
 
-  factory ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks(
-    type: sdkRequired<ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType>(
-      json['type'] != null
-        ? ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    deploymentTargetSlug: sdkRequired<String>(json['deploymentTargetSlug'] as String?, 'deploymentTargetSlug'),
-  ), json);
+  factory ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks(
+            type: sdkRequired<
+                ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType>(
+              json['type'] != null
+                  ? ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            deploymentTargetSlug: sdkRequired<String>(
+                json['deploymentTargetSlug'] as String?,
+                'deploymentTargetSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'deploymentId': deploymentId,
-    'projectId': projectId,
-    'deploymentTargetSlug': deploymentTargetSlug,
-  };
+        'type': type.toJson(),
+        'deploymentId': deploymentId,
+        'projectId': projectId,
+        'deploymentTargetSlug': deploymentTargetSlug,
+      };
 }
 
-sealed class ListVercelCiInvocationAttemptsResponseAttemptsItemSource extends SdkUnion {
+sealed class ListVercelCiInvocationAttemptsResponseAttemptsItemSource
+    extends SdkUnion {
   const ListVercelCiInvocationAttemptsResponseAttemptsItemSource();
-  factory ListVercelCiInvocationAttemptsResponseAttemptsItemSource.fromJson(Object? json) {
+  factory ListVercelCiInvocationAttemptsResponseAttemptsItemSource.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi.fromJson(json);
+        final value =
+            ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(value);
+          return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(
+              value);
         }
       } catch (_) {}
       try {
-        final value = ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks.fromJson(json);
+        final value =
+            ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceNativeChecks(value);
+          return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceNativeChecks(
+              value);
         }
       } catch (_) {}
     }
     try {
       return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(
-        ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi.fromJson(json as Map<String, dynamic>)
-      );
+          ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceNativeChecks(
-        ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks.fromJson(json as Map<String, dynamic>)
-      );
+          ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for ListVercelCiInvocationAttemptsResponseAttemptsItemSource");
+    throw FormatException(
+        "No variant matched for ListVercelCiInvocationAttemptsResponseAttemptsItemSource");
   }
 }
 
 final class ListVercelCiInvocationAttemptsResponseAttemptsItemSourceListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi
-  extends ListVercelCiInvocationAttemptsResponseAttemptsItemSource {
+    extends ListVercelCiInvocationAttemptsResponseAttemptsItemSource {
   final ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi value;
-  const ListVercelCiInvocationAttemptsResponseAttemptsItemSourceListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListVercelCiInvocationAttemptsResponseAttemptsItemSourceListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCi(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListVercelCiInvocationAttemptsResponseAttemptsItemSourceNativeChecks
-  extends ListVercelCiInvocationAttemptsResponseAttemptsItemSource {
-  final ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks value;
-  const ListVercelCiInvocationAttemptsResponseAttemptsItemSourceNativeChecks(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListVercelCiInvocationAttemptsResponseAttemptsItemSource {
+  final ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecks
+      value;
+  const ListVercelCiInvocationAttemptsResponseAttemptsItemSourceNativeChecks(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

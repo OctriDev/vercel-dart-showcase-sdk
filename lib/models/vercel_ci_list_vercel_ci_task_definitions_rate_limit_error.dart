@@ -8,10 +8,13 @@ part of 'vercel_ci_list_vercel_ci.dart';
 class ListVercelCiTaskDefinitionsRateLimitErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
+
   /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
@@ -34,28 +37,35 @@ class ListVercelCiTaskDefinitionsRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      ListVercelCiTaskDefinitionsRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory ListVercelCiTaskDefinitionsRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory ListVercelCiTaskDefinitionsRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 /// Typed representation of the `ListVercelCiTaskDefinitionsRateLimitError` API schema.
@@ -65,28 +75,34 @@ class ListVercelCiTaskDefinitionsRateLimitError implements SdkJsonModel {
 
   const ListVercelCiTaskDefinitionsRateLimitError({required this.error});
 
-  ListVercelCiTaskDefinitionsRateLimitError Function({
-    ListVercelCiTaskDefinitionsRateLimitErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskDefinitionsRateLimitError Function(
+          {ListVercelCiTaskDefinitionsRateLimitErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskDefinitionsRateLimitError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskDefinitionsRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiTaskDefinitionsRateLimitErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskDefinitionsRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiTaskDefinitionsRateLimitErrorError,
+      );
 
-  factory ListVercelCiTaskDefinitionsRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsRateLimitError(
-    error: sdkRequired<ListVercelCiTaskDefinitionsRateLimitErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskDefinitionsRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskDefinitionsRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsRateLimitError(
+            error: sdkRequired<ListVercelCiTaskDefinitionsRateLimitErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskDefinitionsRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

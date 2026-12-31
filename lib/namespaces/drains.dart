@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class DrainsNamespace {
   final ClientConfig _config;
   DrainsNamespace(ClientConfig config) : _config = config;
+
   /// Creates a new Drain with the supplied configuration. Provide `name`, `projects`, and `schemas`; configure
   /// `delivery` and optionally scope the Drain to project IDs with `projectIds`. You can also set filters, sampling
   /// rules, transforms, and a source.
@@ -70,7 +71,8 @@ class DrainsNamespace {
       String? teamId,
       String? slug,
       RequestOptions? requestOptions}) async {
-    return drains_methods.deleteDrain(_config, id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return drains_methods.deleteDrain(_config,
+        id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Retrieves a Drain by its identifier. Use `id` in the path to select the Drain, and use `teamId` or `slug` to make
@@ -82,7 +84,8 @@ class DrainsNamespace {
       String? teamId,
       String? slug,
       RequestOptions? requestOptions}) async {
-    return drains_methods.getDrain(_config, id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return drains_methods.getDrain(_config,
+        id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Updates the configuration of an existing Drain. Send only the fields you want to change, such as `name`,
@@ -143,5 +146,4 @@ class DrainsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

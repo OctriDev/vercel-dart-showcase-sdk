@@ -4,38 +4,47 @@
 part of 'inline.dart';
 
 // Inline operation models
-class UpdateMicrofrontendsResponseProtectionConfigSandboxUrls implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseProtectionConfigSandboxUrlsInheritDeploymentProtection? inheritDeploymentProtection;
+class UpdateMicrofrontendsResponseProtectionConfigSandboxUrls
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseProtectionConfigSandboxUrlsInheritDeploymentProtection?
+      inheritDeploymentProtection;
 
-  const UpdateMicrofrontendsResponseProtectionConfigSandboxUrls({this.inheritDeploymentProtection});
+  const UpdateMicrofrontendsResponseProtectionConfigSandboxUrls(
+      {this.inheritDeploymentProtection});
 
-  UpdateMicrofrontendsResponseProtectionConfigSandboxUrls Function({
-    UpdateMicrofrontendsResponseProtectionConfigSandboxUrlsInheritDeploymentProtection? inheritDeploymentProtection
-  }) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseProtectionConfigSandboxUrls Function(
+      {UpdateMicrofrontendsResponseProtectionConfigSandboxUrlsInheritDeploymentProtection?
+          inheritDeploymentProtection}) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseProtectionConfigSandboxUrls _copyWith({
-    Object? inheritDeploymentProtection = sdkOmittedValue
-  }) => UpdateMicrofrontendsResponseProtectionConfigSandboxUrls(
-    inheritDeploymentProtection: identical(
-      inheritDeploymentProtection,
-      sdkOmittedValue,
-    )
-      ? this.inheritDeploymentProtection
-      : inheritDeploymentProtection as UpdateMicrofrontendsResponseProtectionConfigSandboxUrlsInheritDeploymentProtection?,
-  );
+  UpdateMicrofrontendsResponseProtectionConfigSandboxUrls _copyWith(
+          {Object? inheritDeploymentProtection = sdkOmittedValue}) =>
+      UpdateMicrofrontendsResponseProtectionConfigSandboxUrls(
+        inheritDeploymentProtection: identical(
+          inheritDeploymentProtection,
+          sdkOmittedValue,
+        )
+            ? this.inheritDeploymentProtection
+            : inheritDeploymentProtection
+                as UpdateMicrofrontendsResponseProtectionConfigSandboxUrlsInheritDeploymentProtection?,
+      );
 
-  factory UpdateMicrofrontendsResponseProtectionConfigSandboxUrls.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseProtectionConfigSandboxUrls(
-    inheritDeploymentProtection: json['inheritDeploymentProtection'] != null
-      ? UpdateMicrofrontendsResponseProtectionConfigSandboxUrlsInheritDeploymentProtection.fromJson(
-      json['inheritDeploymentProtection'] as bool
-    ) : null,
-  ), json);
+  factory UpdateMicrofrontendsResponseProtectionConfigSandboxUrls.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseProtectionConfigSandboxUrls(
+            inheritDeploymentProtection: json['inheritDeploymentProtection'] !=
+                    null
+                ? UpdateMicrofrontendsResponseProtectionConfigSandboxUrlsInheritDeploymentProtection
+                    .fromJson(json['inheritDeploymentProtection'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (inheritDeploymentProtection case final value?) 'inheritDeploymentProtection': value.toJson(),
-  };
+        if (inheritDeploymentProtection case final value?)
+          'inheritDeploymentProtection': value.toJson(),
+      };
 }
 
 class UpdateMicrofrontendsResponseProtectionConfig implements SdkJsonModel {
@@ -43,36 +52,45 @@ class UpdateMicrofrontendsResponseProtectionConfig implements SdkJsonModel {
 
   const UpdateMicrofrontendsResponseProtectionConfig({this.sandboxUrls});
 
-  UpdateMicrofrontendsResponseProtectionConfig Function({
-    UpdateMicrofrontendsResponseProtectionConfigSandboxUrls? sandboxUrls
-  }) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseProtectionConfig Function(
+      {UpdateMicrofrontendsResponseProtectionConfigSandboxUrls?
+          sandboxUrls}) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseProtectionConfig _copyWith(
-    {Object? sandboxUrls = sdkOmittedValue}
-  ) => UpdateMicrofrontendsResponseProtectionConfig(
-    sandboxUrls: identical(
-      sandboxUrls,
-      sdkOmittedValue,
-    ) ? this.sandboxUrls : sandboxUrls as UpdateMicrofrontendsResponseProtectionConfigSandboxUrls?,
-  );
+          {Object? sandboxUrls = sdkOmittedValue}) =>
+      UpdateMicrofrontendsResponseProtectionConfig(
+        sandboxUrls: identical(
+          sandboxUrls,
+          sdkOmittedValue,
+        )
+            ? this.sandboxUrls
+            : sandboxUrls
+                as UpdateMicrofrontendsResponseProtectionConfigSandboxUrls?,
+      );
 
-  factory UpdateMicrofrontendsResponseProtectionConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseProtectionConfig(
-    sandboxUrls: json['sandboxUrls'] != null ? UpdateMicrofrontendsResponseProtectionConfigSandboxUrls.fromJson(
-      json['sandboxUrls'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateMicrofrontendsResponseProtectionConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseProtectionConfig(
+            sandboxUrls: json['sandboxUrls'] != null
+                ? UpdateMicrofrontendsResponseProtectionConfigSandboxUrls
+                    .fromJson(json['sandboxUrls'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (sandboxUrls case final value?) 'sandboxUrls': value.toJson(),
-  };
+        if (sandboxUrls case final value?) 'sandboxUrls': value.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition implements SdkJsonModel {
+class UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition
+    implements SdkJsonModel {
   final String algorithmVersion;
   final double at;
-  final UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection direction;
+  final UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection
+      direction;
 
   const UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition({
     required this.algorithmVersion,
@@ -80,83 +98,111 @@ class UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition im
     required this.direction,
   });
 
-  UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition Function({
+  UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition
+      Function({
     String algorithmVersion,
     double at,
-    UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection direction,
+    UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection
+        direction,
   }) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition _copyWith({
+  UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition
+      _copyWith({
     Object? algorithmVersion = sdkOmittedValue,
     Object? at = sdkOmittedValue,
     Object? direction = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: identical(algorithmVersion, sdkOmittedValue) ? this.algorithmVersion : algorithmVersion as String,
-    at: identical(at, sdkOmittedValue) ? this.at : at as double,
-    direction: identical(
-      direction,
-      sdkOmittedValue,
-    ) ? this.direction : direction as UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection,
-  );
+  }) =>
+          UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: identical(algorithmVersion, sdkOmittedValue)
+                ? this.algorithmVersion
+                : algorithmVersion as String,
+            at: identical(at, sdkOmittedValue) ? this.at : at as double,
+            direction: identical(
+              direction,
+              sdkOmittedValue,
+            )
+                ? this.direction
+                : direction
+                    as UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection,
+          );
 
-  factory UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: sdkRequired<String>(json['algorithmVersion'] as String?, 'algorithmVersion'),
-    at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
-    direction: sdkRequired<UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection>(
-      json['direction'] != null
-        ? UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection.fromJson(json['direction'] as String)
-        : null,
-      'direction',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: sdkRequired<String>(
+                json['algorithmVersion'] as String?, 'algorithmVersion'),
+            at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
+            direction: sdkRequired<
+                UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection>(
+              json['direction'] != null
+                  ? UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransitionDirection
+                      .fromJson(json['direction'] as String)
+                  : null,
+              'direction',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithmVersion': algorithmVersion,
-    'at': at,
-    'direction': direction.toJson(),
-  };
+        'algorithmVersion': algorithmVersion,
+        'at': at,
+        'direction': direction.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseResourceConfigBuildQueue implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseResourceConfigBuildQueueConfiguration? configuration;
+class UpdateMicrofrontendsResponseResourceConfigBuildQueue
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseResourceConfigBuildQueueConfiguration?
+      configuration;
 
-  const UpdateMicrofrontendsResponseResourceConfigBuildQueue({this.configuration});
+  const UpdateMicrofrontendsResponseResourceConfigBuildQueue(
+      {this.configuration});
 
-  UpdateMicrofrontendsResponseResourceConfigBuildQueue Function({
-    UpdateMicrofrontendsResponseResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseResourceConfigBuildQueue Function(
+      {UpdateMicrofrontendsResponseResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => UpdateMicrofrontendsResponseResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as UpdateMicrofrontendsResponseResourceConfigBuildQueueConfiguration?,
-  );
+          {Object? configuration = sdkOmittedValue}) =>
+      UpdateMicrofrontendsResponseResourceConfigBuildQueue(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as UpdateMicrofrontendsResponseResourceConfigBuildQueueConfiguration?,
+      );
 
-  factory UpdateMicrofrontendsResponseResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory UpdateMicrofrontendsResponseResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }
 
 /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
 /// measured in MiB.
-class UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine implements SdkJsonModel {
+class UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine
+    implements SdkJsonModel {
   final double cores;
+
   /// Machine types an elastic decision can effectively apply or persist. The algorithm may consider Basic, but Basic is
   /// normalized to standard before an elastic decision becomes effective.
-  final UpdateMicrofrontendsResponseResourceConfigElasticBuildMachineLabel label;
+  final UpdateMicrofrontendsResponseResourceConfigElasticBuildMachineLabel
+      label;
   final double memory;
 
   const UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine({
@@ -175,53 +221,76 @@ class UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine implements S
     Object? cores = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? memory = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine(
-    cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
-    label: identical(
-      label,
-      sdkOmittedValue,
-    ) ? this.label : label as UpdateMicrofrontendsResponseResourceConfigElasticBuildMachineLabel,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine(
+        cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
+        label: identical(
+          label,
+          sdkOmittedValue,
+        )
+            ? this.label
+            : label
+                as UpdateMicrofrontendsResponseResourceConfigElasticBuildMachineLabel,
+        memory:
+            identical(memory, sdkOmittedValue) ? this.memory : memory as double,
+      );
 
-  factory UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine(
-    cores: sdkRequired<double>((json['cores'] as num?)?.toDouble(), 'cores'),
-    label: sdkRequired<UpdateMicrofrontendsResponseResourceConfigElasticBuildMachineLabel>(
-      json['label'] != null
-        ? UpdateMicrofrontendsResponseResourceConfigElasticBuildMachineLabel.fromJson(json['label'] as String)
-        : null,
-      'label',
-    ),
-    memory: sdkRequired<double>((json['memory'] as num?)?.toDouble(), 'memory'),
-  ), json);
+  factory UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine(
+            cores: sdkRequired<double>(
+                (json['cores'] as num?)?.toDouble(), 'cores'),
+            label: sdkRequired<
+                UpdateMicrofrontendsResponseResourceConfigElasticBuildMachineLabel>(
+              json['label'] != null
+                  ? UpdateMicrofrontendsResponseResourceConfigElasticBuildMachineLabel
+                      .fromJson(json['label'] as String)
+                  : null,
+              'label',
+            ),
+            memory: sdkRequired<double>(
+                (json['memory'] as num?)?.toDouble(), 'memory'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cores': cores,
-    'label': label.toJson(),
-    'memory': memory,
-  };
+        'cores': cores,
+        'label': label.toJson(),
+        'memory': memory,
+      };
 }
 
 class UpdateMicrofrontendsResponseResourceConfig implements SdkJsonModel {
   final double? buildMachineElasticLastUpdated;
-  final UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason? buildMachineElasticReason;
-  final UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition;
-  final UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection? buildMachineSelection;
-  final UpdateMicrofrontendsResponseResourceConfigBuildMachineType? buildMachineType;
+  final UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason?
+      buildMachineElasticReason;
+  final UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition?
+      buildMachineElasticTransition;
+  final UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection?
+      buildMachineSelection;
+  final UpdateMicrofrontendsResponseResourceConfigBuildMachineType?
+      buildMachineType;
   final UpdateMicrofrontendsResponseResourceConfigBuildQueue? buildQueue;
-  final UpdateMicrofrontendsResponseResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled;
-  final UpdateMicrofrontendsResponseResourceConfigEnableFunctionsBeta? enableFunctionsBeta;
+  final UpdateMicrofrontendsResponseResourceConfigElasticConcurrencyEnabled?
+      elasticConcurrencyEnabled;
+  final UpdateMicrofrontendsResponseResourceConfigEnableFunctionsBeta?
+      enableFunctionsBeta;
   final UpdateMicrofrontendsResponseResourceConfigFluid? fluid;
-  final UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType? functionDefaultMemoryType;
+  final UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType?
+      functionDefaultMemoryType;
   final List<String> functionDefaultRegions;
   final double? functionDefaultTimeout;
-  final UpdateMicrofrontendsResponseResourceConfigFunctionZeroConfigFailover? functionZeroConfigFailover;
-  final UpdateMicrofrontendsResponseResourceConfigIsNSNBDisabled? isNsnbDisabled;
+  final UpdateMicrofrontendsResponseResourceConfigFunctionZeroConfigFailover?
+      functionZeroConfigFailover;
+  final UpdateMicrofrontendsResponseResourceConfigIsNSNBDisabled?
+      isNsnbDisabled;
+
   /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
   /// measured in MiB.
-  final UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine? elasticBuildMachine;
+  final UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine?
+      elasticBuildMachine;
 
   const UpdateMicrofrontendsResponseResourceConfig({
     this.buildMachineElasticLastUpdated,
@@ -243,20 +312,29 @@ class UpdateMicrofrontendsResponseResourceConfig implements SdkJsonModel {
 
   UpdateMicrofrontendsResponseResourceConfig Function({
     double? buildMachineElasticLastUpdated,
-    UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason? buildMachineElasticReason,
-    UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition,
-    UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection? buildMachineSelection,
-    UpdateMicrofrontendsResponseResourceConfigBuildMachineType? buildMachineType,
+    UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason?
+        buildMachineElasticReason,
+    UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition?
+        buildMachineElasticTransition,
+    UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection?
+        buildMachineSelection,
+    UpdateMicrofrontendsResponseResourceConfigBuildMachineType?
+        buildMachineType,
     UpdateMicrofrontendsResponseResourceConfigBuildQueue? buildQueue,
-    UpdateMicrofrontendsResponseResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled,
-    UpdateMicrofrontendsResponseResourceConfigEnableFunctionsBeta? enableFunctionsBeta,
+    UpdateMicrofrontendsResponseResourceConfigElasticConcurrencyEnabled?
+        elasticConcurrencyEnabled,
+    UpdateMicrofrontendsResponseResourceConfigEnableFunctionsBeta?
+        enableFunctionsBeta,
     UpdateMicrofrontendsResponseResourceConfigFluid? fluid,
-    UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType? functionDefaultMemoryType,
+    UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType?
+        functionDefaultMemoryType,
     List<String> functionDefaultRegions,
     double? functionDefaultTimeout,
-    UpdateMicrofrontendsResponseResourceConfigFunctionZeroConfigFailover? functionZeroConfigFailover,
+    UpdateMicrofrontendsResponseResourceConfigFunctionZeroConfigFailover?
+        functionZeroConfigFailover,
     UpdateMicrofrontendsResponseResourceConfigIsNSNBDisabled? isNsnbDisabled,
-    UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine? elasticBuildMachine,
+    UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine?
+        elasticBuildMachine,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseResourceConfig _copyWith({
@@ -275,152 +353,207 @@ class UpdateMicrofrontendsResponseResourceConfig implements SdkJsonModel {
     Object? functionZeroConfigFailover = sdkOmittedValue,
     Object? isNsnbDisabled = sdkOmittedValue,
     Object? elasticBuildMachine = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseResourceConfig(
-    buildMachineElasticLastUpdated: identical(
-      buildMachineElasticLastUpdated,
-      sdkOmittedValue,
-    ) ? this.buildMachineElasticLastUpdated : buildMachineElasticLastUpdated as double?,
-    buildMachineElasticReason: identical(
-      buildMachineElasticReason,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineElasticReason
-      : buildMachineElasticReason as UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason?,
-    buildMachineElasticTransition: identical(
-      buildMachineElasticTransition,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineElasticTransition
-      : buildMachineElasticTransition as UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition?,
-    buildMachineSelection: identical(
-      buildMachineSelection,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineSelection
-      : buildMachineSelection as UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection?,
-    buildMachineType: identical(
-      buildMachineType,
-      sdkOmittedValue,
-    ) ? this.buildMachineType : buildMachineType as UpdateMicrofrontendsResponseResourceConfigBuildMachineType?,
-    buildQueue: identical(
-      buildQueue,
-      sdkOmittedValue,
-    ) ? this.buildQueue : buildQueue as UpdateMicrofrontendsResponseResourceConfigBuildQueue?,
-    elasticConcurrencyEnabled: identical(
-      elasticConcurrencyEnabled,
-      sdkOmittedValue,
-    )
-      ? this.elasticConcurrencyEnabled
-      : elasticConcurrencyEnabled as UpdateMicrofrontendsResponseResourceConfigElasticConcurrencyEnabled?,
-    enableFunctionsBeta: identical(
-      enableFunctionsBeta,
-      sdkOmittedValue,
-    )
-      ? this.enableFunctionsBeta
-      : enableFunctionsBeta as UpdateMicrofrontendsResponseResourceConfigEnableFunctionsBeta?,
-    fluid: identical(fluid, sdkOmittedValue) ? this.fluid : fluid as UpdateMicrofrontendsResponseResourceConfigFluid?,
-    functionDefaultMemoryType: identical(
-      functionDefaultMemoryType,
-      sdkOmittedValue,
-    )
-      ? this.functionDefaultMemoryType
-      : functionDefaultMemoryType as UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType?,
-    functionDefaultRegions: identical(
-      functionDefaultRegions,
-      sdkOmittedValue,
-    ) ? this.functionDefaultRegions : functionDefaultRegions as List<String>,
-    functionDefaultTimeout: identical(
-      functionDefaultTimeout,
-      sdkOmittedValue,
-    ) ? this.functionDefaultTimeout : functionDefaultTimeout as double?,
-    functionZeroConfigFailover: identical(
-      functionZeroConfigFailover,
-      sdkOmittedValue,
-    )
-      ? this.functionZeroConfigFailover
-      : functionZeroConfigFailover as UpdateMicrofrontendsResponseResourceConfigFunctionZeroConfigFailover?,
-    isNsnbDisabled: identical(
-      isNsnbDisabled,
-      sdkOmittedValue,
-    ) ? this.isNsnbDisabled : isNsnbDisabled as UpdateMicrofrontendsResponseResourceConfigIsNSNBDisabled?,
-    elasticBuildMachine: identical(
-      elasticBuildMachine,
-      sdkOmittedValue,
-    )
-      ? this.elasticBuildMachine
-      : elasticBuildMachine as UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseResourceConfig(
+        buildMachineElasticLastUpdated: identical(
+          buildMachineElasticLastUpdated,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticLastUpdated
+            : buildMachineElasticLastUpdated as double?,
+        buildMachineElasticReason: identical(
+          buildMachineElasticReason,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticReason
+            : buildMachineElasticReason
+                as UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason?,
+        buildMachineElasticTransition: identical(
+          buildMachineElasticTransition,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticTransition
+            : buildMachineElasticTransition
+                as UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition?,
+        buildMachineSelection: identical(
+          buildMachineSelection,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineSelection
+            : buildMachineSelection
+                as UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection?,
+        buildMachineType: identical(
+          buildMachineType,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineType
+            : buildMachineType
+                as UpdateMicrofrontendsResponseResourceConfigBuildMachineType?,
+        buildQueue: identical(
+          buildQueue,
+          sdkOmittedValue,
+        )
+            ? this.buildQueue
+            : buildQueue
+                as UpdateMicrofrontendsResponseResourceConfigBuildQueue?,
+        elasticConcurrencyEnabled: identical(
+          elasticConcurrencyEnabled,
+          sdkOmittedValue,
+        )
+            ? this.elasticConcurrencyEnabled
+            : elasticConcurrencyEnabled
+                as UpdateMicrofrontendsResponseResourceConfigElasticConcurrencyEnabled?,
+        enableFunctionsBeta: identical(
+          enableFunctionsBeta,
+          sdkOmittedValue,
+        )
+            ? this.enableFunctionsBeta
+            : enableFunctionsBeta
+                as UpdateMicrofrontendsResponseResourceConfigEnableFunctionsBeta?,
+        fluid: identical(fluid, sdkOmittedValue)
+            ? this.fluid
+            : fluid as UpdateMicrofrontendsResponseResourceConfigFluid?,
+        functionDefaultMemoryType: identical(
+          functionDefaultMemoryType,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultMemoryType
+            : functionDefaultMemoryType
+                as UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType?,
+        functionDefaultRegions: identical(
+          functionDefaultRegions,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultRegions
+            : functionDefaultRegions as List<String>,
+        functionDefaultTimeout: identical(
+          functionDefaultTimeout,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultTimeout
+            : functionDefaultTimeout as double?,
+        functionZeroConfigFailover: identical(
+          functionZeroConfigFailover,
+          sdkOmittedValue,
+        )
+            ? this.functionZeroConfigFailover
+            : functionZeroConfigFailover
+                as UpdateMicrofrontendsResponseResourceConfigFunctionZeroConfigFailover?,
+        isNsnbDisabled: identical(
+          isNsnbDisabled,
+          sdkOmittedValue,
+        )
+            ? this.isNsnbDisabled
+            : isNsnbDisabled
+                as UpdateMicrofrontendsResponseResourceConfigIsNSNBDisabled?,
+        elasticBuildMachine: identical(
+          elasticBuildMachine,
+          sdkOmittedValue,
+        )
+            ? this.elasticBuildMachine
+            : elasticBuildMachine
+                as UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine?,
+      );
 
-  factory UpdateMicrofrontendsResponseResourceConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseResourceConfig(
-    buildMachineElasticLastUpdated: (json['buildMachineElasticLastUpdated'] as num?)?.toDouble(),
-    buildMachineElasticReason: json['buildMachineElasticReason'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason.fromJson(
-      json['buildMachineElasticReason'] as String
-    ) : null,
-    buildMachineElasticTransition: json['buildMachineElasticTransition'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition.fromJson(
-      json['buildMachineElasticTransition'] as Map<String, dynamic>
-    ) : null,
-    buildMachineSelection: json['buildMachineSelection'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection.fromJson(json['buildMachineSelection'] as String)
-      : null,
-    buildMachineType: json['buildMachineType'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigBuildMachineType.fromJson(json['buildMachineType'] as String)
-      : null,
-    buildQueue: json['buildQueue'] != null ? UpdateMicrofrontendsResponseResourceConfigBuildQueue.fromJson(
-      json['buildQueue'] as Map<String, dynamic>
-    ) : null,
-    elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigElasticConcurrencyEnabled.fromJson(
-      json['elasticConcurrencyEnabled'] as bool
-    ) : null,
-    enableFunctionsBeta: json['enableFunctionsBeta'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigEnableFunctionsBeta.fromJson(json['enableFunctionsBeta'] as bool)
-      : null,
-    fluid: json['fluid'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigFluid.fromJson(json['fluid'] as bool)
-      : null,
-    functionDefaultMemoryType: json['functionDefaultMemoryType'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType.fromJson(
-      json['functionDefaultMemoryType'] as String
-    ) : null,
-    functionDefaultRegions: sdkRequired<List<String>>(
-      (json['functionDefaultRegions'] as List?)?.map((e) => e as String).toList(),
-      'functionDefaultRegions',
-    ),
-    functionDefaultTimeout: (json['functionDefaultTimeout'] as num?)?.toDouble(),
-    functionZeroConfigFailover: json['functionZeroConfigFailover'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigFunctionZeroConfigFailover.fromJson(
-      json['functionZeroConfigFailover'] as bool
-    ) : null,
-    isNsnbDisabled: json['isNSNBDisabled'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigIsNSNBDisabled.fromJson(json['isNSNBDisabled'] as bool)
-      : null,
-    elasticBuildMachine: json['elasticBuildMachine'] != null
-      ? UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine.fromJson(
-      json['elasticBuildMachine'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateMicrofrontendsResponseResourceConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseResourceConfig(
+            buildMachineElasticLastUpdated:
+                (json['buildMachineElasticLastUpdated'] as num?)?.toDouble(),
+            buildMachineElasticReason: json['buildMachineElasticReason'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticReason
+                    .fromJson(json['buildMachineElasticReason'] as String)
+                : null,
+            buildMachineElasticTransition: json[
+                        'buildMachineElasticTransition'] !=
+                    null
+                ? UpdateMicrofrontendsResponseResourceConfigBuildMachineElasticTransition
+                    .fromJson(json['buildMachineElasticTransition']
+                        as Map<String, dynamic>)
+                : null,
+            buildMachineSelection: json['buildMachineSelection'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigBuildMachineSelection
+                    .fromJson(json['buildMachineSelection'] as String)
+                : null,
+            buildMachineType: json['buildMachineType'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigBuildMachineType
+                    .fromJson(json['buildMachineType'] as String)
+                : null,
+            buildQueue: json['buildQueue'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigBuildQueue.fromJson(
+                    json['buildQueue'] as Map<String, dynamic>)
+                : null,
+            elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigElasticConcurrencyEnabled
+                    .fromJson(json['elasticConcurrencyEnabled'] as bool)
+                : null,
+            enableFunctionsBeta: json['enableFunctionsBeta'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigEnableFunctionsBeta
+                    .fromJson(json['enableFunctionsBeta'] as bool)
+                : null,
+            fluid: json['fluid'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigFluid.fromJson(
+                    json['fluid'] as bool)
+                : null,
+            functionDefaultMemoryType: json['functionDefaultMemoryType'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigFunctionDefaultMemoryType
+                    .fromJson(json['functionDefaultMemoryType'] as String)
+                : null,
+            functionDefaultRegions: sdkRequired<List<String>>(
+              (json['functionDefaultRegions'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'functionDefaultRegions',
+            ),
+            functionDefaultTimeout:
+                (json['functionDefaultTimeout'] as num?)?.toDouble(),
+            functionZeroConfigFailover: json['functionZeroConfigFailover'] !=
+                    null
+                ? UpdateMicrofrontendsResponseResourceConfigFunctionZeroConfigFailover
+                    .fromJson(json['functionZeroConfigFailover'] as bool)
+                : null,
+            isNsnbDisabled: json['isNSNBDisabled'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigIsNSNBDisabled
+                    .fromJson(json['isNSNBDisabled'] as bool)
+                : null,
+            elasticBuildMachine: json['elasticBuildMachine'] != null
+                ? UpdateMicrofrontendsResponseResourceConfigElasticBuildMachine
+                    .fromJson(
+                        json['elasticBuildMachine'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildMachineElasticLastUpdated case final value?) 'buildMachineElasticLastUpdated': value,
-    if (buildMachineElasticReason case final value?) 'buildMachineElasticReason': value.toJson(),
-    if (buildMachineElasticTransition case final value?) 'buildMachineElasticTransition': value.toJson(),
-    if (buildMachineSelection case final value?) 'buildMachineSelection': value.toJson(),
-    if (buildMachineType case final value?) 'buildMachineType': value.toJson(),
-    if (buildQueue case final value?) 'buildQueue': value.toJson(),
-    if (elasticConcurrencyEnabled case final value?) 'elasticConcurrencyEnabled': value.toJson(),
-    if (enableFunctionsBeta case final value?) 'enableFunctionsBeta': value.toJson(),
-    if (fluid case final value?) 'fluid': value.toJson(),
-    if (functionDefaultMemoryType case final value?) 'functionDefaultMemoryType': value.toJson(),
-    'functionDefaultRegions': functionDefaultRegions,
-    if (functionDefaultTimeout case final value?) 'functionDefaultTimeout': value,
-    if (functionZeroConfigFailover case final value?) 'functionZeroConfigFailover': value.toJson(),
-    if (isNsnbDisabled case final value?) 'isNSNBDisabled': value.toJson(),
-    if (elasticBuildMachine case final value?) 'elasticBuildMachine': value.toJson(),
-  };
+        if (buildMachineElasticLastUpdated case final value?)
+          'buildMachineElasticLastUpdated': value,
+        if (buildMachineElasticReason case final value?)
+          'buildMachineElasticReason': value.toJson(),
+        if (buildMachineElasticTransition case final value?)
+          'buildMachineElasticTransition': value.toJson(),
+        if (buildMachineSelection case final value?)
+          'buildMachineSelection': value.toJson(),
+        if (buildMachineType case final value?)
+          'buildMachineType': value.toJson(),
+        if (buildQueue case final value?) 'buildQueue': value.toJson(),
+        if (elasticConcurrencyEnabled case final value?)
+          'elasticConcurrencyEnabled': value.toJson(),
+        if (enableFunctionsBeta case final value?)
+          'enableFunctionsBeta': value.toJson(),
+        if (fluid case final value?) 'fluid': value.toJson(),
+        if (functionDefaultMemoryType case final value?)
+          'functionDefaultMemoryType': value.toJson(),
+        'functionDefaultRegions': functionDefaultRegions,
+        if (functionDefaultTimeout case final value?)
+          'functionDefaultTimeout': value,
+        if (functionZeroConfigFailover case final value?)
+          'functionZeroConfigFailover': value.toJson(),
+        if (isNsnbDisabled case final value?) 'isNSNBDisabled': value.toJson(),
+        if (elasticBuildMachine case final value?)
+          'elasticBuildMachine': value.toJson(),
+      };
 }
 
 /// Description of why a project was rolled back, and by whom. Note that lastAliasRequest contains the from/to details
@@ -428,10 +561,13 @@ class UpdateMicrofrontendsResponseResourceConfig implements SdkJsonModel {
 class UpdateMicrofrontendsResponseRollbackDescription implements SdkJsonModel {
   /// Timestamp of when the rollback was requested.
   final double createdAt;
+
   /// User-supplied explanation of why they rolled back the project. Limited to 250 characters.
   final String description;
+
   /// The user who rolled back the project.
   final String userId;
+
   /// The username of the user who rolled back the project.
   final String username;
 
@@ -454,45 +590,64 @@ class UpdateMicrofrontendsResponseRollbackDescription implements SdkJsonModel {
     Object? description = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseRollbackDescription(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseRollbackDescription(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        userId:
+            identical(userId, sdkOmittedValue) ? this.userId : userId as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UpdateMicrofrontendsResponseRollbackDescription.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseRollbackDescription(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UpdateMicrofrontendsResponseRollbackDescription.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseRollbackDescription(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'description': description,
-    'userId': userId,
-    'username': username,
-  };
+        'createdAt': createdAt,
+        'description': description,
+        'userId': userId,
+        'username': username,
+      };
 }
 
 /// The checks to evaluate. An empty array means nothing is evaluated.
-class UpdateMicrofrontendsResponseRollingReleaseGateChecksItem implements SdkJsonModel {
+class UpdateMicrofrontendsResponseRollingReleaseGateChecksItem
+    implements SdkJsonModel {
   /// Request paths to ignore entirely — dropped from both the numerator (errors) and the denominator (total requests).
   /// Matched exactly against the request path with any query string removed; no prefix or glob matching. Defaults to
   /// `[]` when omitted.
   final List<String>? excludePaths;
+
   /// Response status codes to ignore entirely — dropped from both the numerator (errors) and the denominator (total
   /// requests). Defaults to `[]` when omitted.
   final List<double>? excludeStatusCodes;
+
   /// Seconds of ingest lag to allow for: the query's upper bound is `now() - this value`, so the check never reads a
   /// window that is still filling. Defaults to `30` when omitted.
   final double? ingestWatermarkSeconds;
+
   /// A run fails only when the canary's error rate is higher and its one-sided Fisher p-value is below this
   /// significance level. Defaults to `0.05`; lower values require stronger evidence.
   final double? significanceLevel;
+
   /// The metric this check evaluates.
   final UpdateMicrofrontendsResponseRollingReleaseGateChecksItemType type;
 
@@ -518,46 +673,69 @@ class UpdateMicrofrontendsResponseRollingReleaseGateChecksItem implements SdkJso
     Object? ingestWatermarkSeconds = sdkOmittedValue,
     Object? significanceLevel = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseRollingReleaseGateChecksItem(
-    excludePaths: identical(excludePaths, sdkOmittedValue) ? this.excludePaths : excludePaths as List<String>?,
-    excludeStatusCodes: identical(
-      excludeStatusCodes,
-      sdkOmittedValue,
-    ) ? this.excludeStatusCodes : excludeStatusCodes as List<double>?,
-    ingestWatermarkSeconds: identical(
-      ingestWatermarkSeconds,
-      sdkOmittedValue,
-    ) ? this.ingestWatermarkSeconds : ingestWatermarkSeconds as double?,
-    significanceLevel: identical(
-      significanceLevel,
-      sdkOmittedValue,
-    ) ? this.significanceLevel : significanceLevel as double?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseRollingReleaseGateChecksItemType,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseRollingReleaseGateChecksItem(
+        excludePaths: identical(excludePaths, sdkOmittedValue)
+            ? this.excludePaths
+            : excludePaths as List<String>?,
+        excludeStatusCodes: identical(
+          excludeStatusCodes,
+          sdkOmittedValue,
+        )
+            ? this.excludeStatusCodes
+            : excludeStatusCodes as List<double>?,
+        ingestWatermarkSeconds: identical(
+          ingestWatermarkSeconds,
+          sdkOmittedValue,
+        )
+            ? this.ingestWatermarkSeconds
+            : ingestWatermarkSeconds as double?,
+        significanceLevel: identical(
+          significanceLevel,
+          sdkOmittedValue,
+        )
+            ? this.significanceLevel
+            : significanceLevel as double?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateMicrofrontendsResponseRollingReleaseGateChecksItemType,
+      );
 
-  factory UpdateMicrofrontendsResponseRollingReleaseGateChecksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseRollingReleaseGateChecksItem(
-    excludePaths: (json['excludePaths'] as List?)?.map((e) => e as String).toList(),
-    excludeStatusCodes: (json['excludeStatusCodes'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    ingestWatermarkSeconds: (json['ingestWatermarkSeconds'] as num?)?.toDouble(),
-    significanceLevel: (json['significanceLevel'] as num?)?.toDouble(),
-    type: sdkRequired<UpdateMicrofrontendsResponseRollingReleaseGateChecksItemType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseRollingReleaseGateChecksItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseRollingReleaseGateChecksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseRollingReleaseGateChecksItem(
+            excludePaths: (json['excludePaths'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            excludeStatusCodes: (json['excludeStatusCodes'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+            ingestWatermarkSeconds:
+                (json['ingestWatermarkSeconds'] as num?)?.toDouble(),
+            significanceLevel: (json['significanceLevel'] as num?)?.toDouble(),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseRollingReleaseGateChecksItemType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseRollingReleaseGateChecksItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (excludePaths case final value?) 'excludePaths': value,
-    if (excludeStatusCodes case final value?) 'excludeStatusCodes': value,
-    if (ingestWatermarkSeconds case final value?) 'ingestWatermarkSeconds': value,
-    if (significanceLevel case final value?) 'significanceLevel': value,
-    'type': type.toJson(),
-  };
+        if (excludePaths case final value?) 'excludePaths': value,
+        if (excludeStatusCodes case final value?) 'excludeStatusCodes': value,
+        if (ingestWatermarkSeconds case final value?)
+          'ingestWatermarkSeconds': value,
+        if (significanceLevel case final value?) 'significanceLevel': value,
+        'type': type.toJson(),
+      };
 }

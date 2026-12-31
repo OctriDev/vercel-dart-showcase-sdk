@@ -7,8 +7,12 @@ part of 'integrations_search.dart';
 sealed class SearchRepoNamespaceId extends SdkUnion {
   const SearchRepoNamespaceId();
   factory SearchRepoNamespaceId.fromJson(Object? json) {
-    if (json is String) { return SearchRepoNamespaceIdString(json); }
-    if (json is num) { return SearchRepoNamespaceIdDouble(json.toDouble()); }
+    if (json is String) {
+      return SearchRepoNamespaceIdString(json);
+    }
+    if (json is num) {
+      return SearchRepoNamespaceIdDouble(json.toDouble());
+    }
     throw FormatException("No variant matched for SearchRepoNamespaceId");
   }
 }
@@ -16,11 +20,13 @@ sealed class SearchRepoNamespaceId extends SdkUnion {
 final class SearchRepoNamespaceIdString extends SearchRepoNamespaceId {
   final String value;
   const SearchRepoNamespaceIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class SearchRepoNamespaceIdDouble extends SearchRepoNamespaceId {
   final double value;
   const SearchRepoNamespaceIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

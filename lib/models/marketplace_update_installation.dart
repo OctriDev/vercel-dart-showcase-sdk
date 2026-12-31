@@ -29,54 +29,73 @@ class UpdateInstallationRequestNotificationObject implements SdkJsonModel {
     Object? title = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? href = sdkOmittedValue,
-  }) => UpdateInstallationRequestNotificationObject(
-    level: identical(level, sdkOmittedValue) ? this.level : level as UpdateInstallationRequestNotificationObjectLevel,
-    title: identical(title, sdkOmittedValue) ? this.title : title as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String?,
-    href: identical(href, sdkOmittedValue) ? this.href : href as String?,
-  );
+  }) =>
+      UpdateInstallationRequestNotificationObject(
+        level: identical(level, sdkOmittedValue)
+            ? this.level
+            : level as UpdateInstallationRequestNotificationObjectLevel,
+        title: identical(title, sdkOmittedValue) ? this.title : title as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String?,
+        href: identical(href, sdkOmittedValue) ? this.href : href as String?,
+      );
 
-  factory UpdateInstallationRequestNotificationObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateInstallationRequestNotificationObject(
-    level: sdkRequired<UpdateInstallationRequestNotificationObjectLevel>(
-      json['level'] != null ? UpdateInstallationRequestNotificationObjectLevel.fromJson(json['level'] as String) : null,
-      'level',
-    ),
-    title: sdkRequired<String>(json['title'] as String?, 'title'),
-    message: json['message'] as String?,
-    href: json['href'] as String?,
-  ), json);
+  factory UpdateInstallationRequestNotificationObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateInstallationRequestNotificationObject(
+            level:
+                sdkRequired<UpdateInstallationRequestNotificationObjectLevel>(
+              json['level'] != null
+                  ? UpdateInstallationRequestNotificationObjectLevel.fromJson(
+                      json['level'] as String)
+                  : null,
+              'level',
+            ),
+            title: sdkRequired<String>(json['title'] as String?, 'title'),
+            message: json['message'] as String?,
+            href: json['href'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'level': level.toJson(),
-    'title': title,
-    if (message case final value?) 'message': value,
-    if (href case final value?) 'href': value,
-  };
+        'level': level.toJson(),
+        'title': title,
+        if (message case final value?) 'message': value,
+        if (href case final value?) 'href': value,
+      };
 }
 
 sealed class UpdateInstallationRequestNotification extends SdkUnion {
   const UpdateInstallationRequestNotification();
   factory UpdateInstallationRequestNotification.fromJson(Object? json) {
-    if (json is String) { return UpdateInstallationRequestNotificationString(json); }
+    if (json is String) {
+      return UpdateInstallationRequestNotificationString(json);
+    }
     try {
       return UpdateInstallationRequestNotificationObjectModel(
-        UpdateInstallationRequestNotificationObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateInstallationRequestNotificationObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateInstallationRequestNotification");
+    throw FormatException(
+        "No variant matched for UpdateInstallationRequestNotification");
   }
 }
 
-final class UpdateInstallationRequestNotificationObjectModel extends UpdateInstallationRequestNotification {
+final class UpdateInstallationRequestNotificationObjectModel
+    extends UpdateInstallationRequestNotification {
   final UpdateInstallationRequestNotificationObject value;
   const UpdateInstallationRequestNotificationObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateInstallationRequestNotificationString extends UpdateInstallationRequestNotification {
+final class UpdateInstallationRequestNotificationString
+    extends UpdateInstallationRequestNotification {
   final String value;
   const UpdateInstallationRequestNotificationString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

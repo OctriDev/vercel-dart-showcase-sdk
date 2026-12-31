@@ -4,9 +4,12 @@
 part of 'drains_get.dart';
 
 // drains_get domain models
-class GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll implements SdkJsonModel {
-  final GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess access;
-  final GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy managedBy;
+class GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll
+    implements SdkJsonModel {
+  final GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess
+      access;
+  final GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy
+      managedBy;
 
   const GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll({
     required this.access,
@@ -14,51 +17,70 @@ class GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll implements
   });
 
   GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll Function({
-    GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess access,
-    GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy managedBy,
+    GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess
+        access,
+    GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy
+        managedBy,
   }) get copyWith => _copyWith;
 
   GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll _copyWith({
     Object? access = sdkOmittedValue,
     Object? managedBy = sdkOmittedValue,
-  }) => GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll(
-    access: identical(
-      access,
-      sdkOmittedValue,
-    ) ? this.access : access as GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess,
-    managedBy: identical(
-      managedBy,
-      sdkOmittedValue,
-    ) ? this.managedBy : managedBy as GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy,
-  );
+  }) =>
+      GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll(
+        access: identical(
+          access,
+          sdkOmittedValue,
+        )
+            ? this.access
+            : access
+                as GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess,
+        managedBy: identical(
+          managedBy,
+          sdkOmittedValue,
+        )
+            ? this.managedBy
+            : managedBy
+                as GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy,
+      );
 
-  factory GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll(
-    access: sdkRequired<GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess>(
-      json['access'] != null
-        ? GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess.fromJson(json['access'] as String)
-        : null,
-      'access',
-    ),
-    managedBy: sdkRequired<GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy>(
-      json['managedBy'] != null
-        ? GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy.fromJson(json['managedBy'] as String)
-        : null,
-      'managedBy',
-    ),
-  ), json);
+  factory GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll(
+            access: sdkRequired<
+                GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess>(
+              json['access'] != null
+                  ? GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess
+                      .fromJson(json['access'] as String)
+                  : null,
+              'access',
+            ),
+            managedBy: sdkRequired<
+                GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy>(
+              json['managedBy'] != null
+                  ? GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy
+                      .fromJson(json['managedBy'] as String)
+                  : null,
+              'managedBy',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access': access.toJson(),
-    'managedBy': managedBy.toJson(),
-  };
+        'access': access.toJson(),
+        'managedBy': managedBy.toJson(),
+      };
 }
 
-class GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome implements SdkJsonModel {
-  final GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess access;
+class GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome
+    implements SdkJsonModel {
+  final GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess
+      access;
   final List<String> projectIds;
-  final GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy managedBy;
+  final GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
+      managedBy;
 
   const GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome({
     required this.access,
@@ -67,96 +89,127 @@ class GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome implement
   });
 
   GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome Function({
-    GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess access,
+    GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess
+        access,
     List<String> projectIds,
-    GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy managedBy,
+    GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
+        managedBy,
   }) get copyWith => _copyWith;
 
   GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome _copyWith({
     Object? access = sdkOmittedValue,
     Object? projectIds = sdkOmittedValue,
     Object? managedBy = sdkOmittedValue,
-  }) => GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome(
-    access: identical(
-      access,
-      sdkOmittedValue,
-    ) ? this.access : access as GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>,
-    managedBy: identical(
-      managedBy,
-      sdkOmittedValue,
-    ) ? this.managedBy : managedBy as GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy,
-  );
+  }) =>
+      GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome(
+        access: identical(
+          access,
+          sdkOmittedValue,
+        )
+            ? this.access
+            : access
+                as GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>,
+        managedBy: identical(
+          managedBy,
+          sdkOmittedValue,
+        )
+            ? this.managedBy
+            : managedBy
+                as GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy,
+      );
 
-  factory GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome(
-    access: sdkRequired<GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess>(
-      json['access'] != null
-        ? GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess.fromJson(json['access'] as String)
-        : null,
-      'access',
-    ),
-    projectIds: sdkRequired<List<String>>(
-      (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-      'projectIds',
-    ),
-    managedBy: sdkRequired<GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy>(
-      json['managedBy'] != null
-        ? GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy.fromJson(json['managedBy'] as String)
-        : null,
-      'managedBy',
-    ),
-  ), json);
+  factory GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome(
+            access: sdkRequired<
+                GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess>(
+              json['access'] != null
+                  ? GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeAccess
+                      .fromJson(json['access'] as String)
+                  : null,
+              'access',
+            ),
+            projectIds: sdkRequired<List<String>>(
+              (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+              'projectIds',
+            ),
+            managedBy: sdkRequired<
+                GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy>(
+              json['managedBy'] != null
+                  ? GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
+                      .fromJson(json['managedBy'] as String)
+                  : null,
+              'managedBy',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access': access.toJson(),
-    'projectIds': projectIds,
-    'managedBy': managedBy.toJson(),
-  };
+        'access': access.toJson(),
+        'projectIds': projectIds,
+        'managedBy': managedBy.toJson(),
+      };
 }
 
-sealed class GetDrainResponseWithIntegrationConfigurationUriProjectAccess extends SdkUnion {
+sealed class GetDrainResponseWithIntegrationConfigurationUriProjectAccess
+    extends SdkUnion {
   const GetDrainResponseWithIntegrationConfigurationUriProjectAccess();
-  factory GetDrainResponseWithIntegrationConfigurationUriProjectAccess.fromJson(Object? json) {
+  factory GetDrainResponseWithIntegrationConfigurationUriProjectAccess.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll.fromJson(json);
+        final value =
+            GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel(value);
+          return GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome.fromJson(json);
+        final value =
+            GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel(value);
+          return GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel(
-        GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel(
-        GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDrainResponseWithIntegrationConfigurationUriProjectAccess");
+    throw FormatException(
+        "No variant matched for GetDrainResponseWithIntegrationConfigurationUriProjectAccess");
   }
 }
 
 final class GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel
-  extends GetDrainResponseWithIntegrationConfigurationUriProjectAccess {
+    extends GetDrainResponseWithIntegrationConfigurationUriProjectAccess {
   final GetDrainResponseWithIntegrationConfigurationUriProjectAccessAll value;
-  const GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel
-  extends GetDrainResponseWithIntegrationConfigurationUriProjectAccess {
+    extends GetDrainResponseWithIntegrationConfigurationUriProjectAccess {
   final GetDrainResponseWithIntegrationConfigurationUriProjectAccessSome value;
-  const GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

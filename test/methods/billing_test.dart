@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/billing.dart' as billing_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -13,7 +14,8 @@ void main() {
       final example = MethodExample('buyCredits');
       final actual = await billing_methods.buyCredits(
         config,
-        item: BuyCreditsRequestBodyItem.fromJson({'type': 'credits', 'creditType': 'v0', 'amount': 1}),
+        item: BuyCreditsRequestBodyItem.fromJson(
+            {'type': 'credits', 'creditType': 'v0', 'amount': 1}),
         source: 'source',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
@@ -23,23 +25,27 @@ void main() {
 
     test('listBillingCharges', () async {
       final example = MethodExample('listBillingCharges');
-      final actual = await billing_methods.listBillingCharges(
-        config,
-        from: '2025-01-01T00:00:00.000Z',
-        to: '2025-01-31T00:00:00.000Z',
-        teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
-        slug: 'my-team-url-slug',
-      ).first;
+      final actual = await billing_methods
+          .listBillingCharges(
+            config,
+            from: '2025-01-01T00:00:00.000Z',
+            to: '2025-01-31T00:00:00.000Z',
+            teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
+            slug: 'my-team-url-slug',
+          )
+          .first;
       example.expectAnswer(actual);
     });
 
     test('listContractCommitments', () async {
       final example = MethodExample('listContractCommitments');
-      final actual = await billing_methods.listContractCommitments(
-        config,
-        teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
-        slug: 'my-team-url-slug',
-      ).first;
+      final actual = await billing_methods
+          .listContractCommitments(
+            config,
+            teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
+            slug: 'my-team-url-slug',
+          )
+          .first;
       example.expectAnswer(actual);
     });
   });

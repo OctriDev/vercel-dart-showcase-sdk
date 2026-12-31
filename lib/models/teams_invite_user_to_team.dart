@@ -8,14 +8,19 @@ part of 'teams.dart';
 class InvitedTeamMember implements SdkJsonModel {
   /// The email of the invited user.
   final String email;
+
   /// The role used for the invitation
   final InvitedTeamMemberRole role;
+
   /// The team permissions of the user
   final List<InvitedTeamMemberTeamPermissionsItem>? teamPermissions;
+
   /// The team roles of the user
   final List<InvitedTeamMemberTeamRolesItem>? teamRoles;
+
   /// The ID of the invited user
   final String uid;
+
   /// The username of the invited user
   final String username;
 
@@ -44,42 +49,63 @@ class InvitedTeamMember implements SdkJsonModel {
     Object? teamRoles = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => InvitedTeamMember(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as InvitedTeamMemberRole,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<InvitedTeamMemberTeamPermissionsItem>?,
-    teamRoles: identical(
-      teamRoles,
-      sdkOmittedValue,
-    ) ? this.teamRoles : teamRoles as List<InvitedTeamMemberTeamRolesItem>?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      InvitedTeamMember(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as InvitedTeamMemberRole,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions as List<InvitedTeamMemberTeamPermissionsItem>?,
+        teamRoles: identical(
+          teamRoles,
+          sdkOmittedValue,
+        )
+            ? this.teamRoles
+            : teamRoles as List<InvitedTeamMemberTeamRolesItem>?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory InvitedTeamMember.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(InvitedTeamMember(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    role: sdkRequired<InvitedTeamMemberRole>(
-      json['role'] != null ? InvitedTeamMemberRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => InvitedTeamMemberTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => InvitedTeamMemberTeamRolesItem.fromJson(e as String)).toList(),
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory InvitedTeamMember.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          InvitedTeamMember(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            role: sdkRequired<InvitedTeamMemberRole>(
+              json['role'] != null
+                  ? InvitedTeamMemberRole.fromJson(json['role'] as String)
+                  : null,
+              'role',
+            ),
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) =>
+                    InvitedTeamMemberTeamPermissionsItem.fromJson(e as String))
+                .toList(),
+            teamRoles: (json['teamRoles'] as List?)
+                ?.map(
+                    (e) => InvitedTeamMemberTeamRolesItem.fromJson(e as String))
+                .toList(),
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'role': role.toJson(),
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    if (teamRoles case final value?) 'teamRoles': value.map((item) => item.toJson()).toList(),
-    'uid': uid,
-    'username': username,
-  };
+        'email': email,
+        'role': role.toJson(),
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        if (teamRoles case final value?)
+          'teamRoles': value.map((item) => item.toJson()).toList(),
+        'uid': uid,
+        'username': username,
+      };
 }

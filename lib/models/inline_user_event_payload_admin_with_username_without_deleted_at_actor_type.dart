@@ -6,157 +6,185 @@ part of 'inline.dart';
 // Inline operation models
 /// Required enumerated value serialized in the `actorType` wire field.
 final class UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType {
-
   final String value;
 
-  const UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType._(this.value);
+  const UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType._(
+      this.value);
 
-  factory UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType._(value);
+  factory UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType.fromJson(
+          String value) =>
+      UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType._(value);
 
-  static const admin = UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType._('admin');
+  static const admin =
+      UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType._('admin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType && other.value == value;
+      other is UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `public` wire field.
 final class UserEventPayloadWithPublicPublic {
-
   final bool value;
 
   const UserEventPayloadWithPublicPublic._(this.value);
 
-  factory UserEventPayloadWithPublicPublic.fromJson(bool value) => UserEventPayloadWithPublicPublic._(value);
+  factory UserEventPayloadWithPublicPublic.fromJson(bool value) =>
+      UserEventPayloadWithPublicPublic._(value);
 
   static const false_ = UserEventPayloadWithPublicPublic._(false);
   static const true_ = UserEventPayloadWithPublicPublic._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithPublicPublic && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPublicPublic && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `ciEnabled` wire field.
 final class UserEventPayloadWithCiEnabledCiEnabled {
-
   final bool value;
 
   const UserEventPayloadWithCiEnabledCiEnabled._(this.value);
 
   factory UserEventPayloadWithCiEnabledCiEnabled.fromJson(bool value) =>
-    UserEventPayloadWithCiEnabledCiEnabled._(value);
+      UserEventPayloadWithCiEnabledCiEnabled._(value);
 
   static const false_ = UserEventPayloadWithCiEnabledCiEnabled._(false);
   static const true_ = UserEventPayloadWithCiEnabledCiEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithCiEnabledCiEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithCiEnabledCiEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `protectionEnabled` wire field.
 final class UserEventPayloadWithProtectedProjectCountProtectionEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithProtectedProjectCountProtectionEnabled._(this.value);
+  const UserEventPayloadWithProtectedProjectCountProtectionEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithProtectedProjectCountProtectionEnabled.fromJson(bool value) =>
-    UserEventPayloadWithProtectedProjectCountProtectionEnabled._(value);
+  factory UserEventPayloadWithProtectedProjectCountProtectionEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithProtectedProjectCountProtectionEnabled._(value);
 
-  static const false_ = UserEventPayloadWithProtectedProjectCountProtectionEnabled._(false);
-  static const true_ = UserEventPayloadWithProtectedProjectCountProtectionEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithProtectedProjectCountProtectionEnabled._(false);
+  static const true_ =
+      UserEventPayloadWithProtectedProjectCountProtectionEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithProtectedProjectCountProtectionEnabled && other.value == value;
+      other is UserEventPayloadWithProtectedProjectCountProtectionEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `tier` wire field.
 final class UserEventPayloadWithTierTier {
-
   final String value;
 
   const UserEventPayloadWithTierTier._(this.value);
 
-  factory UserEventPayloadWithTierTier.fromJson(String value) => UserEventPayloadWithTierTier._(value);
+  factory UserEventPayloadWithTierTier.fromJson(String value) =>
+      UserEventPayloadWithTierTier._(value);
 
   static const plus = UserEventPayloadWithTierTier._('plus');
   static const pro = UserEventPayloadWithTierTier._('pro');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithTierTier && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithTierTier && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `method` wire field.
 final class UserEventPayloadVcrAppClientAuthenticationUsedMethod {
-
   final String value;
 
   const UserEventPayloadVcrAppClientAuthenticationUsedMethod._(this.value);
 
-  factory UserEventPayloadVcrAppClientAuthenticationUsedMethod.fromJson(String value) =>
-    UserEventPayloadVcrAppClientAuthenticationUsedMethod._(value);
+  factory UserEventPayloadVcrAppClientAuthenticationUsedMethod.fromJson(
+          String value) =>
+      UserEventPayloadVcrAppClientAuthenticationUsedMethod._(value);
 
-  static const clientSecretBasic = UserEventPayloadVcrAppClientAuthenticationUsedMethod._('client_secret_basic');
-  static const clientSecretJwt = UserEventPayloadVcrAppClientAuthenticationUsedMethod._('client_secret_jwt');
-  static const clientSecretPost = UserEventPayloadVcrAppClientAuthenticationUsedMethod._('client_secret_post');
-  static const none = UserEventPayloadVcrAppClientAuthenticationUsedMethod._('none');
-  static const oidcToken = UserEventPayloadVcrAppClientAuthenticationUsedMethod._('oidc_token');
-  static const privateKeyJwt = UserEventPayloadVcrAppClientAuthenticationUsedMethod._('private_key_jwt');
+  static const clientSecretBasic =
+      UserEventPayloadVcrAppClientAuthenticationUsedMethod._(
+          'client_secret_basic');
+  static const clientSecretJwt =
+      UserEventPayloadVcrAppClientAuthenticationUsedMethod._(
+          'client_secret_jwt');
+  static const clientSecretPost =
+      UserEventPayloadVcrAppClientAuthenticationUsedMethod._(
+          'client_secret_post');
+  static const none =
+      UserEventPayloadVcrAppClientAuthenticationUsedMethod._('none');
+  static const oidcToken =
+      UserEventPayloadVcrAppClientAuthenticationUsedMethod._('oidc_token');
+  static const privateKeyJwt =
+      UserEventPayloadVcrAppClientAuthenticationUsedMethod._('private_key_jwt');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadVcrAppClientAuthenticationUsedMethod && other.value == value;
+      other is UserEventPayloadVcrAppClientAuthenticationUsedMethod &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `authMethod` wire field.
 final class UserEventPayloadVcrAuthMethod {
-
   final String value;
 
   const UserEventPayloadVcrAuthMethod._(this.value);
 
-  factory UserEventPayloadVcrAuthMethod.fromJson(String value) => UserEventPayloadVcrAuthMethod._(value);
+  factory UserEventPayloadVcrAuthMethod.fromJson(String value) =>
+      UserEventPayloadVcrAuthMethod._(value);
 
   static const app = UserEventPayloadVcrAuthMethod._('app');
   static const apple = UserEventPayloadVcrAuthMethod._('apple');
@@ -165,7 +193,8 @@ final class UserEventPayloadVcrAuthMethod {
   static const email = UserEventPayloadVcrAuthMethod._('email');
   static const emu = UserEventPayloadVcrAuthMethod._('emu');
   static const github = UserEventPayloadVcrAuthMethod._('github');
-  static const githubWebhook = UserEventPayloadVcrAuthMethod._('github-webhook');
+  static const githubWebhook =
+      UserEventPayloadVcrAuthMethod._('github-webhook');
   static const gitlab = UserEventPayloadVcrAuthMethod._('gitlab');
   static const google = UserEventPayloadVcrAuthMethod._('google');
   static const invite = UserEventPayloadVcrAuthMethod._('invite');
@@ -174,132 +203,152 @@ final class UserEventPayloadVcrAuthMethod {
   static const passkey = UserEventPayloadVcrAuthMethod._('passkey');
   static const saml = UserEventPayloadVcrAuthMethod._('saml');
   static const sms = UserEventPayloadVcrAuthMethod._('sms');
-  static const tokenExchangeOidc = UserEventPayloadVcrAuthMethod._('token-exchange-oidc');
+  static const tokenExchangeOidc =
+      UserEventPayloadVcrAuthMethod._('token-exchange-oidc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadVcrAuthMethod && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadVcrAuthMethod && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `grantType` wire field.
 final class UserEventPayloadVcrGrantType {
-
   final String value;
 
   const UserEventPayloadVcrGrantType._(this.value);
 
-  factory UserEventPayloadVcrGrantType.fromJson(String value) => UserEventPayloadVcrGrantType._(value);
+  factory UserEventPayloadVcrGrantType.fromJson(String value) =>
+      UserEventPayloadVcrGrantType._(value);
 
-  static const authorizationCode = UserEventPayloadVcrGrantType._('authorization_code');
-  static const urnIetfParamsOauthGrantTypeDeviceCode = UserEventPayloadVcrGrantType._(
-    'urn:ietf:params:oauth:grant-type:device_code'
-  );
-  static const urnIetfParamsOauthGrantTypeTokenExchange = UserEventPayloadVcrGrantType._(
-    'urn:ietf:params:oauth:grant-type:token-exchange'
-  );
+  static const authorizationCode =
+      UserEventPayloadVcrGrantType._('authorization_code');
+  static const urnIetfParamsOauthGrantTypeDeviceCode =
+      UserEventPayloadVcrGrantType._(
+          'urn:ietf:params:oauth:grant-type:device_code');
+  static const urnIetfParamsOauthGrantTypeTokenExchange =
+      UserEventPayloadVcrGrantType._(
+          'urn:ietf:params:oauth:grant-type:token-exchange');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadVcrGrantType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadVcrGrantType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// optional since entries prior to 2025-10-13 do not contain this field
 final class UserEventPayloadVcrIncludesRefreshToken {
-
   final bool value;
 
   const UserEventPayloadVcrIncludesRefreshToken._(this.value);
 
   factory UserEventPayloadVcrIncludesRefreshToken.fromJson(bool value) =>
-    UserEventPayloadVcrIncludesRefreshToken._(value);
+      UserEventPayloadVcrIncludesRefreshToken._(value);
 
   static const false_ = UserEventPayloadVcrIncludesRefreshToken._(false);
   static const true_ = UserEventPayloadVcrIncludesRefreshToken._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadVcrIncludesRefreshToken && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadVcrIncludesRefreshToken && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// optional; only present when a refresh token was issued (offline_access).
 final class UserEventPayloadVcrRefreshTokenPrefix {
-
   final String value;
 
   const UserEventPayloadVcrRefreshTokenPrefix._(this.value);
 
   factory UserEventPayloadVcrRefreshTokenPrefix.fromJson(String value) =>
-    UserEventPayloadVcrRefreshTokenPrefix._(value);
+      UserEventPayloadVcrRefreshTokenPrefix._(value);
 
   static const vcr = UserEventPayloadVcrRefreshTokenPrefix._('vcr_');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadVcrRefreshTokenPrefix && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadVcrRefreshTokenPrefix && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// optional since entries prior to 2026-04-23 do not contain this field
 final class UserEventPayloadVcrTokenPrefix {
-
   final String value;
 
   const UserEventPayloadVcrTokenPrefix._(this.value);
 
-  factory UserEventPayloadVcrTokenPrefix.fromJson(String value) => UserEventPayloadVcrTokenPrefix._(value);
+  factory UserEventPayloadVcrTokenPrefix.fromJson(String value) =>
+      UserEventPayloadVcrTokenPrefix._(value);
 
   static const vca = UserEventPayloadVcrTokenPrefix._('vca_');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadVcrTokenPrefix && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadVcrTokenPrefix && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `wildcards` wire field.
 final class UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards {
-
   final bool value;
 
-  const UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards._(this.value);
+  const UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards._(
+      this.value);
 
-  factory UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards.fromJson(bool value) =>
-    UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards._(value);
+  factory UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards.fromJson(
+          bool value) =>
+      UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards._(value);
 
-  static const false_ = UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards._(false);
-  static const true_ = UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards._(true);
+  static const false_ =
+      UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards._(false);
+  static const true_ =
+      UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards && other.value == value;
+      other is UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

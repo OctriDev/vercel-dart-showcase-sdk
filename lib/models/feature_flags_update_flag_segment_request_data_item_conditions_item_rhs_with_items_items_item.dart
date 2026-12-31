@@ -4,7 +4,8 @@
 part of 'feature_flags_update.dart';
 
 // feature_flags_update domain models
-class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue implements SdkJsonModel {
+class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+    implements SdkJsonModel {
   final String? label;
   final String? note;
   final double value;
@@ -15,38 +16,51 @@ class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWi
     required this.value,
   });
 
-  UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue Function({
+  UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      Function({
     String? label,
     String? note,
     double value,
   }) get copyWith => _copyWith;
 
-  UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue _copyWith({
+  UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      _copyWith({
     Object? label = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double,
-  );
+  }) =>
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String?,
+            note:
+                identical(note, sdkOmittedValue) ? this.note : note as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as double,
+          );
 
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
-    label: json['label'] as String?,
-    note: json['note'] as String?,
-    value: sdkRequired<double>((json['value'] as num?)?.toDouble(), 'value'),
-  ), json);
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
+            label: json['label'] as String?,
+            note: json['note'] as String?,
+            value: sdkRequired<double>(
+                (json['value'] as num?)?.toDouble(), 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (label case final value?) 'label': value,
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue implements SdkJsonModel {
+class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+    implements SdkJsonModel {
   final String? label;
   final String? note;
   final String value;
@@ -57,80 +71,104 @@ class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWi
     required this.value,
   });
 
-  UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue Function({
+  UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      Function({
     String? label,
     String? note,
     String value,
   }) get copyWith => _copyWith;
 
-  UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue _copyWith({
+  UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      _copyWith({
     Object? label = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String?,
+            note:
+                identical(note, sdkOmittedValue) ? this.note : note as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
-    label: json['label'] as String?,
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
+            label: json['label'] as String?,
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (label case final value?) 'label': value,
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-sealed class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem extends SdkUnion {
+sealed class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem
+    extends SdkUnion {
   const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem();
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(Object? json) {
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json);
+        final value =
+            UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(value);
+          return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json);
+        final value =
+            UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(value);
+          return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(
+              value);
         }
       } catch (_) {}
     }
     try {
       return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(
-        UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(
-        UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem"
-    );
+        "No variant matched for UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem");
   }
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem {
-  final UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue value;
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem {
+  final UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      value;
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem {
-  final UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue value;
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem {
+  final UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      value;
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

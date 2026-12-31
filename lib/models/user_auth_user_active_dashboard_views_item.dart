@@ -7,11 +7,16 @@ part of 'user.dart';
 /// set of dashboard view preferences (cards or list) per scopeId
 class AuthUserActiveDashboardViewsItem implements SdkJsonModel {
   /// Optional enumerated value serialized in the `favoritesViewPreference` wire field.
-  final AuthUserActiveDashboardViewsItemFavoritesViewPreference? favoritesViewPreference;
+  final AuthUserActiveDashboardViewsItemFavoritesViewPreference?
+      favoritesViewPreference;
+
   /// Optional enumerated value serialized in the `recentsViewPreference` wire field.
-  final AuthUserActiveDashboardViewsItemRecentsViewPreference? recentsViewPreference;
+  final AuthUserActiveDashboardViewsItemRecentsViewPreference?
+      recentsViewPreference;
+
   /// Required `string` value serialized in the `scopeId` wire field.
   final String scopeId;
+
   /// Optional enumerated value serialized in the `viewPreference` wire field.
   final AuthUserActiveDashboardViewsItemViewPreference? viewPreference;
 
@@ -23,8 +28,10 @@ class AuthUserActiveDashboardViewsItem implements SdkJsonModel {
   });
 
   AuthUserActiveDashboardViewsItem Function({
-    AuthUserActiveDashboardViewsItemFavoritesViewPreference? favoritesViewPreference,
-    AuthUserActiveDashboardViewsItemRecentsViewPreference? recentsViewPreference,
+    AuthUserActiveDashboardViewsItemFavoritesViewPreference?
+        favoritesViewPreference,
+    AuthUserActiveDashboardViewsItemRecentsViewPreference?
+        recentsViewPreference,
     String scopeId,
     AuthUserActiveDashboardViewsItemViewPreference? viewPreference,
   }) get copyWith => _copyWith;
@@ -34,88 +41,118 @@ class AuthUserActiveDashboardViewsItem implements SdkJsonModel {
     Object? recentsViewPreference = sdkOmittedValue,
     Object? scopeId = sdkOmittedValue,
     Object? viewPreference = sdkOmittedValue,
-  }) => AuthUserActiveDashboardViewsItem(
-    favoritesViewPreference: identical(
-      favoritesViewPreference,
-      sdkOmittedValue,
-    )
-      ? this.favoritesViewPreference
-      : favoritesViewPreference as AuthUserActiveDashboardViewsItemFavoritesViewPreference?,
-    recentsViewPreference: identical(
-      recentsViewPreference,
-      sdkOmittedValue,
-    ) ? this.recentsViewPreference : recentsViewPreference as AuthUserActiveDashboardViewsItemRecentsViewPreference?,
-    scopeId: identical(scopeId, sdkOmittedValue) ? this.scopeId : scopeId as String,
-    viewPreference: identical(
-      viewPreference,
-      sdkOmittedValue,
-    ) ? this.viewPreference : viewPreference as AuthUserActiveDashboardViewsItemViewPreference?,
-  );
+  }) =>
+      AuthUserActiveDashboardViewsItem(
+        favoritesViewPreference: identical(
+          favoritesViewPreference,
+          sdkOmittedValue,
+        )
+            ? this.favoritesViewPreference
+            : favoritesViewPreference
+                as AuthUserActiveDashboardViewsItemFavoritesViewPreference?,
+        recentsViewPreference: identical(
+          recentsViewPreference,
+          sdkOmittedValue,
+        )
+            ? this.recentsViewPreference
+            : recentsViewPreference
+                as AuthUserActiveDashboardViewsItemRecentsViewPreference?,
+        scopeId: identical(scopeId, sdkOmittedValue)
+            ? this.scopeId
+            : scopeId as String,
+        viewPreference: identical(
+          viewPreference,
+          sdkOmittedValue,
+        )
+            ? this.viewPreference
+            : viewPreference as AuthUserActiveDashboardViewsItemViewPreference?,
+      );
 
-  factory AuthUserActiveDashboardViewsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserActiveDashboardViewsItem(
-    favoritesViewPreference: json['favoritesViewPreference'] != null
-      ? AuthUserActiveDashboardViewsItemFavoritesViewPreference.fromJson(
-      json['favoritesViewPreference'] as String
-    ) : null,
-    recentsViewPreference: json['recentsViewPreference'] != null
-      ? AuthUserActiveDashboardViewsItemRecentsViewPreference.fromJson(json['recentsViewPreference'] as String)
-      : null,
-    scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
-    viewPreference: json['viewPreference'] != null
-      ? AuthUserActiveDashboardViewsItemViewPreference.fromJson(json['viewPreference'] as String)
-      : null,
-  ), json);
+  factory AuthUserActiveDashboardViewsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserActiveDashboardViewsItem(
+            favoritesViewPreference: json['favoritesViewPreference'] != null
+                ? AuthUserActiveDashboardViewsItemFavoritesViewPreference
+                    .fromJson(json['favoritesViewPreference'] as String)
+                : null,
+            recentsViewPreference: json['recentsViewPreference'] != null
+                ? AuthUserActiveDashboardViewsItemRecentsViewPreference
+                    .fromJson(json['recentsViewPreference'] as String)
+                : null,
+            scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
+            viewPreference: json['viewPreference'] != null
+                ? AuthUserActiveDashboardViewsItemViewPreference.fromJson(
+                    json['viewPreference'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (favoritesViewPreference case final value?) 'favoritesViewPreference': value.toJson(),
-    if (recentsViewPreference case final value?) 'recentsViewPreference': value.toJson(),
-    'scopeId': scopeId,
-    if (viewPreference case final value?) 'viewPreference': value.toJson(),
-  };
+        if (favoritesViewPreference case final value?)
+          'favoritesViewPreference': value.toJson(),
+        if (recentsViewPreference case final value?)
+          'recentsViewPreference': value.toJson(),
+        'scopeId': scopeId,
+        if (viewPreference case final value?) 'viewPreference': value.toJson(),
+      };
 }
 
 /// Required object value serialized in the `dismissals[]` wire field.
 class AuthUserDismissedToastsItemDismissalsItem implements SdkJsonModel {
   /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
+
   /// Required `string` value serialized in the `scopeId` wire field.
   final String scopeId;
 
-  const AuthUserDismissedToastsItemDismissalsItem({required this.createdAt, required this.scopeId});
+  const AuthUserDismissedToastsItemDismissalsItem(
+      {required this.createdAt, required this.scopeId});
 
-  AuthUserDismissedToastsItemDismissalsItem Function({double createdAt, String scopeId}) get copyWith => _copyWith;
+  AuthUserDismissedToastsItemDismissalsItem Function(
+      {double createdAt, String scopeId}) get copyWith => _copyWith;
 
   AuthUserDismissedToastsItemDismissalsItem _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? scopeId = sdkOmittedValue,
-  }) => AuthUserDismissedToastsItemDismissalsItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    scopeId: identical(scopeId, sdkOmittedValue) ? this.scopeId : scopeId as String,
-  );
+  }) =>
+      AuthUserDismissedToastsItemDismissalsItem(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        scopeId: identical(scopeId, sdkOmittedValue)
+            ? this.scopeId
+            : scopeId as String,
+      );
 
-  factory AuthUserDismissedToastsItemDismissalsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserDismissedToastsItemDismissalsItem(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
-  ), json);
+  factory AuthUserDismissedToastsItemDismissalsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserDismissedToastsItemDismissalsItem(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'scopeId': scopeId,
-  };
+        'createdAt': createdAt,
+        'scopeId': scopeId,
+      };
 }
 
 /// A record of when, under a certain scopeId, a toast was dismissed
 class AuthUserDismissedToastsItem implements SdkJsonModel {
   /// Required array value serialized in the `dismissals` wire field.
   final List<AuthUserDismissedToastsItemDismissalsItem> dismissals;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
-  const AuthUserDismissedToastsItem({required this.dismissals, required this.name});
+  const AuthUserDismissedToastsItem(
+      {required this.dismissals, required this.name});
 
   AuthUserDismissedToastsItem Function({
     List<AuthUserDismissedToastsItemDismissalsItem> dismissals,
@@ -125,71 +162,94 @@ class AuthUserDismissedToastsItem implements SdkJsonModel {
   AuthUserDismissedToastsItem _copyWith({
     Object? dismissals = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => AuthUserDismissedToastsItem(
-    dismissals: identical(
-      dismissals,
-      sdkOmittedValue,
-    ) ? this.dismissals : dismissals as List<AuthUserDismissedToastsItemDismissalsItem>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      AuthUserDismissedToastsItem(
+        dismissals: identical(
+          dismissals,
+          sdkOmittedValue,
+        )
+            ? this.dismissals
+            : dismissals as List<AuthUserDismissedToastsItemDismissalsItem>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory AuthUserDismissedToastsItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserDismissedToastsItem(
-    dismissals: sdkRequired<List<AuthUserDismissedToastsItemDismissalsItem>>(
-      (json['dismissals'] as List?)?.map(
-        (e) => AuthUserDismissedToastsItemDismissalsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'dismissals',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory AuthUserDismissedToastsItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserDismissedToastsItem(
+            dismissals:
+                sdkRequired<List<AuthUserDismissedToastsItemDismissalsItem>>(
+              (json['dismissals'] as List?)
+                  ?.map((e) =>
+                      AuthUserDismissedToastsItemDismissalsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'dismissals',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'dismissals': dismissals.map((item) => item.toJson()).toList(),
-    'name': name,
-  };
+        'dismissals': dismissals.map((item) => item.toJson()).toList(),
+        'name': name,
+      };
 }
 
 /// A list of projects and spaces across teams that a user has marked as a favorite.
 class AuthUserFavoriteProjectsAndSpacesItem implements SdkJsonModel {
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
 
-  const AuthUserFavoriteProjectsAndSpacesItem({required this.projectId, required this.teamId});
+  const AuthUserFavoriteProjectsAndSpacesItem(
+      {required this.projectId, required this.teamId});
 
-  AuthUserFavoriteProjectsAndSpacesItem Function({String projectId, String teamId}) get copyWith => _copyWith;
+  AuthUserFavoriteProjectsAndSpacesItem Function(
+      {String projectId, String teamId}) get copyWith => _copyWith;
 
   AuthUserFavoriteProjectsAndSpacesItem _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
-  }) => AuthUserFavoriteProjectsAndSpacesItem(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-  );
+  }) =>
+      AuthUserFavoriteProjectsAndSpacesItem(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+      );
 
-  factory AuthUserFavoriteProjectsAndSpacesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserFavoriteProjectsAndSpacesItem(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-  ), json);
+  factory AuthUserFavoriteProjectsAndSpacesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserFavoriteProjectsAndSpacesItem(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'teamId': teamId,
-  };
+        'projectId': projectId,
+        'teamId': teamId,
+      };
 }
 
 /// Required object value serialized in the `preferredScopesAndGitNamespaces[]` wire field.
 class AuthUserPreferredScopesAndGitNamespacesItem implements SdkJsonModel {
   /// Required API value serialized in the `gitNamespaceId` wire field.
-  final AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId? gitNamespaceId;
+  final AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId?
+      gitNamespaceId;
+
   /// Required `string` value serialized in the `scopeId` wire field.
   final String scopeId;
 
-  const AuthUserPreferredScopesAndGitNamespacesItem({required this.gitNamespaceId, required this.scopeId});
+  const AuthUserPreferredScopesAndGitNamespacesItem(
+      {required this.gitNamespaceId, required this.scopeId});
 
   AuthUserPreferredScopesAndGitNamespacesItem Function({
     AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId? gitNamespaceId,
@@ -199,25 +259,35 @@ class AuthUserPreferredScopesAndGitNamespacesItem implements SdkJsonModel {
   AuthUserPreferredScopesAndGitNamespacesItem _copyWith({
     Object? gitNamespaceId = sdkOmittedValue,
     Object? scopeId = sdkOmittedValue,
-  }) => AuthUserPreferredScopesAndGitNamespacesItem(
-    gitNamespaceId: identical(
-      gitNamespaceId,
-      sdkOmittedValue,
-    ) ? this.gitNamespaceId : gitNamespaceId as AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId?,
-    scopeId: identical(scopeId, sdkOmittedValue) ? this.scopeId : scopeId as String,
-  );
+  }) =>
+      AuthUserPreferredScopesAndGitNamespacesItem(
+        gitNamespaceId: identical(
+          gitNamespaceId,
+          sdkOmittedValue,
+        )
+            ? this.gitNamespaceId
+            : gitNamespaceId
+                as AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId?,
+        scopeId: identical(scopeId, sdkOmittedValue)
+            ? this.scopeId
+            : scopeId as String,
+      );
 
-  factory AuthUserPreferredScopesAndGitNamespacesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserPreferredScopesAndGitNamespacesItem(
-    gitNamespaceId: json['gitNamespaceId'] != null
-      ? AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId.fromJson(json['gitNamespaceId'])
-      : null,
-    scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
-  ), json);
+  factory AuthUserPreferredScopesAndGitNamespacesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserPreferredScopesAndGitNamespacesItem(
+            gitNamespaceId: json['gitNamespaceId'] != null
+                ? AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId
+                    .fromJson(json['gitNamespaceId'])
+                : null,
+            scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gitNamespaceId': gitNamespaceId?.toJson(),
-    'scopeId': scopeId,
-  };
+        'gitNamespaceId': gitNamespaceId?.toJson(),
+        'scopeId': scopeId,
+      };
 }

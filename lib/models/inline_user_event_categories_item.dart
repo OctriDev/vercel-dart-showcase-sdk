@@ -8,12 +8,12 @@ part of 'inline.dart';
 /// firewall event is both Firewall and Security). The first entry is the "primary" category. Use the `/events/types`
 /// endpoint to discover the full list of categories.
 final class UserEventCategoriesItem {
-
   final String value;
 
   const UserEventCategoriesItem._(this.value);
 
-  factory UserEventCategoriesItem.fromJson(String value) => UserEventCategoriesItem._(value);
+  factory UserEventCategoriesItem.fromJson(String value) =>
+      UserEventCategoriesItem._(value);
 
   static const account = UserEventCategoriesItem._('account');
   static const ai = UserEventCategoriesItem._('ai');
@@ -41,29 +41,33 @@ final class UserEventCategoriesItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventCategoriesItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventCategoriesItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of entity.
 final class UserEventEntitiesItemType {
-
   final String value;
 
   const UserEventEntitiesItemType._(this.value);
 
-  factory UserEventEntitiesItemType.fromJson(String value) => UserEventEntitiesItemType._(value);
+  factory UserEventEntitiesItemType.fromJson(String value) =>
+      UserEventEntitiesItemType._(value);
 
   static const app = UserEventEntitiesItemType._('app');
   static const author = UserEventEntitiesItemType._('author');
   static const bitbucketLogin = UserEventEntitiesItemType._('bitbucket_login');
   static const bold = UserEventEntitiesItemType._('bold');
   static const deploymentHost = UserEventEntitiesItemType._('deployment_host');
-  static const deploymentInspector = UserEventEntitiesItemType._('deployment_inspector');
+  static const deploymentInspector =
+      UserEventEntitiesItemType._('deployment_inspector');
   static const dnsRecord = UserEventEntitiesItemType._('dns_record');
   static const edgeConfig = UserEventEntitiesItemType._('edge-config');
   static const envVarName = UserEventEntitiesItemType._('env_var_name');
@@ -84,10 +88,13 @@ final class UserEventEntitiesItemType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventEntitiesItemType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventEntitiesItemType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

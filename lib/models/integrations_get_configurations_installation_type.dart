@@ -5,23 +5,27 @@ part of 'integrations_get_configurations.dart';
 
 // integrations_get_configurations domain models
 final class GetConfigurationsInstallationType {
-
   final String value;
 
   const GetConfigurationsInstallationType._(this.value);
 
-  factory GetConfigurationsInstallationType.fromJson(String value) => GetConfigurationsInstallationType._(value);
+  factory GetConfigurationsInstallationType.fromJson(String value) =>
+      GetConfigurationsInstallationType._(value);
 
   static const marketplace = GetConfigurationsInstallationType._('marketplace');
   static const external_ = GetConfigurationsInstallationType._('external');
-  static const provisioning = GetConfigurationsInstallationType._('provisioning');
+  static const provisioning =
+      GetConfigurationsInstallationType._('provisioning');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetConfigurationsInstallationType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetConfigurationsInstallationType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

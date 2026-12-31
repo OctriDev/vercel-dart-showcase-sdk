@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType fromJson(String value) {
+  static UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-rest-api-token': return UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError('Unknown UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType: $value');
+      case 'redis-rest-api-token':
+        return UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -27,18 +34,23 @@ enum UpdateProjectResponseEnvItemContentHintRedisRestApiTokenType {
 enum UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType {
   redisRestApiReadOnlyToken;
 
-  static UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType fromJson(String value) {
+  static UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -49,16 +61,23 @@ enum UpdateProjectResponseEnvItemContentHintRedisRestApiReadOnlyTokenType {
 enum UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType fromJson(String value) {
+  static UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType fromJson(
+      String value) {
     switch (value) {
-      case 'blob-read-write-token': return UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError('Unknown UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType: $value');
+      case 'blob-read-write-token':
+        return UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -69,16 +88,22 @@ enum UpdateProjectResponseEnvItemContentHintBlobReadWriteTokenType {
 enum UpdateProjectResponseEnvItemContentHintBlobStoreIdType {
   blobStoreId;
 
-  static UpdateProjectResponseEnvItemContentHintBlobStoreIdType fromJson(String value) {
+  static UpdateProjectResponseEnvItemContentHintBlobStoreIdType fromJson(
+      String value) {
     switch (value) {
-      case 'blob-store-id': return UpdateProjectResponseEnvItemContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError('Unknown UpdateProjectResponseEnvItemContentHintBlobStoreIdType: $value');
+      case 'blob-store-id':
+        return UpdateProjectResponseEnvItemContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseEnvItemContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseEnvItemContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case UpdateProjectResponseEnvItemContentHintBlobStoreIdType.blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -89,16 +114,23 @@ enum UpdateProjectResponseEnvItemContentHintBlobStoreIdType {
 enum UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError('Unknown UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType: $value');
+      case 'blob-webhook-public-key':
+        return UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 
@@ -109,16 +141,22 @@ enum UpdateProjectResponseEnvItemContentHintBlobWebhookPublicKeyType {
 enum UpdateProjectResponseEnvItemContentHintPostgresUrlType {
   postgresUrl;
 
-  static UpdateProjectResponseEnvItemContentHintPostgresUrlType fromJson(String value) {
+  static UpdateProjectResponseEnvItemContentHintPostgresUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-url': return UpdateProjectResponseEnvItemContentHintPostgresUrlType.postgresUrl;
-      default: throw ArgumentError('Unknown UpdateProjectResponseEnvItemContentHintPostgresUrlType: $value');
+      case 'postgres-url':
+        return UpdateProjectResponseEnvItemContentHintPostgresUrlType
+            .postgresUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseEnvItemContentHintPostgresUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseEnvItemContentHintPostgresUrlType.postgresUrl: return 'postgres-url';
+      case UpdateProjectResponseEnvItemContentHintPostgresUrlType.postgresUrl:
+        return 'postgres-url';
     }
   }
 
@@ -129,16 +167,23 @@ enum UpdateProjectResponseEnvItemContentHintPostgresUrlType {
 enum UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType {
   postgresUrlNonPooling;
 
-  static UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType fromJson(String value) {
+  static UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-non-pooling': return UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling;
-      default: throw ArgumentError('Unknown UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType: $value');
+      case 'postgres-url-non-pooling':
+        return UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling: return 'postgres-url-non-pooling';
+      case UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling:
+        return 'postgres-url-non-pooling';
     }
   }
 
@@ -149,16 +194,23 @@ enum UpdateProjectResponseEnvItemContentHintPostgresUrlNonPoolingType {
 enum UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType {
   postgresPrismaUrl;
 
-  static UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType fromJson(String value) {
+  static UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-prisma-url': return UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType.postgresPrismaUrl;
-      default: throw ArgumentError('Unknown UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType: $value');
+      case 'postgres-prisma-url':
+        return UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType.postgresPrismaUrl: return 'postgres-prisma-url';
+      case UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl:
+        return 'postgres-prisma-url';
     }
   }
 
@@ -167,87 +219,108 @@ enum UpdateProjectResponseEnvItemContentHintPostgresPrismaUrlType {
 }
 
 final class UpdateProjectResponseEnvItemTargetPreset {
-
   final String value;
 
   const UpdateProjectResponseEnvItemTargetPreset._(this.value);
 
   factory UpdateProjectResponseEnvItemTargetPreset.fromJson(String value) =>
-    UpdateProjectResponseEnvItemTargetPreset._(value);
+      UpdateProjectResponseEnvItemTargetPreset._(value);
 
-  static const production = UpdateProjectResponseEnvItemTargetPreset._('production');
+  static const production =
+      UpdateProjectResponseEnvItemTargetPreset._('production');
   static const preview = UpdateProjectResponseEnvItemTargetPreset._('preview');
-  static const development = UpdateProjectResponseEnvItemTargetPreset._('development');
+  static const development =
+      UpdateProjectResponseEnvItemTargetPreset._('development');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponseEnvItemTargetPreset && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseEnvItemTargetPreset && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseInternalRoutesItemWithHasMitigateAction {
-
   final String value;
 
-  const UpdateProjectResponseInternalRoutesItemWithHasMitigateAction._(this.value);
+  const UpdateProjectResponseInternalRoutesItemWithHasMitigateAction._(
+      this.value);
 
-  factory UpdateProjectResponseInternalRoutesItemWithHasMitigateAction.fromJson(String value) =>
-    UpdateProjectResponseInternalRoutesItemWithHasMitigateAction._(value);
+  factory UpdateProjectResponseInternalRoutesItemWithHasMitigateAction.fromJson(
+          String value) =>
+      UpdateProjectResponseInternalRoutesItemWithHasMitigateAction._(value);
 
-  static const blockLegalCwc = UpdateProjectResponseInternalRoutesItemWithHasMitigateAction._('block_legal_cwc');
+  static const blockLegalCwc =
+      UpdateProjectResponseInternalRoutesItemWithHasMitigateAction._(
+          'block_legal_cwc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseInternalRoutesItemWithHasMitigateAction && other.value == value;
+      other is UpdateProjectResponseInternalRoutesItemWithHasMitigateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey {
-
   final String value;
 
-  const UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey._(this.value);
+  const UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey._(
+      this.value);
 
-  factory UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey.fromJson(String value) =>
-    UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey._(value);
+  factory UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey.fromJson(
+          String value) =>
+      UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey._(value);
 
-  static const xVercelIpCountry = UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey._('x-vercel-ip-country');
+  static const xVercelIpCountry =
+      UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey._(
+          'x-vercel-ip-country');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey && other.value == value;
+      other is UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderKey &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType {
   header;
 
-  static UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType fromJson(String value) {
+  static UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType
+      fromJson(String value) {
     switch (value) {
-      case 'header': return UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType.header;
-      default: throw ArgumentError('Unknown UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType: $value');
+      case 'header':
+        return UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType
+            .header;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType.header: return 'header';
+      case UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType
+            .header:
+        return 'header';
     }
   }
 
@@ -258,16 +331,22 @@ enum UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderType {
 enum UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType {
   host;
 
-  static UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType fromJson(String value) {
+  static UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType fromJson(
+      String value) {
     switch (value) {
-      case 'host': return UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType.host;
-      default: throw ArgumentError('Unknown UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType: $value');
+      case 'host':
+        return UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType
+            .host;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType.host: return 'host';
+      case UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType.host:
+        return 'host';
     }
   }
 
@@ -276,25 +355,30 @@ enum UpdateProjectResponseInternalRoutesItemWithHasHasItemHostType {
 }
 
 final class UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset {
-
   final bool value;
 
-  const UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset._(this.value);
+  const UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset._(
+      this.value);
 
-  factory UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(bool value) =>
-    UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset._(value);
+  factory UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(
+          bool value) =>
+      UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset._(value);
 
-  static const false_ = UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset._(false);
-  static const true_ = UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset._(true);
+  static const false_ =
+      UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset._(false);
+  static const true_ =
+      UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset && other.value == value;
+      other is UpdateProjectResponseLatestDeploymentsItemAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

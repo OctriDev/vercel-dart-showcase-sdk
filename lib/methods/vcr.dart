@@ -25,7 +25,8 @@ Future<CreateRepositoryResponse> createRepository(ClientConfig config,
     String? slug,
     RequestOptions? requestOptions}) async {
   validateLength('name', name, max: 255);
-  sdkValidatePattern('name', name, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern(
+      'name', name, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
 
   return (await sdkRequest<CreateRepositoryResponse>(
           'POST', '/v1/vcr/repository',
@@ -33,11 +34,11 @@ Future<CreateRepositoryResponse> createRepository(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'projectId': projectId, 'name': name},
           operationId: 'createRepository',
-          fromJsonRaw: (value) => CreateRepositoryResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateRepositoryResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists container registry repositories for a project in the authenticated team. Supply `projectId` to select the
 /// project; use `cursor` to continue through paginated results and `limit` to control the page size.
@@ -73,12 +74,11 @@ Future<VcrRepositoryList> listRepositories(ClientConfig config,
             'slug': slug
           },
           operationId: 'listRepositories',
-          fromJsonRaw: (value) => VcrRepositoryList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              VcrRepositoryList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists container registry repositories for a project in the authenticated team. Supply `projectId` to select the
 /// project; use `cursor` to continue through paginated results and `limit` to control the page size.
@@ -90,30 +90,35 @@ Future<VcrRepositoryList> listRepositories(ClientConfig config,
 /// [cursor] Opaque pagination cursor returned by a previous list response.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Stream<VcrRepository> listRepositoriesPaginated(
-  ClientConfig config,
-  {required String projectId, int? limit, String? cursor, String? teamId, String? slug, RequestOptions? requestOptions}
-) async* {
-  await for (
-    final sdkPage in listRepositoriesPages(
-      config,
-      projectId: projectId,
-      limit: limit,
-      cursor: cursor,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+Stream<VcrRepository> listRepositoriesPaginated(ClientConfig config,
+    {required String projectId,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async* {
+  await for (final sdkPage in listRepositoriesPages(
+    config,
+    projectId: projectId,
+    limit: limit,
+    cursor: cursor,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listRepositoriesPaginated], each with the answer it came in.
 Stream<SdkPage<VcrRepositoryList, VcrRepository>> listRepositoriesPages(
-  ClientConfig config,
-  {required String projectId, int? limit, String? cursor, String? teamId, String? slug, RequestOptions? requestOptions}
-) async* {
+    ClientConfig config,
+    {required String projectId,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listRepositories(
@@ -134,7 +139,6 @@ Stream<SdkPage<VcrRepositoryList, VcrRepository>> listRepositoriesPages(
     sdkCursor = sdkNext;
   }
 }
-
 
 /// Retrieves a container registry repository for a project by its identifier or name. Supply `projectId` to select the
 /// project; IDs take precedence over names when identifying the project.
@@ -158,11 +162,11 @@ Future<GetRepositoryResponse> getRepository(ClientConfig config,
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getRepository',
-          fromJsonRaw: (value) => GetRepositoryResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetRepositoryResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a container registry repository by scheduling it for removal. The repository disappears from list and get
 /// results immediately, while its images and associated data are reclaimed asynchronously.
@@ -193,7 +197,6 @@ Future<dynamic> deleteRepository(ClientConfig config,
       .data;
 }
 
-
 /// Lists images and their tags for a container registry repository. Supply `projectId` and `idOrName` to identify the
 /// repository, and use `untagged` to filter for images without tags. Use `cursor` to continue through paginated
 /// results.
@@ -222,9 +225,10 @@ Future<VcrImageList> listRepositoryImages(ClientConfig config,
     validateLength('cursor', cursor, max: 1024);
   }
 
-  return (await sdkRequest<VcrImageList>('GET',
+  return (await sdkRequest<VcrImageList>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/images',
+              '/images',
           config: config,
           query: {
             'projectId': projectId,
@@ -235,12 +239,11 @@ Future<VcrImageList> listRepositoryImages(ClientConfig config,
             'slug': slug
           },
           operationId: 'listRepositoryImages',
-          fromJsonRaw: (value) => VcrImageList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              VcrImageList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists images and their tags for a container registry repository. Supply `projectId` and `idOrName` to identify the
 /// repository, and use `untagged` to filter for images without tags. Use `cursor` to continue through paginated
@@ -254,49 +257,43 @@ Future<VcrImageList> listRepositoryImages(ClientConfig config,
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<VcrImageListItem> listRepositoryImagesPaginated(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    bool? untagged,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listRepositoryImagesPages(
-      config,
-      idOrName: idOrName,
-      projectId: projectId,
-      limit: limit,
-      cursor: cursor,
-      untagged: untagged,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  bool? untagged,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listRepositoryImagesPages(
+    config,
+    idOrName: idOrName,
+    projectId: projectId,
+    limit: limit,
+    cursor: cursor,
+    untagged: untagged,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listRepositoryImagesPaginated], each with the answer it came in.
 Stream<SdkPage<VcrImageList, VcrImageListItem>> listRepositoryImagesPages(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    bool? untagged,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  bool? untagged,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listRepositoryImages(
@@ -320,7 +317,6 @@ Stream<SdkPage<VcrImageList, VcrImageListItem>> listRepositoryImagesPages(
   }
 }
 
-
 /// Grants a team access to a VCR repository, with sharing applied to the entire repository. Supply the repository and
 /// project identifiers, then identify the team using the request body. The response includes the permission grant and
 /// its creation time.
@@ -333,15 +329,15 @@ Stream<SdkPage<VcrImageList, VcrImageListItem>> listRepositoryImagesPages(
 /// [slug] The Team slug to perform the request on behalf of.
 /// [teamId_2] ID of a team that is granted access to a repository.
 /// [teamSlug] Slug of a team that is granted access to a repository.
-Future<AddRepositoryPermissionResponse>
-    addRepositoryPermission(ClientConfig config,
-        {required String idOrName,
-        required String projectId,
-        String? teamId,
-        String? slug,
-        String? teamId_2,
-        String? teamSlug,
-        RequestOptions? requestOptions}) async {
+Future<AddRepositoryPermissionResponse> addRepositoryPermission(
+    ClientConfig config,
+    {required String idOrName,
+    required String projectId,
+    String? teamId,
+    String? slug,
+    String? teamId_2,
+    String? teamSlug,
+    RequestOptions? requestOptions}) async {
   validateLength('idOrName', idOrName, max: 255);
   if (teamId_2 != null) {
     validateLength('teamId', teamId_2, max: 64);
@@ -349,12 +345,14 @@ Future<AddRepositoryPermissionResponse>
   }
   if (teamSlug != null) {
     validateLength('teamSlug', teamSlug, max: 64);
-    sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+    sdkValidatePattern(
+        'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   }
 
-  return (await sdkRequest<AddRepositoryPermissionResponse>('POST',
+  return (await sdkRequest<AddRepositoryPermissionResponse>(
+          'POST',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/permissions',
+              '/permissions',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           body: {
@@ -362,11 +360,11 @@ Future<AddRepositoryPermissionResponse>
             'teamSlug': SdkUtils.optional(teamSlug)
           },
           operationId: 'addRepositoryPermission',
-          fromJsonRaw: (value) => AddRepositoryPermissionResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AddRepositoryPermissionResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Revokes a team's access to a VCR repository. Supply the repository and project identifiers, then identify the team
 /// whose permission you want to remove. The operation removes the team's repository-wide access grant.
@@ -394,12 +392,14 @@ Future<void> removeRepositoryPermission(ClientConfig config,
   }
   if (teamSlug != null) {
     validateLength('teamSlug', teamSlug, max: 64);
-    sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+    sdkValidatePattern(
+        'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   }
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/permissions',
+              '/permissions',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           body: {
@@ -412,7 +412,6 @@ Future<void> removeRepositoryPermission(ClientConfig config,
       .data;
 }
 
-
 /// Lists the teams that a container registry repository is shared with. Supply `projectId` and `idOrName` to identify
 /// the repository, and use `cursor` to continue through paginated results.
 ///
@@ -423,15 +422,15 @@ Future<void> removeRepositoryPermission(ClientConfig config,
 /// [cursor] Opaque pagination cursor returned by a previous list response.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<VcrRepositoryPermissionList>
-    listRepositoryPermissions(ClientConfig config,
-        {required String idOrName,
-        required String projectId,
-        int? limit,
-        String? cursor,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<VcrRepositoryPermissionList> listRepositoryPermissions(
+    ClientConfig config,
+    {required String idOrName,
+    required String projectId,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   validateLength('idOrName', idOrName, max: 255);
   if (limit != null) {
     validateRange('limit', limit, min: 1, max: 100);
@@ -440,9 +439,10 @@ Future<VcrRepositoryPermissionList>
     validateLength('cursor', cursor, max: 1024);
   }
 
-  return (await sdkRequest<VcrRepositoryPermissionList>('GET',
+  return (await sdkRequest<VcrRepositoryPermissionList>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/permissions',
+              '/permissions',
           config: config,
           query: {
             'projectId': projectId,
@@ -452,12 +452,11 @@ Future<VcrRepositoryPermissionList>
             'slug': slug
           },
           operationId: 'listRepositoryPermissions',
-          fromJsonRaw: (value) => VcrRepositoryPermissionList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => VcrRepositoryPermissionList.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists the teams that a container registry repository is shared with. Supply `projectId` and `idOrName` to identify
 /// the repository, and use `cursor` to continue through paginated results.
@@ -470,46 +469,41 @@ Future<VcrRepositoryPermissionList>
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<VcrRepositoryPermission> listRepositoryPermissionsPaginated(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listRepositoryPermissionsPages(
-      config,
-      idOrName: idOrName,
-      projectId: projectId,
-      limit: limit,
-      cursor: cursor,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listRepositoryPermissionsPages(
+    config,
+    idOrName: idOrName,
+    projectId: projectId,
+    limit: limit,
+    cursor: cursor,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listRepositoryPermissionsPaginated], each with the answer it came in.
-Stream<SdkPage<VcrRepositoryPermissionList, VcrRepositoryPermission>> listRepositoryPermissionsPages(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+Stream<SdkPage<VcrRepositoryPermissionList, VcrRepositoryPermission>>
+    listRepositoryPermissionsPages(
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listRepositoryPermissions(
@@ -532,7 +526,6 @@ Stream<SdkPage<VcrRepositoryPermissionList, VcrRepositoryPermission>> listReposi
   }
 }
 
-
 /// Revokes every team's access to a VCR repository. Use this operation to clear all repository permissions at once;
 /// clearing a repository with no shared access has no effect. The operation requires the repository and project
 /// identifiers.
@@ -551,9 +544,10 @@ Future<void> clearRepositoryPermissions(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateLength('idOrName', idOrName, max: 255);
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/permissions/all',
+              '/permissions/all',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -561,7 +555,6 @@ Future<void> clearRepositoryPermissions(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists tags in a VCR repository, with optional pagination and sorting for non-pinned tags. Use `cursor` to continue
 /// from a previous page and the sort parameters to control tag ordering. The response includes a `nextCursor` when
@@ -590,9 +583,10 @@ Future<ListRepositoryTagsResponse> listRepositoryTags(ClientConfig config,
     validateRange('limit', limit, min: 1, max: 100);
   }
 
-  return (await sdkRequest<ListRepositoryTagsResponse>('GET',
+  return (await sdkRequest<ListRepositoryTagsResponse>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/tags',
+              '/tags',
           config: config,
           query: {
             'projectId': projectId,
@@ -604,12 +598,11 @@ Future<ListRepositoryTagsResponse> listRepositoryTags(ClientConfig config,
             'slug': slug
           },
           operationId: 'listRepositoryTags',
-          fromJsonRaw: (value) => ListRepositoryTagsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListRepositoryTagsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists tags in a VCR repository, with optional pagination and sorting for non-pinned tags. Use `cursor` to continue
 /// from a previous page and the sort parameters to control tag ordering. The response includes a `nextCursor` when
@@ -624,52 +617,47 @@ Future<ListRepositoryTagsResponse> listRepositoryTags(ClientConfig config,
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<ListRepositoryTagsResponseTagsItem> listRepositoryTagsPaginated(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    ListRepositoryTagsSortBy? sortBy,
-    ListRepositoryTagsSortOrder? sortOrder,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listRepositoryTagsPages(
-      config,
-      idOrName: idOrName,
-      projectId: projectId,
-      limit: limit,
-      cursor: cursor,
-      sortBy: sortBy,
-      sortOrder: sortOrder,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  ListRepositoryTagsSortBy? sortBy,
+  ListRepositoryTagsSortOrder? sortOrder,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listRepositoryTagsPages(
+    config,
+    idOrName: idOrName,
+    projectId: projectId,
+    limit: limit,
+    cursor: cursor,
+    sortBy: sortBy,
+    sortOrder: sortOrder,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listRepositoryTagsPaginated], each with the answer it came in.
-Stream<SdkPage<ListRepositoryTagsResponse, ListRepositoryTagsResponseTagsItem>> listRepositoryTagsPages(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    ListRepositoryTagsSortBy? sortBy,
-    ListRepositoryTagsSortOrder? sortOrder,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+Stream<SdkPage<ListRepositoryTagsResponse, ListRepositoryTagsResponseTagsItem>>
+    listRepositoryTagsPages(
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  ListRepositoryTagsSortBy? sortBy,
+  ListRepositoryTagsSortOrder? sortOrder,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listRepositoryTags(
@@ -694,7 +682,6 @@ Stream<SdkPage<ListRepositoryTagsResponse, ListRepositoryTagsResponseTagsItem>> 
   }
 }
 
-
 /// Retrieves a single tag from a VCR repository, including metadata for its backing image and its VHS-readiness status.
 /// Use the repository and tag identifiers to select the tag you want to inspect. The response contains the tag and its
 /// associated image details.
@@ -715,17 +702,18 @@ Future<GetRepositoryTagResponse> getRepositoryTag(ClientConfig config,
   validateLength('idOrName', idOrName, max: 255);
   validateLength('tag', tag, max: 255);
 
-  return (await sdkRequest<GetRepositoryTagResponse>('GET',
+  return (await sdkRequest<GetRepositoryTagResponse>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/tags/${SdkUtils.pathSegment('tag', tag)}',
+              '/tags/${SdkUtils.pathSegment('tag', tag)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getRepositoryTag',
-          fromJsonRaw: (value) => GetRepositoryTagResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetRepositoryTagResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves an image from a VCR repository, including its tags and resolved Dockerfile layer history. Identify the
 /// image by its internal ID or manifest digest to inspect its metadata and layer details. The image identifier may use
@@ -751,17 +739,18 @@ Future<GetRepositoryImageResponse> getRepositoryImage(ClientConfig config,
   validateLength('idOrName', idOrName, max: 255);
   validateLength('imageIdOrDigest', imageIdOrDigest, max: 255);
 
-  return (await sdkRequest<GetRepositoryImageResponse>('GET',
+  return (await sdkRequest<GetRepositoryImageResponse>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/images/${SdkUtils.pathSegment('imageIdOrDigest', imageIdOrDigest)}',
+              '/images/${SdkUtils.pathSegment('imageIdOrDigest', imageIdOrDigest)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getRepositoryImage',
-          fromJsonRaw: (value) => GetRepositoryImageResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetRepositoryImageResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Schedules a VCR repository image for deletion. The image disappears from list and retrieve results immediately,
 /// while its manifest, blobs, tags, and database record are reclaimed asynchronously. The cleanup is performed through
@@ -784,9 +773,10 @@ Future<dynamic> deleteRepositoryImage(ClientConfig config,
   validateLength('idOrName', idOrName, max: 255);
   validateLength('imageId', imageId, max: 255);
 
-  return (await sdkRequest<dynamic>('DELETE',
+  return (await sdkRequest<dynamic>(
+          'DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/images/${SdkUtils.pathSegment('imageId', imageId)}',
+              '/images/${SdkUtils.pathSegment('imageId', imageId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'deleteRepositoryImage',
@@ -794,7 +784,6 @@ Future<dynamic> deleteRepositoryImage(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Checks whether the Docker Registry API v2 is supported. Send valid credentials in the `Authorization` header to
 /// receive a successful response and proceed with registry requests. Without credentials, the registry returns an
@@ -812,7 +801,6 @@ Future<Map<String, dynamic>> getRoot(ClientConfig config,
       .data;
 }
 
-
 /// Checks whether a blob exists in a Docker repository. Docker clients use this check before pushing a layer to avoid
 /// uploading content that is already present. Supply the repository components and the blob's content-addressable
 /// `digest`.
@@ -824,34 +812,38 @@ Future<Map<String, dynamic>> getRoot(ClientConfig config,
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [digest] Content-addressable digest (algorithm:hex).
-Future<void>
-    headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String digest,
-        RequestOptions? requestOptions}) async {
+Future<void> headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String digest,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('digest', digest, max: 255);
   sdkValidatePattern('digest', digest, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<void>('HEAD',
+  return (await sdkRequest<void>(
+          'HEAD',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/${SdkUtils.pathSegment('digest', digest)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
+          operationId:
+              'headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
-
 
 /// Downloads a blob from a Docker Registry repository by its content-addressable digest. Supply the team, project,
 /// repository, and digest as path components to identify the blob. The digest must use an algorithm followed by a colon
@@ -863,34 +855,38 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [digest] Content-addressable digest (algorithm:hex).
-Future<void>
-    getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String digest,
-        RequestOptions? requestOptions}) async {
+Future<void> getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String digest,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('digest', digest, max: 255);
   sdkValidatePattern('digest', digest, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<void>('GET',
+  return (await sdkRequest<void>(
+          'GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/${SdkUtils.pathSegment('digest', digest)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
+          operationId:
+              'getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
-
 
 /// Rejects attempts to delete a blob from a Docker Registry repository because blob deletion is intentionally
 /// unsupported. Use the team, project, repository, and digest path components to identify the blob involved in the
@@ -903,34 +899,38 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [digest] Content-addressable digest (algorithm:hex).
-Future<void>
-    deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String digest,
-        RequestOptions? requestOptions}) async {
+Future<void> deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String digest,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('digest', digest, max: 255);
   sdkValidatePattern('digest', digest, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/${SdkUtils.pathSegment('digest', digest)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
+          operationId:
+              'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the status of an in-progress blob upload in a Docker repository. Use this operation to check an upload
 /// session before resuming a partial upload after an interruption. Supply the repository components and the session's
@@ -943,34 +943,38 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [uuid] Blob upload session identifier.
-Future<void>
-    getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String uuid,
-        RequestOptions? requestOptions}) async {
+Future<void> getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String uuid,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('uuid', uuid, max: 40);
   sdkValidatePattern('uuid', uuid, '^[a-f0-9]{40}\$');
 
-  return (await sdkRequest<void>('GET',
+  return (await sdkRequest<void>(
+          'GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+          operationId:
+              'getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an in-progress blob upload from a Docker repository and discards its session. Use this operation to cancel
 /// an upload; it also aborts the underlying multipart upload if one was started. Supply the repository components and
@@ -983,34 +987,38 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [uuid] Blob upload session identifier.
-Future<void>
-    deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String uuid,
-        RequestOptions? requestOptions}) async {
+Future<void> deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String uuid,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('uuid', uuid, max: 40);
   sdkValidatePattern('uuid', uuid, '^[a-f0-9]{40}\$');
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+          operationId:
+              'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads a chunk of blob data to an in-progress Docker repository upload. The chunk is streamed to storage and hashed
 /// incrementally, so you can call this operation multiple times for a chunked upload. Supply the repository components
@@ -1024,34 +1032,38 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [uuid] Blob upload session identifier.
-Future<dynamic>
-    updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String uuid,
-        RequestOptions? requestOptions}) async {
+Future<dynamic> updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String uuid,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('uuid', uuid, max: 40);
   sdkValidatePattern('uuid', uuid, '^[a-f0-9]{40}\$');
 
-  return (await sdkRequest<dynamic>('PATCH',
+  return (await sdkRequest<dynamic>(
+          'PATCH',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
-          operationId: 'updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+          operationId:
+              'updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
 }
-
 
 /// Completes a blob upload to a Docker repository. Include the final data chunk in the request body for a monolithic
 /// upload, or omit it to finalize a previously uploaded chunked blob. Supply the upload session `uuid` and the blob's
@@ -1067,7 +1079,8 @@ Future<dynamic>
 /// [uuid] Blob upload session identifier.
 /// [digest] Content-addressable digest (algorithm:hex).
 Future<dynamic>
-    replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(ClientConfig config,
+    replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+        ClientConfig config,
         {required String teamSlug,
         required String projectSlug,
         required String repositoryName,
@@ -1075,29 +1088,33 @@ Future<dynamic>
         required String digest,
         RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('uuid', uuid, max: 40);
   sdkValidatePattern('uuid', uuid, '^[a-f0-9]{40}\$');
   validateLength('digest', digest, max: 255);
   sdkValidatePattern('digest', digest, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<dynamic>('PUT',
+  return (await sdkRequest<dynamic>(
+          'PUT',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           query: {'digest': digest},
-          operationId: 'replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+          operationId:
+              'replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
 }
-
 
 /// Starts a blob upload to a Docker repository. Use the optional `mount` and `from` query parameters to request
 /// mounting a blob from another repository; otherwise, the operation initiates an upload session. Use the UUID in the
@@ -1112,20 +1129,23 @@ Future<dynamic>
 /// [repositoryName] Single Docker repository name component.
 /// [mount] Digest of the blob to mount from another repository.
 /// [from] Source repository to mount the blob from.
-Future<dynamic>
-    createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        String? mount,
-        String? from,
-        RequestOptions? requestOptions}) async {
+Future<dynamic> createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    String? mount,
+    String? from,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   if (mount != null) {
     validateLength('mount', mount, max: 255);
     sdkValidatePattern('mount', mount, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
@@ -1139,19 +1159,20 @@ Future<dynamic>
     );
   }
 
-  return (await sdkRequest<dynamic>('POST',
+  return (await sdkRequest<dynamic>(
+          'POST',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/',
           config: config,
           query: {'mount': mount, 'from': from},
-          operationId: 'createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads',
+          operationId:
+              'createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads an image manifest to a Docker repository and associates it with the specified tag or digest reference. Use
 /// this operation to push a manifest after uploading its referenced blobs. The server computes the manifest digest and
@@ -1165,33 +1186,39 @@ Future<dynamic>
 /// [repositoryName] Single Docker repository name component.
 /// [reference] Manifest reference: a tag or digest.
 Future<dynamic>
-    replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(ClientConfig config,
+    replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+        ClientConfig config,
         {required String teamSlug,
         required String projectSlug,
         required String repositoryName,
         required String reference,
         RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('reference', reference, max: 255);
-  sdkValidatePattern('reference', reference, '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
+  sdkValidatePattern('reference', reference,
+      '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
 
-  return (await sdkRequest<dynamic>('PUT',
+  return (await sdkRequest<dynamic>(
+          'PUT',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
-'/${SdkUtils.pathSegment('reference', reference)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
+              '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
-          operationId: 'replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+          operationId:
+              'replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
 }
-
 
 /// Checks whether a manifest exists in a Docker repository by its tag or digest reference. Docker clients use this
 /// check during a push to determine whether the manifest or a referenced config blob is already present. Supply the
@@ -1204,34 +1231,39 @@ Future<dynamic>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [reference] Manifest reference: a tag or digest.
-Future<void>
-    headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String reference,
-        RequestOptions? requestOptions}) async {
+Future<void> headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String reference,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('reference', reference, max: 255);
-  sdkValidatePattern('reference', reference, '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
+  sdkValidatePattern('reference', reference,
+      '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
 
-  return (await sdkRequest<void>('HEAD',
+  return (await sdkRequest<void>(
+          'HEAD',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
-'/${SdkUtils.pathSegment('reference', reference)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
+              '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+          operationId:
+              'headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves an image manifest from a Docker repository using its tag or digest as the reference. Use this operation
 /// when you need to fetch the manifest associated with a repository reference. Supply a valid `reference` along with
@@ -1243,34 +1275,39 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [reference] Manifest reference: a tag or digest.
-Future<void>
-    getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String reference,
-        RequestOptions? requestOptions}) async {
+Future<void> getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String reference,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('reference', reference, max: 255);
-  sdkValidatePattern('reference', reference, '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
+  sdkValidatePattern('reference', reference,
+      '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
 
-  return (await sdkRequest<void>('GET',
+  return (await sdkRequest<void>(
+          'GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
-'/${SdkUtils.pathSegment('reference', reference)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
+              '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+          operationId:
+              'getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an image manifest from a Docker repository by its content-addressable digest. Use this operation to remove a
 /// manifest by digest rather than by tag. Supply the repository components and a digest-form `reference`.
@@ -1282,33 +1319,39 @@ Future<void>
 /// [repositoryName] Single Docker repository name component.
 /// [reference] Content-addressable digest (algorithm:hex).
 Future<dynamic>
-    deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(ClientConfig config,
+    deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+        ClientConfig config,
         {required String teamSlug,
         required String projectSlug,
         required String repositoryName,
         required String reference,
         RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('reference', reference, max: 255);
-  sdkValidatePattern('reference', reference, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
+  sdkValidatePattern(
+      'reference', reference, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<dynamic>('DELETE',
+  return (await sdkRequest<dynamic>(
+          'DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
-'/${SdkUtils.pathSegment('reference', reference)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
+              '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
-          operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+          operationId:
+              'deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists image tags in a Docker repository. Use `teamSlug`, `projectSlug`, and `repositoryName` to identify the
 /// repository, and `n` to control the page size. Pass the opaque cursor from a previous response's `Link` header in
@@ -1331,11 +1374,14 @@ Future<GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>
         String? last,
         RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   if (n != null) {
     validateRange('n', n, min: 1, max: 1000);
   }
@@ -1343,14 +1389,18 @@ Future<GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>
     validateLength('last', last, max: 1024);
   }
 
-  return (await sdkRequest<GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>('GET',
+  return (await sdkRequest<
+              GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>(
+          'GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/tags/list',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/tags/list',
           config: config,
           query: {'n': n, 'last': last},
           operationId: 'getByTeamSlugByProjectSlugByRepositoryNameTagsList',
-          fromJsonRaw: (value) => GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse
+                  .fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

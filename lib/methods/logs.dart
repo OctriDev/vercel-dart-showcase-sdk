@@ -19,14 +19,16 @@ Future<GetRuntimeLogsResponse> getRuntimeLogs(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetRuntimeLogsResponse>('GET',
+  return (await sdkRequest<GetRuntimeLogsResponse>(
+          'GET',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}'
-'/deployments/${SdkUtils.pathSegment('deploymentId', deploymentId)}'
-'/runtime-logs',
+              '/deployments/${SdkUtils.pathSegment('deploymentId', deploymentId)}'
+              '/runtime-logs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getRuntimeLogs',
-          fromJsonRaw: (value) => GetRuntimeLogsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetRuntimeLogsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/domains.dart' as domains_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -82,7 +83,8 @@ void main() {
 
     test('getDomainsRecordsByRecordId', () async {
       final example = MethodExample('getDomainsRecordsByRecordId');
-      final actual = await domains_methods.getDomainsRecordsByRecordId(config, recordId: 'record-1');
+      final actual = await domains_methods.getDomainsRecordsByRecordId(config,
+          recordId: 'record-1');
       example.expectAnswer(actual);
     });
 
@@ -112,7 +114,8 @@ void main() {
 
     test('replaceDomainsByDomainRecords', () async {
       final example = MethodExample('replaceDomainsByDomainRecords');
-      final actual = await domains_methods.replaceDomainsByDomainRecords(config, domain: 'example.com');
+      final actual = await domains_methods.replaceDomainsByDomainRecords(config,
+          domain: 'example.com');
       example.expectAnswer(actual);
     });
 
@@ -121,7 +124,8 @@ void main() {
       final actual = await domains_methods.updateDomains(
         config,
         domain: 'domain',
-        body: UpdateDomainsBody.fromJson((example.argument('body') as Map).cast<String, dynamic>()),
+        body: UpdateDomainsBody.fromJson(
+            (example.argument('body') as Map).cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );

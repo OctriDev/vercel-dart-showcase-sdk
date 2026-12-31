@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class FeatureFlagsNamespace {
   final ClientConfig _config;
   FeatureFlagsNamespace(ClientConfig config) : _config = config;
+
   /// Lists a project's feature flags with cursor-based pagination. Use `state`, `search`, `tags`, or maintainer and
   /// creator filters to narrow the results, and pass the returned pagination cursor to continue through the list. The
   /// `state` filter defaults to `active`.
@@ -578,5 +579,4 @@ class FeatureFlagsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

@@ -4,25 +4,35 @@
 part of 'project_routes_add.dart';
 
 // project_routes_add domain models
-sealed class AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq extends SdkUnion {
+sealed class AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq
+    extends SdkUnion {
   const AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq();
-  factory AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq.fromJson(Object? json) {
-    if (json is String) { return AddRouteResponseRouteRouteHasItemWithKeyValueObjectEqString(json); }
-    if (json is num) { return AddRouteResponseRouteRouteHasItemWithKeyValueObjectEqDouble(json.toDouble()); }
-    throw FormatException("No variant matched for AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq");
+  factory AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq.fromJson(
+      Object? json) {
+    if (json is String) {
+      return AddRouteResponseRouteRouteHasItemWithKeyValueObjectEqString(json);
+    }
+    if (json is num) {
+      return AddRouteResponseRouteRouteHasItemWithKeyValueObjectEqDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq");
   }
 }
 
 final class AddRouteResponseRouteRouteHasItemWithKeyValueObjectEqString
-  extends AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq {
+    extends AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq {
   final String value;
   const AddRouteResponseRouteRouteHasItemWithKeyValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class AddRouteResponseRouteRouteHasItemWithKeyValueObjectEqDouble
-  extends AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq {
+    extends AddRouteResponseRouteRouteHasItemWithKeyValueObjectEq {
   final double value;
   const AddRouteResponseRouteRouteHasItemWithKeyValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

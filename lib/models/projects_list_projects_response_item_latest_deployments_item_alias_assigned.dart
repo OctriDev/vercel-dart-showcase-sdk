@@ -4,29 +4,39 @@
 part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
-sealed class ListProjectsResponseItemLatestDeploymentsItemAliasAssigned extends SdkUnion {
+sealed class ListProjectsResponseItemLatestDeploymentsItemAliasAssigned
+    extends SdkUnion {
   const ListProjectsResponseItemLatestDeploymentsItemAliasAssigned();
-  factory ListProjectsResponseItemLatestDeploymentsItemAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return ListProjectsResponseItemLatestDeploymentsItemAliasAssignedDouble(json.toDouble()); }
+  factory ListProjectsResponseItemLatestDeploymentsItemAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return ListProjectsResponseItemLatestDeploymentsItemAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return ListProjectsResponseItemLatestDeploymentsItemAliasAssignedPresetModel(
-        ListProjectsResponseItemLatestDeploymentsItemAliasAssignedPreset.fromJson(json as bool)
-      );
+          ListProjectsResponseItemLatestDeploymentsItemAliasAssignedPreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for ListProjectsResponseItemLatestDeploymentsItemAliasAssigned");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemLatestDeploymentsItemAliasAssigned");
   }
 }
 
 final class ListProjectsResponseItemLatestDeploymentsItemAliasAssignedDouble
-  extends ListProjectsResponseItemLatestDeploymentsItemAliasAssigned {
+    extends ListProjectsResponseItemLatestDeploymentsItemAliasAssigned {
   final double value;
-  const ListProjectsResponseItemLatestDeploymentsItemAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  const ListProjectsResponseItemLatestDeploymentsItemAliasAssignedDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseItemLatestDeploymentsItemAliasAssignedPresetModel
-  extends ListProjectsResponseItemLatestDeploymentsItemAliasAssigned {
+    extends ListProjectsResponseItemLatestDeploymentsItemAliasAssigned {
   final ListProjectsResponseItemLatestDeploymentsItemAliasAssignedPreset value;
-  const ListProjectsResponseItemLatestDeploymentsItemAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListProjectsResponseItemLatestDeploymentsItemAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -4,31 +4,41 @@
 part of 'projects_filter.dart';
 
 // projects_filter domain models
-class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem implements SdkJsonModel {
+class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem
+    implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint? contentHint;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint?
+      contentHint;
   final double? createdAt;
   final String? createdBy;
   final List<String>? customEnvironmentIds;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted? decrypted;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted?
+      decrypted;
   final String? edgeConfigId;
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
   final String key;
-  final List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem> securityIssues;
+  final List<
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem>
+      securityIssues;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem? system;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget? target;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem?
+      system;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget?
+      target;
   final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType type;
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility? visibility;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility?
+      visibility;
 
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem({
     this.comment,
@@ -57,17 +67,20 @@ class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem implements S
   FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem Function({
     String? comment,
     String? configurationId,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint? contentHint,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint?
+        contentHint,
     double? createdAt,
     String? createdBy,
     List<String>? customEnvironmentIds,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted? decrypted,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted?
+        decrypted,
     String? edgeConfigId,
     String? edgeConfigTokenId,
     String? gitBranch,
     String? id,
     String key,
-    List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem> securityIssues,
+    List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem>
+        securityIssues,
     String? sunsetSecretId,
     FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem? system,
     FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget? target,
@@ -75,7 +88,8 @@ class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem implements S
     double? updatedAt,
     String? updatedBy,
     String value,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility? visibility,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility?
+        visibility,
   }) get copyWith => _copyWith;
 
   FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem _copyWith({
@@ -100,133 +114,194 @@ class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem implements S
     Object? updatedBy = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    securityIssues: identical(
-      securityIssues,
-      sdkOmittedValue,
-    )
-      ? this.securityIssues
-      : securityIssues as List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem>,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    system: identical(
-      system,
-      sdkOmittedValue,
-    ) ? this.system : system as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility?,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint
+                as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted
+                as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        securityIssues: identical(
+          securityIssues,
+          sdkOmittedValue,
+        )
+            ? this.securityIssues
+            : securityIssues as List<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem>,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        system: identical(
+          system,
+          sdkOmittedValue,
+        )
+            ? this.system
+            : system
+                as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target
+                as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility
+                as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility?,
+      );
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    securityIssues: sdkRequired<List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem>>(
-      (json['securityIssues'] as List?)?.map(
-        (e) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem.fromJson(e as String)
-      ).toList(),
-      'securityIssues',
-    ),
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    system: json['system'] != null
-      ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem.fromJson(json['system'] as bool)
-      : null,
-    target: json['target'] != null
-      ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget.fromJson(json['target'])
-      : null,
-    type: sdkRequired<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility.fromJson(json['visibility'] as String)
-      : null,
-  ), json);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint
+                    .fromJson(json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted
+                    .fromJson(json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            securityIssues: sdkRequired<
+                List<
+                    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem>>(
+              (json['securityIssues'] as List?)
+                  ?.map((e) =>
+                      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'securityIssues',
+            ),
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            system: json['system'] != null
+                ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem
+                    .fromJson(json['system'] as bool)
+                : null,
+            target: json['target'] != null
+                ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget
+                    .fromJson(json['target'])
+                : null,
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility
+                    .fromJson(json['visibility'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    'key': key,
-    'securityIssues': securityIssues.map((item) => item.toJson()).toList(),
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (system case final value?) 'system': value.toJson(),
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        'key': key,
+        'securityIssues': securityIssues.map((item) => item.toJson()).toList(),
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (system case final value?) 'system': value.toJson(),
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+      };
 }
 
 /// The list of environment variables for the given project
-class FilterProjectEnvsResponseWithHiddenProductionEnvCount implements SdkJsonModel {
-  final List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem> envs;
+class FilterProjectEnvsResponseWithHiddenProductionEnvCount
+    implements SdkJsonModel {
+  final List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem>
+      envs;
   final double hiddenProductionEnvCount;
 
   const FilterProjectEnvsResponseWithHiddenProductionEnvCount({
@@ -242,36 +317,49 @@ class FilterProjectEnvsResponseWithHiddenProductionEnvCount implements SdkJsonMo
   FilterProjectEnvsResponseWithHiddenProductionEnvCount _copyWith({
     Object? envs = sdkOmittedValue,
     Object? hiddenProductionEnvCount = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithHiddenProductionEnvCount(
-    envs: identical(
-      envs,
-      sdkOmittedValue,
-    ) ? this.envs : envs as List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem>,
-    hiddenProductionEnvCount: identical(
-      hiddenProductionEnvCount,
-      sdkOmittedValue,
-    ) ? this.hiddenProductionEnvCount : hiddenProductionEnvCount as double,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithHiddenProductionEnvCount(
+        envs: identical(
+          envs,
+          sdkOmittedValue,
+        )
+            ? this.envs
+            : envs as List<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem>,
+        hiddenProductionEnvCount: identical(
+          hiddenProductionEnvCount,
+          sdkOmittedValue,
+        )
+            ? this.hiddenProductionEnvCount
+            : hiddenProductionEnvCount as double,
+      );
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithHiddenProductionEnvCount(
-    envs: sdkRequired<List<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem>>(
-      (json['envs'] as List?)?.map(
-        (e) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'envs',
-    ),
-    hiddenProductionEnvCount: sdkRequired<double>(
-      (json['hiddenProductionEnvCount'] as num?)?.toDouble(),
-      'hiddenProductionEnvCount',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCount(
+            envs: sdkRequired<
+                List<
+                    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem>>(
+              (json['envs'] as List?)
+                  ?.map((e) =>
+                      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'envs',
+            ),
+            hiddenProductionEnvCount: sdkRequired<double>(
+              (json['hiddenProductionEnvCount'] as num?)?.toDouble(),
+              'hiddenProductionEnvCount',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'envs': envs.map((item) => item.toJson()).toList(),
-    'hiddenProductionEnvCount': hiddenProductionEnvCount,
-  };
+        'envs': envs.map((item) => item.toJson()).toList(),
+        'hiddenProductionEnvCount': hiddenProductionEnvCount,
+      };
 }
 
 sealed class FilterProjectEnvsResponse extends SdkUnion {
@@ -280,52 +368,65 @@ sealed class FilterProjectEnvsResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = FilterProjectEnvsResponseWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return FilterProjectEnvsResponseWithKeyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return FilterProjectEnvsResponseWithKeyModel(value);
+        }
       } catch (_) {}
       try {
         final value = FilterProjectEnvsResponseWithPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return FilterProjectEnvsResponseWithPaginationModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return FilterProjectEnvsResponseWithPaginationModel(value);
+        }
       } catch (_) {}
       try {
-        final value = FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(json);
+        final value =
+            FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithHiddenProductionEnvCountModel(value);
+          return FilterProjectEnvsResponseWithHiddenProductionEnvCountModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return FilterProjectEnvsResponseWithKeyModel(
-        FilterProjectEnvsResponseWithKey.fromJson(json as Map<String, dynamic>)
-      );
+          FilterProjectEnvsResponseWithKey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return FilterProjectEnvsResponseWithPaginationModel(
-        FilterProjectEnvsResponseWithPagination.fromJson(json as Map<String, dynamic>)
-      );
+          FilterProjectEnvsResponseWithPagination.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return FilterProjectEnvsResponseWithHiddenProductionEnvCountModel(
-        FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(json as Map<String, dynamic>)
-      );
+          FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for FilterProjectEnvsResponse");
   }
 }
 
-final class FilterProjectEnvsResponseWithKeyModel extends FilterProjectEnvsResponse {
+final class FilterProjectEnvsResponseWithKeyModel
+    extends FilterProjectEnvsResponse {
   final FilterProjectEnvsResponseWithKey value;
   const FilterProjectEnvsResponseWithKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class FilterProjectEnvsResponseWithPaginationModel extends FilterProjectEnvsResponse {
+final class FilterProjectEnvsResponseWithPaginationModel
+    extends FilterProjectEnvsResponse {
   final FilterProjectEnvsResponseWithPagination value;
   const FilterProjectEnvsResponseWithPaginationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class FilterProjectEnvsResponseWithHiddenProductionEnvCountModel extends FilterProjectEnvsResponse {
+final class FilterProjectEnvsResponseWithHiddenProductionEnvCountModel
+    extends FilterProjectEnvsResponse {
   final FilterProjectEnvsResponseWithHiddenProductionEnvCount value;
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

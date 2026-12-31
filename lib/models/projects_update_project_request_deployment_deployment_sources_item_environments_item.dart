@@ -4,61 +4,82 @@
 part of 'projects_update_project.dart';
 
 // projects_update_project domain models
-class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
-  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType type;
-  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget target;
+class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem
+    implements SdkJsonModel {
+  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType
+      type;
+  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget
+      target;
 
   const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem({
     required this.type,
     required this.target,
   });
 
-  UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem Function({
-    UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType type,
-    UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget target,
+  UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem
+      Function({
+    UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType
+        type,
+    UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget
+        target,
   }) get copyWith => _copyWith;
 
-  UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem _copyWith({
+  UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    )
-      ? this.target
-      : target as UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget,
-  );
+  }) =>
+          UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget,
+          );
 
-  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem(
-    type: sdkRequired<UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType>(
-      json['type'] != null
-        ? UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    target: sdkRequired<UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget>(
-      json['target'] != null
-        ? UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-  ), json);
+  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem(
+            type: sdkRequired<
+                UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType>(
+              json['type'] != null
+                  ? UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            target: sdkRequired<
+                UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget>(
+              json['target'] != null
+                  ? UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'target': target.toJson(),
-  };
+        'type': type.toJson(),
+        'target': target.toJson(),
+      };
 }
 
-class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom implements SdkJsonModel {
-  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType type;
+class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom
+    implements SdkJsonModel {
+  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType
+      type;
   final String environmentId;
 
   const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom({
@@ -66,83 +87,111 @@ class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironment
     required this.environmentId,
   });
 
-  UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom Function({
-    UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType type,
+  UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom
+      Function({
+    UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType
+        type,
     String environmentId,
   }) get copyWith => _copyWith;
 
-  UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom _copyWith({
+  UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? environmentId = sdkOmittedValue,
-  }) => UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType,
-    environmentId: identical(environmentId, sdkOmittedValue) ? this.environmentId : environmentId as String,
-  );
+  }) =>
+          UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType,
+            environmentId: identical(environmentId, sdkOmittedValue)
+                ? this.environmentId
+                : environmentId as String,
+          );
 
-  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom(
-    type: sdkRequired<UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType>(
-      json['type'] != null
-        ? UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    environmentId: sdkRequired<String>(json['environmentId'] as String?, 'environmentId'),
-  ), json);
+  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom(
+            type: sdkRequired<
+                UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType>(
+              json['type'] != null
+                  ? UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            environmentId: sdkRequired<String>(
+                json['environmentId'] as String?, 'environmentId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'environmentId': environmentId,
-  };
+        'type': type.toJson(),
+        'environmentId': environmentId,
+      };
 }
 
-sealed class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem extends SdkUnion {
+sealed class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem
+    extends SdkUnion {
   const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem();
-  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem.fromJson(Object? json) {
+  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json);
+        final value =
+            UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel(value);
+          return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json);
+        final value =
+            UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel(value);
+          return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel(
-        UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel(
-        UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem"
-    );
+        "No variant matched for UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem");
   }
 }
 
 final class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel
-  extends UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem {
-  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem value;
-  const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem {
+  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem
+      value;
+  const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel
-  extends UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem {
-  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom value;
-  const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem {
+  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom
+      value;
+  const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

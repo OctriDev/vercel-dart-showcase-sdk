@@ -7,8 +7,12 @@ part of 'aliases.dart';
 sealed class ListAliasesDomain extends SdkUnion {
   const ListAliasesDomain();
   factory ListAliasesDomain.fromJson(Object? json) {
-    if (json is String) { return ListAliasesDomainString(json); }
-    if (json is List) { return ListAliasesDomainList(json.map((item) => item as String).toList()); }
+    if (json is String) {
+      return ListAliasesDomainString(json);
+    }
+    if (json is List) {
+      return ListAliasesDomainList(json.map((item) => item as String).toList());
+    }
     throw FormatException("No variant matched for ListAliasesDomain");
   }
 }
@@ -16,11 +20,13 @@ sealed class ListAliasesDomain extends SdkUnion {
 final class ListAliasesDomainList extends ListAliasesDomain {
   final List<String> value;
   const ListAliasesDomainList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class ListAliasesDomainString extends ListAliasesDomain {
   final String value;
   const ListAliasesDomainString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

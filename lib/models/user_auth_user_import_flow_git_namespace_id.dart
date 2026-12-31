@@ -7,20 +7,29 @@ part of 'user.dart';
 sealed class AuthUserImportFlowGitNamespaceId extends SdkUnion {
   const AuthUserImportFlowGitNamespaceId();
   factory AuthUserImportFlowGitNamespaceId.fromJson(Object? json) {
-    if (json is String) { return AuthUserImportFlowGitNamespaceIdString(json); }
-    if (json is num) { return AuthUserImportFlowGitNamespaceIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for AuthUserImportFlowGitNamespaceId");
+    if (json is String) {
+      return AuthUserImportFlowGitNamespaceIdString(json);
+    }
+    if (json is num) {
+      return AuthUserImportFlowGitNamespaceIdDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for AuthUserImportFlowGitNamespaceId");
   }
 }
 
-final class AuthUserImportFlowGitNamespaceIdString extends AuthUserImportFlowGitNamespaceId {
+final class AuthUserImportFlowGitNamespaceIdString
+    extends AuthUserImportFlowGitNamespaceId {
   final String value;
   const AuthUserImportFlowGitNamespaceIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class AuthUserImportFlowGitNamespaceIdDouble extends AuthUserImportFlowGitNamespaceId {
+final class AuthUserImportFlowGitNamespaceIdDouble
+    extends AuthUserImportFlowGitNamespaceId {
   final double value;
   const AuthUserImportFlowGitNamespaceIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/drains.dart' as drains_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -15,17 +16,28 @@ void main() {
         config,
         name: 'Example Name',
         projects: CreateDrainRequestBodyProjects.fromJson('some'),
-        schemas: {'key': CreateDrainRequestBodySchemasValue.fromJson({'version': 'version'})},
+        schemas: {
+          'key': CreateDrainRequestBodySchemasValue.fromJson(
+              {'version': 'version'})
+        },
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         projectIds: ['projectIds'],
-        filter: CreateDrainRequestBodyFilter.fromJson((example.argument('filter') as Map).cast<String, dynamic>()),
-        delivery: CreateDrainRequestDelivery.fromJson((example.argument('delivery') as Map).cast<String, dynamic>()),
-        sampling: (example.argument('sampling') as List).map(
-          (element) => CreateDrainRequestBodySamplingItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
-        transforms: [CreateDrainRequestBodyTransformsItem.fromJson({'id': 'id-1'})],
-        source: CreateDrainRequestSource.fromJson({'kind': 'integration', 'externalResourceId': 'externalResource-1'}),
+        filter: CreateDrainRequestBodyFilter.fromJson(
+            (example.argument('filter') as Map).cast<String, dynamic>()),
+        delivery: CreateDrainRequestDelivery.fromJson(
+            (example.argument('delivery') as Map).cast<String, dynamic>()),
+        sampling: (example.argument('sampling') as List)
+            .map((element) => CreateDrainRequestBodySamplingItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
+        transforms: [
+          CreateDrainRequestBodyTransformsItem.fromJson({'id': 'id-1'})
+        ],
+        source: CreateDrainRequestSource.fromJson({
+          'kind': 'integration',
+          'externalResourceId': 'externalResource-1'
+        }),
       );
       example.expectAnswer(actual);
     });
@@ -66,8 +78,12 @@ void main() {
       final example = MethodExample('testDrain');
       final actual = await drains_methods.testDrain(
         config,
-        schemas: {'key': TestDrainRequestBodySchemasValue.fromJson({'version': 'version'})},
-        delivery: TestDrainRequestDelivery.fromJson((example.argument('delivery') as Map).cast<String, dynamic>()),
+        schemas: {
+          'key':
+              TestDrainRequestBodySchemasValue.fromJson({'version': 'version'})
+        },
+        delivery: TestDrainRequestDelivery.fromJson(
+            (example.argument('delivery') as Map).cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );
@@ -85,14 +101,24 @@ void main() {
         projects: UpdateDrainRequestBodyProjects.fromJson('some'),
         projectIds: ['projectIds'],
         filter: UpdateDrainRequestFilter.fromJson('filter'),
-        schemas: {'key': UpdateDrainRequestBodySchemasValue.fromJson({'version': 'version'})},
-        delivery: UpdateDrainRequestDelivery.fromJson((example.argument('delivery') as Map).cast<String, dynamic>()),
-        sampling: (example.argument('sampling') as List).map(
-          (element) => UpdateDrainRequestBodySamplingItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
-        transforms: [UpdateDrainRequestBodyTransformsItem.fromJson({'id': 'id-1'})],
+        schemas: {
+          'key': UpdateDrainRequestBodySchemasValue.fromJson(
+              {'version': 'version'})
+        },
+        delivery: UpdateDrainRequestDelivery.fromJson(
+            (example.argument('delivery') as Map).cast<String, dynamic>()),
+        sampling: (example.argument('sampling') as List)
+            .map((element) => UpdateDrainRequestBodySamplingItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
+        transforms: [
+          UpdateDrainRequestBodyTransformsItem.fromJson({'id': 'id-1'})
+        ],
         status: UpdateDrainRequestBodyStatus.fromJson('enabled'),
-        source: UpdateDrainRequestSource.fromJson({'kind': 'integration', 'externalResourceId': 'externalResource-1'}),
+        source: UpdateDrainRequestSource.fromJson({
+          'kind': 'integration',
+          'externalResourceId': 'externalResource-1'
+        }),
       );
       example.expectAnswer(actual);
     });

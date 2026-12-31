@@ -4,33 +4,40 @@
 part of 'microfrontends.dart';
 
 // microfrontends domain models
-sealed class GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders();
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersPresetModel(
-        GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersPreset.fromJson(json as String)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders");
+    throw FormatException(
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersList
-  extends GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders {
+    extends GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders {
   final List<String> value;
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersPresetModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders {
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersPreset value;
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders {
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersPreset
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

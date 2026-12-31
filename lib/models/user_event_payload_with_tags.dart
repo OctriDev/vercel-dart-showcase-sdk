@@ -8,14 +8,21 @@ part of 'user.dart';
 class UserEventPayloadWithTags implements SdkJsonModel {
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
+
   /// Required array value serialized in the `tags` wire field.
   final List<String> tags;
+
   /// Optional `string` value serialized in the `target` wire field.
   final String? target;
 
-  const UserEventPayloadWithTags({required this.projectId, required this.projectName, required this.tags, this.target});
+  const UserEventPayloadWithTags(
+      {required this.projectId,
+      required this.projectName,
+      required this.tags,
+      this.target});
 
   UserEventPayloadWithTags Function({
     String projectId,
@@ -29,70 +36,103 @@ class UserEventPayloadWithTags implements SdkJsonModel {
     Object? projectName = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UserEventPayloadWithTags(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-  );
+  }) =>
+      UserEventPayloadWithTags(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        tags:
+            identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+      );
 
-  factory UserEventPayloadWithTags.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithTags(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    tags: sdkRequired<List<String>>((json['tags'] as List?)?.map((e) => e as String).toList(), 'tags'),
-    target: json['target'] as String?,
-  ), json);
+  factory UserEventPayloadWithTags.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithTags(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            tags: sdkRequired<List<String>>(
+                (json['tags'] as List?)?.map((e) => e as String).toList(),
+                'tags'),
+            target: json['target'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'projectName': projectName,
-    'tags': tags,
-    if (target case final value?) 'target': value,
-  };
+        'projectId': projectId,
+        'projectName': projectName,
+        'tags': tags,
+        if (target case final value?) 'target': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithPath implements SdkJsonModel {
   /// Required `string` value serialized in the `path` wire field.
   final String path;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
-  const UserEventPayloadWithPath({required this.path, required this.projectId, required this.projectName});
+  const UserEventPayloadWithPath(
+      {required this.path, required this.projectId, required this.projectName});
 
-  UserEventPayloadWithPath Function({String path, String projectId, String projectName}) get copyWith => _copyWith;
+  UserEventPayloadWithPath Function(
+      {String path,
+      String projectId,
+      String projectName}) get copyWith => _copyWith;
 
   UserEventPayloadWithPath _copyWith({
     Object? path = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithPath(
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithPath(
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithPath.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithPath(
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithPath.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPath(
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'path': path,
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'path': path,
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName implements SdkJsonModel {
+class UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -101,38 +141,53 @@ class UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName 
     required this.projectName,
   });
 
-  UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName Function({
+  UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName
+      Function({
     String projectId,
     String projectName,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName _copyWith({
+  UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName
+      _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+          UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName(
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            projectName: identical(projectName, sdkOmittedValue)
+                ? this.projectName
+                : projectName as String,
+          );
 
-  factory UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId implements SdkJsonModel {
+class UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `edgeConfigDigest` wire field.
   final String edgeConfigDigest;
+
   /// Required `string` value serialized in the `edgeConfigId` wire field.
   final String edgeConfigId;
+
   /// Required `string` value serialized in the `edgeConfigSlug` wire field.
   final String edgeConfigSlug;
 
@@ -142,45 +197,63 @@ class UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId imple
     required this.edgeConfigSlug,
   });
 
-  UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId Function({
+  UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId
+      Function({
     String edgeConfigDigest,
     String edgeConfigId,
     String edgeConfigSlug,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId _copyWith({
+  UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId
+      _copyWith({
     Object? edgeConfigDigest = sdkOmittedValue,
     Object? edgeConfigId = sdkOmittedValue,
     Object? edgeConfigSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId(
-    edgeConfigDigest: identical(edgeConfigDigest, sdkOmittedValue) ? this.edgeConfigDigest : edgeConfigDigest as String,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String,
-    edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue) ? this.edgeConfigSlug : edgeConfigSlug as String,
-  );
+  }) =>
+          UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId(
+            edgeConfigDigest: identical(edgeConfigDigest, sdkOmittedValue)
+                ? this.edgeConfigDigest
+                : edgeConfigDigest as String,
+            edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+                ? this.edgeConfigId
+                : edgeConfigId as String,
+            edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue)
+                ? this.edgeConfigSlug
+                : edgeConfigSlug as String,
+          );
 
-  factory UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId(
-    edgeConfigDigest: sdkRequired<String>(json['edgeConfigDigest'] as String?, 'edgeConfigDigest'),
-    edgeConfigId: sdkRequired<String>(json['edgeConfigId'] as String?, 'edgeConfigId'),
-    edgeConfigSlug: sdkRequired<String>(json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
-  ), json);
+  factory UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId(
+            edgeConfigDigest: sdkRequired<String>(
+                json['edgeConfigDigest'] as String?, 'edgeConfigDigest'),
+            edgeConfigId: sdkRequired<String>(
+                json['edgeConfigId'] as String?, 'edgeConfigId'),
+            edgeConfigSlug: sdkRequired<String>(
+                json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'edgeConfigDigest': edgeConfigDigest,
-    'edgeConfigId': edgeConfigId,
-    'edgeConfigSlug': edgeConfigSlug,
-  };
+        'edgeConfigDigest': edgeConfigDigest,
+        'edgeConfigId': edgeConfigId,
+        'edgeConfigSlug': edgeConfigSlug,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithEdgeConfigBackupVersionId implements SdkJsonModel {
   /// Required `string` value serialized in the `edgeConfigDigest` wire field.
   final String edgeConfigDigest;
+
   /// Required `string` value serialized in the `edgeConfigId` wire field.
   final String edgeConfigId;
+
   /// Required `string` value serialized in the `edgeConfigSlug` wire field.
   final String edgeConfigSlug;
+
   /// Required `string` value serialized in the `edgeConfigBackupVersionId` wire field.
   final String edgeConfigBackupVersionId;
 
@@ -203,42 +276,59 @@ class UserEventPayloadWithEdgeConfigBackupVersionId implements SdkJsonModel {
     Object? edgeConfigId = sdkOmittedValue,
     Object? edgeConfigSlug = sdkOmittedValue,
     Object? edgeConfigBackupVersionId = sdkOmittedValue,
-  }) => UserEventPayloadWithEdgeConfigBackupVersionId(
-    edgeConfigDigest: identical(edgeConfigDigest, sdkOmittedValue) ? this.edgeConfigDigest : edgeConfigDigest as String,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String,
-    edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue) ? this.edgeConfigSlug : edgeConfigSlug as String,
-    edgeConfigBackupVersionId: identical(
-      edgeConfigBackupVersionId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigBackupVersionId : edgeConfigBackupVersionId as String,
-  );
+  }) =>
+      UserEventPayloadWithEdgeConfigBackupVersionId(
+        edgeConfigDigest: identical(edgeConfigDigest, sdkOmittedValue)
+            ? this.edgeConfigDigest
+            : edgeConfigDigest as String,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String,
+        edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue)
+            ? this.edgeConfigSlug
+            : edgeConfigSlug as String,
+        edgeConfigBackupVersionId: identical(
+          edgeConfigBackupVersionId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigBackupVersionId
+            : edgeConfigBackupVersionId as String,
+      );
 
-  factory UserEventPayloadWithEdgeConfigBackupVersionId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEdgeConfigBackupVersionId(
-    edgeConfigDigest: sdkRequired<String>(json['edgeConfigDigest'] as String?, 'edgeConfigDigest'),
-    edgeConfigId: sdkRequired<String>(json['edgeConfigId'] as String?, 'edgeConfigId'),
-    edgeConfigSlug: sdkRequired<String>(json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
-    edgeConfigBackupVersionId: sdkRequired<String>(
-      json['edgeConfigBackupVersionId'] as String?,
-      'edgeConfigBackupVersionId',
-    ),
-  ), json);
+  factory UserEventPayloadWithEdgeConfigBackupVersionId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEdgeConfigBackupVersionId(
+            edgeConfigDigest: sdkRequired<String>(
+                json['edgeConfigDigest'] as String?, 'edgeConfigDigest'),
+            edgeConfigId: sdkRequired<String>(
+                json['edgeConfigId'] as String?, 'edgeConfigId'),
+            edgeConfigSlug: sdkRequired<String>(
+                json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
+            edgeConfigBackupVersionId: sdkRequired<String>(
+              json['edgeConfigBackupVersionId'] as String?,
+              'edgeConfigBackupVersionId',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'edgeConfigDigest': edgeConfigDigest,
-    'edgeConfigId': edgeConfigId,
-    'edgeConfigSlug': edgeConfigSlug,
-    'edgeConfigBackupVersionId': edgeConfigBackupVersionId,
-  };
+        'edgeConfigDigest': edgeConfigDigest,
+        'edgeConfigId': edgeConfigId,
+        'edgeConfigSlug': edgeConfigSlug,
+        'edgeConfigBackupVersionId': edgeConfigBackupVersionId,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithEdgeConfigSchema implements SdkJsonModel {
   /// Required `string` value serialized in the `edgeConfigId` wire field.
   final String edgeConfigId;
+
   /// Optional object value serialized in the `edgeConfigSchema` wire field.
   final Map<String, dynamic>? edgeConfigSchema;
+
   /// Required `string` value serialized in the `edgeConfigSlug` wire field.
   final String edgeConfigSlug;
 
@@ -258,36 +348,52 @@ class UserEventPayloadWithEdgeConfigSchema implements SdkJsonModel {
     Object? edgeConfigId = sdkOmittedValue,
     Object? edgeConfigSchema = sdkOmittedValue,
     Object? edgeConfigSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithEdgeConfigSchema(
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String,
-    edgeConfigSchema: identical(
-      edgeConfigSchema,
-      sdkOmittedValue,
-    ) ? this.edgeConfigSchema : edgeConfigSchema as Map<String, dynamic>?,
-    edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue) ? this.edgeConfigSlug : edgeConfigSlug as String,
-  );
+  }) =>
+      UserEventPayloadWithEdgeConfigSchema(
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String,
+        edgeConfigSchema: identical(
+          edgeConfigSchema,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigSchema
+            : edgeConfigSchema as Map<String, dynamic>?,
+        edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue)
+            ? this.edgeConfigSlug
+            : edgeConfigSlug as String,
+      );
 
-  factory UserEventPayloadWithEdgeConfigSchema.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEdgeConfigSchema(
-    edgeConfigId: sdkRequired<String>(json['edgeConfigId'] as String?, 'edgeConfigId'),
-    edgeConfigSchema: json['edgeConfigSchema'] == null ? null : json['edgeConfigSchema'] as Map<String, dynamic>,
-    edgeConfigSlug: sdkRequired<String>(json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
-  ), json);
+  factory UserEventPayloadWithEdgeConfigSchema.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEdgeConfigSchema(
+            edgeConfigId: sdkRequired<String>(
+                json['edgeConfigId'] as String?, 'edgeConfigId'),
+            edgeConfigSchema: json['edgeConfigSchema'] == null
+                ? null
+                : json['edgeConfigSchema'] as Map<String, dynamic>,
+            edgeConfigSlug: sdkRequired<String>(
+                json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'edgeConfigId': edgeConfigId,
-    if (edgeConfigSchema case final value?) 'edgeConfigSchema': value,
-    'edgeConfigSlug': edgeConfigSlug,
-  };
+        'edgeConfigId': edgeConfigId,
+        if (edgeConfigSchema case final value?) 'edgeConfigSchema': value,
+        'edgeConfigSlug': edgeConfigSlug,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOptionalEdgeConfigDigest implements SdkJsonModel {
   /// Optional `string` value serialized in the `edgeConfigDigest` wire field.
   final String? edgeConfigDigest;
+
   /// Required `string` value serialized in the `edgeConfigId` wire field.
   final String edgeConfigId;
+
   /// Required `string` value serialized in the `edgeConfigSlug` wire field.
   final String edgeConfigSlug;
 
@@ -307,58 +413,77 @@ class UserEventPayloadWithOptionalEdgeConfigDigest implements SdkJsonModel {
     Object? edgeConfigDigest = sdkOmittedValue,
     Object? edgeConfigId = sdkOmittedValue,
     Object? edgeConfigSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalEdgeConfigDigest(
-    edgeConfigDigest: identical(
-      edgeConfigDigest,
-      sdkOmittedValue,
-    ) ? this.edgeConfigDigest : edgeConfigDigest as String?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String,
-    edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue) ? this.edgeConfigSlug : edgeConfigSlug as String,
-  );
+  }) =>
+      UserEventPayloadWithOptionalEdgeConfigDigest(
+        edgeConfigDigest: identical(
+          edgeConfigDigest,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigDigest
+            : edgeConfigDigest as String?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String,
+        edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue)
+            ? this.edgeConfigSlug
+            : edgeConfigSlug as String,
+      );
 
-  factory UserEventPayloadWithOptionalEdgeConfigDigest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalEdgeConfigDigest(
-    edgeConfigDigest: json['edgeConfigDigest'] as String?,
-    edgeConfigId: sdkRequired<String>(json['edgeConfigId'] as String?, 'edgeConfigId'),
-    edgeConfigSlug: sdkRequired<String>(json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
-  ), json);
+  factory UserEventPayloadWithOptionalEdgeConfigDigest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalEdgeConfigDigest(
+            edgeConfigDigest: json['edgeConfigDigest'] as String?,
+            edgeConfigId: sdkRequired<String>(
+                json['edgeConfigId'] as String?, 'edgeConfigId'),
+            edgeConfigSlug: sdkRequired<String>(
+                json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (edgeConfigDigest case final value?) 'edgeConfigDigest': value,
-    'edgeConfigId': edgeConfigId,
-    'edgeConfigSlug': edgeConfigSlug,
-  };
+        if (edgeConfigDigest case final value?) 'edgeConfigDigest': value,
+        'edgeConfigId': edgeConfigId,
+        'edgeConfigSlug': edgeConfigSlug,
+      };
 }
 
 /// Required object value serialized in the `edgeConfig` wire field.
 class UserEventPayloadWithEdgeConfigEdgeConfig implements SdkJsonModel {
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `slug` wire field.
   final String slug;
 
-  const UserEventPayloadWithEdgeConfigEdgeConfig({required this.id, required this.slug});
+  const UserEventPayloadWithEdgeConfigEdgeConfig(
+      {required this.id, required this.slug});
 
-  UserEventPayloadWithEdgeConfigEdgeConfig Function({String id, String slug}) get copyWith => _copyWith;
+  UserEventPayloadWithEdgeConfigEdgeConfig Function({String id, String slug})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithEdgeConfigEdgeConfig _copyWith({
     Object? id = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => UserEventPayloadWithEdgeConfigEdgeConfig(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      UserEventPayloadWithEdgeConfigEdgeConfig(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory UserEventPayloadWithEdgeConfigEdgeConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEdgeConfigEdgeConfig(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory UserEventPayloadWithEdgeConfigEdgeConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEdgeConfigEdgeConfig(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'slug': slug,
-  };
+        'id': id,
+        'slug': slug,
+      };
 }

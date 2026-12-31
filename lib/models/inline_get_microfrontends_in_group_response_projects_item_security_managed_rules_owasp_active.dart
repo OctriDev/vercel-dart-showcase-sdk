@@ -5,304 +5,426 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwaspActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction
+          ._(value);
 
-  static const challenge = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction._('challenge');
-  static const deny = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction._('deny');
-  static const log = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction._('log');
+  static const challenge =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction
+          ._('challenge');
+  static const deny =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction
+          ._('deny');
+  static const log =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction
+          ._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSourcesActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction
+          ._(value);
 
-  static const challenge = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction._('challenge');
-  static const deny = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction._('deny');
-  static const log = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction._('log');
+  static const challenge =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction
+          ._('challenge');
+  static const deny =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction
+          ._('deny');
+  static const log =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction
+          ._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRulesetActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether Page Integrity is enabled for this project. Used by the metadata service to gate DynamoDB lookups against
 /// the page-integrity-inventory table.
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+          value);
 
-  static const allow = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._('allow');
-  static const bypass = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._('bypass');
-  static const challenge = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._('challenge');
-  static const deny = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._('deny');
-  static const log = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._('log');
-  static const rateLimit = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._('rate_limit');
-  static const redirect = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._('redirect');
+  static const allow =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+          'allow');
+  static const bypass =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+          'bypass');
+  static const challenge =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+          'challenge');
+  static const deny =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+          'deny');
+  static const log =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+          'log');
+  static const rateLimit =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+          'rate_limit');
+  static const redirect =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction._(
+          'redirect');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction
+          ._(value);
 
-  static const challenge = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction._('challenge');
-  static const deny = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction._('deny');
-  static const log = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction._('log');
-  static const rateLimit = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction._('rate_limit');
+  static const challenge =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction
+          ._('challenge');
+  static const deny =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction
+          ._('deny');
+  static const log =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction
+          ._('log');
+  static const rateLimit =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction
+          ._('rate_limit');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo
+          ._(value);
 
-  static const fixedWindow = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo._('fixed_window');
-  static const tokenBucket = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo._('token_bucket');
+  static const fixedWindow =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo
+          ._('fixed_window');
+  static const tokenBucket =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo
+          ._('token_bucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemServerlessFunctionZeroConfigFailover &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -7,6 +7,7 @@ part of 'inline.dart';
 class EditProjectEnvResponse implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
+
   /// Typed representation of the `EditProjectEnvResponseContentHint` API schema.
   final EditProjectEnvResponseContentHint? contentHint;
   final double? createdAt;
@@ -17,11 +18,14 @@ class EditProjectEnvResponse implements SdkJsonModel {
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
   final EditProjectEnvResponseInternalContentHint? internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final EditProjectEnvResponseTarget? target;
@@ -29,6 +33,7 @@ class EditProjectEnvResponse implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final EditProjectEnvResponseVisibility? visibility;
@@ -103,100 +108,156 @@ class EditProjectEnvResponse implements SdkJsonModel {
     Object? updatedBy = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
-  }) => EditProjectEnvResponse(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as EditProjectEnvResponseContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(decrypted, sdkOmittedValue) ? this.decrypted : decrypted as EditProjectEnvResponseDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    ) ? this.internalContentHint : internalContentHint as EditProjectEnvResponseInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as EditProjectEnvResponseTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditProjectEnvResponseType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as EditProjectEnvResponseVisibility?,
-  );
+  }) =>
+      EditProjectEnvResponse(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint as EditProjectEnvResponseContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(decrypted, sdkOmittedValue)
+            ? this.decrypted
+            : decrypted as EditProjectEnvResponseDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint as EditProjectEnvResponseInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as EditProjectEnvResponseTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditProjectEnvResponseType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility as EditProjectEnvResponseVisibility?,
+      );
 
-  factory EditProjectEnvResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EditProjectEnvResponse(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null ? EditProjectEnvResponseContentHint.fromJson(json['contentHint']) : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null ? EditProjectEnvResponseDecrypted.fromJson(json['decrypted'] as bool) : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null ? EditProjectEnvResponseInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? EditProjectEnvResponseTarget.fromJson(json['target']) : null,
-    type: sdkRequired<EditProjectEnvResponseType>(
-      json['type'] != null ? EditProjectEnvResponseType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? EditProjectEnvResponseVisibility.fromJson(json['visibility'] as String)
-      : null,
-  ), json);
+  factory EditProjectEnvResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvResponse(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? EditProjectEnvResponseContentHint.fromJson(
+                    json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? EditProjectEnvResponseDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? EditProjectEnvResponseInternalContentHint.fromJson(
+                    json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? EditProjectEnvResponseTarget.fromJson(json['target'])
+                : null,
+            type: sdkRequired<EditProjectEnvResponseType>(
+              json['type'] != null
+                  ? EditProjectEnvResponseType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? EditProjectEnvResponseVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+      };
 }
 
 class BatchRemoveProjectEnvRequestBody implements SdkJsonModel {
@@ -205,59 +266,78 @@ class BatchRemoveProjectEnvRequestBody implements SdkJsonModel {
 
   const BatchRemoveProjectEnvRequestBody({required this.ids});
 
-  BatchRemoveProjectEnvRequestBody Function({List<String> ids}) get copyWith => _copyWith;
+  BatchRemoveProjectEnvRequestBody Function({List<String> ids}) get copyWith =>
+      _copyWith;
 
-  BatchRemoveProjectEnvRequestBody _copyWith({Object? ids = sdkOmittedValue}) => BatchRemoveProjectEnvRequestBody(
-    ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>,
-  );
+  BatchRemoveProjectEnvRequestBody _copyWith({Object? ids = sdkOmittedValue}) =>
+      BatchRemoveProjectEnvRequestBody(
+        ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>,
+      );
 
-  factory BatchRemoveProjectEnvRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BatchRemoveProjectEnvRequestBody(
-    ids: sdkRequired<List<String>>((json['ids'] as List?)?.map((e) => e as String).toList(), 'ids'),
-  ), json);
+  factory BatchRemoveProjectEnvRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BatchRemoveProjectEnvRequestBody(
+            ids: sdkRequired<List<String>>(
+                (json['ids'] as List?)?.map((e) => e as String).toList(),
+                'ids'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ids': ids,
-  };
+        'ids': ids,
+      };
 }
 
 class BatchRemoveProjectEnvResponse implements SdkJsonModel {
   final double deleted;
   final List<String> ids;
 
-  const BatchRemoveProjectEnvResponse({required this.deleted, required this.ids});
+  const BatchRemoveProjectEnvResponse(
+      {required this.deleted, required this.ids});
 
-  BatchRemoveProjectEnvResponse Function({double deleted, List<String> ids}) get copyWith => _copyWith;
+  BatchRemoveProjectEnvResponse Function({double deleted, List<String> ids})
+      get copyWith => _copyWith;
 
   BatchRemoveProjectEnvResponse _copyWith({
     Object? deleted = sdkOmittedValue,
     Object? ids = sdkOmittedValue,
-  }) => BatchRemoveProjectEnvResponse(
-    deleted: identical(deleted, sdkOmittedValue) ? this.deleted : deleted as double,
-    ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>,
-  );
+  }) =>
+      BatchRemoveProjectEnvResponse(
+        deleted: identical(deleted, sdkOmittedValue)
+            ? this.deleted
+            : deleted as double,
+        ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>,
+      );
 
   factory BatchRemoveProjectEnvResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BatchRemoveProjectEnvResponse(
-    deleted: sdkRequired<double>((json['deleted'] as num?)?.toDouble(), 'deleted'),
-    ids: sdkRequired<List<String>>((json['ids'] as List?)?.map((e) => e as String).toList(), 'ids'),
-  ), json);
+      sdkKeepRawJson(
+          BatchRemoveProjectEnvResponse(
+            deleted: sdkRequired<double>(
+                (json['deleted'] as num?)?.toDouble(), 'deleted'),
+            ids: sdkRequired<List<String>>(
+                (json['ids'] as List?)?.map((e) => e as String).toList(),
+                'ids'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deleted': deleted,
-    'ids': ids,
-  };
+        'deleted': deleted,
+        'ids': ids,
+      };
 }
 
 class CreateProjectTransferRequestRequestBody implements SdkJsonModel {
   /// The URL to send a webhook to when the transfer is accepted.
   final String? callbackUrl;
+
   /// The secret to use to sign the webhook payload with HMAC-SHA256.
   final String? callbackSecret;
 
-  const CreateProjectTransferRequestRequestBody({this.callbackUrl, this.callbackSecret});
+  const CreateProjectTransferRequestRequestBody(
+      {this.callbackUrl, this.callbackSecret});
 
   CreateProjectTransferRequestRequestBody Function({
     String? callbackUrl,
@@ -267,22 +347,30 @@ class CreateProjectTransferRequestRequestBody implements SdkJsonModel {
   CreateProjectTransferRequestRequestBody _copyWith({
     Object? callbackUrl = sdkOmittedValue,
     Object? callbackSecret = sdkOmittedValue,
-  }) => CreateProjectTransferRequestRequestBody(
-    callbackUrl: identical(callbackUrl, sdkOmittedValue) ? this.callbackUrl : callbackUrl as String?,
-    callbackSecret: identical(callbackSecret, sdkOmittedValue) ? this.callbackSecret : callbackSecret as String?,
-  );
+  }) =>
+      CreateProjectTransferRequestRequestBody(
+        callbackUrl: identical(callbackUrl, sdkOmittedValue)
+            ? this.callbackUrl
+            : callbackUrl as String?,
+        callbackSecret: identical(callbackSecret, sdkOmittedValue)
+            ? this.callbackSecret
+            : callbackSecret as String?,
+      );
 
-  factory CreateProjectTransferRequestRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectTransferRequestRequestBody(
-    callbackUrl: json['callbackUrl'] as String?,
-    callbackSecret: json['callbackSecret'] as String?,
-  ), json);
+  factory CreateProjectTransferRequestRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectTransferRequestRequestBody(
+            callbackUrl: json['callbackUrl'] as String?,
+            callbackSecret: json['callbackSecret'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (callbackUrl case final value?) 'callbackUrl': value,
-    if (callbackSecret case final value?) 'callbackSecret': value,
-  };
+        if (callbackUrl case final value?) 'callbackUrl': value,
+        if (callbackSecret case final value?) 'callbackSecret': value,
+      };
 }
 
 class CreateProjectTransferRequestResponse implements SdkJsonModel {
@@ -290,29 +378,35 @@ class CreateProjectTransferRequestResponse implements SdkJsonModel {
 
   const CreateProjectTransferRequestResponse({required this.code});
 
-  CreateProjectTransferRequestResponse Function({String code}) get copyWith => _copyWith;
+  CreateProjectTransferRequestResponse Function({String code}) get copyWith =>
+      _copyWith;
 
   CreateProjectTransferRequestResponse _copyWith(
-    {Object? code = sdkOmittedValue}
-  ) => CreateProjectTransferRequestResponse(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-  );
+          {Object? code = sdkOmittedValue}) =>
+      CreateProjectTransferRequestResponse(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+      );
 
-  factory CreateProjectTransferRequestResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectTransferRequestResponse(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-  ), json);
+  factory CreateProjectTransferRequestResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectTransferRequestResponse(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-  };
+        'code': code,
+      };
 }
 
-class AcceptProjectTransferRequestRequestBodyPaidFeatures implements SdkJsonModel {
+class AcceptProjectTransferRequestRequestBodyPaidFeatures
+    implements SdkJsonModel {
   final int? concurrentBuilds;
   final bool? passwordProtection;
   final bool? previewDeploymentSuffix;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -333,36 +427,52 @@ class AcceptProjectTransferRequestRequestBodyPaidFeatures implements SdkJsonMode
     Object? concurrentBuilds = sdkOmittedValue,
     Object? passwordProtection = sdkOmittedValue,
     Object? previewDeploymentSuffix = sdkOmittedValue,
-  }) => AcceptProjectTransferRequestRequestBodyPaidFeatures(
-    concurrentBuilds: identical(concurrentBuilds, sdkOmittedValue) ? this.concurrentBuilds : concurrentBuilds as int?,
-    passwordProtection: identical(
-      passwordProtection,
-      sdkOmittedValue,
-    ) ? this.passwordProtection : passwordProtection as bool?,
-    previewDeploymentSuffix: identical(
-      previewDeploymentSuffix,
-      sdkOmittedValue,
-    ) ? this.previewDeploymentSuffix : previewDeploymentSuffix as bool?,
-    clear: clear,
-  );
+  }) =>
+      AcceptProjectTransferRequestRequestBodyPaidFeatures(
+        concurrentBuilds: identical(concurrentBuilds, sdkOmittedValue)
+            ? this.concurrentBuilds
+            : concurrentBuilds as int?,
+        passwordProtection: identical(
+          passwordProtection,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtection
+            : passwordProtection as bool?,
+        previewDeploymentSuffix: identical(
+          previewDeploymentSuffix,
+          sdkOmittedValue,
+        )
+            ? this.previewDeploymentSuffix
+            : previewDeploymentSuffix as bool?,
+        clear: clear,
+      );
 
-  factory AcceptProjectTransferRequestRequestBodyPaidFeatures.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AcceptProjectTransferRequestRequestBodyPaidFeatures(
-    concurrentBuilds: (json['concurrentBuilds'] as num?)?.toInt(),
-    passwordProtection: json['passwordProtection'] as bool?,
-    previewDeploymentSuffix: json['previewDeploymentSuffix'] as bool?,
-  ), json);
+  factory AcceptProjectTransferRequestRequestBodyPaidFeatures.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AcceptProjectTransferRequestRequestBodyPaidFeatures(
+            concurrentBuilds: (json['concurrentBuilds'] as num?)?.toInt(),
+            passwordProtection: json['passwordProtection'] as bool?,
+            previewDeploymentSuffix: json['previewDeploymentSuffix'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'concurrentBuilds', 'passwordProtection', 'previewDeploymentSuffix'}),
-    if (concurrentBuilds case final value?) 'concurrentBuilds': value,
-    if (passwordProtection case final value?) 'passwordProtection': value,
-    if (previewDeploymentSuffix case final value?) 'previewDeploymentSuffix': value,
-  };
+        ...sdkClearedFields(clear, const {
+          'concurrentBuilds',
+          'passwordProtection',
+          'previewDeploymentSuffix'
+        }),
+        if (concurrentBuilds case final value?) 'concurrentBuilds': value,
+        if (passwordProtection case final value?) 'passwordProtection': value,
+        if (previewDeploymentSuffix case final value?)
+          'previewDeploymentSuffix': value,
+      };
 }
 
-class AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue implements SdkJsonModel {
+class AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue
+    implements SdkJsonModel {
   final String eula;
   final String privacy;
   final Map<String, dynamic> additionalProperties;
@@ -370,8 +480,7 @@ class AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue implements Sd
   const AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue({
     required this.eula,
     required this.privacy,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue Function({
@@ -382,81 +491,104 @@ class AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue implements Sd
   AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue _copyWith({
     Object? eula = sdkOmittedValue,
     Object? privacy = sdkOmittedValue,
-  }) => AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue(
-    eula: identical(eula, sdkOmittedValue) ? this.eula : eula as String,
-    privacy: identical(privacy, sdkOmittedValue) ? this.privacy : privacy as String,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue(
+        eula: identical(eula, sdkOmittedValue) ? this.eula : eula as String,
+        privacy: identical(privacy, sdkOmittedValue)
+            ? this.privacy
+            : privacy as String,
+        additionalProperties: additionalProperties,
+      );
 
-  factory AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue(
-    eula: sdkRequired<String>(json['eula'] as String?, 'eula'),
-    privacy: sdkRequired<String>(json['privacy'] as String?, 'privacy'),
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'eula', 'privacy'}.contains(key)),
-  ), json);
+  factory AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue(
+            eula: sdkRequired<String>(json['eula'] as String?, 'eula'),
+            privacy: sdkRequired<String>(json['privacy'] as String?, 'privacy'),
+            additionalProperties: Map.of(json)
+              ..removeWhere(
+                  (key, _) => const <String>{'eula', 'privacy'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'eula': eula,
-    'privacy': privacy,
-  };
+        ...additionalProperties,
+        'eula': eula,
+        'privacy': privacy,
+      };
 }
 
 class AcceptProjectTransferRequestRequestBody implements SdkJsonModel {
   /// The desired name for the project
   final String? newProjectName;
   final AcceptProjectTransferRequestRequestBodyPaidFeatures? paidFeatures;
-  final Map<String, AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue>? acceptedPolicies;
+  final Map<String,
+          AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue>?
+      acceptedPolicies;
 
-  const AcceptProjectTransferRequestRequestBody({this.newProjectName, this.paidFeatures, this.acceptedPolicies});
+  const AcceptProjectTransferRequestRequestBody(
+      {this.newProjectName, this.paidFeatures, this.acceptedPolicies});
 
   AcceptProjectTransferRequestRequestBody Function({
     String? newProjectName,
     AcceptProjectTransferRequestRequestBodyPaidFeatures? paidFeatures,
-    Map<String, AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue>? acceptedPolicies,
+    Map<String, AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue>?
+        acceptedPolicies,
   }) get copyWith => _copyWith;
 
   AcceptProjectTransferRequestRequestBody _copyWith({
     Object? newProjectName = sdkOmittedValue,
     Object? paidFeatures = sdkOmittedValue,
     Object? acceptedPolicies = sdkOmittedValue,
-  }) => AcceptProjectTransferRequestRequestBody(
-    newProjectName: identical(newProjectName, sdkOmittedValue) ? this.newProjectName : newProjectName as String?,
-    paidFeatures: identical(
-      paidFeatures,
-      sdkOmittedValue,
-    ) ? this.paidFeatures : paidFeatures as AcceptProjectTransferRequestRequestBodyPaidFeatures?,
-    acceptedPolicies: identical(
-      acceptedPolicies,
-      sdkOmittedValue,
-    )
-      ? this.acceptedPolicies
-      : acceptedPolicies as Map<String, AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue>?,
-  );
+  }) =>
+      AcceptProjectTransferRequestRequestBody(
+        newProjectName: identical(newProjectName, sdkOmittedValue)
+            ? this.newProjectName
+            : newProjectName as String?,
+        paidFeatures: identical(
+          paidFeatures,
+          sdkOmittedValue,
+        )
+            ? this.paidFeatures
+            : paidFeatures
+                as AcceptProjectTransferRequestRequestBodyPaidFeatures?,
+        acceptedPolicies: identical(
+          acceptedPolicies,
+          sdkOmittedValue,
+        )
+            ? this.acceptedPolicies
+            : acceptedPolicies as Map<String,
+                AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue>?,
+      );
 
-  factory AcceptProjectTransferRequestRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AcceptProjectTransferRequestRequestBody(
-    newProjectName: json['newProjectName'] as String?,
-    paidFeatures: json['paidFeatures'] != null ? AcceptProjectTransferRequestRequestBodyPaidFeatures.fromJson(
-      json['paidFeatures'] as Map<String, dynamic>
-    ) : null,
-    acceptedPolicies: json['acceptedPolicies'] == null
-      ? null
-      : Map<String, dynamic>.from(json['acceptedPolicies'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-  ), json);
+  factory AcceptProjectTransferRequestRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AcceptProjectTransferRequestRequestBody(
+            newProjectName: json['newProjectName'] as String?,
+            paidFeatures: json['paidFeatures'] != null
+                ? AcceptProjectTransferRequestRequestBodyPaidFeatures.fromJson(
+                    json['paidFeatures'] as Map<String, dynamic>)
+                : null,
+            acceptedPolicies: json['acceptedPolicies'] == null
+                ? null
+                : Map<String, dynamic>.from(json['acceptedPolicies'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          AcceptProjectTransferRequestRequestBodyAcceptedPoliciesValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (newProjectName case final value?) 'newProjectName': value,
-    if (paidFeatures case final value?) 'paidFeatures': value.toJson(),
-    if (acceptedPolicies case final value?) 'acceptedPolicies': value.map(
-      (key, value) => MapEntry(key, value.toJson())
-    ),
-  };
+        if (newProjectName case final value?) 'newProjectName': value,
+        if (paidFeatures case final value?) 'paidFeatures': value.toJson(),
+        if (acceptedPolicies case final value?)
+          'acceptedPolicies':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }

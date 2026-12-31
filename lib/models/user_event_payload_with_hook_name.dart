@@ -8,10 +8,13 @@ part of 'user.dart';
 class UserEventPayloadWithHookName implements SdkJsonModel {
   /// Required `string` value serialized in the `hookName` wire field.
   final String hookName;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
+
   /// Required `string` value serialized in the `ref` wire field.
   final String ref;
 
@@ -34,38 +37,53 @@ class UserEventPayloadWithHookName implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
-  }) => UserEventPayloadWithHookName(
-    hookName: identical(hookName, sdkOmittedValue) ? this.hookName : hookName as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-  );
+  }) =>
+      UserEventPayloadWithHookName(
+        hookName: identical(hookName, sdkOmittedValue)
+            ? this.hookName
+            : hookName as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+      );
 
   factory UserEventPayloadWithHookName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithHookName(
-    hookName: sdkRequired<String>(json['hookName'] as String?, 'hookName'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithHookName(
+            hookName:
+                sdkRequired<String>(json['hookName'] as String?, 'hookName'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'hookName': hookName,
-    'projectId': projectId,
-    'projectName': projectName,
-    'ref': ref,
-  };
+        'hookName': hookName,
+        'projectId': projectId,
+        'projectName': projectName,
+        'ref': ref,
+      };
 }
 
 /// Required object value serialized in the `deployHook` wire field.
 class UserEventPayloadWithObjectJobJobDeployHook implements SdkJsonModel {
   /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Required `string` value serialized in the `ref` wire field.
   final String ref;
 
@@ -88,38 +106,47 @@ class UserEventPayloadWithObjectJobJobDeployHook implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectJobJobDeployHook(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-  );
+  }) =>
+      UserEventPayloadWithObjectJobJobDeployHook(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+      );
 
-  factory UserEventPayloadWithObjectJobJobDeployHook.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectJobJobDeployHook(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-  ), json);
+  factory UserEventPayloadWithObjectJobJobDeployHook.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectJobJobDeployHook(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'id': id,
-    'name': name,
-    'ref': ref,
-  };
+        'createdAt': createdAt,
+        'id': id,
+        'name': name,
+        'ref': ref,
+      };
 }
 
 /// Required object value serialized in the `job` wire field.
 class UserEventPayloadWithObjectJobJob implements SdkJsonModel {
   /// Required object value serialized in the `deployHook` wire field.
   final UserEventPayloadWithObjectJobJobDeployHook deployHook;
+
   /// Required `string` value serialized in the `state` wire field.
   final String state;
 
-  const UserEventPayloadWithObjectJobJob({required this.deployHook, required this.state});
+  const UserEventPayloadWithObjectJobJob(
+      {required this.deployHook, required this.state});
 
   UserEventPayloadWithObjectJobJob Function({
     UserEventPayloadWithObjectJobJobDeployHook deployHook,
@@ -129,30 +156,37 @@ class UserEventPayloadWithObjectJobJob implements SdkJsonModel {
   UserEventPayloadWithObjectJobJob _copyWith({
     Object? deployHook = sdkOmittedValue,
     Object? state = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectJobJob(
-    deployHook: identical(
-      deployHook,
-      sdkOmittedValue,
-    ) ? this.deployHook : deployHook as UserEventPayloadWithObjectJobJobDeployHook,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String,
-  );
+  }) =>
+      UserEventPayloadWithObjectJobJob(
+        deployHook: identical(
+          deployHook,
+          sdkOmittedValue,
+        )
+            ? this.deployHook
+            : deployHook as UserEventPayloadWithObjectJobJobDeployHook,
+        state: identical(state, sdkOmittedValue) ? this.state : state as String,
+      );
 
-  factory UserEventPayloadWithObjectJobJob.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectJobJob(
-    deployHook: sdkRequired<UserEventPayloadWithObjectJobJobDeployHook>(
-      json['deployHook'] != null ? UserEventPayloadWithObjectJobJobDeployHook.fromJson(
-        json['deployHook'] as Map<String, dynamic>
-      ) : null,
-      'deployHook',
-    ),
-    state: sdkRequired<String>(json['state'] as String?, 'state'),
-  ), json);
+  factory UserEventPayloadWithObjectJobJob.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectJobJob(
+            deployHook: sdkRequired<UserEventPayloadWithObjectJobJobDeployHook>(
+              json['deployHook'] != null
+                  ? UserEventPayloadWithObjectJobJobDeployHook.fromJson(
+                      json['deployHook'] as Map<String, dynamic>)
+                  : null,
+              'deployHook',
+            ),
+            state: sdkRequired<String>(json['state'] as String?, 'state'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deployHook': deployHook.toJson(),
-    'state': state,
-  };
+        'deployHook': deployHook.toJson(),
+        'state': state,
+      };
 }
 
 /// Required object value serialized in the `project` wire field.
@@ -162,33 +196,39 @@ class UserEventPayloadWithObjectJobProject implements SdkJsonModel {
 
   const UserEventPayloadWithObjectJobProject({required this.name});
 
-  UserEventPayloadWithObjectJobProject Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithObjectJobProject Function({String name}) get copyWith =>
+      _copyWith;
 
   UserEventPayloadWithObjectJobProject _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectJobProject(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithObjectJobProject(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithObjectJobProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectJobProject(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithObjectJobProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectJobProject(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithObjectJob implements SdkJsonModel {
   /// Required object value serialized in the `job` wire field.
   final UserEventPayloadWithObjectJobJob job;
+
   /// Required object value serialized in the `project` wire field.
   final UserEventPayloadWithObjectJobProject project;
 
-  const UserEventPayloadWithObjectJob({required this.job, required this.project});
+  const UserEventPayloadWithObjectJob(
+      {required this.job, required this.project});
 
   UserEventPayloadWithObjectJob Function({
     UserEventPayloadWithObjectJobJob job,
@@ -198,40 +238,54 @@ class UserEventPayloadWithObjectJob implements SdkJsonModel {
   UserEventPayloadWithObjectJob _copyWith({
     Object? job = sdkOmittedValue,
     Object? project = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectJob(
-    job: identical(job, sdkOmittedValue) ? this.job : job as UserEventPayloadWithObjectJobJob,
-    project: identical(project, sdkOmittedValue) ? this.project : project as UserEventPayloadWithObjectJobProject,
-  );
+  }) =>
+      UserEventPayloadWithObjectJob(
+        job: identical(job, sdkOmittedValue)
+            ? this.job
+            : job as UserEventPayloadWithObjectJobJob,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as UserEventPayloadWithObjectJobProject,
+      );
 
   factory UserEventPayloadWithObjectJob.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectJob(
-    job: sdkRequired<UserEventPayloadWithObjectJobJob>(
-      json['job'] != null ? UserEventPayloadWithObjectJobJob.fromJson(json['job'] as Map<String, dynamic>) : null,
-      'job',
-    ),
-    project: sdkRequired<UserEventPayloadWithObjectJobProject>(
-      json['project'] != null
-        ? UserEventPayloadWithObjectJobProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectJob(
+            job: sdkRequired<UserEventPayloadWithObjectJobJob>(
+              json['job'] != null
+                  ? UserEventPayloadWithObjectJobJob.fromJson(
+                      json['job'] as Map<String, dynamic>)
+                  : null,
+              'job',
+            ),
+            project: sdkRequired<UserEventPayloadWithObjectJobProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithObjectJobProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'job': job.toJson(),
-    'project': project.toJson(),
-  };
+        'job': job.toJson(),
+        'project': project.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithCheckIdWithoutNext implements SdkJsonModel {
   /// Required `string` value serialized in the `checkId` wire field.
   final String checkId;
+
   /// Required `string` value serialized in the `checkName` wire field.
   final String checkName;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -254,28 +308,43 @@ class UserEventPayloadWithCheckIdWithoutNext implements SdkJsonModel {
     Object? checkName = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithCheckIdWithoutNext(
-    checkId: identical(checkId, sdkOmittedValue) ? this.checkId : checkId as String,
-    checkName: identical(checkName, sdkOmittedValue) ? this.checkName : checkName as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithCheckIdWithoutNext(
+        checkId: identical(checkId, sdkOmittedValue)
+            ? this.checkId
+            : checkId as String,
+        checkName: identical(checkName, sdkOmittedValue)
+            ? this.checkName
+            : checkName as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithCheckIdWithoutNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCheckIdWithoutNext(
-    checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
-    checkName: sdkRequired<String>(json['checkName'] as String?, 'checkName'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithCheckIdWithoutNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCheckIdWithoutNext(
+            checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
+            checkName:
+                sdkRequired<String>(json['checkName'] as String?, 'checkName'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'checkId': checkId,
-    'checkName': checkName,
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'checkId': checkId,
+        'checkName': checkName,
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// Optional object value serialized in the `deployment` wire field.
@@ -283,15 +352,21 @@ class UserEventPayloadExternalTokenDeployment implements SdkJsonModel {
   /// A narrowed subset of the deployment's `readyStateReasonInternal` — only values in the public allowlist are
   /// permitted here. Callers should run their raw reason through `toAllowListedReadyStateReasonInternal` from
   /// `@api/events` before assigning. This keeps abuse / moderation / admin reasons out of the public activity log.
-  final UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal? allowListedReadyStateReasonInternal;
+  final UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal?
+      allowListedReadyStateReasonInternal;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required object value serialized in the `meta` wire field.
   final Map<String, String> meta;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Optional `string` value serialized in the `readyState` wire field.
   final String? readyState;
+
   /// Required `string` value serialized in the `url` wire field.
   final String url;
 
@@ -305,7 +380,8 @@ class UserEventPayloadExternalTokenDeployment implements SdkJsonModel {
   });
 
   UserEventPayloadExternalTokenDeployment Function({
-    UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal? allowListedReadyStateReasonInternal,
+    UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal?
+        allowListedReadyStateReasonInternal,
     String id,
     Map<String, String> meta,
     String name,
@@ -320,45 +396,59 @@ class UserEventPayloadExternalTokenDeployment implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? readyState = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadExternalTokenDeployment(
-    allowListedReadyStateReasonInternal: identical(
-      allowListedReadyStateReasonInternal,
-      sdkOmittedValue,
-    )
-      ? this.allowListedReadyStateReasonInternal
-      : allowListedReadyStateReasonInternal as UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    readyState: identical(readyState, sdkOmittedValue) ? this.readyState : readyState as String?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadExternalTokenDeployment(
+        allowListedReadyStateReasonInternal: identical(
+          allowListedReadyStateReasonInternal,
+          sdkOmittedValue,
+        )
+            ? this.allowListedReadyStateReasonInternal
+            : allowListedReadyStateReasonInternal
+                as UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        readyState: identical(readyState, sdkOmittedValue)
+            ? this.readyState
+            : readyState as String?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory UserEventPayloadExternalTokenDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadExternalTokenDeployment(
-    allowListedReadyStateReasonInternal: json['allowListedReadyStateReasonInternal'] != null
-      ? UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal.fromJson(
-      json['allowListedReadyStateReasonInternal'] as String
-    ) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: sdkRequired<Map<String, String>>(
-      json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'meta',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    readyState: json['readyState'] as String?,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory UserEventPayloadExternalTokenDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadExternalTokenDeployment(
+            allowListedReadyStateReasonInternal: json[
+                        'allowListedReadyStateReasonInternal'] !=
+                    null
+                ? UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal
+                    .fromJson(
+                        json['allowListedReadyStateReasonInternal'] as String)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: sdkRequired<Map<String, String>>(
+              json['meta'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['meta'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'meta',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            readyState: json['readyState'] as String?,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (allowListedReadyStateReasonInternal case final value?) 'allowListedReadyStateReasonInternal': value.toJson(),
-    'id': id,
-    'meta': meta,
-    'name': name,
-    if (readyState case final value?) 'readyState': value,
-    'url': url,
-  };
+        if (allowListedReadyStateReasonInternal case final value?)
+          'allowListedReadyStateReasonInternal': value.toJson(),
+        'id': id,
+        'meta': meta,
+        'name': name,
+        if (readyState case final value?) 'readyState': value,
+        'url': url,
+      };
 }

@@ -15,22 +15,22 @@ import '../types.dart';
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetConfigurableLogDrainResponse>
-    getConfigurableLogDrain(ClientConfig config,
-        {required String id,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetConfigurableLogDrainResponse> getConfigurableLogDrain(
+    ClientConfig config,
+    {required String id,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetConfigurableLogDrainResponse>(
           'GET', '/v1/log-drains/${SdkUtils.pathSegment('id', id)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getConfigurableLogDrain',
-          fromJsonRaw: (value) => GetConfigurableLogDrainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetConfigurableLogDrainResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a configurable log drain owned by the authenticated team. Call this deprecated operation with a team
 /// AccessToken; integration OAuth2 clients are not allowed.
@@ -54,7 +54,6 @@ Future<void> deleteConfigurableLogDrain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists log drains owned by the authenticated account. Use `projectId` or `projectIdOrName` to scope the list to a
 /// project, and `includeMetadata` to control whether project metadata is included; this deprecated operation requires
@@ -92,7 +91,6 @@ Future<ListLogDrainsResponse> listLogDrains(ClientConfig config,
       .data;
 }
 
-
 /// Creates a configurable log drain for the authenticated team. Supply `deliveryFormat`, `url`, and `sources`; use the
 /// remaining fields to select projects, environments, headers, and sampling behavior. Call this deprecated operation
 /// with a team AccessToken, not an integration OAuth2 client.
@@ -110,7 +108,8 @@ Future<ListLogDrainsResponse> listLogDrains(ClientConfig config,
 ///   percentage rate between 0 and 100. With max 2 decimal points
 /// [name] The custom name of this log drain.
 Future<Map<String, dynamic>> createConfigurableLogDrain(ClientConfig config,
-    {required CreateConfigurableLogDrainRequestBodyDeliveryFormat deliveryFormat,
+    {required CreateConfigurableLogDrainRequestBodyDeliveryFormat
+        deliveryFormat,
     required String url,
     required List<CreateConfigurableLogDrainRequestBodySourcesItem> sources,
     String? teamId,
@@ -132,7 +131,8 @@ Future<Map<String, dynamic>> createConfigurableLogDrain(ClientConfig config,
     validateItems('environments', environments, min: 1);
   }
   if (samplingRate != null) {
-    validateRange('samplingRate', samplingRate, min: 0.01, max: 1, multipleOf: 0.01);
+    validateRange('samplingRate', samplingRate,
+        min: 0.01, max: 1, multipleOf: 0.01);
   }
 
   return (await sdkRequest<Map<String, dynamic>>('POST', '/v1/log-drains',
@@ -155,7 +155,6 @@ Future<Map<String, dynamic>> createConfigurableLogDrain(ClientConfig config,
       .data;
 }
 
-
 /// Lists integration log drains defined for the authenticated user or team. When you use an OAuth2 token, the results
 /// are limited to log drains created by the authenticated integration. Use `teamId` or `slug` to scope the request to a
 /// team.
@@ -165,20 +164,23 @@ Future<Map<String, dynamic>> createConfigurableLogDrain(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<List<GetIntegrationLogDrainsResponseItem>> getIntegrationLogDrains(ClientConfig config,
-    {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+Future<List<GetIntegrationLogDrainsResponseItem>> getIntegrationLogDrains(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<List<GetIntegrationLogDrainsResponseItem>>(
           'GET', '/v2/integrations/log-drains',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getIntegrationLogDrains',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => GetIntegrationLogDrainsResponseItem.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => GetIntegrationLogDrainsResponseItem.fromJson(
+                  item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates an integration log drain for delivering logs to a destination URL. Use an OAuth2 client token because log
 /// drains created through this operation are tied to integrations. Provide `name` and `url`; you can also configure
@@ -241,11 +243,11 @@ Future<CreateLogDrainResponse> createLogDrain(ClientConfig config,
             'environments': SdkUtils.optional(environments)
           },
           operationId: 'createLogDrain',
-          fromJsonRaw: (value) => CreateLogDrainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateLogDrainResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an integration log drain by its identifier. When using an OAuth2 token, you can delete only a log drain
 /// owned by the authenticated integration. Use `teamId` or `slug` to make the request on behalf of a team.

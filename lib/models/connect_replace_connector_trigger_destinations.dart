@@ -12,75 +12,95 @@ class ConnectReplaceTriggerDestinationsRequest implements SdkJsonModel {
 
   const ConnectReplaceTriggerDestinationsRequest({required this.destinations});
 
-  ConnectReplaceTriggerDestinationsRequest Function({
-    List<ConnectTriggerDestinationInput> destinations
-  }) get copyWith => _copyWith;
+  ConnectReplaceTriggerDestinationsRequest Function(
+          {List<ConnectTriggerDestinationInput> destinations})
+      get copyWith => _copyWith;
 
   ConnectReplaceTriggerDestinationsRequest _copyWith(
-    {Object? destinations = sdkOmittedValue}
-  ) => ConnectReplaceTriggerDestinationsRequest(
-    destinations: identical(
-      destinations,
-      sdkOmittedValue,
-    ) ? this.destinations : destinations as List<ConnectTriggerDestinationInput>,
-  );
+          {Object? destinations = sdkOmittedValue}) =>
+      ConnectReplaceTriggerDestinationsRequest(
+        destinations: identical(
+          destinations,
+          sdkOmittedValue,
+        )
+            ? this.destinations
+            : destinations as List<ConnectTriggerDestinationInput>,
+      );
 
-  factory ConnectReplaceTriggerDestinationsRequest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectReplaceTriggerDestinationsRequest(
-    destinations: sdkRequired<List<ConnectTriggerDestinationInput>>(
-      (json['destinations'] as List?)?.map((e) => ConnectTriggerDestinationInput.fromJson(e)).toList(),
-      'destinations',
-    ),
-  ), json);
+  factory ConnectReplaceTriggerDestinationsRequest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectReplaceTriggerDestinationsRequest(
+            destinations: sdkRequired<List<ConnectTriggerDestinationInput>>(
+              (json['destinations'] as List?)
+                  ?.map((e) => ConnectTriggerDestinationInput.fromJson(e))
+                  .toList(),
+              'destinations',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'destinations': destinations.map((item) => item.toJson()).toList(),
-  };
+        'destinations': destinations.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Required object value serialized in the `destinations[]` wire field.
 class ConnectTriggerDestinationInputDefaultDeployment implements SdkJsonModel {
   /// Project that receives matching trigger requests.
   final String projectId;
+
   /// Route path on the linked project that receives forwarded trigger requests.
   final String? path;
 
-  const ConnectTriggerDestinationInputDefaultDeployment({required this.projectId, this.path});
+  const ConnectTriggerDestinationInputDefaultDeployment(
+      {required this.projectId, this.path});
 
-  ConnectTriggerDestinationInputDefaultDeployment Function({String projectId, String? path}) get copyWith => _copyWith;
+  ConnectTriggerDestinationInputDefaultDeployment Function(
+      {String projectId, String? path}) get copyWith => _copyWith;
 
   ConnectTriggerDestinationInputDefaultDeployment _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? path = sdkOmittedValue,
-  }) => ConnectTriggerDestinationInputDefaultDeployment(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-  );
+  }) =>
+      ConnectTriggerDestinationInputDefaultDeployment(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+      );
 
-  factory ConnectTriggerDestinationInputDefaultDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectTriggerDestinationInputDefaultDeployment(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    path: json['path'] as String?,
-  ), json);
+  factory ConnectTriggerDestinationInputDefaultDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectTriggerDestinationInputDefaultDeployment(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            path: json['path'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    if (path case final value?) 'path': value,
-  };
+        'projectId': projectId,
+        if (path case final value?) 'path': value,
+      };
 }
 
 /// Required object value serialized in the `destinations[]` wire field.
 class ConnectTriggerDestinationInputBranch implements SdkJsonModel {
   /// Project that receives matching trigger requests.
   final String projectId;
+
   /// Git branch used to select a preview deployment.
   final String branch;
+
   /// Route path on the linked project that receives forwarded trigger requests.
   final String? path;
 
-  const ConnectTriggerDestinationInputBranch({required this.projectId, required this.branch, this.path});
+  const ConnectTriggerDestinationInputBranch(
+      {required this.projectId, required this.branch, this.path});
 
   ConnectTriggerDestinationInputBranch Function({
     String projectId,
@@ -92,33 +112,43 @@ class ConnectTriggerDestinationInputBranch implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? branch = sdkOmittedValue,
     Object? path = sdkOmittedValue,
-  }) => ConnectTriggerDestinationInputBranch(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    branch: identical(branch, sdkOmittedValue) ? this.branch : branch as String,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-  );
+  }) =>
+      ConnectTriggerDestinationInputBranch(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        branch:
+            identical(branch, sdkOmittedValue) ? this.branch : branch as String,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+      );
 
-  factory ConnectTriggerDestinationInputBranch.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectTriggerDestinationInputBranch(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    branch: sdkRequired<String>(json['branch'] as String?, 'branch'),
-    path: json['path'] as String?,
-  ), json);
+  factory ConnectTriggerDestinationInputBranch.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectTriggerDestinationInputBranch(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            branch: sdkRequired<String>(json['branch'] as String?, 'branch'),
+            path: json['path'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'branch': branch,
-    if (path case final value?) 'path': value,
-  };
+        'projectId': projectId,
+        'branch': branch,
+        if (path case final value?) 'path': value,
+      };
 }
 
 /// Required object value serialized in the `destinations[]` wire field.
 class ConnectTriggerDestinationInputCustomEnvironment implements SdkJsonModel {
   /// Project that receives matching trigger requests.
   final String projectId;
+
   /// Stable custom environment ID that belongs to the destination project.
   final String customEnvironmentId;
+
   /// Route path on the linked project that receives forwarded trigger requests.
   final String? path;
 
@@ -138,28 +168,38 @@ class ConnectTriggerDestinationInputCustomEnvironment implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? customEnvironmentId = sdkOmittedValue,
     Object? path = sdkOmittedValue,
-  }) => ConnectTriggerDestinationInputCustomEnvironment(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-  );
+  }) =>
+      ConnectTriggerDestinationInputCustomEnvironment(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+      );
 
-  factory ConnectTriggerDestinationInputCustomEnvironment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectTriggerDestinationInputCustomEnvironment(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    customEnvironmentId: sdkRequired<String>(json['customEnvironmentId'] as String?, 'customEnvironmentId'),
-    path: json['path'] as String?,
-  ), json);
+  factory ConnectTriggerDestinationInputCustomEnvironment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectTriggerDestinationInputCustomEnvironment(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            customEnvironmentId: sdkRequired<String>(
+                json['customEnvironmentId'] as String?, 'customEnvironmentId'),
+            path: json['path'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'customEnvironmentId': customEnvironmentId,
-    if (path case final value?) 'path': value,
-  };
+        'projectId': projectId,
+        'customEnvironmentId': customEnvironmentId,
+        if (path case final value?) 'path': value,
+      };
 }
 
 sealed class ConnectTriggerDestinationInput extends SdkUnion {
@@ -167,17 +207,21 @@ sealed class ConnectTriggerDestinationInput extends SdkUnion {
   factory ConnectTriggerDestinationInput.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = ConnectTriggerDestinationInputDefaultDeployment.fromJson(json);
+        final value =
+            ConnectTriggerDestinationInputDefaultDeployment.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return ConnectTriggerDestinationInputDefaultDeploymentModel(value);
         }
       } catch (_) {}
       try {
         final value = ConnectTriggerDestinationInputBranch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectTriggerDestinationInputBranchModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectTriggerDestinationInputBranchModel(value);
+        }
       } catch (_) {}
       try {
-        final value = ConnectTriggerDestinationInputCustomEnvironment.fromJson(json);
+        final value =
+            ConnectTriggerDestinationInputCustomEnvironment.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return ConnectTriggerDestinationInputCustomEnvironmentModel(value);
         }
@@ -185,37 +229,44 @@ sealed class ConnectTriggerDestinationInput extends SdkUnion {
     }
     try {
       return ConnectTriggerDestinationInputDefaultDeploymentModel(
-        ConnectTriggerDestinationInputDefaultDeployment.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectTriggerDestinationInputDefaultDeployment.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectTriggerDestinationInputBranchModel(
-        ConnectTriggerDestinationInputBranch.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectTriggerDestinationInputBranch.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectTriggerDestinationInputCustomEnvironmentModel(
-        ConnectTriggerDestinationInputCustomEnvironment.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectTriggerDestinationInputCustomEnvironment.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for ConnectTriggerDestinationInput");
+    throw FormatException(
+        "No variant matched for ConnectTriggerDestinationInput");
   }
 }
 
-final class ConnectTriggerDestinationInputDefaultDeploymentModel extends ConnectTriggerDestinationInput {
+final class ConnectTriggerDestinationInputDefaultDeploymentModel
+    extends ConnectTriggerDestinationInput {
   final ConnectTriggerDestinationInputDefaultDeployment value;
   const ConnectTriggerDestinationInputDefaultDeploymentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectTriggerDestinationInputBranchModel extends ConnectTriggerDestinationInput {
+final class ConnectTriggerDestinationInputBranchModel
+    extends ConnectTriggerDestinationInput {
   final ConnectTriggerDestinationInputBranch value;
   const ConnectTriggerDestinationInputBranchModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectTriggerDestinationInputCustomEnvironmentModel extends ConnectTriggerDestinationInput {
+final class ConnectTriggerDestinationInputCustomEnvironmentModel
+    extends ConnectTriggerDestinationInput {
   final ConnectTriggerDestinationInputCustomEnvironment value;
   const ConnectTriggerDestinationInputCustomEnvironmentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

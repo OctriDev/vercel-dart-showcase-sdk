@@ -4,31 +4,38 @@
 part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
-sealed class CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule();
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule.fromJson(Object? json) {
-    if (json is String) { return CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleString(json); }
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleString(
+          json);
+    }
     if (json is List) {
       return CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule");
   }
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleString
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule {
   final String value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleList
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesSchedule {
   final List<String> value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleList(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesScheduleList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

@@ -7,25 +7,32 @@ part of 'projects_get.dart';
 sealed class GetProjectsResponseTargetsValueAliasAssigned extends SdkUnion {
   const GetProjectsResponseTargetsValueAliasAssigned();
   factory GetProjectsResponseTargetsValueAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return GetProjectsResponseTargetsValueAliasAssignedDouble(json.toDouble()); }
+    if (json is num) {
+      return GetProjectsResponseTargetsValueAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return GetProjectsResponseTargetsValueAliasAssignedPresetModel(
-        GetProjectsResponseTargetsValueAliasAssignedPreset.fromJson(json as bool)
-      );
+          GetProjectsResponseTargetsValueAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for GetProjectsResponseTargetsValueAliasAssigned");
+    throw FormatException(
+        "No variant matched for GetProjectsResponseTargetsValueAliasAssigned");
   }
 }
 
-final class GetProjectsResponseTargetsValueAliasAssignedDouble extends GetProjectsResponseTargetsValueAliasAssigned {
+final class GetProjectsResponseTargetsValueAliasAssignedDouble
+    extends GetProjectsResponseTargetsValueAliasAssigned {
   final double value;
   const GetProjectsResponseTargetsValueAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetProjectsResponseTargetsValueAliasAssignedPresetModel
-  extends GetProjectsResponseTargetsValueAliasAssigned {
+    extends GetProjectsResponseTargetsValueAliasAssigned {
   final GetProjectsResponseTargetsValueAliasAssignedPreset value;
   const GetProjectsResponseTargetsValueAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

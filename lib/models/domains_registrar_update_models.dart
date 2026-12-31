@@ -16,63 +16,74 @@ sealed class UpdateDomainAutoRenewBadRequestError extends SdkUnion {
       } catch (_) {}
       try {
         final value = DomainNotRenewable.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainAutoRenewBadRequestErrorNotRenewable(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDomainAutoRenewBadRequestErrorNotRenewable(value);
+        }
       } catch (_) {}
       try {
         final value = DomainNotRegistered.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainAutoRenewBadRequestErrorNotRegistered(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDomainAutoRenewBadRequestErrorNotRegistered(value);
+        }
       } catch (_) {}
       try {
         final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainAutoRenewBadRequestErrorHttpApiDecode(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateDomainAutoRenewBadRequestErrorHttpApiDecode(value);
+        }
       } catch (_) {}
     }
     try {
       return UpdateDomainAutoRenewBadRequestErrorAlreadyRenewing(
-        DomainAlreadyRenewing.fromJson(json as Map<String, dynamic>)
-      );
+          DomainAlreadyRenewing.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDomainAutoRenewBadRequestErrorNotRenewable(
-        DomainNotRenewable.fromJson(json as Map<String, dynamic>)
-      );
+          DomainNotRenewable.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDomainAutoRenewBadRequestErrorNotRegistered(
-        DomainNotRegistered.fromJson(json as Map<String, dynamic>)
-      );
+          DomainNotRegistered.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDomainAutoRenewBadRequestErrorHttpApiDecode(
-        HttpApiDecodeError.fromJson(json as Map<String, dynamic>)
-      );
+          HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateDomainAutoRenewBadRequestError");
+    throw FormatException(
+        "No variant matched for UpdateDomainAutoRenewBadRequestError");
   }
 }
 
-final class UpdateDomainAutoRenewBadRequestErrorAlreadyRenewing extends UpdateDomainAutoRenewBadRequestError {
+final class UpdateDomainAutoRenewBadRequestErrorAlreadyRenewing
+    extends UpdateDomainAutoRenewBadRequestError {
   final DomainAlreadyRenewing value;
   const UpdateDomainAutoRenewBadRequestErrorAlreadyRenewing(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDomainAutoRenewBadRequestErrorNotRenewable extends UpdateDomainAutoRenewBadRequestError {
+final class UpdateDomainAutoRenewBadRequestErrorNotRenewable
+    extends UpdateDomainAutoRenewBadRequestError {
   final DomainNotRenewable value;
   const UpdateDomainAutoRenewBadRequestErrorNotRenewable(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDomainAutoRenewBadRequestErrorNotRegistered extends UpdateDomainAutoRenewBadRequestError {
+final class UpdateDomainAutoRenewBadRequestErrorNotRegistered
+    extends UpdateDomainAutoRenewBadRequestError {
   final DomainNotRegistered value;
   const UpdateDomainAutoRenewBadRequestErrorNotRegistered(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDomainAutoRenewBadRequestErrorHttpApiDecode extends UpdateDomainAutoRenewBadRequestError {
+final class UpdateDomainAutoRenewBadRequestErrorHttpApiDecode
+    extends UpdateDomainAutoRenewBadRequestError {
   final HttpApiDecodeError value;
   const UpdateDomainAutoRenewBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class UpdateDomainAutoRenewPermissionDeniedError extends SdkUnion {
@@ -88,49 +99,58 @@ sealed class UpdateDomainAutoRenewPermissionDeniedError extends SdkUnion {
       try {
         final value = NotAuthorizedForScope.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDomainAutoRenewPermissionDeniedErrorNotAuthorizedForScope(value);
+          return UpdateDomainAutoRenewPermissionDeniedErrorNotAuthorizedForScope(
+              value);
         }
       } catch (_) {}
     }
     try {
-      return UpdateDomainAutoRenewPermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
+      return UpdateDomainAutoRenewPermissionDeniedErrorForbidden(
+          Forbidden.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDomainAutoRenewPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
+          NotAuthorizedForScope.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownUpdateDomainAutoRenewPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for UpdateDomainAutoRenewPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for UpdateDomainAutoRenewPermissionDeniedError");
   }
 }
 
-final class UpdateDomainAutoRenewPermissionDeniedErrorForbidden extends UpdateDomainAutoRenewPermissionDeniedError {
+final class UpdateDomainAutoRenewPermissionDeniedErrorForbidden
+    extends UpdateDomainAutoRenewPermissionDeniedError {
   final Forbidden value;
   const UpdateDomainAutoRenewPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDomainAutoRenewPermissionDeniedErrorNotAuthorizedForScope
-  extends UpdateDomainAutoRenewPermissionDeniedError {
+    extends UpdateDomainAutoRenewPermissionDeniedError {
   final NotAuthorizedForScope value;
-  const UpdateDomainAutoRenewPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateDomainAutoRenewPermissionDeniedErrorNotAuthorizedForScope(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [UpdateDomainAutoRenewPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownUpdateDomainAutoRenewPermissionDeniedError extends UpdateDomainAutoRenewPermissionDeniedError {
+final class UnknownUpdateDomainAutoRenewPermissionDeniedError
+    extends UpdateDomainAutoRenewPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownUpdateDomainAutoRenewPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }
 
 sealed class UpdateDomainNameserversBadRequestError extends SdkUnion {
@@ -152,28 +172,31 @@ sealed class UpdateDomainNameserversBadRequestError extends SdkUnion {
     }
     try {
       return UpdateDomainNameserversBadRequestErrorNotRegistered(
-        DomainNotRegistered.fromJson(json as Map<String, dynamic>)
-      );
+          DomainNotRegistered.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDomainNameserversBadRequestErrorHttpApiDecode(
-        HttpApiDecodeError.fromJson(json as Map<String, dynamic>)
-      );
+          HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateDomainNameserversBadRequestError");
+    throw FormatException(
+        "No variant matched for UpdateDomainNameserversBadRequestError");
   }
 }
 
-final class UpdateDomainNameserversBadRequestErrorNotRegistered extends UpdateDomainNameserversBadRequestError {
+final class UpdateDomainNameserversBadRequestErrorNotRegistered
+    extends UpdateDomainNameserversBadRequestError {
   final DomainNotRegistered value;
   const UpdateDomainNameserversBadRequestErrorNotRegistered(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDomainNameserversBadRequestErrorHttpApiDecode extends UpdateDomainNameserversBadRequestError {
+final class UpdateDomainNameserversBadRequestErrorHttpApiDecode
+    extends UpdateDomainNameserversBadRequestError {
   final HttpApiDecodeError value;
   const UpdateDomainNameserversBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class UpdateDomainNameserversPermissionDeniedError extends SdkUnion {
@@ -189,47 +212,56 @@ sealed class UpdateDomainNameserversPermissionDeniedError extends SdkUnion {
       try {
         final value = NotAuthorizedForScope.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDomainNameserversPermissionDeniedErrorNotAuthorizedForScope(value);
+          return UpdateDomainNameserversPermissionDeniedErrorNotAuthorizedForScope(
+              value);
         }
       } catch (_) {}
     }
     try {
-      return UpdateDomainNameserversPermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
+      return UpdateDomainNameserversPermissionDeniedErrorForbidden(
+          Forbidden.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateDomainNameserversPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
+          NotAuthorizedForScope.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownUpdateDomainNameserversPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for UpdateDomainNameserversPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for UpdateDomainNameserversPermissionDeniedError");
   }
 }
 
-final class UpdateDomainNameserversPermissionDeniedErrorForbidden extends UpdateDomainNameserversPermissionDeniedError {
+final class UpdateDomainNameserversPermissionDeniedErrorForbidden
+    extends UpdateDomainNameserversPermissionDeniedError {
   final Forbidden value;
   const UpdateDomainNameserversPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDomainNameserversPermissionDeniedErrorNotAuthorizedForScope
-  extends UpdateDomainNameserversPermissionDeniedError {
+    extends UpdateDomainNameserversPermissionDeniedError {
   final NotAuthorizedForScope value;
-  const UpdateDomainNameserversPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateDomainNameserversPermissionDeniedErrorNotAuthorizedForScope(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [UpdateDomainNameserversPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownUpdateDomainNameserversPermissionDeniedError extends UpdateDomainNameserversPermissionDeniedError {
+final class UnknownUpdateDomainNameserversPermissionDeniedError
+    extends UpdateDomainNameserversPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownUpdateDomainNameserversPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

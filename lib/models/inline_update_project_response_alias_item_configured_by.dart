@@ -5,13 +5,12 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateProjectResponseAliasItemConfiguredBy {
-
   final String value;
 
   const UpdateProjectResponseAliasItemConfiguredBy._(this.value);
 
   factory UpdateProjectResponseAliasItemConfiguredBy.fromJson(String value) =>
-    UpdateProjectResponseAliasItemConfiguredBy._(value);
+      UpdateProjectResponseAliasItemConfiguredBy._(value);
 
   static const a = UpdateProjectResponseAliasItemConfiguredBy._('A');
   static const cname = UpdateProjectResponseAliasItemConfiguredBy._('CNAME');
@@ -20,305 +19,366 @@ final class UpdateProjectResponseAliasItemConfiguredBy {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseAliasItemConfiguredBy && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseAliasItemConfiguredBy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of matching to perform
 final class UpdateProjectResponseAliasItemDeploymentBranchMatcherType {
-
   final String value;
 
   const UpdateProjectResponseAliasItemDeploymentBranchMatcherType._(this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentBranchMatcherType.fromJson(String value) =>
-    UpdateProjectResponseAliasItemDeploymentBranchMatcherType._(value);
+  factory UpdateProjectResponseAliasItemDeploymentBranchMatcherType.fromJson(
+          String value) =>
+      UpdateProjectResponseAliasItemDeploymentBranchMatcherType._(value);
 
-  static const endswith = UpdateProjectResponseAliasItemDeploymentBranchMatcherType._('endsWith');
-  static const equals = UpdateProjectResponseAliasItemDeploymentBranchMatcherType._('equals');
-  static const startswith = UpdateProjectResponseAliasItemDeploymentBranchMatcherType._('startsWith');
+  static const endswith =
+      UpdateProjectResponseAliasItemDeploymentBranchMatcherType._('endsWith');
+  static const equals =
+      UpdateProjectResponseAliasItemDeploymentBranchMatcherType._('equals');
+  static const startswith =
+      UpdateProjectResponseAliasItemDeploymentBranchMatcherType._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseAliasItemDeploymentBranchMatcherType && other.value == value;
+      other is UpdateProjectResponseAliasItemDeploymentBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentChecksConclusion {
-
   final String value;
 
   const UpdateProjectResponseAliasItemDeploymentChecksConclusion._(this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentChecksConclusion.fromJson(String value) =>
-    UpdateProjectResponseAliasItemDeploymentChecksConclusion._(value);
+  factory UpdateProjectResponseAliasItemDeploymentChecksConclusion.fromJson(
+          String value) =>
+      UpdateProjectResponseAliasItemDeploymentChecksConclusion._(value);
 
-  static const canceled = UpdateProjectResponseAliasItemDeploymentChecksConclusion._('canceled');
-  static const failed = UpdateProjectResponseAliasItemDeploymentChecksConclusion._('failed');
-  static const skipped = UpdateProjectResponseAliasItemDeploymentChecksConclusion._('skipped');
-  static const succeeded = UpdateProjectResponseAliasItemDeploymentChecksConclusion._('succeeded');
+  static const canceled =
+      UpdateProjectResponseAliasItemDeploymentChecksConclusion._('canceled');
+  static const failed =
+      UpdateProjectResponseAliasItemDeploymentChecksConclusion._('failed');
+  static const skipped =
+      UpdateProjectResponseAliasItemDeploymentChecksConclusion._('skipped');
+  static const succeeded =
+      UpdateProjectResponseAliasItemDeploymentChecksConclusion._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseAliasItemDeploymentChecksConclusion && other.value == value;
+      other is UpdateProjectResponseAliasItemDeploymentChecksConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentChecksState {
-
   final String value;
 
   const UpdateProjectResponseAliasItemDeploymentChecksState._(this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentChecksState.fromJson(String value) =>
-    UpdateProjectResponseAliasItemDeploymentChecksState._(value);
+  factory UpdateProjectResponseAliasItemDeploymentChecksState.fromJson(
+          String value) =>
+      UpdateProjectResponseAliasItemDeploymentChecksState._(value);
 
-  static const completed = UpdateProjectResponseAliasItemDeploymentChecksState._('completed');
-  static const registered = UpdateProjectResponseAliasItemDeploymentChecksState._('registered');
-  static const running = UpdateProjectResponseAliasItemDeploymentChecksState._('running');
+  static const completed =
+      UpdateProjectResponseAliasItemDeploymentChecksState._('completed');
+  static const registered =
+      UpdateProjectResponseAliasItemDeploymentChecksState._('registered');
+  static const running =
+      UpdateProjectResponseAliasItemDeploymentChecksState._('running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseAliasItemDeploymentChecksState && other.value == value;
+      other is UpdateProjectResponseAliasItemDeploymentChecksState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled {
-
   final bool value;
 
-  const UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled._(this.value);
+  const UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled._(
+      this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled.fromJson(bool value) =>
-    UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled._(value);
+  factory UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled.fromJson(
+          bool value) =>
+      UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled._(value);
 
-  static const false_ = UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled._(false);
-  static const true_ = UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled._(true);
+  static const false_ =
+      UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled._(false);
+  static const true_ =
+      UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled && other.value == value;
+      other is UpdateProjectResponseAliasItemDeploymentConnectBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentForced {
-
   final bool value;
 
   const UpdateProjectResponseAliasItemDeploymentForced._(this.value);
 
   factory UpdateProjectResponseAliasItemDeploymentForced.fromJson(bool value) =>
-    UpdateProjectResponseAliasItemDeploymentForced._(value);
+      UpdateProjectResponseAliasItemDeploymentForced._(value);
 
   static const false_ = UpdateProjectResponseAliasItemDeploymentForced._(false);
   static const true_ = UpdateProjectResponseAliasItemDeploymentForced._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseAliasItemDeploymentForced && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseAliasItemDeploymentForced &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentPlan {
-
   final String value;
 
   const UpdateProjectResponseAliasItemDeploymentPlan._(this.value);
 
   factory UpdateProjectResponseAliasItemDeploymentPlan.fromJson(String value) =>
-    UpdateProjectResponseAliasItemDeploymentPlan._(value);
+      UpdateProjectResponseAliasItemDeploymentPlan._(value);
 
-  static const enterprise = UpdateProjectResponseAliasItemDeploymentPlan._('enterprise');
+  static const enterprise =
+      UpdateProjectResponseAliasItemDeploymentPlan._('enterprise');
   static const hobby = UpdateProjectResponseAliasItemDeploymentPlan._('hobby');
   static const pro = UpdateProjectResponseAliasItemDeploymentPlan._('pro');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseAliasItemDeploymentPlan && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseAliasItemDeploymentPlan &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not preview comments are enabled for the deployment
 final class UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled {
-
   final bool value;
 
-  const UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled._(this.value);
+  const UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled._(
+      this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled.fromJson(bool value) =>
-    UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled._(value);
+  factory UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled.fromJson(
+          bool value) =>
+      UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled._(value);
 
-  static const false_ = UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled._(false);
-  static const true_ = UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled._(true);
+  static const false_ =
+      UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled._(false);
+  static const true_ =
+      UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled && other.value == value;
+      other is UpdateProjectResponseAliasItemDeploymentPreviewCommentsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentPrivate {
-
   final bool value;
 
   const UpdateProjectResponseAliasItemDeploymentPrivate._(this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentPrivate.fromJson(bool value) =>
-    UpdateProjectResponseAliasItemDeploymentPrivate._(value);
+  factory UpdateProjectResponseAliasItemDeploymentPrivate.fromJson(
+          bool value) =>
+      UpdateProjectResponseAliasItemDeploymentPrivate._(value);
 
-  static const false_ = UpdateProjectResponseAliasItemDeploymentPrivate._(false);
+  static const false_ =
+      UpdateProjectResponseAliasItemDeploymentPrivate._(false);
   static const true_ = UpdateProjectResponseAliasItemDeploymentPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseAliasItemDeploymentPrivate && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseAliasItemDeploymentPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentReadyState {
-
   final String value;
 
   const UpdateProjectResponseAliasItemDeploymentReadyState._(this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentReadyState.fromJson(String value) =>
-    UpdateProjectResponseAliasItemDeploymentReadyState._(value);
+  factory UpdateProjectResponseAliasItemDeploymentReadyState.fromJson(
+          String value) =>
+      UpdateProjectResponseAliasItemDeploymentReadyState._(value);
 
-  static const blocked = UpdateProjectResponseAliasItemDeploymentReadyState._('BLOCKED');
-  static const building = UpdateProjectResponseAliasItemDeploymentReadyState._('BUILDING');
-  static const canceled = UpdateProjectResponseAliasItemDeploymentReadyState._('CANCELED');
-  static const error = UpdateProjectResponseAliasItemDeploymentReadyState._('ERROR');
-  static const initializing = UpdateProjectResponseAliasItemDeploymentReadyState._('INITIALIZING');
-  static const queued = UpdateProjectResponseAliasItemDeploymentReadyState._('QUEUED');
-  static const ready = UpdateProjectResponseAliasItemDeploymentReadyState._('READY');
+  static const blocked =
+      UpdateProjectResponseAliasItemDeploymentReadyState._('BLOCKED');
+  static const building =
+      UpdateProjectResponseAliasItemDeploymentReadyState._('BUILDING');
+  static const canceled =
+      UpdateProjectResponseAliasItemDeploymentReadyState._('CANCELED');
+  static const error =
+      UpdateProjectResponseAliasItemDeploymentReadyState._('ERROR');
+  static const initializing =
+      UpdateProjectResponseAliasItemDeploymentReadyState._('INITIALIZING');
+  static const queued =
+      UpdateProjectResponseAliasItemDeploymentReadyState._('QUEUED');
+  static const ready =
+      UpdateProjectResponseAliasItemDeploymentReadyState._('READY');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseAliasItemDeploymentReadyState && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseAliasItemDeploymentReadyState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentReadySubstate {
-
   final String value;
 
   const UpdateProjectResponseAliasItemDeploymentReadySubstate._(this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentReadySubstate.fromJson(String value) =>
-    UpdateProjectResponseAliasItemDeploymentReadySubstate._(value);
+  factory UpdateProjectResponseAliasItemDeploymentReadySubstate.fromJson(
+          String value) =>
+      UpdateProjectResponseAliasItemDeploymentReadySubstate._(value);
 
-  static const promoted = UpdateProjectResponseAliasItemDeploymentReadySubstate._('PROMOTED');
-  static const rolling = UpdateProjectResponseAliasItemDeploymentReadySubstate._('ROLLING');
-  static const staged = UpdateProjectResponseAliasItemDeploymentReadySubstate._('STAGED');
+  static const promoted =
+      UpdateProjectResponseAliasItemDeploymentReadySubstate._('PROMOTED');
+  static const rolling =
+      UpdateProjectResponseAliasItemDeploymentReadySubstate._('ROLLING');
+  static const staged =
+      UpdateProjectResponseAliasItemDeploymentReadySubstate._('STAGED');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseAliasItemDeploymentReadySubstate && other.value == value;
+      other is UpdateProjectResponseAliasItemDeploymentReadySubstate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentType {
-
   final String value;
 
   const UpdateProjectResponseAliasItemDeploymentType._(this.value);
 
   factory UpdateProjectResponseAliasItemDeploymentType.fromJson(String value) =>
-    UpdateProjectResponseAliasItemDeploymentType._(value);
+      UpdateProjectResponseAliasItemDeploymentType._(value);
 
-  static const lambdas = UpdateProjectResponseAliasItemDeploymentType._('LAMBDAS');
+  static const lambdas =
+      UpdateProjectResponseAliasItemDeploymentType._('LAMBDAS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseAliasItemDeploymentType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseAliasItemDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentWithCache {
-
   final bool value;
 
   const UpdateProjectResponseAliasItemDeploymentWithCache._(this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentWithCache.fromJson(bool value) =>
-    UpdateProjectResponseAliasItemDeploymentWithCache._(value);
+  factory UpdateProjectResponseAliasItemDeploymentWithCache.fromJson(
+          bool value) =>
+      UpdateProjectResponseAliasItemDeploymentWithCache._(value);
 
-  static const false_ = UpdateProjectResponseAliasItemDeploymentWithCache._(false);
-  static const true_ = UpdateProjectResponseAliasItemDeploymentWithCache._(true);
+  static const false_ =
+      UpdateProjectResponseAliasItemDeploymentWithCache._(false);
+  static const true_ =
+      UpdateProjectResponseAliasItemDeploymentWithCache._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseAliasItemDeploymentWithCache && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseAliasItemDeploymentWithCache &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

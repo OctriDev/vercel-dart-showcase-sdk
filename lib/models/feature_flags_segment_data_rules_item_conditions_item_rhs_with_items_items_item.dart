@@ -5,11 +5,14 @@ part of 'feature_flags_segment.dart';
 
 // feature_flags_segment domain models
 /// Required object value serialized in the `items[]` wire field.
-class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue implements SdkJsonModel {
+class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+    implements SdkJsonModel {
   /// Optional `string` value serialized in the `label` wire field.
   final String? label;
+
   /// Optional `string` value serialized in the `note` wire field.
   final String? note;
+
   /// Required `number` value serialized in the `value` wire field.
   final double value;
 
@@ -19,43 +22,58 @@ class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue imp
     required this.value,
   });
 
-  SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue Function({
+  SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      Function({
     String? label,
     String? note,
     double value,
   }) get copyWith => _copyWith;
 
-  SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue _copyWith({
+  SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      _copyWith({
     Object? label = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double,
-  );
+  }) =>
+          SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String?,
+            note:
+                identical(note, sdkOmittedValue) ? this.note : note as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as double,
+          );
 
-  factory SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
-    label: json['label'] as String?,
-    note: json['note'] as String?,
-    value: sdkRequired<double>((json['value'] as num?)?.toDouble(), 'value'),
-  ), json);
+  factory SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue(
+            label: json['label'] as String?,
+            note: json['note'] as String?,
+            value: sdkRequired<double>(
+                (json['value'] as num?)?.toDouble(), 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (label case final value?) 'label': value,
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
 /// Required object value serialized in the `items[]` wire field.
-class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue implements SdkJsonModel {
+class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+    implements SdkJsonModel {
   /// Optional `string` value serialized in the `label` wire field.
   final String? label;
+
   /// Optional `string` value serialized in the `note` wire field.
   final String? note;
+
   /// Required `string` value serialized in the `value` wire field.
   final String value;
 
@@ -65,78 +83,104 @@ class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue imp
     required this.value,
   });
 
-  SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue Function({
+  SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      Function({
     String? label,
     String? note,
     String value,
   }) get copyWith => _copyWith;
 
-  SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue _copyWith({
+  SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      _copyWith({
     Object? label = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String?,
+            note:
+                identical(note, sdkOmittedValue) ? this.note : note as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
-    label: json['label'] as String?,
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue(
+            label: json['label'] as String?,
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (label case final value?) 'label': value,
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-sealed class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem extends SdkUnion {
+sealed class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem
+    extends SdkUnion {
   const SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem();
-  factory SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(Object? json) {
+  factory SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json);
+        final value =
+            SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(value);
+          return SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(
+              value);
         }
       } catch (_) {}
       try {
-        final value = SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json);
+        final value =
+            SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(value);
+          return SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(
+              value);
         }
       } catch (_) {}
     }
     try {
       return SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(
-        SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json as Map<String, dynamic>)
-      );
+          SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(
-        SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json as Map<String, dynamic>)
-      );
+          SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem");
+    throw FormatException(
+        "No variant matched for SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem");
   }
 }
 
 final class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue
-  extends SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem {
-  final SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue value;
-  const SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(this.value);
-  @override Object? toJson() => value.toJson();
+    extends SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem {
+  final SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
+      value;
+  const SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemNumberValue(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue
-  extends SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem {
-  final SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue value;
-  const SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(this.value);
-  @override Object? toJson() => value.toJson();
+    extends SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem {
+  final SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue
+      value;
+  const SegmentDataRulesItemConditionsItemRhsWithItemsItemsItemStringValue(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -6,12 +6,16 @@ part of 'billing.dart';
 // billing domain models
 /// Configuration for the Orb subscription intent.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Configuration input options for adjusting plan item quantity.
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions options;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions
+      options;
+
   /// Output returned after configuring an OrbSubscriptionIntent.
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput output;
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType type;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput
+      output;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType
+      type;
 
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity({
     required this.options,
@@ -19,146 +23,189 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     required this.type,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity Function({
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions options,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput output,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType type,
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity
+      Function({
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions
+        options,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput
+        output,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType
+        type,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity
+      _copyWith({
     Object? options = sdkOmittedValue,
     Object? output = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity(
-    options: identical(
-      options,
-      sdkOmittedValue,
-    )
-      ? this.options
-      : options as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions,
-    output: identical(
-      output,
-      sdkOmittedValue,
-    )
-      ? this.output
-      : output as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity(
+            options: identical(
+              options,
+              sdkOmittedValue,
+            )
+                ? this.options
+                : options
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions,
+            output: identical(
+              output,
+              sdkOmittedValue,
+            )
+                ? this.output
+                : output
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity(
-    options: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions>(
-      json['options'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions.fromJson(json['options'] as Map<String, dynamic>)
-        : null,
-      'options',
-    ),
-    output: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput>(
-      json['output'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput.fromJson(json['output'] as Map<String, dynamic>)
-        : null,
-      'output',
-    ),
-    type: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType>(
-      json['type'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity(
+            options: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions>(
+              json['options'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOptions
+                      .fromJson(json['options'] as Map<String, dynamic>)
+                  : null,
+              'options',
+            ),
+            output: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput>(
+              json['output'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutput
+                      .fromJson(json['output'] as Map<String, dynamic>)
+                  : null,
+              'output',
+            ),
+            type: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType>(
+              json['type'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'options': options.toJson(),
-    'output': output.toJson(),
-    'type': type.toJson(),
-  };
+        'options': options.toJson(),
+        'output': output.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-sealed class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration extends SdkUnion {
+sealed class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration
+    extends SdkUnion {
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration();
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration.fromJson(Object? json) {
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity.fromJson(json);
+        final value =
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel(value);
+          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity.fromJson(json);
+        final value =
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel(value);
+          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity.fromJson(json);
+        final value =
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel(value);
+          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity.fromJson(json);
+        final value =
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel(value);
+          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity.fromJson(json as Map<String, dynamic>)
-      );
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity.fromJson(json as Map<String, dynamic>)
-      );
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity.fromJson(json as Map<String, dynamic>)
-      );
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity.fromJson(json as Map<String, dynamic>)
-      );
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration"
-    );
+        "No variant matched for BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration");
   }
 }
 
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel
-  extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity value;
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity
+      value;
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel
-  extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity value;
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity
+      value;
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel
-  extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity value;
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity
+      value;
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel
-  extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity value;
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity
+      value;
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

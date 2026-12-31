@@ -11,49 +11,69 @@ class TeamMembershipEntitlementsItem implements SdkJsonModel {
 
   const TeamMembershipEntitlementsItem({required this.entitlement});
 
-  TeamMembershipEntitlementsItem Function({String entitlement}) get copyWith => _copyWith;
+  TeamMembershipEntitlementsItem Function({String entitlement}) get copyWith =>
+      _copyWith;
 
-  TeamMembershipEntitlementsItem _copyWith({Object? entitlement = sdkOmittedValue}) => TeamMembershipEntitlementsItem(
-    entitlement: identical(entitlement, sdkOmittedValue) ? this.entitlement : entitlement as String,
-  );
+  TeamMembershipEntitlementsItem _copyWith(
+          {Object? entitlement = sdkOmittedValue}) =>
+      TeamMembershipEntitlementsItem(
+        entitlement: identical(entitlement, sdkOmittedValue)
+            ? this.entitlement
+            : entitlement as String,
+      );
 
   factory TeamMembershipEntitlementsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamMembershipEntitlementsItem(
-    entitlement: sdkRequired<String>(json['entitlement'] as String?, 'entitlement'),
-  ), json);
+      sdkKeepRawJson(
+          TeamMembershipEntitlementsItem(
+            entitlement: sdkRequired<String>(
+                json['entitlement'] as String?, 'entitlement'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'entitlement': entitlement,
-  };
+        'entitlement': entitlement,
+      };
 }
 
 /// The membership of the authenticated User in relation to the Team.
 class TeamMembership implements SdkJsonModel {
   /// Optional `number` value serialized in the `accessRequestedAt` wire field.
   final double? accessRequestedAt;
+
   /// Required enumerated value serialized in the `confirmed` wire field.
   final TeamMembershipConfirmed confirmed;
+
   /// Required `number` value serialized in the `created` wire field.
   final double created;
+
   /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
+
   /// Optional array value serialized in the `entitlements` wire field.
   final List<TeamMembershipEntitlementsItem>? entitlements;
+
   /// Optional enumerated value serialized in the `isOrgBackingTeamMembership` wire field.
   final TeamMembershipIsOrgBackingTeamMembership? isOrgBackingTeamMembership;
+
   /// Optional object value serialized in the `joinedFrom` wire field.
   final TeamMembershipJoinedFrom? joinedFrom;
+
   /// Optional `string` value serialized in the `organizationId` wire field.
   final String? organizationId;
+
   /// Required enumerated value serialized in the `role` wire field.
   final TeamMembershipRole role;
+
   /// Optional `string` value serialized in the `teamId` wire field.
   final String? teamId;
+
   /// Optional array value serialized in the `teamPermissions` wire field.
   final List<TeamMembershipTeamPermissionsItem>? teamPermissions;
+
   /// Optional array value serialized in the `teamRoles` wire field.
   final List<TeamMembershipTeamRolesItem>? teamRoles;
+
   /// Optional `string` value serialized in the `uid` wire field.
   final String? uid;
 
@@ -103,81 +123,124 @@ class TeamMembership implements SdkJsonModel {
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
-  }) => TeamMembership(
-    accessRequestedAt: identical(
-      accessRequestedAt,
-      sdkOmittedValue,
-    ) ? this.accessRequestedAt : accessRequestedAt as double?,
-    confirmed: identical(confirmed, sdkOmittedValue) ? this.confirmed : confirmed as TeamMembershipConfirmed,
-    created: identical(created, sdkOmittedValue) ? this.created : created as double,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    entitlements: identical(
-      entitlements,
-      sdkOmittedValue,
-    ) ? this.entitlements : entitlements as List<TeamMembershipEntitlementsItem>?,
-    isOrgBackingTeamMembership: identical(
-      isOrgBackingTeamMembership,
-      sdkOmittedValue,
-    ) ? this.isOrgBackingTeamMembership : isOrgBackingTeamMembership as TeamMembershipIsOrgBackingTeamMembership?,
-    joinedFrom: identical(joinedFrom, sdkOmittedValue) ? this.joinedFrom : joinedFrom as TeamMembershipJoinedFrom?,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as TeamMembershipRole,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<TeamMembershipTeamPermissionsItem>?,
-    teamRoles: identical(teamRoles, sdkOmittedValue) ? this.teamRoles : teamRoles as List<TeamMembershipTeamRolesItem>?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-  );
+  }) =>
+      TeamMembership(
+        accessRequestedAt: identical(
+          accessRequestedAt,
+          sdkOmittedValue,
+        )
+            ? this.accessRequestedAt
+            : accessRequestedAt as double?,
+        confirmed: identical(confirmed, sdkOmittedValue)
+            ? this.confirmed
+            : confirmed as TeamMembershipConfirmed,
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as double,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        entitlements: identical(
+          entitlements,
+          sdkOmittedValue,
+        )
+            ? this.entitlements
+            : entitlements as List<TeamMembershipEntitlementsItem>?,
+        isOrgBackingTeamMembership: identical(
+          isOrgBackingTeamMembership,
+          sdkOmittedValue,
+        )
+            ? this.isOrgBackingTeamMembership
+            : isOrgBackingTeamMembership
+                as TeamMembershipIsOrgBackingTeamMembership?,
+        joinedFrom: identical(joinedFrom, sdkOmittedValue)
+            ? this.joinedFrom
+            : joinedFrom as TeamMembershipJoinedFrom?,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String?,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as TeamMembershipRole,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions as List<TeamMembershipTeamPermissionsItem>?,
+        teamRoles: identical(teamRoles, sdkOmittedValue)
+            ? this.teamRoles
+            : teamRoles as List<TeamMembershipTeamRolesItem>?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+      );
 
-  factory TeamMembership.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamMembership(
-    accessRequestedAt: (json['accessRequestedAt'] as num?)?.toDouble(),
-    confirmed: sdkRequired<TeamMembershipConfirmed>(
-      json['confirmed'] != null ? TeamMembershipConfirmed.fromJson(json['confirmed'] as bool) : null,
-      'confirmed',
-    ),
-    created: sdkRequired<double>((json['created'] as num?)?.toDouble(), 'created'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    entitlements: (json['entitlements'] as List?)?.map(
-      (e) => TeamMembershipEntitlementsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    isOrgBackingTeamMembership: json['isOrgBackingTeamMembership'] != null
-      ? TeamMembershipIsOrgBackingTeamMembership.fromJson(
-      json['isOrgBackingTeamMembership'] as bool
-    ) : null,
-    joinedFrom: json['joinedFrom'] != null ? TeamMembershipJoinedFrom.fromJson(
-      json['joinedFrom'] as Map<String, dynamic>
-    ) : null,
-    organizationId: json['organizationId'] as String?,
-    role: sdkRequired<TeamMembershipRole>(
-      json['role'] != null ? TeamMembershipRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-    teamId: json['teamId'] as String?,
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => TeamMembershipTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => TeamMembershipTeamRolesItem.fromJson(e as String)).toList(),
-    uid: json['uid'] as String?,
-  ), json);
+  factory TeamMembership.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TeamMembership(
+        accessRequestedAt: (json['accessRequestedAt'] as num?)?.toDouble(),
+        confirmed: sdkRequired<TeamMembershipConfirmed>(
+          json['confirmed'] != null
+              ? TeamMembershipConfirmed.fromJson(json['confirmed'] as bool)
+              : null,
+          'confirmed',
+        ),
+        created: sdkRequired<double>(
+            (json['created'] as num?)?.toDouble(), 'created'),
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        entitlements: (json['entitlements'] as List?)
+            ?.map((e) => TeamMembershipEntitlementsItem.fromJson(
+                e as Map<String, dynamic>))
+            .toList(),
+        isOrgBackingTeamMembership: json['isOrgBackingTeamMembership'] != null
+            ? TeamMembershipIsOrgBackingTeamMembership.fromJson(
+                json['isOrgBackingTeamMembership'] as bool)
+            : null,
+        joinedFrom: json['joinedFrom'] != null
+            ? TeamMembershipJoinedFrom.fromJson(
+                json['joinedFrom'] as Map<String, dynamic>)
+            : null,
+        organizationId: json['organizationId'] as String?,
+        role: sdkRequired<TeamMembershipRole>(
+          json['role'] != null
+              ? TeamMembershipRole.fromJson(json['role'] as String)
+              : null,
+          'role',
+        ),
+        teamId: json['teamId'] as String?,
+        teamPermissions: (json['teamPermissions'] as List?)
+            ?.map(
+                (e) => TeamMembershipTeamPermissionsItem.fromJson(e as String))
+            .toList(),
+        teamRoles: (json['teamRoles'] as List?)
+            ?.map((e) => TeamMembershipTeamRolesItem.fromJson(e as String))
+            .toList(),
+        uid: json['uid'] as String?,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (accessRequestedAt case final value?) 'accessRequestedAt': value,
-    'confirmed': confirmed.toJson(),
-    'created': created,
-    'createdAt': createdAt,
-    if (entitlements case final value?) 'entitlements': value.map((item) => item.toJson()).toList(),
-    if (isOrgBackingTeamMembership case final value?) 'isOrgBackingTeamMembership': value.toJson(),
-    if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
-    if (organizationId case final value?) 'organizationId': value,
-    'role': role.toJson(),
-    if (teamId case final value?) 'teamId': value,
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    if (teamRoles case final value?) 'teamRoles': value.map((item) => item.toJson()).toList(),
-    if (uid case final value?) 'uid': value,
-  };
+        if (accessRequestedAt case final value?) 'accessRequestedAt': value,
+        'confirmed': confirmed.toJson(),
+        'created': created,
+        'createdAt': createdAt,
+        if (entitlements case final value?)
+          'entitlements': value.map((item) => item.toJson()).toList(),
+        if (isOrgBackingTeamMembership case final value?)
+          'isOrgBackingTeamMembership': value.toJson(),
+        if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
+        if (organizationId case final value?) 'organizationId': value,
+        'role': role.toJson(),
+        if (teamId case final value?) 'teamId': value,
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        if (teamRoles case final value?)
+          'teamRoles': value.map((item) => item.toJson()).toList(),
+        if (uid case final value?) 'uid': value,
+      };
 }
 
 /// NSNB configuration for the team.
@@ -187,23 +250,31 @@ class TeamNsnbConfig implements SdkJsonModel {
 
   const TeamNsnbConfig({required this.preference});
 
-  TeamNsnbConfig Function({TeamNsnbConfigPreference preference}) get copyWith => _copyWith;
+  TeamNsnbConfig Function({TeamNsnbConfigPreference preference}) get copyWith =>
+      _copyWith;
 
-  TeamNsnbConfig _copyWith({Object? preference = sdkOmittedValue}) => TeamNsnbConfig(
-    preference: identical(preference, sdkOmittedValue) ? this.preference : preference as TeamNsnbConfigPreference,
-  );
+  TeamNsnbConfig _copyWith({Object? preference = sdkOmittedValue}) =>
+      TeamNsnbConfig(
+        preference: identical(preference, sdkOmittedValue)
+            ? this.preference
+            : preference as TeamNsnbConfigPreference,
+      );
 
-  factory TeamNsnbConfig.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamNsnbConfig(
-    preference: sdkRequired<TeamNsnbConfigPreference>(
-      json['preference'] != null ? TeamNsnbConfigPreference.fromJson(json['preference'] as String) : null,
-      'preference',
-    ),
-  ), json);
+  factory TeamNsnbConfig.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TeamNsnbConfig(
+        preference: sdkRequired<TeamNsnbConfigPreference>(
+          json['preference'] != null
+              ? TeamNsnbConfigPreference.fromJson(json['preference'] as String)
+              : null,
+          'preference',
+        ),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preference': preference.toJson(),
-  };
+        'preference': preference.toJson(),
+      };
 }
 
 /// Is remote caching enabled for this team
@@ -213,20 +284,29 @@ class TeamRemoteCaching implements SdkJsonModel {
 
   const TeamRemoteCaching({this.enabled});
 
-  TeamRemoteCaching Function({TeamRemoteCachingEnabled? enabled}) get copyWith => _copyWith;
+  TeamRemoteCaching Function({TeamRemoteCachingEnabled? enabled})
+      get copyWith => _copyWith;
 
-  TeamRemoteCaching _copyWith({Object? enabled = sdkOmittedValue}) => TeamRemoteCaching(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as TeamRemoteCachingEnabled?,
-  );
+  TeamRemoteCaching _copyWith({Object? enabled = sdkOmittedValue}) =>
+      TeamRemoteCaching(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as TeamRemoteCachingEnabled?,
+      );
 
-  factory TeamRemoteCaching.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamRemoteCaching(
-    enabled: json['enabled'] != null ? TeamRemoteCachingEnabled.fromJson(json['enabled'] as bool) : null,
-  ), json);
+  factory TeamRemoteCaching.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamRemoteCaching(
+            enabled: json['enabled'] != null
+                ? TeamRemoteCachingEnabled.fromJson(json['enabled'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value.toJson(),
+      };
 }
 
 /// Optional object value serialized in the `buildEntitlements` wire field.
@@ -236,30 +316,37 @@ class TeamResourceConfigBuildEntitlements implements SdkJsonModel {
 
   const TeamResourceConfigBuildEntitlements({this.enhancedBuilds});
 
-  TeamResourceConfigBuildEntitlements Function({
-    TeamResourceConfigBuildEntitlementsEnhancedBuilds? enhancedBuilds
-  }) get copyWith => _copyWith;
+  TeamResourceConfigBuildEntitlements Function(
+          {TeamResourceConfigBuildEntitlementsEnhancedBuilds? enhancedBuilds})
+      get copyWith => _copyWith;
 
-  TeamResourceConfigBuildEntitlements _copyWith({
-    Object? enhancedBuilds = sdkOmittedValue
-  }) => TeamResourceConfigBuildEntitlements(
-    enhancedBuilds: identical(
-      enhancedBuilds,
-      sdkOmittedValue,
-    ) ? this.enhancedBuilds : enhancedBuilds as TeamResourceConfigBuildEntitlementsEnhancedBuilds?,
-  );
+  TeamResourceConfigBuildEntitlements _copyWith(
+          {Object? enhancedBuilds = sdkOmittedValue}) =>
+      TeamResourceConfigBuildEntitlements(
+        enhancedBuilds: identical(
+          enhancedBuilds,
+          sdkOmittedValue,
+        )
+            ? this.enhancedBuilds
+            : enhancedBuilds
+                as TeamResourceConfigBuildEntitlementsEnhancedBuilds?,
+      );
 
-  factory TeamResourceConfigBuildEntitlements.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamResourceConfigBuildEntitlements(
-    enhancedBuilds: json['enhancedBuilds'] != null
-      ? TeamResourceConfigBuildEntitlementsEnhancedBuilds.fromJson(json['enhancedBuilds'] as bool)
-      : null,
-  ), json);
+  factory TeamResourceConfigBuildEntitlements.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamResourceConfigBuildEntitlements(
+            enhancedBuilds: json['enhancedBuilds'] != null
+                ? TeamResourceConfigBuildEntitlementsEnhancedBuilds.fromJson(
+                    json['enhancedBuilds'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enhancedBuilds case final value?) 'enhancedBuilds': value.toJson(),
-  };
+        if (enhancedBuilds case final value?) 'enhancedBuilds': value.toJson(),
+      };
 }
 
 /// Build machine configuration
@@ -269,47 +356,66 @@ class TeamResourceConfigBuildMachine implements SdkJsonModel {
 
   const TeamResourceConfigBuildMachine({this.default_});
 
-  TeamResourceConfigBuildMachine Function({TeamResourceConfigBuildMachineDefault? default_}) get copyWith => _copyWith;
+  TeamResourceConfigBuildMachine Function(
+          {TeamResourceConfigBuildMachineDefault? default_})
+      get copyWith => _copyWith;
 
-  TeamResourceConfigBuildMachine _copyWith({Object? default_ = sdkOmittedValue}) => TeamResourceConfigBuildMachine(
-    default_: identical(default_, sdkOmittedValue) ? this.default_ : default_ as TeamResourceConfigBuildMachineDefault?,
-  );
+  TeamResourceConfigBuildMachine _copyWith(
+          {Object? default_ = sdkOmittedValue}) =>
+      TeamResourceConfigBuildMachine(
+        default_: identical(default_, sdkOmittedValue)
+            ? this.default_
+            : default_ as TeamResourceConfigBuildMachineDefault?,
+      );
 
   factory TeamResourceConfigBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamResourceConfigBuildMachine(
-    default_: json['default'] != null
-      ? TeamResourceConfigBuildMachineDefault.fromJson(json['default'] as String)
-      : null,
-  ), json);
+      sdkKeepRawJson(
+          TeamResourceConfigBuildMachine(
+            default_: json['default'] != null
+                ? TeamResourceConfigBuildMachineDefault.fromJson(
+                    json['default'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (default_ case final value?) 'default': value.toJson(),
-  };
+        if (default_ case final value?) 'default': value.toJson(),
+      };
 }
 
 /// Optional object value serialized in the `resourceConfig` wire field.
 class TeamResourceConfig implements SdkJsonModel {
   /// The maximum number of blob stores an account can create.
   final double? blobStores;
+
   /// Optional object value serialized in the `buildEntitlements` wire field.
   final TeamResourceConfigBuildEntitlements? buildEntitlements;
+
   /// Build machine configuration
   final TeamResourceConfigBuildMachine? buildMachine;
+
   /// The total amount of concurrent builds that can be used.
   final double? concurrentBuilds;
+
   /// The maximum number of custom environments allowed per project.
   final double? customEnvironmentsPerProject;
+
   /// The maximum number of edge configs an account can create.
   final double? edgeConfigs;
+
   /// The maximum size in kilobytes of a Global Config. Only specified if a custom limit is set.
   final double? edgeConfigSize;
+
   /// Whether every build for this team / user has elastic concurrency enabled automatically.
   final TeamResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled;
+
   /// The maximum number of kv databases an account can create.
   final double? kvDatabases;
+
   /// The maximum number of postgres databases an account can create.
   final double? postgresDatabases;
+
   /// The maximum memory size (in MB) for a serverless function. Only specified if a custom limit is set.
   final double? serverlessFunctionMaxMemorySize;
 
@@ -353,74 +459,109 @@ class TeamResourceConfig implements SdkJsonModel {
     Object? kvDatabases = sdkOmittedValue,
     Object? postgresDatabases = sdkOmittedValue,
     Object? serverlessFunctionMaxMemorySize = sdkOmittedValue,
-  }) => TeamResourceConfig(
-    blobStores: identical(blobStores, sdkOmittedValue) ? this.blobStores : blobStores as double?,
-    buildEntitlements: identical(
-      buildEntitlements,
-      sdkOmittedValue,
-    ) ? this.buildEntitlements : buildEntitlements as TeamResourceConfigBuildEntitlements?,
-    buildMachine: identical(
-      buildMachine,
-      sdkOmittedValue,
-    ) ? this.buildMachine : buildMachine as TeamResourceConfigBuildMachine?,
-    concurrentBuilds: identical(
-      concurrentBuilds,
-      sdkOmittedValue,
-    ) ? this.concurrentBuilds : concurrentBuilds as double?,
-    customEnvironmentsPerProject: identical(
-      customEnvironmentsPerProject,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentsPerProject : customEnvironmentsPerProject as double?,
-    edgeConfigs: identical(edgeConfigs, sdkOmittedValue) ? this.edgeConfigs : edgeConfigs as double?,
-    edgeConfigSize: identical(edgeConfigSize, sdkOmittedValue) ? this.edgeConfigSize : edgeConfigSize as double?,
-    elasticConcurrencyEnabled: identical(
-      elasticConcurrencyEnabled,
-      sdkOmittedValue,
-    ) ? this.elasticConcurrencyEnabled : elasticConcurrencyEnabled as TeamResourceConfigElasticConcurrencyEnabled?,
-    kvDatabases: identical(kvDatabases, sdkOmittedValue) ? this.kvDatabases : kvDatabases as double?,
-    postgresDatabases: identical(
-      postgresDatabases,
-      sdkOmittedValue,
-    ) ? this.postgresDatabases : postgresDatabases as double?,
-    serverlessFunctionMaxMemorySize: identical(
-      serverlessFunctionMaxMemorySize,
-      sdkOmittedValue,
-    ) ? this.serverlessFunctionMaxMemorySize : serverlessFunctionMaxMemorySize as double?,
-  );
+  }) =>
+      TeamResourceConfig(
+        blobStores: identical(blobStores, sdkOmittedValue)
+            ? this.blobStores
+            : blobStores as double?,
+        buildEntitlements: identical(
+          buildEntitlements,
+          sdkOmittedValue,
+        )
+            ? this.buildEntitlements
+            : buildEntitlements as TeamResourceConfigBuildEntitlements?,
+        buildMachine: identical(
+          buildMachine,
+          sdkOmittedValue,
+        )
+            ? this.buildMachine
+            : buildMachine as TeamResourceConfigBuildMachine?,
+        concurrentBuilds: identical(
+          concurrentBuilds,
+          sdkOmittedValue,
+        )
+            ? this.concurrentBuilds
+            : concurrentBuilds as double?,
+        customEnvironmentsPerProject: identical(
+          customEnvironmentsPerProject,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentsPerProject
+            : customEnvironmentsPerProject as double?,
+        edgeConfigs: identical(edgeConfigs, sdkOmittedValue)
+            ? this.edgeConfigs
+            : edgeConfigs as double?,
+        edgeConfigSize: identical(edgeConfigSize, sdkOmittedValue)
+            ? this.edgeConfigSize
+            : edgeConfigSize as double?,
+        elasticConcurrencyEnabled: identical(
+          elasticConcurrencyEnabled,
+          sdkOmittedValue,
+        )
+            ? this.elasticConcurrencyEnabled
+            : elasticConcurrencyEnabled
+                as TeamResourceConfigElasticConcurrencyEnabled?,
+        kvDatabases: identical(kvDatabases, sdkOmittedValue)
+            ? this.kvDatabases
+            : kvDatabases as double?,
+        postgresDatabases: identical(
+          postgresDatabases,
+          sdkOmittedValue,
+        )
+            ? this.postgresDatabases
+            : postgresDatabases as double?,
+        serverlessFunctionMaxMemorySize: identical(
+          serverlessFunctionMaxMemorySize,
+          sdkOmittedValue,
+        )
+            ? this.serverlessFunctionMaxMemorySize
+            : serverlessFunctionMaxMemorySize as double?,
+      );
 
-  factory TeamResourceConfig.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamResourceConfig(
-    blobStores: (json['blobStores'] as num?)?.toDouble(),
-    buildEntitlements: json['buildEntitlements'] != null ? TeamResourceConfigBuildEntitlements.fromJson(
-      json['buildEntitlements'] as Map<String, dynamic>
-    ) : null,
-    buildMachine: json['buildMachine'] != null ? TeamResourceConfigBuildMachine.fromJson(
-      json['buildMachine'] as Map<String, dynamic>
-    ) : null,
-    concurrentBuilds: (json['concurrentBuilds'] as num?)?.toDouble(),
-    customEnvironmentsPerProject: (json['customEnvironmentsPerProject'] as num?)?.toDouble(),
-    edgeConfigs: (json['edgeConfigs'] as num?)?.toDouble(),
-    edgeConfigSize: (json['edgeConfigSize'] as num?)?.toDouble(),
-    elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
-      ? TeamResourceConfigElasticConcurrencyEnabled.fromJson(
-      json['elasticConcurrencyEnabled'] as bool
-    ) : null,
-    kvDatabases: (json['kvDatabases'] as num?)?.toDouble(),
-    postgresDatabases: (json['postgresDatabases'] as num?)?.toDouble(),
-    serverlessFunctionMaxMemorySize: (json['serverlessFunctionMaxMemorySize'] as num?)?.toDouble(),
-  ), json);
+  factory TeamResourceConfig.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamResourceConfig(
+            blobStores: (json['blobStores'] as num?)?.toDouble(),
+            buildEntitlements: json['buildEntitlements'] != null
+                ? TeamResourceConfigBuildEntitlements.fromJson(
+                    json['buildEntitlements'] as Map<String, dynamic>)
+                : null,
+            buildMachine: json['buildMachine'] != null
+                ? TeamResourceConfigBuildMachine.fromJson(
+                    json['buildMachine'] as Map<String, dynamic>)
+                : null,
+            concurrentBuilds: (json['concurrentBuilds'] as num?)?.toDouble(),
+            customEnvironmentsPerProject:
+                (json['customEnvironmentsPerProject'] as num?)?.toDouble(),
+            edgeConfigs: (json['edgeConfigs'] as num?)?.toDouble(),
+            edgeConfigSize: (json['edgeConfigSize'] as num?)?.toDouble(),
+            elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
+                ? TeamResourceConfigElasticConcurrencyEnabled.fromJson(
+                    json['elasticConcurrencyEnabled'] as bool)
+                : null,
+            kvDatabases: (json['kvDatabases'] as num?)?.toDouble(),
+            postgresDatabases: (json['postgresDatabases'] as num?)?.toDouble(),
+            serverlessFunctionMaxMemorySize:
+                (json['serverlessFunctionMaxMemorySize'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (blobStores case final value?) 'blobStores': value,
-    if (buildEntitlements case final value?) 'buildEntitlements': value.toJson(),
-    if (buildMachine case final value?) 'buildMachine': value.toJson(),
-    if (concurrentBuilds case final value?) 'concurrentBuilds': value,
-    if (customEnvironmentsPerProject case final value?) 'customEnvironmentsPerProject': value,
-    if (edgeConfigs case final value?) 'edgeConfigs': value,
-    if (edgeConfigSize case final value?) 'edgeConfigSize': value,
-    if (elasticConcurrencyEnabled case final value?) 'elasticConcurrencyEnabled': value.toJson(),
-    if (kvDatabases case final value?) 'kvDatabases': value,
-    if (postgresDatabases case final value?) 'postgresDatabases': value,
-    if (serverlessFunctionMaxMemorySize case final value?) 'serverlessFunctionMaxMemorySize': value,
-  };
+        if (blobStores case final value?) 'blobStores': value,
+        if (buildEntitlements case final value?)
+          'buildEntitlements': value.toJson(),
+        if (buildMachine case final value?) 'buildMachine': value.toJson(),
+        if (concurrentBuilds case final value?) 'concurrentBuilds': value,
+        if (customEnvironmentsPerProject case final value?)
+          'customEnvironmentsPerProject': value,
+        if (edgeConfigs case final value?) 'edgeConfigs': value,
+        if (edgeConfigSize case final value?) 'edgeConfigSize': value,
+        if (elasticConcurrencyEnabled case final value?)
+          'elasticConcurrencyEnabled': value.toJson(),
+        if (kvDatabases case final value?) 'kvDatabases': value,
+        if (postgresDatabases case final value?) 'postgresDatabases': value,
+        if (serverlessFunctionMaxMemorySize case final value?)
+          'serverlessFunctionMaxMemorySize': value,
+      };
 }

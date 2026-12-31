@@ -4,25 +4,38 @@
 part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
-sealed class CreateDeploymentResponseLambdasGitSourceGitlabProjectId extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasGitSourceGitlabProjectId
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasGitSourceGitlabProjectId();
-  factory CreateDeploymentResponseLambdasGitSourceGitlabProjectId.fromJson(Object? json) {
-    if (json is String) { return CreateDeploymentResponseLambdasGitSourceGitlabProjectIdString(json); }
-    if (json is num) { return CreateDeploymentResponseLambdasGitSourceGitlabProjectIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CreateDeploymentResponseLambdasGitSourceGitlabProjectId");
+  factory CreateDeploymentResponseLambdasGitSourceGitlabProjectId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateDeploymentResponseLambdasGitSourceGitlabProjectIdString(
+          json);
+    }
+    if (json is num) {
+      return CreateDeploymentResponseLambdasGitSourceGitlabProjectIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CreateDeploymentResponseLambdasGitSourceGitlabProjectId");
   }
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGitlabProjectIdString
-  extends CreateDeploymentResponseLambdasGitSourceGitlabProjectId {
+    extends CreateDeploymentResponseLambdasGitSourceGitlabProjectId {
   final String value;
-  const CreateDeploymentResponseLambdasGitSourceGitlabProjectIdString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasGitSourceGitlabProjectIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGitlabProjectIdDouble
-  extends CreateDeploymentResponseLambdasGitSourceGitlabProjectId {
+    extends CreateDeploymentResponseLambdasGitSourceGitlabProjectId {
   final double value;
-  const CreateDeploymentResponseLambdasGitSourceGitlabProjectIdDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasGitSourceGitlabProjectIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

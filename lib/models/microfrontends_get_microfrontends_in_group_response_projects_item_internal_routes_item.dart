@@ -4,7 +4,8 @@
 part of 'microfrontends.dart';
 
 // microfrontends domain models
-class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus
+    implements SdkJsonModel {
   final double? expiry;
   final String src;
   final double status;
@@ -15,74 +16,100 @@ class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus i
     required this.status,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus Function({
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus
+      Function({
     double? expiry,
     String src,
     double status,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus
+      _copyWith({
     Object? expiry = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus(
-    expiry: identical(expiry, sdkOmittedValue) ? this.expiry : expiry as double?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus(
+            expiry: identical(expiry, sdkOmittedValue)
+                ? this.expiry
+                : expiry as double?,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String,
+            status: identical(status, sdkOmittedValue)
+                ? this.status
+                : status as double,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus(
-    expiry: (json['expiry'] as num?)?.toDouble(),
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    status: sdkRequired<double>((json['status'] as num?)?.toDouble(), 'status'),
-  ), json);
-
-  @override
-  Map<String, dynamic> toJson() => {
-    if (expiry case final value?) 'expiry': value,
-    'src': src,
-    'status': status,
-  };
-}
-
-class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction action;
-
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate({required this.action});
-
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate Function({
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction action
-  }) get copyWith => _copyWith;
-
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction,
-  );
-
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate(
-    action: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction>(
-      json['action'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus(
+            expiry: (json['expiry'] as num?)?.toDouble(),
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            status: sdkRequired<double>(
+                (json['status'] as num?)?.toDouble(), 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        if (expiry case final value?) 'expiry': value,
+        'src': src,
+        'status': status,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas implements SdkJsonModel {
-  final List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem> has;
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate mitigate;
+class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction
+      action;
+
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate(
+      {required this.action});
+
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate Function(
+      {GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction
+          action}) get copyWith => _copyWith;
+
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate
+      _copyWith({Object? action = sdkOmittedValue}) =>
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction,
+          );
+
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate(
+            action: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction>(
+              json['action'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+        'action': action.toJson(),
+      };
+}
+
+class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas
+    implements SdkJsonModel {
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem>
+      has;
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate
+      mitigate;
   final String? src;
 
   const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas({
@@ -91,94 +118,129 @@ class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas impl
     this.src,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas Function({
-    List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem> has,
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate mitigate,
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas
+      Function({
+    List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem>
+        has,
+    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate
+        mitigate,
     String? src,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas
+      _copyWith({
     Object? has = sdkOmittedValue,
     Object? mitigate = sdkOmittedValue,
     Object? src = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas(
-    has: identical(
-      has,
-      sdkOmittedValue,
-    ) ? this.has : has as List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem>,
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    ) ? this.mitigate : mitigate as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas(
+            has: identical(
+              has,
+              sdkOmittedValue,
+            )
+                ? this.has
+                : has as List<
+                    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem>,
+            mitigate: identical(
+              mitigate,
+              sdkOmittedValue,
+            )
+                ? this.mitigate
+                : mitigate
+                    as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas(
-    has: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem>>(
-      (json['has'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem.fromJson(e)
-      ).toList(),
-      'has',
-    ),
-    mitigate: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate>(
-      json['mitigate'] != null ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate.fromJson(
-        json['mitigate'] as Map<String, dynamic>
-      ) : null,
-      'mitigate',
-    ),
-    src: json['src'] as String?,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas(
+            has: sdkRequired<
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem>>(
+              (json['has'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem
+                          .fromJson(e))
+                  .toList(),
+              'has',
+            ),
+            mitigate: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate>(
+              json['mitigate'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigate
+                      .fromJson(json['mitigate'] as Map<String, dynamic>)
+                  : null,
+              'mitigate',
+            ),
+            src: json['src'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'has': has.map((item) => item.toJson()).toList(),
-    'mitigate': mitigate.toJson(),
-    if (src case final value?) 'src': value,
-  };
+        'has': has.map((item) => item.toJson()).toList(),
+        'mitigate': mitigate.toJson(),
+        if (src case final value?) 'src': value,
+      };
 }
 
-sealed class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem();
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus.fromJson(json);
+        final value =
+            GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel(value);
+          return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas.fromJson(json);
+        final value =
+            GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel(value);
+          return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel(
-        GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel(
-        GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem");
+    throw FormatException(
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem {
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus value;
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem {
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem {
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas value;
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem {
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

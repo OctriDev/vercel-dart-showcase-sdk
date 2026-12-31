@@ -8,14 +8,19 @@ part of 'user.dart';
 class UserEventPayloadWithOptionalHeaderName implements SdkJsonModel {
   /// Optional `string` value serialized in the `headerName` wire field.
   final String? headerName;
+
   /// Required `string` value serialized in the `justification` wire field.
   final String? justification;
+
   /// Optional enumerated value serialized in the `kind` wire field.
   final UserEventPayloadWithOptionalHeaderNameKind? kind;
+
   /// Required `string` value serialized in the `previousStatus` wire field.
   final String previousStatus;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Optional `string` value serialized in the `url` wire field.
   final String? url;
 
@@ -44,44 +49,66 @@ class UserEventPayloadWithOptionalHeaderName implements SdkJsonModel {
     Object? previousStatus = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalHeaderName(
-    headerName: identical(headerName, sdkOmittedValue) ? this.headerName : headerName as String?,
-    justification: identical(justification, sdkOmittedValue) ? this.justification : justification as String?,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as UserEventPayloadWithOptionalHeaderNameKind?,
-    previousStatus: identical(previousStatus, sdkOmittedValue) ? this.previousStatus : previousStatus as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalHeaderName(
+        headerName: identical(headerName, sdkOmittedValue)
+            ? this.headerName
+            : headerName as String?,
+        justification: identical(justification, sdkOmittedValue)
+            ? this.justification
+            : justification as String?,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as UserEventPayloadWithOptionalHeaderNameKind?,
+        previousStatus: identical(previousStatus, sdkOmittedValue)
+            ? this.previousStatus
+            : previousStatus as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String?,
+      );
 
-  factory UserEventPayloadWithOptionalHeaderName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalHeaderName(
-    headerName: json['headerName'] as String?,
-    justification: json['justification'] as String?,
-    kind: json['kind'] != null ? UserEventPayloadWithOptionalHeaderNameKind.fromJson(json['kind'] as String) : null,
-    previousStatus: sdkRequired<String>(json['previousStatus'] as String?, 'previousStatus'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    url: json['url'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalHeaderName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalHeaderName(
+            headerName: json['headerName'] as String?,
+            justification: json['justification'] as String?,
+            kind: json['kind'] != null
+                ? UserEventPayloadWithOptionalHeaderNameKind.fromJson(
+                    json['kind'] as String)
+                : null,
+            previousStatus: sdkRequired<String>(
+                json['previousStatus'] as String?, 'previousStatus'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            url: json['url'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (headerName case final value?) 'headerName': value,
-    'justification': justification,
-    if (kind case final value?) 'kind': value.toJson(),
-    'previousStatus': previousStatus,
-    'projectId': projectId,
-    if (url case final value?) 'url': value,
-  };
+        if (headerName case final value?) 'headerName': value,
+        'justification': justification,
+        if (kind case final value?) 'kind': value.toJson(),
+        'previousStatus': previousStatus,
+        'projectId': projectId,
+        if (url case final value?) 'url': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithPattern implements SdkJsonModel {
   /// Required `string` value serialized in the `justification` wire field.
   final String justification;
+
   /// Required `string` value serialized in the `pattern` wire field.
   final String pattern;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
   final Map<String, dynamic> additionalProperties;
@@ -91,8 +118,7 @@ class UserEventPayloadWithPattern implements SdkJsonModel {
     required this.pattern,
     required this.projectId,
     required this.projectName,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   UserEventPayloadWithPattern Function({
@@ -107,90 +133,131 @@ class UserEventPayloadWithPattern implements SdkJsonModel {
     Object? pattern = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithPattern(
-    justification: identical(justification, sdkOmittedValue) ? this.justification : justification as String,
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      UserEventPayloadWithPattern(
+        justification: identical(justification, sdkOmittedValue)
+            ? this.justification
+            : justification as String,
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        additionalProperties: additionalProperties,
+      );
 
-  factory UserEventPayloadWithPattern.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithPattern(
-    justification: sdkRequired<String>(json['justification'] as String?, 'justification'),
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    additionalProperties: Map.of(json)..removeWhere(
-      (key, _) => const <String>{'justification', 'pattern', 'projectId', 'projectName'}.contains(key)
-    ),
-  ), json);
+  factory UserEventPayloadWithPattern.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPattern(
+            justification: sdkRequired<String>(
+                json['justification'] as String?, 'justification'),
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{
+                    'justification',
+                    'pattern',
+                    'projectId',
+                    'projectName'
+                  }.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'justification': justification,
-    'pattern': pattern,
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        ...additionalProperties,
+        'justification': justification,
+        'pattern': pattern,
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyNewNameAndOldName implements SdkJsonModel {
   /// Required `string` value serialized in the `newName` wire field.
   final String newName;
+
   /// Required `string` value serialized in the `oldName` wire field.
   final String oldName;
 
-  const UserEventPayloadWithOnlyNewNameAndOldName({required this.newName, required this.oldName});
+  const UserEventPayloadWithOnlyNewNameAndOldName(
+      {required this.newName, required this.oldName});
 
-  UserEventPayloadWithOnlyNewNameAndOldName Function({String newName, String oldName}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyNewNameAndOldName Function(
+      {String newName, String oldName}) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyNewNameAndOldName _copyWith({
     Object? newName = sdkOmittedValue,
     Object? oldName = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyNewNameAndOldName(
-    newName: identical(newName, sdkOmittedValue) ? this.newName : newName as String,
-    oldName: identical(oldName, sdkOmittedValue) ? this.oldName : oldName as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyNewNameAndOldName(
+        newName: identical(newName, sdkOmittedValue)
+            ? this.newName
+            : newName as String,
+        oldName: identical(oldName, sdkOmittedValue)
+            ? this.oldName
+            : oldName as String,
+      );
 
-  factory UserEventPayloadWithOnlyNewNameAndOldName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyNewNameAndOldName(
-    newName: sdkRequired<String>(json['newName'] as String?, 'newName'),
-    oldName: sdkRequired<String>(json['oldName'] as String?, 'oldName'),
-  ), json);
+  factory UserEventPayloadWithOnlyNewNameAndOldName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyNewNameAndOldName(
+            newName: sdkRequired<String>(json['newName'] as String?, 'newName'),
+            oldName: sdkRequired<String>(json['oldName'] as String?, 'oldName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'newName': newName,
-    'oldName': oldName,
-  };
+        'newName': newName,
+        'oldName': oldName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithConnectorId implements SdkJsonModel {
   /// Required `string` value serialized in the `connectorId` wire field.
   final String connectorId;
+
   /// Required `string` value serialized in the `connectorService` wire field.
   final String connectorService;
+
   /// Required `string` value serialized in the `connectorType` wire field.
   final String connectorType;
+
   /// Optional enumerated value serialized in the `emailVerified` wire field.
   final UserEventPayloadWithConnectorIdEmailVerified? emailVerified;
+
   /// Required `string` value serialized in the `environment` wire field.
   final String environment;
+
   /// Required `string` value serialized in the `externalIssuer` wire field.
   final String externalIssuer;
+
   /// Required `string` value serialized in the `externalSubject` wire field.
   final String externalSubject;
+
   /// Required `string` value serialized in the `host` wire field.
   final String host;
+
   /// Optional `string` value serialized in the `installationId` wire field.
   final String? installationId;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `sessionId` wire field.
   final String sessionId;
+
   /// Optional `string` value serialized in the `tenantId` wire field.
   final String? tenantId;
 
@@ -237,65 +304,102 @@ class UserEventPayloadWithConnectorId implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? sessionId = sdkOmittedValue,
     Object? tenantId = sdkOmittedValue,
-  }) => UserEventPayloadWithConnectorId(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    connectorService: identical(connectorService, sdkOmittedValue) ? this.connectorService : connectorService as String,
-    connectorType: identical(connectorType, sdkOmittedValue) ? this.connectorType : connectorType as String,
-    emailVerified: identical(
-      emailVerified,
-      sdkOmittedValue,
-    ) ? this.emailVerified : emailVerified as UserEventPayloadWithConnectorIdEmailVerified?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    externalIssuer: identical(externalIssuer, sdkOmittedValue) ? this.externalIssuer : externalIssuer as String,
-    externalSubject: identical(externalSubject, sdkOmittedValue) ? this.externalSubject : externalSubject as String,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-    installationId: identical(installationId, sdkOmittedValue) ? this.installationId : installationId as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    sessionId: identical(sessionId, sdkOmittedValue) ? this.sessionId : sessionId as String,
-    tenantId: identical(tenantId, sdkOmittedValue) ? this.tenantId : tenantId as String?,
-  );
+  }) =>
+      UserEventPayloadWithConnectorId(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        connectorService: identical(connectorService, sdkOmittedValue)
+            ? this.connectorService
+            : connectorService as String,
+        connectorType: identical(connectorType, sdkOmittedValue)
+            ? this.connectorType
+            : connectorType as String,
+        emailVerified: identical(
+          emailVerified,
+          sdkOmittedValue,
+        )
+            ? this.emailVerified
+            : emailVerified as UserEventPayloadWithConnectorIdEmailVerified?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        externalIssuer: identical(externalIssuer, sdkOmittedValue)
+            ? this.externalIssuer
+            : externalIssuer as String,
+        externalSubject: identical(externalSubject, sdkOmittedValue)
+            ? this.externalSubject
+            : externalSubject as String,
+        host: identical(host, sdkOmittedValue) ? this.host : host as String,
+        installationId: identical(installationId, sdkOmittedValue)
+            ? this.installationId
+            : installationId as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        sessionId: identical(sessionId, sdkOmittedValue)
+            ? this.sessionId
+            : sessionId as String,
+        tenantId: identical(tenantId, sdkOmittedValue)
+            ? this.tenantId
+            : tenantId as String?,
+      );
 
   factory UserEventPayloadWithConnectorId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithConnectorId(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    connectorService: sdkRequired<String>(json['connectorService'] as String?, 'connectorService'),
-    connectorType: sdkRequired<String>(json['connectorType'] as String?, 'connectorType'),
-    emailVerified: json['emailVerified'] != null
-      ? UserEventPayloadWithConnectorIdEmailVerified.fromJson(json['emailVerified'] as bool)
-      : null,
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    externalIssuer: sdkRequired<String>(json['externalIssuer'] as String?, 'externalIssuer'),
-    externalSubject: sdkRequired<String>(json['externalSubject'] as String?, 'externalSubject'),
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-    installationId: json['installationId'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    sessionId: sdkRequired<String>(json['sessionId'] as String?, 'sessionId'),
-    tenantId: json['tenantId'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithConnectorId(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            connectorService: sdkRequired<String>(
+                json['connectorService'] as String?, 'connectorService'),
+            connectorType: sdkRequired<String>(
+                json['connectorType'] as String?, 'connectorType'),
+            emailVerified: json['emailVerified'] != null
+                ? UserEventPayloadWithConnectorIdEmailVerified.fromJson(
+                    json['emailVerified'] as bool)
+                : null,
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            externalIssuer: sdkRequired<String>(
+                json['externalIssuer'] as String?, 'externalIssuer'),
+            externalSubject: sdkRequired<String>(
+                json['externalSubject'] as String?, 'externalSubject'),
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+            installationId: json['installationId'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            sessionId:
+                sdkRequired<String>(json['sessionId'] as String?, 'sessionId'),
+            tenantId: json['tenantId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'connectorService': connectorService,
-    'connectorType': connectorType,
-    if (emailVerified case final value?) 'emailVerified': value.toJson(),
-    'environment': environment,
-    'externalIssuer': externalIssuer,
-    'externalSubject': externalSubject,
-    'host': host,
-    if (installationId case final value?) 'installationId': value,
-    'projectId': projectId,
-    'sessionId': sessionId,
-    if (tenantId case final value?) 'tenantId': value,
-  };
+        'connectorId': connectorId,
+        'connectorService': connectorService,
+        'connectorType': connectorType,
+        if (emailVerified case final value?) 'emailVerified': value.toJson(),
+        'environment': environment,
+        'externalIssuer': externalIssuer,
+        'externalSubject': externalSubject,
+        'host': host,
+        if (installationId case final value?) 'installationId': value,
+        'projectId': projectId,
+        'sessionId': sessionId,
+        if (tenantId case final value?) 'tenantId': value,
+      };
 }
 
 /// Optional object value serialized in the `passport` wire field.
-class UserEventPayloadWithNextPassportAndProjectIdNextPassport implements SdkJsonModel {
+class UserEventPayloadWithNextPassportAndProjectIdNextPassport
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `connectorId` wire field.
   final String connectorId;
+
   /// Required enumerated value serialized in the `deploymentType` wire field.
-  final UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType deploymentType;
+  final UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType
+      deploymentType;
 
   const UserEventPayloadWithNextPassportAndProjectIdNextPassport({
     required this.connectorId,
@@ -304,36 +408,49 @@ class UserEventPayloadWithNextPassportAndProjectIdNextPassport implements SdkJso
 
   UserEventPayloadWithNextPassportAndProjectIdNextPassport Function({
     String connectorId,
-    UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType deploymentType,
+    UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithNextPassportAndProjectIdNextPassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => UserEventPayloadWithNextPassportAndProjectIdNextPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType,
-  );
+  }) =>
+      UserEventPayloadWithNextPassportAndProjectIdNextPassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType,
+      );
 
-  factory UserEventPayloadWithNextPassportAndProjectIdNextPassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextPassportAndProjectIdNextPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType>(
-      json['deploymentType'] != null
-        ? UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextPassportAndProjectIdNextPassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextPassportAndProjectIdNextPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType: sdkRequired<
+                UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? UserEventPayloadWithNextPassportAndProjectIdNextPassportDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Required object value serialized in the `next` wire field.
@@ -343,38 +460,48 @@ class UserEventPayloadWithNextPassportAndProjectIdNext implements SdkJsonModel {
 
   const UserEventPayloadWithNextPassportAndProjectIdNext({this.passport});
 
-  UserEventPayloadWithNextPassportAndProjectIdNext Function({
-    UserEventPayloadWithNextPassportAndProjectIdNextPassport? passport
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithNextPassportAndProjectIdNext Function(
+          {UserEventPayloadWithNextPassportAndProjectIdNextPassport? passport})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNextPassportAndProjectIdNext _copyWith(
-    {Object? passport = sdkOmittedValue}
-  ) => UserEventPayloadWithNextPassportAndProjectIdNext(
-    passport: identical(
-      passport,
-      sdkOmittedValue,
-    ) ? this.passport : passport as UserEventPayloadWithNextPassportAndProjectIdNextPassport?,
-  );
+          {Object? passport = sdkOmittedValue}) =>
+      UserEventPayloadWithNextPassportAndProjectIdNext(
+        passport: identical(
+          passport,
+          sdkOmittedValue,
+        )
+            ? this.passport
+            : passport
+                as UserEventPayloadWithNextPassportAndProjectIdNextPassport?,
+      );
 
-  factory UserEventPayloadWithNextPassportAndProjectIdNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextPassportAndProjectIdNext(
-    passport: json['passport'] != null ? UserEventPayloadWithNextPassportAndProjectIdNextPassport.fromJson(
-      json['passport'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UserEventPayloadWithNextPassportAndProjectIdNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextPassportAndProjectIdNext(
+            passport: json['passport'] != null
+                ? UserEventPayloadWithNextPassportAndProjectIdNextPassport
+                    .fromJson(json['passport'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (passport case final value?) 'passport': value.toJson(),
-  };
+        if (passport case final value?) 'passport': value.toJson(),
+      };
 }
 
 /// Optional object value serialized in the `passport` wire field.
-class UserEventPayloadWithNextPassportAndProjectIdPreviousPassport implements SdkJsonModel {
+class UserEventPayloadWithNextPassportAndProjectIdPreviousPassport
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `connectorId` wire field.
   final String connectorId;
+
   /// Required enumerated value serialized in the `deploymentType` wire field.
-  final UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType deploymentType;
+  final UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType
+      deploymentType;
 
   const UserEventPayloadWithNextPassportAndProjectIdPreviousPassport({
     required this.connectorId,
@@ -383,36 +510,47 @@ class UserEventPayloadWithNextPassportAndProjectIdPreviousPassport implements Sd
 
   UserEventPayloadWithNextPassportAndProjectIdPreviousPassport Function({
     String connectorId,
-    UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType deploymentType,
+    UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithNextPassportAndProjectIdPreviousPassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => UserEventPayloadWithNextPassportAndProjectIdPreviousPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType,
-  );
+  }) =>
+      UserEventPayloadWithNextPassportAndProjectIdPreviousPassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType,
+      );
 
-  factory UserEventPayloadWithNextPassportAndProjectIdPreviousPassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextPassportAndProjectIdPreviousPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType>(
-      json['deploymentType'] != null
-        ? UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextPassportAndProjectIdPreviousPassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextPassportAndProjectIdPreviousPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType: sdkRequired<
+                UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? UserEventPayloadWithNextPassportAndProjectIdPreviousPassportDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }

@@ -9,14 +9,18 @@ enum CreateKmsIssuerRequestPolicyConnexGrantKind {
 
   static CreateKmsIssuerRequestPolicyConnexGrantKind fromJson(String value) {
     switch (value) {
-      case 'connex-grant': return CreateKmsIssuerRequestPolicyConnexGrantKind.connexGrant;
-      default: throw ArgumentError('Unknown CreateKmsIssuerRequestPolicyConnexGrantKind: $value');
+      case 'connex-grant':
+        return CreateKmsIssuerRequestPolicyConnexGrantKind.connexGrant;
+      default:
+        throw ArgumentError(
+            'Unknown CreateKmsIssuerRequestPolicyConnexGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateKmsIssuerRequestPolicyConnexGrantKind.connexGrant: return 'connex-grant';
+      case CreateKmsIssuerRequestPolicyConnexGrantKind.connexGrant:
+        return 'connex-grant';
     }
   }
 
@@ -27,16 +31,21 @@ enum CreateKmsIssuerRequestPolicyConnexGrantKind {
 enum CreateKmsIssuerResponsePoliciesItemProjectGrantKind {
   projectGrant;
 
-  static CreateKmsIssuerResponsePoliciesItemProjectGrantKind fromJson(String value) {
+  static CreateKmsIssuerResponsePoliciesItemProjectGrantKind fromJson(
+      String value) {
     switch (value) {
-      case 'project-grant': return CreateKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant;
-      default: throw ArgumentError('Unknown CreateKmsIssuerResponsePoliciesItemProjectGrantKind: $value');
+      case 'project-grant':
+        return CreateKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant;
+      default:
+        throw ArgumentError(
+            'Unknown CreateKmsIssuerResponsePoliciesItemProjectGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant: return 'project-grant';
+      case CreateKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant:
+        return 'project-grant';
     }
   }
 
@@ -47,16 +56,21 @@ enum CreateKmsIssuerResponsePoliciesItemProjectGrantKind {
 enum CreateKmsIssuerResponsePoliciesItemConnexGrantKind {
   connexGrant;
 
-  static CreateKmsIssuerResponsePoliciesItemConnexGrantKind fromJson(String value) {
+  static CreateKmsIssuerResponsePoliciesItemConnexGrantKind fromJson(
+      String value) {
     switch (value) {
-      case 'connex-grant': return CreateKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant;
-      default: throw ArgumentError('Unknown CreateKmsIssuerResponsePoliciesItemConnexGrantKind: $value');
+      case 'connex-grant':
+        return CreateKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant;
+      default:
+        throw ArgumentError(
+            'Unknown CreateKmsIssuerResponsePoliciesItemConnexGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant: return 'connex-grant';
+      case CreateKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant:
+        return 'connex-grant';
     }
   }
 
@@ -66,25 +80,29 @@ enum CreateKmsIssuerResponsePoliciesItemConnexGrantKind {
 
 /// Informational marker for a system-owned default drain.
 final class CreateLogDrainResponseSourceSelfServedDefaultFor {
-
   final String value;
 
   const CreateLogDrainResponseSourceSelfServedDefaultFor._(this.value);
 
-  factory CreateLogDrainResponseSourceSelfServedDefaultFor.fromJson(String value) =>
-    CreateLogDrainResponseSourceSelfServedDefaultFor._(value);
+  factory CreateLogDrainResponseSourceSelfServedDefaultFor.fromJson(
+          String value) =>
+      CreateLogDrainResponseSourceSelfServedDefaultFor._(value);
 
-  static const eveTracing = CreateLogDrainResponseSourceSelfServedDefaultFor._('eve-tracing');
+  static const eveTracing =
+      CreateLogDrainResponseSourceSelfServedDefaultFor._('eve-tracing');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateLogDrainResponseSourceSelfServedDefaultFor && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateLogDrainResponseSourceSelfServedDefaultFor &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateLogDrainResponseSourceSelfServedKind {
@@ -92,14 +110,18 @@ enum CreateLogDrainResponseSourceSelfServedKind {
 
   static CreateLogDrainResponseSourceSelfServedKind fromJson(String value) {
     switch (value) {
-      case 'self-served': return CreateLogDrainResponseSourceSelfServedKind.selfServed;
-      default: throw ArgumentError('Unknown CreateLogDrainResponseSourceSelfServedKind: $value');
+      case 'self-served':
+        return CreateLogDrainResponseSourceSelfServedKind.selfServed;
+      default:
+        throw ArgumentError(
+            'Unknown CreateLogDrainResponseSourceSelfServedKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateLogDrainResponseSourceSelfServedKind.selfServed: return 'self-served';
+      case CreateLogDrainResponseSourceSelfServedKind.selfServed:
+        return 'self-served';
     }
   }
 
@@ -112,14 +134,18 @@ enum CreateLogDrainResponseSourceIntegrationKind {
 
   static CreateLogDrainResponseSourceIntegrationKind fromJson(String value) {
     switch (value) {
-      case 'integration': return CreateLogDrainResponseSourceIntegrationKind.integration;
-      default: throw ArgumentError('Unknown CreateLogDrainResponseSourceIntegrationKind: $value');
+      case 'integration':
+        return CreateLogDrainResponseSourceIntegrationKind.integration;
+      default:
+        throw ArgumentError(
+            'Unknown CreateLogDrainResponseSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateLogDrainResponseSourceIntegrationKind.integration: return 'integration';
+      case CreateLogDrainResponseSourceIntegrationKind.integration:
+        return 'integration';
     }
   }
 
@@ -128,40 +154,49 @@ enum CreateLogDrainResponseSourceIntegrationKind {
 }
 
 final class CreateProjectCheckRequestSourceGithubProvider {
-
   final String value;
 
   const CreateProjectCheckRequestSourceGithubProvider._(this.value);
 
-  factory CreateProjectCheckRequestSourceGithubProvider.fromJson(String value) =>
-    CreateProjectCheckRequestSourceGithubProvider._(value);
+  factory CreateProjectCheckRequestSourceGithubProvider.fromJson(
+          String value) =>
+      CreateProjectCheckRequestSourceGithubProvider._(value);
 
-  static const github = CreateProjectCheckRequestSourceGithubProvider._('github');
+  static const github =
+      CreateProjectCheckRequestSourceGithubProvider._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectCheckRequestSourceGithubProvider && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectCheckRequestSourceGithubProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectCheckResponseSourceIntegrationKind {
   integration;
 
-  static CreateProjectCheckResponseSourceIntegrationKind fromJson(String value) {
+  static CreateProjectCheckResponseSourceIntegrationKind fromJson(
+      String value) {
     switch (value) {
-      case 'integration': return CreateProjectCheckResponseSourceIntegrationKind.integration;
-      default: throw ArgumentError('Unknown CreateProjectCheckResponseSourceIntegrationKind: $value');
+      case 'integration':
+        return CreateProjectCheckResponseSourceIntegrationKind.integration;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectCheckResponseSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectCheckResponseSourceIntegrationKind.integration: return 'integration';
+      case CreateProjectCheckResponseSourceIntegrationKind.integration:
+        return 'integration';
     }
   }
 
@@ -174,14 +209,18 @@ enum CreateProjectCheckResponseSourceWebhookKind {
 
   static CreateProjectCheckResponseSourceWebhookKind fromJson(String value) {
     switch (value) {
-      case 'webhook': return CreateProjectCheckResponseSourceWebhookKind.webhook;
-      default: throw ArgumentError('Unknown CreateProjectCheckResponseSourceWebhookKind: $value');
+      case 'webhook':
+        return CreateProjectCheckResponseSourceWebhookKind.webhook;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectCheckResponseSourceWebhookKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectCheckResponseSourceWebhookKind.webhook: return 'webhook';
+      case CreateProjectCheckResponseSourceWebhookKind.webhook:
+        return 'webhook';
     }
   }
 
@@ -192,16 +231,21 @@ enum CreateProjectCheckResponseSourceWebhookKind {
 enum CreateProjectCheckResponseSourceGitProviderKind {
   gitProvider;
 
-  static CreateProjectCheckResponseSourceGitProviderKind fromJson(String value) {
+  static CreateProjectCheckResponseSourceGitProviderKind fromJson(
+      String value) {
     switch (value) {
-      case 'git-provider': return CreateProjectCheckResponseSourceGitProviderKind.gitProvider;
-      default: throw ArgumentError('Unknown CreateProjectCheckResponseSourceGitProviderKind: $value');
+      case 'git-provider':
+        return CreateProjectCheckResponseSourceGitProviderKind.gitProvider;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectCheckResponseSourceGitProviderKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectCheckResponseSourceGitProviderKind.gitProvider: return 'git-provider';
+      case CreateProjectCheckResponseSourceGitProviderKind.gitProvider:
+        return 'git-provider';
     }
   }
 
@@ -210,60 +254,70 @@ enum CreateProjectCheckResponseSourceGitProviderKind {
 }
 
 final class CreateProjectCheckResponseSourceGitProviderProvider {
-
   final String value;
 
   const CreateProjectCheckResponseSourceGitProviderProvider._(this.value);
 
-  factory CreateProjectCheckResponseSourceGitProviderProvider.fromJson(String value) =>
-    CreateProjectCheckResponseSourceGitProviderProvider._(value);
+  factory CreateProjectCheckResponseSourceGitProviderProvider.fromJson(
+          String value) =>
+      CreateProjectCheckResponseSourceGitProviderProvider._(value);
 
-  static const bitbucket = CreateProjectCheckResponseSourceGitProviderProvider._('bitbucket');
-  static const github = CreateProjectCheckResponseSourceGitProviderProvider._('github');
-  static const gitlab = CreateProjectCheckResponseSourceGitProviderProvider._('gitlab');
+  static const bitbucket =
+      CreateProjectCheckResponseSourceGitProviderProvider._('bitbucket');
+  static const github =
+      CreateProjectCheckResponseSourceGitProviderProvider._('github');
+  static const gitlab =
+      CreateProjectCheckResponseSourceGitProviderProvider._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectCheckResponseSourceGitProviderProvider && other.value == value;
+      other is CreateProjectCheckResponseSourceGitProviderProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectEnvBodyObjectTargetItem {
-
   final String value;
 
   const CreateProjectEnvBodyObjectTargetItem._(this.value);
 
-  factory CreateProjectEnvBodyObjectTargetItem.fromJson(String value) => CreateProjectEnvBodyObjectTargetItem._(value);
+  factory CreateProjectEnvBodyObjectTargetItem.fromJson(String value) =>
+      CreateProjectEnvBodyObjectTargetItem._(value);
 
-  static const production = CreateProjectEnvBodyObjectTargetItem._('production');
+  static const production =
+      CreateProjectEnvBodyObjectTargetItem._('production');
   static const preview = CreateProjectEnvBodyObjectTargetItem._('preview');
-  static const development = CreateProjectEnvBodyObjectTargetItem._('development');
+  static const development =
+      CreateProjectEnvBodyObjectTargetItem._('development');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateProjectEnvBodyObjectTargetItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateProjectEnvBodyObjectTargetItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of environment variable
 final class CreateProjectEnvBodyObjectType {
-
   final String value;
 
   const CreateProjectEnvBodyObjectType._(this.value);
 
-  factory CreateProjectEnvBodyObjectType.fromJson(String value) => CreateProjectEnvBodyObjectType._(value);
+  factory CreateProjectEnvBodyObjectType.fromJson(String value) =>
+      CreateProjectEnvBodyObjectType._(value);
 
   static const system = CreateProjectEnvBodyObjectType._('system');
   static const encrypted = CreateProjectEnvBodyObjectType._('encrypted');
@@ -272,10 +326,13 @@ final class CreateProjectEnvBodyObjectType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateProjectEnvBodyObjectType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateProjectEnvBodyObjectType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

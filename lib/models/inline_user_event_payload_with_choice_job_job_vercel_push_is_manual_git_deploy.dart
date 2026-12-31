@@ -6,77 +6,91 @@ part of 'inline.dart';
 // Inline operation models
 /// Since 28 Feb 2024 If set to true, identifies that the git job was created for a manual git deployment
 final class UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy._(this.value);
+  const UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy._(value);
+  factory UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobVercelPushIsManualGitDeploy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `action` wire field.
 final class UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction._(this.value);
+  const UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction._(value);
+  factory UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction._(value);
 
   static const autoApprovedMember =
-    UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction._('auto-approved-member');
+      UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction._(
+          'auto-approved-member');
   static const autoApprovedPendingInvite =
-    UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction._('auto-approved-pending-invite');
+      UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction._(
+          'auto-approved-pending-invite');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `provider` wire field.
 final class UserEventPayloadWithChoiceJobJobVercelPushProvider {
-
   final String value;
 
   const UserEventPayloadWithChoiceJobJobVercelPushProvider._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushProvider.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobVercelPushProvider._(value);
+  factory UserEventPayloadWithChoiceJobJobVercelPushProvider.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobVercelPushProvider._(value);
 
-  static const vercel = UserEventPayloadWithChoiceJobJobVercelPushProvider._('vercel');
+  static const vercel =
+      UserEventPayloadWithChoiceJobJobVercelPushProvider._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithChoiceJobJobVercelPushProvider && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithChoiceJobJobVercelPushProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `type` wire field.
@@ -85,14 +99,18 @@ enum UserEventPayloadWithChoiceJobJobVercelPushType {
 
   static UserEventPayloadWithChoiceJobJobVercelPushType fromJson(String value) {
     switch (value) {
-      case 'vercel-push': return UserEventPayloadWithChoiceJobJobVercelPushType.vercelPush;
-      default: throw ArgumentError('Unknown UserEventPayloadWithChoiceJobJobVercelPushType: $value');
+      case 'vercel-push':
+        return UserEventPayloadWithChoiceJobJobVercelPushType.vercelPush;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithChoiceJobJobVercelPushType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithChoiceJobJobVercelPushType.vercelPush: return 'vercel-push';
+      case UserEventPayloadWithChoiceJobJobVercelPushType.vercelPush:
+        return 'vercel-push';
     }
   }
 
@@ -102,235 +120,308 @@ enum UserEventPayloadWithChoiceJobJobVercelPushType {
 
 /// Optional enumerated value serialized in the `authorized` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobCursorOriginPushAuthorized &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Since 6 Nov 2025 The verification status of the commit. - 'verified' if the commit is verified - 'unverified' if the
 /// commit is not verified - 'unknown' if the commit verification status is unknown or not supported
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._(
+          value);
 
-  static const unknown = UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._('unknown');
-  static const unverified = UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._('unverified');
-  static const verified = UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._('verified');
+  static const unknown =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._(
+          'unknown');
+  static const unverified =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._(
+          'unverified');
+  static const verified =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification._(
+          'verified');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `eventful` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushEventful {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobCursorOriginPushEventful._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushEventful.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushEventful._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushEventful.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushEventful._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginPushEventful._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginPushEventful._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushEventful._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushEventful._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushEventful && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobCursorOriginPushEventful &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `forced` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushForced {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobCursorOriginPushForced._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushForced.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushForced._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushForced.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushForced._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginPushForced._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginPushForced._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushForced._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushForced._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushForced && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobCursorOriginPushForced &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `forceNew` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobCursorOriginPushForceNew &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `onCommit` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit._(
+          value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit._(
+          false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `onPullRequest` wire field.
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest
+          ._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobCursorOriginPushGitCommentsOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Since February 2022 All the hashtag-vercel tags found in the commit message triggering the deploy. For example, #VERCEL_DO_SOMETHING
 final class UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(this.value);
+  const UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(value);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          value);
 
   static const vercelBuildMachineTurbo =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_MACHINE=TURBO');
-  static const vercelBuildPrio1 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_1');
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_MACHINE=TURBO');
+  static const vercelBuildPrio1 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_1');
   static const vercelBuildPrio10 =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_10');
-  static const vercelBuildPrio2 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_2');
-  static const vercelBuildPrio3 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_3');
-  static const vercelBuildPrio4 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_4');
-  static const vercelBuildPrio5 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_5');
-  static const vercelBuildPrio6 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_6');
-  static const vercelBuildPrio7 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_7');
-  static const vercelBuildPrio8 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_8');
-  static const vercelBuildPrio9 = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_9');
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_10');
+  static const vercelBuildPrio2 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_2');
+  static const vercelBuildPrio3 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_3');
+  static const vercelBuildPrio4 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_4');
+  static const vercelBuildPrio5 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_5');
+  static const vercelBuildPrio6 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_6');
+  static const vercelBuildPrio7 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_7');
+  static const vercelBuildPrio8 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_8');
+  static const vercelBuildPrio9 =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_9');
   static const vercelSddjAfterGetRepoForceCancel =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
-    '#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_CANCEL'
-  );
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_CANCEL');
   static const vercelSddjAfterGetRepoForceError =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
-    '#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_ERROR'
-  );
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_ERROR');
   static const vercelSddjAfterVerifyForceCancel =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
-    '#VERCEL_SDDJ_AFTER_VERIFY_FORCE_CANCEL'
-  );
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_AFTER_VERIFY_FORCE_CANCEL');
   static const vercelSddjAfterVerifyForceError =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_SDDJ_AFTER_VERIFY_FORCE_ERROR');
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_AFTER_VERIFY_FORCE_ERROR');
   static const vercelSddjBeforeBuildJobQueuedError =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
-    '#VERCEL_SDDJ_BEFORE_BUILD_JOB_QUEUED_ERROR'
-  );
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_BEFORE_BUILD_JOB_QUEUED_ERROR');
   static const vercelSddjForceGitForkError =
-    UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_SDDJ_FORCE_GIT_FORK_ERROR');
-  static const vercelSkip = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_SKIP');
-  static const vercelV0Message = UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._('#VERCEL_V0_MESSAGE');
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_FORCE_GIT_FORK_ERROR');
+  static const vercelSkip =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_SKIP');
+  static const vercelV0Message =
+      UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem._(
+          '#VERCEL_V0_MESSAGE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobCursorOriginPushGitHashtagVercelItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

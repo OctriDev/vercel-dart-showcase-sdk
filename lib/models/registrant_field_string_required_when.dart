@@ -9,46 +9,61 @@ class RegistrantFieldStringRequiredWhenObject implements SdkJsonModel {
 
   const RegistrantFieldStringRequiredWhenObject({required this.valueIn});
 
-  RegistrantFieldStringRequiredWhenObject Function({List<String> valueIn}) get copyWith => _copyWith;
+  RegistrantFieldStringRequiredWhenObject Function({List<String> valueIn})
+      get copyWith => _copyWith;
 
   RegistrantFieldStringRequiredWhenObject _copyWith(
-    {Object? valueIn = sdkOmittedValue}
-  ) => RegistrantFieldStringRequiredWhenObject(
-    valueIn: identical(valueIn, sdkOmittedValue) ? this.valueIn : valueIn as List<String>,
-  );
+          {Object? valueIn = sdkOmittedValue}) =>
+      RegistrantFieldStringRequiredWhenObject(
+        valueIn: identical(valueIn, sdkOmittedValue)
+            ? this.valueIn
+            : valueIn as List<String>,
+      );
 
-  factory RegistrantFieldStringRequiredWhenObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RegistrantFieldStringRequiredWhenObject(
-    valueIn: sdkRequired<List<String>>((json['value_in'] as List?)?.map((e) => e as String).toList(), 'value_in'),
-  ), json);
+  factory RegistrantFieldStringRequiredWhenObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RegistrantFieldStringRequiredWhenObject(
+            valueIn: sdkRequired<List<String>>(
+                (json['value_in'] as List?)?.map((e) => e as String).toList(),
+                'value_in'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value_in': valueIn,
-  };
+        'value_in': valueIn,
+      };
 }
 
 sealed class RegistrantFieldStringRequiredWhen extends SdkUnion {
   const RegistrantFieldStringRequiredWhen();
   factory RegistrantFieldStringRequiredWhen.fromJson(Object? json) {
-    if (json is String) { return RegistrantFieldStringRequiredWhenString(json); }
+    if (json is String) {
+      return RegistrantFieldStringRequiredWhenString(json);
+    }
     try {
       return RegistrantFieldStringRequiredWhenObjectModel(
-        RegistrantFieldStringRequiredWhenObject.fromJson(json as Map<String, dynamic>)
-      );
+          RegistrantFieldStringRequiredWhenObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for RegistrantFieldStringRequiredWhen");
+    throw FormatException(
+        "No variant matched for RegistrantFieldStringRequiredWhen");
   }
 }
 
-final class RegistrantFieldStringRequiredWhenString extends RegistrantFieldStringRequiredWhen {
+final class RegistrantFieldStringRequiredWhenString
+    extends RegistrantFieldStringRequiredWhen {
   final String value;
   const RegistrantFieldStringRequiredWhenString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class RegistrantFieldStringRequiredWhenObjectModel extends RegistrantFieldStringRequiredWhen {
+final class RegistrantFieldStringRequiredWhenObjectModel
+    extends RegistrantFieldStringRequiredWhen {
   final RegistrantFieldStringRequiredWhenObject value;
   const RegistrantFieldStringRequiredWhenObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

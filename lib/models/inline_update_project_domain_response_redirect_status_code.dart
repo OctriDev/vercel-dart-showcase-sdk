@@ -5,13 +5,13 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateProjectDomainResponseRedirectStatusCode {
-
   final double value;
 
   const UpdateProjectDomainResponseRedirectStatusCode._(this.value);
 
-  factory UpdateProjectDomainResponseRedirectStatusCode.fromJson(double value) =>
-    UpdateProjectDomainResponseRedirectStatusCode._(value);
+  factory UpdateProjectDomainResponseRedirectStatusCode.fromJson(
+          double value) =>
+      UpdateProjectDomainResponseRedirectStatusCode._(value);
 
   static const v301 = UpdateProjectDomainResponseRedirectStatusCode._(301);
   static const v302 = UpdateProjectDomainResponseRedirectStatusCode._(302);
@@ -20,46 +20,52 @@ final class UpdateProjectDomainResponseRedirectStatusCode {
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectDomainResponseRedirectStatusCode && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectDomainResponseRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
 /// project until the challenge in `verification` is completed.
 final class UpdateProjectDomainResponseVerified {
-
   final bool value;
 
   const UpdateProjectDomainResponseVerified._(this.value);
 
-  factory UpdateProjectDomainResponseVerified.fromJson(bool value) => UpdateProjectDomainResponseVerified._(value);
+  factory UpdateProjectDomainResponseVerified.fromJson(bool value) =>
+      UpdateProjectDomainResponseVerified._(value);
 
   static const false_ = UpdateProjectDomainResponseVerified._(false);
   static const true_ = UpdateProjectDomainResponseVerified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectDomainResponseVerified && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectDomainResponseVerified && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class VerifyProjectDomainResponseRedirectStatusCode {
-
   final double value;
 
   const VerifyProjectDomainResponseRedirectStatusCode._(this.value);
 
-  factory VerifyProjectDomainResponseRedirectStatusCode.fromJson(double value) =>
-    VerifyProjectDomainResponseRedirectStatusCode._(value);
+  factory VerifyProjectDomainResponseRedirectStatusCode.fromJson(
+          double value) =>
+      VerifyProjectDomainResponseRedirectStatusCode._(value);
 
   static const v301 = VerifyProjectDomainResponseRedirectStatusCode._(301);
   static const v302 = VerifyProjectDomainResponseRedirectStatusCode._(302);
@@ -68,68 +74,78 @@ final class VerifyProjectDomainResponseRedirectStatusCode {
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is VerifyProjectDomainResponseRedirectStatusCode && other.value == value;
+  bool operator ==(Object other) =>
+      other is VerifyProjectDomainResponseRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
 /// project until the challenge in `verification` is completed.
 final class VerifyProjectDomainResponseVerified {
-
   final bool value;
 
   const VerifyProjectDomainResponseVerified._(this.value);
 
-  factory VerifyProjectDomainResponseVerified.fromJson(bool value) => VerifyProjectDomainResponseVerified._(value);
+  factory VerifyProjectDomainResponseVerified.fromJson(bool value) =>
+      VerifyProjectDomainResponseVerified._(value);
 
   static const false_ = VerifyProjectDomainResponseVerified._(false);
   static const true_ = VerifyProjectDomainResponseVerified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VerifyProjectDomainResponseVerified && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VerifyProjectDomainResponseVerified && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditProjectEnvRequestBodyTargetItem {
-
   final String value;
 
   const EditProjectEnvRequestBodyTargetItem._(this.value);
 
-  factory EditProjectEnvRequestBodyTargetItem.fromJson(String value) => EditProjectEnvRequestBodyTargetItem._(value);
+  factory EditProjectEnvRequestBodyTargetItem.fromJson(String value) =>
+      EditProjectEnvRequestBodyTargetItem._(value);
 
   static const production = EditProjectEnvRequestBodyTargetItem._('production');
   static const preview = EditProjectEnvRequestBodyTargetItem._('preview');
-  static const development = EditProjectEnvRequestBodyTargetItem._('development');
+  static const development =
+      EditProjectEnvRequestBodyTargetItem._('development');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditProjectEnvRequestBodyTargetItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditProjectEnvRequestBodyTargetItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of environment variable
 final class EditProjectEnvRequestBodyType {
-
   final String value;
 
   const EditProjectEnvRequestBodyType._(this.value);
 
-  factory EditProjectEnvRequestBodyType.fromJson(String value) => EditProjectEnvRequestBodyType._(value);
+  factory EditProjectEnvRequestBodyType.fromJson(String value) =>
+      EditProjectEnvRequestBodyType._(value);
 
   static const system = EditProjectEnvRequestBodyType._('system');
   static const encrypted = EditProjectEnvRequestBodyType._('encrypted');
@@ -138,64 +154,74 @@ final class EditProjectEnvRequestBodyType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditProjectEnvRequestBodyType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditProjectEnvRequestBodyType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditProjectEnvResponseDecrypted {
-
   final bool value;
 
   const EditProjectEnvResponseDecrypted._(this.value);
 
-  factory EditProjectEnvResponseDecrypted.fromJson(bool value) => EditProjectEnvResponseDecrypted._(value);
+  factory EditProjectEnvResponseDecrypted.fromJson(bool value) =>
+      EditProjectEnvResponseDecrypted._(value);
 
   static const false_ = EditProjectEnvResponseDecrypted._(false);
   static const true_ = EditProjectEnvResponseDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditProjectEnvResponseDecrypted && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditProjectEnvResponseDecrypted && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditProjectEnvResponseInternalContentHintType {
-
   final String value;
 
   const EditProjectEnvResponseInternalContentHintType._(this.value);
 
-  factory EditProjectEnvResponseInternalContentHintType.fromJson(String value) =>
-    EditProjectEnvResponseInternalContentHintType._(value);
+  factory EditProjectEnvResponseInternalContentHintType.fromJson(
+          String value) =>
+      EditProjectEnvResponseInternalContentHintType._(value);
 
-  static const flagsSecret = EditProjectEnvResponseInternalContentHintType._('flags-secret');
+  static const flagsSecret =
+      EditProjectEnvResponseInternalContentHintType._('flags-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditProjectEnvResponseInternalContentHintType && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditProjectEnvResponseInternalContentHintType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditProjectEnvResponseType {
-
   final String value;
 
   const EditProjectEnvResponseType._(this.value);
 
-  factory EditProjectEnvResponseType.fromJson(String value) => EditProjectEnvResponseType._(value);
+  factory EditProjectEnvResponseType.fromJson(String value) =>
+      EditProjectEnvResponseType._(value);
 
   static const encrypted = EditProjectEnvResponseType._('encrypted');
   static const plain = EditProjectEnvResponseType._('plain');
@@ -205,54 +231,63 @@ final class EditProjectEnvResponseType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditProjectEnvResponseType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditProjectEnvResponseType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class EditProjectEnvResponseVisibility {
-
   final String value;
 
   const EditProjectEnvResponseVisibility._(this.value);
 
-  factory EditProjectEnvResponseVisibility.fromJson(String value) => EditProjectEnvResponseVisibility._(value);
+  factory EditProjectEnvResponseVisibility.fromJson(String value) =>
+      EditProjectEnvResponseVisibility._(value);
 
   static const config = EditProjectEnvResponseVisibility._('config');
   static const secret = EditProjectEnvResponseVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditProjectEnvResponseVisibility && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditProjectEnvResponseVisibility && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateWebInsightsToggleResponseValue {
-
   final bool value;
 
   const CreateWebInsightsToggleResponseValue._(this.value);
 
-  factory CreateWebInsightsToggleResponseValue.fromJson(bool value) => CreateWebInsightsToggleResponseValue._(value);
+  factory CreateWebInsightsToggleResponseValue.fromJson(bool value) =>
+      CreateWebInsightsToggleResponseValue._(value);
 
   static const false_ = CreateWebInsightsToggleResponseValue._(false);
   static const true_ = CreateWebInsightsToggleResponseValue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateWebInsightsToggleResponseValue && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateWebInsightsToggleResponseValue && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

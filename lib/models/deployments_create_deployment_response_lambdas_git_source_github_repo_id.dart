@@ -4,25 +4,35 @@
 part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
-sealed class CreateDeploymentResponseLambdasGitSourceGithubRepoId extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasGitSourceGithubRepoId
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasGitSourceGithubRepoId();
-  factory CreateDeploymentResponseLambdasGitSourceGithubRepoId.fromJson(Object? json) {
-    if (json is String) { return CreateDeploymentResponseLambdasGitSourceGithubRepoIdString(json); }
-    if (json is num) { return CreateDeploymentResponseLambdasGitSourceGithubRepoIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CreateDeploymentResponseLambdasGitSourceGithubRepoId");
+  factory CreateDeploymentResponseLambdasGitSourceGithubRepoId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateDeploymentResponseLambdasGitSourceGithubRepoIdString(json);
+    }
+    if (json is num) {
+      return CreateDeploymentResponseLambdasGitSourceGithubRepoIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CreateDeploymentResponseLambdasGitSourceGithubRepoId");
   }
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubRepoIdString
-  extends CreateDeploymentResponseLambdasGitSourceGithubRepoId {
+    extends CreateDeploymentResponseLambdasGitSourceGithubRepoId {
   final String value;
   const CreateDeploymentResponseLambdasGitSourceGithubRepoIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubRepoIdDouble
-  extends CreateDeploymentResponseLambdasGitSourceGithubRepoId {
+    extends CreateDeploymentResponseLambdasGitSourceGithubRepoId {
   final double value;
   const CreateDeploymentResponseLambdasGitSourceGithubRepoIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

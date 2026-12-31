@@ -4,9 +4,12 @@
 part of 'projects_update_microfrontends.dart';
 
 // projects_update_microfrontends domain models
-class UpdateMicrofrontendsResponseDismissedToastsItemValueObject implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue currentValue;
-  final UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue previousValue;
+class UpdateMicrofrontendsResponseDismissedToastsItemValueObject
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue
+      currentValue;
+  final UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue
+      previousValue;
 
   const UpdateMicrofrontendsResponseDismissedToastsItemValueObject({
     required this.currentValue,
@@ -14,90 +17,120 @@ class UpdateMicrofrontendsResponseDismissedToastsItemValueObject implements SdkJ
   });
 
   UpdateMicrofrontendsResponseDismissedToastsItemValueObject Function({
-    UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue currentValue,
-    UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue previousValue,
+    UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue
+        currentValue,
+    UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue
+        previousValue,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseDismissedToastsItemValueObject _copyWith({
     Object? currentValue = sdkOmittedValue,
     Object? previousValue = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseDismissedToastsItemValueObject(
-    currentValue: identical(
-      currentValue,
-      sdkOmittedValue,
-    ) ? this.currentValue : currentValue as UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue,
-    previousValue: identical(
-      previousValue,
-      sdkOmittedValue,
-    ) ? this.previousValue : previousValue as UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseDismissedToastsItemValueObject(
+        currentValue: identical(
+          currentValue,
+          sdkOmittedValue,
+        )
+            ? this.currentValue
+            : currentValue
+                as UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue,
+        previousValue: identical(
+          previousValue,
+          sdkOmittedValue,
+        )
+            ? this.previousValue
+            : previousValue
+                as UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue,
+      );
 
-  factory UpdateMicrofrontendsResponseDismissedToastsItemValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseDismissedToastsItemValueObject(
-    currentValue: sdkRequired<UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue>(
-      json['currentValue'] != null
-        ? UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue.fromJson(json['currentValue'])
-        : null,
-      'currentValue',
-    ),
-    previousValue: sdkRequired<UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue>(
-      json['previousValue'] != null
-        ? UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue.fromJson(json['previousValue'])
-        : null,
-      'previousValue',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseDismissedToastsItemValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseDismissedToastsItemValueObject(
+            currentValue: sdkRequired<
+                UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue>(
+              json['currentValue'] != null
+                  ? UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue
+                      .fromJson(json['currentValue'])
+                  : null,
+              'currentValue',
+            ),
+            previousValue: sdkRequired<
+                UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue>(
+              json['previousValue'] != null
+                  ? UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue
+                      .fromJson(json['previousValue'])
+                  : null,
+              'previousValue',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'currentValue': currentValue.toJson(),
-    'previousValue': previousValue.toJson(),
-  };
+        'currentValue': currentValue.toJson(),
+        'previousValue': previousValue.toJson(),
+      };
 }
 
-sealed class UpdateMicrofrontendsResponseDismissedToastsItemValue extends SdkUnion {
+sealed class UpdateMicrofrontendsResponseDismissedToastsItemValue
+    extends SdkUnion {
   const UpdateMicrofrontendsResponseDismissedToastsItemValue();
-  factory UpdateMicrofrontendsResponseDismissedToastsItemValue.fromJson(Object? json) {
-    if (json is String) { return UpdateMicrofrontendsResponseDismissedToastsItemValueString(json); }
-    if (json is num) { return UpdateMicrofrontendsResponseDismissedToastsItemValueDouble(json.toDouble()); }
+  factory UpdateMicrofrontendsResponseDismissedToastsItemValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateMicrofrontendsResponseDismissedToastsItemValueString(json);
+    }
+    if (json is num) {
+      return UpdateMicrofrontendsResponseDismissedToastsItemValueDouble(
+          json.toDouble());
+    }
     try {
       return UpdateMicrofrontendsResponseDismissedToastsItemValueObjectModel(
-        UpdateMicrofrontendsResponseDismissedToastsItemValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseDismissedToastsItemValueObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseDismissedToastsItemValuePresetModel(
-        UpdateMicrofrontendsResponseDismissedToastsItemValuePreset.fromJson(json as bool)
-      );
+          UpdateMicrofrontendsResponseDismissedToastsItemValuePreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseDismissedToastsItemValue");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseDismissedToastsItemValue");
   }
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValueString
-  extends UpdateMicrofrontendsResponseDismissedToastsItemValue {
+    extends UpdateMicrofrontendsResponseDismissedToastsItemValue {
   final String value;
   const UpdateMicrofrontendsResponseDismissedToastsItemValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValueDouble
-  extends UpdateMicrofrontendsResponseDismissedToastsItemValue {
+    extends UpdateMicrofrontendsResponseDismissedToastsItemValue {
   final double value;
   const UpdateMicrofrontendsResponseDismissedToastsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectModel
-  extends UpdateMicrofrontendsResponseDismissedToastsItemValue {
+    extends UpdateMicrofrontendsResponseDismissedToastsItemValue {
   final UpdateMicrofrontendsResponseDismissedToastsItemValueObject value;
-  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValuePresetModel
-  extends UpdateMicrofrontendsResponseDismissedToastsItemValue {
+    extends UpdateMicrofrontendsResponseDismissedToastsItemValue {
   final UpdateMicrofrontendsResponseDismissedToastsItemValuePreset value;
-  const UpdateMicrofrontendsResponseDismissedToastsItemValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseDismissedToastsItemValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

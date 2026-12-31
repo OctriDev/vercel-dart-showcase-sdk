@@ -7,7 +7,8 @@ import 'sdk_errors.dart';
 
 /// [value], or a refusal that names the field the API left out.
 T sdkRequired<T extends Object>(T? value, String name) =>
-    value ?? (throw ArgumentError.value(null, name, 'Required property is missing'));
+    value ??
+    (throw ArgumentError.value(null, name, 'Required property is missing'));
 
 /// A null for each of the [fields] a caller clears on a model that can clear
 /// the [known] ones.
@@ -28,7 +29,8 @@ Map<String, dynamic> sdkClearedFields(Set<String> fields, Set<String> known) {
 /// every key of the [raw] payload: an untagged union takes such a branch first.
 bool sdkKeepsEveryKey(Map<String, dynamic> raw, Object? encoded) =>
     encoded is Map &&
-    raw.entries.every((entry) => entry.value == null || encoded.containsKey(entry.key));
+    raw.entries.every(
+        (entry) => entry.value == null || encoded.containsKey(entry.key));
 
 /// A generated object model.
 abstract interface class SdkJsonModel {
@@ -228,7 +230,8 @@ class SdkUtils {
         continue;
       }
       final token = number[0]!;
-      final isLong = number[1] == null && number[2] == null && int.tryParse(token) == null;
+      final isLong =
+          number[1] == null && number[2] == null && int.tryParse(token) == null;
       exact.write(isLong ? '"$token"' : token);
       index += token.length - 1;
     }
@@ -242,7 +245,8 @@ class SdkUtils {
   static String _writeJson(Object? value) => switch (value) {
         BigInt() => '$value',
         List() => '[${value.map(_writeJson).join(',')}]',
-        Map() => '{${value.entries.map((entry) => '${jsonEncode('${entry.key}')}:${_writeJson(entry.value)}').join(',')}}',
+        Map() =>
+          '{${value.entries.map((entry) => '${jsonEncode('${entry.key}')}:${_writeJson(entry.value)}').join(',')}}',
         _ => jsonEncode(value),
       };
 
@@ -296,7 +300,12 @@ class SdkUtils {
 
   /// What a union holds, when it is no object: its text, number or list.
   static Object? _plain(Object? value) {
-    if (value == null || value is String || value is num || value is bool || value is Iterable || value is Map) {
+    if (value == null ||
+        value is String ||
+        value is num ||
+        value is bool ||
+        value is Iterable ||
+        value is Map) {
       return value;
     }
     try {
@@ -323,9 +332,7 @@ class SdkUtils {
     final parts = <String>[];
     for (final entry in params.entries) {
       final value = entry.value;
-      final wrapped = value is SdkQueryValue
-          ? value
-          : SdkQueryValue(value);
+      final wrapped = value is SdkQueryValue ? value : SdkQueryValue(value);
       final wireValue = _plain(wrapped.value);
       if (wireValue == null || identical(wireValue, sdkOmittedValue)) {
         continue;
@@ -339,11 +346,14 @@ class SdkUtils {
       final members = _objectMembers(wireValue);
       if (wrapped.style == 'deepObject') {
         for (final (name, text) in bracketPairs(entry.key, wireValue)) {
-          parts.add('${Uri.encodeQueryComponent(name)}=${Uri.encodeQueryComponent(text)}');
+          parts.add(
+              '${Uri.encodeQueryComponent(name)}=${Uri.encodeQueryComponent(text)}');
         }
       } else if (members != null) {
-        for (final (name, text) in _objectQueryPairs(entry.key, members, wrapped, delimiter)) {
-          parts.add('${Uri.encodeQueryComponent(name)}=${Uri.encodeQueryComponent(text)}');
+        for (final (name, text)
+            in _objectQueryPairs(entry.key, members, wrapped, delimiter)) {
+          parts.add(
+              '${Uri.encodeQueryComponent(name)}=${Uri.encodeQueryComponent(text)}');
         }
       } else if (wireValue is Iterable) {
         final items = wireValue
@@ -384,13 +394,15 @@ class SdkUtils {
     if (wire == null) return const [];
     if (wire is Map) {
       return [
-        for (final entry in wire.entries) ...bracketPairs('$name[${entry.key}]', entry.value),
+        for (final entry in wire.entries)
+          ...bracketPairs('$name[${entry.key}]', entry.value),
       ];
     }
     if (wire is! List) return [(name, _encodeQueryValue(wire))];
     final numbered = wire.any((item) => item is Map || item is List);
     return [
-      for (final (index, item) in wire.indexed) ...bracketPairs('$name[${numbered ? index : ''}]', item),
+      for (final (index, item) in wire.indexed)
+        ...bracketPairs('$name[${numbered ? index : ''}]', item),
     ];
   }
 
@@ -423,31 +435,45 @@ class SdkUtils {
   ///
   /// An empty segment, `.` and `..` would address another resource than the
   /// caller means, so they are refused.
-  static String pathSegment(String name, Object value, {String style = 'simple', bool explode = false}) {
+  static String pathSegment(String name, Object value,
+      {String style = 'simple', bool explode = false}) {
     final segment = _styledSegment(name, value, style, explode);
     if (const {'', '.', '..'}.contains(segment)) {
-      throw SdkValidationError(name, 'path', "Validation failed for '$name': it may not be empty, '.' or '..'");
+      throw SdkValidationError(name, 'path',
+          "Validation failed for '$name': it may not be empty, '.' or '..'");
     }
     return segment;
   }
 
-  static String _styledSegment(String name, Object value, String style, bool explode) {
+  static String _styledSegment(
+      String name, Object value, String style, bool explode) {
     final wire = toJsonValue(value);
     final object = wire is Map;
     final pairs = wire is Map
         ? [
             for (final entry in wire.entries)
-              if (entry.value != null) (
-                Uri.encodeComponent('${entry.key}'),
-                Uri.encodeComponent(_encodeQueryValue(entry.value))
-              ),
+              if (entry.value != null)
+                (
+                  Uri.encodeComponent('${entry.key}'),
+                  Uri.encodeComponent(_encodeQueryValue(entry.value))
+                ),
           ]
-        : [for (final item in wire is List ? wire : [value]) (name, Uri.encodeComponent(_encodeQueryValue(item)))];
+        : [
+            for (final item in wire is List ? wire : [value])
+              (name, Uri.encodeComponent(_encodeQueryValue(item)))
+          ];
     if (!explode) {
-      final joined = [for (final (key, item) in pairs) ...[if (object) key, item]].join(',');
-      return style == 'matrix' ? ';$name=$joined' : '${style == 'label' ? '.' : ''}$joined';
+      final joined = [
+        for (final (key, item) in pairs) ...[if (object) key, item]
+      ].join(',');
+      return style == 'matrix'
+          ? ';$name=$joined'
+          : '${style == 'label' ? '.' : ''}$joined';
     }
-    final members = [for (final (key, item) in pairs) object || style == 'matrix' ? '$key=$item' : item];
+    final members = [
+      for (final (key, item) in pairs)
+        object || style == 'matrix' ? '$key=$item' : item
+    ];
     if (style == 'matrix') return members.map((member) => ';$member').join();
     return style == 'label' ? '.${members.join('.')}' : members.join(',');
   }

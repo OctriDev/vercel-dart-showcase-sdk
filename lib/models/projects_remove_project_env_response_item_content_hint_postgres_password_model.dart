@@ -5,36 +5,46 @@ part of 'projects_remove.dart';
 
 // projects_remove domain models
 final class RemoveProjectEnvResponseItemContentHintPostgresPasswordModel
-  extends RemoveProjectEnvResponseItemContentHint {
+    extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintPostgresPassword value;
-  const RemoveProjectEnvResponseItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RemoveProjectEnvResponseItemContentHintPostgresDatabaseModel
-  extends RemoveProjectEnvResponseItemContentHint {
+    extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintPostgresDatabase value;
-  const RemoveProjectEnvResponseItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel
-  extends RemoveProjectEnvResponseItemContentHint {
+    extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintPostgresUrlNoSsl value;
-  const RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel
-  extends RemoveProjectEnvResponseItemContentHint {
+    extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintIntegrationStoreSecret value;
-  const RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel
-  extends RemoveProjectEnvResponseItemContentHint {
+    extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintFlagsConnectionString value;
-  const RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

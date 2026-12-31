@@ -10,15 +10,22 @@ part of 'connect.dart';
 class ConnectTriggerDestination implements SdkJsonModel {
   /// Git branch used to select a preview deployment.
   final String? branch;
+
   /// Stable custom-environment ID to route this destination to. Mutually exclusive with `branch`; omitted destinations
   /// keep the legacy production behavior.
   final String? customEnvironmentId;
+
   /// Route path that receives the forwarded trigger request.
   final String? path;
+
   /// Vercel project that receives matching trigger requests.
   final String projectId;
 
-  const ConnectTriggerDestination({this.branch, this.customEnvironmentId, this.path, required this.projectId});
+  const ConnectTriggerDestination(
+      {this.branch,
+      this.customEnvironmentId,
+      this.path,
+      required this.projectId});
 
   ConnectTriggerDestination Function({
     String? branch,
@@ -32,28 +39,39 @@ class ConnectTriggerDestination implements SdkJsonModel {
     Object? customEnvironmentId = sdkOmittedValue,
     Object? path = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => ConnectTriggerDestination(
-    branch: identical(branch, sdkOmittedValue) ? this.branch : branch as String?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+      ConnectTriggerDestination(
+        branch: identical(branch, sdkOmittedValue)
+            ? this.branch
+            : branch as String?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+      );
 
-  factory ConnectTriggerDestination.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectTriggerDestination(
-    branch: json['branch'] as String?,
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    path: json['path'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory ConnectTriggerDestination.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectTriggerDestination(
+            branch: json['branch'] as String?,
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            path: json['path'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (branch case final value?) 'branch': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (path case final value?) 'path': value,
-    'projectId': projectId,
-  };
+        if (branch case final value?) 'branch': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (path case final value?) 'path': value,
+        'projectId': projectId,
+      };
 }

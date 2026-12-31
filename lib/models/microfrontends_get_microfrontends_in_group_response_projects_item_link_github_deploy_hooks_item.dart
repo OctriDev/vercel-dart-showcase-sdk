@@ -4,7 +4,8 @@
 part of 'microfrontends.dart';
 
 // microfrontends domain models
-class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem
+    implements SdkJsonModel {
   final double? createdAt;
   final String id;
   final String name;
@@ -19,7 +20,8 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem impl
     required this.url,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem Function({
+  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem
+      Function({
     double? createdAt,
     String id,
     String name,
@@ -27,51 +29,63 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem impl
     String url,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+            url: identical(url, sdkOmittedValue) ? this.url : url as String,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'id': id,
-    'name': name,
-    'ref': ref,
-    'url': url,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'id': id,
+        'name': name,
+        'ref': ref,
+        'url': url,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemLinkGithub implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemLinkGithub
+    implements SdkJsonModel {
   final double? createdAt;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem> deployHooks;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem>
+      deployHooks;
   final String gitCredentialId;
   final String org;
   final String productionBranch;
   final String? repo;
   final double? repoId;
+
   /// A new field, should be included in all new project links, is being added just in time when a deployment is
   /// created. This is needed for Protected Git scopes.
   final double? repoOwnerId;
-  final GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless? sourceless;
+  final GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless?
+      sourceless;
   final GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType type;
   final double? updatedAt;
 
@@ -91,14 +105,16 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithub implements SdkJsonM
 
   GetMicrofrontendsInGroupResponseProjectsItemLinkGithub Function({
     double? createdAt,
-    List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem> deployHooks,
+    List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem>
+        deployHooks,
     String gitCredentialId,
     String org,
     String productionBranch,
     String? repo,
     double? repoId,
     double? repoOwnerId,
-    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless? sourceless,
+    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless?
+        sourceless,
     GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType type,
     double? updatedAt,
   }) get copyWith => _copyWith;
@@ -115,73 +131,108 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithub implements SdkJsonM
     Object? sourceless = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemLinkGithub(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    deployHooks: identical(
-      deployHooks,
-      sdkOmittedValue,
-    ) ? this.deployHooks : deployHooks as List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem>,
-    gitCredentialId: identical(gitCredentialId, sdkOmittedValue) ? this.gitCredentialId : gitCredentialId as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    productionBranch: identical(productionBranch, sdkOmittedValue) ? this.productionBranch : productionBranch as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double?,
-    repoOwnerId: identical(repoOwnerId, sdkOmittedValue) ? this.repoOwnerId : repoOwnerId as double?,
-    sourceless: identical(
-      sourceless,
-      sdkOmittedValue,
-    ) ? this.sourceless : sourceless as GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithub(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        deployHooks: identical(
+          deployHooks,
+          sdkOmittedValue,
+        )
+            ? this.deployHooks
+            : deployHooks as List<
+                GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem>,
+        gitCredentialId: identical(gitCredentialId, sdkOmittedValue)
+            ? this.gitCredentialId
+            : gitCredentialId as String,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        productionBranch: identical(productionBranch, sdkOmittedValue)
+            ? this.productionBranch
+            : productionBranch as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as double?,
+        repoOwnerId: identical(repoOwnerId, sdkOmittedValue)
+            ? this.repoOwnerId
+            : repoOwnerId as double?,
+        sourceless: identical(
+          sourceless,
+          sdkOmittedValue,
+        )
+            ? this.sourceless
+            : sourceless
+                as GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithub.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemLinkGithub(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    deployHooks: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem>>(
-      (json['deployHooks'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'deployHooks',
-    ),
-    gitCredentialId: sdkRequired<String>(json['gitCredentialId'] as String?, 'gitCredentialId'),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    productionBranch: sdkRequired<String>(json['productionBranch'] as String?, 'productionBranch'),
-    repo: json['repo'] as String?,
-    repoId: (json['repoId'] as num?)?.toDouble(),
-    repoOwnerId: (json['repoOwnerId'] as num?)?.toDouble(),
-    sourceless: json['sourceless'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless.fromJson(json['sourceless'] as bool)
-      : null,
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithub.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithub(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            deployHooks: sdkRequired<
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem>>(
+              (json['deployHooks'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubDeployHooksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'deployHooks',
+            ),
+            gitCredentialId: sdkRequired<String>(
+                json['gitCredentialId'] as String?, 'gitCredentialId'),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            productionBranch: sdkRequired<String>(
+                json['productionBranch'] as String?, 'productionBranch'),
+            repo: json['repo'] as String?,
+            repoId: (json['repoId'] as num?)?.toDouble(),
+            repoOwnerId: (json['repoOwnerId'] as num?)?.toDouble(),
+            sourceless: json['sourceless'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless
+                    .fromJson(json['sourceless'] as bool)
+                : null,
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'deployHooks': deployHooks.map((item) => item.toJson()).toList(),
-    'gitCredentialId': gitCredentialId,
-    'org': org,
-    'productionBranch': productionBranch,
-    if (repo case final value?) 'repo': value,
-    if (repoId case final value?) 'repoId': value,
-    if (repoOwnerId case final value?) 'repoOwnerId': value,
-    if (sourceless case final value?) 'sourceless': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'deployHooks': deployHooks.map((item) => item.toJson()).toList(),
+        'gitCredentialId': gitCredentialId,
+        'org': org,
+        'productionBranch': productionBranch,
+        if (repo case final value?) 'repo': value,
+        if (repoId case final value?) 'repoId': value,
+        if (repoOwnerId case final value?) 'repoOwnerId': value,
+        if (sourceless case final value?) 'sourceless': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem
+    implements SdkJsonModel {
   final double? createdAt;
   final String id;
   final String name;
@@ -196,7 +247,8 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksIt
     required this.url,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem Function({
+  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem
+      Function({
     double? createdAt,
     String id,
     String name,
@@ -204,51 +256,63 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksIt
     String url,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+            url: identical(url, sdkOmittedValue) ? this.url : url as String,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'id': id,
-    'name': name,
-    'ref': ref,
-    'url': url,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'id': id,
+        'name': name,
+        'ref': ref,
+        'url': url,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited
+    implements SdkJsonModel {
   final double? createdAt;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem> deployHooks;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem>
+      deployHooks;
   final String gitCredentialId;
   final String org;
   final String productionBranch;
   final String? repo;
   final double? repoId;
+
   /// A new field, should be included in all new project links, is being added just in time when a deployment is
   /// created. This is needed for Protected Git scopes.
   final double? repoOwnerId;
-  final GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless? sourceless;
+  final GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless?
+      sourceless;
   final GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType type;
   final double? updatedAt;
 
@@ -268,14 +332,16 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited implements S
 
   GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited Function({
     double? createdAt,
-    List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem> deployHooks,
+    List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem>
+        deployHooks,
     String gitCredentialId,
     String org,
     String productionBranch,
     String? repo,
     double? repoId,
     double? repoOwnerId,
-    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless? sourceless,
+    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless?
+        sourceless,
     GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType type,
     double? updatedAt,
   }) get copyWith => _copyWith;
@@ -292,75 +358,108 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited implements S
     Object? sourceless = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    deployHooks: identical(
-      deployHooks,
-      sdkOmittedValue,
-    )
-      ? this.deployHooks
-      : deployHooks as List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem>,
-    gitCredentialId: identical(gitCredentialId, sdkOmittedValue) ? this.gitCredentialId : gitCredentialId as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    productionBranch: identical(productionBranch, sdkOmittedValue) ? this.productionBranch : productionBranch as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double?,
-    repoOwnerId: identical(repoOwnerId, sdkOmittedValue) ? this.repoOwnerId : repoOwnerId as double?,
-    sourceless: identical(
-      sourceless,
-      sdkOmittedValue,
-    ) ? this.sourceless : sourceless as GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        deployHooks: identical(
+          deployHooks,
+          sdkOmittedValue,
+        )
+            ? this.deployHooks
+            : deployHooks as List<
+                GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem>,
+        gitCredentialId: identical(gitCredentialId, sdkOmittedValue)
+            ? this.gitCredentialId
+            : gitCredentialId as String,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        productionBranch: identical(productionBranch, sdkOmittedValue)
+            ? this.productionBranch
+            : productionBranch as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as double?,
+        repoOwnerId: identical(repoOwnerId, sdkOmittedValue)
+            ? this.repoOwnerId
+            : repoOwnerId as double?,
+        sourceless: identical(
+          sourceless,
+          sdkOmittedValue,
+        )
+            ? this.sourceless
+            : sourceless
+                as GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    deployHooks: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem>>(
-      (json['deployHooks'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'deployHooks',
-    ),
-    gitCredentialId: sdkRequired<String>(json['gitCredentialId'] as String?, 'gitCredentialId'),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    productionBranch: sdkRequired<String>(json['productionBranch'] as String?, 'productionBranch'),
-    repo: json['repo'] as String?,
-    repoId: (json['repoId'] as num?)?.toDouble(),
-    repoOwnerId: (json['repoOwnerId'] as num?)?.toDouble(),
-    sourceless: json['sourceless'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless.fromJson(json['sourceless'] as bool)
-      : null,
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            deployHooks: sdkRequired<
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem>>(
+              (json['deployHooks'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedDeployHooksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'deployHooks',
+            ),
+            gitCredentialId: sdkRequired<String>(
+                json['gitCredentialId'] as String?, 'gitCredentialId'),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            productionBranch: sdkRequired<String>(
+                json['productionBranch'] as String?, 'productionBranch'),
+            repo: json['repo'] as String?,
+            repoId: (json['repoId'] as num?)?.toDouble(),
+            repoOwnerId: (json['repoOwnerId'] as num?)?.toDouble(),
+            sourceless: json['sourceless'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless
+                    .fromJson(json['sourceless'] as bool)
+                : null,
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'deployHooks': deployHooks.map((item) => item.toJson()).toList(),
-    'gitCredentialId': gitCredentialId,
-    'org': org,
-    'productionBranch': productionBranch,
-    if (repo case final value?) 'repo': value,
-    if (repoId case final value?) 'repoId': value,
-    if (repoOwnerId case final value?) 'repoOwnerId': value,
-    if (sourceless case final value?) 'sourceless': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'deployHooks': deployHooks.map((item) => item.toJson()).toList(),
+        'gitCredentialId': gitCredentialId,
+        'org': org,
+        'productionBranch': productionBranch,
+        if (repo case final value?) 'repo': value,
+        if (repoId case final value?) 'repoId': value,
+        if (repoOwnerId case final value?) 'repoOwnerId': value,
+        if (sourceless case final value?) 'sourceless': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem
+    implements SdkJsonModel {
   final double? createdAt;
   final String id;
   final String name;
@@ -375,7 +474,8 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHook
     required this.url,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem Function({
+  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem
+      Function({
     double? createdAt,
     String id,
     String name,
@@ -383,35 +483,42 @@ class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHook
     String url,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+            url: identical(url, sdkOmittedValue) ? this.url : url as String,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'id': id,
-    'name': name,
-    'ref': ref,
-    'url': url,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'id': id,
+        'name': name,
+        'ref': ref,
+        'url': url,
+      };
 }

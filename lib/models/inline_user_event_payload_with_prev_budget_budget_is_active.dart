@@ -6,299 +6,347 @@ part of 'inline.dart';
 // Inline operation models
 /// Is the budget currently active for a customer
 final class UserEventPayloadWithPrevBudgetBudgetIsActive {
-
   final bool value;
 
   const UserEventPayloadWithPrevBudgetBudgetIsActive._(this.value);
 
   factory UserEventPayloadWithPrevBudgetBudgetIsActive.fromJson(bool value) =>
-    UserEventPayloadWithPrevBudgetBudgetIsActive._(value);
+      UserEventPayloadWithPrevBudgetBudgetIsActive._(value);
 
   static const false_ = UserEventPayloadWithPrevBudgetBudgetIsActive._(false);
   static const true_ = UserEventPayloadWithPrevBudgetBudgetIsActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithPrevBudgetBudgetIsActive && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPrevBudgetBudgetIsActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Should all projects be paused if budget is exceeded
 final class UserEventPayloadWithPrevBudgetBudgetPauseProjects {
-
   final bool value;
 
   const UserEventPayloadWithPrevBudgetBudgetPauseProjects._(this.value);
 
-  factory UserEventPayloadWithPrevBudgetBudgetPauseProjects.fromJson(bool value) =>
-    UserEventPayloadWithPrevBudgetBudgetPauseProjects._(value);
+  factory UserEventPayloadWithPrevBudgetBudgetPauseProjects.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevBudgetBudgetPauseProjects._(value);
 
-  static const false_ = UserEventPayloadWithPrevBudgetBudgetPauseProjects._(false);
-  static const true_ = UserEventPayloadWithPrevBudgetBudgetPauseProjects._(true);
+  static const false_ =
+      UserEventPayloadWithPrevBudgetBudgetPauseProjects._(false);
+  static const true_ =
+      UserEventPayloadWithPrevBudgetBudgetPauseProjects._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithPrevBudgetBudgetPauseProjects && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPrevBudgetBudgetPauseProjects &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The acive pricing plan the team is billed with
 final class UserEventPayloadWithPrevBudgetBudgetPricingPlan {
-
   final String value;
 
   const UserEventPayloadWithPrevBudgetBudgetPricingPlan._(this.value);
 
-  factory UserEventPayloadWithPrevBudgetBudgetPricingPlan.fromJson(String value) =>
-    UserEventPayloadWithPrevBudgetBudgetPricingPlan._(value);
+  factory UserEventPayloadWithPrevBudgetBudgetPricingPlan.fromJson(
+          String value) =>
+      UserEventPayloadWithPrevBudgetBudgetPricingPlan._(value);
 
   static const flex = UserEventPayloadWithPrevBudgetBudgetPricingPlan._('flex');
-  static const legacy = UserEventPayloadWithPrevBudgetBudgetPricingPlan._('legacy');
-  static const platform = UserEventPayloadWithPrevBudgetBudgetPricingPlan._('platform');
+  static const legacy =
+      UserEventPayloadWithPrevBudgetBudgetPricingPlan._('legacy');
+  static const platform =
+      UserEventPayloadWithPrevBudgetBudgetPricingPlan._('platform');
   static const plus = UserEventPayloadWithPrevBudgetBudgetPricingPlan._('plus');
-  static const unbundled = UserEventPayloadWithPrevBudgetBudgetPricingPlan._('unbundled');
+  static const unbundled =
+      UserEventPayloadWithPrevBudgetBudgetPricingPlan._('unbundled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithPrevBudgetBudgetPricingPlan && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPrevBudgetBudgetPricingPlan &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Which budget this is. Matches Copper SDK `BudgetScope`. Omitted on events published before team/org/project scopes
 /// existed (treat as team).
 final class UserEventPayloadWithPrevBudgetBudgetScope {
-
   final String value;
 
   const UserEventPayloadWithPrevBudgetBudgetScope._(this.value);
 
   factory UserEventPayloadWithPrevBudgetBudgetScope.fromJson(String value) =>
-    UserEventPayloadWithPrevBudgetBudgetScope._(value);
+      UserEventPayloadWithPrevBudgetBudgetScope._(value);
 
-  static const organization = UserEventPayloadWithPrevBudgetBudgetScope._('organization');
+  static const organization =
+      UserEventPayloadWithPrevBudgetBudgetScope._('organization');
   static const project = UserEventPayloadWithPrevBudgetBudgetScope._('project');
   static const team = UserEventPayloadWithPrevBudgetBudgetScope._('team');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithPrevBudgetBudgetScope && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPrevBudgetBudgetScope &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The budget type
 final class UserEventPayloadWithPrevBudgetBudgetType {
-
   final String value;
 
   const UserEventPayloadWithPrevBudgetBudgetType._(this.value);
 
   factory UserEventPayloadWithPrevBudgetBudgetType.fromJson(String value) =>
-    UserEventPayloadWithPrevBudgetBudgetType._(value);
+      UserEventPayloadWithPrevBudgetBudgetType._(value);
 
   static const fixed = UserEventPayloadWithPrevBudgetBudgetType._('fixed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithPrevBudgetBudgetType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPrevBudgetBudgetType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Keep track if the webhook has been called for the month
 final class UserEventPayloadWithPrevBudgetBudgetWebhookNotified {
-
   final bool value;
 
   const UserEventPayloadWithPrevBudgetBudgetWebhookNotified._(this.value);
 
-  factory UserEventPayloadWithPrevBudgetBudgetWebhookNotified.fromJson(bool value) =>
-    UserEventPayloadWithPrevBudgetBudgetWebhookNotified._(value);
+  factory UserEventPayloadWithPrevBudgetBudgetWebhookNotified.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevBudgetBudgetWebhookNotified._(value);
 
-  static const false_ = UserEventPayloadWithPrevBudgetBudgetWebhookNotified._(false);
-  static const true_ = UserEventPayloadWithPrevBudgetBudgetWebhookNotified._(true);
+  static const false_ =
+      UserEventPayloadWithPrevBudgetBudgetWebhookNotified._(false);
+  static const true_ =
+      UserEventPayloadWithPrevBudgetBudgetWebhookNotified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevBudgetBudgetWebhookNotified && other.value == value;
+      other is UserEventPayloadWithPrevBudgetBudgetWebhookNotified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Is the budget currently active for a customer
 final class UserEventPayloadWithPrevBudgetPrevBudgetIsActive {
-
   final bool value;
 
   const UserEventPayloadWithPrevBudgetPrevBudgetIsActive._(this.value);
 
-  factory UserEventPayloadWithPrevBudgetPrevBudgetIsActive.fromJson(bool value) =>
-    UserEventPayloadWithPrevBudgetPrevBudgetIsActive._(value);
+  factory UserEventPayloadWithPrevBudgetPrevBudgetIsActive.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevBudgetPrevBudgetIsActive._(value);
 
-  static const false_ = UserEventPayloadWithPrevBudgetPrevBudgetIsActive._(false);
+  static const false_ =
+      UserEventPayloadWithPrevBudgetPrevBudgetIsActive._(false);
   static const true_ = UserEventPayloadWithPrevBudgetPrevBudgetIsActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithPrevBudgetPrevBudgetIsActive && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPrevBudgetPrevBudgetIsActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Should all projects be paused if budget is exceeded
 final class UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects {
-
   final bool value;
 
   const UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects._(this.value);
 
-  factory UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects.fromJson(bool value) =>
-    UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects._(value);
+  factory UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects._(value);
 
-  static const false_ = UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects._(false);
-  static const true_ = UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects._(true);
+  static const false_ =
+      UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects._(false);
+  static const true_ =
+      UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects && other.value == value;
+      other is UserEventPayloadWithPrevBudgetPrevBudgetPauseProjects &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The acive pricing plan the team is billed with
 final class UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan {
-
   final String value;
 
   const UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._(this.value);
 
-  factory UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan.fromJson(String value) =>
-    UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._(value);
+  factory UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan.fromJson(
+          String value) =>
+      UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._(value);
 
-  static const flex = UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('flex');
-  static const legacy = UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('legacy');
-  static const platform = UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('platform');
-  static const plus = UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('plus');
-  static const unbundled = UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('unbundled');
+  static const flex =
+      UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('flex');
+  static const legacy =
+      UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('legacy');
+  static const platform =
+      UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('platform');
+  static const plus =
+      UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('plus');
+  static const unbundled =
+      UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan._('unbundled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan && other.value == value;
+      other is UserEventPayloadWithPrevBudgetPrevBudgetPricingPlan &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Which budget this is. Matches Copper SDK `BudgetScope`. Omitted on events published before team/org/project scopes
 /// existed (treat as team).
 final class UserEventPayloadWithPrevBudgetPrevBudgetScope {
-
   final String value;
 
   const UserEventPayloadWithPrevBudgetPrevBudgetScope._(this.value);
 
-  factory UserEventPayloadWithPrevBudgetPrevBudgetScope.fromJson(String value) =>
-    UserEventPayloadWithPrevBudgetPrevBudgetScope._(value);
+  factory UserEventPayloadWithPrevBudgetPrevBudgetScope.fromJson(
+          String value) =>
+      UserEventPayloadWithPrevBudgetPrevBudgetScope._(value);
 
-  static const organization = UserEventPayloadWithPrevBudgetPrevBudgetScope._('organization');
-  static const project = UserEventPayloadWithPrevBudgetPrevBudgetScope._('project');
+  static const organization =
+      UserEventPayloadWithPrevBudgetPrevBudgetScope._('organization');
+  static const project =
+      UserEventPayloadWithPrevBudgetPrevBudgetScope._('project');
   static const team = UserEventPayloadWithPrevBudgetPrevBudgetScope._('team');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithPrevBudgetPrevBudgetScope && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPrevBudgetPrevBudgetScope &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The budget type
 final class UserEventPayloadWithPrevBudgetPrevBudgetType {
-
   final String value;
 
   const UserEventPayloadWithPrevBudgetPrevBudgetType._(this.value);
 
   factory UserEventPayloadWithPrevBudgetPrevBudgetType.fromJson(String value) =>
-    UserEventPayloadWithPrevBudgetPrevBudgetType._(value);
+      UserEventPayloadWithPrevBudgetPrevBudgetType._(value);
 
   static const fixed = UserEventPayloadWithPrevBudgetPrevBudgetType._('fixed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithPrevBudgetPrevBudgetType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithPrevBudgetPrevBudgetType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Keep track if the webhook has been called for the month
 final class UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified {
-
   final bool value;
 
   const UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified._(this.value);
 
-  factory UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified.fromJson(bool value) =>
-    UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified._(value);
+  factory UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified._(value);
 
-  static const false_ = UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified._(false);
-  static const true_ = UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified._(true);
+  static const false_ =
+      UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified._(false);
+  static const true_ =
+      UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified && other.value == value;
+      other is UserEventPayloadWithPrevBudgetPrevBudgetWebhookNotified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

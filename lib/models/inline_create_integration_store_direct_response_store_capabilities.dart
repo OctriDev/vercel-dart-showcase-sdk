@@ -4,18 +4,26 @@
 part of 'inline.dart';
 
 // Inline operation models
-class CreateIntegrationStoreDirectResponseStoreCapabilities implements SdkJsonModel {
-  final CreateIntegrationStoreDirectResponseStoreCapabilitiesAgentTools? agentTools;
-  final CreateIntegrationStoreDirectResponseStoreCapabilitiesAutoSensitive? autoSensitive;
+class CreateIntegrationStoreDirectResponseStoreCapabilities
+    implements SdkJsonModel {
+  final CreateIntegrationStoreDirectResponseStoreCapabilitiesAgentTools?
+      agentTools;
+  final CreateIntegrationStoreDirectResponseStoreCapabilitiesAutoSensitive?
+      autoSensitive;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesBillable? billable;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesMcp? mcp;
-  final CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly? mcpReadonly;
+  final CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly?
+      mcpReadonly;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesProjects? projects;
+
   /// Typed representation of the `CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation` API schema.
-  final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation? secretRotation;
-  final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync? secretsSync;
+  final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation?
+      secretRotation;
+  final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync?
+      secretsSync;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesSso? sso;
-  final CreateIntegrationStoreDirectResponseStoreCapabilitiesTransferable? transferable;
+  final CreateIntegrationStoreDirectResponseStoreCapabilitiesTransferable?
+      transferable;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesV0? v0;
 
   const CreateIntegrationStoreDirectResponseStoreCapabilities({
@@ -34,15 +42,20 @@ class CreateIntegrationStoreDirectResponseStoreCapabilities implements SdkJsonMo
 
   CreateIntegrationStoreDirectResponseStoreCapabilities Function({
     CreateIntegrationStoreDirectResponseStoreCapabilitiesAgentTools? agentTools,
-    CreateIntegrationStoreDirectResponseStoreCapabilitiesAutoSensitive? autoSensitive,
+    CreateIntegrationStoreDirectResponseStoreCapabilitiesAutoSensitive?
+        autoSensitive,
     CreateIntegrationStoreDirectResponseStoreCapabilitiesBillable? billable,
     CreateIntegrationStoreDirectResponseStoreCapabilitiesMcp? mcp,
-    CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly? mcpReadonly,
+    CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly?
+        mcpReadonly,
     CreateIntegrationStoreDirectResponseStoreCapabilitiesProjects? projects,
-    CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation? secretRotation,
-    CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync? secretsSync,
+    CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation?
+        secretRotation,
+    CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync?
+        secretsSync,
     CreateIntegrationStoreDirectResponseStoreCapabilitiesSso? sso,
-    CreateIntegrationStoreDirectResponseStoreCapabilitiesTransferable? transferable,
+    CreateIntegrationStoreDirectResponseStoreCapabilitiesTransferable?
+        transferable,
     CreateIntegrationStoreDirectResponseStoreCapabilitiesV0? v0,
   }) get copyWith => _copyWith;
 
@@ -58,98 +71,144 @@ class CreateIntegrationStoreDirectResponseStoreCapabilities implements SdkJsonMo
     Object? sso = sdkOmittedValue,
     Object? transferable = sdkOmittedValue,
     Object? v0 = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreCapabilities(
-    agentTools: identical(
-      agentTools,
-      sdkOmittedValue,
-    ) ? this.agentTools : agentTools as CreateIntegrationStoreDirectResponseStoreCapabilitiesAgentTools?,
-    autoSensitive: identical(
-      autoSensitive,
-      sdkOmittedValue,
-    ) ? this.autoSensitive : autoSensitive as CreateIntegrationStoreDirectResponseStoreCapabilitiesAutoSensitive?,
-    billable: identical(
-      billable,
-      sdkOmittedValue,
-    ) ? this.billable : billable as CreateIntegrationStoreDirectResponseStoreCapabilitiesBillable?,
-    mcp: identical(mcp, sdkOmittedValue) ? this.mcp : mcp as CreateIntegrationStoreDirectResponseStoreCapabilitiesMcp?,
-    mcpReadonly: identical(
-      mcpReadonly,
-      sdkOmittedValue,
-    ) ? this.mcpReadonly : mcpReadonly as CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as CreateIntegrationStoreDirectResponseStoreCapabilitiesProjects?,
-    secretRotation: identical(
-      secretRotation,
-      sdkOmittedValue,
-    ) ? this.secretRotation : secretRotation as CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation?,
-    secretsSync: identical(
-      secretsSync,
-      sdkOmittedValue,
-    ) ? this.secretsSync : secretsSync as CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync?,
-    sso: identical(sso, sdkOmittedValue) ? this.sso : sso as CreateIntegrationStoreDirectResponseStoreCapabilitiesSso?,
-    transferable: identical(
-      transferable,
-      sdkOmittedValue,
-    ) ? this.transferable : transferable as CreateIntegrationStoreDirectResponseStoreCapabilitiesTransferable?,
-    v0: identical(v0, sdkOmittedValue) ? this.v0 : v0 as CreateIntegrationStoreDirectResponseStoreCapabilitiesV0?,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreCapabilities(
+        agentTools: identical(
+          agentTools,
+          sdkOmittedValue,
+        )
+            ? this.agentTools
+            : agentTools
+                as CreateIntegrationStoreDirectResponseStoreCapabilitiesAgentTools?,
+        autoSensitive: identical(
+          autoSensitive,
+          sdkOmittedValue,
+        )
+            ? this.autoSensitive
+            : autoSensitive
+                as CreateIntegrationStoreDirectResponseStoreCapabilitiesAutoSensitive?,
+        billable: identical(
+          billable,
+          sdkOmittedValue,
+        )
+            ? this.billable
+            : billable
+                as CreateIntegrationStoreDirectResponseStoreCapabilitiesBillable?,
+        mcp: identical(mcp, sdkOmittedValue)
+            ? this.mcp
+            : mcp as CreateIntegrationStoreDirectResponseStoreCapabilitiesMcp?,
+        mcpReadonly: identical(
+          mcpReadonly,
+          sdkOmittedValue,
+        )
+            ? this.mcpReadonly
+            : mcpReadonly
+                as CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects
+                as CreateIntegrationStoreDirectResponseStoreCapabilitiesProjects?,
+        secretRotation: identical(
+          secretRotation,
+          sdkOmittedValue,
+        )
+            ? this.secretRotation
+            : secretRotation
+                as CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation?,
+        secretsSync: identical(
+          secretsSync,
+          sdkOmittedValue,
+        )
+            ? this.secretsSync
+            : secretsSync
+                as CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync?,
+        sso: identical(sso, sdkOmittedValue)
+            ? this.sso
+            : sso as CreateIntegrationStoreDirectResponseStoreCapabilitiesSso?,
+        transferable: identical(
+          transferable,
+          sdkOmittedValue,
+        )
+            ? this.transferable
+            : transferable
+                as CreateIntegrationStoreDirectResponseStoreCapabilitiesTransferable?,
+        v0: identical(v0, sdkOmittedValue)
+            ? this.v0
+            : v0 as CreateIntegrationStoreDirectResponseStoreCapabilitiesV0?,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreCapabilities.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreCapabilities(
-    agentTools: json['agentTools'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesAgentTools.fromJson(json['agentTools'] as bool)
-      : null,
-    autoSensitive: json['autoSensitive'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesAutoSensitive.fromJson(json['autoSensitive'] as bool)
-      : null,
-    billable: json['billable'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesBillable.fromJson(json['billable'] as bool)
-      : null,
-    mcp: json['mcp'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesMcp.fromJson(json['mcp'] as bool)
-      : null,
-    mcpReadonly: json['mcpReadonly'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly.fromJson(json['mcpReadonly'] as bool)
-      : null,
-    projects: json['projects'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesProjects.fromJson(json['projects'] as bool)
-      : null,
-    secretRotation: json['secretRotation'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation.fromJson(json['secretRotation'])
-      : null,
-    secretsSync: json['secretsSync'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync.fromJson(json['secretsSync'] as bool)
-      : null,
-    sso: json['sso'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesSso.fromJson(json['sso'] as bool)
-      : null,
-    transferable: json['transferable'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesTransferable.fromJson(json['transferable'] as bool)
-      : null,
-    v0: json['v0'] != null
-      ? CreateIntegrationStoreDirectResponseStoreCapabilitiesV0.fromJson(json['v0'] as bool)
-      : null,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreCapabilities.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreCapabilities(
+            agentTools: json['agentTools'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesAgentTools
+                    .fromJson(json['agentTools'] as bool)
+                : null,
+            autoSensitive: json['autoSensitive'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesAutoSensitive
+                    .fromJson(json['autoSensitive'] as bool)
+                : null,
+            billable: json['billable'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesBillable
+                    .fromJson(json['billable'] as bool)
+                : null,
+            mcp: json['mcp'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesMcp
+                    .fromJson(json['mcp'] as bool)
+                : null,
+            mcpReadonly: json['mcpReadonly'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly
+                    .fromJson(json['mcpReadonly'] as bool)
+                : null,
+            projects: json['projects'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesProjects
+                    .fromJson(json['projects'] as bool)
+                : null,
+            secretRotation: json['secretRotation'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation
+                    .fromJson(json['secretRotation'])
+                : null,
+            secretsSync: json['secretsSync'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync
+                    .fromJson(json['secretsSync'] as bool)
+                : null,
+            sso: json['sso'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesSso
+                    .fromJson(json['sso'] as bool)
+                : null,
+            transferable: json['transferable'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesTransferable
+                    .fromJson(json['transferable'] as bool)
+                : null,
+            v0: json['v0'] != null
+                ? CreateIntegrationStoreDirectResponseStoreCapabilitiesV0
+                    .fromJson(json['v0'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (agentTools case final value?) 'agentTools': value.toJson(),
-    if (autoSensitive case final value?) 'autoSensitive': value.toJson(),
-    if (billable case final value?) 'billable': value.toJson(),
-    if (mcp case final value?) 'mcp': value.toJson(),
-    if (mcpReadonly case final value?) 'mcpReadonly': value.toJson(),
-    if (projects case final value?) 'projects': value.toJson(),
-    if (secretRotation case final value?) 'secretRotation': value.toJson(),
-    if (secretsSync case final value?) 'secretsSync': value.toJson(),
-    if (sso case final value?) 'sso': value.toJson(),
-    if (transferable case final value?) 'transferable': value.toJson(),
-    if (v0 case final value?) 'v0': value.toJson(),
-  };
+        if (agentTools case final value?) 'agentTools': value.toJson(),
+        if (autoSensitive case final value?) 'autoSensitive': value.toJson(),
+        if (billable case final value?) 'billable': value.toJson(),
+        if (mcp case final value?) 'mcp': value.toJson(),
+        if (mcpReadonly case final value?) 'mcpReadonly': value.toJson(),
+        if (projects case final value?) 'projects': value.toJson(),
+        if (secretRotation case final value?) 'secretRotation': value.toJson(),
+        if (secretsSync case final value?) 'secretsSync': value.toJson(),
+        if (sso case final value?) 'sso': value.toJson(),
+        if (transferable case final value?) 'transferable': value.toJson(),
+        if (v0 case final value?) 'v0': value.toJson(),
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreNotification implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreNotification
+    implements SdkJsonModel {
   final String? href;
   final CreateIntegrationStoreDirectResponseStoreNotificationLevel level;
   final String? message;
@@ -174,59 +233,87 @@ class CreateIntegrationStoreDirectResponseStoreNotification implements SdkJsonMo
     Object? level = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? title = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreNotification(
-    href: identical(href, sdkOmittedValue) ? this.href : href as String?,
-    level: identical(
-      level,
-      sdkOmittedValue,
-    ) ? this.level : level as CreateIntegrationStoreDirectResponseStoreNotificationLevel,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String?,
-    title: identical(title, sdkOmittedValue) ? this.title : title as String,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreNotification(
+        href: identical(href, sdkOmittedValue) ? this.href : href as String?,
+        level: identical(
+          level,
+          sdkOmittedValue,
+        )
+            ? this.level
+            : level
+                as CreateIntegrationStoreDirectResponseStoreNotificationLevel,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String?,
+        title: identical(title, sdkOmittedValue) ? this.title : title as String,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreNotification.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreNotification(
-    href: json['href'] as String?,
-    level: sdkRequired<CreateIntegrationStoreDirectResponseStoreNotificationLevel>(
-      json['level'] != null
-        ? CreateIntegrationStoreDirectResponseStoreNotificationLevel.fromJson(json['level'] as String)
-        : null,
-      'level',
-    ),
-    message: json['message'] as String?,
-    title: sdkRequired<String>(json['title'] as String?, 'title'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreNotification.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreNotification(
+            href: json['href'] as String?,
+            level: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreNotificationLevel>(
+              json['level'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreNotificationLevel
+                      .fromJson(json['level'] as String)
+                  : null,
+              'level',
+            ),
+            message: json['message'] as String?,
+            title: sdkRequired<String>(json['title'] as String?, 'title'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (href case final value?) 'href': value,
-    'level': level.toJson(),
-    if (message case final value?) 'message': value,
-    'title': title,
-  };
+        if (href case final value?) 'href': value,
+        'level': level.toJson(),
+        if (message case final value?) 'message': value,
+        'title': title,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProductCapabilities implements SdkJsonModel {
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAgentTools? agentTools;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAutoSensitive? autoSensitive;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesBillable? billable;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesConnectedImportResource? connectedImportResource;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesDatabaseUI? databaseUi;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesImportResource? importResource;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking? linking;
+class CreateIntegrationStoreDirectResponseStoreProductCapabilities
+    implements SdkJsonModel {
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAgentTools?
+      agentTools;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAutoSensitive?
+      autoSensitive;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesBillable?
+      billable;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesConnectedImportResource?
+      connectedImportResource;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesDatabaseUI?
+      databaseUi;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesImportResource?
+      importResource;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking?
+      linking;
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp? mcp;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly? mcpReadonly;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource? nativeImportResource;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects? projects;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox? sandbox;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly?
+      mcpReadonly;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource?
+      nativeImportResource;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects?
+      projects;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox?
+      sandbox;
+
   /// Typed representation of the `CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation` API
   /// schema.
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation? secretRotation;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync? secretsSync;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation?
+      secretRotation;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync?
+      secretsSync;
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso? sso;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable? transferable;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable?
+      transferable;
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0? v0;
-  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors? v0Flavors;
+  final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors?
+      v0Flavors;
 
   const CreateIntegrationStoreDirectResponseStoreProductCapabilities({
     this.agentTools,
@@ -250,24 +337,39 @@ class CreateIntegrationStoreDirectResponseStoreProductCapabilities implements Sd
   });
 
   CreateIntegrationStoreDirectResponseStoreProductCapabilities Function({
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAgentTools? agentTools,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAutoSensitive? autoSensitive,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesBillable? billable,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesConnectedImportResource? connectedImportResource,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesDatabaseUI? databaseUi,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesImportResource? importResource,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking? linking,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAgentTools?
+        agentTools,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAutoSensitive?
+        autoSensitive,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesBillable?
+        billable,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesConnectedImportResource?
+        connectedImportResource,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesDatabaseUI?
+        databaseUi,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesImportResource?
+        importResource,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking?
+        linking,
     CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp? mcp,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly? mcpReadonly,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource? nativeImportResource,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects? projects,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox? sandbox,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation? secretRotation,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync? secretsSync,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly?
+        mcpReadonly,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource?
+        nativeImportResource,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects?
+        projects,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox?
+        sandbox,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation?
+        secretRotation,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync?
+        secretsSync,
     CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso? sso,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable? transferable,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable?
+        transferable,
     CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0? v0,
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors? v0Flavors,
+    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors?
+        v0Flavors,
   }) get copyWith => _copyWith;
 
   CreateIntegrationStoreDirectResponseStoreProductCapabilities _copyWith({
@@ -289,167 +391,242 @@ class CreateIntegrationStoreDirectResponseStoreProductCapabilities implements Sd
     Object? transferable = sdkOmittedValue,
     Object? v0 = sdkOmittedValue,
     Object? v0Flavors = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProductCapabilities(
-    agentTools: identical(
-      agentTools,
-      sdkOmittedValue,
-    ) ? this.agentTools : agentTools as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAgentTools?,
-    autoSensitive: identical(
-      autoSensitive,
-      sdkOmittedValue,
-    )
-      ? this.autoSensitive
-      : autoSensitive as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAutoSensitive?,
-    billable: identical(
-      billable,
-      sdkOmittedValue,
-    ) ? this.billable : billable as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesBillable?,
-    connectedImportResource: identical(
-      connectedImportResource,
-      sdkOmittedValue,
-    )
-      ? this.connectedImportResource
-      : connectedImportResource as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesConnectedImportResource?,
-    databaseUi: identical(
-      databaseUi,
-      sdkOmittedValue,
-    ) ? this.databaseUi : databaseUi as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesDatabaseUI?,
-    importResource: identical(importResource, sdkOmittedValue) ? this.importResource : importResource as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesImportResource?,
-    linking: identical(
-      linking,
-      sdkOmittedValue,
-    ) ? this.linking : linking as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking?,
-    mcp: identical(
-      mcp,
-      sdkOmittedValue,
-    ) ? this.mcp : mcp as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp?,
-    mcpReadonly: identical(
-      mcpReadonly,
-      sdkOmittedValue,
-    ) ? this.mcpReadonly : mcpReadonly as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly?,
-    nativeImportResource: identical(
-      nativeImportResource,
-      sdkOmittedValue,
-    )
-      ? this.nativeImportResource
-      : nativeImportResource as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects?,
-    sandbox: identical(
-      sandbox,
-      sdkOmittedValue,
-    ) ? this.sandbox : sandbox as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox?,
-    secretRotation: identical(
-      secretRotation,
-      sdkOmittedValue,
-    )
-      ? this.secretRotation
-      : secretRotation as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation?,
-    secretsSync: identical(
-      secretsSync,
-      sdkOmittedValue,
-    ) ? this.secretsSync : secretsSync as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync?,
-    sso: identical(
-      sso,
-      sdkOmittedValue,
-    ) ? this.sso : sso as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso?,
-    transferable: identical(
-      transferable,
-      sdkOmittedValue,
-    ) ? this.transferable : transferable as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable?,
-    v0: identical(
-      v0,
-      sdkOmittedValue,
-    ) ? this.v0 : v0 as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0?,
-    v0Flavors: identical(
-      v0Flavors,
-      sdkOmittedValue,
-    ) ? this.v0Flavors : v0Flavors as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors?,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilities(
+        agentTools: identical(
+          agentTools,
+          sdkOmittedValue,
+        )
+            ? this.agentTools
+            : agentTools
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAgentTools?,
+        autoSensitive: identical(
+          autoSensitive,
+          sdkOmittedValue,
+        )
+            ? this.autoSensitive
+            : autoSensitive
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAutoSensitive?,
+        billable: identical(
+          billable,
+          sdkOmittedValue,
+        )
+            ? this.billable
+            : billable
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesBillable?,
+        connectedImportResource: identical(
+          connectedImportResource,
+          sdkOmittedValue,
+        )
+            ? this.connectedImportResource
+            : connectedImportResource
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesConnectedImportResource?,
+        databaseUi: identical(
+          databaseUi,
+          sdkOmittedValue,
+        )
+            ? this.databaseUi
+            : databaseUi
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesDatabaseUI?,
+        importResource: identical(importResource, sdkOmittedValue)
+            ? this.importResource
+            : importResource
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesImportResource?,
+        linking: identical(
+          linking,
+          sdkOmittedValue,
+        )
+            ? this.linking
+            : linking
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking?,
+        mcp: identical(
+          mcp,
+          sdkOmittedValue,
+        )
+            ? this.mcp
+            : mcp
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp?,
+        mcpReadonly: identical(
+          mcpReadonly,
+          sdkOmittedValue,
+        )
+            ? this.mcpReadonly
+            : mcpReadonly
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly?,
+        nativeImportResource: identical(
+          nativeImportResource,
+          sdkOmittedValue,
+        )
+            ? this.nativeImportResource
+            : nativeImportResource
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects?,
+        sandbox: identical(
+          sandbox,
+          sdkOmittedValue,
+        )
+            ? this.sandbox
+            : sandbox
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox?,
+        secretRotation: identical(
+          secretRotation,
+          sdkOmittedValue,
+        )
+            ? this.secretRotation
+            : secretRotation
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation?,
+        secretsSync: identical(
+          secretsSync,
+          sdkOmittedValue,
+        )
+            ? this.secretsSync
+            : secretsSync
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync?,
+        sso: identical(
+          sso,
+          sdkOmittedValue,
+        )
+            ? this.sso
+            : sso
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso?,
+        transferable: identical(
+          transferable,
+          sdkOmittedValue,
+        )
+            ? this.transferable
+            : transferable
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable?,
+        v0: identical(
+          v0,
+          sdkOmittedValue,
+        )
+            ? this.v0
+            : v0
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0?,
+        v0Flavors: identical(
+          v0Flavors,
+          sdkOmittedValue,
+        )
+            ? this.v0Flavors
+            : v0Flavors
+                as CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors?,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilities.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductCapabilities(
-    agentTools: json['agentTools'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAgentTools.fromJson(json['agentTools'] as bool)
-      : null,
-    autoSensitive: json['autoSensitive'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAutoSensitive.fromJson(json['autoSensitive'] as bool)
-      : null,
-    billable: json['billable'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesBillable.fromJson(json['billable'] as bool)
-      : null,
-    connectedImportResource: json['connectedImportResource'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesConnectedImportResource.fromJson(json['connectedImportResource'] as bool)
-      : null,
-    databaseUi: json['databaseUI'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesDatabaseUI.fromJson(json['databaseUI'] as bool)
-      : null,
-    importResource: json['importResource'] != null ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesImportResource.fromJson(json['importResource'] as bool) : null,
-    linking: json['linking'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking.fromJson(json['linking'] as bool)
-      : null,
-    mcp: json['mcp'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp.fromJson(json['mcp'] as bool)
-      : null,
-    mcpReadonly: json['mcpReadonly'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly.fromJson(json['mcpReadonly'] as bool)
-      : null,
-    nativeImportResource: json['nativeImportResource'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource.fromJson(json['nativeImportResource'] as bool)
-      : null,
-    projects: json['projects'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects.fromJson(json['projects'] as bool)
-      : null,
-    sandbox: json['sandbox'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox.fromJson(json['sandbox'] as bool)
-      : null,
-    secretRotation: json['secretRotation'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation.fromJson(json['secretRotation'])
-      : null,
-    secretsSync: json['secretsSync'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync.fromJson(json['secretsSync'] as bool)
-      : null,
-    sso: json['sso'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso.fromJson(json['sso'] as bool)
-      : null,
-    transferable: json['transferable'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable.fromJson(json['transferable'] as bool)
-      : null,
-    v0: json['v0'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0.fromJson(json['v0'] as bool)
-      : null,
-    v0Flavors: json['v0Flavors'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors.fromJson(json['v0Flavors'] as bool)
-      : null,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilities.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductCapabilities(
+            agentTools: json['agentTools'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAgentTools
+                    .fromJson(json['agentTools'] as bool)
+                : null,
+            autoSensitive: json['autoSensitive'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesAutoSensitive
+                    .fromJson(json['autoSensitive'] as bool)
+                : null,
+            billable: json['billable'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesBillable
+                    .fromJson(json['billable'] as bool)
+                : null,
+            connectedImportResource: json['connectedImportResource'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesConnectedImportResource
+                    .fromJson(json['connectedImportResource'] as bool)
+                : null,
+            databaseUi: json['databaseUI'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesDatabaseUI
+                    .fromJson(json['databaseUI'] as bool)
+                : null,
+            importResource: json['importResource'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesImportResource
+                    .fromJson(json['importResource'] as bool)
+                : null,
+            linking: json['linking'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking
+                    .fromJson(json['linking'] as bool)
+                : null,
+            mcp: json['mcp'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp
+                    .fromJson(json['mcp'] as bool)
+                : null,
+            mcpReadonly: json['mcpReadonly'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly
+                    .fromJson(json['mcpReadonly'] as bool)
+                : null,
+            nativeImportResource: json['nativeImportResource'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource
+                    .fromJson(json['nativeImportResource'] as bool)
+                : null,
+            projects: json['projects'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects
+                    .fromJson(json['projects'] as bool)
+                : null,
+            sandbox: json['sandbox'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox
+                    .fromJson(json['sandbox'] as bool)
+                : null,
+            secretRotation: json['secretRotation'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation
+                    .fromJson(json['secretRotation'])
+                : null,
+            secretsSync: json['secretsSync'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync
+                    .fromJson(json['secretsSync'] as bool)
+                : null,
+            sso: json['sso'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso
+                    .fromJson(json['sso'] as bool)
+                : null,
+            transferable: json['transferable'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable
+                    .fromJson(json['transferable'] as bool)
+                : null,
+            v0: json['v0'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0
+                    .fromJson(json['v0'] as bool)
+                : null,
+            v0Flavors: json['v0Flavors'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors
+                    .fromJson(json['v0Flavors'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (agentTools case final value?) 'agentTools': value.toJson(),
-    if (autoSensitive case final value?) 'autoSensitive': value.toJson(),
-    if (billable case final value?) 'billable': value.toJson(),
-    if (connectedImportResource case final value?) 'connectedImportResource': value.toJson(),
-    if (databaseUi case final value?) 'databaseUI': value.toJson(),
-    if (importResource case final value?) 'importResource': value.toJson(),
-    if (linking case final value?) 'linking': value.toJson(),
-    if (mcp case final value?) 'mcp': value.toJson(),
-    if (mcpReadonly case final value?) 'mcpReadonly': value.toJson(),
-    if (nativeImportResource case final value?) 'nativeImportResource': value.toJson(),
-    if (projects case final value?) 'projects': value.toJson(),
-    if (sandbox case final value?) 'sandbox': value.toJson(),
-    if (secretRotation case final value?) 'secretRotation': value.toJson(),
-    if (secretsSync case final value?) 'secretsSync': value.toJson(),
-    if (sso case final value?) 'sso': value.toJson(),
-    if (transferable case final value?) 'transferable': value.toJson(),
-    if (v0 case final value?) 'v0': value.toJson(),
-    if (v0Flavors case final value?) 'v0Flavors': value.toJson(),
-  };
+        if (agentTools case final value?) 'agentTools': value.toJson(),
+        if (autoSensitive case final value?) 'autoSensitive': value.toJson(),
+        if (billable case final value?) 'billable': value.toJson(),
+        if (connectedImportResource case final value?)
+          'connectedImportResource': value.toJson(),
+        if (databaseUi case final value?) 'databaseUI': value.toJson(),
+        if (importResource case final value?) 'importResource': value.toJson(),
+        if (linking case final value?) 'linking': value.toJson(),
+        if (mcp case final value?) 'mcp': value.toJson(),
+        if (mcpReadonly case final value?) 'mcpReadonly': value.toJson(),
+        if (nativeImportResource case final value?)
+          'nativeImportResource': value.toJson(),
+        if (projects case final value?) 'projects': value.toJson(),
+        if (sandbox case final value?) 'sandbox': value.toJson(),
+        if (secretRotation case final value?) 'secretRotation': value.toJson(),
+        if (secretsSync case final value?) 'secretsSync': value.toJson(),
+        if (sso case final value?) 'sso': value.toJson(),
+        if (transferable case final value?) 'transferable': value.toJson(),
+        if (v0 case final value?) 'v0': value.toJson(),
+        if (v0Flavors case final value?) 'v0Flavors': value.toJson(),
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProductMetadataSchema implements SdkJsonModel {
-  final Map<String, CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue> properties;
+class CreateIntegrationStoreDirectResponseStoreProductMetadataSchema
+    implements SdkJsonModel {
+  final Map<String,
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>
+      properties;
   final List<String>? required_;
   final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaType type;
   final List<String>? uiOrder;
@@ -462,7 +639,9 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchema implements 
   });
 
   CreateIntegrationStoreDirectResponseStoreProductMetadataSchema Function({
-    Map<String, CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue> properties,
+    Map<String,
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>
+        properties,
     List<String>? required_,
     CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaType type,
     List<String>? uiOrder,
@@ -473,56 +652,79 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchema implements 
     Object? required_ = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? uiOrder = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchema(
-    properties: identical(
-      properties,
-      sdkOmittedValue,
-    )
-      ? this.properties
-      : properties as Map<String, CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>,
-    required_: identical(required_, sdkOmittedValue) ? this.required_ : required_ as List<String>?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaType,
-    uiOrder: identical(uiOrder, sdkOmittedValue) ? this.uiOrder : uiOrder as List<String>?,
-  );
-
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchema.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchema(
-    properties: sdkRequired<Map<String, CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>>(
-      json['properties'] == null ? null : Map<String, dynamic>.from(json['properties'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue.fromJson(value),
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchema(
+        properties: identical(
+          properties,
+          sdkOmittedValue,
         )
-      ),
-      'properties',
-    ),
-    required_: (json['required'] as List?)?.map((e) => e as String).toList(),
-    type: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaType>(
-      json['type'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    uiOrder: (json['ui:order'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+            ? this.properties
+            : properties as Map<String,
+                CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>,
+        required_: identical(required_, sdkOmittedValue)
+            ? this.required_
+            : required_ as List<String>?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaType,
+        uiOrder: identical(uiOrder, sdkOmittedValue)
+            ? this.uiOrder
+            : uiOrder as List<String>?,
+      );
+
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchema.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchema(
+            properties: sdkRequired<
+                Map<String,
+                    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>>(
+              json['properties'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['properties'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue
+                                .fromJson(value),
+                          )),
+              'properties',
+            ),
+            required_:
+                (json['required'] as List?)?.map((e) => e as String).toList(),
+            type: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaType>(
+              json['type'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            uiOrder:
+                (json['ui:order'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'properties': properties.map((key, value) => MapEntry(key, value.toJson())),
-    if (required_ case final value?) 'required': value,
-    'type': type.toJson(),
-    if (uiOrder case final value?) 'ui:order': value,
-  };
+        'properties':
+            properties.map((key, value) => MapEntry(key, value.toJson())),
+        if (required_ case final value?) 'required': value,
+        'type': type.toJson(),
+        if (uiOrder case final value?) 'ui:order': value,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem
+    implements SdkJsonModel {
   final String href;
   final String title;
 
-  const CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem({required this.href, required this.title});
+  const CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem(
+      {required this.href, required this.title});
 
   CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem Function({
     String href,
@@ -532,27 +734,33 @@ class CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem implemen
   CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem _copyWith({
     Object? href = sdkOmittedValue,
     Object? title = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem(
-    href: identical(href, sdkOmittedValue) ? this.href : href as String,
-    title: identical(title, sdkOmittedValue) ? this.title : title as String,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem(
+        href: identical(href, sdkOmittedValue) ? this.href : href as String,
+        title: identical(title, sdkOmittedValue) ? this.title : title as String,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem(
-    href: sdkRequired<String>(json['href'] as String?, 'href'),
-    title: sdkRequired<String>(json['title'] as String?, 'title'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductResourceLinksItem(
+            href: sdkRequired<String>(json['href'] as String?, 'href'),
+            title: sdkRequired<String>(json['title'] as String?, 'title'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'href': href,
-    'title': title,
-  };
+        'href': href,
+        'title': title,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProductRepl implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreProductRepl
+    implements SdkJsonModel {
   final CreateIntegrationStoreDirectResponseStoreProductReplEnabled enabled;
-  final CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode supportsReadOnlyMode;
+  final CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode
+      supportsReadOnlyMode;
   final String? welcomeMessage;
 
   const CreateIntegrationStoreDirectResponseStoreProductRepl({
@@ -563,7 +771,8 @@ class CreateIntegrationStoreDirectResponseStoreProductRepl implements SdkJsonMod
 
   CreateIntegrationStoreDirectResponseStoreProductRepl Function({
     CreateIntegrationStoreDirectResponseStoreProductReplEnabled enabled,
-    CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode supportsReadOnlyMode,
+    CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode
+        supportsReadOnlyMode,
     String? welcomeMessage,
   }) get copyWith => _copyWith;
 
@@ -571,75 +780,100 @@ class CreateIntegrationStoreDirectResponseStoreProductRepl implements SdkJsonMod
     Object? enabled = sdkOmittedValue,
     Object? supportsReadOnlyMode = sdkOmittedValue,
     Object? welcomeMessage = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProductRepl(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as CreateIntegrationStoreDirectResponseStoreProductReplEnabled,
-    supportsReadOnlyMode: identical(
-      supportsReadOnlyMode,
-      sdkOmittedValue,
-    )
-      ? this.supportsReadOnlyMode
-      : supportsReadOnlyMode as CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode,
-    welcomeMessage: identical(welcomeMessage, sdkOmittedValue) ? this.welcomeMessage : welcomeMessage as String?,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreProductRepl(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as CreateIntegrationStoreDirectResponseStoreProductReplEnabled,
+        supportsReadOnlyMode: identical(
+          supportsReadOnlyMode,
+          sdkOmittedValue,
+        )
+            ? this.supportsReadOnlyMode
+            : supportsReadOnlyMode
+                as CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode,
+        welcomeMessage: identical(welcomeMessage, sdkOmittedValue)
+            ? this.welcomeMessage
+            : welcomeMessage as String?,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductRepl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductRepl(
-    enabled: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductReplEnabled>(
-      json['enabled'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductReplEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    supportsReadOnlyMode: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode>(
-      json['supportsReadOnlyMode'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode.fromJson(json['supportsReadOnlyMode'] as bool)
-        : null,
-      'supportsReadOnlyMode',
-    ),
-    welcomeMessage: json['welcomeMessage'] as String?,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductRepl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductRepl(
+            enabled: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductReplEnabled>(
+              json['enabled'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductReplEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            supportsReadOnlyMode: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode>(
+              json['supportsReadOnlyMode'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductReplSupportsReadOnlyMode
+                      .fromJson(json['supportsReadOnlyMode'] as bool)
+                  : null,
+              'supportsReadOnlyMode',
+            ),
+            welcomeMessage: json['welcomeMessage'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'supportsReadOnlyMode': supportsReadOnlyMode.toJson(),
-    if (welcomeMessage case final value?) 'welcomeMessage': value,
-  };
+        'enabled': enabled.toJson(),
+        'supportsReadOnlyMode': supportsReadOnlyMode.toJson(),
+        if (welcomeMessage case final value?) 'welcomeMessage': value,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem implements SdkJsonModel {
-  final CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType type;
+class CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem
+    implements SdkJsonModel {
+  final CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType
+      type;
 
-  const CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem({required this.type});
+  const CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem(
+      {required this.type});
 
-  CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem Function({
-    CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType type
-  }) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem Function(
+      {CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType
+          type}) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType,
-  );
+  CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem
+      _copyWith({Object? type = sdkOmittedValue}) =>
+          CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem(
-    type: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType>(
-      json['type'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItem(
+            type: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType>(
+              json['type'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }

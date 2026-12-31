@@ -5,104 +5,150 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateFlagResponseEnvironmentsValueReuseActive {
-
   final bool value;
 
   const UpdateFlagResponseEnvironmentsValueReuseActive._(this.value);
 
   factory UpdateFlagResponseEnvironmentsValueReuseActive.fromJson(bool value) =>
-    UpdateFlagResponseEnvironmentsValueReuseActive._(value);
+      UpdateFlagResponseEnvironmentsValueReuseActive._(value);
 
   static const false_ = UpdateFlagResponseEnvironmentsValueReuseActive._(false);
   static const true_ = UpdateFlagResponseEnvironmentsValueReuseActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateFlagResponseEnvironmentsValueReuseActive && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateFlagResponseEnvironmentsValueReuseActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp {
-
   final String value;
 
-  const UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(this.value);
+  const UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+      this.value);
 
-  factory UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp.fromJson(String value) =>
-    UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(value);
+  factory UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp.fromJson(
+          String value) =>
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(value);
 
-  static const contains = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!contains');
-  static const endswith = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!endsWith');
-  static const eq = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!eq');
-  static const ex = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!ex');
-  static const oneof = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!oneOf');
-  static const regex = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!regex');
-  static const startswith = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!startsWith');
-  static const after = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('after');
-  static const before = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('before');
-  static const contains2 = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('contains');
-  static const containsallof = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('containsNoneOf');
-  static const endswith2 = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('endsWith');
-  static const eq2 = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('eq');
-  static const ex2 = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('ex');
-  static const gt = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('gt');
-  static const gte = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('gte');
-  static const lt = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('lt');
-  static const lte = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('lte');
-  static const oneof2 = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('oneOf');
-  static const regex2 = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('regex');
-  static const startswith2 = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('startsWith');
+  static const contains =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          '!contains');
+  static const endswith =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          '!endsWith');
+  static const eq =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!eq');
+  static const ex =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!ex');
+  static const oneof =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!oneOf');
+  static const regex =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('!regex');
+  static const startswith =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          '!startsWith');
+  static const after =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('after');
+  static const before =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('before');
+  static const contains2 =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          'contains');
+  static const containsallof =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          'containsAllOf');
+  static const containsanyof =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          'containsAnyOf');
+  static const containsnoneof =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          'containsNoneOf');
+  static const endswith2 =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          'endsWith');
+  static const eq2 =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('eq');
+  static const ex2 =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('ex');
+  static const gt =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('gt');
+  static const gte =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('gte');
+  static const lt =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('lt');
+  static const lte =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('lte');
+  static const oneof2 =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('oneOf');
+  static const regex2 =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._('regex');
+  static const startswith2 =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp._(
+          'startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp && other.value == value;
+      other is UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase {
-
   final bool value;
 
-  const UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(this.value);
+  const UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(
+      this.value);
 
-  factory UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(bool value) =>
-    UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
+  factory UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(
+          bool value) =>
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(value);
 
-  static const false_ = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
-  static const true_ = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
+  static const false_ =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(false);
+  static const true_ =
+      UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase && other.value == value;
+      other
+          is UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagResponseKind {
-
   final String value;
 
   const UpdateFlagResponseKind._(this.value);
 
-  factory UpdateFlagResponseKind.fromJson(String value) => UpdateFlagResponseKind._(value);
+  factory UpdateFlagResponseKind.fromJson(String value) =>
+      UpdateFlagResponseKind._(value);
 
   static const boolean = UpdateFlagResponseKind._('boolean');
   static const json = UpdateFlagResponseKind._('json');
@@ -111,164 +157,201 @@ final class UpdateFlagResponseKind {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagResponseKind && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagResponseKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagResponsePermanent {
-
   final bool value;
 
   const UpdateFlagResponsePermanent._(this.value);
 
-  factory UpdateFlagResponsePermanent.fromJson(bool value) => UpdateFlagResponsePermanent._(value);
+  factory UpdateFlagResponsePermanent.fromJson(bool value) =>
+      UpdateFlagResponsePermanent._(value);
 
   static const false_ = UpdateFlagResponsePermanent._(false);
   static const true_ = UpdateFlagResponsePermanent._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagResponsePermanent && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagResponsePermanent && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagResponseSeenInProduction {
-
   final bool value;
 
   const UpdateFlagResponseSeenInProduction._(this.value);
 
-  factory UpdateFlagResponseSeenInProduction.fromJson(bool value) => UpdateFlagResponseSeenInProduction._(value);
+  factory UpdateFlagResponseSeenInProduction.fromJson(bool value) =>
+      UpdateFlagResponseSeenInProduction._(value);
 
   static const false_ = UpdateFlagResponseSeenInProduction._(false);
   static const true_ = UpdateFlagResponseSeenInProduction._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagResponseSeenInProduction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagResponseSeenInProduction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagResponseState {
-
   final String value;
 
   const UpdateFlagResponseState._(this.value);
 
-  factory UpdateFlagResponseState.fromJson(String value) => UpdateFlagResponseState._(value);
+  factory UpdateFlagResponseState.fromJson(String value) =>
+      UpdateFlagResponseState._(value);
 
   static const active = UpdateFlagResponseState._('active');
   static const archived = UpdateFlagResponseState._('archived');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagResponseState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagResponseState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagResponseTypeName {
-
   final String value;
 
   const UpdateFlagResponseTypeName._(this.value);
 
-  factory UpdateFlagResponseTypeName.fromJson(String value) => UpdateFlagResponseTypeName._(value);
+  factory UpdateFlagResponseTypeName.fromJson(String value) =>
+      UpdateFlagResponseTypeName._(value);
 
   static const flag = UpdateFlagResponseTypeName._('flag');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagResponseTypeName && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagResponseTypeName && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive {
-
   final bool value;
 
-  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive._(this.value);
+  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive._(
+      this.value);
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive.fromJson(bool value) =>
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive._(value);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive.fromJson(
+          bool value) =>
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive._(value);
 
-  static const false_ = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive._(false);
-  static const true_ = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive._(true);
+  static const false_ =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive._(false);
+  static const true_ =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive && other.value == value;
+      other
+          is ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType {
-
   final String value;
 
-  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType._(this.value);
+  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType._(
+      this.value);
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType.fromJson(String value) =>
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType._(value);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType.fromJson(
+          String value) =>
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType
+          ._(value);
 
-  static const variant = ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType._('variant');
+  static const variant =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType
+          ._('variant');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType && other.value == value;
+      other
+          is ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcomeType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive {
-
   final bool value;
 
-  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive._(this.value);
+  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive._(
+      this.value);
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive.fromJson(bool value) =>
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive._(value);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive.fromJson(
+          bool value) =>
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive._(
+          value);
 
-  static const false_ = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive._(false);
-  static const true_ = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive._(true);
+  static const false_ =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive._(
+          false);
+  static const true_ =
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive && other.value == value;
+      other
+          is ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuseActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

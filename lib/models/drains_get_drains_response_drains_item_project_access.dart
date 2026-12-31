@@ -8,7 +8,8 @@ class GetDrainsResponseDrainsItemProjectAccessAll implements SdkJsonModel {
   final GetDrainsResponseDrainsItemProjectAccessAllAccess access;
   final GetDrainsResponseDrainsItemProjectAccessAllManagedBy managedBy;
 
-  const GetDrainsResponseDrainsItemProjectAccessAll({required this.access, required this.managedBy});
+  const GetDrainsResponseDrainsItemProjectAccessAll(
+      {required this.access, required this.managedBy});
 
   GetDrainsResponseDrainsItemProjectAccessAll Function({
     GetDrainsResponseDrainsItemProjectAccessAllAccess access,
@@ -18,38 +19,50 @@ class GetDrainsResponseDrainsItemProjectAccessAll implements SdkJsonModel {
   GetDrainsResponseDrainsItemProjectAccessAll _copyWith({
     Object? access = sdkOmittedValue,
     Object? managedBy = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemProjectAccessAll(
-    access: identical(
-      access,
-      sdkOmittedValue,
-    ) ? this.access : access as GetDrainsResponseDrainsItemProjectAccessAllAccess,
-    managedBy: identical(
-      managedBy,
-      sdkOmittedValue,
-    ) ? this.managedBy : managedBy as GetDrainsResponseDrainsItemProjectAccessAllManagedBy,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemProjectAccessAll(
+        access: identical(
+          access,
+          sdkOmittedValue,
+        )
+            ? this.access
+            : access as GetDrainsResponseDrainsItemProjectAccessAllAccess,
+        managedBy: identical(
+          managedBy,
+          sdkOmittedValue,
+        )
+            ? this.managedBy
+            : managedBy as GetDrainsResponseDrainsItemProjectAccessAllManagedBy,
+      );
 
-  factory GetDrainsResponseDrainsItemProjectAccessAll.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemProjectAccessAll(
-    access: sdkRequired<GetDrainsResponseDrainsItemProjectAccessAllAccess>(
-      json['access'] != null
-        ? GetDrainsResponseDrainsItemProjectAccessAllAccess.fromJson(json['access'] as String)
-        : null,
-      'access',
-    ),
-    managedBy: sdkRequired<GetDrainsResponseDrainsItemProjectAccessAllManagedBy>(
-      json['managedBy'] != null
-        ? GetDrainsResponseDrainsItemProjectAccessAllManagedBy.fromJson(json['managedBy'] as String)
-        : null,
-      'managedBy',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemProjectAccessAll.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemProjectAccessAll(
+            access:
+                sdkRequired<GetDrainsResponseDrainsItemProjectAccessAllAccess>(
+              json['access'] != null
+                  ? GetDrainsResponseDrainsItemProjectAccessAllAccess.fromJson(
+                      json['access'] as String)
+                  : null,
+              'access',
+            ),
+            managedBy: sdkRequired<
+                GetDrainsResponseDrainsItemProjectAccessAllManagedBy>(
+              json['managedBy'] != null
+                  ? GetDrainsResponseDrainsItemProjectAccessAllManagedBy
+                      .fromJson(json['managedBy'] as String)
+                  : null,
+              'managedBy',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access': access.toJson(),
-    'managedBy': managedBy.toJson(),
-  };
+        'access': access.toJson(),
+        'managedBy': managedBy.toJson(),
+      };
 }
 
 class GetDrainsResponseDrainsItemProjectAccessSome implements SdkJsonModel {
@@ -73,44 +86,59 @@ class GetDrainsResponseDrainsItemProjectAccessSome implements SdkJsonModel {
     Object? access = sdkOmittedValue,
     Object? projectIds = sdkOmittedValue,
     Object? managedBy = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemProjectAccessSome(
-    access: identical(
-      access,
-      sdkOmittedValue,
-    ) ? this.access : access as GetDrainsResponseDrainsItemProjectAccessSomeAccess,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>,
-    managedBy: identical(
-      managedBy,
-      sdkOmittedValue,
-    ) ? this.managedBy : managedBy as GetDrainsResponseDrainsItemProjectAccessSomeManagedBy,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemProjectAccessSome(
+        access: identical(
+          access,
+          sdkOmittedValue,
+        )
+            ? this.access
+            : access as GetDrainsResponseDrainsItemProjectAccessSomeAccess,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>,
+        managedBy: identical(
+          managedBy,
+          sdkOmittedValue,
+        )
+            ? this.managedBy
+            : managedBy
+                as GetDrainsResponseDrainsItemProjectAccessSomeManagedBy,
+      );
 
-  factory GetDrainsResponseDrainsItemProjectAccessSome.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemProjectAccessSome(
-    access: sdkRequired<GetDrainsResponseDrainsItemProjectAccessSomeAccess>(
-      json['access'] != null
-        ? GetDrainsResponseDrainsItemProjectAccessSomeAccess.fromJson(json['access'] as String)
-        : null,
-      'access',
-    ),
-    projectIds: sdkRequired<List<String>>(
-      (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-      'projectIds',
-    ),
-    managedBy: sdkRequired<GetDrainsResponseDrainsItemProjectAccessSomeManagedBy>(
-      json['managedBy'] != null
-        ? GetDrainsResponseDrainsItemProjectAccessSomeManagedBy.fromJson(json['managedBy'] as String)
-        : null,
-      'managedBy',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemProjectAccessSome.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemProjectAccessSome(
+            access:
+                sdkRequired<GetDrainsResponseDrainsItemProjectAccessSomeAccess>(
+              json['access'] != null
+                  ? GetDrainsResponseDrainsItemProjectAccessSomeAccess.fromJson(
+                      json['access'] as String)
+                  : null,
+              'access',
+            ),
+            projectIds: sdkRequired<List<String>>(
+              (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+              'projectIds',
+            ),
+            managedBy: sdkRequired<
+                GetDrainsResponseDrainsItemProjectAccessSomeManagedBy>(
+              json['managedBy'] != null
+                  ? GetDrainsResponseDrainsItemProjectAccessSomeManagedBy
+                      .fromJson(json['managedBy'] as String)
+                  : null,
+              'managedBy',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access': access.toJson(),
-    'projectIds': projectIds,
-    'managedBy': managedBy.toJson(),
-  };
+        'access': access.toJson(),
+        'projectIds': projectIds,
+        'managedBy': managedBy.toJson(),
+      };
 }
 
 sealed class GetDrainsResponseDrainsItemProjectAccess extends SdkUnion {
@@ -118,36 +146,47 @@ sealed class GetDrainsResponseDrainsItemProjectAccess extends SdkUnion {
   factory GetDrainsResponseDrainsItemProjectAccess.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetDrainsResponseDrainsItemProjectAccessAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemProjectAccessAllModel(value); }
+        final value =
+            GetDrainsResponseDrainsItemProjectAccessAll.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDrainsResponseDrainsItemProjectAccessAllModel(value);
+        }
       } catch (_) {}
       try {
-        final value = GetDrainsResponseDrainsItemProjectAccessSome.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemProjectAccessSomeModel(value); }
+        final value =
+            GetDrainsResponseDrainsItemProjectAccessSome.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDrainsResponseDrainsItemProjectAccessSomeModel(value);
+        }
       } catch (_) {}
     }
     try {
       return GetDrainsResponseDrainsItemProjectAccessAllModel(
-        GetDrainsResponseDrainsItemProjectAccessAll.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemProjectAccessAll.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDrainsResponseDrainsItemProjectAccessSomeModel(
-        GetDrainsResponseDrainsItemProjectAccessSome.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemProjectAccessSome.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDrainsResponseDrainsItemProjectAccess");
+    throw FormatException(
+        "No variant matched for GetDrainsResponseDrainsItemProjectAccess");
   }
 }
 
-final class GetDrainsResponseDrainsItemProjectAccessAllModel extends GetDrainsResponseDrainsItemProjectAccess {
+final class GetDrainsResponseDrainsItemProjectAccessAllModel
+    extends GetDrainsResponseDrainsItemProjectAccess {
   final GetDrainsResponseDrainsItemProjectAccessAll value;
   const GetDrainsResponseDrainsItemProjectAccessAllModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDrainsResponseDrainsItemProjectAccessSomeModel extends GetDrainsResponseDrainsItemProjectAccess {
+final class GetDrainsResponseDrainsItemProjectAccessSomeModel
+    extends GetDrainsResponseDrainsItemProjectAccess {
   final GetDrainsResponseDrainsItemProjectAccessSome value;
   const GetDrainsResponseDrainsItemProjectAccessSomeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

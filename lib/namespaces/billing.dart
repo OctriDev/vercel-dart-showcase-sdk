@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class BillingNamespace {
   final ClientConfig _config;
   BillingNamespace(ClientConfig config) : _config = config;
+
   /// Lists billing charges for a Vercel team in FOCUS v1.3 JSONL format. Set `from` and `to` to define the UTC
   /// date-time range; results use one-day granularity and the range can span at most one year. The response is streamed
   /// as newline-delimited JSON, and you can request gzip compression with the `Accept-Encoding: gzip` header.
@@ -44,7 +45,8 @@ class BillingNamespace {
     String? slug,
     RequestOptions? requestOptions,
   }) async* {
-    yield* billing_methods.listContractCommitments(_config, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    yield* billing_methods.listContractCommitments(_config,
+        teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Submits a credit purchase for a Vercel team using the default payment method on file; the purchase is charged
@@ -72,5 +74,4 @@ class BillingNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

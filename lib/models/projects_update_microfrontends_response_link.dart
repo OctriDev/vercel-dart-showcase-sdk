@@ -10,129 +10,161 @@ sealed class UpdateMicrofrontendsResponseLink extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = UpdateMicrofrontendsResponseLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkGithubModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateMicrofrontendsResponseLinkGithubModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(json);
+        final value =
+            UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UpdateMicrofrontendsResponseLinkGithubLimitedModel(value);
         }
       } catch (_) {}
       try {
-        final value = UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(json);
+        final value =
+            UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UpdateMicrofrontendsResponseLinkGithubCustomHostModel(value);
         }
       } catch (_) {}
       try {
         final value = UpdateMicrofrontendsResponseLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkGitlabModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateMicrofrontendsResponseLinkGitlabModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateMicrofrontendsResponseLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkBitbucketModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateMicrofrontendsResponseLinkBitbucketModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateMicrofrontendsResponseLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkVercelModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateMicrofrontendsResponseLinkVercelModel(value);
+        }
       } catch (_) {}
       try {
         final value = UpdateMicrofrontendsResponseLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkV0Model(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateMicrofrontendsResponseLinkV0Model(value);
+        }
       } catch (_) {}
       try {
-        final value = UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkCursorOriginModel(value); }
+        final value =
+            UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UpdateMicrofrontendsResponseLinkCursorOriginModel(value);
+        }
       } catch (_) {}
     }
     try {
       return UpdateMicrofrontendsResponseLinkGithubModel(
-        UpdateMicrofrontendsResponseLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseLinkGithub.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseLinkGithubLimitedModel(
-        UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseLinkGithubCustomHostModel(
-        UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseLinkGitlabModel(
-        UpdateMicrofrontendsResponseLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseLinkGitlab.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseLinkBitbucketModel(
-        UpdateMicrofrontendsResponseLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseLinkBitbucket.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseLinkVercelModel(
-        UpdateMicrofrontendsResponseLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseLinkVercel.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseLinkV0Model(
-        UpdateMicrofrontendsResponseLinkV0.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseLinkV0.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateMicrofrontendsResponseLinkCursorOriginModel(
-        UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseLink");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseLink");
   }
 }
 
-final class UpdateMicrofrontendsResponseLinkGithubModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkGithubModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkGithub value;
   const UpdateMicrofrontendsResponseLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkGithubLimitedModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkGithubLimitedModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkGithubLimited value;
   const UpdateMicrofrontendsResponseLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkGithubCustomHostModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkGithubCustomHostModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkGithubCustomHost value;
   const UpdateMicrofrontendsResponseLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkGitlabModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkGitlabModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkGitlab value;
   const UpdateMicrofrontendsResponseLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkBitbucketModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkBitbucketModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkBitbucket value;
   const UpdateMicrofrontendsResponseLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkVercelModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkVercelModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkVercel value;
   const UpdateMicrofrontendsResponseLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkV0Model extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkV0Model
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkV0 value;
   const UpdateMicrofrontendsResponseLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkCursorOriginModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkCursorOriginModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkCursorOrigin value;
   const UpdateMicrofrontendsResponseLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

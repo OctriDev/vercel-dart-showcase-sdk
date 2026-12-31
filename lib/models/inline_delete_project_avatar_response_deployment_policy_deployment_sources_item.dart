@@ -5,10 +5,16 @@ part of 'inline.dart';
 
 // Inline operation models
 /// `enabled: true` with empty `sources` is deny-all.
-class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
-  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled;
-  final List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments;
-  final List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources;
+class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled
+      enabled;
+  final List<
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+      sources;
 
   const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem({
     required this.enabled,
@@ -17,67 +23,97 @@ class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem implement
   });
 
   DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem Function({
-    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled,
-    List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments,
-    List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources,
+    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled
+        enabled,
+    List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+        environments,
+    List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
-  );
+  }) =>
+      DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
+      );
 
-  factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: sdkRequired<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
-      json['enabled'] != null
-        ? DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(e as String)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem(
+            enabled: sdkRequired<
+                DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
-class DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem implements SdkJsonModel {
-  final DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled enabled;
-  final List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments;
-  final List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem> sources;
+class DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled
+      enabled;
+  final List<
+          DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>
+      sources;
 
   const DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem({
     required this.enabled,
@@ -87,112 +123,154 @@ class DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem implements SdkJs
 
   DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem Function({
     DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled enabled,
-    List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments,
-    List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem> sources,
+    List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+        environments,
+    List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>,
-  );
+  }) =>
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>,
+      );
 
-  factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem(
-    enabled: sdkRequired<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled>(
-      json['enabled'] != null
-        ? DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(e)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem(
+            enabled: sdkRequired<
+                DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem
+                          .fromJson(e))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Project shape. `null` on a rule list clears the project's override for that rule type (fall back to team for every
 /// env); omitting is equivalent. Setting `deploymentPolicy` itself to `null` clears every override at once. Kept
 /// structurally distinct from {@link TeamDeploymentPolicy} so the two storage locations don't share a type by accident.
 class DeleteProjectAvatarResponseDeploymentPolicy implements SdkJsonModel {
-  final List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources;
-  final List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem>? gitSources;
+  final List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>?
+      deploymentSources;
+  final List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem>?
+      gitSources;
 
-  const DeleteProjectAvatarResponseDeploymentPolicy({this.deploymentSources, this.gitSources});
+  const DeleteProjectAvatarResponseDeploymentPolicy(
+      {this.deploymentSources, this.gitSources});
 
   DeleteProjectAvatarResponseDeploymentPolicy Function({
-    List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources,
+    List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>?
+        deploymentSources,
     List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem>? gitSources,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseDeploymentPolicy _copyWith({
     Object? deploymentSources = sdkOmittedValue,
     Object? gitSources = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseDeploymentPolicy(
-    deploymentSources: identical(
-      deploymentSources,
-      sdkOmittedValue,
-    )
-      ? this.deploymentSources
-      : deploymentSources as List<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>?,
-    gitSources: identical(
-      gitSources,
-      sdkOmittedValue,
-    ) ? this.gitSources : gitSources as List<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem>?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseDeploymentPolicy(
+        deploymentSources: identical(
+          deploymentSources,
+          sdkOmittedValue,
+        )
+            ? this.deploymentSources
+            : deploymentSources as List<
+                DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem>?,
+        gitSources: identical(
+          gitSources,
+          sdkOmittedValue,
+        )
+            ? this.gitSources
+            : gitSources as List<
+                DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem>?,
+      );
 
-  factory DeleteProjectAvatarResponseDeploymentPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseDeploymentPolicy(
-    deploymentSources: (json['deploymentSources'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    gitSources: (json['gitSources'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory DeleteProjectAvatarResponseDeploymentPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseDeploymentPolicy(
+            deploymentSources: (json['deploymentSources'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            gitSources: (json['gitSources'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentSources case final value?) 'deploymentSources': value.map((item) => item.toJson()).toList(),
-    if (gitSources case final value?) 'gitSources': value.map((item) => item.toJson()).toList(),
-  };
+        if (deploymentSources case final value?)
+          'deploymentSources': value.map((item) => item.toJson()).toList(),
+        if (gitSources case final value?)
+          'gitSources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class DeleteProjectAvatarResponseDismissedToastsItem implements SdkJsonModel {
   final DeleteProjectAvatarResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
+
   /// Typed representation of the `DeleteProjectAvatarResponseDismissedToastsItemValue` API schema.
   final DeleteProjectAvatarResponseDismissedToastsItemValue? value;
 
@@ -215,49 +293,67 @@ class DeleteProjectAvatarResponseDismissedToastsItem implements SdkJsonModel {
     Object? dismissedAt = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseDismissedToastsItem(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as DeleteProjectAvatarResponseDismissedToastsItemAction,
-    dismissedAt: identical(dismissedAt, sdkOmittedValue) ? this.dismissedAt : dismissedAt as double,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as DeleteProjectAvatarResponseDismissedToastsItemValue?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseDismissedToastsItem(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as DeleteProjectAvatarResponseDismissedToastsItemAction,
+        dismissedAt: identical(dismissedAt, sdkOmittedValue)
+            ? this.dismissedAt
+            : dismissedAt as double,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value as DeleteProjectAvatarResponseDismissedToastsItemValue?,
+      );
 
-  factory DeleteProjectAvatarResponseDismissedToastsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseDismissedToastsItem(
-    action: sdkRequired<DeleteProjectAvatarResponseDismissedToastsItemAction>(
-      json['action'] != null
-        ? DeleteProjectAvatarResponseDismissedToastsItemAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    dismissedAt: sdkRequired<double>((json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'] != null ? DeleteProjectAvatarResponseDismissedToastsItemValue.fromJson(json['value']) : null,
-  ), json);
+  factory DeleteProjectAvatarResponseDismissedToastsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseDismissedToastsItem(
+            action: sdkRequired<
+                DeleteProjectAvatarResponseDismissedToastsItemAction>(
+              json['action'] != null
+                  ? DeleteProjectAvatarResponseDismissedToastsItemAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            dismissedAt: sdkRequired<double>(
+                (json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'] != null
+                ? DeleteProjectAvatarResponseDismissedToastsItemValue.fromJson(
+                    json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'dismissedAt': dismissedAt,
-    'key': key,
-    'value': value?.toJson(),
-  };
+        'action': action.toJson(),
+        'dismissedAt': dismissedAt,
+        'key': key,
+        'value': value?.toJson(),
+      };
 }
 
 /// Similar to `contentHints`, but should not be exposed to the user.
-class DeleteProjectAvatarResponseEnvItemInternalContentHint implements SdkJsonModel {
+class DeleteProjectAvatarResponseEnvItemInternalContentHint
+    implements SdkJsonModel {
   /// Contains the `value` of the env variable, encrypted with a special key to make decryption possible in the
   /// subscriber Lambda.
   final String encryptedValue;
   final DeleteProjectAvatarResponseEnvItemInternalContentHintType type;
 
-  const DeleteProjectAvatarResponseEnvItemInternalContentHint({required this.encryptedValue, required this.type});
+  const DeleteProjectAvatarResponseEnvItemInternalContentHint(
+      {required this.encryptedValue, required this.type});
 
   DeleteProjectAvatarResponseEnvItemInternalContentHint Function({
     String encryptedValue,
@@ -267,35 +363,47 @@ class DeleteProjectAvatarResponseEnvItemInternalContentHint implements SdkJsonMo
   DeleteProjectAvatarResponseEnvItemInternalContentHint _copyWith({
     Object? encryptedValue = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItemInternalContentHint(
-    encryptedValue: identical(encryptedValue, sdkOmittedValue) ? this.encryptedValue : encryptedValue as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseEnvItemInternalContentHintType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItemInternalContentHint(
+        encryptedValue: identical(encryptedValue, sdkOmittedValue)
+            ? this.encryptedValue
+            : encryptedValue as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as DeleteProjectAvatarResponseEnvItemInternalContentHintType,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItemInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItemInternalContentHint(
-    encryptedValue: sdkRequired<String>(json['encryptedValue'] as String?, 'encryptedValue'),
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemInternalContentHintType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseEnvItemInternalContentHintType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItemInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItemInternalContentHint(
+            encryptedValue: sdkRequired<String>(
+                json['encryptedValue'] as String?, 'encryptedValue'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseEnvItemInternalContentHintType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemInternalContentHintType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encryptedValue': encryptedValue,
-    'type': type.toJson(),
-  };
+        'encryptedValue': encryptedValue,
+        'type': type.toJson(),
+      };
 }
 
 class DeleteProjectAvatarResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
+
   /// Typed representation of the `DeleteProjectAvatarResponseEnvItemContentHint` API schema.
   final DeleteProjectAvatarResponseEnvItemContentHint? contentHint;
   final double? createdAt;
@@ -306,11 +414,15 @@ class DeleteProjectAvatarResponseEnvItem implements SdkJsonModel {
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
-  final DeleteProjectAvatarResponseEnvItemInternalContentHint? internalContentHint;
+  final DeleteProjectAvatarResponseEnvItemInternalContentHint?
+      internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final DeleteProjectAvatarResponseEnvItemTarget? target;
@@ -318,6 +430,7 @@ class DeleteProjectAvatarResponseEnvItem implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final DeleteProjectAvatarResponseEnvItemVisibility? visibility;
@@ -396,112 +509,169 @@ class DeleteProjectAvatarResponseEnvItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
     Object? vsmValue = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseEnvItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as DeleteProjectAvatarResponseEnvItemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as DeleteProjectAvatarResponseEnvItemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    ) ? this.internalContentHint : internalContentHint as DeleteProjectAvatarResponseEnvItemInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as DeleteProjectAvatarResponseEnvItemTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as DeleteProjectAvatarResponseEnvItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as DeleteProjectAvatarResponseEnvItemVisibility?,
-    vsmValue: identical(vsmValue, sdkOmittedValue) ? this.vsmValue : vsmValue as String?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseEnvItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint as DeleteProjectAvatarResponseEnvItemContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as DeleteProjectAvatarResponseEnvItemDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint
+                as DeleteProjectAvatarResponseEnvItemInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as DeleteProjectAvatarResponseEnvItemTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as DeleteProjectAvatarResponseEnvItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility as DeleteProjectAvatarResponseEnvItemVisibility?,
+        vsmValue: identical(vsmValue, sdkOmittedValue)
+            ? this.vsmValue
+            : vsmValue as String?,
+      );
 
-  factory DeleteProjectAvatarResponseEnvItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseEnvItem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? DeleteProjectAvatarResponseEnvItemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? DeleteProjectAvatarResponseEnvItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null
-      ? DeleteProjectAvatarResponseEnvItemInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? DeleteProjectAvatarResponseEnvItemTarget.fromJson(json['target']) : null,
-    type: sdkRequired<DeleteProjectAvatarResponseEnvItemType>(
-      json['type'] != null ? DeleteProjectAvatarResponseEnvItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? DeleteProjectAvatarResponseEnvItemVisibility.fromJson(json['visibility'] as String)
-      : null,
-    vsmValue: json['vsmValue'] as String?,
-  ), json);
+  factory DeleteProjectAvatarResponseEnvItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseEnvItem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? DeleteProjectAvatarResponseEnvItemContentHint.fromJson(
+                    json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? DeleteProjectAvatarResponseEnvItemDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? DeleteProjectAvatarResponseEnvItemInternalContentHint
+                    .fromJson(
+                        json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? DeleteProjectAvatarResponseEnvItemTarget.fromJson(
+                    json['target'])
+                : null,
+            type: sdkRequired<DeleteProjectAvatarResponseEnvItemType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseEnvItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? DeleteProjectAvatarResponseEnvItemVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+            vsmValue: json['vsmValue'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-    if (vsmValue case final value?) 'vsmValue': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+        if (vsmValue case final value?) 'vsmValue': value,
+      };
 }
 
 class DeleteProjectAvatarResponseFeatures implements SdkJsonModel {
@@ -509,28 +679,34 @@ class DeleteProjectAvatarResponseFeatures implements SdkJsonModel {
 
   const DeleteProjectAvatarResponseFeatures({this.webAnalytics});
 
-  DeleteProjectAvatarResponseFeatures Function({
-    DeleteProjectAvatarResponseFeaturesWebAnalytics? webAnalytics
-  }) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseFeatures Function(
+          {DeleteProjectAvatarResponseFeaturesWebAnalytics? webAnalytics})
+      get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseFeatures _copyWith(
-    {Object? webAnalytics = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseFeatures(
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as DeleteProjectAvatarResponseFeaturesWebAnalytics?,
-  );
+          {Object? webAnalytics = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseFeatures(
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics as DeleteProjectAvatarResponseFeaturesWebAnalytics?,
+      );
 
-  factory DeleteProjectAvatarResponseFeatures.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseFeatures(
-    webAnalytics: json['webAnalytics'] != null
-      ? DeleteProjectAvatarResponseFeaturesWebAnalytics.fromJson(json['webAnalytics'] as bool)
-      : null,
-  ), json);
+  factory DeleteProjectAvatarResponseFeatures.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseFeatures(
+            webAnalytics: json['webAnalytics'] != null
+                ? DeleteProjectAvatarResponseFeaturesWebAnalytics.fromJson(
+                    json['webAnalytics'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }

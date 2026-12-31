@@ -5,13 +5,15 @@ part of 'deployments_get_deployment_response.dart';
 
 // deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;
   final String service;
+
   /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no
   /// longer required.
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceType? type;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceType?
+      type;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService({
     this.path,
@@ -19,71 +21,90 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem
     this.type,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService Function({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService
+      Function({
     String? path,
     String service,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceType? type,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceType?
+        type,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService
+      _copyWith({
     Object? path = sdkOmittedValue,
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService(
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceType?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService(
+            path:
+                identical(path, sdkOmittedValue) ? this.path : path as String?,
+            service: identical(service, sdkOmittedValue)
+                ? this.service
+                : service as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceType?,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService(
-    path: json['path'] as String?,
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: json['type'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceType.fromJson(json['type'] as String)
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService(
+            path: json['path'] as String?,
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: json['type'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceType
+                    .fromJson(json['type'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (path case final value?) 'path': value,
-    'service': service,
-    if (type case final value?) 'type': value.toJson(),
-  };
+        if (path case final value?) 'path': value,
+        'service': service,
+        if (type case final value?) 'type': value.toJson(),
+      };
 }
 
-sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination extends SdkUnion {
+sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination
+    extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination();
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationString(json);
+      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationString(
+          json);
     }
     try {
       return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceModel(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination"
-    );
+        "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination");
   }
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationString
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination {
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination {
   final String value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceModel
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationService
+      value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestinationServiceModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

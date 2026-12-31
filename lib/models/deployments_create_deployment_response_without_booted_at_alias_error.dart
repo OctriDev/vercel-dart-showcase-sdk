@@ -5,36 +5,46 @@ part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
 /// An object that will contain a `code` and a `message` when the aliasing fails, otherwise the value will be `null`
-class CreateDeploymentResponseWithoutBootedAtAliasError implements SdkJsonModel {
+class CreateDeploymentResponseWithoutBootedAtAliasError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const CreateDeploymentResponseWithoutBootedAtAliasError({required this.code, required this.message});
+  const CreateDeploymentResponseWithoutBootedAtAliasError(
+      {required this.code, required this.message});
 
-  CreateDeploymentResponseWithoutBootedAtAliasError Function({String code, String message}) get copyWith => _copyWith;
+  CreateDeploymentResponseWithoutBootedAtAliasError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   CreateDeploymentResponseWithoutBootedAtAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateDeploymentResponseWithoutBootedAtAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CreateDeploymentResponseWithoutBootedAtAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CreateDeploymentResponseWithoutBootedAtAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseWithoutBootedAtAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateDeploymentResponseWithoutBootedAtAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseWithoutBootedAtAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class CreateDeploymentResponseWithoutBootedAtAliasWarning implements SdkJsonModel {
+class CreateDeploymentResponseWithoutBootedAtAliasWarning
+    implements SdkJsonModel {
   final String? action;
   final String code;
   final String? link;
@@ -59,44 +69,58 @@ class CreateDeploymentResponseWithoutBootedAtAliasWarning implements SdkJsonMode
     Object? code = sdkOmittedValue,
     Object? link = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateDeploymentResponseWithoutBootedAtAliasWarning(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String?,
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    link: identical(link, sdkOmittedValue) ? this.link : link as String?,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CreateDeploymentResponseWithoutBootedAtAliasWarning(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as String?,
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        link: identical(link, sdkOmittedValue) ? this.link : link as String?,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CreateDeploymentResponseWithoutBootedAtAliasWarning.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseWithoutBootedAtAliasWarning(
-    action: json['action'] as String?,
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    link: json['link'] as String?,
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateDeploymentResponseWithoutBootedAtAliasWarning.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseWithoutBootedAtAliasWarning(
+            action: json['action'] as String?,
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            link: json['link'] as String?,
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value,
-    'code': code,
-    if (link case final value?) 'link': value,
-    'message': message,
-  };
+        if (action case final value?) 'action': value,
+        'code': code,
+        if (link case final value?) 'link': value,
+        'message': message,
+      };
 }
 
 class CreateDeploymentResponseWithoutBootedAtDuration implements SdkJsonModel {
   /// Unix timestamp in milliseconds when the build container exited.
   final double? endTime;
+
   /// Build-container exit Unix timestamp in milliseconds, capped at 45 minutes after `startTime`.
   final double? endTimeCapped;
+
   /// Unix timestamp in milliseconds when the deployment entered BUILDING.
   final double? startTime;
+
   /// Billable build-container duration in milliseconds, capped at 45 minutes, rounded up to a whole minute, with a
   /// one-minute minimum.
   final double? timeForBilling;
+
   /// Milliseconds from entering BUILDING until the build container exited, without the billing cap.
   final double? timeToContainerExit;
+
   /// Build-container duration in milliseconds, capped at 45 minutes and without billing rounding.
   final double? timeToContainerExitCapped;
+
   /// Milliseconds from entering BUILDING until the deployment reached its current ready state.
   final double? timeToReady;
 
@@ -128,59 +152,84 @@ class CreateDeploymentResponseWithoutBootedAtDuration implements SdkJsonModel {
     Object? timeToContainerExit = sdkOmittedValue,
     Object? timeToContainerExitCapped = sdkOmittedValue,
     Object? timeToReady = sdkOmittedValue,
-  }) => CreateDeploymentResponseWithoutBootedAtDuration(
-    endTime: identical(endTime, sdkOmittedValue) ? this.endTime : endTime as double?,
-    endTimeCapped: identical(endTimeCapped, sdkOmittedValue) ? this.endTimeCapped : endTimeCapped as double?,
-    startTime: identical(startTime, sdkOmittedValue) ? this.startTime : startTime as double?,
-    timeForBilling: identical(timeForBilling, sdkOmittedValue) ? this.timeForBilling : timeForBilling as double?,
-    timeToContainerExit: identical(
-      timeToContainerExit,
-      sdkOmittedValue,
-    ) ? this.timeToContainerExit : timeToContainerExit as double?,
-    timeToContainerExitCapped: identical(
-      timeToContainerExitCapped,
-      sdkOmittedValue,
-    ) ? this.timeToContainerExitCapped : timeToContainerExitCapped as double?,
-    timeToReady: identical(timeToReady, sdkOmittedValue) ? this.timeToReady : timeToReady as double?,
-  );
+  }) =>
+      CreateDeploymentResponseWithoutBootedAtDuration(
+        endTime: identical(endTime, sdkOmittedValue)
+            ? this.endTime
+            : endTime as double?,
+        endTimeCapped: identical(endTimeCapped, sdkOmittedValue)
+            ? this.endTimeCapped
+            : endTimeCapped as double?,
+        startTime: identical(startTime, sdkOmittedValue)
+            ? this.startTime
+            : startTime as double?,
+        timeForBilling: identical(timeForBilling, sdkOmittedValue)
+            ? this.timeForBilling
+            : timeForBilling as double?,
+        timeToContainerExit: identical(
+          timeToContainerExit,
+          sdkOmittedValue,
+        )
+            ? this.timeToContainerExit
+            : timeToContainerExit as double?,
+        timeToContainerExitCapped: identical(
+          timeToContainerExitCapped,
+          sdkOmittedValue,
+        )
+            ? this.timeToContainerExitCapped
+            : timeToContainerExitCapped as double?,
+        timeToReady: identical(timeToReady, sdkOmittedValue)
+            ? this.timeToReady
+            : timeToReady as double?,
+      );
 
-  factory CreateDeploymentResponseWithoutBootedAtDuration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseWithoutBootedAtDuration(
-    endTime: (json['endTime'] as num?)?.toDouble(),
-    endTimeCapped: (json['endTimeCapped'] as num?)?.toDouble(),
-    startTime: (json['startTime'] as num?)?.toDouble(),
-    timeForBilling: (json['timeForBilling'] as num?)?.toDouble(),
-    timeToContainerExit: (json['timeToContainerExit'] as num?)?.toDouble(),
-    timeToContainerExitCapped: (json['timeToContainerExitCapped'] as num?)?.toDouble(),
-    timeToReady: (json['timeToReady'] as num?)?.toDouble(),
-  ), json);
+  factory CreateDeploymentResponseWithoutBootedAtDuration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseWithoutBootedAtDuration(
+            endTime: (json['endTime'] as num?)?.toDouble(),
+            endTimeCapped: (json['endTimeCapped'] as num?)?.toDouble(),
+            startTime: (json['startTime'] as num?)?.toDouble(),
+            timeForBilling: (json['timeForBilling'] as num?)?.toDouble(),
+            timeToContainerExit:
+                (json['timeToContainerExit'] as num?)?.toDouble(),
+            timeToContainerExitCapped:
+                (json['timeToContainerExitCapped'] as num?)?.toDouble(),
+            timeToReady: (json['timeToReady'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (endTime case final value?) 'endTime': value,
-    if (endTimeCapped case final value?) 'endTimeCapped': value,
-    if (startTime case final value?) 'startTime': value,
-    if (timeForBilling case final value?) 'timeForBilling': value,
-    if (timeToContainerExit case final value?) 'timeToContainerExit': value,
-    if (timeToContainerExitCapped case final value?) 'timeToContainerExitCapped': value,
-    if (timeToReady case final value?) 'timeToReady': value,
-  };
+        if (endTime case final value?) 'endTime': value,
+        if (endTimeCapped case final value?) 'endTimeCapped': value,
+        if (startTime case final value?) 'startTime': value,
+        if (timeForBilling case final value?) 'timeForBilling': value,
+        if (timeToContainerExit case final value?) 'timeToContainerExit': value,
+        if (timeToContainerExitCapped case final value?)
+          'timeToContainerExitCapped': value,
+        if (timeToReady case final value?) 'timeToReady': value,
+      };
 }
 
 /// Returns the reduced deployment view for anonymous (`vcn_`) callers. Pool-team details are withheld.
 class CreateDeploymentResponseWithoutBootedAt implements SdkJsonModel {
   final List<String>? alias;
   final CreateDeploymentResponseWithoutBootedAtAliasAssigned aliasAssigned;
+
   /// An object that will contain a `code` and a `message` when the aliasing fails, otherwise the value will be `null`
   final CreateDeploymentResponseWithoutBootedAtAliasError? aliasError;
   final CreateDeploymentResponseWithoutBootedAtAliasWarning? aliasWarning;
   final CreateDeploymentResponseWithoutBootedAtDuration duration;
   final String? errorCode;
   final String? errorMessage;
+
   /// A string holding the unique ID of the deployment
   final String id;
+
   /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state
   final CreateDeploymentResponseWithoutBootedAtReadyState readyState;
+
   /// If defined, either `staging` if a staging alias in the format `&lt;project&gt;.&lt;team&gt;.now.sh` was assigned
   /// upon creation, or `production` if the aliases from `alias` were assigned. `null` value indicates the "preview"
   /// deployment.
@@ -223,82 +272,115 @@ class CreateDeploymentResponseWithoutBootedAt implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? readyState = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => CreateDeploymentResponseWithoutBootedAt(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    aliasAssigned: identical(
-      aliasAssigned,
-      sdkOmittedValue,
-    ) ? this.aliasAssigned : aliasAssigned as CreateDeploymentResponseWithoutBootedAtAliasAssigned,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as CreateDeploymentResponseWithoutBootedAtAliasError?,
-    aliasWarning: identical(
-      aliasWarning,
-      sdkOmittedValue,
-    ) ? this.aliasWarning : aliasWarning as CreateDeploymentResponseWithoutBootedAtAliasWarning?,
-    duration: identical(
-      duration,
-      sdkOmittedValue,
-    ) ? this.duration : duration as CreateDeploymentResponseWithoutBootedAtDuration,
-    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
-    errorMessage: identical(errorMessage, sdkOmittedValue) ? this.errorMessage : errorMessage as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as CreateDeploymentResponseWithoutBootedAtReadyState,
-    target: identical(target, sdkOmittedValue) ? this.target : target as CreateDeploymentResponseWithoutBootedAtTarget?,
-  );
+  }) =>
+      CreateDeploymentResponseWithoutBootedAt(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        aliasAssigned: identical(
+          aliasAssigned,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssigned
+            : aliasAssigned
+                as CreateDeploymentResponseWithoutBootedAtAliasAssigned,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError as CreateDeploymentResponseWithoutBootedAtAliasError?,
+        aliasWarning: identical(
+          aliasWarning,
+          sdkOmittedValue,
+        )
+            ? this.aliasWarning
+            : aliasWarning
+                as CreateDeploymentResponseWithoutBootedAtAliasWarning?,
+        duration: identical(
+          duration,
+          sdkOmittedValue,
+        )
+            ? this.duration
+            : duration as CreateDeploymentResponseWithoutBootedAtDuration,
+        errorCode: identical(errorCode, sdkOmittedValue)
+            ? this.errorCode
+            : errorCode as String?,
+        errorMessage: identical(errorMessage, sdkOmittedValue)
+            ? this.errorMessage
+            : errorMessage as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState as CreateDeploymentResponseWithoutBootedAtReadyState,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as CreateDeploymentResponseWithoutBootedAtTarget?,
+      );
 
-  factory CreateDeploymentResponseWithoutBootedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseWithoutBootedAt(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    aliasAssigned: sdkRequired<CreateDeploymentResponseWithoutBootedAtAliasAssigned>(
-      json['aliasAssigned'] != null
-        ? CreateDeploymentResponseWithoutBootedAtAliasAssigned.fromJson(json['aliasAssigned'] as bool)
-        : null,
-      'aliasAssigned',
-    ),
-    aliasError: json['aliasError'] != null ? CreateDeploymentResponseWithoutBootedAtAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasWarning: json['aliasWarning'] != null ? CreateDeploymentResponseWithoutBootedAtAliasWarning.fromJson(
-      json['aliasWarning'] as Map<String, dynamic>
-    ) : null,
-    duration: sdkRequired<CreateDeploymentResponseWithoutBootedAtDuration>(
-      json['duration'] != null ? CreateDeploymentResponseWithoutBootedAtDuration.fromJson(
-        json['duration'] as Map<String, dynamic>
-      ) : null,
-      'duration',
-    ),
-    errorCode: json['errorCode'] as String?,
-    errorMessage: json['errorMessage'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    readyState: sdkRequired<CreateDeploymentResponseWithoutBootedAtReadyState>(
-      json['readyState'] != null
-        ? CreateDeploymentResponseWithoutBootedAtReadyState.fromJson(json['readyState'] as String)
-        : null,
-      'readyState',
-    ),
-    target: json['target'] != null
-      ? CreateDeploymentResponseWithoutBootedAtTarget.fromJson(json['target'] as String)
-      : null,
-  ), json);
+  factory CreateDeploymentResponseWithoutBootedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseWithoutBootedAt(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            aliasAssigned: sdkRequired<
+                CreateDeploymentResponseWithoutBootedAtAliasAssigned>(
+              json['aliasAssigned'] != null
+                  ? CreateDeploymentResponseWithoutBootedAtAliasAssigned
+                      .fromJson(json['aliasAssigned'] as bool)
+                  : null,
+              'aliasAssigned',
+            ),
+            aliasError: json['aliasError'] != null
+                ? CreateDeploymentResponseWithoutBootedAtAliasError.fromJson(
+                    json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasWarning: json['aliasWarning'] != null
+                ? CreateDeploymentResponseWithoutBootedAtAliasWarning.fromJson(
+                    json['aliasWarning'] as Map<String, dynamic>)
+                : null,
+            duration:
+                sdkRequired<CreateDeploymentResponseWithoutBootedAtDuration>(
+              json['duration'] != null
+                  ? CreateDeploymentResponseWithoutBootedAtDuration.fromJson(
+                      json['duration'] as Map<String, dynamic>)
+                  : null,
+              'duration',
+            ),
+            errorCode: json['errorCode'] as String?,
+            errorMessage: json['errorMessage'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            readyState:
+                sdkRequired<CreateDeploymentResponseWithoutBootedAtReadyState>(
+              json['readyState'] != null
+                  ? CreateDeploymentResponseWithoutBootedAtReadyState.fromJson(
+                      json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            target: json['target'] != null
+                ? CreateDeploymentResponseWithoutBootedAtTarget.fromJson(
+                    json['target'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'aliasAssigned': aliasAssigned.toJson(),
-    if (aliasError case final value?) 'aliasError': value.toJson(),
-    if (aliasWarning case final value?) 'aliasWarning': value.toJson(),
-    'duration': duration.toJson(),
-    if (errorCode case final value?) 'errorCode': value,
-    if (errorMessage case final value?) 'errorMessage': value,
-    'id': id,
-    'readyState': readyState.toJson(),
-    if (target case final value?) 'target': value.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        'aliasAssigned': aliasAssigned.toJson(),
+        if (aliasError case final value?) 'aliasError': value.toJson(),
+        if (aliasWarning case final value?) 'aliasWarning': value.toJson(),
+        'duration': duration.toJson(),
+        if (errorCode case final value?) 'errorCode': value,
+        if (errorMessage case final value?) 'errorMessage': value,
+        'id': id,
+        'readyState': readyState.toJson(),
+        if (target case final value?) 'target': value.toJson(),
+      };
 }
 
 /// An object that will contain a `code` and a `message` when the aliasing fails, otherwise the value will be `null`
@@ -306,29 +388,37 @@ class CreateDeploymentResponseLambdasAliasError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const CreateDeploymentResponseLambdasAliasError({required this.code, required this.message});
+  const CreateDeploymentResponseLambdasAliasError(
+      {required this.code, required this.message});
 
-  CreateDeploymentResponseLambdasAliasError Function({String code, String message}) get copyWith => _copyWith;
+  CreateDeploymentResponseLambdasAliasError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   CreateDeploymentResponseLambdasAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CreateDeploymentResponseLambdasAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateDeploymentResponseLambdasAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class CreateDeploymentResponseLambdasAliasWarning implements SdkJsonModel {
@@ -356,40 +446,53 @@ class CreateDeploymentResponseLambdasAliasWarning implements SdkJsonModel {
     Object? code = sdkOmittedValue,
     Object? link = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasAliasWarning(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String?,
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    link: identical(link, sdkOmittedValue) ? this.link : link as String?,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasAliasWarning(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as String?,
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        link: identical(link, sdkOmittedValue) ? this.link : link as String?,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CreateDeploymentResponseLambdasAliasWarning.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasAliasWarning(
-    action: json['action'] as String?,
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    link: json['link'] as String?,
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateDeploymentResponseLambdasAliasWarning.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasAliasWarning(
+            action: json['action'] as String?,
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            link: json['link'] as String?,
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value,
-    'code': code,
-    if (link case final value?) 'link': value,
-    'message': message,
-  };
+        if (action case final value?) 'action': value,
+        'code': code,
+        if (link case final value?) 'link': value,
+        'message': message,
+      };
 }
 
 /// Commit metadata from the git commit author
-class CreateDeploymentResponseLambdasAttributionCommitMeta implements SdkJsonModel {
+class CreateDeploymentResponseLambdasAttributionCommitMeta
+    implements SdkJsonModel {
   /// Email from git commit author
   final String? email;
+
   /// Whether the commit was signed/verified (GitHub only, others return undefined)
-  final CreateDeploymentResponseLambdasAttributionCommitMetaIsVerified? isVerified;
+  final CreateDeploymentResponseLambdasAttributionCommitMetaIsVerified?
+      isVerified;
+
   /// Name from git commit author
   final String? name;
 
-  const CreateDeploymentResponseLambdasAttributionCommitMeta({this.email, this.isVerified, this.name});
+  const CreateDeploymentResponseLambdasAttributionCommitMeta(
+      {this.email, this.isVerified, this.name});
 
   CreateDeploymentResponseLambdasAttributionCommitMeta Function({
     String? email,
@@ -401,28 +504,37 @@ class CreateDeploymentResponseLambdasAttributionCommitMeta implements SdkJsonMod
     Object? email = sdkOmittedValue,
     Object? isVerified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasAttributionCommitMeta(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    isVerified: identical(
-      isVerified,
-      sdkOmittedValue,
-    ) ? this.isVerified : isVerified as CreateDeploymentResponseLambdasAttributionCommitMetaIsVerified?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasAttributionCommitMeta(
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+        isVerified: identical(
+          isVerified,
+          sdkOmittedValue,
+        )
+            ? this.isVerified
+            : isVerified
+                as CreateDeploymentResponseLambdasAttributionCommitMetaIsVerified?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory CreateDeploymentResponseLambdasAttributionCommitMeta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasAttributionCommitMeta(
-    email: json['email'] as String?,
-    isVerified: json['isVerified'] != null
-      ? CreateDeploymentResponseLambdasAttributionCommitMetaIsVerified.fromJson(json['isVerified'] as bool)
-      : null,
-    name: json['name'] as String?,
-  ), json);
+  factory CreateDeploymentResponseLambdasAttributionCommitMeta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasAttributionCommitMeta(
+            email: json['email'] as String?,
+            isVerified: json['isVerified'] != null
+                ? CreateDeploymentResponseLambdasAttributionCommitMetaIsVerified
+                    .fromJson(json['isVerified'] as bool)
+                : null,
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (email case final value?) 'email': value,
-    if (isVerified case final value?) 'isVerified': value.toJson(),
-    if (name case final value?) 'name': value,
-  };
+        if (email case final value?) 'email': value,
+        if (isVerified case final value?) 'isVerified': value.toJson(),
+        if (name case final value?) 'name': value,
+      };
 }

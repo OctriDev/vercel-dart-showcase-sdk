@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/project_routes.dart' as project_routes_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/project_routes.dart'
+    as project_routes_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -14,10 +16,12 @@ void main() {
       final actual = await project_routes_methods.addRoute(
         config,
         projectId: 'project-1',
-        route: AddRouteRequestBodyRoute.fromJson((example.argument('route') as Map).cast<String, dynamic>()),
+        route: AddRouteRequestBodyRoute.fromJson(
+            (example.argument('route') as Map).cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        position: AddRouteRequestBodyPosition.fromJson({'placement': 'start', 'referenceId': 'reference-1'}),
+        position: AddRouteRequestBodyPosition.fromJson(
+            {'placement': 'start', 'referenceId': 'reference-1'}),
       );
       example.expectAnswer(actual);
     });
@@ -42,7 +46,8 @@ void main() {
         routeId: 'route-1',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        route: EditRouteRequestBodyRoute.fromJson((example.argument('route') as Map).cast<String, dynamic>()),
+        route: EditRouteRequestBodyRoute.fromJson(
+            (example.argument('route') as Map).cast<String, dynamic>()),
         restore: false,
       );
       example.expectAnswer(actual);
@@ -57,8 +62,7 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         currentRoute: GenerateRouteRequestBodyCurrentRoute.fromJson(
-          (example.argument('currentRoute') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('currentRoute') as Map).cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });

@@ -6,24 +6,27 @@ part of 'inline.dart';
 // Inline operation models
 /// Required enumerated value serialized in the `value` wire field.
 final class FlagVariantsItemValuePreset {
-
   final bool value;
 
   const FlagVariantsItemValuePreset._(this.value);
 
-  factory FlagVariantsItemValuePreset.fromJson(bool value) => FlagVariantsItemValuePreset._(value);
+  factory FlagVariantsItemValuePreset.fromJson(bool value) =>
+      FlagVariantsItemValuePreset._(value);
 
   static const false_ = FlagVariantsItemValuePreset._(false);
   static const true_ = FlagVariantsItemValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagVariantsItemValuePreset && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagVariantsItemValuePreset && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `code` wire field.
@@ -32,14 +35,17 @@ enum ForbiddenCode {
 
   static ForbiddenCode fromJson(String value) {
     switch (value) {
-      case 'forbidden': return ForbiddenCode.forbidden;
-      default: throw ArgumentError('Unknown ForbiddenCode: $value');
+      case 'forbidden':
+        return ForbiddenCode.forbidden;
+      default:
+        throw ArgumentError('Unknown ForbiddenCode: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ForbiddenCode.forbidden: return 'forbidden';
+      case ForbiddenCode.forbidden:
+        return 'forbidden';
     }
   }
 
@@ -49,7 +55,6 @@ enum ForbiddenCode {
 
 /// Required enumerated value serialized in the `status` wire field.
 final class ForbiddenStatus {
-
   final int value;
 
   const ForbiddenStatus._(this.value);
@@ -60,27 +65,37 @@ final class ForbiddenStatus {
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ForbiddenStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ForbiddenStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetAliasResponseProtectionBypassValueShareableLinkScope {
   shareableLink;
 
-  static GetAliasResponseProtectionBypassValueShareableLinkScope fromJson(String value) {
+  static GetAliasResponseProtectionBypassValueShareableLinkScope fromJson(
+      String value) {
     switch (value) {
-      case 'shareable-link': return GetAliasResponseProtectionBypassValueShareableLinkScope.shareableLink;
-      default: throw ArgumentError('Unknown GetAliasResponseProtectionBypassValueShareableLinkScope: $value');
+      case 'shareable-link':
+        return GetAliasResponseProtectionBypassValueShareableLinkScope
+            .shareableLink;
+      default:
+        throw ArgumentError(
+            'Unknown GetAliasResponseProtectionBypassValueShareableLinkScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetAliasResponseProtectionBypassValueShareableLinkScope.shareableLink: return 'shareable-link';
+      case GetAliasResponseProtectionBypassValueShareableLinkScope
+            .shareableLink:
+        return 'shareable-link';
     }
   }
 
@@ -89,26 +104,31 @@ enum GetAliasResponseProtectionBypassValueShareableLinkScope {
 }
 
 final class GetAliasResponseProtectionBypassValueUserAccess {
-
   final String value;
 
   const GetAliasResponseProtectionBypassValueUserAccess._(this.value);
 
-  factory GetAliasResponseProtectionBypassValueUserAccess.fromJson(String value) =>
-    GetAliasResponseProtectionBypassValueUserAccess._(value);
+  factory GetAliasResponseProtectionBypassValueUserAccess.fromJson(
+          String value) =>
+      GetAliasResponseProtectionBypassValueUserAccess._(value);
 
-  static const granted = GetAliasResponseProtectionBypassValueUserAccess._('granted');
-  static const requested = GetAliasResponseProtectionBypassValueUserAccess._('requested');
+  static const granted =
+      GetAliasResponseProtectionBypassValueUserAccess._('granted');
+  static const requested =
+      GetAliasResponseProtectionBypassValueUserAccess._('requested');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetAliasResponseProtectionBypassValueUserAccess && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetAliasResponseProtectionBypassValueUserAccess &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetAliasResponseProtectionBypassValueUserScope {
@@ -116,14 +136,18 @@ enum GetAliasResponseProtectionBypassValueUserScope {
 
   static GetAliasResponseProtectionBypassValueUserScope fromJson(String value) {
     switch (value) {
-      case 'user': return GetAliasResponseProtectionBypassValueUserScope.user;
-      default: throw ArgumentError('Unknown GetAliasResponseProtectionBypassValueUserScope: $value');
+      case 'user':
+        return GetAliasResponseProtectionBypassValueUserScope.user;
+      default:
+        throw ArgumentError(
+            'Unknown GetAliasResponseProtectionBypassValueUserScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetAliasResponseProtectionBypassValueUserScope.user: return 'user';
+      case GetAliasResponseProtectionBypassValueUserScope.user:
+        return 'user';
     }
   }
 
@@ -134,16 +158,23 @@ enum GetAliasResponseProtectionBypassValueUserScope {
 enum GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope {
   aliasProtectionOverride;
 
-  static GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope fromJson(String value) {
+  static GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope
+      fromJson(String value) {
     switch (value) {
-      case 'alias-protection-override': return GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope.aliasProtectionOverride;
-      default: throw ArgumentError('Unknown GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope: $value');
+      case 'alias-protection-override':
+        return GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope
+            .aliasProtectionOverride;
+      default:
+        throw ArgumentError(
+            'Unknown GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope.aliasProtectionOverride: return 'alias-protection-override';
+      case GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope
+            .aliasProtectionOverride:
+        return 'alias-protection-override';
     }
   }
 
@@ -154,16 +185,22 @@ enum GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope {
 enum GetAliasResponseProtectionBypassValueEmailInviteScope {
   emailInvite;
 
-  static GetAliasResponseProtectionBypassValueEmailInviteScope fromJson(String value) {
+  static GetAliasResponseProtectionBypassValueEmailInviteScope fromJson(
+      String value) {
     switch (value) {
-      case 'email_invite': return GetAliasResponseProtectionBypassValueEmailInviteScope.emailInvite;
-      default: throw ArgumentError('Unknown GetAliasResponseProtectionBypassValueEmailInviteScope: $value');
+      case 'email_invite':
+        return GetAliasResponseProtectionBypassValueEmailInviteScope
+            .emailInvite;
+      default:
+        throw ArgumentError(
+            'Unknown GetAliasResponseProtectionBypassValueEmailInviteScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetAliasResponseProtectionBypassValueEmailInviteScope.emailInvite: return 'email_invite';
+      case GetAliasResponseProtectionBypassValueEmailInviteScope.emailInvite:
+        return 'email_invite';
     }
   }
 
@@ -172,119 +209,235 @@ enum GetAliasResponseProtectionBypassValueEmailInviteScope {
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg {
-
   final bool value;
 
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(this.value);
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg.fromJson(bool value) =>
-    GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(value);
+  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg.fromJson(
+          bool value) =>
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(
+          value);
 
-  static const false_ = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(false);
-  static const true_ = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(true);
+  static const false_ =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(
+          false);
+  static const true_ =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg && other.value == value;
+      other
+          is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp {
-
   final String value;
 
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(this.value);
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp.fromJson(String value) =>
-    GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(value);
+  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp.fromJson(
+          String value) =>
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          value);
 
-  static const eq = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('eq');
-  static const ex = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('ex');
-  static const gt = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('gt');
-  static const gte = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('gte');
-  static const inc = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('inc');
-  static const list = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('list');
-  static const lt = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('lt');
-  static const lte = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('lte');
-  static const neq = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('neq');
-  static const nex = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('nex');
-  static const ninc = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('ninc');
-  static const pre = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('pre');
-  static const re = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('re');
-  static const sub = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('sub');
-  static const suf = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('suf');
+  static const eq =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'eq');
+  static const ex =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'ex');
+  static const gt =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'gt');
+  static const gte =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'gte');
+  static const inc =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'inc');
+  static const list =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'list');
+  static const lt =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'lt');
+  static const lte =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'lte');
+  static const neq =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'neq');
+  static const nex =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'nex');
+  static const ninc =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'ninc');
+  static const pre =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'pre');
+  static const re =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          're');
+  static const sub =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'sub');
+  static const suf =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'suf');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp && other.value == value;
+      other
+          is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType {
-
   final String value;
 
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(this.value);
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType.fromJson(String value) =>
-    GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(value);
+  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType.fromJson(
+          String value) =>
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          value);
 
-  static const botCategory = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('bot_category');
-  static const botName = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('bot_name');
-  static const botProtection = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('bot_protection');
-  static const botStatus = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('bot_status');
-  static const cookie = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('cookie');
+  static const botCategory =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'bot_category');
+  static const botName =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'bot_name');
+  static const botProtection =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'bot_protection');
+  static const botStatus =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'bot_status');
+  static const cookie =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'cookie');
   static const domainEnvironment =
-    GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('domain_environment');
-  static const environment = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('environment');
-  static const geoAsNumber = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_as_number');
-  static const geoCity = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_city');
-  static const geoContinent = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_continent');
-  static const geoCountry = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_country');
-  static const geoCountryRegion = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_country_region');
-  static const header = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('header');
-  static const host = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('host');
-  static const ipAddress = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('ip_address');
-  static const ja3Digest = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('ja3_digest');
-  static const ja4Digest = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('ja4_digest');
-  static const method = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('method');
-  static const path = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('path');
-  static const protocol = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('protocol');
-  static const query = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('query');
-  static const rateLimitApiId = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('rate_limit_api_id');
-  static const rawPath = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('raw_path');
-  static const region = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('region');
-  static const responseCode = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('response_code');
-  static const route = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('route');
-  static const ruleset = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('ruleset');
-  static const scheme = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('scheme');
-  static const serverAction = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('server_action');
-  static const sharedCondition = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('shared_condition');
-  static const targetPath = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('target_path');
-  static const trafficSource = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('traffic_source');
-  static const trustedSource = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('trusted_source');
-  static const userAgent = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('user_agent');
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'domain_environment');
+  static const environment =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'environment');
+  static const geoAsNumber =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_as_number');
+  static const geoCity =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_city');
+  static const geoContinent =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_continent');
+  static const geoCountry =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_country');
+  static const geoCountryRegion =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_country_region');
+  static const header =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'header');
+  static const host =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'host');
+  static const ipAddress =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'ip_address');
+  static const ja3Digest =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'ja3_digest');
+  static const ja4Digest =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'ja4_digest');
+  static const method =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'method');
+  static const path =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'path');
+  static const protocol =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'protocol');
+  static const query =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'query');
+  static const rateLimitApiId =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'rate_limit_api_id');
+  static const rawPath =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'raw_path');
+  static const region =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'region');
+  static const responseCode =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'response_code');
+  static const route =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'route');
+  static const ruleset =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'ruleset');
+  static const scheme =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'scheme');
+  static const serverAction =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'server_action');
+  static const sharedCondition =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'shared_condition');
+  static const targetPath =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'target_path');
+  static const trafficSource =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'traffic_source');
+  static const trustedSource =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'trusted_source');
+  static const userAgent =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'user_agent');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType && other.value == value;
+      other
+          is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

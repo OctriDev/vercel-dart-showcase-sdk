@@ -6,23 +6,32 @@ part of 'deployments_cancel_deployment_response.dart';
 // deployments_cancel_deployment_response domain models
 sealed class CancelDeploymentResponseGitSourceGitlabProjectId extends SdkUnion {
   const CancelDeploymentResponseGitSourceGitlabProjectId();
-  factory CancelDeploymentResponseGitSourceGitlabProjectId.fromJson(Object? json) {
-    if (json is String) { return CancelDeploymentResponseGitSourceGitlabProjectIdString(json); }
-    if (json is num) { return CancelDeploymentResponseGitSourceGitlabProjectIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CancelDeploymentResponseGitSourceGitlabProjectId");
+  factory CancelDeploymentResponseGitSourceGitlabProjectId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CancelDeploymentResponseGitSourceGitlabProjectIdString(json);
+    }
+    if (json is num) {
+      return CancelDeploymentResponseGitSourceGitlabProjectIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseGitSourceGitlabProjectId");
   }
 }
 
 final class CancelDeploymentResponseGitSourceGitlabProjectIdString
-  extends CancelDeploymentResponseGitSourceGitlabProjectId {
+    extends CancelDeploymentResponseGitSourceGitlabProjectId {
   final String value;
   const CancelDeploymentResponseGitSourceGitlabProjectIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseGitSourceGitlabProjectIdDouble
-  extends CancelDeploymentResponseGitSourceGitlabProjectId {
+    extends CancelDeploymentResponseGitSourceGitlabProjectId {
   final double value;
   const CancelDeploymentResponseGitSourceGitlabProjectIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

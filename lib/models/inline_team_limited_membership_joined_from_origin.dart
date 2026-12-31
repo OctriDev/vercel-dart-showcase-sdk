@@ -6,15 +6,15 @@ part of 'inline.dart';
 // Inline operation models
 /// Required enumerated value serialized in the `origin` wire field.
 final class TeamLimitedMembershipJoinedFromOrigin {
-
   final String value;
 
   const TeamLimitedMembershipJoinedFromOrigin._(this.value);
 
   factory TeamLimitedMembershipJoinedFromOrigin.fromJson(String value) =>
-    TeamLimitedMembershipJoinedFromOrigin._(value);
+      TeamLimitedMembershipJoinedFromOrigin._(value);
 
-  static const accountUpdate = TeamLimitedMembershipJoinedFromOrigin._('account-update');
+  static const accountUpdate =
+      TeamLimitedMembershipJoinedFromOrigin._('account-update');
   static const bitbucket = TeamLimitedMembershipJoinedFromOrigin._('bitbucket');
   static const dsync = TeamLimitedMembershipJoinedFromOrigin._('dsync');
   static const feedback = TeamLimitedMembershipJoinedFromOrigin._('feedback');
@@ -23,35 +23,46 @@ final class TeamLimitedMembershipJoinedFromOrigin {
   static const import = TeamLimitedMembershipJoinedFromOrigin._('import');
   static const link = TeamLimitedMembershipJoinedFromOrigin._('link');
   static const mail = TeamLimitedMembershipJoinedFromOrigin._('mail');
-  static const nsnbAutoApprove = TeamLimitedMembershipJoinedFromOrigin._('nsnb-auto-approve');
-  static const nsnbHobbyUpgrade = TeamLimitedMembershipJoinedFromOrigin._('nsnb-hobby-upgrade');
-  static const nsnbInvite = TeamLimitedMembershipJoinedFromOrigin._('nsnb-invite');
-  static const nsnbRedeploy = TeamLimitedMembershipJoinedFromOrigin._('nsnb-redeploy');
-  static const nsnbRedeployAttributionCard = TeamLimitedMembershipJoinedFromOrigin._('nsnb-redeploy-attribution-card');
-  static const nsnbRequestAccess = TeamLimitedMembershipJoinedFromOrigin._('nsnb-request-access');
-  static const nsnbViewerUpgrade = TeamLimitedMembershipJoinedFromOrigin._('nsnb-viewer-upgrade');
-  static const organizationTeams = TeamLimitedMembershipJoinedFromOrigin._('organization-teams');
+  static const nsnbAutoApprove =
+      TeamLimitedMembershipJoinedFromOrigin._('nsnb-auto-approve');
+  static const nsnbHobbyUpgrade =
+      TeamLimitedMembershipJoinedFromOrigin._('nsnb-hobby-upgrade');
+  static const nsnbInvite =
+      TeamLimitedMembershipJoinedFromOrigin._('nsnb-invite');
+  static const nsnbRedeploy =
+      TeamLimitedMembershipJoinedFromOrigin._('nsnb-redeploy');
+  static const nsnbRedeployAttributionCard =
+      TeamLimitedMembershipJoinedFromOrigin._('nsnb-redeploy-attribution-card');
+  static const nsnbRequestAccess =
+      TeamLimitedMembershipJoinedFromOrigin._('nsnb-request-access');
+  static const nsnbViewerUpgrade =
+      TeamLimitedMembershipJoinedFromOrigin._('nsnb-viewer-upgrade');
+  static const organizationTeams =
+      TeamLimitedMembershipJoinedFromOrigin._('organization-teams');
   static const saml = TeamLimitedMembershipJoinedFromOrigin._('saml');
   static const teams = TeamLimitedMembershipJoinedFromOrigin._('teams');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedMembershipJoinedFromOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedMembershipJoinedFromOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `role` wire field.
 final class TeamLimitedMembershipRole {
-
   final String value;
 
   const TeamLimitedMembershipRole._(this.value);
 
-  factory TeamLimitedMembershipRole.fromJson(String value) => TeamLimitedMembershipRole._(value);
+  factory TeamLimitedMembershipRole.fromJson(String value) =>
+      TeamLimitedMembershipRole._(value);
 
   static const billing = TeamLimitedMembershipRole._('BILLING');
   static const contributor = TeamLimitedMembershipRole._('CONTRIBUTOR');
@@ -64,232 +75,305 @@ final class TeamLimitedMembershipRole {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedMembershipRole && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedMembershipRole && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `teamPermissions[]` wire field.
 final class TeamLimitedMembershipTeamPermissionsItem {
-
   final String value;
 
   const TeamLimitedMembershipTeamPermissionsItem._(this.value);
 
   factory TeamLimitedMembershipTeamPermissionsItem.fromJson(String value) =>
-    TeamLimitedMembershipTeamPermissionsItem._(value);
+      TeamLimitedMembershipTeamPermissionsItem._(value);
 
-  static const aigatewaybudgetmanager = TeamLimitedMembershipTeamPermissionsItem._('AiGatewayBudgetManager');
-  static const aigatewaycredits = TeamLimitedMembershipTeamPermissionsItem._('AiGatewayCredits');
-  static const aigatewaysettings = TeamLimitedMembershipTeamPermissionsItem._('AiGatewaySettings');
-  static const aigatewaytranscriptsmanager = TeamLimitedMembershipTeamPermissionsItem._('AiGatewayTranscriptsManager');
-  static const aigatewaytranscriptsviewer = TeamLimitedMembershipTeamPermissionsItem._('AiGatewayTranscriptsViewer');
-  static const aigatewayuser = TeamLimitedMembershipTeamPermissionsItem._('AiGatewayUser');
-  static const connectormanager = TeamLimitedMembershipTeamPermissionsItem._('ConnectorManager');
-  static const createproject = TeamLimitedMembershipTeamPermissionsItem._('CreateProject');
-  static const envvariablemanager = TeamLimitedMembershipTeamPermissionsItem._('EnvVariableManager');
-  static const environmentmanager = TeamLimitedMembershipTeamPermissionsItem._('EnvironmentManager');
-  static const fullproductiondeployment = TeamLimitedMembershipTeamPermissionsItem._('FullProductionDeployment');
-  static const integrationmanager = TeamLimitedMembershipTeamPermissionsItem._('IntegrationManager');
-  static const orgadmin = TeamLimitedMembershipTeamPermissionsItem._('OrgAdmin');
-  static const orgviewer = TeamLimitedMembershipTeamPermissionsItem._('OrgViewer');
-  static const usageviewer = TeamLimitedMembershipTeamPermissionsItem._('UsageViewer');
-  static const v0builder = TeamLimitedMembershipTeamPermissionsItem._('V0Builder');
-  static const v0chatter = TeamLimitedMembershipTeamPermissionsItem._('V0Chatter');
-  static const v0viewer = TeamLimitedMembershipTeamPermissionsItem._('V0Viewer');
-  static const workflowdecryptor = TeamLimitedMembershipTeamPermissionsItem._('WorkflowDecryptor');
+  static const aigatewaybudgetmanager =
+      TeamLimitedMembershipTeamPermissionsItem._('AiGatewayBudgetManager');
+  static const aigatewaycredits =
+      TeamLimitedMembershipTeamPermissionsItem._('AiGatewayCredits');
+  static const aigatewaysettings =
+      TeamLimitedMembershipTeamPermissionsItem._('AiGatewaySettings');
+  static const aigatewaytranscriptsmanager =
+      TeamLimitedMembershipTeamPermissionsItem._('AiGatewayTranscriptsManager');
+  static const aigatewaytranscriptsviewer =
+      TeamLimitedMembershipTeamPermissionsItem._('AiGatewayTranscriptsViewer');
+  static const aigatewayuser =
+      TeamLimitedMembershipTeamPermissionsItem._('AiGatewayUser');
+  static const connectormanager =
+      TeamLimitedMembershipTeamPermissionsItem._('ConnectorManager');
+  static const createproject =
+      TeamLimitedMembershipTeamPermissionsItem._('CreateProject');
+  static const envvariablemanager =
+      TeamLimitedMembershipTeamPermissionsItem._('EnvVariableManager');
+  static const environmentmanager =
+      TeamLimitedMembershipTeamPermissionsItem._('EnvironmentManager');
+  static const fullproductiondeployment =
+      TeamLimitedMembershipTeamPermissionsItem._('FullProductionDeployment');
+  static const integrationmanager =
+      TeamLimitedMembershipTeamPermissionsItem._('IntegrationManager');
+  static const orgadmin =
+      TeamLimitedMembershipTeamPermissionsItem._('OrgAdmin');
+  static const orgviewer =
+      TeamLimitedMembershipTeamPermissionsItem._('OrgViewer');
+  static const usageviewer =
+      TeamLimitedMembershipTeamPermissionsItem._('UsageViewer');
+  static const v0builder =
+      TeamLimitedMembershipTeamPermissionsItem._('V0Builder');
+  static const v0chatter =
+      TeamLimitedMembershipTeamPermissionsItem._('V0Chatter');
+  static const v0viewer =
+      TeamLimitedMembershipTeamPermissionsItem._('V0Viewer');
+  static const workflowdecryptor =
+      TeamLimitedMembershipTeamPermissionsItem._('WorkflowDecryptor');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedMembershipTeamPermissionsItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedMembershipTeamPermissionsItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `teamRoles[]` wire field.
 final class TeamLimitedMembershipTeamRolesItem {
-
   final String value;
 
   const TeamLimitedMembershipTeamRolesItem._(this.value);
 
-  factory TeamLimitedMembershipTeamRolesItem.fromJson(String value) => TeamLimitedMembershipTeamRolesItem._(value);
+  factory TeamLimitedMembershipTeamRolesItem.fromJson(String value) =>
+      TeamLimitedMembershipTeamRolesItem._(value);
 
   static const billing = TeamLimitedMembershipTeamRolesItem._('BILLING');
-  static const contributor = TeamLimitedMembershipTeamRolesItem._('CONTRIBUTOR');
+  static const contributor =
+      TeamLimitedMembershipTeamRolesItem._('CONTRIBUTOR');
   static const developer = TeamLimitedMembershipTeamRolesItem._('DEVELOPER');
   static const member = TeamLimitedMembershipTeamRolesItem._('MEMBER');
   static const owner = TeamLimitedMembershipTeamRolesItem._('OWNER');
   static const security = TeamLimitedMembershipTeamRolesItem._('SECURITY');
   static const viewer = TeamLimitedMembershipTeamRolesItem._('VIEWER');
-  static const viewerForPlus = TeamLimitedMembershipTeamRolesItem._('VIEWER_FOR_PLUS');
+  static const viewerForPlus =
+      TeamLimitedMembershipTeamRolesItem._('VIEWER_FOR_PLUS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedMembershipTeamRolesItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedMembershipTeamRolesItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Controls whether directory sync events are processed. - 'SETUP': Directory connected but role mappings not yet
 /// configured. Events are acknowledged but not processed. - 'ACTIVE': Fully configured. Events are processed normally. -
 /// undefined: Legacy directory (pre-feature), treat as 'ACTIVE' for backwards compatibility.
 final class TeamLimitedSamlConnectionSyncState {
-
   final String value;
 
   const TeamLimitedSamlConnectionSyncState._(this.value);
 
-  factory TeamLimitedSamlConnectionSyncState.fromJson(String value) => TeamLimitedSamlConnectionSyncState._(value);
+  factory TeamLimitedSamlConnectionSyncState.fromJson(String value) =>
+      TeamLimitedSamlConnectionSyncState._(value);
 
   static const active = TeamLimitedSamlConnectionSyncState._('ACTIVE');
   static const setup = TeamLimitedSamlConnectionSyncState._('SETUP');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedSamlConnectionSyncState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedSamlConnectionSyncState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Controls whether directory sync events are processed. - 'SETUP': Directory connected but role mappings not yet
 /// configured. Events are acknowledged but not processed. - 'ACTIVE': Fully configured. Events are processed normally. -
 /// undefined: Legacy directory (pre-feature), treat as 'ACTIVE' for backwards compatibility.
 final class TeamLimitedSamlDirectorySyncState {
-
   final String value;
 
   const TeamLimitedSamlDirectorySyncState._(this.value);
 
-  factory TeamLimitedSamlDirectorySyncState.fromJson(String value) => TeamLimitedSamlDirectorySyncState._(value);
+  factory TeamLimitedSamlDirectorySyncState.fromJson(String value) =>
+      TeamLimitedSamlDirectorySyncState._(value);
 
   static const active = TeamLimitedSamlDirectorySyncState._('ACTIVE');
   static const setup = TeamLimitedSamlDirectorySyncState._('SETUP');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedSamlDirectorySyncState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedSamlDirectorySyncState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// When `true`, interactions with the Team **must** be done with an authentication token that has been authenticated
 /// with the Team's SAML Single Sign-On provider.
 final class TeamLimitedSamlEnforced {
-
   final bool value;
 
   const TeamLimitedSamlEnforced._(this.value);
 
-  factory TeamLimitedSamlEnforced.fromJson(bool value) => TeamLimitedSamlEnforced._(value);
+  factory TeamLimitedSamlEnforced.fromJson(bool value) =>
+      TeamLimitedSamlEnforced._(value);
 
   static const false_ = TeamLimitedSamlEnforced._(false);
   static const true_ = TeamLimitedSamlEnforced._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamLimitedSamlEnforced && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamLimitedSamlEnforced && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TeamSamlRolesValueWithTeamRolesTeamPermissionsItem {
-
   final String value;
 
   const TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(this.value);
 
-  factory TeamSamlRolesValueWithTeamRolesTeamPermissionsItem.fromJson(String value) =>
-    TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(value);
+  factory TeamSamlRolesValueWithTeamRolesTeamPermissionsItem.fromJson(
+          String value) =>
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(value);
 
-  static const aigatewaybudgetmanager = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewayBudgetManager');
-  static const aigatewaycredits = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewayCredits');
-  static const aigatewaysettings = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewaySettings');
+  static const aigatewaybudgetmanager =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(
+          'AiGatewayBudgetManager');
+  static const aigatewaycredits =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewayCredits');
+  static const aigatewaysettings =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewaySettings');
   static const aigatewaytranscriptsmanager =
-    TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewayTranscriptsManager');
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(
+          'AiGatewayTranscriptsManager');
   static const aigatewaytranscriptsviewer =
-    TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewayTranscriptsViewer');
-  static const aigatewayuser = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewayUser');
-  static const connectormanager = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('ConnectorManager');
-  static const createproject = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('CreateProject');
-  static const envvariablemanager = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('EnvVariableManager');
-  static const environmentmanager = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('EnvironmentManager');
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(
+          'AiGatewayTranscriptsViewer');
+  static const aigatewayuser =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('AiGatewayUser');
+  static const connectormanager =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('ConnectorManager');
+  static const createproject =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('CreateProject');
+  static const envvariablemanager =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(
+          'EnvVariableManager');
+  static const environmentmanager =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(
+          'EnvironmentManager');
   static const fullproductiondeployment =
-    TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('FullProductionDeployment');
-  static const integrationmanager = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('IntegrationManager');
-  static const orgadmin = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('OrgAdmin');
-  static const orgviewer = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('OrgViewer');
-  static const usageviewer = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('UsageViewer');
-  static const v0builder = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('V0Builder');
-  static const v0chatter = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('V0Chatter');
-  static const v0viewer = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('V0Viewer');
-  static const workflowdecryptor = TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('WorkflowDecryptor');
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(
+          'FullProductionDeployment');
+  static const integrationmanager =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._(
+          'IntegrationManager');
+  static const orgadmin =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('OrgAdmin');
+  static const orgviewer =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('OrgViewer');
+  static const usageviewer =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('UsageViewer');
+  static const v0builder =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('V0Builder');
+  static const v0chatter =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('V0Chatter');
+  static const v0viewer =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('V0Viewer');
+  static const workflowdecryptor =
+      TeamSamlRolesValueWithTeamRolesTeamPermissionsItem._('WorkflowDecryptor');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is TeamSamlRolesValueWithTeamRolesTeamPermissionsItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is TeamSamlRolesValueWithTeamRolesTeamPermissionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TeamSamlRolesValueWithTeamRolesTeamRolesItem {
-
   final String value;
 
   const TeamSamlRolesValueWithTeamRolesTeamRolesItem._(this.value);
 
   factory TeamSamlRolesValueWithTeamRolesTeamRolesItem.fromJson(String value) =>
-    TeamSamlRolesValueWithTeamRolesTeamRolesItem._(value);
+      TeamSamlRolesValueWithTeamRolesTeamRolesItem._(value);
 
-  static const billing = TeamSamlRolesValueWithTeamRolesTeamRolesItem._('BILLING');
-  static const contributor = TeamSamlRolesValueWithTeamRolesTeamRolesItem._('CONTRIBUTOR');
-  static const developer = TeamSamlRolesValueWithTeamRolesTeamRolesItem._('DEVELOPER');
-  static const member = TeamSamlRolesValueWithTeamRolesTeamRolesItem._('MEMBER');
+  static const billing =
+      TeamSamlRolesValueWithTeamRolesTeamRolesItem._('BILLING');
+  static const contributor =
+      TeamSamlRolesValueWithTeamRolesTeamRolesItem._('CONTRIBUTOR');
+  static const developer =
+      TeamSamlRolesValueWithTeamRolesTeamRolesItem._('DEVELOPER');
+  static const member =
+      TeamSamlRolesValueWithTeamRolesTeamRolesItem._('MEMBER');
   static const owner = TeamSamlRolesValueWithTeamRolesTeamRolesItem._('OWNER');
-  static const security = TeamSamlRolesValueWithTeamRolesTeamRolesItem._('SECURITY');
-  static const viewer = TeamSamlRolesValueWithTeamRolesTeamRolesItem._('VIEWER');
-  static const viewerForPlus = TeamSamlRolesValueWithTeamRolesTeamRolesItem._('VIEWER_FOR_PLUS');
+  static const security =
+      TeamSamlRolesValueWithTeamRolesTeamRolesItem._('SECURITY');
+  static const viewer =
+      TeamSamlRolesValueWithTeamRolesTeamRolesItem._('VIEWER');
+  static const viewerForPlus =
+      TeamSamlRolesValueWithTeamRolesTeamRolesItem._('VIEWER_FOR_PLUS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is TeamSamlRolesValueWithTeamRolesTeamRolesItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is TeamSamlRolesValueWithTeamRolesTeamRolesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TeamSamlRolesValuePreset {
-
   final String value;
 
   const TeamSamlRolesValuePreset._(this.value);
 
-  factory TeamSamlRolesValuePreset.fromJson(String value) => TeamSamlRolesValuePreset._(value);
+  factory TeamSamlRolesValuePreset.fromJson(String value) =>
+      TeamSamlRolesValuePreset._(value);
 
   static const billing = TeamSamlRolesValuePreset._('BILLING');
   static const contributor = TeamSamlRolesValuePreset._('CONTRIBUTOR');
@@ -302,10 +386,13 @@ final class TeamSamlRolesValuePreset {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TeamSamlRolesValuePreset && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TeamSamlRolesValuePreset && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

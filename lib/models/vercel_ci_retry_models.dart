@@ -8,32 +8,41 @@ part of 'vercel_ci_retry.dart';
 class RetryVercelCiInvocationInternalServerErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const RetryVercelCiInvocationInternalServerErrorError({required this.code, required this.message});
+  const RetryVercelCiInvocationInternalServerErrorError(
+      {required this.code, required this.message});
 
-  RetryVercelCiInvocationInternalServerErrorError Function({String code, String message}) get copyWith => _copyWith;
+  RetryVercelCiInvocationInternalServerErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   RetryVercelCiInvocationInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => RetryVercelCiInvocationInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      RetryVercelCiInvocationInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory RetryVercelCiInvocationInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory RetryVercelCiInvocationInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RetryVercelCiInvocationInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `RetryVercelCiInvocationInternalServerError` API schema.
@@ -43,62 +52,78 @@ class RetryVercelCiInvocationInternalServerError implements SdkJsonModel {
 
   const RetryVercelCiInvocationInternalServerError({required this.error});
 
-  RetryVercelCiInvocationInternalServerError Function({
-    RetryVercelCiInvocationInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  RetryVercelCiInvocationInternalServerError Function(
+          {RetryVercelCiInvocationInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   RetryVercelCiInvocationInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => RetryVercelCiInvocationInternalServerError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as RetryVercelCiInvocationInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      RetryVercelCiInvocationInternalServerError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as RetryVercelCiInvocationInternalServerErrorError,
+      );
 
-  factory RetryVercelCiInvocationInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationInternalServerError(
-    error: sdkRequired<RetryVercelCiInvocationInternalServerErrorError>(
-      json['error'] != null
-        ? RetryVercelCiInvocationInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory RetryVercelCiInvocationInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RetryVercelCiInvocationInternalServerError(
+            error: sdkRequired<RetryVercelCiInvocationInternalServerErrorError>(
+              json['error'] != null
+                  ? RetryVercelCiInvocationInternalServerErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
-class RetryVercelCiInvocationPermissionDeniedErrorError implements SdkJsonModel {
+class RetryVercelCiInvocationPermissionDeniedErrorError
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const RetryVercelCiInvocationPermissionDeniedErrorError({required this.code, required this.message});
+  const RetryVercelCiInvocationPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
-  RetryVercelCiInvocationPermissionDeniedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  RetryVercelCiInvocationPermissionDeniedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   RetryVercelCiInvocationPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => RetryVercelCiInvocationPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      RetryVercelCiInvocationPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory RetryVercelCiInvocationPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory RetryVercelCiInvocationPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RetryVercelCiInvocationPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `RetryVercelCiInvocationPermissionDeniedError` API schema.
@@ -108,40 +133,50 @@ class RetryVercelCiInvocationPermissionDeniedError implements SdkJsonModel {
 
   const RetryVercelCiInvocationPermissionDeniedError({required this.error});
 
-  RetryVercelCiInvocationPermissionDeniedError Function({
-    RetryVercelCiInvocationPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  RetryVercelCiInvocationPermissionDeniedError Function(
+          {RetryVercelCiInvocationPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
   RetryVercelCiInvocationPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => RetryVercelCiInvocationPermissionDeniedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as RetryVercelCiInvocationPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      RetryVercelCiInvocationPermissionDeniedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as RetryVercelCiInvocationPermissionDeniedErrorError,
+      );
 
-  factory RetryVercelCiInvocationPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationPermissionDeniedError(
-    error: sdkRequired<RetryVercelCiInvocationPermissionDeniedErrorError>(
-      json['error'] != null
-        ? RetryVercelCiInvocationPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory RetryVercelCiInvocationPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RetryVercelCiInvocationPermissionDeniedError(
+            error:
+                sdkRequired<RetryVercelCiInvocationPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? RetryVercelCiInvocationPermissionDeniedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
 class RetryVercelCiInvocationRateLimitErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
+
   /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
@@ -164,28 +199,35 @@ class RetryVercelCiInvocationRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => RetryVercelCiInvocationRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      RetryVercelCiInvocationRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory RetryVercelCiInvocationRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory RetryVercelCiInvocationRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RetryVercelCiInvocationRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 /// Typed representation of the `RetryVercelCiInvocationRateLimitError` API schema.
@@ -195,62 +237,77 @@ class RetryVercelCiInvocationRateLimitError implements SdkJsonModel {
 
   const RetryVercelCiInvocationRateLimitError({required this.error});
 
-  RetryVercelCiInvocationRateLimitError Function({
-    RetryVercelCiInvocationRateLimitErrorError error
-  }) get copyWith => _copyWith;
+  RetryVercelCiInvocationRateLimitError Function(
+          {RetryVercelCiInvocationRateLimitErrorError error})
+      get copyWith => _copyWith;
 
   RetryVercelCiInvocationRateLimitError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => RetryVercelCiInvocationRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as RetryVercelCiInvocationRateLimitErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      RetryVercelCiInvocationRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as RetryVercelCiInvocationRateLimitErrorError,
+      );
 
-  factory RetryVercelCiInvocationRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationRateLimitError(
-    error: sdkRequired<RetryVercelCiInvocationRateLimitErrorError>(
-      json['error'] != null
-        ? RetryVercelCiInvocationRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory RetryVercelCiInvocationRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RetryVercelCiInvocationRateLimitError(
+            error: sdkRequired<RetryVercelCiInvocationRateLimitErrorError>(
+              json['error'] != null
+                  ? RetryVercelCiInvocationRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
 class RetryVercelCiInvocationUnauthorizedErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const RetryVercelCiInvocationUnauthorizedErrorError({required this.code, required this.message});
+  const RetryVercelCiInvocationUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  RetryVercelCiInvocationUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  RetryVercelCiInvocationUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   RetryVercelCiInvocationUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => RetryVercelCiInvocationUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      RetryVercelCiInvocationUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory RetryVercelCiInvocationUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory RetryVercelCiInvocationUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RetryVercelCiInvocationUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `RetryVercelCiInvocationUnauthorizedError` API schema.
@@ -260,28 +317,34 @@ class RetryVercelCiInvocationUnauthorizedError implements SdkJsonModel {
 
   const RetryVercelCiInvocationUnauthorizedError({required this.error});
 
-  RetryVercelCiInvocationUnauthorizedError Function({
-    RetryVercelCiInvocationUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  RetryVercelCiInvocationUnauthorizedError Function(
+          {RetryVercelCiInvocationUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   RetryVercelCiInvocationUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => RetryVercelCiInvocationUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as RetryVercelCiInvocationUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      RetryVercelCiInvocationUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as RetryVercelCiInvocationUnauthorizedErrorError,
+      );
 
-  factory RetryVercelCiInvocationUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationUnauthorizedError(
-    error: sdkRequired<RetryVercelCiInvocationUnauthorizedErrorError>(
-      json['error'] != null
-        ? RetryVercelCiInvocationUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory RetryVercelCiInvocationUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RetryVercelCiInvocationUnauthorizedError(
+            error: sdkRequired<RetryVercelCiInvocationUnauthorizedErrorError>(
+              json['error'] != null
+                  ? RetryVercelCiInvocationUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

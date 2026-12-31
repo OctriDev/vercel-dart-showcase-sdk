@@ -9,48 +9,61 @@ class UpdateTeamBodySamlRolesValueObject implements SdkJsonModel {
 
   const UpdateTeamBodySamlRolesValueObject({required this.accessGroupId});
 
-  UpdateTeamBodySamlRolesValueObject Function({String accessGroupId}) get copyWith => _copyWith;
+  UpdateTeamBodySamlRolesValueObject Function({String accessGroupId})
+      get copyWith => _copyWith;
 
   UpdateTeamBodySamlRolesValueObject _copyWith(
-    {Object? accessGroupId = sdkOmittedValue}
-  ) => UpdateTeamBodySamlRolesValueObject(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-  );
+          {Object? accessGroupId = sdkOmittedValue}) =>
+      UpdateTeamBodySamlRolesValueObject(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+      );
 
-  factory UpdateTeamBodySamlRolesValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamBodySamlRolesValueObject(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-  ), json);
+  factory UpdateTeamBodySamlRolesValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamBodySamlRolesValueObject(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-  };
+        'accessGroupId': accessGroupId,
+      };
 }
 
 sealed class UpdateTeamBodySamlRolesValue extends SdkUnion {
   const UpdateTeamBodySamlRolesValue();
   factory UpdateTeamBodySamlRolesValue.fromJson(Object? json) {
     try {
-      return UpdateTeamBodySamlRolesValuePresetModel(UpdateTeamBodySamlRolesValuePreset.fromJson(json as String));
+      return UpdateTeamBodySamlRolesValuePresetModel(
+          UpdateTeamBodySamlRolesValuePreset.fromJson(json as String));
     } catch (_) {}
     try {
       return UpdateTeamBodySamlRolesValueObjectModel(
-        UpdateTeamBodySamlRolesValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateTeamBodySamlRolesValueObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateTeamBodySamlRolesValue");
+    throw FormatException(
+        "No variant matched for UpdateTeamBodySamlRolesValue");
   }
 }
 
-final class UpdateTeamBodySamlRolesValuePresetModel extends UpdateTeamBodySamlRolesValue {
+final class UpdateTeamBodySamlRolesValuePresetModel
+    extends UpdateTeamBodySamlRolesValue {
   final UpdateTeamBodySamlRolesValuePreset value;
   const UpdateTeamBodySamlRolesValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateTeamBodySamlRolesValueObjectModel extends UpdateTeamBodySamlRolesValue {
+final class UpdateTeamBodySamlRolesValueObjectModel
+    extends UpdateTeamBodySamlRolesValue {
   final UpdateTeamBodySamlRolesValueObject value;
   const UpdateTeamBodySamlRolesValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

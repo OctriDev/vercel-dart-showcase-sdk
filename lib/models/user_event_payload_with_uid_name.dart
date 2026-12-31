@@ -11,44 +11,56 @@ class UserEventPayloadWithUidNameObject implements SdkJsonModel {
 
   const UserEventPayloadWithUidNameObject({required this.name});
 
-  UserEventPayloadWithUidNameObject Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithUidNameObject Function({String name}) get copyWith =>
+      _copyWith;
 
-  UserEventPayloadWithUidNameObject _copyWith({Object? name = sdkOmittedValue}) => UserEventPayloadWithUidNameObject(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  UserEventPayloadWithUidNameObject _copyWith(
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithUidNameObject(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithUidNameObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithUidNameObject(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithUidNameObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithUidNameObject(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 sealed class UserEventPayloadWithUidName extends SdkUnion {
   const UserEventPayloadWithUidName();
   factory UserEventPayloadWithUidName.fromJson(Object? json) {
-    if (json is String) { return UserEventPayloadWithUidNameString(json); }
+    if (json is String) {
+      return UserEventPayloadWithUidNameString(json);
+    }
     try {
       return UserEventPayloadWithUidNameObjectModel(
-        UserEventPayloadWithUidNameObject.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithUidNameObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UserEventPayloadWithUidName");
   }
 }
 
-final class UserEventPayloadWithUidNameString extends UserEventPayloadWithUidName {
+final class UserEventPayloadWithUidNameString
+    extends UserEventPayloadWithUidName {
   final String value;
   const UserEventPayloadWithUidNameString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UserEventPayloadWithUidNameObjectModel extends UserEventPayloadWithUidName {
+final class UserEventPayloadWithUidNameObjectModel
+    extends UserEventPayloadWithUidName {
   final UserEventPayloadWithUidNameObject value;
   const UserEventPayloadWithUidNameObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

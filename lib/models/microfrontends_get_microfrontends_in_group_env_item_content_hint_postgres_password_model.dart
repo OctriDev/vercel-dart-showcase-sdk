@@ -5,36 +5,51 @@ part of 'microfrontends.dart';
 
 // microfrontends domain models
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPasswordModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPassword value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPassword
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresDatabaseModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresDatabase value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresDatabase
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSslModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSsl value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSsl
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecretModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecret value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecret
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionString value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionString
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

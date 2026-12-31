@@ -6,12 +6,12 @@ part of 'inline.dart';
 // Inline operation models
 /// Optional enumerated value serialized in the `origin` wire field.
 final class UserEventPayloadLogoutOrigin {
-
   final String value;
 
   const UserEventPayloadLogoutOrigin._(this.value);
 
-  factory UserEventPayloadLogoutOrigin.fromJson(String value) => UserEventPayloadLogoutOrigin._(value);
+  factory UserEventPayloadLogoutOrigin.fromJson(String value) =>
+      UserEventPayloadLogoutOrigin._(value);
 
   static const app = UserEventPayloadLogoutOrigin._('app');
   static const apple = UserEventPayloadLogoutOrigin._('apple');
@@ -29,69 +29,79 @@ final class UserEventPayloadLogoutOrigin {
   static const passkey = UserEventPayloadLogoutOrigin._('passkey');
   static const saml = UserEventPayloadLogoutOrigin._('saml');
   static const sms = UserEventPayloadLogoutOrigin._('sms');
-  static const tokenExchangeOidc = UserEventPayloadLogoutOrigin._('token-exchange-oidc');
+  static const tokenExchangeOidc =
+      UserEventPayloadLogoutOrigin._('token-exchange-oidc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `reason` wire field.
 final class UserEventPayloadLogoutReason {
-
   final String value;
 
   const UserEventPayloadLogoutReason._(this.value);
 
-  factory UserEventPayloadLogoutReason.fromJson(String value) => UserEventPayloadLogoutReason._(value);
+  factory UserEventPayloadLogoutReason.fromJson(String value) =>
+      UserEventPayloadLogoutReason._(value);
 
   static const logout = UserEventPayloadLogoutReason._('logout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutReason && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutReason && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `revoked` wire field.
 final class UserEventPayloadLogoutRevoked {
-
   final bool value;
 
   const UserEventPayloadLogoutRevoked._(this.value);
 
-  factory UserEventPayloadLogoutRevoked.fromJson(bool value) => UserEventPayloadLogoutRevoked._(value);
+  factory UserEventPayloadLogoutRevoked.fromJson(bool value) =>
+      UserEventPayloadLogoutRevoked._(value);
 
   static const false_ = UserEventPayloadLogoutRevoked._(false);
   static const true_ = UserEventPayloadLogoutRevoked._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutRevoked && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutRevoked && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `scope` wire field.
 final class UserEventPayloadLogoutScope {
-
   final String value;
 
   const UserEventPayloadLogoutScope._(this.value);
 
-  factory UserEventPayloadLogoutScope.fromJson(String value) => UserEventPayloadLogoutScope._(value);
+  factory UserEventPayloadLogoutScope.fromJson(String value) =>
+      UserEventPayloadLogoutScope._(value);
 
   static const project = UserEventPayloadLogoutScope._('project');
   static const team = UserEventPayloadLogoutScope._('team');
@@ -99,160 +109,201 @@ final class UserEventPayloadLogoutScope {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutScope && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutScope && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `source` wire field.
 final class UserEventPayloadLogoutSource {
-
   final String value;
 
   const UserEventPayloadLogoutSource._(this.value);
 
-  factory UserEventPayloadLogoutSource.fromJson(String value) => UserEventPayloadLogoutSource._(value);
+  factory UserEventPayloadLogoutSource.fromJson(String value) =>
+      UserEventPayloadLogoutSource._(value);
 
   static const v0 = UserEventPayloadLogoutSource._('v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutSource && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutSource && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `action` wire field.
 final class UserEventPayloadReadAction {
-
   final String value;
 
   const UserEventPayloadReadAction._(this.value);
 
-  factory UserEventPayloadReadAction.fromJson(String value) => UserEventPayloadReadAction._(value);
+  factory UserEventPayloadReadAction.fromJson(String value) =>
+      UserEventPayloadReadAction._(value);
 
   static const read = UserEventPayloadReadAction._('read');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadReadAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadReadAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// A narrowed subset of the deployment's `readyStateReasonInternal` — only values in the public allowlist are permitted
 /// here. Callers should run their raw reason through `toAllowListedReadyStateReasonInternal` from `@api/events` before
 /// assigning. This keeps abuse / moderation / admin reasons out of the public activity log.
 final class UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal {
-
   final String value;
 
-  const UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal._(this.value);
+  const UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal._(
+      this.value);
 
-  factory UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal.fromJson(String value) =>
-    UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal._(value);
+  factory UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal.fromJson(
+          String value) =>
+      UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal
+          ._(value);
 
-  static const earlyIgnoreStep = UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal._('EARLY_IGNORE_STEP');
-  static const ignoreStep = UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal._('IGNORE_STEP');
-  static const namespacePruned = UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal._('NAMESPACE_PRUNED');
+  static const earlyIgnoreStep =
+      UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal
+          ._('EARLY_IGNORE_STEP');
+  static const ignoreStep =
+      UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal
+          ._('IGNORE_STEP');
+  static const namespacePruned =
+      UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal
+          ._('NAMESPACE_PRUNED');
   static const unaffectedProject =
-    UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal._('UNAFFECTED_PROJECT');
-  static const unverifiedCommit = UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal._('UNVERIFIED_COMMIT');
+      UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal
+          ._('UNAFFECTED_PROJECT');
+  static const unverifiedCommit =
+      UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal
+          ._('UNVERIFIED_COMMIT');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal && other.value == value;
+      other
+          is UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `system` wire field.
 final class UserEventPayloadWithAliasUpdatedAtSystem {
-
   final bool value;
 
   const UserEventPayloadWithAliasUpdatedAtSystem._(this.value);
 
   factory UserEventPayloadWithAliasUpdatedAtSystem.fromJson(bool value) =>
-    UserEventPayloadWithAliasUpdatedAtSystem._(value);
+      UserEventPayloadWithAliasUpdatedAtSystem._(value);
 
   static const false_ = UserEventPayloadWithAliasUpdatedAtSystem._(false);
   static const true_ = UserEventPayloadWithAliasUpdatedAtSystem._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithAliasUpdatedAtSystem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithAliasUpdatedAtSystem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// A narrowed subset of the deployment's `readyStateReasonInternal` — only values in the public allowlist are permitted
 /// here. Callers should run their raw reason through `toAllowListedReadyStateReasonInternal` from `@api/events` before
 /// assigning. This keeps abuse / moderation / admin reasons out of the public activity log.
 final class UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal {
-
   final String value;
 
-  const UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal._(this.value);
+  const UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal._(
+      this.value);
 
-  factory UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal.fromJson(String value) =>
-    UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal._(value);
+  factory UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal.fromJson(
+          String value) =>
+      UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal
+          ._(value);
 
-  static const earlyIgnoreStep = UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal._('EARLY_IGNORE_STEP');
-  static const ignoreStep = UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal._('IGNORE_STEP');
-  static const namespacePruned = UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal._('NAMESPACE_PRUNED');
+  static const earlyIgnoreStep =
+      UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal
+          ._('EARLY_IGNORE_STEP');
+  static const ignoreStep =
+      UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal
+          ._('IGNORE_STEP');
+  static const namespacePruned =
+      UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal
+          ._('NAMESPACE_PRUNED');
   static const unaffectedProject =
-    UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal._('UNAFFECTED_PROJECT');
-  static const unverifiedCommit = UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal._('UNVERIFIED_COMMIT');
+      UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal
+          ._('UNAFFECTED_PROJECT');
+  static const unverifiedCommit =
+      UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal
+          ._('UNVERIFIED_COMMIT');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal && other.value == value;
+      other
+          is UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `action` wire field.
 final class UserEventPayloadWithActionRemovedAction {
-
   final String value;
 
   const UserEventPayloadWithActionRemovedAction._(this.value);
 
   factory UserEventPayloadWithActionRemovedAction.fromJson(String value) =>
-    UserEventPayloadWithActionRemovedAction._(value);
+      UserEventPayloadWithActionRemovedAction._(value);
 
   static const created = UserEventPayloadWithActionRemovedAction._('created');
   static const removed = UserEventPayloadWithActionRemovedAction._('removed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithActionRemovedAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithActionRemovedAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

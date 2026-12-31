@@ -7,20 +7,29 @@ part of 'user.dart';
 sealed class AuthUserImportFlowGitNamespace extends SdkUnion {
   const AuthUserImportFlowGitNamespace();
   factory AuthUserImportFlowGitNamespace.fromJson(Object? json) {
-    if (json is String) { return AuthUserImportFlowGitNamespaceString(json); }
-    if (json is num) { return AuthUserImportFlowGitNamespaceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for AuthUserImportFlowGitNamespace");
+    if (json is String) {
+      return AuthUserImportFlowGitNamespaceString(json);
+    }
+    if (json is num) {
+      return AuthUserImportFlowGitNamespaceDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for AuthUserImportFlowGitNamespace");
   }
 }
 
-final class AuthUserImportFlowGitNamespaceString extends AuthUserImportFlowGitNamespace {
+final class AuthUserImportFlowGitNamespaceString
+    extends AuthUserImportFlowGitNamespace {
   final String value;
   const AuthUserImportFlowGitNamespaceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class AuthUserImportFlowGitNamespaceDouble extends AuthUserImportFlowGitNamespace {
+final class AuthUserImportFlowGitNamespaceDouble
+    extends AuthUserImportFlowGitNamespace {
   final double value;
   const AuthUserImportFlowGitNamespaceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

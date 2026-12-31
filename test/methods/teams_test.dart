@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/teams.dart' as teams_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -16,8 +17,7 @@ void main() {
         slug: 'a-random-team',
         name: 'A Random Team',
         attribution: CreateTeamRequestBodyAttribution.fromJson(
-          (example.argument('attribution') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('attribution') as Map).cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });
@@ -40,7 +40,10 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         newDefaultTeamId: 'team_LLHUOMOoDlqOp8wPE4kFo9pE',
         slug: 'my-team-url-slug',
-        reasons: [DeleteTeamRequestBodyReasonsItem.fromJson({'slug': 'slug', 'description': 'example text'})],
+        reasons: [
+          DeleteTeamRequestBodyReasonsItem.fromJson(
+              {'slug': 'slug', 'description': 'example text'})
+        ],
       );
       example.expectAnswer(actual);
     });
@@ -98,9 +101,10 @@ void main() {
         config,
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        body: (example.argument('body') as List).map(
-          (element) => InviteUserToTeamRequestBodyItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        body: (example.argument('body') as List)
+            .map((element) => InviteUserToTeamRequestBodyItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
       );
       example.expectAnswer(actual);
     });
@@ -117,7 +121,8 @@ void main() {
 
     test('listTeams', () async {
       final example = MethodExample('listTeams');
-      final actual = await teams_methods.listTeams(config, limit: 20, since: 1540095775951, until: 1540095775951);
+      final actual = await teams_methods.listTeams(config,
+          limit: 20, since: 1540095775951, until: 1540095775951);
       example.expectAnswer(actual);
     });
 
@@ -149,8 +154,7 @@ void main() {
         config,
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         joinedFrom: RequestAccessToTeamRequestBodyJoinedFrom.fromJson(
-          (example.argument('joinedFrom') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('joinedFrom') as Map).cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });
@@ -176,50 +180,68 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         avatar: 'a',
-        description: 'Our mission is to make cloud computing accessible to everyone',
+        description:
+            'Our mission is to make cloud computing accessible to everyone',
         emailDomain: 'example.com',
         name: 'My Team',
         previewDeploymentSuffix: 'example.dev',
         regenerateInviteCode: true,
-        saml: UpdateTeamRequestBodySaml.fromJson({'enforced': true, 'roles': {'key': 'OWNER'}}),
+        saml: UpdateTeamRequestBodySaml.fromJson({
+          'enforced': true,
+          'roles': {'key': 'OWNER'}
+        }),
         slug_2: 'my-team',
         enablePreviewFeedback: 'on',
         enableProductionFeedback: 'on',
         sensitiveEnvironmentVariablePolicy: 'on',
         disjunctiveProductionSecretPolicy: 'on',
-        remoteCaching: UpdateTeamRequestBodyRemoteCaching.fromJson({'enabled': true}),
+        remoteCaching:
+            UpdateTeamRequestBodyRemoteCaching.fromJson({'enabled': true}),
         hideIpAddresses: false,
         hideIpAddressesInLogDrains: false,
-        dpAccessRequestsMode: UpdateTeamRequestBodyDpAccessRequestsMode.fromJson('none'),
+        dpAccessRequestsMode:
+            UpdateTeamRequestBodyDpAccessRequestsMode.fromJson('none'),
         requireVerifiedCommits: true,
         disableRepositoryDispatchEvents: false,
-        defaultDeploymentProtection: UpdateTeamRequestBodyDefaultDeploymentProtection.fromJson(
-          (example.argument('defaultDeploymentProtection') as Map).cast<String, dynamic>()
-        ),
+        defaultDeploymentProtection:
+            UpdateTeamRequestBodyDefaultDeploymentProtection.fromJson(
+                (example.argument('defaultDeploymentProtection') as Map)
+                    .cast<String, dynamic>()),
         defaultPassport: UpdateTeamRequestBodyDefaultPassport.fromJson({
           'connectorId': 'connector-1',
           'deploymentType': 'all',
         }),
-        defaultExpirationSettings: UpdateTeamRequestBodyDefaultExpirationSettings.fromJson(
-          (example.argument('defaultExpirationSettings') as Map).cast<String, dynamic>()
-        ),
+        defaultExpirationSettings:
+            UpdateTeamRequestBodyDefaultExpirationSettings.fromJson(
+                (example.argument('defaultExpirationSettings') as Map)
+                    .cast<String, dynamic>()),
         deploymentPolicy: UpdateTeamRequestDeploymentPolicy.fromJson(
-          (example.argument('deploymentPolicy') as Map).cast<String, dynamic>()
-        ),
-        strictDeploymentProtectionSettings: UpdateTeamRequestBodyStrictDeploymentProtectionSettings.fromJson(
-          {'enabled': true}
-        ),
-        strictShareableLinks: UpdateTeamRequestBodyStrictShareableLinks.fromJson({'enabled': true}),
-        strictPasswordProtectionSettings: UpdateTeamRequestBodyStrictPasswordProtectionSettings.fromJson(
-          {'enabled': true}
-        ),
-        strictConnectors: UpdateTeamRequestBodyStrictConnectors.fromJson({'enabled': true}),
-        nsnbConfig: UpdateTeamRequestNsnbConfig.fromJson({'preference': 'auto-approval'}),
+            (example.argument('deploymentPolicy') as Map)
+                .cast<String, dynamic>()),
+        strictDeploymentProtectionSettings:
+            UpdateTeamRequestBodyStrictDeploymentProtectionSettings.fromJson(
+                {'enabled': true}),
+        strictShareableLinks:
+            UpdateTeamRequestBodyStrictShareableLinks.fromJson(
+                {'enabled': true}),
+        strictPasswordProtectionSettings:
+            UpdateTeamRequestBodyStrictPasswordProtectionSettings.fromJson(
+                {'enabled': true}),
+        strictConnectors:
+            UpdateTeamRequestBodyStrictConnectors.fromJson({'enabled': true}),
+        nsnbConfig: UpdateTeamRequestNsnbConfig.fromJson(
+            {'preference': 'auto-approval'}),
         defaultProjectJobs: UpdateTeamRequestDefaultProjectJobs.fromJson({
-          'lint': {'targets': ['targets']},
-          'typecheck': {'targets': ['targets']},
+          'lint': {
+            'targets': ['targets']
+          },
+          'typecheck': {
+            'targets': ['targets']
+          },
         }),
-        resourceConfig: UpdateTeamRequestBodyResourceConfig.fromJson({'buildMachine': {'default': 'standard'}}),
+        resourceConfig: UpdateTeamRequestBodyResourceConfig.fromJson({
+          'buildMachine': {'default': 'standard'}
+        }),
       );
       example.expectAnswer(actual);
     });
@@ -232,16 +254,19 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         confirmed: UpdateTeamMemberRequestBodyConfirmed.fromJson(true),
         role: 'VIEWER',
-        teamPermissions: (example.argument('teamPermissions') as List).map(
-          (element) => UpdateTeamMemberRequestBodyTeamPermissionsItem.fromJson(element as String)
-        ).toList(),
+        teamPermissions: (example.argument('teamPermissions') as List)
+            .map((element) =>
+                UpdateTeamMemberRequestBodyTeamPermissionsItem.fromJson(
+                    element as String))
+            .toList(),
         projects: [
           UpdateTeamMemberRequestBodyProjectsItem.fromJson({
             'projectId': 'prj_ndlgr43fadlPyCtREAqxxdyFK',
             'role': 'ADMIN',
           })
         ],
-        joinedFrom: UpdateTeamMemberRequestBodyJoinedFrom.fromJson({'ssoUserId': null}),
+        joinedFrom:
+            UpdateTeamMemberRequestBodyJoinedFrom.fromJson({'ssoUserId': null}),
       );
       example.expectAnswer(actual);
     });

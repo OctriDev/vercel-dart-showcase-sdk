@@ -6,78 +6,101 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether observability data should be routed to this microfrontend project or a root project.
 final class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject {
-
   final bool value;
 
-  const UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(this.value);
+  const UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(
+      this.value);
 
-  factory UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject.fromJson(bool value) =>
-    UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(value);
+  factory UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(value);
 
-  static const false_ = UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(false);
-  static const true_ = UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(true);
+  static const false_ =
+      UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
-      && other.value == value;
+      other
+          is UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled._(this.value);
+  const UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled.fromJson(bool value) =>
-    UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled._(value);
+  factory UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled
+          ._(value);
 
-  static const false_ = UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled._(false);
+  static const false_ =
+      UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled
+          ._(false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled && other.value == value;
+      other
+          is UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `freeProjectForLegacyLimits` wire field.
 final class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(this.value);
+  const UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(bool value) =>
-    UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(value);
+  factory UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(false);
-  static const true_ = UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
-      && other.value == value;
+      other
+          is UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `type` wire field.
@@ -86,14 +109,17 @@ enum UserEventPrincipalUserType {
 
   static UserEventPrincipalUserType fromJson(String value) {
     switch (value) {
-      case 'user': return UserEventPrincipalUserType.user;
-      default: throw ArgumentError('Unknown UserEventPrincipalUserType: $value');
+      case 'user':
+        return UserEventPrincipalUserType.user;
+      default:
+        throw ArgumentError('Unknown UserEventPrincipalUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPrincipalUserType.user: return 'user';
+      case UserEventPrincipalUserType.user:
+        return 'user';
     }
   }
 
@@ -107,14 +133,17 @@ enum UserEventPrincipalAppType {
 
   static UserEventPrincipalAppType fromJson(String value) {
     switch (value) {
-      case 'app': return UserEventPrincipalAppType.app;
-      default: throw ArgumentError('Unknown UserEventPrincipalAppType: $value');
+      case 'app':
+        return UserEventPrincipalAppType.app;
+      default:
+        throw ArgumentError('Unknown UserEventPrincipalAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPrincipalAppType.app: return 'app';
+      case UserEventPrincipalAppType.app:
+        return 'app';
     }
   }
 
@@ -128,14 +157,17 @@ enum UserEventPrincipalExternalType {
 
   static UserEventPrincipalExternalType fromJson(String value) {
     switch (value) {
-      case 'external': return UserEventPrincipalExternalType.external_;
-      default: throw ArgumentError('Unknown UserEventPrincipalExternalType: $value');
+      case 'external':
+        return UserEventPrincipalExternalType.external_;
+      default:
+        throw ArgumentError('Unknown UserEventPrincipalExternalType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPrincipalExternalType.external_: return 'external';
+      case UserEventPrincipalExternalType.external_:
+        return 'external';
     }
   }
 
@@ -149,14 +181,17 @@ enum UserEventPrincipalSystemType {
 
   static UserEventPrincipalSystemType fromJson(String value) {
     switch (value) {
-      case 'system': return UserEventPrincipalSystemType.system;
-      default: throw ArgumentError('Unknown UserEventPrincipalSystemType: $value');
+      case 'system':
+        return UserEventPrincipalSystemType.system;
+      default:
+        throw ArgumentError('Unknown UserEventPrincipalSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPrincipalSystemType.system: return 'system';
+      case UserEventPrincipalSystemType.system:
+        return 'system';
     }
   }
 
@@ -170,14 +205,17 @@ enum UserEventViaItemUserType {
 
   static UserEventViaItemUserType fromJson(String value) {
     switch (value) {
-      case 'user': return UserEventViaItemUserType.user;
-      default: throw ArgumentError('Unknown UserEventViaItemUserType: $value');
+      case 'user':
+        return UserEventViaItemUserType.user;
+      default:
+        throw ArgumentError('Unknown UserEventViaItemUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventViaItemUserType.user: return 'user';
+      case UserEventViaItemUserType.user:
+        return 'user';
     }
   }
 
@@ -191,14 +229,17 @@ enum UserEventViaItemAppType {
 
   static UserEventViaItemAppType fromJson(String value) {
     switch (value) {
-      case 'app': return UserEventViaItemAppType.app;
-      default: throw ArgumentError('Unknown UserEventViaItemAppType: $value');
+      case 'app':
+        return UserEventViaItemAppType.app;
+      default:
+        throw ArgumentError('Unknown UserEventViaItemAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventViaItemAppType.app: return 'app';
+      case UserEventViaItemAppType.app:
+        return 'app';
     }
   }
 
@@ -212,14 +253,17 @@ enum UserEventViaItemExternalType {
 
   static UserEventViaItemExternalType fromJson(String value) {
     switch (value) {
-      case 'external': return UserEventViaItemExternalType.external_;
-      default: throw ArgumentError('Unknown UserEventViaItemExternalType: $value');
+      case 'external':
+        return UserEventViaItemExternalType.external_;
+      default:
+        throw ArgumentError('Unknown UserEventViaItemExternalType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventViaItemExternalType.external_: return 'external';
+      case UserEventViaItemExternalType.external_:
+        return 'external';
     }
   }
 
@@ -233,14 +277,17 @@ enum UserEventViaItemSystemType {
 
   static UserEventViaItemSystemType fromJson(String value) {
     switch (value) {
-      case 'system': return UserEventViaItemSystemType.system;
-      default: throw ArgumentError('Unknown UserEventViaItemSystemType: $value');
+      case 'system':
+        return UserEventViaItemSystemType.system;
+      default:
+        throw ArgumentError('Unknown UserEventViaItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventViaItemSystemType.system: return 'system';
+      case UserEventViaItemSystemType.system:
+        return 'system';
     }
   }
 
@@ -250,12 +297,12 @@ enum UserEventViaItemSystemType {
 
 /// Whether the manifest is a multi-platform image index, a single-platform image manifest or an attestation.
 final class VcrImageDetailKind {
-
   final String value;
 
   const VcrImageDetailKind._(this.value);
 
-  factory VcrImageDetailKind.fromJson(String value) => VcrImageDetailKind._(value);
+  factory VcrImageDetailKind.fromJson(String value) =>
+      VcrImageDetailKind._(value);
 
   static const attestation = VcrImageDetailKind._('attestation');
   static const index2 = VcrImageDetailKind._('index');
@@ -263,22 +310,25 @@ final class VcrImageDetailKind {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageDetailKind && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageDetailKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// VHS-readiness status, or `null` for a multi-platform index.
 final class VcrImageDetailStatus {
-
   final String value;
 
   const VcrImageDetailStatus._(this.value);
 
-  factory VcrImageDetailStatus.fromJson(String value) => VcrImageDetailStatus._(value);
+  factory VcrImageDetailStatus.fromJson(String value) =>
+      VcrImageDetailStatus._(value);
 
   static const errored = VcrImageDetailStatus._('errored');
   static const preparing = VcrImageDetailStatus._('preparing');
@@ -287,10 +337,13 @@ final class VcrImageDetailStatus {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is VcrImageDetailStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is VcrImageDetailStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

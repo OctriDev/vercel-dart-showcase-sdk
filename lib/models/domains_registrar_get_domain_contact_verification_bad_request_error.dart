@@ -11,122 +11,135 @@ sealed class GetDomainContactVerificationBadRequestError extends SdkUnion {
       try {
         final value = BoughtTooRecently.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationBadRequestErrorBoughtTooRecently(value);
+          return GetDomainContactVerificationBadRequestErrorBoughtTooRecently(
+              value);
         }
       } catch (_) {}
       try {
         final value = DomainNotRegistered.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationBadRequestErrorNotRegistered(value);
+          return GetDomainContactVerificationBadRequestErrorNotRegistered(
+              value);
         }
       } catch (_) {}
       try {
         final value = HttpApiDecodeError.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationBadRequestErrorHttpApiDecode(value);
+          return GetDomainContactVerificationBadRequestErrorHttpApiDecode(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetDomainContactVerificationBadRequestErrorBoughtTooRecently(
-        BoughtTooRecently.fromJson(json as Map<String, dynamic>)
-      );
+          BoughtTooRecently.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDomainContactVerificationBadRequestErrorNotRegistered(
-        DomainNotRegistered.fromJson(json as Map<String, dynamic>)
-      );
+          DomainNotRegistered.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDomainContactVerificationBadRequestErrorHttpApiDecode(
-        HttpApiDecodeError.fromJson(json as Map<String, dynamic>)
-      );
+          HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDomainContactVerificationBadRequestError");
+    throw FormatException(
+        "No variant matched for GetDomainContactVerificationBadRequestError");
   }
 }
 
 final class GetDomainContactVerificationBadRequestErrorBoughtTooRecently
-  extends GetDomainContactVerificationBadRequestError {
+    extends GetDomainContactVerificationBadRequestError {
   final BoughtTooRecently value;
-  const GetDomainContactVerificationBadRequestErrorBoughtTooRecently(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDomainContactVerificationBadRequestErrorBoughtTooRecently(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDomainContactVerificationBadRequestErrorNotRegistered
-  extends GetDomainContactVerificationBadRequestError {
+    extends GetDomainContactVerificationBadRequestError {
   final DomainNotRegistered value;
   const GetDomainContactVerificationBadRequestErrorNotRegistered(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDomainContactVerificationBadRequestErrorHttpApiDecode
-  extends GetDomainContactVerificationBadRequestError {
+    extends GetDomainContactVerificationBadRequestError {
   final HttpApiDecodeError value;
   const GetDomainContactVerificationBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-sealed class GetDomainContactVerificationPermissionDeniedError extends SdkUnion {
+sealed class GetDomainContactVerificationPermissionDeniedError
+    extends SdkUnion {
   const GetDomainContactVerificationPermissionDeniedError();
-  factory GetDomainContactVerificationPermissionDeniedError.fromJson(Object? json) {
+  factory GetDomainContactVerificationPermissionDeniedError.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
         final value = Forbidden.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationPermissionDeniedErrorForbidden(value);
+          return GetDomainContactVerificationPermissionDeniedErrorForbidden(
+              value);
         }
       } catch (_) {}
       try {
         final value = NotAuthorizedForScope.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope(value);
+          return GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetDomainContactVerificationPermissionDeniedErrorForbidden(
-        Forbidden.fromJson(json as Map<String, dynamic>)
-      );
+          Forbidden.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
+          NotAuthorizedForScope.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownGetDomainContactVerificationPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for GetDomainContactVerificationPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for GetDomainContactVerificationPermissionDeniedError");
   }
 }
 
 final class GetDomainContactVerificationPermissionDeniedErrorForbidden
-  extends GetDomainContactVerificationPermissionDeniedError {
+    extends GetDomainContactVerificationPermissionDeniedError {
   final Forbidden value;
   const GetDomainContactVerificationPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope
-  extends GetDomainContactVerificationPermissionDeniedError {
+    extends GetDomainContactVerificationPermissionDeniedError {
   final NotAuthorizedForScope value;
-  const GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [GetDomainContactVerificationPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
 final class UnknownGetDomainContactVerificationPermissionDeniedError
-  extends GetDomainContactVerificationPermissionDeniedError {
+    extends GetDomainContactVerificationPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownGetDomainContactVerificationPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }
 
 sealed class GetDomainContactVerificationResponse extends SdkUnion {
@@ -135,46 +148,58 @@ sealed class GetDomainContactVerificationResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = ContactVerified.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainContactVerificationResponseVerified(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDomainContactVerificationResponseVerified(value);
+        }
       } catch (_) {}
       try {
         final value = ContactPendingVerification.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainContactVerificationResponsePending(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDomainContactVerificationResponsePending(value);
+        }
       } catch (_) {}
     }
     try {
-      return GetDomainContactVerificationResponseVerified(ContactVerified.fromJson(json as Map<String, dynamic>));
+      return GetDomainContactVerificationResponseVerified(
+          ContactVerified.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDomainContactVerificationResponsePending(
-        ContactPendingVerification.fromJson(json as Map<String, dynamic>)
-      );
+          ContactPendingVerification.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    if (
-      json is Map<String, dynamic> && json["verified"] is String && !const {"true", "false"}.contains(json["verified"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["verified"] is String &&
+        !const {"true", "false"}.contains(json["verified"])) {
       return UnknownGetDomainContactVerificationResponse(json);
     }
-    throw FormatException("No variant matched for GetDomainContactVerificationResponse");
+    throw FormatException(
+        "No variant matched for GetDomainContactVerificationResponse");
   }
 }
 
-final class GetDomainContactVerificationResponseVerified extends GetDomainContactVerificationResponse {
+final class GetDomainContactVerificationResponseVerified
+    extends GetDomainContactVerificationResponse {
   final ContactVerified value;
   const GetDomainContactVerificationResponseVerified(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDomainContactVerificationResponsePending extends GetDomainContactVerificationResponse {
+final class GetDomainContactVerificationResponsePending
+    extends GetDomainContactVerificationResponse {
   final ContactPendingVerification value;
   const GetDomainContactVerificationResponsePending(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [GetDomainContactVerificationResponse] whose `verified` names no branch this SDK knows, kept as received.
-final class UnknownGetDomainContactVerificationResponse extends GetDomainContactVerificationResponse {
+final class UnknownGetDomainContactVerificationResponse
+    extends GetDomainContactVerificationResponse {
   final Map<String, dynamic> raw;
   const UnknownGetDomainContactVerificationResponse(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

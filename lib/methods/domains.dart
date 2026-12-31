@@ -10,33 +10,38 @@ import '../types.dart';
 /// records rather than update one record individually. The response returns the identifiers of the records involved.
 ///
 /// [domain] The domain name
-Future<ReplaceDomainsByDomainRecordsResponse> replaceDomainsByDomainRecords(ClientConfig config,
-    {required String domain, RequestOptions? requestOptions}) async {
+Future<ReplaceDomainsByDomainRecordsResponse> replaceDomainsByDomainRecords(
+    ClientConfig config,
+    {required String domain,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<ReplaceDomainsByDomainRecordsResponse>(
           'PUT', '/domains/${SdkUtils.pathSegment('domain', domain)}/records',
           config: config,
           operationId: 'replaceDomainsByDomainRecords',
-          fromJsonRaw: (value) => ReplaceDomainsByDomainRecordsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ReplaceDomainsByDomainRecordsResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a DNS record by its unique identifier. Use this operation to inspect the record's domain, name, type,
 /// value, and other available properties. The response contains the requested record.
 ///
 /// [recordId] The unique ID of the DNS record
-Future<GetDomainsRecordsByRecordIdResponse> getDomainsRecordsByRecordId(ClientConfig config,
-    {required String recordId, RequestOptions? requestOptions}) async {
+Future<GetDomainsRecordsByRecordIdResponse> getDomainsRecordsByRecordId(
+    ClientConfig config,
+    {required String recordId,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainsRecordsByRecordIdResponse>('GET',
           '/domains/records/${SdkUtils.pathSegment('recordId', recordId)}',
           config: config,
           operationId: 'getDomainsRecordsByRecordId',
-          fromJsonRaw: (value) => GetDomainsRecordsByRecordIdResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDomainsRecordsByRecordIdResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves configuration information for a domain, including its detected configuration and recommended DNS values.
 /// Use `projectIdOrName` to associate a domain that is not yet linked to a project, and `strict` to control whether the
@@ -71,11 +76,11 @@ Future<GetDomainConfigResponse> getDomainConfig(ClientConfig config,
             'slug': slug
           },
           operationId: 'getDomainConfig',
-          fromJsonRaw: (value) => GetDomainConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDomainConfigResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the TXT record needed to verify ownership of a domain for the authenticated user's team. Add the returned
 /// record to `_vercel.{domain}` in your DNS configuration before completing the ownership claim. Then call POST
@@ -88,22 +93,22 @@ Future<GetDomainConfigResponse> getDomainConfig(ClientConfig config,
 /// [domain] The domain name to get the verification record for
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetDomainVerificationRecordResponse>
-    getDomainVerificationRecord(ClientConfig config,
-        {required String domain,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetDomainVerificationRecordResponse> getDomainVerificationRecord(
+    ClientConfig config,
+    {required String domain,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainVerificationRecordResponse>('GET',
           '/v9/domains/${SdkUtils.pathSegment('domain', domain)}/verification',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getDomainVerificationRecord',
-          fromJsonRaw: (value) => GetDomainVerificationRecordResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDomainVerificationRecordResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Claims ownership of a domain for the authenticated user's team by verifying a TXT record. First add the record
 /// returned by GET /domains/:domain/verification to `_vercel.{domain}` in your DNS configuration. Once verified,
@@ -127,11 +132,11 @@ Future<ClaimDomainOwnershipResponse> claimDomainOwnership(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'claimDomainOwnership',
-          fromJsonRaw: (value) => ClaimDomainOwnershipResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ClaimDomainOwnershipResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists project domains associated with an apex domain owned by the authenticated user's account. Use `limit` to
 /// control the maximum number of results and `since` or `until` to filter by creation time using JavaScript timestamps.
@@ -145,18 +150,19 @@ Future<ClaimDomainOwnershipResponse> claimDomainOwnership(ClientConfig config,
 /// [until] Get project domains created before this JavaScript timestamp.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetDomainProjectDomainsResponse>
-    getDomainProjectDomains(ClientConfig config,
-        {required String domain,
-        double? limit,
-        double? since,
-        double? until,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDomainProjectDomainsResponse>('GET',
+Future<GetDomainProjectDomainsResponse> getDomainProjectDomains(
+    ClientConfig config,
+    {required String domain,
+    double? limit,
+    double? since,
+    double? until,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetDomainProjectDomainsResponse>(
+          'GET',
           '/v1/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/project-domains',
+              '/project-domains',
           config: config,
           query: {
             'limit': limit,
@@ -166,11 +172,11 @@ Future<GetDomainProjectDomainsResponse>
             'slug': slug
           },
           operationId: 'getDomainProjectDomains',
-          fromJsonRaw: (value) => GetDomainProjectDomainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDomainProjectDomainsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves information about a domain registered to an account or team. Use `teamId` or `slug` to make the request on
 /// behalf of a team.
@@ -190,11 +196,11 @@ Future<GetDomainsResponse> getDomains(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getDomains',
-          fromJsonRaw: (value) => GetDomainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDomainsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists domains registered to the authenticated user or team. Use `since` and `until` to filter by creation time, and
 /// `limit` to control the number of domains returned; the response includes pagination metadata.
@@ -224,11 +230,11 @@ Future<ListDomainsResponse> listDomains(ClientConfig config,
             'slug': slug
           },
           operationId: 'listDomains',
-          fromJsonRaw: (value) => ListDomainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListDomainsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Adds an apex domain to the authenticated user's account or team. Supply `name` and use the `method` field to select
 /// the add or move-in operation; a move-in request can also include its transfer token. Use the transfer-in endpoint
@@ -243,23 +249,23 @@ Future<ListDomainsResponse> listDomains(ClientConfig config,
 /// [slug] The Team slug to perform the request on behalf of.
 /// [method] The domain operation to perform. It can be either `add` or
 ///   `move-in`.
-Future<CreateOrTransferDomainResponse>
-    createOrTransferDomain(ClientConfig config,
-        {String? teamId,
-        String? slug,
-        String? method,
-        RequestOptions? requestOptions}) async {
+Future<CreateOrTransferDomainResponse> createOrTransferDomain(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    String? method,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateOrTransferDomainResponse>(
           'POST', '/v7/domains',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'method': SdkUtils.optional(method)},
           operationId: 'createOrTransferDomain',
-          fromJsonRaw: (value) => CreateOrTransferDomainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateOrTransferDomainResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates settings for an apex domain or moves the domain to another user or team. Use the update operation for domain
 /// settings, or the move-out operation to specify a `destination`; use the dedicated registrar endpoints to change
@@ -290,7 +296,6 @@ Future<UpdateDomainsResponse> updateDomains(ClientConfig config,
       .data;
 }
 
-
 /// Deletes a registered domain from Vercel. Use `domain` to identify the domain to remove; deleting it also removes any
 /// aliases associated with it.
 ///
@@ -310,7 +315,8 @@ Future<DeleteDomainResponse> deleteDomain(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteDomain',
-          fromJsonRaw: (value) => DeleteDomainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteDomainResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

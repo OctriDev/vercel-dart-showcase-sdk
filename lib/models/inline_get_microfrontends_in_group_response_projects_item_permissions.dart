@@ -6,871 +6,1160 @@ part of 'inline.dart';
 // Inline operation models
 /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain a
 /// broader, non-authoritative permission summary.
-class GetMicrofrontendsInGroupResponseProjectsItemPermissions implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemPermissions
+    implements SdkJsonModel {
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? accessGroup;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? agent;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayApiKey;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayApiKeyBypassAll;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayApiKeyOwnedBySelf;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayApiKeySpendAttribution;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayApiKeyZdrExemption;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayBudget;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayCredits;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayGuardrails;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayPrivateModels;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayRules;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewaySettings;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayTranscripts;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayTranscriptsSettings;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayUsage;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aiGatewayVirtualModelConfigs;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? alertRules;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? alerts;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aliasGlobal;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aliasProject;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? aliasProtectionBypass;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? analytics;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? analyticsSampling;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? analyticsUsage;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? apiKey;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? apiKeyAiGateway;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? apiKeyOwnedBySelf;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? auditLog;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? automation;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingAddress;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingInformation;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingInvoice;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingInvoiceEmailRecipient;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingInvoiceLanguage;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingPlan;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingPurchaseOrder;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingRefund;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? billingTaxId;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? blob;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? blobStoreTokenSet;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? budget;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? buildMachine;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? buildMachineDefault;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? bulkRedirects;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? cacheArtifact;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? cacheArtifactUsageEvent;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? ciInvocations;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? ciLogs;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? codeChecks;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? codeOwners;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? concurrentBuilds;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connect;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connectConfiguration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connectConfigurationLink;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connectLogs;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connexClient;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connexClientProject;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connexContact;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connexInstallation;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? connexToken;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? cursorOriginInstallation;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? dataCacheBillingSettings;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? dataCacheNamespace;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? defaultDeploymentProtection;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deployment;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentBuildLogs;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentCheck;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentCheckPreview;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentCheckReRunFromProductionBranch;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentPolicy;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentPreview;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentPrivate;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentProductionGit;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentPromote;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentProtectionException;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentRollback;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? deploymentV0;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domain;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domainAcceptDelegation;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domainAuthCodes;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domainCertificate;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domainCheckConfig;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domainMove;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domainPurchase;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domainRecord;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? domainTransferIn;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? drain;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? edgeCacheNamespace;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? edgeConfig;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? edgeConfigItem;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? edgeConfigSchema;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? edgeConfigToken;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? endpointVerification;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? environments;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? event;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? fileUpload;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? flagsExplorerSubscription;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? gitCredentialGrant;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? gitRepository;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? imageOptimizationNewPrice;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationAccount;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationConfiguration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationConfigurationProjects;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationConfigurationRole;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationConfigurationTransfer;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationDeploymentAction;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationEvent;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationLog;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationPullRequest;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationResource;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationResourceData;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationResourceReplCommand;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationResourceSecrets;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationSsoSession;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationStoreTokenSet;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationStrict;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? integrationVercelConfigurationOverride;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? ipBlocking;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? job;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? jobGlobal;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? kmsIssuer;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? kmsProjectGrant;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? logDrain;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? logs;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? logsPreset;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? marketplaceBillingData;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? marketplaceExperimentationEdgeConfigData;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? marketplaceExperimentationItem;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? marketplaceFlexCommit;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? marketplaceInstallationMember;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? marketplaceInvoice;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? marketplaceSettings;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? messageboard;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? messageboardSpace;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? messageboardTask;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? monitoring;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? monitoringAlert;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? monitoringChart;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? monitoringQuery;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? monitoringSettings;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationCustomerBudget;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationDeploymentFailed;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationDomainConfiguration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationDomainExpire;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationDomainMoved;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationDomainPurchase;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationDomainRenewal;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationDomainTransfer;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationDomainUnverified;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationMonitoringAlert;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationPaymentFailed;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationPreferences;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationStatementOfReasons;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? notificationUsageAlert;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? oauth2Application;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? oauth2Connection;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? observabilityConfiguration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? observabilityData;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? observabilityFunnel;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? observabilityNotebook;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? oidcFederationPolicy;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? onDemandBuild;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? onDemandConcurrency;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? openTelemetryEndpoint;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? optionsAllowlist;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? organization;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? organizationDomain;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? organizationTeam;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? ownEvent;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? pageIntegrity;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? passwordProtection;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? passwordProtectionInvoiceItem;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? paymentMethod;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? permissions;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? postgres;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? postgresStoreTokenSet;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? previewDeploymentSuffix;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? privateCloudAccount;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? privateLinkEndpoint;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? productionAliasProtectionBypass;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? productionShareableLink;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? project;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectAccessGroup;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectAnalyticsSampling;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectAnalyticsUsage;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectCheck;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectCheckRun;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectDeploymentExpiration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectDeploymentHook;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectDeploymentProtectionStrict;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectDomain;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectDomainCheckConfig;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectDomainMove;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectDomainVerify;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectEnvVars;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectEnvVarsProduction;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectEnvVarsUnownedByIntegration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectEvent;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectFlags;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectFlagsProduction;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectFlagsSdkKey;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectFromV0;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectId;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectIntegrationConfiguration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectLink;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectMember;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectMonitoring;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectOidcToken;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectPermissions;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectProductionBranch;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectProtectionBypass;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectRollingRelease;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectRoutes;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectSetting;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectSupportCase;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectSupportCaseComment;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectTier;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectTransfer;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectTransferIn;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectTransferOut;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectTransferRequest;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? projectUsage;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? proTrialOnboarding;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? rateLimit;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? redis;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? redisStoreTokenSet;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? remoteCaching;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? repository;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? samlConfig;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? schedule;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? seawallConfig;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? secret;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? securityConfig;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? securityPlusConfiguration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? sensitiveEnvironmentVariablePolicy;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? setting;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? shareableLink;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? shareableLinkStrict;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? sharedEnvVarConnection;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? sharedEnvVars;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? sharedEnvVarsProduction;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? skewProtection;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? space;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? spaceRun;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? storeIsLocked;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? storeTokenSetSensitive;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? storeTransfer;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? supportCase;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? supportCaseComment;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? team;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamAccessRequest;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamFellowMembership;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamGitExclusivity;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamInvite;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamInviteCode;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamInviteLink;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamJoin;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamMemberMfaStatus;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamMicrofrontends;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamOwnMembership;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamOwnMembershipDisconnectSaml;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamSudo;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? teamTokenInvalidation;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? token;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? toolbarComment;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? trustedIps;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? trustedSources;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? usage;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? usageCycle;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? user;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? userConnection;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? userMfaConfiguration;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? userPreference;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? userSudo;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? v0Chat;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? vcrRepository;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? vercelAppInstallation;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? vercelAppInstallationRequest;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? vercelAuth;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? vercelRun;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? vpcPeeringConnection;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? webAnalytics;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? webAnalyticsPlan;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? webAuthn;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? webhook;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? webhookEvent;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final List<ACLAction>? workflowRunData;
@@ -1749,1697 +2038,3010 @@ class GetMicrofrontendsInGroupResponseProjectsItemPermissions implements SdkJson
     Object? webhook = sdkOmittedValue,
     Object? webhookEvent = sdkOmittedValue,
     Object? workflowRunData = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemPermissions(
-    accessGroup: identical(accessGroup, sdkOmittedValue) ? this.accessGroup : accessGroup as List<ACLAction>?,
-    agent: identical(agent, sdkOmittedValue) ? this.agent : agent as List<ACLAction>?,
-    aiGatewayApiKey: identical(
-      aiGatewayApiKey,
-      sdkOmittedValue,
-    ) ? this.aiGatewayApiKey : aiGatewayApiKey as List<ACLAction>?,
-    aiGatewayApiKeyBypassAll: identical(
-      aiGatewayApiKeyBypassAll,
-      sdkOmittedValue,
-    ) ? this.aiGatewayApiKeyBypassAll : aiGatewayApiKeyBypassAll as List<ACLAction>?,
-    aiGatewayApiKeyOwnedBySelf: identical(
-      aiGatewayApiKeyOwnedBySelf,
-      sdkOmittedValue,
-    ) ? this.aiGatewayApiKeyOwnedBySelf : aiGatewayApiKeyOwnedBySelf as List<ACLAction>?,
-    aiGatewayApiKeySpendAttribution: identical(
-      aiGatewayApiKeySpendAttribution,
-      sdkOmittedValue,
-    ) ? this.aiGatewayApiKeySpendAttribution : aiGatewayApiKeySpendAttribution as List<ACLAction>?,
-    aiGatewayApiKeyZdrExemption: identical(
-      aiGatewayApiKeyZdrExemption,
-      sdkOmittedValue,
-    ) ? this.aiGatewayApiKeyZdrExemption : aiGatewayApiKeyZdrExemption as List<ACLAction>?,
-    aiGatewayBudget: identical(
-      aiGatewayBudget,
-      sdkOmittedValue,
-    ) ? this.aiGatewayBudget : aiGatewayBudget as List<ACLAction>?,
-    aiGatewayCredits: identical(
-      aiGatewayCredits,
-      sdkOmittedValue,
-    ) ? this.aiGatewayCredits : aiGatewayCredits as List<ACLAction>?,
-    aiGatewayGuardrails: identical(
-      aiGatewayGuardrails,
-      sdkOmittedValue,
-    ) ? this.aiGatewayGuardrails : aiGatewayGuardrails as List<ACLAction>?,
-    aiGatewayPrivateModels: identical(
-      aiGatewayPrivateModels,
-      sdkOmittedValue,
-    ) ? this.aiGatewayPrivateModels : aiGatewayPrivateModels as List<ACLAction>?,
-    aiGatewayRules: identical(
-      aiGatewayRules,
-      sdkOmittedValue,
-    ) ? this.aiGatewayRules : aiGatewayRules as List<ACLAction>?,
-    aiGatewaySettings: identical(
-      aiGatewaySettings,
-      sdkOmittedValue,
-    ) ? this.aiGatewaySettings : aiGatewaySettings as List<ACLAction>?,
-    aiGatewayTranscripts: identical(
-      aiGatewayTranscripts,
-      sdkOmittedValue,
-    ) ? this.aiGatewayTranscripts : aiGatewayTranscripts as List<ACLAction>?,
-    aiGatewayTranscriptsSettings: identical(
-      aiGatewayTranscriptsSettings,
-      sdkOmittedValue,
-    ) ? this.aiGatewayTranscriptsSettings : aiGatewayTranscriptsSettings as List<ACLAction>?,
-    aiGatewayUsage: identical(
-      aiGatewayUsage,
-      sdkOmittedValue,
-    ) ? this.aiGatewayUsage : aiGatewayUsage as List<ACLAction>?,
-    aiGatewayVirtualModelConfigs: identical(
-      aiGatewayVirtualModelConfigs,
-      sdkOmittedValue,
-    ) ? this.aiGatewayVirtualModelConfigs : aiGatewayVirtualModelConfigs as List<ACLAction>?,
-    alertRules: identical(alertRules, sdkOmittedValue) ? this.alertRules : alertRules as List<ACLAction>?,
-    alerts: identical(alerts, sdkOmittedValue) ? this.alerts : alerts as List<ACLAction>?,
-    aliasGlobal: identical(aliasGlobal, sdkOmittedValue) ? this.aliasGlobal : aliasGlobal as List<ACLAction>?,
-    aliasProject: identical(aliasProject, sdkOmittedValue) ? this.aliasProject : aliasProject as List<ACLAction>?,
-    aliasProtectionBypass: identical(
-      aliasProtectionBypass,
-      sdkOmittedValue,
-    ) ? this.aliasProtectionBypass : aliasProtectionBypass as List<ACLAction>?,
-    analytics: identical(analytics, sdkOmittedValue) ? this.analytics : analytics as List<ACLAction>?,
-    analyticsSampling: identical(
-      analyticsSampling,
-      sdkOmittedValue,
-    ) ? this.analyticsSampling : analyticsSampling as List<ACLAction>?,
-    analyticsUsage: identical(
-      analyticsUsage,
-      sdkOmittedValue,
-    ) ? this.analyticsUsage : analyticsUsage as List<ACLAction>?,
-    apiKey: identical(apiKey, sdkOmittedValue) ? this.apiKey : apiKey as List<ACLAction>?,
-    apiKeyAiGateway: identical(
-      apiKeyAiGateway,
-      sdkOmittedValue,
-    ) ? this.apiKeyAiGateway : apiKeyAiGateway as List<ACLAction>?,
-    apiKeyOwnedBySelf: identical(
-      apiKeyOwnedBySelf,
-      sdkOmittedValue,
-    ) ? this.apiKeyOwnedBySelf : apiKeyOwnedBySelf as List<ACLAction>?,
-    auditLog: identical(auditLog, sdkOmittedValue) ? this.auditLog : auditLog as List<ACLAction>?,
-    automation: identical(automation, sdkOmittedValue) ? this.automation : automation as List<ACLAction>?,
-    billingAddress: identical(
-      billingAddress,
-      sdkOmittedValue,
-    ) ? this.billingAddress : billingAddress as List<ACLAction>?,
-    billingInformation: identical(
-      billingInformation,
-      sdkOmittedValue,
-    ) ? this.billingInformation : billingInformation as List<ACLAction>?,
-    billingInvoice: identical(
-      billingInvoice,
-      sdkOmittedValue,
-    ) ? this.billingInvoice : billingInvoice as List<ACLAction>?,
-    billingInvoiceEmailRecipient: identical(
-      billingInvoiceEmailRecipient,
-      sdkOmittedValue,
-    ) ? this.billingInvoiceEmailRecipient : billingInvoiceEmailRecipient as List<ACLAction>?,
-    billingInvoiceLanguage: identical(
-      billingInvoiceLanguage,
-      sdkOmittedValue,
-    ) ? this.billingInvoiceLanguage : billingInvoiceLanguage as List<ACLAction>?,
-    billingPlan: identical(billingPlan, sdkOmittedValue) ? this.billingPlan : billingPlan as List<ACLAction>?,
-    billingPurchaseOrder: identical(
-      billingPurchaseOrder,
-      sdkOmittedValue,
-    ) ? this.billingPurchaseOrder : billingPurchaseOrder as List<ACLAction>?,
-    billingRefund: identical(billingRefund, sdkOmittedValue) ? this.billingRefund : billingRefund as List<ACLAction>?,
-    billingTaxId: identical(billingTaxId, sdkOmittedValue) ? this.billingTaxId : billingTaxId as List<ACLAction>?,
-    blob: identical(blob, sdkOmittedValue) ? this.blob : blob as List<ACLAction>?,
-    blobStoreTokenSet: identical(
-      blobStoreTokenSet,
-      sdkOmittedValue,
-    ) ? this.blobStoreTokenSet : blobStoreTokenSet as List<ACLAction>?,
-    budget: identical(budget, sdkOmittedValue) ? this.budget : budget as List<ACLAction>?,
-    buildMachine: identical(buildMachine, sdkOmittedValue) ? this.buildMachine : buildMachine as List<ACLAction>?,
-    buildMachineDefault: identical(
-      buildMachineDefault,
-      sdkOmittedValue,
-    ) ? this.buildMachineDefault : buildMachineDefault as List<ACLAction>?,
-    bulkRedirects: identical(bulkRedirects, sdkOmittedValue) ? this.bulkRedirects : bulkRedirects as List<ACLAction>?,
-    cacheArtifact: identical(cacheArtifact, sdkOmittedValue) ? this.cacheArtifact : cacheArtifact as List<ACLAction>?,
-    cacheArtifactUsageEvent: identical(
-      cacheArtifactUsageEvent,
-      sdkOmittedValue,
-    ) ? this.cacheArtifactUsageEvent : cacheArtifactUsageEvent as List<ACLAction>?,
-    ciInvocations: identical(ciInvocations, sdkOmittedValue) ? this.ciInvocations : ciInvocations as List<ACLAction>?,
-    ciLogs: identical(ciLogs, sdkOmittedValue) ? this.ciLogs : ciLogs as List<ACLAction>?,
-    codeChecks: identical(codeChecks, sdkOmittedValue) ? this.codeChecks : codeChecks as List<ACLAction>?,
-    codeOwners: identical(codeOwners, sdkOmittedValue) ? this.codeOwners : codeOwners as List<ACLAction>?,
-    concurrentBuilds: identical(
-      concurrentBuilds,
-      sdkOmittedValue,
-    ) ? this.concurrentBuilds : concurrentBuilds as List<ACLAction>?,
-    connect: identical(connect, sdkOmittedValue) ? this.connect : connect as List<ACLAction>?,
-    connectConfiguration: identical(
-      connectConfiguration,
-      sdkOmittedValue,
-    ) ? this.connectConfiguration : connectConfiguration as List<ACLAction>?,
-    connectConfigurationLink: identical(
-      connectConfigurationLink,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationLink : connectConfigurationLink as List<ACLAction>?,
-    connectLogs: identical(connectLogs, sdkOmittedValue) ? this.connectLogs : connectLogs as List<ACLAction>?,
-    connexClient: identical(connexClient, sdkOmittedValue) ? this.connexClient : connexClient as List<ACLAction>?,
-    connexClientProject: identical(
-      connexClientProject,
-      sdkOmittedValue,
-    ) ? this.connexClientProject : connexClientProject as List<ACLAction>?,
-    connexContact: identical(connexContact, sdkOmittedValue) ? this.connexContact : connexContact as List<ACLAction>?,
-    connexInstallation: identical(
-      connexInstallation,
-      sdkOmittedValue,
-    ) ? this.connexInstallation : connexInstallation as List<ACLAction>?,
-    connexToken: identical(connexToken, sdkOmittedValue) ? this.connexToken : connexToken as List<ACLAction>?,
-    cursorOriginInstallation: identical(
-      cursorOriginInstallation,
-      sdkOmittedValue,
-    ) ? this.cursorOriginInstallation : cursorOriginInstallation as List<ACLAction>?,
-    dataCacheBillingSettings: identical(
-      dataCacheBillingSettings,
-      sdkOmittedValue,
-    ) ? this.dataCacheBillingSettings : dataCacheBillingSettings as List<ACLAction>?,
-    dataCacheNamespace: identical(
-      dataCacheNamespace,
-      sdkOmittedValue,
-    ) ? this.dataCacheNamespace : dataCacheNamespace as List<ACLAction>?,
-    defaultDeploymentProtection: identical(
-      defaultDeploymentProtection,
-      sdkOmittedValue,
-    ) ? this.defaultDeploymentProtection : defaultDeploymentProtection as List<ACLAction>?,
-    deployment: identical(deployment, sdkOmittedValue) ? this.deployment : deployment as List<ACLAction>?,
-    deploymentBuildLogs: identical(
-      deploymentBuildLogs,
-      sdkOmittedValue,
-    ) ? this.deploymentBuildLogs : deploymentBuildLogs as List<ACLAction>?,
-    deploymentCheck: identical(
-      deploymentCheck,
-      sdkOmittedValue,
-    ) ? this.deploymentCheck : deploymentCheck as List<ACLAction>?,
-    deploymentCheckPreview: identical(
-      deploymentCheckPreview,
-      sdkOmittedValue,
-    ) ? this.deploymentCheckPreview : deploymentCheckPreview as List<ACLAction>?,
-    deploymentCheckReRunFromProductionBranch: identical(
-      deploymentCheckReRunFromProductionBranch,
-      sdkOmittedValue,
-    ) ? this.deploymentCheckReRunFromProductionBranch : deploymentCheckReRunFromProductionBranch as List<ACLAction>?,
-    deploymentPolicy: identical(
-      deploymentPolicy,
-      sdkOmittedValue,
-    ) ? this.deploymentPolicy : deploymentPolicy as List<ACLAction>?,
-    deploymentPreview: identical(
-      deploymentPreview,
-      sdkOmittedValue,
-    ) ? this.deploymentPreview : deploymentPreview as List<ACLAction>?,
-    deploymentPrivate: identical(
-      deploymentPrivate,
-      sdkOmittedValue,
-    ) ? this.deploymentPrivate : deploymentPrivate as List<ACLAction>?,
-    deploymentProductionGit: identical(
-      deploymentProductionGit,
-      sdkOmittedValue,
-    ) ? this.deploymentProductionGit : deploymentProductionGit as List<ACLAction>?,
-    deploymentPromote: identical(
-      deploymentPromote,
-      sdkOmittedValue,
-    ) ? this.deploymentPromote : deploymentPromote as List<ACLAction>?,
-    deploymentProtectionException: identical(
-      deploymentProtectionException,
-      sdkOmittedValue,
-    ) ? this.deploymentProtectionException : deploymentProtectionException as List<ACLAction>?,
-    deploymentRollback: identical(
-      deploymentRollback,
-      sdkOmittedValue,
-    ) ? this.deploymentRollback : deploymentRollback as List<ACLAction>?,
-    deploymentV0: identical(deploymentV0, sdkOmittedValue) ? this.deploymentV0 : deploymentV0 as List<ACLAction>?,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as List<ACLAction>?,
-    domainAcceptDelegation: identical(
-      domainAcceptDelegation,
-      sdkOmittedValue,
-    ) ? this.domainAcceptDelegation : domainAcceptDelegation as List<ACLAction>?,
-    domainAuthCodes: identical(
-      domainAuthCodes,
-      sdkOmittedValue,
-    ) ? this.domainAuthCodes : domainAuthCodes as List<ACLAction>?,
-    domainCertificate: identical(
-      domainCertificate,
-      sdkOmittedValue,
-    ) ? this.domainCertificate : domainCertificate as List<ACLAction>?,
-    domainCheckConfig: identical(
-      domainCheckConfig,
-      sdkOmittedValue,
-    ) ? this.domainCheckConfig : domainCheckConfig as List<ACLAction>?,
-    domainMove: identical(domainMove, sdkOmittedValue) ? this.domainMove : domainMove as List<ACLAction>?,
-    domainPurchase: identical(
-      domainPurchase,
-      sdkOmittedValue,
-    ) ? this.domainPurchase : domainPurchase as List<ACLAction>?,
-    domainRecord: identical(domainRecord, sdkOmittedValue) ? this.domainRecord : domainRecord as List<ACLAction>?,
-    domainTransferIn: identical(
-      domainTransferIn,
-      sdkOmittedValue,
-    ) ? this.domainTransferIn : domainTransferIn as List<ACLAction>?,
-    drain: identical(drain, sdkOmittedValue) ? this.drain : drain as List<ACLAction>?,
-    edgeCacheNamespace: identical(
-      edgeCacheNamespace,
-      sdkOmittedValue,
-    ) ? this.edgeCacheNamespace : edgeCacheNamespace as List<ACLAction>?,
-    edgeConfig: identical(edgeConfig, sdkOmittedValue) ? this.edgeConfig : edgeConfig as List<ACLAction>?,
-    edgeConfigItem: identical(
-      edgeConfigItem,
-      sdkOmittedValue,
-    ) ? this.edgeConfigItem : edgeConfigItem as List<ACLAction>?,
-    edgeConfigSchema: identical(
-      edgeConfigSchema,
-      sdkOmittedValue,
-    ) ? this.edgeConfigSchema : edgeConfigSchema as List<ACLAction>?,
-    edgeConfigToken: identical(
-      edgeConfigToken,
-      sdkOmittedValue,
-    ) ? this.edgeConfigToken : edgeConfigToken as List<ACLAction>?,
-    endpointVerification: identical(
-      endpointVerification,
-      sdkOmittedValue,
-    ) ? this.endpointVerification : endpointVerification as List<ACLAction>?,
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<ACLAction>?,
-    event: identical(event, sdkOmittedValue) ? this.event : event as List<ACLAction>?,
-    fileUpload: identical(fileUpload, sdkOmittedValue) ? this.fileUpload : fileUpload as List<ACLAction>?,
-    flagsExplorerSubscription: identical(
-      flagsExplorerSubscription,
-      sdkOmittedValue,
-    ) ? this.flagsExplorerSubscription : flagsExplorerSubscription as List<ACLAction>?,
-    gitCredentialGrant: identical(
-      gitCredentialGrant,
-      sdkOmittedValue,
-    ) ? this.gitCredentialGrant : gitCredentialGrant as List<ACLAction>?,
-    gitRepository: identical(gitRepository, sdkOmittedValue) ? this.gitRepository : gitRepository as List<ACLAction>?,
-    imageOptimizationNewPrice: identical(
-      imageOptimizationNewPrice,
-      sdkOmittedValue,
-    ) ? this.imageOptimizationNewPrice : imageOptimizationNewPrice as List<ACLAction>?,
-    integration: identical(integration, sdkOmittedValue) ? this.integration : integration as List<ACLAction>?,
-    integrationAccount: identical(
-      integrationAccount,
-      sdkOmittedValue,
-    ) ? this.integrationAccount : integrationAccount as List<ACLAction>?,
-    integrationConfiguration: identical(
-      integrationConfiguration,
-      sdkOmittedValue,
-    ) ? this.integrationConfiguration : integrationConfiguration as List<ACLAction>?,
-    integrationConfigurationProjects: identical(
-      integrationConfigurationProjects,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationProjects : integrationConfigurationProjects as List<ACLAction>?,
-    integrationConfigurationRole: identical(
-      integrationConfigurationRole,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationRole : integrationConfigurationRole as List<ACLAction>?,
-    integrationConfigurationTransfer: identical(
-      integrationConfigurationTransfer,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationTransfer : integrationConfigurationTransfer as List<ACLAction>?,
-    integrationDeploymentAction: identical(
-      integrationDeploymentAction,
-      sdkOmittedValue,
-    ) ? this.integrationDeploymentAction : integrationDeploymentAction as List<ACLAction>?,
-    integrationEvent: identical(
-      integrationEvent,
-      sdkOmittedValue,
-    ) ? this.integrationEvent : integrationEvent as List<ACLAction>?,
-    integrationLog: identical(
-      integrationLog,
-      sdkOmittedValue,
-    ) ? this.integrationLog : integrationLog as List<ACLAction>?,
-    integrationPullRequest: identical(
-      integrationPullRequest,
-      sdkOmittedValue,
-    ) ? this.integrationPullRequest : integrationPullRequest as List<ACLAction>?,
-    integrationResource: identical(
-      integrationResource,
-      sdkOmittedValue,
-    ) ? this.integrationResource : integrationResource as List<ACLAction>?,
-    integrationResourceData: identical(
-      integrationResourceData,
-      sdkOmittedValue,
-    ) ? this.integrationResourceData : integrationResourceData as List<ACLAction>?,
-    integrationResourceReplCommand: identical(
-      integrationResourceReplCommand,
-      sdkOmittedValue,
-    ) ? this.integrationResourceReplCommand : integrationResourceReplCommand as List<ACLAction>?,
-    integrationResourceSecrets: identical(
-      integrationResourceSecrets,
-      sdkOmittedValue,
-    ) ? this.integrationResourceSecrets : integrationResourceSecrets as List<ACLAction>?,
-    integrationSsoSession: identical(
-      integrationSsoSession,
-      sdkOmittedValue,
-    ) ? this.integrationSsoSession : integrationSsoSession as List<ACLAction>?,
-    integrationStoreTokenSet: identical(
-      integrationStoreTokenSet,
-      sdkOmittedValue,
-    ) ? this.integrationStoreTokenSet : integrationStoreTokenSet as List<ACLAction>?,
-    integrationStrict: identical(
-      integrationStrict,
-      sdkOmittedValue,
-    ) ? this.integrationStrict : integrationStrict as List<ACLAction>?,
-    integrationVercelConfigurationOverride: identical(
-      integrationVercelConfigurationOverride,
-      sdkOmittedValue,
-    ) ? this.integrationVercelConfigurationOverride : integrationVercelConfigurationOverride as List<ACLAction>?,
-    ipBlocking: identical(ipBlocking, sdkOmittedValue) ? this.ipBlocking : ipBlocking as List<ACLAction>?,
-    job: identical(job, sdkOmittedValue) ? this.job : job as List<ACLAction>?,
-    jobGlobal: identical(jobGlobal, sdkOmittedValue) ? this.jobGlobal : jobGlobal as List<ACLAction>?,
-    kmsIssuer: identical(kmsIssuer, sdkOmittedValue) ? this.kmsIssuer : kmsIssuer as List<ACLAction>?,
-    kmsProjectGrant: identical(
-      kmsProjectGrant,
-      sdkOmittedValue,
-    ) ? this.kmsProjectGrant : kmsProjectGrant as List<ACLAction>?,
-    logDrain: identical(logDrain, sdkOmittedValue) ? this.logDrain : logDrain as List<ACLAction>?,
-    logs: identical(logs, sdkOmittedValue) ? this.logs : logs as List<ACLAction>?,
-    logsPreset: identical(logsPreset, sdkOmittedValue) ? this.logsPreset : logsPreset as List<ACLAction>?,
-    marketplaceBillingData: identical(
-      marketplaceBillingData,
-      sdkOmittedValue,
-    ) ? this.marketplaceBillingData : marketplaceBillingData as List<ACLAction>?,
-    marketplaceExperimentationEdgeConfigData: identical(
-      marketplaceExperimentationEdgeConfigData,
-      sdkOmittedValue,
-    ) ? this.marketplaceExperimentationEdgeConfigData : marketplaceExperimentationEdgeConfigData as List<ACLAction>?,
-    marketplaceExperimentationItem: identical(
-      marketplaceExperimentationItem,
-      sdkOmittedValue,
-    ) ? this.marketplaceExperimentationItem : marketplaceExperimentationItem as List<ACLAction>?,
-    marketplaceFlexCommit: identical(
-      marketplaceFlexCommit,
-      sdkOmittedValue,
-    ) ? this.marketplaceFlexCommit : marketplaceFlexCommit as List<ACLAction>?,
-    marketplaceInstallationMember: identical(
-      marketplaceInstallationMember,
-      sdkOmittedValue,
-    ) ? this.marketplaceInstallationMember : marketplaceInstallationMember as List<ACLAction>?,
-    marketplaceInvoice: identical(
-      marketplaceInvoice,
-      sdkOmittedValue,
-    ) ? this.marketplaceInvoice : marketplaceInvoice as List<ACLAction>?,
-    marketplaceSettings: identical(
-      marketplaceSettings,
-      sdkOmittedValue,
-    ) ? this.marketplaceSettings : marketplaceSettings as List<ACLAction>?,
-    messageboard: identical(messageboard, sdkOmittedValue) ? this.messageboard : messageboard as List<ACLAction>?,
-    messageboardSpace: identical(
-      messageboardSpace,
-      sdkOmittedValue,
-    ) ? this.messageboardSpace : messageboardSpace as List<ACLAction>?,
-    messageboardTask: identical(
-      messageboardTask,
-      sdkOmittedValue,
-    ) ? this.messageboardTask : messageboardTask as List<ACLAction>?,
-    monitoring: identical(monitoring, sdkOmittedValue) ? this.monitoring : monitoring as List<ACLAction>?,
-    monitoringAlert: identical(
-      monitoringAlert,
-      sdkOmittedValue,
-    ) ? this.monitoringAlert : monitoringAlert as List<ACLAction>?,
-    monitoringChart: identical(
-      monitoringChart,
-      sdkOmittedValue,
-    ) ? this.monitoringChart : monitoringChart as List<ACLAction>?,
-    monitoringQuery: identical(
-      monitoringQuery,
-      sdkOmittedValue,
-    ) ? this.monitoringQuery : monitoringQuery as List<ACLAction>?,
-    monitoringSettings: identical(
-      monitoringSettings,
-      sdkOmittedValue,
-    ) ? this.monitoringSettings : monitoringSettings as List<ACLAction>?,
-    notificationCustomerBudget: identical(
-      notificationCustomerBudget,
-      sdkOmittedValue,
-    ) ? this.notificationCustomerBudget : notificationCustomerBudget as List<ACLAction>?,
-    notificationDeploymentFailed: identical(
-      notificationDeploymentFailed,
-      sdkOmittedValue,
-    ) ? this.notificationDeploymentFailed : notificationDeploymentFailed as List<ACLAction>?,
-    notificationDomainConfiguration: identical(
-      notificationDomainConfiguration,
-      sdkOmittedValue,
-    ) ? this.notificationDomainConfiguration : notificationDomainConfiguration as List<ACLAction>?,
-    notificationDomainExpire: identical(
-      notificationDomainExpire,
-      sdkOmittedValue,
-    ) ? this.notificationDomainExpire : notificationDomainExpire as List<ACLAction>?,
-    notificationDomainMoved: identical(
-      notificationDomainMoved,
-      sdkOmittedValue,
-    ) ? this.notificationDomainMoved : notificationDomainMoved as List<ACLAction>?,
-    notificationDomainPurchase: identical(
-      notificationDomainPurchase,
-      sdkOmittedValue,
-    ) ? this.notificationDomainPurchase : notificationDomainPurchase as List<ACLAction>?,
-    notificationDomainRenewal: identical(
-      notificationDomainRenewal,
-      sdkOmittedValue,
-    ) ? this.notificationDomainRenewal : notificationDomainRenewal as List<ACLAction>?,
-    notificationDomainTransfer: identical(
-      notificationDomainTransfer,
-      sdkOmittedValue,
-    ) ? this.notificationDomainTransfer : notificationDomainTransfer as List<ACLAction>?,
-    notificationDomainUnverified: identical(
-      notificationDomainUnverified,
-      sdkOmittedValue,
-    ) ? this.notificationDomainUnverified : notificationDomainUnverified as List<ACLAction>?,
-    notificationMonitoringAlert: identical(
-      notificationMonitoringAlert,
-      sdkOmittedValue,
-    ) ? this.notificationMonitoringAlert : notificationMonitoringAlert as List<ACLAction>?,
-    notificationPaymentFailed: identical(
-      notificationPaymentFailed,
-      sdkOmittedValue,
-    ) ? this.notificationPaymentFailed : notificationPaymentFailed as List<ACLAction>?,
-    notificationPreferences: identical(
-      notificationPreferences,
-      sdkOmittedValue,
-    ) ? this.notificationPreferences : notificationPreferences as List<ACLAction>?,
-    notificationStatementOfReasons: identical(
-      notificationStatementOfReasons,
-      sdkOmittedValue,
-    ) ? this.notificationStatementOfReasons : notificationStatementOfReasons as List<ACLAction>?,
-    notificationUsageAlert: identical(
-      notificationUsageAlert,
-      sdkOmittedValue,
-    ) ? this.notificationUsageAlert : notificationUsageAlert as List<ACLAction>?,
-    oauth2Application: identical(
-      oauth2Application,
-      sdkOmittedValue,
-    ) ? this.oauth2Application : oauth2Application as List<ACLAction>?,
-    oauth2Connection: identical(
-      oauth2Connection,
-      sdkOmittedValue,
-    ) ? this.oauth2Connection : oauth2Connection as List<ACLAction>?,
-    observabilityConfiguration: identical(
-      observabilityConfiguration,
-      sdkOmittedValue,
-    ) ? this.observabilityConfiguration : observabilityConfiguration as List<ACLAction>?,
-    observabilityData: identical(
-      observabilityData,
-      sdkOmittedValue,
-    ) ? this.observabilityData : observabilityData as List<ACLAction>?,
-    observabilityFunnel: identical(
-      observabilityFunnel,
-      sdkOmittedValue,
-    ) ? this.observabilityFunnel : observabilityFunnel as List<ACLAction>?,
-    observabilityNotebook: identical(
-      observabilityNotebook,
-      sdkOmittedValue,
-    ) ? this.observabilityNotebook : observabilityNotebook as List<ACLAction>?,
-    oidcFederationPolicy: identical(
-      oidcFederationPolicy,
-      sdkOmittedValue,
-    ) ? this.oidcFederationPolicy : oidcFederationPolicy as List<ACLAction>?,
-    onDemandBuild: identical(onDemandBuild, sdkOmittedValue) ? this.onDemandBuild : onDemandBuild as List<ACLAction>?,
-    onDemandConcurrency: identical(
-      onDemandConcurrency,
-      sdkOmittedValue,
-    ) ? this.onDemandConcurrency : onDemandConcurrency as List<ACLAction>?,
-    openTelemetryEndpoint: identical(
-      openTelemetryEndpoint,
-      sdkOmittedValue,
-    ) ? this.openTelemetryEndpoint : openTelemetryEndpoint as List<ACLAction>?,
-    optionsAllowlist: identical(
-      optionsAllowlist,
-      sdkOmittedValue,
-    ) ? this.optionsAllowlist : optionsAllowlist as List<ACLAction>?,
-    organization: identical(organization, sdkOmittedValue) ? this.organization : organization as List<ACLAction>?,
-    organizationDomain: identical(
-      organizationDomain,
-      sdkOmittedValue,
-    ) ? this.organizationDomain : organizationDomain as List<ACLAction>?,
-    organizationTeam: identical(
-      organizationTeam,
-      sdkOmittedValue,
-    ) ? this.organizationTeam : organizationTeam as List<ACLAction>?,
-    ownEvent: identical(ownEvent, sdkOmittedValue) ? this.ownEvent : ownEvent as List<ACLAction>?,
-    pageIntegrity: identical(pageIntegrity, sdkOmittedValue) ? this.pageIntegrity : pageIntegrity as List<ACLAction>?,
-    passwordProtection: identical(
-      passwordProtection,
-      sdkOmittedValue,
-    ) ? this.passwordProtection : passwordProtection as List<ACLAction>?,
-    passwordProtectionInvoiceItem: identical(
-      passwordProtectionInvoiceItem,
-      sdkOmittedValue,
-    ) ? this.passwordProtectionInvoiceItem : passwordProtectionInvoiceItem as List<ACLAction>?,
-    paymentMethod: identical(paymentMethod, sdkOmittedValue) ? this.paymentMethod : paymentMethod as List<ACLAction>?,
-    permissions: identical(permissions, sdkOmittedValue) ? this.permissions : permissions as List<ACLAction>?,
-    postgres: identical(postgres, sdkOmittedValue) ? this.postgres : postgres as List<ACLAction>?,
-    postgresStoreTokenSet: identical(
-      postgresStoreTokenSet,
-      sdkOmittedValue,
-    ) ? this.postgresStoreTokenSet : postgresStoreTokenSet as List<ACLAction>?,
-    previewDeploymentSuffix: identical(
-      previewDeploymentSuffix,
-      sdkOmittedValue,
-    ) ? this.previewDeploymentSuffix : previewDeploymentSuffix as List<ACLAction>?,
-    privateCloudAccount: identical(
-      privateCloudAccount,
-      sdkOmittedValue,
-    ) ? this.privateCloudAccount : privateCloudAccount as List<ACLAction>?,
-    privateLinkEndpoint: identical(
-      privateLinkEndpoint,
-      sdkOmittedValue,
-    ) ? this.privateLinkEndpoint : privateLinkEndpoint as List<ACLAction>?,
-    productionAliasProtectionBypass: identical(
-      productionAliasProtectionBypass,
-      sdkOmittedValue,
-    ) ? this.productionAliasProtectionBypass : productionAliasProtectionBypass as List<ACLAction>?,
-    productionShareableLink: identical(
-      productionShareableLink,
-      sdkOmittedValue,
-    ) ? this.productionShareableLink : productionShareableLink as List<ACLAction>?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as List<ACLAction>?,
-    projectAccessGroup: identical(
-      projectAccessGroup,
-      sdkOmittedValue,
-    ) ? this.projectAccessGroup : projectAccessGroup as List<ACLAction>?,
-    projectAnalyticsSampling: identical(
-      projectAnalyticsSampling,
-      sdkOmittedValue,
-    ) ? this.projectAnalyticsSampling : projectAnalyticsSampling as List<ACLAction>?,
-    projectAnalyticsUsage: identical(
-      projectAnalyticsUsage,
-      sdkOmittedValue,
-    ) ? this.projectAnalyticsUsage : projectAnalyticsUsage as List<ACLAction>?,
-    projectCheck: identical(projectCheck, sdkOmittedValue) ? this.projectCheck : projectCheck as List<ACLAction>?,
-    projectCheckRun: identical(
-      projectCheckRun,
-      sdkOmittedValue,
-    ) ? this.projectCheckRun : projectCheckRun as List<ACLAction>?,
-    projectDeploymentExpiration: identical(
-      projectDeploymentExpiration,
-      sdkOmittedValue,
-    ) ? this.projectDeploymentExpiration : projectDeploymentExpiration as List<ACLAction>?,
-    projectDeploymentHook: identical(
-      projectDeploymentHook,
-      sdkOmittedValue,
-    ) ? this.projectDeploymentHook : projectDeploymentHook as List<ACLAction>?,
-    projectDeploymentProtectionStrict: identical(
-      projectDeploymentProtectionStrict,
-      sdkOmittedValue,
-    ) ? this.projectDeploymentProtectionStrict : projectDeploymentProtectionStrict as List<ACLAction>?,
-    projectDomain: identical(projectDomain, sdkOmittedValue) ? this.projectDomain : projectDomain as List<ACLAction>?,
-    projectDomainCheckConfig: identical(
-      projectDomainCheckConfig,
-      sdkOmittedValue,
-    ) ? this.projectDomainCheckConfig : projectDomainCheckConfig as List<ACLAction>?,
-    projectDomainMove: identical(
-      projectDomainMove,
-      sdkOmittedValue,
-    ) ? this.projectDomainMove : projectDomainMove as List<ACLAction>?,
-    projectDomainVerify: identical(
-      projectDomainVerify,
-      sdkOmittedValue,
-    ) ? this.projectDomainVerify : projectDomainVerify as List<ACLAction>?,
-    projectEnvVars: identical(
-      projectEnvVars,
-      sdkOmittedValue,
-    ) ? this.projectEnvVars : projectEnvVars as List<ACLAction>?,
-    projectEnvVarsProduction: identical(
-      projectEnvVarsProduction,
-      sdkOmittedValue,
-    ) ? this.projectEnvVarsProduction : projectEnvVarsProduction as List<ACLAction>?,
-    projectEnvVarsUnownedByIntegration: identical(
-      projectEnvVarsUnownedByIntegration,
-      sdkOmittedValue,
-    ) ? this.projectEnvVarsUnownedByIntegration : projectEnvVarsUnownedByIntegration as List<ACLAction>?,
-    projectEvent: identical(projectEvent, sdkOmittedValue) ? this.projectEvent : projectEvent as List<ACLAction>?,
-    projectFlags: identical(projectFlags, sdkOmittedValue) ? this.projectFlags : projectFlags as List<ACLAction>?,
-    projectFlagsProduction: identical(
-      projectFlagsProduction,
-      sdkOmittedValue,
-    ) ? this.projectFlagsProduction : projectFlagsProduction as List<ACLAction>?,
-    projectFlagsSdkKey: identical(
-      projectFlagsSdkKey,
-      sdkOmittedValue,
-    ) ? this.projectFlagsSdkKey : projectFlagsSdkKey as List<ACLAction>?,
-    projectFromV0: identical(projectFromV0, sdkOmittedValue) ? this.projectFromV0 : projectFromV0 as List<ACLAction>?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as List<ACLAction>?,
-    projectIntegrationConfiguration: identical(
-      projectIntegrationConfiguration,
-      sdkOmittedValue,
-    ) ? this.projectIntegrationConfiguration : projectIntegrationConfiguration as List<ACLAction>?,
-    projectLink: identical(projectLink, sdkOmittedValue) ? this.projectLink : projectLink as List<ACLAction>?,
-    projectMember: identical(projectMember, sdkOmittedValue) ? this.projectMember : projectMember as List<ACLAction>?,
-    projectMonitoring: identical(
-      projectMonitoring,
-      sdkOmittedValue,
-    ) ? this.projectMonitoring : projectMonitoring as List<ACLAction>?,
-    projectOidcToken: identical(
-      projectOidcToken,
-      sdkOmittedValue,
-    ) ? this.projectOidcToken : projectOidcToken as List<ACLAction>?,
-    projectPermissions: identical(
-      projectPermissions,
-      sdkOmittedValue,
-    ) ? this.projectPermissions : projectPermissions as List<ACLAction>?,
-    projectProductionBranch: identical(
-      projectProductionBranch,
-      sdkOmittedValue,
-    ) ? this.projectProductionBranch : projectProductionBranch as List<ACLAction>?,
-    projectProtectionBypass: identical(
-      projectProtectionBypass,
-      sdkOmittedValue,
-    ) ? this.projectProtectionBypass : projectProtectionBypass as List<ACLAction>?,
-    projectRollingRelease: identical(
-      projectRollingRelease,
-      sdkOmittedValue,
-    ) ? this.projectRollingRelease : projectRollingRelease as List<ACLAction>?,
-    projectRoutes: identical(projectRoutes, sdkOmittedValue) ? this.projectRoutes : projectRoutes as List<ACLAction>?,
-    projectSetting: identical(
-      projectSetting,
-      sdkOmittedValue,
-    ) ? this.projectSetting : projectSetting as List<ACLAction>?,
-    projectSupportCase: identical(
-      projectSupportCase,
-      sdkOmittedValue,
-    ) ? this.projectSupportCase : projectSupportCase as List<ACLAction>?,
-    projectSupportCaseComment: identical(
-      projectSupportCaseComment,
-      sdkOmittedValue,
-    ) ? this.projectSupportCaseComment : projectSupportCaseComment as List<ACLAction>?,
-    projectTier: identical(projectTier, sdkOmittedValue) ? this.projectTier : projectTier as List<ACLAction>?,
-    projectTransfer: identical(
-      projectTransfer,
-      sdkOmittedValue,
-    ) ? this.projectTransfer : projectTransfer as List<ACLAction>?,
-    projectTransferIn: identical(
-      projectTransferIn,
-      sdkOmittedValue,
-    ) ? this.projectTransferIn : projectTransferIn as List<ACLAction>?,
-    projectTransferOut: identical(
-      projectTransferOut,
-      sdkOmittedValue,
-    ) ? this.projectTransferOut : projectTransferOut as List<ACLAction>?,
-    projectTransferRequest: identical(
-      projectTransferRequest,
-      sdkOmittedValue,
-    ) ? this.projectTransferRequest : projectTransferRequest as List<ACLAction>?,
-    projectUsage: identical(projectUsage, sdkOmittedValue) ? this.projectUsage : projectUsage as List<ACLAction>?,
-    proTrialOnboarding: identical(
-      proTrialOnboarding,
-      sdkOmittedValue,
-    ) ? this.proTrialOnboarding : proTrialOnboarding as List<ACLAction>?,
-    rateLimit: identical(rateLimit, sdkOmittedValue) ? this.rateLimit : rateLimit as List<ACLAction>?,
-    redis: identical(redis, sdkOmittedValue) ? this.redis : redis as List<ACLAction>?,
-    redisStoreTokenSet: identical(
-      redisStoreTokenSet,
-      sdkOmittedValue,
-    ) ? this.redisStoreTokenSet : redisStoreTokenSet as List<ACLAction>?,
-    remoteCaching: identical(remoteCaching, sdkOmittedValue) ? this.remoteCaching : remoteCaching as List<ACLAction>?,
-    repository: identical(repository, sdkOmittedValue) ? this.repository : repository as List<ACLAction>?,
-    samlConfig: identical(samlConfig, sdkOmittedValue) ? this.samlConfig : samlConfig as List<ACLAction>?,
-    schedule: identical(schedule, sdkOmittedValue) ? this.schedule : schedule as List<ACLAction>?,
-    seawallConfig: identical(seawallConfig, sdkOmittedValue) ? this.seawallConfig : seawallConfig as List<ACLAction>?,
-    secret: identical(secret, sdkOmittedValue) ? this.secret : secret as List<ACLAction>?,
-    securityConfig: identical(
-      securityConfig,
-      sdkOmittedValue,
-    ) ? this.securityConfig : securityConfig as List<ACLAction>?,
-    securityPlusConfiguration: identical(
-      securityPlusConfiguration,
-      sdkOmittedValue,
-    ) ? this.securityPlusConfiguration : securityPlusConfiguration as List<ACLAction>?,
-    sensitiveEnvironmentVariablePolicy: identical(
-      sensitiveEnvironmentVariablePolicy,
-      sdkOmittedValue,
-    ) ? this.sensitiveEnvironmentVariablePolicy : sensitiveEnvironmentVariablePolicy as List<ACLAction>?,
-    setting: identical(setting, sdkOmittedValue) ? this.setting : setting as List<ACLAction>?,
-    shareableLink: identical(shareableLink, sdkOmittedValue) ? this.shareableLink : shareableLink as List<ACLAction>?,
-    shareableLinkStrict: identical(
-      shareableLinkStrict,
-      sdkOmittedValue,
-    ) ? this.shareableLinkStrict : shareableLinkStrict as List<ACLAction>?,
-    sharedEnvVarConnection: identical(
-      sharedEnvVarConnection,
-      sdkOmittedValue,
-    ) ? this.sharedEnvVarConnection : sharedEnvVarConnection as List<ACLAction>?,
-    sharedEnvVars: identical(sharedEnvVars, sdkOmittedValue) ? this.sharedEnvVars : sharedEnvVars as List<ACLAction>?,
-    sharedEnvVarsProduction: identical(
-      sharedEnvVarsProduction,
-      sdkOmittedValue,
-    ) ? this.sharedEnvVarsProduction : sharedEnvVarsProduction as List<ACLAction>?,
-    skewProtection: identical(
-      skewProtection,
-      sdkOmittedValue,
-    ) ? this.skewProtection : skewProtection as List<ACLAction>?,
-    space: identical(space, sdkOmittedValue) ? this.space : space as List<ACLAction>?,
-    spaceRun: identical(spaceRun, sdkOmittedValue) ? this.spaceRun : spaceRun as List<ACLAction>?,
-    storeIsLocked: identical(storeIsLocked, sdkOmittedValue) ? this.storeIsLocked : storeIsLocked as List<ACLAction>?,
-    storeTokenSetSensitive: identical(
-      storeTokenSetSensitive,
-      sdkOmittedValue,
-    ) ? this.storeTokenSetSensitive : storeTokenSetSensitive as List<ACLAction>?,
-    storeTransfer: identical(storeTransfer, sdkOmittedValue) ? this.storeTransfer : storeTransfer as List<ACLAction>?,
-    supportCase: identical(supportCase, sdkOmittedValue) ? this.supportCase : supportCase as List<ACLAction>?,
-    supportCaseComment: identical(
-      supportCaseComment,
-      sdkOmittedValue,
-    ) ? this.supportCaseComment : supportCaseComment as List<ACLAction>?,
-    team: identical(team, sdkOmittedValue) ? this.team : team as List<ACLAction>?,
-    teamAccessRequest: identical(
-      teamAccessRequest,
-      sdkOmittedValue,
-    ) ? this.teamAccessRequest : teamAccessRequest as List<ACLAction>?,
-    teamFellowMembership: identical(
-      teamFellowMembership,
-      sdkOmittedValue,
-    ) ? this.teamFellowMembership : teamFellowMembership as List<ACLAction>?,
-    teamGitExclusivity: identical(
-      teamGitExclusivity,
-      sdkOmittedValue,
-    ) ? this.teamGitExclusivity : teamGitExclusivity as List<ACLAction>?,
-    teamInvite: identical(teamInvite, sdkOmittedValue) ? this.teamInvite : teamInvite as List<ACLAction>?,
-    teamInviteCode: identical(
-      teamInviteCode,
-      sdkOmittedValue,
-    ) ? this.teamInviteCode : teamInviteCode as List<ACLAction>?,
-    teamInviteLink: identical(
-      teamInviteLink,
-      sdkOmittedValue,
-    ) ? this.teamInviteLink : teamInviteLink as List<ACLAction>?,
-    teamJoin: identical(teamJoin, sdkOmittedValue) ? this.teamJoin : teamJoin as List<ACLAction>?,
-    teamMemberMfaStatus: identical(
-      teamMemberMfaStatus,
-      sdkOmittedValue,
-    ) ? this.teamMemberMfaStatus : teamMemberMfaStatus as List<ACLAction>?,
-    teamMicrofrontends: identical(
-      teamMicrofrontends,
-      sdkOmittedValue,
-    ) ? this.teamMicrofrontends : teamMicrofrontends as List<ACLAction>?,
-    teamOwnMembership: identical(
-      teamOwnMembership,
-      sdkOmittedValue,
-    ) ? this.teamOwnMembership : teamOwnMembership as List<ACLAction>?,
-    teamOwnMembershipDisconnectSaml: identical(
-      teamOwnMembershipDisconnectSaml,
-      sdkOmittedValue,
-    ) ? this.teamOwnMembershipDisconnectSaml : teamOwnMembershipDisconnectSaml as List<ACLAction>?,
-    teamSudo: identical(teamSudo, sdkOmittedValue) ? this.teamSudo : teamSudo as List<ACLAction>?,
-    teamTokenInvalidation: identical(
-      teamTokenInvalidation,
-      sdkOmittedValue,
-    ) ? this.teamTokenInvalidation : teamTokenInvalidation as List<ACLAction>?,
-    token: identical(token, sdkOmittedValue) ? this.token : token as List<ACLAction>?,
-    toolbarComment: identical(
-      toolbarComment,
-      sdkOmittedValue,
-    ) ? this.toolbarComment : toolbarComment as List<ACLAction>?,
-    trustedIps: identical(trustedIps, sdkOmittedValue) ? this.trustedIps : trustedIps as List<ACLAction>?,
-    trustedSources: identical(
-      trustedSources,
-      sdkOmittedValue,
-    ) ? this.trustedSources : trustedSources as List<ACLAction>?,
-    usage: identical(usage, sdkOmittedValue) ? this.usage : usage as List<ACLAction>?,
-    usageCycle: identical(usageCycle, sdkOmittedValue) ? this.usageCycle : usageCycle as List<ACLAction>?,
-    user: identical(user, sdkOmittedValue) ? this.user : user as List<ACLAction>?,
-    userConnection: identical(
-      userConnection,
-      sdkOmittedValue,
-    ) ? this.userConnection : userConnection as List<ACLAction>?,
-    userMfaConfiguration: identical(
-      userMfaConfiguration,
-      sdkOmittedValue,
-    ) ? this.userMfaConfiguration : userMfaConfiguration as List<ACLAction>?,
-    userPreference: identical(
-      userPreference,
-      sdkOmittedValue,
-    ) ? this.userPreference : userPreference as List<ACLAction>?,
-    userSudo: identical(userSudo, sdkOmittedValue) ? this.userSudo : userSudo as List<ACLAction>?,
-    v0Chat: identical(v0Chat, sdkOmittedValue) ? this.v0Chat : v0Chat as List<ACLAction>?,
-    vcrRepository: identical(vcrRepository, sdkOmittedValue) ? this.vcrRepository : vcrRepository as List<ACLAction>?,
-    vercelAppInstallation: identical(
-      vercelAppInstallation,
-      sdkOmittedValue,
-    ) ? this.vercelAppInstallation : vercelAppInstallation as List<ACLAction>?,
-    vercelAppInstallationRequest: identical(
-      vercelAppInstallationRequest,
-      sdkOmittedValue,
-    ) ? this.vercelAppInstallationRequest : vercelAppInstallationRequest as List<ACLAction>?,
-    vercelAuth: identical(vercelAuth, sdkOmittedValue) ? this.vercelAuth : vercelAuth as List<ACLAction>?,
-    vercelRun: identical(vercelRun, sdkOmittedValue) ? this.vercelRun : vercelRun as List<ACLAction>?,
-    vpcPeeringConnection: identical(
-      vpcPeeringConnection,
-      sdkOmittedValue,
-    ) ? this.vpcPeeringConnection : vpcPeeringConnection as List<ACLAction>?,
-    webAnalytics: identical(webAnalytics, sdkOmittedValue) ? this.webAnalytics : webAnalytics as List<ACLAction>?,
-    webAnalyticsPlan: identical(
-      webAnalyticsPlan,
-      sdkOmittedValue,
-    ) ? this.webAnalyticsPlan : webAnalyticsPlan as List<ACLAction>?,
-    webAuthn: identical(webAuthn, sdkOmittedValue) ? this.webAuthn : webAuthn as List<ACLAction>?,
-    webhook: identical(webhook, sdkOmittedValue) ? this.webhook : webhook as List<ACLAction>?,
-    webhookEvent: identical(webhookEvent, sdkOmittedValue) ? this.webhookEvent : webhookEvent as List<ACLAction>?,
-    workflowRunData: identical(
-      workflowRunData,
-      sdkOmittedValue,
-    ) ? this.workflowRunData : workflowRunData as List<ACLAction>?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemPermissions(
+        accessGroup: identical(accessGroup, sdkOmittedValue)
+            ? this.accessGroup
+            : accessGroup as List<ACLAction>?,
+        agent: identical(agent, sdkOmittedValue)
+            ? this.agent
+            : agent as List<ACLAction>?,
+        aiGatewayApiKey: identical(
+          aiGatewayApiKey,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayApiKey
+            : aiGatewayApiKey as List<ACLAction>?,
+        aiGatewayApiKeyBypassAll: identical(
+          aiGatewayApiKeyBypassAll,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayApiKeyBypassAll
+            : aiGatewayApiKeyBypassAll as List<ACLAction>?,
+        aiGatewayApiKeyOwnedBySelf: identical(
+          aiGatewayApiKeyOwnedBySelf,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayApiKeyOwnedBySelf
+            : aiGatewayApiKeyOwnedBySelf as List<ACLAction>?,
+        aiGatewayApiKeySpendAttribution: identical(
+          aiGatewayApiKeySpendAttribution,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayApiKeySpendAttribution
+            : aiGatewayApiKeySpendAttribution as List<ACLAction>?,
+        aiGatewayApiKeyZdrExemption: identical(
+          aiGatewayApiKeyZdrExemption,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayApiKeyZdrExemption
+            : aiGatewayApiKeyZdrExemption as List<ACLAction>?,
+        aiGatewayBudget: identical(
+          aiGatewayBudget,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayBudget
+            : aiGatewayBudget as List<ACLAction>?,
+        aiGatewayCredits: identical(
+          aiGatewayCredits,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayCredits
+            : aiGatewayCredits as List<ACLAction>?,
+        aiGatewayGuardrails: identical(
+          aiGatewayGuardrails,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayGuardrails
+            : aiGatewayGuardrails as List<ACLAction>?,
+        aiGatewayPrivateModels: identical(
+          aiGatewayPrivateModels,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayPrivateModels
+            : aiGatewayPrivateModels as List<ACLAction>?,
+        aiGatewayRules: identical(
+          aiGatewayRules,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayRules
+            : aiGatewayRules as List<ACLAction>?,
+        aiGatewaySettings: identical(
+          aiGatewaySettings,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewaySettings
+            : aiGatewaySettings as List<ACLAction>?,
+        aiGatewayTranscripts: identical(
+          aiGatewayTranscripts,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayTranscripts
+            : aiGatewayTranscripts as List<ACLAction>?,
+        aiGatewayTranscriptsSettings: identical(
+          aiGatewayTranscriptsSettings,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayTranscriptsSettings
+            : aiGatewayTranscriptsSettings as List<ACLAction>?,
+        aiGatewayUsage: identical(
+          aiGatewayUsage,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayUsage
+            : aiGatewayUsage as List<ACLAction>?,
+        aiGatewayVirtualModelConfigs: identical(
+          aiGatewayVirtualModelConfigs,
+          sdkOmittedValue,
+        )
+            ? this.aiGatewayVirtualModelConfigs
+            : aiGatewayVirtualModelConfigs as List<ACLAction>?,
+        alertRules: identical(alertRules, sdkOmittedValue)
+            ? this.alertRules
+            : alertRules as List<ACLAction>?,
+        alerts: identical(alerts, sdkOmittedValue)
+            ? this.alerts
+            : alerts as List<ACLAction>?,
+        aliasGlobal: identical(aliasGlobal, sdkOmittedValue)
+            ? this.aliasGlobal
+            : aliasGlobal as List<ACLAction>?,
+        aliasProject: identical(aliasProject, sdkOmittedValue)
+            ? this.aliasProject
+            : aliasProject as List<ACLAction>?,
+        aliasProtectionBypass: identical(
+          aliasProtectionBypass,
+          sdkOmittedValue,
+        )
+            ? this.aliasProtectionBypass
+            : aliasProtectionBypass as List<ACLAction>?,
+        analytics: identical(analytics, sdkOmittedValue)
+            ? this.analytics
+            : analytics as List<ACLAction>?,
+        analyticsSampling: identical(
+          analyticsSampling,
+          sdkOmittedValue,
+        )
+            ? this.analyticsSampling
+            : analyticsSampling as List<ACLAction>?,
+        analyticsUsage: identical(
+          analyticsUsage,
+          sdkOmittedValue,
+        )
+            ? this.analyticsUsage
+            : analyticsUsage as List<ACLAction>?,
+        apiKey: identical(apiKey, sdkOmittedValue)
+            ? this.apiKey
+            : apiKey as List<ACLAction>?,
+        apiKeyAiGateway: identical(
+          apiKeyAiGateway,
+          sdkOmittedValue,
+        )
+            ? this.apiKeyAiGateway
+            : apiKeyAiGateway as List<ACLAction>?,
+        apiKeyOwnedBySelf: identical(
+          apiKeyOwnedBySelf,
+          sdkOmittedValue,
+        )
+            ? this.apiKeyOwnedBySelf
+            : apiKeyOwnedBySelf as List<ACLAction>?,
+        auditLog: identical(auditLog, sdkOmittedValue)
+            ? this.auditLog
+            : auditLog as List<ACLAction>?,
+        automation: identical(automation, sdkOmittedValue)
+            ? this.automation
+            : automation as List<ACLAction>?,
+        billingAddress: identical(
+          billingAddress,
+          sdkOmittedValue,
+        )
+            ? this.billingAddress
+            : billingAddress as List<ACLAction>?,
+        billingInformation: identical(
+          billingInformation,
+          sdkOmittedValue,
+        )
+            ? this.billingInformation
+            : billingInformation as List<ACLAction>?,
+        billingInvoice: identical(
+          billingInvoice,
+          sdkOmittedValue,
+        )
+            ? this.billingInvoice
+            : billingInvoice as List<ACLAction>?,
+        billingInvoiceEmailRecipient: identical(
+          billingInvoiceEmailRecipient,
+          sdkOmittedValue,
+        )
+            ? this.billingInvoiceEmailRecipient
+            : billingInvoiceEmailRecipient as List<ACLAction>?,
+        billingInvoiceLanguage: identical(
+          billingInvoiceLanguage,
+          sdkOmittedValue,
+        )
+            ? this.billingInvoiceLanguage
+            : billingInvoiceLanguage as List<ACLAction>?,
+        billingPlan: identical(billingPlan, sdkOmittedValue)
+            ? this.billingPlan
+            : billingPlan as List<ACLAction>?,
+        billingPurchaseOrder: identical(
+          billingPurchaseOrder,
+          sdkOmittedValue,
+        )
+            ? this.billingPurchaseOrder
+            : billingPurchaseOrder as List<ACLAction>?,
+        billingRefund: identical(billingRefund, sdkOmittedValue)
+            ? this.billingRefund
+            : billingRefund as List<ACLAction>?,
+        billingTaxId: identical(billingTaxId, sdkOmittedValue)
+            ? this.billingTaxId
+            : billingTaxId as List<ACLAction>?,
+        blob: identical(blob, sdkOmittedValue)
+            ? this.blob
+            : blob as List<ACLAction>?,
+        blobStoreTokenSet: identical(
+          blobStoreTokenSet,
+          sdkOmittedValue,
+        )
+            ? this.blobStoreTokenSet
+            : blobStoreTokenSet as List<ACLAction>?,
+        budget: identical(budget, sdkOmittedValue)
+            ? this.budget
+            : budget as List<ACLAction>?,
+        buildMachine: identical(buildMachine, sdkOmittedValue)
+            ? this.buildMachine
+            : buildMachine as List<ACLAction>?,
+        buildMachineDefault: identical(
+          buildMachineDefault,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineDefault
+            : buildMachineDefault as List<ACLAction>?,
+        bulkRedirects: identical(bulkRedirects, sdkOmittedValue)
+            ? this.bulkRedirects
+            : bulkRedirects as List<ACLAction>?,
+        cacheArtifact: identical(cacheArtifact, sdkOmittedValue)
+            ? this.cacheArtifact
+            : cacheArtifact as List<ACLAction>?,
+        cacheArtifactUsageEvent: identical(
+          cacheArtifactUsageEvent,
+          sdkOmittedValue,
+        )
+            ? this.cacheArtifactUsageEvent
+            : cacheArtifactUsageEvent as List<ACLAction>?,
+        ciInvocations: identical(ciInvocations, sdkOmittedValue)
+            ? this.ciInvocations
+            : ciInvocations as List<ACLAction>?,
+        ciLogs: identical(ciLogs, sdkOmittedValue)
+            ? this.ciLogs
+            : ciLogs as List<ACLAction>?,
+        codeChecks: identical(codeChecks, sdkOmittedValue)
+            ? this.codeChecks
+            : codeChecks as List<ACLAction>?,
+        codeOwners: identical(codeOwners, sdkOmittedValue)
+            ? this.codeOwners
+            : codeOwners as List<ACLAction>?,
+        concurrentBuilds: identical(
+          concurrentBuilds,
+          sdkOmittedValue,
+        )
+            ? this.concurrentBuilds
+            : concurrentBuilds as List<ACLAction>?,
+        connect: identical(connect, sdkOmittedValue)
+            ? this.connect
+            : connect as List<ACLAction>?,
+        connectConfiguration: identical(
+          connectConfiguration,
+          sdkOmittedValue,
+        )
+            ? this.connectConfiguration
+            : connectConfiguration as List<ACLAction>?,
+        connectConfigurationLink: identical(
+          connectConfigurationLink,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationLink
+            : connectConfigurationLink as List<ACLAction>?,
+        connectLogs: identical(connectLogs, sdkOmittedValue)
+            ? this.connectLogs
+            : connectLogs as List<ACLAction>?,
+        connexClient: identical(connexClient, sdkOmittedValue)
+            ? this.connexClient
+            : connexClient as List<ACLAction>?,
+        connexClientProject: identical(
+          connexClientProject,
+          sdkOmittedValue,
+        )
+            ? this.connexClientProject
+            : connexClientProject as List<ACLAction>?,
+        connexContact: identical(connexContact, sdkOmittedValue)
+            ? this.connexContact
+            : connexContact as List<ACLAction>?,
+        connexInstallation: identical(
+          connexInstallation,
+          sdkOmittedValue,
+        )
+            ? this.connexInstallation
+            : connexInstallation as List<ACLAction>?,
+        connexToken: identical(connexToken, sdkOmittedValue)
+            ? this.connexToken
+            : connexToken as List<ACLAction>?,
+        cursorOriginInstallation: identical(
+          cursorOriginInstallation,
+          sdkOmittedValue,
+        )
+            ? this.cursorOriginInstallation
+            : cursorOriginInstallation as List<ACLAction>?,
+        dataCacheBillingSettings: identical(
+          dataCacheBillingSettings,
+          sdkOmittedValue,
+        )
+            ? this.dataCacheBillingSettings
+            : dataCacheBillingSettings as List<ACLAction>?,
+        dataCacheNamespace: identical(
+          dataCacheNamespace,
+          sdkOmittedValue,
+        )
+            ? this.dataCacheNamespace
+            : dataCacheNamespace as List<ACLAction>?,
+        defaultDeploymentProtection: identical(
+          defaultDeploymentProtection,
+          sdkOmittedValue,
+        )
+            ? this.defaultDeploymentProtection
+            : defaultDeploymentProtection as List<ACLAction>?,
+        deployment: identical(deployment, sdkOmittedValue)
+            ? this.deployment
+            : deployment as List<ACLAction>?,
+        deploymentBuildLogs: identical(
+          deploymentBuildLogs,
+          sdkOmittedValue,
+        )
+            ? this.deploymentBuildLogs
+            : deploymentBuildLogs as List<ACLAction>?,
+        deploymentCheck: identical(
+          deploymentCheck,
+          sdkOmittedValue,
+        )
+            ? this.deploymentCheck
+            : deploymentCheck as List<ACLAction>?,
+        deploymentCheckPreview: identical(
+          deploymentCheckPreview,
+          sdkOmittedValue,
+        )
+            ? this.deploymentCheckPreview
+            : deploymentCheckPreview as List<ACLAction>?,
+        deploymentCheckReRunFromProductionBranch: identical(
+          deploymentCheckReRunFromProductionBranch,
+          sdkOmittedValue,
+        )
+            ? this.deploymentCheckReRunFromProductionBranch
+            : deploymentCheckReRunFromProductionBranch as List<ACLAction>?,
+        deploymentPolicy: identical(
+          deploymentPolicy,
+          sdkOmittedValue,
+        )
+            ? this.deploymentPolicy
+            : deploymentPolicy as List<ACLAction>?,
+        deploymentPreview: identical(
+          deploymentPreview,
+          sdkOmittedValue,
+        )
+            ? this.deploymentPreview
+            : deploymentPreview as List<ACLAction>?,
+        deploymentPrivate: identical(
+          deploymentPrivate,
+          sdkOmittedValue,
+        )
+            ? this.deploymentPrivate
+            : deploymentPrivate as List<ACLAction>?,
+        deploymentProductionGit: identical(
+          deploymentProductionGit,
+          sdkOmittedValue,
+        )
+            ? this.deploymentProductionGit
+            : deploymentProductionGit as List<ACLAction>?,
+        deploymentPromote: identical(
+          deploymentPromote,
+          sdkOmittedValue,
+        )
+            ? this.deploymentPromote
+            : deploymentPromote as List<ACLAction>?,
+        deploymentProtectionException: identical(
+          deploymentProtectionException,
+          sdkOmittedValue,
+        )
+            ? this.deploymentProtectionException
+            : deploymentProtectionException as List<ACLAction>?,
+        deploymentRollback: identical(
+          deploymentRollback,
+          sdkOmittedValue,
+        )
+            ? this.deploymentRollback
+            : deploymentRollback as List<ACLAction>?,
+        deploymentV0: identical(deploymentV0, sdkOmittedValue)
+            ? this.deploymentV0
+            : deploymentV0 as List<ACLAction>?,
+        domain: identical(domain, sdkOmittedValue)
+            ? this.domain
+            : domain as List<ACLAction>?,
+        domainAcceptDelegation: identical(
+          domainAcceptDelegation,
+          sdkOmittedValue,
+        )
+            ? this.domainAcceptDelegation
+            : domainAcceptDelegation as List<ACLAction>?,
+        domainAuthCodes: identical(
+          domainAuthCodes,
+          sdkOmittedValue,
+        )
+            ? this.domainAuthCodes
+            : domainAuthCodes as List<ACLAction>?,
+        domainCertificate: identical(
+          domainCertificate,
+          sdkOmittedValue,
+        )
+            ? this.domainCertificate
+            : domainCertificate as List<ACLAction>?,
+        domainCheckConfig: identical(
+          domainCheckConfig,
+          sdkOmittedValue,
+        )
+            ? this.domainCheckConfig
+            : domainCheckConfig as List<ACLAction>?,
+        domainMove: identical(domainMove, sdkOmittedValue)
+            ? this.domainMove
+            : domainMove as List<ACLAction>?,
+        domainPurchase: identical(
+          domainPurchase,
+          sdkOmittedValue,
+        )
+            ? this.domainPurchase
+            : domainPurchase as List<ACLAction>?,
+        domainRecord: identical(domainRecord, sdkOmittedValue)
+            ? this.domainRecord
+            : domainRecord as List<ACLAction>?,
+        domainTransferIn: identical(
+          domainTransferIn,
+          sdkOmittedValue,
+        )
+            ? this.domainTransferIn
+            : domainTransferIn as List<ACLAction>?,
+        drain: identical(drain, sdkOmittedValue)
+            ? this.drain
+            : drain as List<ACLAction>?,
+        edgeCacheNamespace: identical(
+          edgeCacheNamespace,
+          sdkOmittedValue,
+        )
+            ? this.edgeCacheNamespace
+            : edgeCacheNamespace as List<ACLAction>?,
+        edgeConfig: identical(edgeConfig, sdkOmittedValue)
+            ? this.edgeConfig
+            : edgeConfig as List<ACLAction>?,
+        edgeConfigItem: identical(
+          edgeConfigItem,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigItem
+            : edgeConfigItem as List<ACLAction>?,
+        edgeConfigSchema: identical(
+          edgeConfigSchema,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigSchema
+            : edgeConfigSchema as List<ACLAction>?,
+        edgeConfigToken: identical(
+          edgeConfigToken,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigToken
+            : edgeConfigToken as List<ACLAction>?,
+        endpointVerification: identical(
+          endpointVerification,
+          sdkOmittedValue,
+        )
+            ? this.endpointVerification
+            : endpointVerification as List<ACLAction>?,
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<ACLAction>?,
+        event: identical(event, sdkOmittedValue)
+            ? this.event
+            : event as List<ACLAction>?,
+        fileUpload: identical(fileUpload, sdkOmittedValue)
+            ? this.fileUpload
+            : fileUpload as List<ACLAction>?,
+        flagsExplorerSubscription: identical(
+          flagsExplorerSubscription,
+          sdkOmittedValue,
+        )
+            ? this.flagsExplorerSubscription
+            : flagsExplorerSubscription as List<ACLAction>?,
+        gitCredentialGrant: identical(
+          gitCredentialGrant,
+          sdkOmittedValue,
+        )
+            ? this.gitCredentialGrant
+            : gitCredentialGrant as List<ACLAction>?,
+        gitRepository: identical(gitRepository, sdkOmittedValue)
+            ? this.gitRepository
+            : gitRepository as List<ACLAction>?,
+        imageOptimizationNewPrice: identical(
+          imageOptimizationNewPrice,
+          sdkOmittedValue,
+        )
+            ? this.imageOptimizationNewPrice
+            : imageOptimizationNewPrice as List<ACLAction>?,
+        integration: identical(integration, sdkOmittedValue)
+            ? this.integration
+            : integration as List<ACLAction>?,
+        integrationAccount: identical(
+          integrationAccount,
+          sdkOmittedValue,
+        )
+            ? this.integrationAccount
+            : integrationAccount as List<ACLAction>?,
+        integrationConfiguration: identical(
+          integrationConfiguration,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfiguration
+            : integrationConfiguration as List<ACLAction>?,
+        integrationConfigurationProjects: identical(
+          integrationConfigurationProjects,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationProjects
+            : integrationConfigurationProjects as List<ACLAction>?,
+        integrationConfigurationRole: identical(
+          integrationConfigurationRole,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationRole
+            : integrationConfigurationRole as List<ACLAction>?,
+        integrationConfigurationTransfer: identical(
+          integrationConfigurationTransfer,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationTransfer
+            : integrationConfigurationTransfer as List<ACLAction>?,
+        integrationDeploymentAction: identical(
+          integrationDeploymentAction,
+          sdkOmittedValue,
+        )
+            ? this.integrationDeploymentAction
+            : integrationDeploymentAction as List<ACLAction>?,
+        integrationEvent: identical(
+          integrationEvent,
+          sdkOmittedValue,
+        )
+            ? this.integrationEvent
+            : integrationEvent as List<ACLAction>?,
+        integrationLog: identical(
+          integrationLog,
+          sdkOmittedValue,
+        )
+            ? this.integrationLog
+            : integrationLog as List<ACLAction>?,
+        integrationPullRequest: identical(
+          integrationPullRequest,
+          sdkOmittedValue,
+        )
+            ? this.integrationPullRequest
+            : integrationPullRequest as List<ACLAction>?,
+        integrationResource: identical(
+          integrationResource,
+          sdkOmittedValue,
+        )
+            ? this.integrationResource
+            : integrationResource as List<ACLAction>?,
+        integrationResourceData: identical(
+          integrationResourceData,
+          sdkOmittedValue,
+        )
+            ? this.integrationResourceData
+            : integrationResourceData as List<ACLAction>?,
+        integrationResourceReplCommand: identical(
+          integrationResourceReplCommand,
+          sdkOmittedValue,
+        )
+            ? this.integrationResourceReplCommand
+            : integrationResourceReplCommand as List<ACLAction>?,
+        integrationResourceSecrets: identical(
+          integrationResourceSecrets,
+          sdkOmittedValue,
+        )
+            ? this.integrationResourceSecrets
+            : integrationResourceSecrets as List<ACLAction>?,
+        integrationSsoSession: identical(
+          integrationSsoSession,
+          sdkOmittedValue,
+        )
+            ? this.integrationSsoSession
+            : integrationSsoSession as List<ACLAction>?,
+        integrationStoreTokenSet: identical(
+          integrationStoreTokenSet,
+          sdkOmittedValue,
+        )
+            ? this.integrationStoreTokenSet
+            : integrationStoreTokenSet as List<ACLAction>?,
+        integrationStrict: identical(
+          integrationStrict,
+          sdkOmittedValue,
+        )
+            ? this.integrationStrict
+            : integrationStrict as List<ACLAction>?,
+        integrationVercelConfigurationOverride: identical(
+          integrationVercelConfigurationOverride,
+          sdkOmittedValue,
+        )
+            ? this.integrationVercelConfigurationOverride
+            : integrationVercelConfigurationOverride as List<ACLAction>?,
+        ipBlocking: identical(ipBlocking, sdkOmittedValue)
+            ? this.ipBlocking
+            : ipBlocking as List<ACLAction>?,
+        job: identical(job, sdkOmittedValue)
+            ? this.job
+            : job as List<ACLAction>?,
+        jobGlobal: identical(jobGlobal, sdkOmittedValue)
+            ? this.jobGlobal
+            : jobGlobal as List<ACLAction>?,
+        kmsIssuer: identical(kmsIssuer, sdkOmittedValue)
+            ? this.kmsIssuer
+            : kmsIssuer as List<ACLAction>?,
+        kmsProjectGrant: identical(
+          kmsProjectGrant,
+          sdkOmittedValue,
+        )
+            ? this.kmsProjectGrant
+            : kmsProjectGrant as List<ACLAction>?,
+        logDrain: identical(logDrain, sdkOmittedValue)
+            ? this.logDrain
+            : logDrain as List<ACLAction>?,
+        logs: identical(logs, sdkOmittedValue)
+            ? this.logs
+            : logs as List<ACLAction>?,
+        logsPreset: identical(logsPreset, sdkOmittedValue)
+            ? this.logsPreset
+            : logsPreset as List<ACLAction>?,
+        marketplaceBillingData: identical(
+          marketplaceBillingData,
+          sdkOmittedValue,
+        )
+            ? this.marketplaceBillingData
+            : marketplaceBillingData as List<ACLAction>?,
+        marketplaceExperimentationEdgeConfigData: identical(
+          marketplaceExperimentationEdgeConfigData,
+          sdkOmittedValue,
+        )
+            ? this.marketplaceExperimentationEdgeConfigData
+            : marketplaceExperimentationEdgeConfigData as List<ACLAction>?,
+        marketplaceExperimentationItem: identical(
+          marketplaceExperimentationItem,
+          sdkOmittedValue,
+        )
+            ? this.marketplaceExperimentationItem
+            : marketplaceExperimentationItem as List<ACLAction>?,
+        marketplaceFlexCommit: identical(
+          marketplaceFlexCommit,
+          sdkOmittedValue,
+        )
+            ? this.marketplaceFlexCommit
+            : marketplaceFlexCommit as List<ACLAction>?,
+        marketplaceInstallationMember: identical(
+          marketplaceInstallationMember,
+          sdkOmittedValue,
+        )
+            ? this.marketplaceInstallationMember
+            : marketplaceInstallationMember as List<ACLAction>?,
+        marketplaceInvoice: identical(
+          marketplaceInvoice,
+          sdkOmittedValue,
+        )
+            ? this.marketplaceInvoice
+            : marketplaceInvoice as List<ACLAction>?,
+        marketplaceSettings: identical(
+          marketplaceSettings,
+          sdkOmittedValue,
+        )
+            ? this.marketplaceSettings
+            : marketplaceSettings as List<ACLAction>?,
+        messageboard: identical(messageboard, sdkOmittedValue)
+            ? this.messageboard
+            : messageboard as List<ACLAction>?,
+        messageboardSpace: identical(
+          messageboardSpace,
+          sdkOmittedValue,
+        )
+            ? this.messageboardSpace
+            : messageboardSpace as List<ACLAction>?,
+        messageboardTask: identical(
+          messageboardTask,
+          sdkOmittedValue,
+        )
+            ? this.messageboardTask
+            : messageboardTask as List<ACLAction>?,
+        monitoring: identical(monitoring, sdkOmittedValue)
+            ? this.monitoring
+            : monitoring as List<ACLAction>?,
+        monitoringAlert: identical(
+          monitoringAlert,
+          sdkOmittedValue,
+        )
+            ? this.monitoringAlert
+            : monitoringAlert as List<ACLAction>?,
+        monitoringChart: identical(
+          monitoringChart,
+          sdkOmittedValue,
+        )
+            ? this.monitoringChart
+            : monitoringChart as List<ACLAction>?,
+        monitoringQuery: identical(
+          monitoringQuery,
+          sdkOmittedValue,
+        )
+            ? this.monitoringQuery
+            : monitoringQuery as List<ACLAction>?,
+        monitoringSettings: identical(
+          monitoringSettings,
+          sdkOmittedValue,
+        )
+            ? this.monitoringSettings
+            : monitoringSettings as List<ACLAction>?,
+        notificationCustomerBudget: identical(
+          notificationCustomerBudget,
+          sdkOmittedValue,
+        )
+            ? this.notificationCustomerBudget
+            : notificationCustomerBudget as List<ACLAction>?,
+        notificationDeploymentFailed: identical(
+          notificationDeploymentFailed,
+          sdkOmittedValue,
+        )
+            ? this.notificationDeploymentFailed
+            : notificationDeploymentFailed as List<ACLAction>?,
+        notificationDomainConfiguration: identical(
+          notificationDomainConfiguration,
+          sdkOmittedValue,
+        )
+            ? this.notificationDomainConfiguration
+            : notificationDomainConfiguration as List<ACLAction>?,
+        notificationDomainExpire: identical(
+          notificationDomainExpire,
+          sdkOmittedValue,
+        )
+            ? this.notificationDomainExpire
+            : notificationDomainExpire as List<ACLAction>?,
+        notificationDomainMoved: identical(
+          notificationDomainMoved,
+          sdkOmittedValue,
+        )
+            ? this.notificationDomainMoved
+            : notificationDomainMoved as List<ACLAction>?,
+        notificationDomainPurchase: identical(
+          notificationDomainPurchase,
+          sdkOmittedValue,
+        )
+            ? this.notificationDomainPurchase
+            : notificationDomainPurchase as List<ACLAction>?,
+        notificationDomainRenewal: identical(
+          notificationDomainRenewal,
+          sdkOmittedValue,
+        )
+            ? this.notificationDomainRenewal
+            : notificationDomainRenewal as List<ACLAction>?,
+        notificationDomainTransfer: identical(
+          notificationDomainTransfer,
+          sdkOmittedValue,
+        )
+            ? this.notificationDomainTransfer
+            : notificationDomainTransfer as List<ACLAction>?,
+        notificationDomainUnverified: identical(
+          notificationDomainUnverified,
+          sdkOmittedValue,
+        )
+            ? this.notificationDomainUnverified
+            : notificationDomainUnverified as List<ACLAction>?,
+        notificationMonitoringAlert: identical(
+          notificationMonitoringAlert,
+          sdkOmittedValue,
+        )
+            ? this.notificationMonitoringAlert
+            : notificationMonitoringAlert as List<ACLAction>?,
+        notificationPaymentFailed: identical(
+          notificationPaymentFailed,
+          sdkOmittedValue,
+        )
+            ? this.notificationPaymentFailed
+            : notificationPaymentFailed as List<ACLAction>?,
+        notificationPreferences: identical(
+          notificationPreferences,
+          sdkOmittedValue,
+        )
+            ? this.notificationPreferences
+            : notificationPreferences as List<ACLAction>?,
+        notificationStatementOfReasons: identical(
+          notificationStatementOfReasons,
+          sdkOmittedValue,
+        )
+            ? this.notificationStatementOfReasons
+            : notificationStatementOfReasons as List<ACLAction>?,
+        notificationUsageAlert: identical(
+          notificationUsageAlert,
+          sdkOmittedValue,
+        )
+            ? this.notificationUsageAlert
+            : notificationUsageAlert as List<ACLAction>?,
+        oauth2Application: identical(
+          oauth2Application,
+          sdkOmittedValue,
+        )
+            ? this.oauth2Application
+            : oauth2Application as List<ACLAction>?,
+        oauth2Connection: identical(
+          oauth2Connection,
+          sdkOmittedValue,
+        )
+            ? this.oauth2Connection
+            : oauth2Connection as List<ACLAction>?,
+        observabilityConfiguration: identical(
+          observabilityConfiguration,
+          sdkOmittedValue,
+        )
+            ? this.observabilityConfiguration
+            : observabilityConfiguration as List<ACLAction>?,
+        observabilityData: identical(
+          observabilityData,
+          sdkOmittedValue,
+        )
+            ? this.observabilityData
+            : observabilityData as List<ACLAction>?,
+        observabilityFunnel: identical(
+          observabilityFunnel,
+          sdkOmittedValue,
+        )
+            ? this.observabilityFunnel
+            : observabilityFunnel as List<ACLAction>?,
+        observabilityNotebook: identical(
+          observabilityNotebook,
+          sdkOmittedValue,
+        )
+            ? this.observabilityNotebook
+            : observabilityNotebook as List<ACLAction>?,
+        oidcFederationPolicy: identical(
+          oidcFederationPolicy,
+          sdkOmittedValue,
+        )
+            ? this.oidcFederationPolicy
+            : oidcFederationPolicy as List<ACLAction>?,
+        onDemandBuild: identical(onDemandBuild, sdkOmittedValue)
+            ? this.onDemandBuild
+            : onDemandBuild as List<ACLAction>?,
+        onDemandConcurrency: identical(
+          onDemandConcurrency,
+          sdkOmittedValue,
+        )
+            ? this.onDemandConcurrency
+            : onDemandConcurrency as List<ACLAction>?,
+        openTelemetryEndpoint: identical(
+          openTelemetryEndpoint,
+          sdkOmittedValue,
+        )
+            ? this.openTelemetryEndpoint
+            : openTelemetryEndpoint as List<ACLAction>?,
+        optionsAllowlist: identical(
+          optionsAllowlist,
+          sdkOmittedValue,
+        )
+            ? this.optionsAllowlist
+            : optionsAllowlist as List<ACLAction>?,
+        organization: identical(organization, sdkOmittedValue)
+            ? this.organization
+            : organization as List<ACLAction>?,
+        organizationDomain: identical(
+          organizationDomain,
+          sdkOmittedValue,
+        )
+            ? this.organizationDomain
+            : organizationDomain as List<ACLAction>?,
+        organizationTeam: identical(
+          organizationTeam,
+          sdkOmittedValue,
+        )
+            ? this.organizationTeam
+            : organizationTeam as List<ACLAction>?,
+        ownEvent: identical(ownEvent, sdkOmittedValue)
+            ? this.ownEvent
+            : ownEvent as List<ACLAction>?,
+        pageIntegrity: identical(pageIntegrity, sdkOmittedValue)
+            ? this.pageIntegrity
+            : pageIntegrity as List<ACLAction>?,
+        passwordProtection: identical(
+          passwordProtection,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtection
+            : passwordProtection as List<ACLAction>?,
+        passwordProtectionInvoiceItem: identical(
+          passwordProtectionInvoiceItem,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtectionInvoiceItem
+            : passwordProtectionInvoiceItem as List<ACLAction>?,
+        paymentMethod: identical(paymentMethod, sdkOmittedValue)
+            ? this.paymentMethod
+            : paymentMethod as List<ACLAction>?,
+        permissions: identical(permissions, sdkOmittedValue)
+            ? this.permissions
+            : permissions as List<ACLAction>?,
+        postgres: identical(postgres, sdkOmittedValue)
+            ? this.postgres
+            : postgres as List<ACLAction>?,
+        postgresStoreTokenSet: identical(
+          postgresStoreTokenSet,
+          sdkOmittedValue,
+        )
+            ? this.postgresStoreTokenSet
+            : postgresStoreTokenSet as List<ACLAction>?,
+        previewDeploymentSuffix: identical(
+          previewDeploymentSuffix,
+          sdkOmittedValue,
+        )
+            ? this.previewDeploymentSuffix
+            : previewDeploymentSuffix as List<ACLAction>?,
+        privateCloudAccount: identical(
+          privateCloudAccount,
+          sdkOmittedValue,
+        )
+            ? this.privateCloudAccount
+            : privateCloudAccount as List<ACLAction>?,
+        privateLinkEndpoint: identical(
+          privateLinkEndpoint,
+          sdkOmittedValue,
+        )
+            ? this.privateLinkEndpoint
+            : privateLinkEndpoint as List<ACLAction>?,
+        productionAliasProtectionBypass: identical(
+          productionAliasProtectionBypass,
+          sdkOmittedValue,
+        )
+            ? this.productionAliasProtectionBypass
+            : productionAliasProtectionBypass as List<ACLAction>?,
+        productionShareableLink: identical(
+          productionShareableLink,
+          sdkOmittedValue,
+        )
+            ? this.productionShareableLink
+            : productionShareableLink as List<ACLAction>?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as List<ACLAction>?,
+        projectAccessGroup: identical(
+          projectAccessGroup,
+          sdkOmittedValue,
+        )
+            ? this.projectAccessGroup
+            : projectAccessGroup as List<ACLAction>?,
+        projectAnalyticsSampling: identical(
+          projectAnalyticsSampling,
+          sdkOmittedValue,
+        )
+            ? this.projectAnalyticsSampling
+            : projectAnalyticsSampling as List<ACLAction>?,
+        projectAnalyticsUsage: identical(
+          projectAnalyticsUsage,
+          sdkOmittedValue,
+        )
+            ? this.projectAnalyticsUsage
+            : projectAnalyticsUsage as List<ACLAction>?,
+        projectCheck: identical(projectCheck, sdkOmittedValue)
+            ? this.projectCheck
+            : projectCheck as List<ACLAction>?,
+        projectCheckRun: identical(
+          projectCheckRun,
+          sdkOmittedValue,
+        )
+            ? this.projectCheckRun
+            : projectCheckRun as List<ACLAction>?,
+        projectDeploymentExpiration: identical(
+          projectDeploymentExpiration,
+          sdkOmittedValue,
+        )
+            ? this.projectDeploymentExpiration
+            : projectDeploymentExpiration as List<ACLAction>?,
+        projectDeploymentHook: identical(
+          projectDeploymentHook,
+          sdkOmittedValue,
+        )
+            ? this.projectDeploymentHook
+            : projectDeploymentHook as List<ACLAction>?,
+        projectDeploymentProtectionStrict: identical(
+          projectDeploymentProtectionStrict,
+          sdkOmittedValue,
+        )
+            ? this.projectDeploymentProtectionStrict
+            : projectDeploymentProtectionStrict as List<ACLAction>?,
+        projectDomain: identical(projectDomain, sdkOmittedValue)
+            ? this.projectDomain
+            : projectDomain as List<ACLAction>?,
+        projectDomainCheckConfig: identical(
+          projectDomainCheckConfig,
+          sdkOmittedValue,
+        )
+            ? this.projectDomainCheckConfig
+            : projectDomainCheckConfig as List<ACLAction>?,
+        projectDomainMove: identical(
+          projectDomainMove,
+          sdkOmittedValue,
+        )
+            ? this.projectDomainMove
+            : projectDomainMove as List<ACLAction>?,
+        projectDomainVerify: identical(
+          projectDomainVerify,
+          sdkOmittedValue,
+        )
+            ? this.projectDomainVerify
+            : projectDomainVerify as List<ACLAction>?,
+        projectEnvVars: identical(
+          projectEnvVars,
+          sdkOmittedValue,
+        )
+            ? this.projectEnvVars
+            : projectEnvVars as List<ACLAction>?,
+        projectEnvVarsProduction: identical(
+          projectEnvVarsProduction,
+          sdkOmittedValue,
+        )
+            ? this.projectEnvVarsProduction
+            : projectEnvVarsProduction as List<ACLAction>?,
+        projectEnvVarsUnownedByIntegration: identical(
+          projectEnvVarsUnownedByIntegration,
+          sdkOmittedValue,
+        )
+            ? this.projectEnvVarsUnownedByIntegration
+            : projectEnvVarsUnownedByIntegration as List<ACLAction>?,
+        projectEvent: identical(projectEvent, sdkOmittedValue)
+            ? this.projectEvent
+            : projectEvent as List<ACLAction>?,
+        projectFlags: identical(projectFlags, sdkOmittedValue)
+            ? this.projectFlags
+            : projectFlags as List<ACLAction>?,
+        projectFlagsProduction: identical(
+          projectFlagsProduction,
+          sdkOmittedValue,
+        )
+            ? this.projectFlagsProduction
+            : projectFlagsProduction as List<ACLAction>?,
+        projectFlagsSdkKey: identical(
+          projectFlagsSdkKey,
+          sdkOmittedValue,
+        )
+            ? this.projectFlagsSdkKey
+            : projectFlagsSdkKey as List<ACLAction>?,
+        projectFromV0: identical(projectFromV0, sdkOmittedValue)
+            ? this.projectFromV0
+            : projectFromV0 as List<ACLAction>?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as List<ACLAction>?,
+        projectIntegrationConfiguration: identical(
+          projectIntegrationConfiguration,
+          sdkOmittedValue,
+        )
+            ? this.projectIntegrationConfiguration
+            : projectIntegrationConfiguration as List<ACLAction>?,
+        projectLink: identical(projectLink, sdkOmittedValue)
+            ? this.projectLink
+            : projectLink as List<ACLAction>?,
+        projectMember: identical(projectMember, sdkOmittedValue)
+            ? this.projectMember
+            : projectMember as List<ACLAction>?,
+        projectMonitoring: identical(
+          projectMonitoring,
+          sdkOmittedValue,
+        )
+            ? this.projectMonitoring
+            : projectMonitoring as List<ACLAction>?,
+        projectOidcToken: identical(
+          projectOidcToken,
+          sdkOmittedValue,
+        )
+            ? this.projectOidcToken
+            : projectOidcToken as List<ACLAction>?,
+        projectPermissions: identical(
+          projectPermissions,
+          sdkOmittedValue,
+        )
+            ? this.projectPermissions
+            : projectPermissions as List<ACLAction>?,
+        projectProductionBranch: identical(
+          projectProductionBranch,
+          sdkOmittedValue,
+        )
+            ? this.projectProductionBranch
+            : projectProductionBranch as List<ACLAction>?,
+        projectProtectionBypass: identical(
+          projectProtectionBypass,
+          sdkOmittedValue,
+        )
+            ? this.projectProtectionBypass
+            : projectProtectionBypass as List<ACLAction>?,
+        projectRollingRelease: identical(
+          projectRollingRelease,
+          sdkOmittedValue,
+        )
+            ? this.projectRollingRelease
+            : projectRollingRelease as List<ACLAction>?,
+        projectRoutes: identical(projectRoutes, sdkOmittedValue)
+            ? this.projectRoutes
+            : projectRoutes as List<ACLAction>?,
+        projectSetting: identical(
+          projectSetting,
+          sdkOmittedValue,
+        )
+            ? this.projectSetting
+            : projectSetting as List<ACLAction>?,
+        projectSupportCase: identical(
+          projectSupportCase,
+          sdkOmittedValue,
+        )
+            ? this.projectSupportCase
+            : projectSupportCase as List<ACLAction>?,
+        projectSupportCaseComment: identical(
+          projectSupportCaseComment,
+          sdkOmittedValue,
+        )
+            ? this.projectSupportCaseComment
+            : projectSupportCaseComment as List<ACLAction>?,
+        projectTier: identical(projectTier, sdkOmittedValue)
+            ? this.projectTier
+            : projectTier as List<ACLAction>?,
+        projectTransfer: identical(
+          projectTransfer,
+          sdkOmittedValue,
+        )
+            ? this.projectTransfer
+            : projectTransfer as List<ACLAction>?,
+        projectTransferIn: identical(
+          projectTransferIn,
+          sdkOmittedValue,
+        )
+            ? this.projectTransferIn
+            : projectTransferIn as List<ACLAction>?,
+        projectTransferOut: identical(
+          projectTransferOut,
+          sdkOmittedValue,
+        )
+            ? this.projectTransferOut
+            : projectTransferOut as List<ACLAction>?,
+        projectTransferRequest: identical(
+          projectTransferRequest,
+          sdkOmittedValue,
+        )
+            ? this.projectTransferRequest
+            : projectTransferRequest as List<ACLAction>?,
+        projectUsage: identical(projectUsage, sdkOmittedValue)
+            ? this.projectUsage
+            : projectUsage as List<ACLAction>?,
+        proTrialOnboarding: identical(
+          proTrialOnboarding,
+          sdkOmittedValue,
+        )
+            ? this.proTrialOnboarding
+            : proTrialOnboarding as List<ACLAction>?,
+        rateLimit: identical(rateLimit, sdkOmittedValue)
+            ? this.rateLimit
+            : rateLimit as List<ACLAction>?,
+        redis: identical(redis, sdkOmittedValue)
+            ? this.redis
+            : redis as List<ACLAction>?,
+        redisStoreTokenSet: identical(
+          redisStoreTokenSet,
+          sdkOmittedValue,
+        )
+            ? this.redisStoreTokenSet
+            : redisStoreTokenSet as List<ACLAction>?,
+        remoteCaching: identical(remoteCaching, sdkOmittedValue)
+            ? this.remoteCaching
+            : remoteCaching as List<ACLAction>?,
+        repository: identical(repository, sdkOmittedValue)
+            ? this.repository
+            : repository as List<ACLAction>?,
+        samlConfig: identical(samlConfig, sdkOmittedValue)
+            ? this.samlConfig
+            : samlConfig as List<ACLAction>?,
+        schedule: identical(schedule, sdkOmittedValue)
+            ? this.schedule
+            : schedule as List<ACLAction>?,
+        seawallConfig: identical(seawallConfig, sdkOmittedValue)
+            ? this.seawallConfig
+            : seawallConfig as List<ACLAction>?,
+        secret: identical(secret, sdkOmittedValue)
+            ? this.secret
+            : secret as List<ACLAction>?,
+        securityConfig: identical(
+          securityConfig,
+          sdkOmittedValue,
+        )
+            ? this.securityConfig
+            : securityConfig as List<ACLAction>?,
+        securityPlusConfiguration: identical(
+          securityPlusConfiguration,
+          sdkOmittedValue,
+        )
+            ? this.securityPlusConfiguration
+            : securityPlusConfiguration as List<ACLAction>?,
+        sensitiveEnvironmentVariablePolicy: identical(
+          sensitiveEnvironmentVariablePolicy,
+          sdkOmittedValue,
+        )
+            ? this.sensitiveEnvironmentVariablePolicy
+            : sensitiveEnvironmentVariablePolicy as List<ACLAction>?,
+        setting: identical(setting, sdkOmittedValue)
+            ? this.setting
+            : setting as List<ACLAction>?,
+        shareableLink: identical(shareableLink, sdkOmittedValue)
+            ? this.shareableLink
+            : shareableLink as List<ACLAction>?,
+        shareableLinkStrict: identical(
+          shareableLinkStrict,
+          sdkOmittedValue,
+        )
+            ? this.shareableLinkStrict
+            : shareableLinkStrict as List<ACLAction>?,
+        sharedEnvVarConnection: identical(
+          sharedEnvVarConnection,
+          sdkOmittedValue,
+        )
+            ? this.sharedEnvVarConnection
+            : sharedEnvVarConnection as List<ACLAction>?,
+        sharedEnvVars: identical(sharedEnvVars, sdkOmittedValue)
+            ? this.sharedEnvVars
+            : sharedEnvVars as List<ACLAction>?,
+        sharedEnvVarsProduction: identical(
+          sharedEnvVarsProduction,
+          sdkOmittedValue,
+        )
+            ? this.sharedEnvVarsProduction
+            : sharedEnvVarsProduction as List<ACLAction>?,
+        skewProtection: identical(
+          skewProtection,
+          sdkOmittedValue,
+        )
+            ? this.skewProtection
+            : skewProtection as List<ACLAction>?,
+        space: identical(space, sdkOmittedValue)
+            ? this.space
+            : space as List<ACLAction>?,
+        spaceRun: identical(spaceRun, sdkOmittedValue)
+            ? this.spaceRun
+            : spaceRun as List<ACLAction>?,
+        storeIsLocked: identical(storeIsLocked, sdkOmittedValue)
+            ? this.storeIsLocked
+            : storeIsLocked as List<ACLAction>?,
+        storeTokenSetSensitive: identical(
+          storeTokenSetSensitive,
+          sdkOmittedValue,
+        )
+            ? this.storeTokenSetSensitive
+            : storeTokenSetSensitive as List<ACLAction>?,
+        storeTransfer: identical(storeTransfer, sdkOmittedValue)
+            ? this.storeTransfer
+            : storeTransfer as List<ACLAction>?,
+        supportCase: identical(supportCase, sdkOmittedValue)
+            ? this.supportCase
+            : supportCase as List<ACLAction>?,
+        supportCaseComment: identical(
+          supportCaseComment,
+          sdkOmittedValue,
+        )
+            ? this.supportCaseComment
+            : supportCaseComment as List<ACLAction>?,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as List<ACLAction>?,
+        teamAccessRequest: identical(
+          teamAccessRequest,
+          sdkOmittedValue,
+        )
+            ? this.teamAccessRequest
+            : teamAccessRequest as List<ACLAction>?,
+        teamFellowMembership: identical(
+          teamFellowMembership,
+          sdkOmittedValue,
+        )
+            ? this.teamFellowMembership
+            : teamFellowMembership as List<ACLAction>?,
+        teamGitExclusivity: identical(
+          teamGitExclusivity,
+          sdkOmittedValue,
+        )
+            ? this.teamGitExclusivity
+            : teamGitExclusivity as List<ACLAction>?,
+        teamInvite: identical(teamInvite, sdkOmittedValue)
+            ? this.teamInvite
+            : teamInvite as List<ACLAction>?,
+        teamInviteCode: identical(
+          teamInviteCode,
+          sdkOmittedValue,
+        )
+            ? this.teamInviteCode
+            : teamInviteCode as List<ACLAction>?,
+        teamInviteLink: identical(
+          teamInviteLink,
+          sdkOmittedValue,
+        )
+            ? this.teamInviteLink
+            : teamInviteLink as List<ACLAction>?,
+        teamJoin: identical(teamJoin, sdkOmittedValue)
+            ? this.teamJoin
+            : teamJoin as List<ACLAction>?,
+        teamMemberMfaStatus: identical(
+          teamMemberMfaStatus,
+          sdkOmittedValue,
+        )
+            ? this.teamMemberMfaStatus
+            : teamMemberMfaStatus as List<ACLAction>?,
+        teamMicrofrontends: identical(
+          teamMicrofrontends,
+          sdkOmittedValue,
+        )
+            ? this.teamMicrofrontends
+            : teamMicrofrontends as List<ACLAction>?,
+        teamOwnMembership: identical(
+          teamOwnMembership,
+          sdkOmittedValue,
+        )
+            ? this.teamOwnMembership
+            : teamOwnMembership as List<ACLAction>?,
+        teamOwnMembershipDisconnectSaml: identical(
+          teamOwnMembershipDisconnectSaml,
+          sdkOmittedValue,
+        )
+            ? this.teamOwnMembershipDisconnectSaml
+            : teamOwnMembershipDisconnectSaml as List<ACLAction>?,
+        teamSudo: identical(teamSudo, sdkOmittedValue)
+            ? this.teamSudo
+            : teamSudo as List<ACLAction>?,
+        teamTokenInvalidation: identical(
+          teamTokenInvalidation,
+          sdkOmittedValue,
+        )
+            ? this.teamTokenInvalidation
+            : teamTokenInvalidation as List<ACLAction>?,
+        token: identical(token, sdkOmittedValue)
+            ? this.token
+            : token as List<ACLAction>?,
+        toolbarComment: identical(
+          toolbarComment,
+          sdkOmittedValue,
+        )
+            ? this.toolbarComment
+            : toolbarComment as List<ACLAction>?,
+        trustedIps: identical(trustedIps, sdkOmittedValue)
+            ? this.trustedIps
+            : trustedIps as List<ACLAction>?,
+        trustedSources: identical(
+          trustedSources,
+          sdkOmittedValue,
+        )
+            ? this.trustedSources
+            : trustedSources as List<ACLAction>?,
+        usage: identical(usage, sdkOmittedValue)
+            ? this.usage
+            : usage as List<ACLAction>?,
+        usageCycle: identical(usageCycle, sdkOmittedValue)
+            ? this.usageCycle
+            : usageCycle as List<ACLAction>?,
+        user: identical(user, sdkOmittedValue)
+            ? this.user
+            : user as List<ACLAction>?,
+        userConnection: identical(
+          userConnection,
+          sdkOmittedValue,
+        )
+            ? this.userConnection
+            : userConnection as List<ACLAction>?,
+        userMfaConfiguration: identical(
+          userMfaConfiguration,
+          sdkOmittedValue,
+        )
+            ? this.userMfaConfiguration
+            : userMfaConfiguration as List<ACLAction>?,
+        userPreference: identical(
+          userPreference,
+          sdkOmittedValue,
+        )
+            ? this.userPreference
+            : userPreference as List<ACLAction>?,
+        userSudo: identical(userSudo, sdkOmittedValue)
+            ? this.userSudo
+            : userSudo as List<ACLAction>?,
+        v0Chat: identical(v0Chat, sdkOmittedValue)
+            ? this.v0Chat
+            : v0Chat as List<ACLAction>?,
+        vcrRepository: identical(vcrRepository, sdkOmittedValue)
+            ? this.vcrRepository
+            : vcrRepository as List<ACLAction>?,
+        vercelAppInstallation: identical(
+          vercelAppInstallation,
+          sdkOmittedValue,
+        )
+            ? this.vercelAppInstallation
+            : vercelAppInstallation as List<ACLAction>?,
+        vercelAppInstallationRequest: identical(
+          vercelAppInstallationRequest,
+          sdkOmittedValue,
+        )
+            ? this.vercelAppInstallationRequest
+            : vercelAppInstallationRequest as List<ACLAction>?,
+        vercelAuth: identical(vercelAuth, sdkOmittedValue)
+            ? this.vercelAuth
+            : vercelAuth as List<ACLAction>?,
+        vercelRun: identical(vercelRun, sdkOmittedValue)
+            ? this.vercelRun
+            : vercelRun as List<ACLAction>?,
+        vpcPeeringConnection: identical(
+          vpcPeeringConnection,
+          sdkOmittedValue,
+        )
+            ? this.vpcPeeringConnection
+            : vpcPeeringConnection as List<ACLAction>?,
+        webAnalytics: identical(webAnalytics, sdkOmittedValue)
+            ? this.webAnalytics
+            : webAnalytics as List<ACLAction>?,
+        webAnalyticsPlan: identical(
+          webAnalyticsPlan,
+          sdkOmittedValue,
+        )
+            ? this.webAnalyticsPlan
+            : webAnalyticsPlan as List<ACLAction>?,
+        webAuthn: identical(webAuthn, sdkOmittedValue)
+            ? this.webAuthn
+            : webAuthn as List<ACLAction>?,
+        webhook: identical(webhook, sdkOmittedValue)
+            ? this.webhook
+            : webhook as List<ACLAction>?,
+        webhookEvent: identical(webhookEvent, sdkOmittedValue)
+            ? this.webhookEvent
+            : webhookEvent as List<ACLAction>?,
+        workflowRunData: identical(
+          workflowRunData,
+          sdkOmittedValue,
+        )
+            ? this.workflowRunData
+            : workflowRunData as List<ACLAction>?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemPermissions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemPermissions(
-    accessGroup: (json['accessGroup'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    agent: (json['agent'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayApiKey: (json['aiGatewayApiKey'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayApiKeyBypassAll: (
-      json['aiGatewayApiKeyBypassAll'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayApiKeyOwnedBySelf: (
-      json['aiGatewayApiKeyOwnedBySelf'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayApiKeySpendAttribution: (
-      json['aiGatewayApiKeySpendAttribution'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayApiKeyZdrExemption: (
-      json['aiGatewayApiKeyZdrExemption'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayBudget: (json['aiGatewayBudget'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayCredits: (json['aiGatewayCredits'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayGuardrails: (json['aiGatewayGuardrails'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayPrivateModels: (json['aiGatewayPrivateModels'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayRules: (json['aiGatewayRules'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewaySettings: (json['aiGatewaySettings'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayTranscripts: (json['aiGatewayTranscripts'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayTranscriptsSettings: (
-      json['aiGatewayTranscriptsSettings'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayUsage: (json['aiGatewayUsage'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aiGatewayVirtualModelConfigs: (
-      json['aiGatewayVirtualModelConfigs'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    alertRules: (json['alertRules'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    alerts: (json['alerts'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aliasGlobal: (json['aliasGlobal'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aliasProject: (json['aliasProject'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    aliasProtectionBypass: (json['aliasProtectionBypass'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    analytics: (json['analytics'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    analyticsSampling: (json['analyticsSampling'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    analyticsUsage: (json['analyticsUsage'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    apiKey: (json['apiKey'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    apiKeyAiGateway: (json['apiKeyAiGateway'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    apiKeyOwnedBySelf: (json['apiKeyOwnedBySelf'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    auditLog: (json['auditLog'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    automation: (json['automation'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingAddress: (json['billingAddress'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingInformation: (json['billingInformation'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingInvoice: (json['billingInvoice'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingInvoiceEmailRecipient: (
-      json['billingInvoiceEmailRecipient'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingInvoiceLanguage: (json['billingInvoiceLanguage'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingPlan: (json['billingPlan'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingPurchaseOrder: (json['billingPurchaseOrder'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingRefund: (json['billingRefund'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    billingTaxId: (json['billingTaxId'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    blob: (json['blob'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    blobStoreTokenSet: (json['blobStoreTokenSet'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    budget: (json['budget'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    buildMachine: (json['buildMachine'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    buildMachineDefault: (json['buildMachineDefault'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    bulkRedirects: (json['bulkRedirects'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    cacheArtifact: (json['cacheArtifact'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    cacheArtifactUsageEvent: (
-      json['cacheArtifactUsageEvent'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    ciInvocations: (json['ciInvocations'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    ciLogs: (json['ciLogs'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    codeChecks: (json['codeChecks'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    codeOwners: (json['codeOwners'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    concurrentBuilds: (json['concurrentBuilds'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connect: (json['connect'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connectConfiguration: (json['connectConfiguration'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connectConfigurationLink: (
-      json['connectConfigurationLink'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connectLogs: (json['connectLogs'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connexClient: (json['connexClient'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connexClientProject: (json['connexClientProject'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connexContact: (json['connexContact'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connexInstallation: (json['connexInstallation'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    connexToken: (json['connexToken'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    cursorOriginInstallation: (
-      json['cursorOriginInstallation'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    dataCacheBillingSettings: (
-      json['dataCacheBillingSettings'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    dataCacheNamespace: (json['dataCacheNamespace'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    defaultDeploymentProtection: (
-      json['defaultDeploymentProtection'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deployment: (json['deployment'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentBuildLogs: (json['deploymentBuildLogs'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentCheck: (json['deploymentCheck'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentCheckPreview: (json['deploymentCheckPreview'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentCheckReRunFromProductionBranch: (
-      json['deploymentCheckReRunFromProductionBranch'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentPolicy: (json['deploymentPolicy'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentPreview: (json['deploymentPreview'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentPrivate: (json['deploymentPrivate'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentProductionGit: (
-      json['deploymentProductionGit'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentPromote: (json['deploymentPromote'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentProtectionException: (
-      json['deploymentProtectionException'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentRollback: (json['deploymentRollback'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    deploymentV0: (json['deploymentV0'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domain: (json['domain'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domainAcceptDelegation: (json['domainAcceptDelegation'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domainAuthCodes: (json['domainAuthCodes'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domainCertificate: (json['domainCertificate'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domainCheckConfig: (json['domainCheckConfig'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domainMove: (json['domainMove'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domainPurchase: (json['domainPurchase'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domainRecord: (json['domainRecord'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    domainTransferIn: (json['domainTransferIn'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    drain: (json['drain'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    edgeCacheNamespace: (json['edgeCacheNamespace'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    edgeConfig: (json['edgeConfig'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    edgeConfigItem: (json['edgeConfigItem'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    edgeConfigSchema: (json['edgeConfigSchema'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    edgeConfigToken: (json['edgeConfigToken'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    endpointVerification: (json['endpointVerification'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    environments: (json['environments'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    event: (json['event'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    fileUpload: (json['fileUpload'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    flagsExplorerSubscription: (
-      json['flagsExplorerSubscription'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    gitCredentialGrant: (json['gitCredentialGrant'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    gitRepository: (json['gitRepository'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    imageOptimizationNewPrice: (
-      json['imageOptimizationNewPrice'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integration: (json['integration'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationAccount: (json['integrationAccount'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationConfiguration: (
-      json['integrationConfiguration'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationConfigurationProjects: (
-      json['integrationConfigurationProjects'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationConfigurationRole: (
-      json['integrationConfigurationRole'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationConfigurationTransfer: (
-      json['integrationConfigurationTransfer'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationDeploymentAction: (
-      json['integrationDeploymentAction'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationEvent: (json['integrationEvent'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationLog: (json['integrationLog'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationPullRequest: (json['integrationPullRequest'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationResource: (json['integrationResource'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationResourceData: (
-      json['integrationResourceData'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationResourceReplCommand: (
-      json['integrationResourceReplCommand'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationResourceSecrets: (
-      json['integrationResourceSecrets'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationSsoSession: (json['integrationSSOSession'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationStoreTokenSet: (
-      json['integrationStoreTokenSet'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationStrict: (json['integrationStrict'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    integrationVercelConfigurationOverride: (
-      json['integrationVercelConfigurationOverride'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    ipBlocking: (json['ipBlocking'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    job: (json['job'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    jobGlobal: (json['jobGlobal'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    kmsIssuer: (json['kmsIssuer'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    kmsProjectGrant: (json['kmsProjectGrant'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    logDrain: (json['logDrain'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    logs: (json['logs'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    logsPreset: (json['logsPreset'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    marketplaceBillingData: (json['marketplaceBillingData'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    marketplaceExperimentationEdgeConfigData: (
-      json['marketplaceExperimentationEdgeConfigData'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    marketplaceExperimentationItem: (
-      json['marketplaceExperimentationItem'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    marketplaceFlexCommit: (json['marketplaceFlexCommit'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    marketplaceInstallationMember: (
-      json['marketplaceInstallationMember'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    marketplaceInvoice: (json['marketplaceInvoice'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    marketplaceSettings: (json['marketplaceSettings'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    messageboard: (json['messageboard'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    messageboardSpace: (json['messageboardSpace'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    messageboardTask: (json['messageboardTask'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    monitoring: (json['Monitoring'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    monitoringAlert: (json['monitoringAlert'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    monitoringChart: (json['monitoringChart'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    monitoringQuery: (json['monitoringQuery'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    monitoringSettings: (json['monitoringSettings'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationCustomerBudget: (
-      json['notificationCustomerBudget'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationDeploymentFailed: (
-      json['notificationDeploymentFailed'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationDomainConfiguration: (
-      json['notificationDomainConfiguration'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationDomainExpire: (
-      json['notificationDomainExpire'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationDomainMoved: (
-      json['notificationDomainMoved'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationDomainPurchase: (
-      json['notificationDomainPurchase'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationDomainRenewal: (
-      json['notificationDomainRenewal'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationDomainTransfer: (
-      json['notificationDomainTransfer'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationDomainUnverified: (
-      json['notificationDomainUnverified'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationMonitoringAlert: (
-      json['NotificationMonitoringAlert'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationPaymentFailed: (
-      json['notificationPaymentFailed'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationPreferences: (
-      json['notificationPreferences'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationStatementOfReasons: (
-      json['notificationStatementOfReasons'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    notificationUsageAlert: (json['notificationUsageAlert'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    oauth2Application: (json['oauth2Application'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    oauth2Connection: (json['oauth2Connection'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    observabilityConfiguration: (
-      json['observabilityConfiguration'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    observabilityData: (json['observabilityData'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    observabilityFunnel: (json['observabilityFunnel'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    observabilityNotebook: (json['observabilityNotebook'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    oidcFederationPolicy: (json['oidcFederationPolicy'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    onDemandBuild: (json['onDemandBuild'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    onDemandConcurrency: (json['onDemandConcurrency'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    openTelemetryEndpoint: (json['openTelemetryEndpoint'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    optionsAllowlist: (json['optionsAllowlist'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    organization: (json['organization'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    organizationDomain: (json['organizationDomain'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    organizationTeam: (json['organizationTeam'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    ownEvent: (json['ownEvent'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    pageIntegrity: (json['pageIntegrity'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    passwordProtection: (json['passwordProtection'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    passwordProtectionInvoiceItem: (
-      json['passwordProtectionInvoiceItem'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    paymentMethod: (json['paymentMethod'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    permissions: (json['permissions'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    postgres: (json['postgres'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    postgresStoreTokenSet: (json['postgresStoreTokenSet'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    previewDeploymentSuffix: (
-      json['previewDeploymentSuffix'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    privateCloudAccount: (json['privateCloudAccount'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    privateLinkEndpoint: (json['privateLinkEndpoint'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    productionAliasProtectionBypass: (
-      json['productionAliasProtectionBypass'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    productionShareableLink: (
-      json['productionShareableLink'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    project: (json['project'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectAccessGroup: (json['projectAccessGroup'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectAnalyticsSampling: (
-      json['projectAnalyticsSampling'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectAnalyticsUsage: (json['projectAnalyticsUsage'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectCheck: (json['projectCheck'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectCheckRun: (json['projectCheckRun'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectDeploymentExpiration: (
-      json['projectDeploymentExpiration'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectDeploymentHook: (json['projectDeploymentHook'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectDeploymentProtectionStrict: (
-      json['projectDeploymentProtectionStrict'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectDomain: (json['projectDomain'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectDomainCheckConfig: (
-      json['projectDomainCheckConfig'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectDomainMove: (json['projectDomainMove'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectDomainVerify: (json['projectDomainVerify'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectEnvVars: (json['projectEnvVars'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectEnvVarsProduction: (
-      json['projectEnvVarsProduction'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectEnvVarsUnownedByIntegration: (
-      json['projectEnvVarsUnownedByIntegration'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectEvent: (json['projectEvent'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectFlags: (json['projectFlags'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectFlagsProduction: (json['projectFlagsProduction'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectFlagsSdkKey: (json['projectFlagsSdkKey'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectFromV0: (json['projectFromV0'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectId: (json['projectId'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectIntegrationConfiguration: (
-      json['projectIntegrationConfiguration'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectLink: (json['projectLink'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectMember: (json['projectMember'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectMonitoring: (json['projectMonitoring'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectOidcToken: (json['projectOIDCToken'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectPermissions: (json['projectPermissions'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectProductionBranch: (
-      json['projectProductionBranch'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectProtectionBypass: (
-      json['projectProtectionBypass'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectRollingRelease: (json['projectRollingRelease'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectRoutes: (json['projectRoutes'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectSetting: (json['projectSetting'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectSupportCase: (json['projectSupportCase'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectSupportCaseComment: (
-      json['projectSupportCaseComment'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectTier: (json['projectTier'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectTransfer: (json['projectTransfer'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectTransferIn: (json['projectTransferIn'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectTransferOut: (json['projectTransferOut'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectTransferRequest: (json['projectTransferRequest'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    projectUsage: (json['projectUsage'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    proTrialOnboarding: (json['proTrialOnboarding'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    rateLimit: (json['rateLimit'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    redis: (json['redis'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    redisStoreTokenSet: (json['redisStoreTokenSet'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    remoteCaching: (json['remoteCaching'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    repository: (json['repository'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    samlConfig: (json['samlConfig'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    schedule: (json['schedule'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    seawallConfig: (json['seawallConfig'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    secret: (json['secret'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    securityConfig: (json['securityConfig'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    securityPlusConfiguration: (
-      json['securityPlusConfiguration'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    sensitiveEnvironmentVariablePolicy: (
-      json['sensitiveEnvironmentVariablePolicy'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    setting: (json['setting'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    shareableLink: (json['shareableLink'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    shareableLinkStrict: (json['shareableLinkStrict'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    sharedEnvVarConnection: (json['sharedEnvVarConnection'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    sharedEnvVars: (json['sharedEnvVars'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    sharedEnvVarsProduction: (
-      json['sharedEnvVarsProduction'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    skewProtection: (json['skewProtection'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    space: (json['space'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    spaceRun: (json['spaceRun'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    storeIsLocked: (json['storeIsLocked'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    storeTokenSetSensitive: (json['storeTokenSetSensitive'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    storeTransfer: (json['storeTransfer'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    supportCase: (json['supportCase'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    supportCaseComment: (json['supportCaseComment'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    team: (json['team'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamAccessRequest: (json['teamAccessRequest'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamFellowMembership: (json['teamFellowMembership'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamGitExclusivity: (json['teamGitExclusivity'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamInvite: (json['teamInvite'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamInviteCode: (json['teamInviteCode'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamInviteLink: (json['teamInviteLink'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamJoin: (json['teamJoin'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamMemberMfaStatus: (json['teamMemberMfaStatus'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamMicrofrontends: (json['teamMicrofrontends'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamOwnMembership: (json['teamOwnMembership'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamOwnMembershipDisconnectSaml: (
-      json['teamOwnMembershipDisconnectSAML'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamSudo: (json['teamSudo'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    teamTokenInvalidation: (json['teamTokenInvalidation'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    token: (json['token'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    toolbarComment: (json['toolbarComment'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    trustedIps: (json['trustedIps'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    trustedSources: (json['trustedSources'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    usage: (json['usage'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    usageCycle: (json['usageCycle'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    user: (json['user'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    userConnection: (json['userConnection'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    userMfaConfiguration: (json['userMfaConfiguration'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    userPreference: (json['userPreference'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    userSudo: (json['userSudo'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    v0Chat: (json['v0Chat'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    vcrRepository: (json['vcrRepository'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    vercelAppInstallation: (json['vercelAppInstallation'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    vercelAppInstallationRequest: (
-      json['vercelAppInstallationRequest'] as List?
-    )?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    vercelAuth: (json['vercelAuth'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    vercelRun: (json['vercelRun'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    vpcPeeringConnection: (json['vpcPeeringConnection'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    webAnalytics: (json['webAnalytics'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    webAnalyticsPlan: (json['webAnalyticsPlan'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    webAuthn: (json['webAuthn'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    webhook: (json['webhook'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    webhookEvent: (json['webhook-event'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-    workflowRunData: (json['workflowRunData'] as List?)?.map((e) => ACLAction.fromJson(e as String)).toList(),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemPermissions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemPermissions(
+            accessGroup: (json['accessGroup'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            agent: (json['agent'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayApiKey: (json['aiGatewayApiKey'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayApiKeyBypassAll:
+                (json['aiGatewayApiKeyBypassAll'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            aiGatewayApiKeyOwnedBySelf:
+                (json['aiGatewayApiKeyOwnedBySelf'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            aiGatewayApiKeySpendAttribution:
+                (json['aiGatewayApiKeySpendAttribution'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            aiGatewayApiKeyZdrExemption:
+                (json['aiGatewayApiKeyZdrExemption'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            aiGatewayBudget: (json['aiGatewayBudget'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayCredits: (json['aiGatewayCredits'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayGuardrails: (json['aiGatewayGuardrails'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayPrivateModels: (json['aiGatewayPrivateModels'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayRules: (json['aiGatewayRules'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewaySettings: (json['aiGatewaySettings'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayTranscripts: (json['aiGatewayTranscripts'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayTranscriptsSettings:
+                (json['aiGatewayTranscriptsSettings'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            aiGatewayUsage: (json['aiGatewayUsage'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aiGatewayVirtualModelConfigs:
+                (json['aiGatewayVirtualModelConfigs'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            alertRules: (json['alertRules'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            alerts: (json['alerts'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aliasGlobal: (json['aliasGlobal'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aliasProject: (json['aliasProject'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            aliasProtectionBypass: (json['aliasProtectionBypass'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            analytics: (json['analytics'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            analyticsSampling: (json['analyticsSampling'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            analyticsUsage: (json['analyticsUsage'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            apiKey: (json['apiKey'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            apiKeyAiGateway: (json['apiKeyAiGateway'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            apiKeyOwnedBySelf: (json['apiKeyOwnedBySelf'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            auditLog: (json['auditLog'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            automation: (json['automation'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            billingAddress: (json['billingAddress'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            billingInformation: (json['billingInformation'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            billingInvoice: (json['billingInvoice'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            billingInvoiceEmailRecipient:
+                (json['billingInvoiceEmailRecipient'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            billingInvoiceLanguage: (json['billingInvoiceLanguage'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            billingPlan: (json['billingPlan'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            billingPurchaseOrder: (json['billingPurchaseOrder'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            billingRefund: (json['billingRefund'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            billingTaxId: (json['billingTaxId'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            blob: (json['blob'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            blobStoreTokenSet: (json['blobStoreTokenSet'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            budget: (json['budget'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            buildMachine: (json['buildMachine'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            buildMachineDefault: (json['buildMachineDefault'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            bulkRedirects: (json['bulkRedirects'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            cacheArtifact: (json['cacheArtifact'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            cacheArtifactUsageEvent: (json['cacheArtifactUsageEvent'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            ciInvocations: (json['ciInvocations'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            ciLogs: (json['ciLogs'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            codeChecks: (json['codeChecks'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            codeOwners: (json['codeOwners'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            concurrentBuilds: (json['concurrentBuilds'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            connect: (json['connect'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            connectConfiguration: (json['connectConfiguration'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            connectConfigurationLink:
+                (json['connectConfigurationLink'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            connectLogs: (json['connectLogs'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            connexClient: (json['connexClient'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            connexClientProject: (json['connexClientProject'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            connexContact: (json['connexContact'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            connexInstallation: (json['connexInstallation'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            connexToken: (json['connexToken'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            cursorOriginInstallation:
+                (json['cursorOriginInstallation'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            dataCacheBillingSettings:
+                (json['dataCacheBillingSettings'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            dataCacheNamespace: (json['dataCacheNamespace'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            defaultDeploymentProtection:
+                (json['defaultDeploymentProtection'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            deployment: (json['deployment'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentBuildLogs: (json['deploymentBuildLogs'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentCheck: (json['deploymentCheck'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentCheckPreview: (json['deploymentCheckPreview'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentCheckReRunFromProductionBranch:
+                (json['deploymentCheckReRunFromProductionBranch'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            deploymentPolicy: (json['deploymentPolicy'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentPreview: (json['deploymentPreview'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentPrivate: (json['deploymentPrivate'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentProductionGit: (json['deploymentProductionGit'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentPromote: (json['deploymentPromote'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentProtectionException:
+                (json['deploymentProtectionException'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            deploymentRollback: (json['deploymentRollback'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            deploymentV0: (json['deploymentV0'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domain: (json['domain'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domainAcceptDelegation: (json['domainAcceptDelegation'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domainAuthCodes: (json['domainAuthCodes'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domainCertificate: (json['domainCertificate'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domainCheckConfig: (json['domainCheckConfig'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domainMove: (json['domainMove'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domainPurchase: (json['domainPurchase'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domainRecord: (json['domainRecord'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            domainTransferIn: (json['domainTransferIn'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            drain: (json['drain'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            edgeCacheNamespace: (json['edgeCacheNamespace'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            edgeConfig: (json['edgeConfig'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            edgeConfigItem: (json['edgeConfigItem'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            edgeConfigSchema: (json['edgeConfigSchema'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            edgeConfigToken: (json['edgeConfigToken'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            endpointVerification: (json['endpointVerification'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            environments: (json['environments'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            event: (json['event'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            fileUpload: (json['fileUpload'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            flagsExplorerSubscription:
+                (json['flagsExplorerSubscription'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            gitCredentialGrant: (json['gitCredentialGrant'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            gitRepository: (json['gitRepository'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            imageOptimizationNewPrice:
+                (json['imageOptimizationNewPrice'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integration: (json['integration'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationAccount: (json['integrationAccount'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationConfiguration:
+                (json['integrationConfiguration'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integrationConfigurationProjects:
+                (json['integrationConfigurationProjects'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integrationConfigurationRole:
+                (json['integrationConfigurationRole'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integrationConfigurationTransfer:
+                (json['integrationConfigurationTransfer'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integrationDeploymentAction:
+                (json['integrationDeploymentAction'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integrationEvent: (json['integrationEvent'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationLog: (json['integrationLog'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationPullRequest: (json['integrationPullRequest'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationResource: (json['integrationResource'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationResourceData: (json['integrationResourceData'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationResourceReplCommand:
+                (json['integrationResourceReplCommand'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integrationResourceSecrets:
+                (json['integrationResourceSecrets'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integrationSsoSession: (json['integrationSSOSession'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationStoreTokenSet:
+                (json['integrationStoreTokenSet'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            integrationStrict: (json['integrationStrict'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            integrationVercelConfigurationOverride:
+                (json['integrationVercelConfigurationOverride'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            ipBlocking: (json['ipBlocking'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            job: (json['job'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            jobGlobal: (json['jobGlobal'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            kmsIssuer: (json['kmsIssuer'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            kmsProjectGrant: (json['kmsProjectGrant'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            logDrain: (json['logDrain'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            logs: (json['logs'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            logsPreset: (json['logsPreset'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            marketplaceBillingData: (json['marketplaceBillingData'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            marketplaceExperimentationEdgeConfigData:
+                (json['marketplaceExperimentationEdgeConfigData'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            marketplaceExperimentationItem:
+                (json['marketplaceExperimentationItem'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            marketplaceFlexCommit: (json['marketplaceFlexCommit'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            marketplaceInstallationMember:
+                (json['marketplaceInstallationMember'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            marketplaceInvoice: (json['marketplaceInvoice'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            marketplaceSettings: (json['marketplaceSettings'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            messageboard: (json['messageboard'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            messageboardSpace: (json['messageboardSpace'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            messageboardTask: (json['messageboardTask'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            monitoring: (json['Monitoring'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            monitoringAlert: (json['monitoringAlert'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            monitoringChart: (json['monitoringChart'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            monitoringQuery: (json['monitoringQuery'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            monitoringSettings: (json['monitoringSettings'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            notificationCustomerBudget:
+                (json['notificationCustomerBudget'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationDeploymentFailed:
+                (json['notificationDeploymentFailed'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationDomainConfiguration:
+                (json['notificationDomainConfiguration'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationDomainExpire:
+                (json['notificationDomainExpire'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationDomainMoved: (json['notificationDomainMoved'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            notificationDomainPurchase:
+                (json['notificationDomainPurchase'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationDomainRenewal:
+                (json['notificationDomainRenewal'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationDomainTransfer:
+                (json['notificationDomainTransfer'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationDomainUnverified:
+                (json['notificationDomainUnverified'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationMonitoringAlert:
+                (json['NotificationMonitoringAlert'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationPaymentFailed:
+                (json['notificationPaymentFailed'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationPreferences: (json['notificationPreferences'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            notificationStatementOfReasons:
+                (json['notificationStatementOfReasons'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            notificationUsageAlert: (json['notificationUsageAlert'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            oauth2Application: (json['oauth2Application'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            oauth2Connection: (json['oauth2Connection'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            observabilityConfiguration:
+                (json['observabilityConfiguration'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            observabilityData: (json['observabilityData'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            observabilityFunnel: (json['observabilityFunnel'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            observabilityNotebook: (json['observabilityNotebook'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            oidcFederationPolicy: (json['oidcFederationPolicy'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            onDemandBuild: (json['onDemandBuild'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            onDemandConcurrency: (json['onDemandConcurrency'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            openTelemetryEndpoint: (json['openTelemetryEndpoint'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            optionsAllowlist: (json['optionsAllowlist'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            organization: (json['organization'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            organizationDomain: (json['organizationDomain'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            organizationTeam: (json['organizationTeam'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            ownEvent: (json['ownEvent'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            pageIntegrity: (json['pageIntegrity'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            passwordProtection: (json['passwordProtection'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            passwordProtectionInvoiceItem:
+                (json['passwordProtectionInvoiceItem'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            paymentMethod: (json['paymentMethod'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            permissions: (json['permissions'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            postgres: (json['postgres'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            postgresStoreTokenSet: (json['postgresStoreTokenSet'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            previewDeploymentSuffix: (json['previewDeploymentSuffix'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            privateCloudAccount: (json['privateCloudAccount'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            privateLinkEndpoint: (json['privateLinkEndpoint'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            productionAliasProtectionBypass:
+                (json['productionAliasProtectionBypass'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            productionShareableLink: (json['productionShareableLink'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            project: (json['project'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectAccessGroup: (json['projectAccessGroup'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectAnalyticsSampling:
+                (json['projectAnalyticsSampling'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            projectAnalyticsUsage: (json['projectAnalyticsUsage'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectCheck: (json['projectCheck'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectCheckRun: (json['projectCheckRun'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectDeploymentExpiration:
+                (json['projectDeploymentExpiration'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            projectDeploymentHook: (json['projectDeploymentHook'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectDeploymentProtectionStrict:
+                (json['projectDeploymentProtectionStrict'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            projectDomain: (json['projectDomain'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectDomainCheckConfig:
+                (json['projectDomainCheckConfig'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            projectDomainMove: (json['projectDomainMove'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectDomainVerify: (json['projectDomainVerify'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectEnvVars: (json['projectEnvVars'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectEnvVarsProduction:
+                (json['projectEnvVarsProduction'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            projectEnvVarsUnownedByIntegration:
+                (json['projectEnvVarsUnownedByIntegration'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            projectEvent: (json['projectEvent'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectFlags: (json['projectFlags'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectFlagsProduction: (json['projectFlagsProduction'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectFlagsSdkKey: (json['projectFlagsSdkKey'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectFromV0: (json['projectFromV0'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectId: (json['projectId'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectIntegrationConfiguration:
+                (json['projectIntegrationConfiguration'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            projectLink: (json['projectLink'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectMember: (json['projectMember'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectMonitoring: (json['projectMonitoring'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectOidcToken: (json['projectOIDCToken'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectPermissions: (json['projectPermissions'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectProductionBranch: (json['projectProductionBranch'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectProtectionBypass: (json['projectProtectionBypass'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectRollingRelease: (json['projectRollingRelease'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectRoutes: (json['projectRoutes'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectSetting: (json['projectSetting'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectSupportCase: (json['projectSupportCase'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectSupportCaseComment:
+                (json['projectSupportCaseComment'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            projectTier: (json['projectTier'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectTransfer: (json['projectTransfer'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectTransferIn: (json['projectTransferIn'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectTransferOut: (json['projectTransferOut'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectTransferRequest: (json['projectTransferRequest'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            projectUsage: (json['projectUsage'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            proTrialOnboarding: (json['proTrialOnboarding'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            rateLimit: (json['rateLimit'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            redis: (json['redis'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            redisStoreTokenSet: (json['redisStoreTokenSet'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            remoteCaching: (json['remoteCaching'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            repository: (json['repository'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            samlConfig: (json['samlConfig'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            schedule: (json['schedule'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            seawallConfig: (json['seawallConfig'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            secret: (json['secret'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            securityConfig: (json['securityConfig'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            securityPlusConfiguration:
+                (json['securityPlusConfiguration'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            sensitiveEnvironmentVariablePolicy:
+                (json['sensitiveEnvironmentVariablePolicy'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            setting: (json['setting'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            shareableLink: (json['shareableLink'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            shareableLinkStrict: (json['shareableLinkStrict'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            sharedEnvVarConnection: (json['sharedEnvVarConnection'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            sharedEnvVars: (json['sharedEnvVars'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            sharedEnvVarsProduction: (json['sharedEnvVarsProduction'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            skewProtection: (json['skewProtection'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            space: (json['space'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            spaceRun: (json['spaceRun'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            storeIsLocked: (json['storeIsLocked'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            storeTokenSetSensitive: (json['storeTokenSetSensitive'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            storeTransfer: (json['storeTransfer'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            supportCase: (json['supportCase'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            supportCaseComment: (json['supportCaseComment'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            team: (json['team'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamAccessRequest: (json['teamAccessRequest'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamFellowMembership: (json['teamFellowMembership'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamGitExclusivity: (json['teamGitExclusivity'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamInvite: (json['teamInvite'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamInviteCode: (json['teamInviteCode'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamInviteLink: (json['teamInviteLink'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamJoin: (json['teamJoin'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamMemberMfaStatus: (json['teamMemberMfaStatus'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamMicrofrontends: (json['teamMicrofrontends'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamOwnMembership: (json['teamOwnMembership'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamOwnMembershipDisconnectSaml:
+                (json['teamOwnMembershipDisconnectSAML'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            teamSudo: (json['teamSudo'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            teamTokenInvalidation: (json['teamTokenInvalidation'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            token: (json['token'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            toolbarComment: (json['toolbarComment'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            trustedIps: (json['trustedIps'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            trustedSources: (json['trustedSources'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            usage: (json['usage'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            usageCycle: (json['usageCycle'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            user: (json['user'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            userConnection: (json['userConnection'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            userMfaConfiguration: (json['userMfaConfiguration'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            userPreference: (json['userPreference'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            userSudo: (json['userSudo'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            v0Chat: (json['v0Chat'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            vcrRepository: (json['vcrRepository'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            vercelAppInstallation: (json['vercelAppInstallation'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            vercelAppInstallationRequest:
+                (json['vercelAppInstallationRequest'] as List?)
+                    ?.map((e) => ACLAction.fromJson(e as String))
+                    .toList(),
+            vercelAuth: (json['vercelAuth'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            vercelRun: (json['vercelRun'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            vpcPeeringConnection: (json['vpcPeeringConnection'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            webAnalytics: (json['webAnalytics'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            webAnalyticsPlan: (json['webAnalyticsPlan'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            webAuthn: (json['webAuthn'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            webhook: (json['webhook'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            webhookEvent: (json['webhook-event'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+            workflowRunData: (json['workflowRunData'] as List?)
+                ?.map((e) => ACLAction.fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (accessGroup case final value?) 'accessGroup': value.map((item) => item.toJson()).toList(),
-    if (agent case final value?) 'agent': value.map((item) => item.toJson()).toList(),
-    if (aiGatewayApiKey case final value?) 'aiGatewayApiKey': value.map((item) => item.toJson()).toList(),
-    if (
-      aiGatewayApiKeyBypassAll case final value?
-    ) 'aiGatewayApiKeyBypassAll': value.map((item) => item.toJson()).toList(),
-    if (
-      aiGatewayApiKeyOwnedBySelf case final value?
-    ) 'aiGatewayApiKeyOwnedBySelf': value.map((item) => item.toJson()).toList(),
-    if (
-      aiGatewayApiKeySpendAttribution case final value?
-    ) 'aiGatewayApiKeySpendAttribution': value.map((item) => item.toJson()).toList(),
-    if (
-      aiGatewayApiKeyZdrExemption case final value?
-    ) 'aiGatewayApiKeyZdrExemption': value.map((item) => item.toJson()).toList(),
-    if (aiGatewayBudget case final value?) 'aiGatewayBudget': value.map((item) => item.toJson()).toList(),
-    if (aiGatewayCredits case final value?) 'aiGatewayCredits': value.map((item) => item.toJson()).toList(),
-    if (aiGatewayGuardrails case final value?) 'aiGatewayGuardrails': value.map((item) => item.toJson()).toList(),
-    if (aiGatewayPrivateModels case final value?) 'aiGatewayPrivateModels': value.map((item) => item.toJson()).toList(),
-    if (aiGatewayRules case final value?) 'aiGatewayRules': value.map((item) => item.toJson()).toList(),
-    if (aiGatewaySettings case final value?) 'aiGatewaySettings': value.map((item) => item.toJson()).toList(),
-    if (aiGatewayTranscripts case final value?) 'aiGatewayTranscripts': value.map((item) => item.toJson()).toList(),
-    if (
-      aiGatewayTranscriptsSettings case final value?
-    ) 'aiGatewayTranscriptsSettings': value.map((item) => item.toJson()).toList(),
-    if (aiGatewayUsage case final value?) 'aiGatewayUsage': value.map((item) => item.toJson()).toList(),
-    if (
-      aiGatewayVirtualModelConfigs case final value?
-    ) 'aiGatewayVirtualModelConfigs': value.map((item) => item.toJson()).toList(),
-    if (alertRules case final value?) 'alertRules': value.map((item) => item.toJson()).toList(),
-    if (alerts case final value?) 'alerts': value.map((item) => item.toJson()).toList(),
-    if (aliasGlobal case final value?) 'aliasGlobal': value.map((item) => item.toJson()).toList(),
-    if (aliasProject case final value?) 'aliasProject': value.map((item) => item.toJson()).toList(),
-    if (aliasProtectionBypass case final value?) 'aliasProtectionBypass': value.map((item) => item.toJson()).toList(),
-    if (analytics case final value?) 'analytics': value.map((item) => item.toJson()).toList(),
-    if (analyticsSampling case final value?) 'analyticsSampling': value.map((item) => item.toJson()).toList(),
-    if (analyticsUsage case final value?) 'analyticsUsage': value.map((item) => item.toJson()).toList(),
-    if (apiKey case final value?) 'apiKey': value.map((item) => item.toJson()).toList(),
-    if (apiKeyAiGateway case final value?) 'apiKeyAiGateway': value.map((item) => item.toJson()).toList(),
-    if (apiKeyOwnedBySelf case final value?) 'apiKeyOwnedBySelf': value.map((item) => item.toJson()).toList(),
-    if (auditLog case final value?) 'auditLog': value.map((item) => item.toJson()).toList(),
-    if (automation case final value?) 'automation': value.map((item) => item.toJson()).toList(),
-    if (billingAddress case final value?) 'billingAddress': value.map((item) => item.toJson()).toList(),
-    if (billingInformation case final value?) 'billingInformation': value.map((item) => item.toJson()).toList(),
-    if (billingInvoice case final value?) 'billingInvoice': value.map((item) => item.toJson()).toList(),
-    if (
-      billingInvoiceEmailRecipient case final value?
-    ) 'billingInvoiceEmailRecipient': value.map((item) => item.toJson()).toList(),
-    if (billingInvoiceLanguage case final value?) 'billingInvoiceLanguage': value.map((item) => item.toJson()).toList(),
-    if (billingPlan case final value?) 'billingPlan': value.map((item) => item.toJson()).toList(),
-    if (billingPurchaseOrder case final value?) 'billingPurchaseOrder': value.map((item) => item.toJson()).toList(),
-    if (billingRefund case final value?) 'billingRefund': value.map((item) => item.toJson()).toList(),
-    if (billingTaxId case final value?) 'billingTaxId': value.map((item) => item.toJson()).toList(),
-    if (blob case final value?) 'blob': value.map((item) => item.toJson()).toList(),
-    if (blobStoreTokenSet case final value?) 'blobStoreTokenSet': value.map((item) => item.toJson()).toList(),
-    if (budget case final value?) 'budget': value.map((item) => item.toJson()).toList(),
-    if (buildMachine case final value?) 'buildMachine': value.map((item) => item.toJson()).toList(),
-    if (buildMachineDefault case final value?) 'buildMachineDefault': value.map((item) => item.toJson()).toList(),
-    if (bulkRedirects case final value?) 'bulkRedirects': value.map((item) => item.toJson()).toList(),
-    if (cacheArtifact case final value?) 'cacheArtifact': value.map((item) => item.toJson()).toList(),
-    if (
-      cacheArtifactUsageEvent case final value?
-    ) 'cacheArtifactUsageEvent': value.map((item) => item.toJson()).toList(),
-    if (ciInvocations case final value?) 'ciInvocations': value.map((item) => item.toJson()).toList(),
-    if (ciLogs case final value?) 'ciLogs': value.map((item) => item.toJson()).toList(),
-    if (codeChecks case final value?) 'codeChecks': value.map((item) => item.toJson()).toList(),
-    if (codeOwners case final value?) 'codeOwners': value.map((item) => item.toJson()).toList(),
-    if (concurrentBuilds case final value?) 'concurrentBuilds': value.map((item) => item.toJson()).toList(),
-    if (connect case final value?) 'connect': value.map((item) => item.toJson()).toList(),
-    if (connectConfiguration case final value?) 'connectConfiguration': value.map((item) => item.toJson()).toList(),
-    if (
-      connectConfigurationLink case final value?
-    ) 'connectConfigurationLink': value.map((item) => item.toJson()).toList(),
-    if (connectLogs case final value?) 'connectLogs': value.map((item) => item.toJson()).toList(),
-    if (connexClient case final value?) 'connexClient': value.map((item) => item.toJson()).toList(),
-    if (connexClientProject case final value?) 'connexClientProject': value.map((item) => item.toJson()).toList(),
-    if (connexContact case final value?) 'connexContact': value.map((item) => item.toJson()).toList(),
-    if (connexInstallation case final value?) 'connexInstallation': value.map((item) => item.toJson()).toList(),
-    if (connexToken case final value?) 'connexToken': value.map((item) => item.toJson()).toList(),
-    if (
-      cursorOriginInstallation case final value?
-    ) 'cursorOriginInstallation': value.map((item) => item.toJson()).toList(),
-    if (
-      dataCacheBillingSettings case final value?
-    ) 'dataCacheBillingSettings': value.map((item) => item.toJson()).toList(),
-    if (dataCacheNamespace case final value?) 'dataCacheNamespace': value.map((item) => item.toJson()).toList(),
-    if (
-      defaultDeploymentProtection case final value?
-    ) 'defaultDeploymentProtection': value.map((item) => item.toJson()).toList(),
-    if (deployment case final value?) 'deployment': value.map((item) => item.toJson()).toList(),
-    if (deploymentBuildLogs case final value?) 'deploymentBuildLogs': value.map((item) => item.toJson()).toList(),
-    if (deploymentCheck case final value?) 'deploymentCheck': value.map((item) => item.toJson()).toList(),
-    if (deploymentCheckPreview case final value?) 'deploymentCheckPreview': value.map((item) => item.toJson()).toList(),
-    if (
-      deploymentCheckReRunFromProductionBranch case final value?
-    ) 'deploymentCheckReRunFromProductionBranch': value.map((item) => item.toJson()).toList(),
-    if (deploymentPolicy case final value?) 'deploymentPolicy': value.map((item) => item.toJson()).toList(),
-    if (deploymentPreview case final value?) 'deploymentPreview': value.map((item) => item.toJson()).toList(),
-    if (deploymentPrivate case final value?) 'deploymentPrivate': value.map((item) => item.toJson()).toList(),
-    if (
-      deploymentProductionGit case final value?
-    ) 'deploymentProductionGit': value.map((item) => item.toJson()).toList(),
-    if (deploymentPromote case final value?) 'deploymentPromote': value.map((item) => item.toJson()).toList(),
-    if (
-      deploymentProtectionException case final value?
-    ) 'deploymentProtectionException': value.map((item) => item.toJson()).toList(),
-    if (deploymentRollback case final value?) 'deploymentRollback': value.map((item) => item.toJson()).toList(),
-    if (deploymentV0 case final value?) 'deploymentV0': value.map((item) => item.toJson()).toList(),
-    if (domain case final value?) 'domain': value.map((item) => item.toJson()).toList(),
-    if (domainAcceptDelegation case final value?) 'domainAcceptDelegation': value.map((item) => item.toJson()).toList(),
-    if (domainAuthCodes case final value?) 'domainAuthCodes': value.map((item) => item.toJson()).toList(),
-    if (domainCertificate case final value?) 'domainCertificate': value.map((item) => item.toJson()).toList(),
-    if (domainCheckConfig case final value?) 'domainCheckConfig': value.map((item) => item.toJson()).toList(),
-    if (domainMove case final value?) 'domainMove': value.map((item) => item.toJson()).toList(),
-    if (domainPurchase case final value?) 'domainPurchase': value.map((item) => item.toJson()).toList(),
-    if (domainRecord case final value?) 'domainRecord': value.map((item) => item.toJson()).toList(),
-    if (domainTransferIn case final value?) 'domainTransferIn': value.map((item) => item.toJson()).toList(),
-    if (drain case final value?) 'drain': value.map((item) => item.toJson()).toList(),
-    if (edgeCacheNamespace case final value?) 'edgeCacheNamespace': value.map((item) => item.toJson()).toList(),
-    if (edgeConfig case final value?) 'edgeConfig': value.map((item) => item.toJson()).toList(),
-    if (edgeConfigItem case final value?) 'edgeConfigItem': value.map((item) => item.toJson()).toList(),
-    if (edgeConfigSchema case final value?) 'edgeConfigSchema': value.map((item) => item.toJson()).toList(),
-    if (edgeConfigToken case final value?) 'edgeConfigToken': value.map((item) => item.toJson()).toList(),
-    if (endpointVerification case final value?) 'endpointVerification': value.map((item) => item.toJson()).toList(),
-    if (environments case final value?) 'environments': value.map((item) => item.toJson()).toList(),
-    if (event case final value?) 'event': value.map((item) => item.toJson()).toList(),
-    if (fileUpload case final value?) 'fileUpload': value.map((item) => item.toJson()).toList(),
-    if (
-      flagsExplorerSubscription case final value?
-    ) 'flagsExplorerSubscription': value.map((item) => item.toJson()).toList(),
-    if (gitCredentialGrant case final value?) 'gitCredentialGrant': value.map((item) => item.toJson()).toList(),
-    if (gitRepository case final value?) 'gitRepository': value.map((item) => item.toJson()).toList(),
-    if (
-      imageOptimizationNewPrice case final value?
-    ) 'imageOptimizationNewPrice': value.map((item) => item.toJson()).toList(),
-    if (integration case final value?) 'integration': value.map((item) => item.toJson()).toList(),
-    if (integrationAccount case final value?) 'integrationAccount': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationConfiguration case final value?
-    ) 'integrationConfiguration': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationConfigurationProjects case final value?
-    ) 'integrationConfigurationProjects': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationConfigurationRole case final value?
-    ) 'integrationConfigurationRole': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationConfigurationTransfer case final value?
-    ) 'integrationConfigurationTransfer': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationDeploymentAction case final value?
-    ) 'integrationDeploymentAction': value.map((item) => item.toJson()).toList(),
-    if (integrationEvent case final value?) 'integrationEvent': value.map((item) => item.toJson()).toList(),
-    if (integrationLog case final value?) 'integrationLog': value.map((item) => item.toJson()).toList(),
-    if (integrationPullRequest case final value?) 'integrationPullRequest': value.map((item) => item.toJson()).toList(),
-    if (integrationResource case final value?) 'integrationResource': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationResourceData case final value?
-    ) 'integrationResourceData': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationResourceReplCommand case final value?
-    ) 'integrationResourceReplCommand': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationResourceSecrets case final value?
-    ) 'integrationResourceSecrets': value.map((item) => item.toJson()).toList(),
-    if (integrationSsoSession case final value?) 'integrationSSOSession': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationStoreTokenSet case final value?
-    ) 'integrationStoreTokenSet': value.map((item) => item.toJson()).toList(),
-    if (integrationStrict case final value?) 'integrationStrict': value.map((item) => item.toJson()).toList(),
-    if (
-      integrationVercelConfigurationOverride case final value?
-    ) 'integrationVercelConfigurationOverride': value.map((item) => item.toJson()).toList(),
-    if (ipBlocking case final value?) 'ipBlocking': value.map((item) => item.toJson()).toList(),
-    if (job case final value?) 'job': value.map((item) => item.toJson()).toList(),
-    if (jobGlobal case final value?) 'jobGlobal': value.map((item) => item.toJson()).toList(),
-    if (kmsIssuer case final value?) 'kmsIssuer': value.map((item) => item.toJson()).toList(),
-    if (kmsProjectGrant case final value?) 'kmsProjectGrant': value.map((item) => item.toJson()).toList(),
-    if (logDrain case final value?) 'logDrain': value.map((item) => item.toJson()).toList(),
-    if (logs case final value?) 'logs': value.map((item) => item.toJson()).toList(),
-    if (logsPreset case final value?) 'logsPreset': value.map((item) => item.toJson()).toList(),
-    if (marketplaceBillingData case final value?) 'marketplaceBillingData': value.map((item) => item.toJson()).toList(),
-    if (
-      marketplaceExperimentationEdgeConfigData case final value?
-    ) 'marketplaceExperimentationEdgeConfigData': value.map((item) => item.toJson()).toList(),
-    if (
-      marketplaceExperimentationItem case final value?
-    ) 'marketplaceExperimentationItem': value.map((item) => item.toJson()).toList(),
-    if (marketplaceFlexCommit case final value?) 'marketplaceFlexCommit': value.map((item) => item.toJson()).toList(),
-    if (
-      marketplaceInstallationMember case final value?
-    ) 'marketplaceInstallationMember': value.map((item) => item.toJson()).toList(),
-    if (marketplaceInvoice case final value?) 'marketplaceInvoice': value.map((item) => item.toJson()).toList(),
-    if (marketplaceSettings case final value?) 'marketplaceSettings': value.map((item) => item.toJson()).toList(),
-    if (messageboard case final value?) 'messageboard': value.map((item) => item.toJson()).toList(),
-    if (messageboardSpace case final value?) 'messageboardSpace': value.map((item) => item.toJson()).toList(),
-    if (messageboardTask case final value?) 'messageboardTask': value.map((item) => item.toJson()).toList(),
-    if (monitoring case final value?) 'Monitoring': value.map((item) => item.toJson()).toList(),
-    if (monitoringAlert case final value?) 'monitoringAlert': value.map((item) => item.toJson()).toList(),
-    if (monitoringChart case final value?) 'monitoringChart': value.map((item) => item.toJson()).toList(),
-    if (monitoringQuery case final value?) 'monitoringQuery': value.map((item) => item.toJson()).toList(),
-    if (monitoringSettings case final value?) 'monitoringSettings': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationCustomerBudget case final value?
-    ) 'notificationCustomerBudget': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationDeploymentFailed case final value?
-    ) 'notificationDeploymentFailed': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationDomainConfiguration case final value?
-    ) 'notificationDomainConfiguration': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationDomainExpire case final value?
-    ) 'notificationDomainExpire': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationDomainMoved case final value?
-    ) 'notificationDomainMoved': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationDomainPurchase case final value?
-    ) 'notificationDomainPurchase': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationDomainRenewal case final value?
-    ) 'notificationDomainRenewal': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationDomainTransfer case final value?
-    ) 'notificationDomainTransfer': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationDomainUnverified case final value?
-    ) 'notificationDomainUnverified': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationMonitoringAlert case final value?
-    ) 'NotificationMonitoringAlert': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationPaymentFailed case final value?
-    ) 'notificationPaymentFailed': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationPreferences case final value?
-    ) 'notificationPreferences': value.map((item) => item.toJson()).toList(),
-    if (
-      notificationStatementOfReasons case final value?
-    ) 'notificationStatementOfReasons': value.map((item) => item.toJson()).toList(),
-    if (notificationUsageAlert case final value?) 'notificationUsageAlert': value.map((item) => item.toJson()).toList(),
-    if (oauth2Application case final value?) 'oauth2Application': value.map((item) => item.toJson()).toList(),
-    if (oauth2Connection case final value?) 'oauth2Connection': value.map((item) => item.toJson()).toList(),
-    if (
-      observabilityConfiguration case final value?
-    ) 'observabilityConfiguration': value.map((item) => item.toJson()).toList(),
-    if (observabilityData case final value?) 'observabilityData': value.map((item) => item.toJson()).toList(),
-    if (observabilityFunnel case final value?) 'observabilityFunnel': value.map((item) => item.toJson()).toList(),
-    if (observabilityNotebook case final value?) 'observabilityNotebook': value.map((item) => item.toJson()).toList(),
-    if (oidcFederationPolicy case final value?) 'oidcFederationPolicy': value.map((item) => item.toJson()).toList(),
-    if (onDemandBuild case final value?) 'onDemandBuild': value.map((item) => item.toJson()).toList(),
-    if (onDemandConcurrency case final value?) 'onDemandConcurrency': value.map((item) => item.toJson()).toList(),
-    if (openTelemetryEndpoint case final value?) 'openTelemetryEndpoint': value.map((item) => item.toJson()).toList(),
-    if (optionsAllowlist case final value?) 'optionsAllowlist': value.map((item) => item.toJson()).toList(),
-    if (organization case final value?) 'organization': value.map((item) => item.toJson()).toList(),
-    if (organizationDomain case final value?) 'organizationDomain': value.map((item) => item.toJson()).toList(),
-    if (organizationTeam case final value?) 'organizationTeam': value.map((item) => item.toJson()).toList(),
-    if (ownEvent case final value?) 'ownEvent': value.map((item) => item.toJson()).toList(),
-    if (pageIntegrity case final value?) 'pageIntegrity': value.map((item) => item.toJson()).toList(),
-    if (passwordProtection case final value?) 'passwordProtection': value.map((item) => item.toJson()).toList(),
-    if (
-      passwordProtectionInvoiceItem case final value?
-    ) 'passwordProtectionInvoiceItem': value.map((item) => item.toJson()).toList(),
-    if (paymentMethod case final value?) 'paymentMethod': value.map((item) => item.toJson()).toList(),
-    if (permissions case final value?) 'permissions': value.map((item) => item.toJson()).toList(),
-    if (postgres case final value?) 'postgres': value.map((item) => item.toJson()).toList(),
-    if (postgresStoreTokenSet case final value?) 'postgresStoreTokenSet': value.map((item) => item.toJson()).toList(),
-    if (
-      previewDeploymentSuffix case final value?
-    ) 'previewDeploymentSuffix': value.map((item) => item.toJson()).toList(),
-    if (privateCloudAccount case final value?) 'privateCloudAccount': value.map((item) => item.toJson()).toList(),
-    if (privateLinkEndpoint case final value?) 'privateLinkEndpoint': value.map((item) => item.toJson()).toList(),
-    if (
-      productionAliasProtectionBypass case final value?
-    ) 'productionAliasProtectionBypass': value.map((item) => item.toJson()).toList(),
-    if (
-      productionShareableLink case final value?
-    ) 'productionShareableLink': value.map((item) => item.toJson()).toList(),
-    if (project case final value?) 'project': value.map((item) => item.toJson()).toList(),
-    if (projectAccessGroup case final value?) 'projectAccessGroup': value.map((item) => item.toJson()).toList(),
-    if (
-      projectAnalyticsSampling case final value?
-    ) 'projectAnalyticsSampling': value.map((item) => item.toJson()).toList(),
-    if (projectAnalyticsUsage case final value?) 'projectAnalyticsUsage': value.map((item) => item.toJson()).toList(),
-    if (projectCheck case final value?) 'projectCheck': value.map((item) => item.toJson()).toList(),
-    if (projectCheckRun case final value?) 'projectCheckRun': value.map((item) => item.toJson()).toList(),
-    if (
-      projectDeploymentExpiration case final value?
-    ) 'projectDeploymentExpiration': value.map((item) => item.toJson()).toList(),
-    if (projectDeploymentHook case final value?) 'projectDeploymentHook': value.map((item) => item.toJson()).toList(),
-    if (
-      projectDeploymentProtectionStrict case final value?
-    ) 'projectDeploymentProtectionStrict': value.map((item) => item.toJson()).toList(),
-    if (projectDomain case final value?) 'projectDomain': value.map((item) => item.toJson()).toList(),
-    if (
-      projectDomainCheckConfig case final value?
-    ) 'projectDomainCheckConfig': value.map((item) => item.toJson()).toList(),
-    if (projectDomainMove case final value?) 'projectDomainMove': value.map((item) => item.toJson()).toList(),
-    if (projectDomainVerify case final value?) 'projectDomainVerify': value.map((item) => item.toJson()).toList(),
-    if (projectEnvVars case final value?) 'projectEnvVars': value.map((item) => item.toJson()).toList(),
-    if (
-      projectEnvVarsProduction case final value?
-    ) 'projectEnvVarsProduction': value.map((item) => item.toJson()).toList(),
-    if (
-      projectEnvVarsUnownedByIntegration case final value?
-    ) 'projectEnvVarsUnownedByIntegration': value.map((item) => item.toJson()).toList(),
-    if (projectEvent case final value?) 'projectEvent': value.map((item) => item.toJson()).toList(),
-    if (projectFlags case final value?) 'projectFlags': value.map((item) => item.toJson()).toList(),
-    if (projectFlagsProduction case final value?) 'projectFlagsProduction': value.map((item) => item.toJson()).toList(),
-    if (projectFlagsSdkKey case final value?) 'projectFlagsSdkKey': value.map((item) => item.toJson()).toList(),
-    if (projectFromV0 case final value?) 'projectFromV0': value.map((item) => item.toJson()).toList(),
-    if (projectId case final value?) 'projectId': value.map((item) => item.toJson()).toList(),
-    if (
-      projectIntegrationConfiguration case final value?
-    ) 'projectIntegrationConfiguration': value.map((item) => item.toJson()).toList(),
-    if (projectLink case final value?) 'projectLink': value.map((item) => item.toJson()).toList(),
-    if (projectMember case final value?) 'projectMember': value.map((item) => item.toJson()).toList(),
-    if (projectMonitoring case final value?) 'projectMonitoring': value.map((item) => item.toJson()).toList(),
-    if (projectOidcToken case final value?) 'projectOIDCToken': value.map((item) => item.toJson()).toList(),
-    if (projectPermissions case final value?) 'projectPermissions': value.map((item) => item.toJson()).toList(),
-    if (
-      projectProductionBranch case final value?
-    ) 'projectProductionBranch': value.map((item) => item.toJson()).toList(),
-    if (
-      projectProtectionBypass case final value?
-    ) 'projectProtectionBypass': value.map((item) => item.toJson()).toList(),
-    if (projectRollingRelease case final value?) 'projectRollingRelease': value.map((item) => item.toJson()).toList(),
-    if (projectRoutes case final value?) 'projectRoutes': value.map((item) => item.toJson()).toList(),
-    if (projectSetting case final value?) 'projectSetting': value.map((item) => item.toJson()).toList(),
-    if (projectSupportCase case final value?) 'projectSupportCase': value.map((item) => item.toJson()).toList(),
-    if (
-      projectSupportCaseComment case final value?
-    ) 'projectSupportCaseComment': value.map((item) => item.toJson()).toList(),
-    if (projectTier case final value?) 'projectTier': value.map((item) => item.toJson()).toList(),
-    if (projectTransfer case final value?) 'projectTransfer': value.map((item) => item.toJson()).toList(),
-    if (projectTransferIn case final value?) 'projectTransferIn': value.map((item) => item.toJson()).toList(),
-    if (projectTransferOut case final value?) 'projectTransferOut': value.map((item) => item.toJson()).toList(),
-    if (projectTransferRequest case final value?) 'projectTransferRequest': value.map((item) => item.toJson()).toList(),
-    if (projectUsage case final value?) 'projectUsage': value.map((item) => item.toJson()).toList(),
-    if (proTrialOnboarding case final value?) 'proTrialOnboarding': value.map((item) => item.toJson()).toList(),
-    if (rateLimit case final value?) 'rateLimit': value.map((item) => item.toJson()).toList(),
-    if (redis case final value?) 'redis': value.map((item) => item.toJson()).toList(),
-    if (redisStoreTokenSet case final value?) 'redisStoreTokenSet': value.map((item) => item.toJson()).toList(),
-    if (remoteCaching case final value?) 'remoteCaching': value.map((item) => item.toJson()).toList(),
-    if (repository case final value?) 'repository': value.map((item) => item.toJson()).toList(),
-    if (samlConfig case final value?) 'samlConfig': value.map((item) => item.toJson()).toList(),
-    if (schedule case final value?) 'schedule': value.map((item) => item.toJson()).toList(),
-    if (seawallConfig case final value?) 'seawallConfig': value.map((item) => item.toJson()).toList(),
-    if (secret case final value?) 'secret': value.map((item) => item.toJson()).toList(),
-    if (securityConfig case final value?) 'securityConfig': value.map((item) => item.toJson()).toList(),
-    if (
-      securityPlusConfiguration case final value?
-    ) 'securityPlusConfiguration': value.map((item) => item.toJson()).toList(),
-    if (
-      sensitiveEnvironmentVariablePolicy case final value?
-    ) 'sensitiveEnvironmentVariablePolicy': value.map((item) => item.toJson()).toList(),
-    if (setting case final value?) 'setting': value.map((item) => item.toJson()).toList(),
-    if (shareableLink case final value?) 'shareableLink': value.map((item) => item.toJson()).toList(),
-    if (shareableLinkStrict case final value?) 'shareableLinkStrict': value.map((item) => item.toJson()).toList(),
-    if (sharedEnvVarConnection case final value?) 'sharedEnvVarConnection': value.map((item) => item.toJson()).toList(),
-    if (sharedEnvVars case final value?) 'sharedEnvVars': value.map((item) => item.toJson()).toList(),
-    if (
-      sharedEnvVarsProduction case final value?
-    ) 'sharedEnvVarsProduction': value.map((item) => item.toJson()).toList(),
-    if (skewProtection case final value?) 'skewProtection': value.map((item) => item.toJson()).toList(),
-    if (space case final value?) 'space': value.map((item) => item.toJson()).toList(),
-    if (spaceRun case final value?) 'spaceRun': value.map((item) => item.toJson()).toList(),
-    if (storeIsLocked case final value?) 'storeIsLocked': value.map((item) => item.toJson()).toList(),
-    if (storeTokenSetSensitive case final value?) 'storeTokenSetSensitive': value.map((item) => item.toJson()).toList(),
-    if (storeTransfer case final value?) 'storeTransfer': value.map((item) => item.toJson()).toList(),
-    if (supportCase case final value?) 'supportCase': value.map((item) => item.toJson()).toList(),
-    if (supportCaseComment case final value?) 'supportCaseComment': value.map((item) => item.toJson()).toList(),
-    if (team case final value?) 'team': value.map((item) => item.toJson()).toList(),
-    if (teamAccessRequest case final value?) 'teamAccessRequest': value.map((item) => item.toJson()).toList(),
-    if (teamFellowMembership case final value?) 'teamFellowMembership': value.map((item) => item.toJson()).toList(),
-    if (teamGitExclusivity case final value?) 'teamGitExclusivity': value.map((item) => item.toJson()).toList(),
-    if (teamInvite case final value?) 'teamInvite': value.map((item) => item.toJson()).toList(),
-    if (teamInviteCode case final value?) 'teamInviteCode': value.map((item) => item.toJson()).toList(),
-    if (teamInviteLink case final value?) 'teamInviteLink': value.map((item) => item.toJson()).toList(),
-    if (teamJoin case final value?) 'teamJoin': value.map((item) => item.toJson()).toList(),
-    if (teamMemberMfaStatus case final value?) 'teamMemberMfaStatus': value.map((item) => item.toJson()).toList(),
-    if (teamMicrofrontends case final value?) 'teamMicrofrontends': value.map((item) => item.toJson()).toList(),
-    if (teamOwnMembership case final value?) 'teamOwnMembership': value.map((item) => item.toJson()).toList(),
-    if (
-      teamOwnMembershipDisconnectSaml case final value?
-    ) 'teamOwnMembershipDisconnectSAML': value.map((item) => item.toJson()).toList(),
-    if (teamSudo case final value?) 'teamSudo': value.map((item) => item.toJson()).toList(),
-    if (teamTokenInvalidation case final value?) 'teamTokenInvalidation': value.map((item) => item.toJson()).toList(),
-    if (token case final value?) 'token': value.map((item) => item.toJson()).toList(),
-    if (toolbarComment case final value?) 'toolbarComment': value.map((item) => item.toJson()).toList(),
-    if (trustedIps case final value?) 'trustedIps': value.map((item) => item.toJson()).toList(),
-    if (trustedSources case final value?) 'trustedSources': value.map((item) => item.toJson()).toList(),
-    if (usage case final value?) 'usage': value.map((item) => item.toJson()).toList(),
-    if (usageCycle case final value?) 'usageCycle': value.map((item) => item.toJson()).toList(),
-    if (user case final value?) 'user': value.map((item) => item.toJson()).toList(),
-    if (userConnection case final value?) 'userConnection': value.map((item) => item.toJson()).toList(),
-    if (userMfaConfiguration case final value?) 'userMfaConfiguration': value.map((item) => item.toJson()).toList(),
-    if (userPreference case final value?) 'userPreference': value.map((item) => item.toJson()).toList(),
-    if (userSudo case final value?) 'userSudo': value.map((item) => item.toJson()).toList(),
-    if (v0Chat case final value?) 'v0Chat': value.map((item) => item.toJson()).toList(),
-    if (vcrRepository case final value?) 'vcrRepository': value.map((item) => item.toJson()).toList(),
-    if (vercelAppInstallation case final value?) 'vercelAppInstallation': value.map((item) => item.toJson()).toList(),
-    if (
-      vercelAppInstallationRequest case final value?
-    ) 'vercelAppInstallationRequest': value.map((item) => item.toJson()).toList(),
-    if (vercelAuth case final value?) 'vercelAuth': value.map((item) => item.toJson()).toList(),
-    if (vercelRun case final value?) 'vercelRun': value.map((item) => item.toJson()).toList(),
-    if (vpcPeeringConnection case final value?) 'vpcPeeringConnection': value.map((item) => item.toJson()).toList(),
-    if (webAnalytics case final value?) 'webAnalytics': value.map((item) => item.toJson()).toList(),
-    if (webAnalyticsPlan case final value?) 'webAnalyticsPlan': value.map((item) => item.toJson()).toList(),
-    if (webAuthn case final value?) 'webAuthn': value.map((item) => item.toJson()).toList(),
-    if (webhook case final value?) 'webhook': value.map((item) => item.toJson()).toList(),
-    if (webhookEvent case final value?) 'webhook-event': value.map((item) => item.toJson()).toList(),
-    if (workflowRunData case final value?) 'workflowRunData': value.map((item) => item.toJson()).toList(),
-  };
+        if (accessGroup case final value?)
+          'accessGroup': value.map((item) => item.toJson()).toList(),
+        if (agent case final value?)
+          'agent': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayApiKey case final value?)
+          'aiGatewayApiKey': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayApiKeyBypassAll case final value?)
+          'aiGatewayApiKeyBypassAll':
+              value.map((item) => item.toJson()).toList(),
+        if (aiGatewayApiKeyOwnedBySelf case final value?)
+          'aiGatewayApiKeyOwnedBySelf':
+              value.map((item) => item.toJson()).toList(),
+        if (aiGatewayApiKeySpendAttribution case final value?)
+          'aiGatewayApiKeySpendAttribution':
+              value.map((item) => item.toJson()).toList(),
+        if (aiGatewayApiKeyZdrExemption case final value?)
+          'aiGatewayApiKeyZdrExemption':
+              value.map((item) => item.toJson()).toList(),
+        if (aiGatewayBudget case final value?)
+          'aiGatewayBudget': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayCredits case final value?)
+          'aiGatewayCredits': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayGuardrails case final value?)
+          'aiGatewayGuardrails': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayPrivateModels case final value?)
+          'aiGatewayPrivateModels': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayRules case final value?)
+          'aiGatewayRules': value.map((item) => item.toJson()).toList(),
+        if (aiGatewaySettings case final value?)
+          'aiGatewaySettings': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayTranscripts case final value?)
+          'aiGatewayTranscripts': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayTranscriptsSettings case final value?)
+          'aiGatewayTranscriptsSettings':
+              value.map((item) => item.toJson()).toList(),
+        if (aiGatewayUsage case final value?)
+          'aiGatewayUsage': value.map((item) => item.toJson()).toList(),
+        if (aiGatewayVirtualModelConfigs case final value?)
+          'aiGatewayVirtualModelConfigs':
+              value.map((item) => item.toJson()).toList(),
+        if (alertRules case final value?)
+          'alertRules': value.map((item) => item.toJson()).toList(),
+        if (alerts case final value?)
+          'alerts': value.map((item) => item.toJson()).toList(),
+        if (aliasGlobal case final value?)
+          'aliasGlobal': value.map((item) => item.toJson()).toList(),
+        if (aliasProject case final value?)
+          'aliasProject': value.map((item) => item.toJson()).toList(),
+        if (aliasProtectionBypass case final value?)
+          'aliasProtectionBypass': value.map((item) => item.toJson()).toList(),
+        if (analytics case final value?)
+          'analytics': value.map((item) => item.toJson()).toList(),
+        if (analyticsSampling case final value?)
+          'analyticsSampling': value.map((item) => item.toJson()).toList(),
+        if (analyticsUsage case final value?)
+          'analyticsUsage': value.map((item) => item.toJson()).toList(),
+        if (apiKey case final value?)
+          'apiKey': value.map((item) => item.toJson()).toList(),
+        if (apiKeyAiGateway case final value?)
+          'apiKeyAiGateway': value.map((item) => item.toJson()).toList(),
+        if (apiKeyOwnedBySelf case final value?)
+          'apiKeyOwnedBySelf': value.map((item) => item.toJson()).toList(),
+        if (auditLog case final value?)
+          'auditLog': value.map((item) => item.toJson()).toList(),
+        if (automation case final value?)
+          'automation': value.map((item) => item.toJson()).toList(),
+        if (billingAddress case final value?)
+          'billingAddress': value.map((item) => item.toJson()).toList(),
+        if (billingInformation case final value?)
+          'billingInformation': value.map((item) => item.toJson()).toList(),
+        if (billingInvoice case final value?)
+          'billingInvoice': value.map((item) => item.toJson()).toList(),
+        if (billingInvoiceEmailRecipient case final value?)
+          'billingInvoiceEmailRecipient':
+              value.map((item) => item.toJson()).toList(),
+        if (billingInvoiceLanguage case final value?)
+          'billingInvoiceLanguage': value.map((item) => item.toJson()).toList(),
+        if (billingPlan case final value?)
+          'billingPlan': value.map((item) => item.toJson()).toList(),
+        if (billingPurchaseOrder case final value?)
+          'billingPurchaseOrder': value.map((item) => item.toJson()).toList(),
+        if (billingRefund case final value?)
+          'billingRefund': value.map((item) => item.toJson()).toList(),
+        if (billingTaxId case final value?)
+          'billingTaxId': value.map((item) => item.toJson()).toList(),
+        if (blob case final value?)
+          'blob': value.map((item) => item.toJson()).toList(),
+        if (blobStoreTokenSet case final value?)
+          'blobStoreTokenSet': value.map((item) => item.toJson()).toList(),
+        if (budget case final value?)
+          'budget': value.map((item) => item.toJson()).toList(),
+        if (buildMachine case final value?)
+          'buildMachine': value.map((item) => item.toJson()).toList(),
+        if (buildMachineDefault case final value?)
+          'buildMachineDefault': value.map((item) => item.toJson()).toList(),
+        if (bulkRedirects case final value?)
+          'bulkRedirects': value.map((item) => item.toJson()).toList(),
+        if (cacheArtifact case final value?)
+          'cacheArtifact': value.map((item) => item.toJson()).toList(),
+        if (cacheArtifactUsageEvent case final value?)
+          'cacheArtifactUsageEvent':
+              value.map((item) => item.toJson()).toList(),
+        if (ciInvocations case final value?)
+          'ciInvocations': value.map((item) => item.toJson()).toList(),
+        if (ciLogs case final value?)
+          'ciLogs': value.map((item) => item.toJson()).toList(),
+        if (codeChecks case final value?)
+          'codeChecks': value.map((item) => item.toJson()).toList(),
+        if (codeOwners case final value?)
+          'codeOwners': value.map((item) => item.toJson()).toList(),
+        if (concurrentBuilds case final value?)
+          'concurrentBuilds': value.map((item) => item.toJson()).toList(),
+        if (connect case final value?)
+          'connect': value.map((item) => item.toJson()).toList(),
+        if (connectConfiguration case final value?)
+          'connectConfiguration': value.map((item) => item.toJson()).toList(),
+        if (connectConfigurationLink case final value?)
+          'connectConfigurationLink':
+              value.map((item) => item.toJson()).toList(),
+        if (connectLogs case final value?)
+          'connectLogs': value.map((item) => item.toJson()).toList(),
+        if (connexClient case final value?)
+          'connexClient': value.map((item) => item.toJson()).toList(),
+        if (connexClientProject case final value?)
+          'connexClientProject': value.map((item) => item.toJson()).toList(),
+        if (connexContact case final value?)
+          'connexContact': value.map((item) => item.toJson()).toList(),
+        if (connexInstallation case final value?)
+          'connexInstallation': value.map((item) => item.toJson()).toList(),
+        if (connexToken case final value?)
+          'connexToken': value.map((item) => item.toJson()).toList(),
+        if (cursorOriginInstallation case final value?)
+          'cursorOriginInstallation':
+              value.map((item) => item.toJson()).toList(),
+        if (dataCacheBillingSettings case final value?)
+          'dataCacheBillingSettings':
+              value.map((item) => item.toJson()).toList(),
+        if (dataCacheNamespace case final value?)
+          'dataCacheNamespace': value.map((item) => item.toJson()).toList(),
+        if (defaultDeploymentProtection case final value?)
+          'defaultDeploymentProtection':
+              value.map((item) => item.toJson()).toList(),
+        if (deployment case final value?)
+          'deployment': value.map((item) => item.toJson()).toList(),
+        if (deploymentBuildLogs case final value?)
+          'deploymentBuildLogs': value.map((item) => item.toJson()).toList(),
+        if (deploymentCheck case final value?)
+          'deploymentCheck': value.map((item) => item.toJson()).toList(),
+        if (deploymentCheckPreview case final value?)
+          'deploymentCheckPreview': value.map((item) => item.toJson()).toList(),
+        if (deploymentCheckReRunFromProductionBranch case final value?)
+          'deploymentCheckReRunFromProductionBranch':
+              value.map((item) => item.toJson()).toList(),
+        if (deploymentPolicy case final value?)
+          'deploymentPolicy': value.map((item) => item.toJson()).toList(),
+        if (deploymentPreview case final value?)
+          'deploymentPreview': value.map((item) => item.toJson()).toList(),
+        if (deploymentPrivate case final value?)
+          'deploymentPrivate': value.map((item) => item.toJson()).toList(),
+        if (deploymentProductionGit case final value?)
+          'deploymentProductionGit':
+              value.map((item) => item.toJson()).toList(),
+        if (deploymentPromote case final value?)
+          'deploymentPromote': value.map((item) => item.toJson()).toList(),
+        if (deploymentProtectionException case final value?)
+          'deploymentProtectionException':
+              value.map((item) => item.toJson()).toList(),
+        if (deploymentRollback case final value?)
+          'deploymentRollback': value.map((item) => item.toJson()).toList(),
+        if (deploymentV0 case final value?)
+          'deploymentV0': value.map((item) => item.toJson()).toList(),
+        if (domain case final value?)
+          'domain': value.map((item) => item.toJson()).toList(),
+        if (domainAcceptDelegation case final value?)
+          'domainAcceptDelegation': value.map((item) => item.toJson()).toList(),
+        if (domainAuthCodes case final value?)
+          'domainAuthCodes': value.map((item) => item.toJson()).toList(),
+        if (domainCertificate case final value?)
+          'domainCertificate': value.map((item) => item.toJson()).toList(),
+        if (domainCheckConfig case final value?)
+          'domainCheckConfig': value.map((item) => item.toJson()).toList(),
+        if (domainMove case final value?)
+          'domainMove': value.map((item) => item.toJson()).toList(),
+        if (domainPurchase case final value?)
+          'domainPurchase': value.map((item) => item.toJson()).toList(),
+        if (domainRecord case final value?)
+          'domainRecord': value.map((item) => item.toJson()).toList(),
+        if (domainTransferIn case final value?)
+          'domainTransferIn': value.map((item) => item.toJson()).toList(),
+        if (drain case final value?)
+          'drain': value.map((item) => item.toJson()).toList(),
+        if (edgeCacheNamespace case final value?)
+          'edgeCacheNamespace': value.map((item) => item.toJson()).toList(),
+        if (edgeConfig case final value?)
+          'edgeConfig': value.map((item) => item.toJson()).toList(),
+        if (edgeConfigItem case final value?)
+          'edgeConfigItem': value.map((item) => item.toJson()).toList(),
+        if (edgeConfigSchema case final value?)
+          'edgeConfigSchema': value.map((item) => item.toJson()).toList(),
+        if (edgeConfigToken case final value?)
+          'edgeConfigToken': value.map((item) => item.toJson()).toList(),
+        if (endpointVerification case final value?)
+          'endpointVerification': value.map((item) => item.toJson()).toList(),
+        if (environments case final value?)
+          'environments': value.map((item) => item.toJson()).toList(),
+        if (event case final value?)
+          'event': value.map((item) => item.toJson()).toList(),
+        if (fileUpload case final value?)
+          'fileUpload': value.map((item) => item.toJson()).toList(),
+        if (flagsExplorerSubscription case final value?)
+          'flagsExplorerSubscription':
+              value.map((item) => item.toJson()).toList(),
+        if (gitCredentialGrant case final value?)
+          'gitCredentialGrant': value.map((item) => item.toJson()).toList(),
+        if (gitRepository case final value?)
+          'gitRepository': value.map((item) => item.toJson()).toList(),
+        if (imageOptimizationNewPrice case final value?)
+          'imageOptimizationNewPrice':
+              value.map((item) => item.toJson()).toList(),
+        if (integration case final value?)
+          'integration': value.map((item) => item.toJson()).toList(),
+        if (integrationAccount case final value?)
+          'integrationAccount': value.map((item) => item.toJson()).toList(),
+        if (integrationConfiguration case final value?)
+          'integrationConfiguration':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationConfigurationProjects case final value?)
+          'integrationConfigurationProjects':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationConfigurationRole case final value?)
+          'integrationConfigurationRole':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationConfigurationTransfer case final value?)
+          'integrationConfigurationTransfer':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationDeploymentAction case final value?)
+          'integrationDeploymentAction':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationEvent case final value?)
+          'integrationEvent': value.map((item) => item.toJson()).toList(),
+        if (integrationLog case final value?)
+          'integrationLog': value.map((item) => item.toJson()).toList(),
+        if (integrationPullRequest case final value?)
+          'integrationPullRequest': value.map((item) => item.toJson()).toList(),
+        if (integrationResource case final value?)
+          'integrationResource': value.map((item) => item.toJson()).toList(),
+        if (integrationResourceData case final value?)
+          'integrationResourceData':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationResourceReplCommand case final value?)
+          'integrationResourceReplCommand':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationResourceSecrets case final value?)
+          'integrationResourceSecrets':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationSsoSession case final value?)
+          'integrationSSOSession': value.map((item) => item.toJson()).toList(),
+        if (integrationStoreTokenSet case final value?)
+          'integrationStoreTokenSet':
+              value.map((item) => item.toJson()).toList(),
+        if (integrationStrict case final value?)
+          'integrationStrict': value.map((item) => item.toJson()).toList(),
+        if (integrationVercelConfigurationOverride case final value?)
+          'integrationVercelConfigurationOverride':
+              value.map((item) => item.toJson()).toList(),
+        if (ipBlocking case final value?)
+          'ipBlocking': value.map((item) => item.toJson()).toList(),
+        if (job case final value?)
+          'job': value.map((item) => item.toJson()).toList(),
+        if (jobGlobal case final value?)
+          'jobGlobal': value.map((item) => item.toJson()).toList(),
+        if (kmsIssuer case final value?)
+          'kmsIssuer': value.map((item) => item.toJson()).toList(),
+        if (kmsProjectGrant case final value?)
+          'kmsProjectGrant': value.map((item) => item.toJson()).toList(),
+        if (logDrain case final value?)
+          'logDrain': value.map((item) => item.toJson()).toList(),
+        if (logs case final value?)
+          'logs': value.map((item) => item.toJson()).toList(),
+        if (logsPreset case final value?)
+          'logsPreset': value.map((item) => item.toJson()).toList(),
+        if (marketplaceBillingData case final value?)
+          'marketplaceBillingData': value.map((item) => item.toJson()).toList(),
+        if (marketplaceExperimentationEdgeConfigData case final value?)
+          'marketplaceExperimentationEdgeConfigData':
+              value.map((item) => item.toJson()).toList(),
+        if (marketplaceExperimentationItem case final value?)
+          'marketplaceExperimentationItem':
+              value.map((item) => item.toJson()).toList(),
+        if (marketplaceFlexCommit case final value?)
+          'marketplaceFlexCommit': value.map((item) => item.toJson()).toList(),
+        if (marketplaceInstallationMember case final value?)
+          'marketplaceInstallationMember':
+              value.map((item) => item.toJson()).toList(),
+        if (marketplaceInvoice case final value?)
+          'marketplaceInvoice': value.map((item) => item.toJson()).toList(),
+        if (marketplaceSettings case final value?)
+          'marketplaceSettings': value.map((item) => item.toJson()).toList(),
+        if (messageboard case final value?)
+          'messageboard': value.map((item) => item.toJson()).toList(),
+        if (messageboardSpace case final value?)
+          'messageboardSpace': value.map((item) => item.toJson()).toList(),
+        if (messageboardTask case final value?)
+          'messageboardTask': value.map((item) => item.toJson()).toList(),
+        if (monitoring case final value?)
+          'Monitoring': value.map((item) => item.toJson()).toList(),
+        if (monitoringAlert case final value?)
+          'monitoringAlert': value.map((item) => item.toJson()).toList(),
+        if (monitoringChart case final value?)
+          'monitoringChart': value.map((item) => item.toJson()).toList(),
+        if (monitoringQuery case final value?)
+          'monitoringQuery': value.map((item) => item.toJson()).toList(),
+        if (monitoringSettings case final value?)
+          'monitoringSettings': value.map((item) => item.toJson()).toList(),
+        if (notificationCustomerBudget case final value?)
+          'notificationCustomerBudget':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationDeploymentFailed case final value?)
+          'notificationDeploymentFailed':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationDomainConfiguration case final value?)
+          'notificationDomainConfiguration':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationDomainExpire case final value?)
+          'notificationDomainExpire':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationDomainMoved case final value?)
+          'notificationDomainMoved':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationDomainPurchase case final value?)
+          'notificationDomainPurchase':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationDomainRenewal case final value?)
+          'notificationDomainRenewal':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationDomainTransfer case final value?)
+          'notificationDomainTransfer':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationDomainUnverified case final value?)
+          'notificationDomainUnverified':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationMonitoringAlert case final value?)
+          'NotificationMonitoringAlert':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationPaymentFailed case final value?)
+          'notificationPaymentFailed':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationPreferences case final value?)
+          'notificationPreferences':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationStatementOfReasons case final value?)
+          'notificationStatementOfReasons':
+              value.map((item) => item.toJson()).toList(),
+        if (notificationUsageAlert case final value?)
+          'notificationUsageAlert': value.map((item) => item.toJson()).toList(),
+        if (oauth2Application case final value?)
+          'oauth2Application': value.map((item) => item.toJson()).toList(),
+        if (oauth2Connection case final value?)
+          'oauth2Connection': value.map((item) => item.toJson()).toList(),
+        if (observabilityConfiguration case final value?)
+          'observabilityConfiguration':
+              value.map((item) => item.toJson()).toList(),
+        if (observabilityData case final value?)
+          'observabilityData': value.map((item) => item.toJson()).toList(),
+        if (observabilityFunnel case final value?)
+          'observabilityFunnel': value.map((item) => item.toJson()).toList(),
+        if (observabilityNotebook case final value?)
+          'observabilityNotebook': value.map((item) => item.toJson()).toList(),
+        if (oidcFederationPolicy case final value?)
+          'oidcFederationPolicy': value.map((item) => item.toJson()).toList(),
+        if (onDemandBuild case final value?)
+          'onDemandBuild': value.map((item) => item.toJson()).toList(),
+        if (onDemandConcurrency case final value?)
+          'onDemandConcurrency': value.map((item) => item.toJson()).toList(),
+        if (openTelemetryEndpoint case final value?)
+          'openTelemetryEndpoint': value.map((item) => item.toJson()).toList(),
+        if (optionsAllowlist case final value?)
+          'optionsAllowlist': value.map((item) => item.toJson()).toList(),
+        if (organization case final value?)
+          'organization': value.map((item) => item.toJson()).toList(),
+        if (organizationDomain case final value?)
+          'organizationDomain': value.map((item) => item.toJson()).toList(),
+        if (organizationTeam case final value?)
+          'organizationTeam': value.map((item) => item.toJson()).toList(),
+        if (ownEvent case final value?)
+          'ownEvent': value.map((item) => item.toJson()).toList(),
+        if (pageIntegrity case final value?)
+          'pageIntegrity': value.map((item) => item.toJson()).toList(),
+        if (passwordProtection case final value?)
+          'passwordProtection': value.map((item) => item.toJson()).toList(),
+        if (passwordProtectionInvoiceItem case final value?)
+          'passwordProtectionInvoiceItem':
+              value.map((item) => item.toJson()).toList(),
+        if (paymentMethod case final value?)
+          'paymentMethod': value.map((item) => item.toJson()).toList(),
+        if (permissions case final value?)
+          'permissions': value.map((item) => item.toJson()).toList(),
+        if (postgres case final value?)
+          'postgres': value.map((item) => item.toJson()).toList(),
+        if (postgresStoreTokenSet case final value?)
+          'postgresStoreTokenSet': value.map((item) => item.toJson()).toList(),
+        if (previewDeploymentSuffix case final value?)
+          'previewDeploymentSuffix':
+              value.map((item) => item.toJson()).toList(),
+        if (privateCloudAccount case final value?)
+          'privateCloudAccount': value.map((item) => item.toJson()).toList(),
+        if (privateLinkEndpoint case final value?)
+          'privateLinkEndpoint': value.map((item) => item.toJson()).toList(),
+        if (productionAliasProtectionBypass case final value?)
+          'productionAliasProtectionBypass':
+              value.map((item) => item.toJson()).toList(),
+        if (productionShareableLink case final value?)
+          'productionShareableLink':
+              value.map((item) => item.toJson()).toList(),
+        if (project case final value?)
+          'project': value.map((item) => item.toJson()).toList(),
+        if (projectAccessGroup case final value?)
+          'projectAccessGroup': value.map((item) => item.toJson()).toList(),
+        if (projectAnalyticsSampling case final value?)
+          'projectAnalyticsSampling':
+              value.map((item) => item.toJson()).toList(),
+        if (projectAnalyticsUsage case final value?)
+          'projectAnalyticsUsage': value.map((item) => item.toJson()).toList(),
+        if (projectCheck case final value?)
+          'projectCheck': value.map((item) => item.toJson()).toList(),
+        if (projectCheckRun case final value?)
+          'projectCheckRun': value.map((item) => item.toJson()).toList(),
+        if (projectDeploymentExpiration case final value?)
+          'projectDeploymentExpiration':
+              value.map((item) => item.toJson()).toList(),
+        if (projectDeploymentHook case final value?)
+          'projectDeploymentHook': value.map((item) => item.toJson()).toList(),
+        if (projectDeploymentProtectionStrict case final value?)
+          'projectDeploymentProtectionStrict':
+              value.map((item) => item.toJson()).toList(),
+        if (projectDomain case final value?)
+          'projectDomain': value.map((item) => item.toJson()).toList(),
+        if (projectDomainCheckConfig case final value?)
+          'projectDomainCheckConfig':
+              value.map((item) => item.toJson()).toList(),
+        if (projectDomainMove case final value?)
+          'projectDomainMove': value.map((item) => item.toJson()).toList(),
+        if (projectDomainVerify case final value?)
+          'projectDomainVerify': value.map((item) => item.toJson()).toList(),
+        if (projectEnvVars case final value?)
+          'projectEnvVars': value.map((item) => item.toJson()).toList(),
+        if (projectEnvVarsProduction case final value?)
+          'projectEnvVarsProduction':
+              value.map((item) => item.toJson()).toList(),
+        if (projectEnvVarsUnownedByIntegration case final value?)
+          'projectEnvVarsUnownedByIntegration':
+              value.map((item) => item.toJson()).toList(),
+        if (projectEvent case final value?)
+          'projectEvent': value.map((item) => item.toJson()).toList(),
+        if (projectFlags case final value?)
+          'projectFlags': value.map((item) => item.toJson()).toList(),
+        if (projectFlagsProduction case final value?)
+          'projectFlagsProduction': value.map((item) => item.toJson()).toList(),
+        if (projectFlagsSdkKey case final value?)
+          'projectFlagsSdkKey': value.map((item) => item.toJson()).toList(),
+        if (projectFromV0 case final value?)
+          'projectFromV0': value.map((item) => item.toJson()).toList(),
+        if (projectId case final value?)
+          'projectId': value.map((item) => item.toJson()).toList(),
+        if (projectIntegrationConfiguration case final value?)
+          'projectIntegrationConfiguration':
+              value.map((item) => item.toJson()).toList(),
+        if (projectLink case final value?)
+          'projectLink': value.map((item) => item.toJson()).toList(),
+        if (projectMember case final value?)
+          'projectMember': value.map((item) => item.toJson()).toList(),
+        if (projectMonitoring case final value?)
+          'projectMonitoring': value.map((item) => item.toJson()).toList(),
+        if (projectOidcToken case final value?)
+          'projectOIDCToken': value.map((item) => item.toJson()).toList(),
+        if (projectPermissions case final value?)
+          'projectPermissions': value.map((item) => item.toJson()).toList(),
+        if (projectProductionBranch case final value?)
+          'projectProductionBranch':
+              value.map((item) => item.toJson()).toList(),
+        if (projectProtectionBypass case final value?)
+          'projectProtectionBypass':
+              value.map((item) => item.toJson()).toList(),
+        if (projectRollingRelease case final value?)
+          'projectRollingRelease': value.map((item) => item.toJson()).toList(),
+        if (projectRoutes case final value?)
+          'projectRoutes': value.map((item) => item.toJson()).toList(),
+        if (projectSetting case final value?)
+          'projectSetting': value.map((item) => item.toJson()).toList(),
+        if (projectSupportCase case final value?)
+          'projectSupportCase': value.map((item) => item.toJson()).toList(),
+        if (projectSupportCaseComment case final value?)
+          'projectSupportCaseComment':
+              value.map((item) => item.toJson()).toList(),
+        if (projectTier case final value?)
+          'projectTier': value.map((item) => item.toJson()).toList(),
+        if (projectTransfer case final value?)
+          'projectTransfer': value.map((item) => item.toJson()).toList(),
+        if (projectTransferIn case final value?)
+          'projectTransferIn': value.map((item) => item.toJson()).toList(),
+        if (projectTransferOut case final value?)
+          'projectTransferOut': value.map((item) => item.toJson()).toList(),
+        if (projectTransferRequest case final value?)
+          'projectTransferRequest': value.map((item) => item.toJson()).toList(),
+        if (projectUsage case final value?)
+          'projectUsage': value.map((item) => item.toJson()).toList(),
+        if (proTrialOnboarding case final value?)
+          'proTrialOnboarding': value.map((item) => item.toJson()).toList(),
+        if (rateLimit case final value?)
+          'rateLimit': value.map((item) => item.toJson()).toList(),
+        if (redis case final value?)
+          'redis': value.map((item) => item.toJson()).toList(),
+        if (redisStoreTokenSet case final value?)
+          'redisStoreTokenSet': value.map((item) => item.toJson()).toList(),
+        if (remoteCaching case final value?)
+          'remoteCaching': value.map((item) => item.toJson()).toList(),
+        if (repository case final value?)
+          'repository': value.map((item) => item.toJson()).toList(),
+        if (samlConfig case final value?)
+          'samlConfig': value.map((item) => item.toJson()).toList(),
+        if (schedule case final value?)
+          'schedule': value.map((item) => item.toJson()).toList(),
+        if (seawallConfig case final value?)
+          'seawallConfig': value.map((item) => item.toJson()).toList(),
+        if (secret case final value?)
+          'secret': value.map((item) => item.toJson()).toList(),
+        if (securityConfig case final value?)
+          'securityConfig': value.map((item) => item.toJson()).toList(),
+        if (securityPlusConfiguration case final value?)
+          'securityPlusConfiguration':
+              value.map((item) => item.toJson()).toList(),
+        if (sensitiveEnvironmentVariablePolicy case final value?)
+          'sensitiveEnvironmentVariablePolicy':
+              value.map((item) => item.toJson()).toList(),
+        if (setting case final value?)
+          'setting': value.map((item) => item.toJson()).toList(),
+        if (shareableLink case final value?)
+          'shareableLink': value.map((item) => item.toJson()).toList(),
+        if (shareableLinkStrict case final value?)
+          'shareableLinkStrict': value.map((item) => item.toJson()).toList(),
+        if (sharedEnvVarConnection case final value?)
+          'sharedEnvVarConnection': value.map((item) => item.toJson()).toList(),
+        if (sharedEnvVars case final value?)
+          'sharedEnvVars': value.map((item) => item.toJson()).toList(),
+        if (sharedEnvVarsProduction case final value?)
+          'sharedEnvVarsProduction':
+              value.map((item) => item.toJson()).toList(),
+        if (skewProtection case final value?)
+          'skewProtection': value.map((item) => item.toJson()).toList(),
+        if (space case final value?)
+          'space': value.map((item) => item.toJson()).toList(),
+        if (spaceRun case final value?)
+          'spaceRun': value.map((item) => item.toJson()).toList(),
+        if (storeIsLocked case final value?)
+          'storeIsLocked': value.map((item) => item.toJson()).toList(),
+        if (storeTokenSetSensitive case final value?)
+          'storeTokenSetSensitive': value.map((item) => item.toJson()).toList(),
+        if (storeTransfer case final value?)
+          'storeTransfer': value.map((item) => item.toJson()).toList(),
+        if (supportCase case final value?)
+          'supportCase': value.map((item) => item.toJson()).toList(),
+        if (supportCaseComment case final value?)
+          'supportCaseComment': value.map((item) => item.toJson()).toList(),
+        if (team case final value?)
+          'team': value.map((item) => item.toJson()).toList(),
+        if (teamAccessRequest case final value?)
+          'teamAccessRequest': value.map((item) => item.toJson()).toList(),
+        if (teamFellowMembership case final value?)
+          'teamFellowMembership': value.map((item) => item.toJson()).toList(),
+        if (teamGitExclusivity case final value?)
+          'teamGitExclusivity': value.map((item) => item.toJson()).toList(),
+        if (teamInvite case final value?)
+          'teamInvite': value.map((item) => item.toJson()).toList(),
+        if (teamInviteCode case final value?)
+          'teamInviteCode': value.map((item) => item.toJson()).toList(),
+        if (teamInviteLink case final value?)
+          'teamInviteLink': value.map((item) => item.toJson()).toList(),
+        if (teamJoin case final value?)
+          'teamJoin': value.map((item) => item.toJson()).toList(),
+        if (teamMemberMfaStatus case final value?)
+          'teamMemberMfaStatus': value.map((item) => item.toJson()).toList(),
+        if (teamMicrofrontends case final value?)
+          'teamMicrofrontends': value.map((item) => item.toJson()).toList(),
+        if (teamOwnMembership case final value?)
+          'teamOwnMembership': value.map((item) => item.toJson()).toList(),
+        if (teamOwnMembershipDisconnectSaml case final value?)
+          'teamOwnMembershipDisconnectSAML':
+              value.map((item) => item.toJson()).toList(),
+        if (teamSudo case final value?)
+          'teamSudo': value.map((item) => item.toJson()).toList(),
+        if (teamTokenInvalidation case final value?)
+          'teamTokenInvalidation': value.map((item) => item.toJson()).toList(),
+        if (token case final value?)
+          'token': value.map((item) => item.toJson()).toList(),
+        if (toolbarComment case final value?)
+          'toolbarComment': value.map((item) => item.toJson()).toList(),
+        if (trustedIps case final value?)
+          'trustedIps': value.map((item) => item.toJson()).toList(),
+        if (trustedSources case final value?)
+          'trustedSources': value.map((item) => item.toJson()).toList(),
+        if (usage case final value?)
+          'usage': value.map((item) => item.toJson()).toList(),
+        if (usageCycle case final value?)
+          'usageCycle': value.map((item) => item.toJson()).toList(),
+        if (user case final value?)
+          'user': value.map((item) => item.toJson()).toList(),
+        if (userConnection case final value?)
+          'userConnection': value.map((item) => item.toJson()).toList(),
+        if (userMfaConfiguration case final value?)
+          'userMfaConfiguration': value.map((item) => item.toJson()).toList(),
+        if (userPreference case final value?)
+          'userPreference': value.map((item) => item.toJson()).toList(),
+        if (userSudo case final value?)
+          'userSudo': value.map((item) => item.toJson()).toList(),
+        if (v0Chat case final value?)
+          'v0Chat': value.map((item) => item.toJson()).toList(),
+        if (vcrRepository case final value?)
+          'vcrRepository': value.map((item) => item.toJson()).toList(),
+        if (vercelAppInstallation case final value?)
+          'vercelAppInstallation': value.map((item) => item.toJson()).toList(),
+        if (vercelAppInstallationRequest case final value?)
+          'vercelAppInstallationRequest':
+              value.map((item) => item.toJson()).toList(),
+        if (vercelAuth case final value?)
+          'vercelAuth': value.map((item) => item.toJson()).toList(),
+        if (vercelRun case final value?)
+          'vercelRun': value.map((item) => item.toJson()).toList(),
+        if (vpcPeeringConnection case final value?)
+          'vpcPeeringConnection': value.map((item) => item.toJson()).toList(),
+        if (webAnalytics case final value?)
+          'webAnalytics': value.map((item) => item.toJson()).toList(),
+        if (webAnalyticsPlan case final value?)
+          'webAnalyticsPlan': value.map((item) => item.toJson()).toList(),
+        if (webAuthn case final value?)
+          'webAuthn': value.map((item) => item.toJson()).toList(),
+        if (webhook case final value?)
+          'webhook': value.map((item) => item.toJson()).toList(),
+        if (webhookEvent case final value?)
+          'webhook-event': value.map((item) => item.toJson()).toList(),
+        if (workflowRunData case final value?)
+          'workflowRunData': value.map((item) => item.toJson()).toList(),
+      };
 }

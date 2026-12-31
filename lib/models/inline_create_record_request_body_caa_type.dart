@@ -10,14 +10,17 @@ enum CreateRecordRequestBodyCaaType {
 
   static CreateRecordRequestBodyCaaType fromJson(String value) {
     switch (value) {
-      case 'CAA': return CreateRecordRequestBodyCaaType.caa;
-      default: throw ArgumentError('Unknown CreateRecordRequestBodyCaaType: $value');
+      case 'CAA':
+        return CreateRecordRequestBodyCaaType.caa;
+      default:
+        throw ArgumentError('Unknown CreateRecordRequestBodyCaaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateRecordRequestBodyCaaType.caa: return 'CAA';
+      case CreateRecordRequestBodyCaaType.caa:
+        return 'CAA';
     }
   }
 
@@ -31,14 +34,17 @@ enum CreateRecordRequestBodyCnameType {
 
   static CreateRecordRequestBodyCnameType fromJson(String value) {
     switch (value) {
-      case 'CNAME': return CreateRecordRequestBodyCnameType.cname;
-      default: throw ArgumentError('Unknown CreateRecordRequestBodyCnameType: $value');
+      case 'CNAME':
+        return CreateRecordRequestBodyCnameType.cname;
+      default:
+        throw ArgumentError('Unknown CreateRecordRequestBodyCnameType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateRecordRequestBodyCnameType.cname: return 'CNAME';
+      case CreateRecordRequestBodyCnameType.cname:
+        return 'CNAME';
     }
   }
 
@@ -52,14 +58,17 @@ enum CreateRecordRequestBodyMxType {
 
   static CreateRecordRequestBodyMxType fromJson(String value) {
     switch (value) {
-      case 'MX': return CreateRecordRequestBodyMxType.mx;
-      default: throw ArgumentError('Unknown CreateRecordRequestBodyMxType: $value');
+      case 'MX':
+        return CreateRecordRequestBodyMxType.mx;
+      default:
+        throw ArgumentError('Unknown CreateRecordRequestBodyMxType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateRecordRequestBodyMxType.mx: return 'MX';
+      case CreateRecordRequestBodyMxType.mx:
+        return 'MX';
     }
   }
 
@@ -73,14 +82,17 @@ enum CreateRecordRequestBodySrvType {
 
   static CreateRecordRequestBodySrvType fromJson(String value) {
     switch (value) {
-      case 'SRV': return CreateRecordRequestBodySrvType.srv;
-      default: throw ArgumentError('Unknown CreateRecordRequestBodySrvType: $value');
+      case 'SRV':
+        return CreateRecordRequestBodySrvType.srv;
+      default:
+        throw ArgumentError('Unknown CreateRecordRequestBodySrvType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateRecordRequestBodySrvType.srv: return 'SRV';
+      case CreateRecordRequestBodySrvType.srv:
+        return 'SRV';
     }
   }
 
@@ -94,14 +106,17 @@ enum CreateRecordRequestBodyTxtType {
 
   static CreateRecordRequestBodyTxtType fromJson(String value) {
     switch (value) {
-      case 'TXT': return CreateRecordRequestBodyTxtType.txt;
-      default: throw ArgumentError('Unknown CreateRecordRequestBodyTxtType: $value');
+      case 'TXT':
+        return CreateRecordRequestBodyTxtType.txt;
+      default:
+        throw ArgumentError('Unknown CreateRecordRequestBodyTxtType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateRecordRequestBodyTxtType.txt: return 'TXT';
+      case CreateRecordRequestBodyTxtType.txt:
+        return 'TXT';
     }
   }
 
@@ -115,14 +130,17 @@ enum CreateRecordRequestBodyNsType {
 
   static CreateRecordRequestBodyNsType fromJson(String value) {
     switch (value) {
-      case 'NS': return CreateRecordRequestBodyNsType.ns;
-      default: throw ArgumentError('Unknown CreateRecordRequestBodyNsType: $value');
+      case 'NS':
+        return CreateRecordRequestBodyNsType.ns;
+      default:
+        throw ArgumentError('Unknown CreateRecordRequestBodyNsType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateRecordRequestBodyNsType.ns: return 'NS';
+      case CreateRecordRequestBodyNsType.ns:
+        return 'NS';
     }
   }
 
@@ -136,14 +154,17 @@ enum CreateRecordRequestBodyHttpsType {
 
   static CreateRecordRequestBodyHttpsType fromJson(String value) {
     switch (value) {
-      case 'HTTPS': return CreateRecordRequestBodyHttpsType.https;
-      default: throw ArgumentError('Unknown CreateRecordRequestBodyHttpsType: $value');
+      case 'HTTPS':
+        return CreateRecordRequestBodyHttpsType.https;
+      default:
+        throw ArgumentError('Unknown CreateRecordRequestBodyHttpsType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateRecordRequestBodyHttpsType.https: return 'HTTPS';
+      case CreateRecordRequestBodyHttpsType.https:
+        return 'HTTPS';
     }
   }
 
@@ -153,12 +174,12 @@ enum CreateRecordRequestBodyHttpsType {
 
 /// The type of record, it could be one of the valid DNS records.
 final class CreateRecordRequestBodyType {
-
   final String value;
 
   const CreateRecordRequestBodyType._(this.value);
 
-  factory CreateRecordRequestBodyType.fromJson(String value) => CreateRecordRequestBodyType._(value);
+  factory CreateRecordRequestBodyType.fromJson(String value) =>
+      CreateRecordRequestBodyType._(value);
 
   static const a = CreateRecordRequestBodyType._('A');
   static const aaaa = CreateRecordRequestBodyType._('AAAA');
@@ -173,113 +194,140 @@ final class CreateRecordRequestBodyType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateRecordRequestBodyType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateRecordRequestBodyType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the log drain was created by an integration or by a user
 final class GetIntegrationLogDrainsResponseItemCreatedFrom {
-
   final String value;
 
   const GetIntegrationLogDrainsResponseItemCreatedFrom._(this.value);
 
-  factory GetIntegrationLogDrainsResponseItemCreatedFrom.fromJson(String value) =>
-    GetIntegrationLogDrainsResponseItemCreatedFrom._(value);
+  factory GetIntegrationLogDrainsResponseItemCreatedFrom.fromJson(
+          String value) =>
+      GetIntegrationLogDrainsResponseItemCreatedFrom._(value);
 
-  static const integration = GetIntegrationLogDrainsResponseItemCreatedFrom._('integration');
-  static const selfServed = GetIntegrationLogDrainsResponseItemCreatedFrom._('self-served');
+  static const integration =
+      GetIntegrationLogDrainsResponseItemCreatedFrom._('integration');
+  static const selfServed =
+      GetIntegrationLogDrainsResponseItemCreatedFrom._('self-served');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetIntegrationLogDrainsResponseItemCreatedFrom && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetIntegrationLogDrainsResponseItemCreatedFrom &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The delivery log format
 final class GetIntegrationLogDrainsResponseItemDeliveryFormat {
-
   final String value;
 
   const GetIntegrationLogDrainsResponseItemDeliveryFormat._(this.value);
 
-  factory GetIntegrationLogDrainsResponseItemDeliveryFormat.fromJson(String value) =>
-    GetIntegrationLogDrainsResponseItemDeliveryFormat._(value);
+  factory GetIntegrationLogDrainsResponseItemDeliveryFormat.fromJson(
+          String value) =>
+      GetIntegrationLogDrainsResponseItemDeliveryFormat._(value);
 
-  static const json = GetIntegrationLogDrainsResponseItemDeliveryFormat._('json');
-  static const ndjson = GetIntegrationLogDrainsResponseItemDeliveryFormat._('ndjson');
-  static const protobuf = GetIntegrationLogDrainsResponseItemDeliveryFormat._('protobuf');
+  static const json =
+      GetIntegrationLogDrainsResponseItemDeliveryFormat._('json');
+  static const ndjson =
+      GetIntegrationLogDrainsResponseItemDeliveryFormat._('ndjson');
+  static const protobuf =
+      GetIntegrationLogDrainsResponseItemDeliveryFormat._('protobuf');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetIntegrationLogDrainsResponseItemDeliveryFormat && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetIntegrationLogDrainsResponseItemDeliveryFormat &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The environment of log drain
 final class GetIntegrationLogDrainsResponseItemEnvironmentsItem {
-
   final String value;
 
   const GetIntegrationLogDrainsResponseItemEnvironmentsItem._(this.value);
 
-  factory GetIntegrationLogDrainsResponseItemEnvironmentsItem.fromJson(String value) =>
-    GetIntegrationLogDrainsResponseItemEnvironmentsItem._(value);
+  factory GetIntegrationLogDrainsResponseItemEnvironmentsItem.fromJson(
+          String value) =>
+      GetIntegrationLogDrainsResponseItemEnvironmentsItem._(value);
 
-  static const preview = GetIntegrationLogDrainsResponseItemEnvironmentsItem._('preview');
-  static const production = GetIntegrationLogDrainsResponseItemEnvironmentsItem._('production');
+  static const preview =
+      GetIntegrationLogDrainsResponseItemEnvironmentsItem._('preview');
+  static const production =
+      GetIntegrationLogDrainsResponseItemEnvironmentsItem._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetIntegrationLogDrainsResponseItemEnvironmentsItem && other.value == value;
+      other is GetIntegrationLogDrainsResponseItemEnvironmentsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The sources from which logs are currently being delivered to this log drain.
 final class GetIntegrationLogDrainsResponseItemSourcesItem {
-
   final String value;
 
   const GetIntegrationLogDrainsResponseItemSourcesItem._(this.value);
 
-  factory GetIntegrationLogDrainsResponseItemSourcesItem.fromJson(String value) =>
-    GetIntegrationLogDrainsResponseItemSourcesItem._(value);
+  factory GetIntegrationLogDrainsResponseItemSourcesItem.fromJson(
+          String value) =>
+      GetIntegrationLogDrainsResponseItemSourcesItem._(value);
 
-  static const build = GetIntegrationLogDrainsResponseItemSourcesItem._('build');
+  static const build =
+      GetIntegrationLogDrainsResponseItemSourcesItem._('build');
   static const edge = GetIntegrationLogDrainsResponseItemSourcesItem._('edge');
-  static const external_ = GetIntegrationLogDrainsResponseItemSourcesItem._('external');
-  static const firewall = GetIntegrationLogDrainsResponseItemSourcesItem._('firewall');
-  static const lambda = GetIntegrationLogDrainsResponseItemSourcesItem._('lambda');
-  static const redirect = GetIntegrationLogDrainsResponseItemSourcesItem._('redirect');
-  static const static_ = GetIntegrationLogDrainsResponseItemSourcesItem._('static');
+  static const external_ =
+      GetIntegrationLogDrainsResponseItemSourcesItem._('external');
+  static const firewall =
+      GetIntegrationLogDrainsResponseItemSourcesItem._('firewall');
+  static const lambda =
+      GetIntegrationLogDrainsResponseItemSourcesItem._('lambda');
+  static const redirect =
+      GetIntegrationLogDrainsResponseItemSourcesItem._('redirect');
+  static const static_ =
+      GetIntegrationLogDrainsResponseItemSourcesItem._('static');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetIntegrationLogDrainsResponseItemSourcesItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetIntegrationLogDrainsResponseItemSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

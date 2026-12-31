@@ -8,84 +8,110 @@ part of 'user.dart';
 class UserEventPayloadWithUid implements SdkJsonModel {
   /// Required API value serialized in the `name` wire field.
   final UserEventPayloadWithUidName name;
+
   /// Required `string` value serialized in the `uid` wire field.
   final String uid;
 
   const UserEventPayloadWithUid({required this.name, required this.uid});
 
-  UserEventPayloadWithUid Function({UserEventPayloadWithUidName name, String uid}) get copyWith => _copyWith;
+  UserEventPayloadWithUid Function(
+      {UserEventPayloadWithUidName name, String uid}) get copyWith => _copyWith;
 
   UserEventPayloadWithUid _copyWith({
     Object? name = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
-  }) => UserEventPayloadWithUid(
-    name: identical(name, sdkOmittedValue) ? this.name : name as UserEventPayloadWithUidName,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-  );
+  }) =>
+      UserEventPayloadWithUid(
+        name: identical(name, sdkOmittedValue)
+            ? this.name
+            : name as UserEventPayloadWithUidName,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+      );
 
-  factory UserEventPayloadWithUid.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithUid(
-    name: sdkRequired<UserEventPayloadWithUidName>(
-      json['name'] != null ? UserEventPayloadWithUidName.fromJson(json['name']) : null,
-      'name',
-    ),
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-  ), json);
+  factory UserEventPayloadWithUid.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithUid(
+            name: sdkRequired<UserEventPayloadWithUidName>(
+              json['name'] != null
+                  ? UserEventPayloadWithUidName.fromJson(json['name'])
+                  : null,
+              'name',
+            ),
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name.toJson(),
-    'uid': uid,
-  };
+        'name': name.toJson(),
+        'uid': uid,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOldNameAndUid implements SdkJsonModel {
   /// Required `string` value serialized in the `newName` wire field.
   final String newName;
+
   /// Required `string` value serialized in the `oldName` wire field.
   final String oldName;
+
   /// Optional `string` value serialized in the `uid` wire field.
   final String? uid;
 
-  const UserEventPayloadWithOldNameAndUid({required this.newName, required this.oldName, this.uid});
+  const UserEventPayloadWithOldNameAndUid(
+      {required this.newName, required this.oldName, this.uid});
 
-  UserEventPayloadWithOldNameAndUid Function({String newName, String oldName, String? uid}) get copyWith => _copyWith;
+  UserEventPayloadWithOldNameAndUid Function(
+      {String newName, String oldName, String? uid}) get copyWith => _copyWith;
 
   UserEventPayloadWithOldNameAndUid _copyWith({
     Object? newName = sdkOmittedValue,
     Object? oldName = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
-  }) => UserEventPayloadWithOldNameAndUid(
-    newName: identical(newName, sdkOmittedValue) ? this.newName : newName as String,
-    oldName: identical(oldName, sdkOmittedValue) ? this.oldName : oldName as String,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-  );
+  }) =>
+      UserEventPayloadWithOldNameAndUid(
+        newName: identical(newName, sdkOmittedValue)
+            ? this.newName
+            : newName as String,
+        oldName: identical(oldName, sdkOmittedValue)
+            ? this.oldName
+            : oldName as String,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+      );
 
-  factory UserEventPayloadWithOldNameAndUid.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOldNameAndUid(
-    newName: sdkRequired<String>(json['newName'] as String?, 'newName'),
-    oldName: sdkRequired<String>(json['oldName'] as String?, 'oldName'),
-    uid: json['uid'] as String?,
-  ), json);
+  factory UserEventPayloadWithOldNameAndUid.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOldNameAndUid(
+            newName: sdkRequired<String>(json['newName'] as String?, 'newName'),
+            oldName: sdkRequired<String>(json['oldName'] as String?, 'oldName'),
+            uid: json['uid'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'newName': newName,
-    'oldName': oldName,
-    if (uid case final value?) 'uid': value,
-  };
+        'newName': newName,
+        'oldName': oldName,
+        if (uid case final value?) 'uid': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithFirstEnabledAt implements SdkJsonModel {
   /// Required enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadWithFirstEnabledAtEnabled enabled;
+
   /// Optional `number` value serialized in the `firstEnabledAt` wire field.
   final double? firstEnabledAt;
+
   /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
+
   /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
+
   /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
 
@@ -111,34 +137,52 @@ class UserEventPayloadWithFirstEnabledAt implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UserEventPayloadWithFirstEnabledAt(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as UserEventPayloadWithFirstEnabledAtEnabled,
-    firstEnabledAt: identical(firstEnabledAt, sdkOmittedValue) ? this.firstEnabledAt : firstEnabledAt as double?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UserEventPayloadWithFirstEnabledAt(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as UserEventPayloadWithFirstEnabledAtEnabled,
+        firstEnabledAt: identical(firstEnabledAt, sdkOmittedValue)
+            ? this.firstEnabledAt
+            : firstEnabledAt as double?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UserEventPayloadWithFirstEnabledAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithFirstEnabledAt(
-    enabled: sdkRequired<UserEventPayloadWithFirstEnabledAtEnabled>(
-      json['enabled'] != null ? UserEventPayloadWithFirstEnabledAtEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    firstEnabledAt: (json['firstEnabledAt'] as num?)?.toDouble(),
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UserEventPayloadWithFirstEnabledAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithFirstEnabledAt(
+            enabled: sdkRequired<UserEventPayloadWithFirstEnabledAtEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithFirstEnabledAtEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            firstEnabledAt: (json['firstEnabledAt'] as num?)?.toDouble(),
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    if (firstEnabledAt case final value?) 'firstEnabledAt': value,
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    'updatedAt': updatedAt,
-  };
+        'enabled': enabled.toJson(),
+        if (firstEnabledAt case final value?) 'firstEnabledAt': value,
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        'updatedAt': updatedAt,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -150,61 +194,78 @@ class UserEventPayloadWithBio implements SdkJsonModel {
 
   UserEventPayloadWithBio Function({String bio}) get copyWith => _copyWith;
 
-  UserEventPayloadWithBio _copyWith({Object? bio = sdkOmittedValue}) => UserEventPayloadWithBio(
-    bio: identical(bio, sdkOmittedValue) ? this.bio : bio as String,
-  );
+  UserEventPayloadWithBio _copyWith({Object? bio = sdkOmittedValue}) =>
+      UserEventPayloadWithBio(
+        bio: identical(bio, sdkOmittedValue) ? this.bio : bio as String,
+      );
 
-  factory UserEventPayloadWithBio.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithBio(
-    bio: sdkRequired<String>(json['bio'] as String?, 'bio'),
-  ), json);
+  factory UserEventPayloadWithBio.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBio(
+            bio: sdkRequired<String>(json['bio'] as String?, 'bio'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bio': bio,
-  };
+        'bio': bio,
+      };
 }
 
 class UserEventPayloadWithMaxScalingRulesValue implements SdkJsonModel {
   final double max;
   final double min;
 
-  const UserEventPayloadWithMaxScalingRulesValue({required this.max, required this.min});
+  const UserEventPayloadWithMaxScalingRulesValue(
+      {required this.max, required this.min});
 
-  UserEventPayloadWithMaxScalingRulesValue Function({double max, double min}) get copyWith => _copyWith;
+  UserEventPayloadWithMaxScalingRulesValue Function({double max, double min})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithMaxScalingRulesValue _copyWith({
     Object? max = sdkOmittedValue,
     Object? min = sdkOmittedValue,
-  }) => UserEventPayloadWithMaxScalingRulesValue(
-    max: identical(max, sdkOmittedValue) ? this.max : max as double,
-    min: identical(min, sdkOmittedValue) ? this.min : min as double,
-  );
+  }) =>
+      UserEventPayloadWithMaxScalingRulesValue(
+        max: identical(max, sdkOmittedValue) ? this.max : max as double,
+        min: identical(min, sdkOmittedValue) ? this.min : min as double,
+      );
 
-  factory UserEventPayloadWithMaxScalingRulesValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMaxScalingRulesValue(
-    max: sdkRequired<double>((json['max'] as num?)?.toDouble(), 'max'),
-    min: sdkRequired<double>((json['min'] as num?)?.toDouble(), 'min'),
-  ), json);
+  factory UserEventPayloadWithMaxScalingRulesValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMaxScalingRulesValue(
+            max: sdkRequired<double>((json['max'] as num?)?.toDouble(), 'max'),
+            min: sdkRequired<double>((json['min'] as num?)?.toDouble(), 'min'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'max': max,
-    'min': min,
-  };
+        'max': max,
+        'min': min,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithMax implements SdkJsonModel {
   /// Required `number` value serialized in the `max` wire field.
   final double max;
+
   /// Required `number` value serialized in the `min` wire field.
   final double min;
+
   /// Required object value serialized in the `scalingRules` wire field.
   final Map<String, UserEventPayloadWithMaxScalingRulesValue> scalingRules;
+
   /// Required `string` value serialized in the `url` wire field.
   final String url;
 
-  const UserEventPayloadWithMax({required this.max, required this.min, required this.scalingRules, required this.url});
+  const UserEventPayloadWithMax(
+      {required this.max,
+      required this.min,
+      required this.scalingRules,
+      required this.url});
 
   UserEventPayloadWithMax Function({
     double max,
@@ -218,157 +279,202 @@ class UserEventPayloadWithMax implements SdkJsonModel {
     Object? min = sdkOmittedValue,
     Object? scalingRules = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithMax(
-    max: identical(max, sdkOmittedValue) ? this.max : max as double,
-    min: identical(min, sdkOmittedValue) ? this.min : min as double,
-    scalingRules: identical(
-      scalingRules,
-      sdkOmittedValue,
-    ) ? this.scalingRules : scalingRules as Map<String, UserEventPayloadWithMaxScalingRulesValue>,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadWithMax(
+        max: identical(max, sdkOmittedValue) ? this.max : max as double,
+        min: identical(min, sdkOmittedValue) ? this.min : min as double,
+        scalingRules: identical(
+          scalingRules,
+          sdkOmittedValue,
+        )
+            ? this.scalingRules
+            : scalingRules
+                as Map<String, UserEventPayloadWithMaxScalingRulesValue>,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory UserEventPayloadWithMax.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithMax(
-    max: sdkRequired<double>((json['max'] as num?)?.toDouble(), 'max'),
-    min: sdkRequired<double>((json['min'] as num?)?.toDouble(), 'min'),
-    scalingRules: sdkRequired<Map<String, UserEventPayloadWithMaxScalingRulesValue>>(
-      json['scalingRules'] == null ? null : Map<String, dynamic>.from(json['scalingRules'] as Map).map(
-        (key, value) => MapEntry(key, UserEventPayloadWithMaxScalingRulesValue.fromJson(value as Map<String, dynamic>))
-      ),
-      'scalingRules',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory UserEventPayloadWithMax.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMax(
+            max: sdkRequired<double>((json['max'] as num?)?.toDouble(), 'max'),
+            min: sdkRequired<double>((json['min'] as num?)?.toDouble(), 'min'),
+            scalingRules: sdkRequired<
+                Map<String, UserEventPayloadWithMaxScalingRulesValue>>(
+              json['scalingRules'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['scalingRules'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          UserEventPayloadWithMaxScalingRulesValue.fromJson(
+                              value as Map<String, dynamic>))),
+              'scalingRules',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'max': max,
-    'min': min,
-    'scalingRules': scalingRules.map((key, value) => MapEntry(key, value.toJson())),
-    'url': url,
-  };
+        'max': max,
+        'min': min,
+        'scalingRules':
+            scalingRules.map((key, value) => MapEntry(key, value.toJson())),
+        'url': url,
+      };
 }
 
 /// Required object value serialized in the `names` wire field.
-class UserEventPayloadWithObjectListFactorsGeolocationCityNames implements SdkJsonModel {
+class UserEventPayloadWithObjectListFactorsGeolocationCityNames
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `en` wire field.
   final String en;
 
-  const UserEventPayloadWithObjectListFactorsGeolocationCityNames({required this.en});
+  const UserEventPayloadWithObjectListFactorsGeolocationCityNames(
+      {required this.en});
 
-  UserEventPayloadWithObjectListFactorsGeolocationCityNames Function({String en}) get copyWith => _copyWith;
+  UserEventPayloadWithObjectListFactorsGeolocationCityNames Function(
+      {String en}) get copyWith => _copyWith;
 
   UserEventPayloadWithObjectListFactorsGeolocationCityNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectListFactorsGeolocationCityNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+          {Object? en = sdkOmittedValue}) =>
+      UserEventPayloadWithObjectListFactorsGeolocationCityNames(
+        en: identical(en, sdkOmittedValue) ? this.en : en as String,
+      );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocationCityNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocationCityNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocationCityNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocationCityNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
 /// Optional object value serialized in the `city` wire field.
-class UserEventPayloadWithObjectListFactorsGeolocationCity implements SdkJsonModel {
+class UserEventPayloadWithObjectListFactorsGeolocationCity
+    implements SdkJsonModel {
   /// Required object value serialized in the `names` wire field.
   final UserEventPayloadWithObjectListFactorsGeolocationCityNames names;
 
-  const UserEventPayloadWithObjectListFactorsGeolocationCity({required this.names});
+  const UserEventPayloadWithObjectListFactorsGeolocationCity(
+      {required this.names});
 
-  UserEventPayloadWithObjectListFactorsGeolocationCity Function({
-    UserEventPayloadWithObjectListFactorsGeolocationCityNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithObjectListFactorsGeolocationCity Function(
+          {UserEventPayloadWithObjectListFactorsGeolocationCityNames names})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithObjectListFactorsGeolocationCity _copyWith(
-    {Object? names = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectListFactorsGeolocationCity(
-    names: identical(
-      names,
-      sdkOmittedValue,
-    ) ? this.names : names as UserEventPayloadWithObjectListFactorsGeolocationCityNames,
-  );
+          {Object? names = sdkOmittedValue}) =>
+      UserEventPayloadWithObjectListFactorsGeolocationCity(
+        names: identical(
+          names,
+          sdkOmittedValue,
+        )
+            ? this.names
+            : names
+                as UserEventPayloadWithObjectListFactorsGeolocationCityNames,
+      );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocationCity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocationCity(
-    names: sdkRequired<UserEventPayloadWithObjectListFactorsGeolocationCityNames>(
-      json['names'] != null
-        ? UserEventPayloadWithObjectListFactorsGeolocationCityNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocationCity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocationCity(
+            names: sdkRequired<
+                UserEventPayloadWithObjectListFactorsGeolocationCityNames>(
+              json['names'] != null
+                  ? UserEventPayloadWithObjectListFactorsGeolocationCityNames
+                      .fromJson(json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }
 
 /// Required object value serialized in the `names` wire field.
-class UserEventPayloadWithObjectListFactorsGeolocationCountryNames implements SdkJsonModel {
+class UserEventPayloadWithObjectListFactorsGeolocationCountryNames
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `en` wire field.
   final String en;
 
-  const UserEventPayloadWithObjectListFactorsGeolocationCountryNames({required this.en});
+  const UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
+      {required this.en});
 
-  UserEventPayloadWithObjectListFactorsGeolocationCountryNames Function({String en}) get copyWith => _copyWith;
+  UserEventPayloadWithObjectListFactorsGeolocationCountryNames Function(
+      {String en}) get copyWith => _copyWith;
 
   UserEventPayloadWithObjectListFactorsGeolocationCountryNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+          {Object? en = sdkOmittedValue}) =>
+      UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
+        en: identical(en, sdkOmittedValue) ? this.en : en as String,
+      );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocationCountryNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocationCountryNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
 /// Required object value serialized in the `country` wire field.
-class UserEventPayloadWithObjectListFactorsGeolocationCountry implements SdkJsonModel {
+class UserEventPayloadWithObjectListFactorsGeolocationCountry
+    implements SdkJsonModel {
   /// Required object value serialized in the `names` wire field.
   final UserEventPayloadWithObjectListFactorsGeolocationCountryNames names;
 
-  const UserEventPayloadWithObjectListFactorsGeolocationCountry({required this.names});
+  const UserEventPayloadWithObjectListFactorsGeolocationCountry(
+      {required this.names});
 
-  UserEventPayloadWithObjectListFactorsGeolocationCountry Function({
-    UserEventPayloadWithObjectListFactorsGeolocationCountryNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithObjectListFactorsGeolocationCountry Function(
+          {UserEventPayloadWithObjectListFactorsGeolocationCountryNames names})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithObjectListFactorsGeolocationCountry _copyWith(
-    {Object? names = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectListFactorsGeolocationCountry(
-    names: identical(
-      names,
-      sdkOmittedValue,
-    ) ? this.names : names as UserEventPayloadWithObjectListFactorsGeolocationCountryNames,
-  );
+          {Object? names = sdkOmittedValue}) =>
+      UserEventPayloadWithObjectListFactorsGeolocationCountry(
+        names: identical(
+          names,
+          sdkOmittedValue,
+        )
+            ? this.names
+            : names
+                as UserEventPayloadWithObjectListFactorsGeolocationCountryNames,
+      );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocationCountry.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocationCountry(
-    names: sdkRequired<UserEventPayloadWithObjectListFactorsGeolocationCountryNames>(
-      json['names'] != null
-        ? UserEventPayloadWithObjectListFactorsGeolocationCountryNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocationCountry.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocationCountry(
+            names: sdkRequired<
+                UserEventPayloadWithObjectListFactorsGeolocationCountryNames>(
+              json['names'] != null
+                  ? UserEventPayloadWithObjectListFactorsGeolocationCountryNames
+                      .fromJson(json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }

@@ -21,19 +21,21 @@ import '../types.dart';
 /// [to] Exclusive end of the date range as an ISO 8601 date-time string in UTC.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Stream<ListBillingChargesResponse> listBillingCharges(
-  ClientConfig config,
-  {required String from, required String to, String? teamId, String? slug, RequestOptions? requestOptions}
-) async* {
+Stream<ListBillingChargesResponse> listBillingCharges(ClientConfig config,
+    {required String from,
+    required String to,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async* {
   await for (final event in sdkStream(
     'GET',
     '/v1/billing/charges',
     query: {
-    'from': from,
-    'to': to,
-    'teamId': teamId,
-    'slug': slug,
-  },
+      'from': from,
+      'to': to,
+      'teamId': teamId,
+      'slug': slug,
+    },
     config: config,
     operationId: 'listBillingCharges',
     streamFormat: 'ndjson',
@@ -44,10 +46,12 @@ Stream<ListBillingChargesResponse> listBillingCharges(
     if (event.data == '[DONE]') return;
     yield sdkEventValue(
       event,
-      () => sdkDecode(() => ListBillingChargesResponse.fromJson(event.data as Map<String, dynamic>)),
+      () => sdkDecode(() => ListBillingChargesResponse.fromJson(
+          event.data as Map<String, dynamic>)),
     );
   }
 }
+
 /// Lists a Vercel team's contract commitments in FOCUS v1.3 JSONL format. Use this endpoint for Enterprise contract
 /// commitment allocations by contract period. Non-Enterprise customers receive an empty response.
 ///
@@ -58,16 +62,17 @@ Stream<ListBillingChargesResponse> listBillingCharges(
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<ListContractCommitmentsResponse> listContractCommitments(
-  ClientConfig config,
-  {String? teamId, String? slug, RequestOptions? requestOptions}
-) async* {
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async* {
   await for (final event in sdkStream(
     'GET',
     '/v1/billing/contract-commitments',
     query: {
-    'teamId': teamId,
-    'slug': slug,
-  },
+      'teamId': teamId,
+      'slug': slug,
+    },
     config: config,
     operationId: 'listContractCommitments',
     streamFormat: 'ndjson',
@@ -78,10 +83,12 @@ Stream<ListContractCommitmentsResponse> listContractCommitments(
     if (event.data == '[DONE]') return;
     yield sdkEventValue(
       event,
-      () => sdkDecode(() => ListContractCommitmentsResponse.fromJson(event.data as Map<String, dynamic>)),
+      () => sdkDecode(() => ListContractCommitmentsResponse.fromJson(
+          event.data as Map<String, dynamic>)),
     );
   }
 }
+
 /// Submits a credit purchase for a Vercel team using the default payment method on file; the purchase is charged
 /// immediately through a Stripe invoice. Set `item.creditType` to `v0`, `gateway`, or `agent` and provide a positive
 /// integer `item.amount`. You can use the `source` query parameter to identify the caller; it defaults to `api` when

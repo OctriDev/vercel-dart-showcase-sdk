@@ -14,6 +14,7 @@ class CreateProjectCheckResponse implements SdkJsonModel {
   final String ownerId;
   final String projectId;
   final CreateProjectCheckResponseRequires requires;
+
   /// Typed representation of the `CreateProjectCheckResponseSource` API schema.
   final CreateProjectCheckResponseSource source;
   final String? sourceIntegrationConfigurationId;
@@ -74,86 +75,137 @@ class CreateProjectCheckResponse implements SdkJsonModel {
     Object? targets = sdkOmittedValue,
     Object? timeout = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateProjectCheckResponse(
-    blocks: identical(blocks, sdkOmittedValue) ? this.blocks : blocks as CreateProjectCheckResponseBlocks,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isRerequestable: identical(
-      isRerequestable,
-      sdkOmittedValue,
-    ) ? this.isRerequestable : isRerequestable as CreateProjectCheckResponseIsRerequestable,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    requires: identical(requires, sdkOmittedValue) ? this.requires : requires as CreateProjectCheckResponseRequires,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateProjectCheckResponseSource,
-    sourceIntegrationConfigurationId: identical(
-      sourceIntegrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.sourceIntegrationConfigurationId : sourceIntegrationConfigurationId as String?,
-    sourceKind: identical(
-      sourceKind,
-      sdkOmittedValue,
-    ) ? this.sourceKind : sourceKind as CreateProjectCheckResponseSourceKind,
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      CreateProjectCheckResponse(
+        blocks: identical(blocks, sdkOmittedValue)
+            ? this.blocks
+            : blocks as CreateProjectCheckResponseBlocks,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isRerequestable: identical(
+          isRerequestable,
+          sdkOmittedValue,
+        )
+            ? this.isRerequestable
+            : isRerequestable as CreateProjectCheckResponseIsRerequestable,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        requires: identical(requires, sdkOmittedValue)
+            ? this.requires
+            : requires as CreateProjectCheckResponseRequires,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateProjectCheckResponseSource,
+        sourceIntegrationConfigurationId: identical(
+          sourceIntegrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.sourceIntegrationConfigurationId
+            : sourceIntegrationConfigurationId as String?,
+        sourceKind: identical(
+          sourceKind,
+          sdkOmittedValue,
+        )
+            ? this.sourceKind
+            : sourceKind as CreateProjectCheckResponseSourceKind,
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as double,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory CreateProjectCheckResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateProjectCheckResponse(
-    blocks: sdkRequired<CreateProjectCheckResponseBlocks>(
-      json['blocks'] != null ? CreateProjectCheckResponseBlocks.fromJson(json['blocks'] as String) : null,
-      'blocks',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isRerequestable: sdkRequired<CreateProjectCheckResponseIsRerequestable>(
-      json['isRerequestable'] != null
-        ? CreateProjectCheckResponseIsRerequestable.fromJson(json['isRerequestable'] as bool)
-        : null,
-      'isRerequestable',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    requires: sdkRequired<CreateProjectCheckResponseRequires>(
-      json['requires'] != null ? CreateProjectCheckResponseRequires.fromJson(json['requires'] as String) : null,
-      'requires',
-    ),
-    source: sdkRequired<CreateProjectCheckResponseSource>(
-      json['source'] != null ? CreateProjectCheckResponseSource.fromJson(json['source']) : null,
-      'source',
-    ),
-    sourceIntegrationConfigurationId: json['sourceIntegrationConfigurationId'] as String?,
-    sourceKind: sdkRequired<CreateProjectCheckResponseSourceKind>(
-      json['sourceKind'] != null ? CreateProjectCheckResponseSourceKind.fromJson(json['sourceKind'] as String) : null,
-      'sourceKind',
-    ),
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-    timeout: sdkRequired<double>((json['timeout'] as num?)?.toDouble(), 'timeout'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory CreateProjectCheckResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectCheckResponse(
+            blocks: sdkRequired<CreateProjectCheckResponseBlocks>(
+              json['blocks'] != null
+                  ? CreateProjectCheckResponseBlocks.fromJson(
+                      json['blocks'] as String)
+                  : null,
+              'blocks',
+            ),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isRerequestable:
+                sdkRequired<CreateProjectCheckResponseIsRerequestable>(
+              json['isRerequestable'] != null
+                  ? CreateProjectCheckResponseIsRerequestable.fromJson(
+                      json['isRerequestable'] as bool)
+                  : null,
+              'isRerequestable',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            requires: sdkRequired<CreateProjectCheckResponseRequires>(
+              json['requires'] != null
+                  ? CreateProjectCheckResponseRequires.fromJson(
+                      json['requires'] as String)
+                  : null,
+              'requires',
+            ),
+            source: sdkRequired<CreateProjectCheckResponseSource>(
+              json['source'] != null
+                  ? CreateProjectCheckResponseSource.fromJson(json['source'])
+                  : null,
+              'source',
+            ),
+            sourceIntegrationConfigurationId:
+                json['sourceIntegrationConfigurationId'] as String?,
+            sourceKind: sdkRequired<CreateProjectCheckResponseSourceKind>(
+              json['sourceKind'] != null
+                  ? CreateProjectCheckResponseSourceKind.fromJson(
+                      json['sourceKind'] as String)
+                  : null,
+              'sourceKind',
+            ),
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+            timeout: sdkRequired<double>(
+                (json['timeout'] as num?)?.toDouble(), 'timeout'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'blocks': blocks.toJson(),
-    'createdAt': createdAt,
-    if (deletedAt case final value?) 'deletedAt': value,
-    'id': id,
-    'isRerequestable': isRerequestable.toJson(),
-    'name': name,
-    'ownerId': ownerId,
-    'projectId': projectId,
-    'requires': requires.toJson(),
-    'source': source.toJson(),
-    if (sourceIntegrationConfigurationId case final value?) 'sourceIntegrationConfigurationId': value,
-    'sourceKind': sourceKind.toJson(),
-    'targets': targets,
-    'timeout': timeout,
-    'updatedAt': updatedAt,
-  };
+        'blocks': blocks.toJson(),
+        'createdAt': createdAt,
+        if (deletedAt case final value?) 'deletedAt': value,
+        'id': id,
+        'isRerequestable': isRerequestable.toJson(),
+        'name': name,
+        'ownerId': ownerId,
+        'projectId': projectId,
+        'requires': requires.toJson(),
+        'source': source.toJson(),
+        if (sourceIntegrationConfigurationId case final value?)
+          'sourceIntegrationConfigurationId': value,
+        'sourceKind': sourceKind.toJson(),
+        'targets': targets,
+        'timeout': timeout,
+        'updatedAt': updatedAt,
+      };
 }
 
 class GetProjectCheckResponse implements SdkJsonModel {
@@ -166,6 +218,7 @@ class GetProjectCheckResponse implements SdkJsonModel {
   final String ownerId;
   final String projectId;
   final GetProjectCheckResponseRequires requires;
+
   /// Typed representation of the `GetProjectCheckResponseSource` API schema.
   final GetProjectCheckResponseSource source;
   final String? sourceIntegrationConfigurationId;
@@ -226,86 +279,137 @@ class GetProjectCheckResponse implements SdkJsonModel {
     Object? targets = sdkOmittedValue,
     Object? timeout = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetProjectCheckResponse(
-    blocks: identical(blocks, sdkOmittedValue) ? this.blocks : blocks as GetProjectCheckResponseBlocks,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isRerequestable: identical(
-      isRerequestable,
-      sdkOmittedValue,
-    ) ? this.isRerequestable : isRerequestable as GetProjectCheckResponseIsRerequestable,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    requires: identical(requires, sdkOmittedValue) ? this.requires : requires as GetProjectCheckResponseRequires,
-    source: identical(source, sdkOmittedValue) ? this.source : source as GetProjectCheckResponseSource,
-    sourceIntegrationConfigurationId: identical(
-      sourceIntegrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.sourceIntegrationConfigurationId : sourceIntegrationConfigurationId as String?,
-    sourceKind: identical(
-      sourceKind,
-      sdkOmittedValue,
-    ) ? this.sourceKind : sourceKind as GetProjectCheckResponseSourceKind,
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      GetProjectCheckResponse(
+        blocks: identical(blocks, sdkOmittedValue)
+            ? this.blocks
+            : blocks as GetProjectCheckResponseBlocks,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isRerequestable: identical(
+          isRerequestable,
+          sdkOmittedValue,
+        )
+            ? this.isRerequestable
+            : isRerequestable as GetProjectCheckResponseIsRerequestable,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        requires: identical(requires, sdkOmittedValue)
+            ? this.requires
+            : requires as GetProjectCheckResponseRequires,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as GetProjectCheckResponseSource,
+        sourceIntegrationConfigurationId: identical(
+          sourceIntegrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.sourceIntegrationConfigurationId
+            : sourceIntegrationConfigurationId as String?,
+        sourceKind: identical(
+          sourceKind,
+          sdkOmittedValue,
+        )
+            ? this.sourceKind
+            : sourceKind as GetProjectCheckResponseSourceKind,
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as double,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory GetProjectCheckResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetProjectCheckResponse(
-    blocks: sdkRequired<GetProjectCheckResponseBlocks>(
-      json['blocks'] != null ? GetProjectCheckResponseBlocks.fromJson(json['blocks'] as String) : null,
-      'blocks',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isRerequestable: sdkRequired<GetProjectCheckResponseIsRerequestable>(
-      json['isRerequestable'] != null
-        ? GetProjectCheckResponseIsRerequestable.fromJson(json['isRerequestable'] as bool)
-        : null,
-      'isRerequestable',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    requires: sdkRequired<GetProjectCheckResponseRequires>(
-      json['requires'] != null ? GetProjectCheckResponseRequires.fromJson(json['requires'] as String) : null,
-      'requires',
-    ),
-    source: sdkRequired<GetProjectCheckResponseSource>(
-      json['source'] != null ? GetProjectCheckResponseSource.fromJson(json['source']) : null,
-      'source',
-    ),
-    sourceIntegrationConfigurationId: json['sourceIntegrationConfigurationId'] as String?,
-    sourceKind: sdkRequired<GetProjectCheckResponseSourceKind>(
-      json['sourceKind'] != null ? GetProjectCheckResponseSourceKind.fromJson(json['sourceKind'] as String) : null,
-      'sourceKind',
-    ),
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-    timeout: sdkRequired<double>((json['timeout'] as num?)?.toDouble(), 'timeout'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory GetProjectCheckResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectCheckResponse(
+            blocks: sdkRequired<GetProjectCheckResponseBlocks>(
+              json['blocks'] != null
+                  ? GetProjectCheckResponseBlocks.fromJson(
+                      json['blocks'] as String)
+                  : null,
+              'blocks',
+            ),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isRerequestable:
+                sdkRequired<GetProjectCheckResponseIsRerequestable>(
+              json['isRerequestable'] != null
+                  ? GetProjectCheckResponseIsRerequestable.fromJson(
+                      json['isRerequestable'] as bool)
+                  : null,
+              'isRerequestable',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            requires: sdkRequired<GetProjectCheckResponseRequires>(
+              json['requires'] != null
+                  ? GetProjectCheckResponseRequires.fromJson(
+                      json['requires'] as String)
+                  : null,
+              'requires',
+            ),
+            source: sdkRequired<GetProjectCheckResponseSource>(
+              json['source'] != null
+                  ? GetProjectCheckResponseSource.fromJson(json['source'])
+                  : null,
+              'source',
+            ),
+            sourceIntegrationConfigurationId:
+                json['sourceIntegrationConfigurationId'] as String?,
+            sourceKind: sdkRequired<GetProjectCheckResponseSourceKind>(
+              json['sourceKind'] != null
+                  ? GetProjectCheckResponseSourceKind.fromJson(
+                      json['sourceKind'] as String)
+                  : null,
+              'sourceKind',
+            ),
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+            timeout: sdkRequired<double>(
+                (json['timeout'] as num?)?.toDouble(), 'timeout'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'blocks': blocks.toJson(),
-    'createdAt': createdAt,
-    if (deletedAt case final value?) 'deletedAt': value,
-    'id': id,
-    'isRerequestable': isRerequestable.toJson(),
-    'name': name,
-    'ownerId': ownerId,
-    'projectId': projectId,
-    'requires': requires.toJson(),
-    'source': source.toJson(),
-    if (sourceIntegrationConfigurationId case final value?) 'sourceIntegrationConfigurationId': value,
-    'sourceKind': sourceKind.toJson(),
-    'targets': targets,
-    'timeout': timeout,
-    'updatedAt': updatedAt,
-  };
+        'blocks': blocks.toJson(),
+        'createdAt': createdAt,
+        if (deletedAt case final value?) 'deletedAt': value,
+        'id': id,
+        'isRerequestable': isRerequestable.toJson(),
+        'name': name,
+        'ownerId': ownerId,
+        'projectId': projectId,
+        'requires': requires.toJson(),
+        'source': source.toJson(),
+        if (sourceIntegrationConfigurationId case final value?)
+          'sourceIntegrationConfigurationId': value,
+        'sourceKind': sourceKind.toJson(),
+        'targets': targets,
+        'timeout': timeout,
+        'updatedAt': updatedAt,
+      };
 }
 
 class UpdateProjectCheckRequestBody implements SdkJsonModel {
@@ -341,36 +445,54 @@ class UpdateProjectCheckRequestBody implements SdkJsonModel {
     Object? targets = sdkOmittedValue,
     Object? blocks = sdkOmittedValue,
     Object? timeout = sdkOmittedValue,
-  }) => UpdateProjectCheckRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    isRerequestable: identical(isRerequestable, sdkOmittedValue) ? this.isRerequestable : isRerequestable as bool?,
-    requires: identical(requires, sdkOmittedValue) ? this.requires : requires as UpdateProjectCheckRequestBodyRequires?,
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>?,
-    blocks: identical(blocks, sdkOmittedValue) ? this.blocks : blocks as UpdateProjectCheckRequestBodyBlocks?,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as double?,
-  );
+  }) =>
+      UpdateProjectCheckRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        isRerequestable: identical(isRerequestable, sdkOmittedValue)
+            ? this.isRerequestable
+            : isRerequestable as bool?,
+        requires: identical(requires, sdkOmittedValue)
+            ? this.requires
+            : requires as UpdateProjectCheckRequestBodyRequires?,
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>?,
+        blocks: identical(blocks, sdkOmittedValue)
+            ? this.blocks
+            : blocks as UpdateProjectCheckRequestBodyBlocks?,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as double?,
+      );
 
   factory UpdateProjectCheckRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectCheckRequestBody(
-    name: json['name'] as String?,
-    isRerequestable: json['isRerequestable'] as bool?,
-    requires: json['requires'] != null
-      ? UpdateProjectCheckRequestBodyRequires.fromJson(json['requires'] as String)
-      : null,
-    targets: (json['targets'] as List?)?.map((e) => e as String).toList(),
-    blocks: json['blocks'] != null ? UpdateProjectCheckRequestBodyBlocks.fromJson(json['blocks'] as String) : null,
-    timeout: (json['timeout'] as num?)?.toDouble(),
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectCheckRequestBody(
+            name: json['name'] as String?,
+            isRerequestable: json['isRerequestable'] as bool?,
+            requires: json['requires'] != null
+                ? UpdateProjectCheckRequestBodyRequires.fromJson(
+                    json['requires'] as String)
+                : null,
+            targets:
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+            blocks: json['blocks'] != null
+                ? UpdateProjectCheckRequestBodyBlocks.fromJson(
+                    json['blocks'] as String)
+                : null,
+            timeout: (json['timeout'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (name case final value?) 'name': value,
-    if (isRerequestable case final value?) 'isRerequestable': value,
-    if (requires case final value?) 'requires': value.toJson(),
-    if (targets case final value?) 'targets': value,
-    if (blocks case final value?) 'blocks': value.toJson(),
-    if (timeout case final value?) 'timeout': value,
-  };
+        if (name case final value?) 'name': value,
+        if (isRerequestable case final value?) 'isRerequestable': value,
+        if (requires case final value?) 'requires': value.toJson(),
+        if (targets case final value?) 'targets': value,
+        if (blocks case final value?) 'blocks': value.toJson(),
+        if (timeout case final value?) 'timeout': value,
+      };
 }
 
 class UpdateProjectCheckResponse implements SdkJsonModel {
@@ -383,6 +505,7 @@ class UpdateProjectCheckResponse implements SdkJsonModel {
   final String ownerId;
   final String projectId;
   final UpdateProjectCheckResponseRequires requires;
+
   /// Typed representation of the `UpdateProjectCheckResponseSource` API schema.
   final UpdateProjectCheckResponseSource source;
   final String? sourceIntegrationConfigurationId;
@@ -443,86 +566,137 @@ class UpdateProjectCheckResponse implements SdkJsonModel {
     Object? targets = sdkOmittedValue,
     Object? timeout = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateProjectCheckResponse(
-    blocks: identical(blocks, sdkOmittedValue) ? this.blocks : blocks as UpdateProjectCheckResponseBlocks,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isRerequestable: identical(
-      isRerequestable,
-      sdkOmittedValue,
-    ) ? this.isRerequestable : isRerequestable as UpdateProjectCheckResponseIsRerequestable,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    requires: identical(requires, sdkOmittedValue) ? this.requires : requires as UpdateProjectCheckResponseRequires,
-    source: identical(source, sdkOmittedValue) ? this.source : source as UpdateProjectCheckResponseSource,
-    sourceIntegrationConfigurationId: identical(
-      sourceIntegrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.sourceIntegrationConfigurationId : sourceIntegrationConfigurationId as String?,
-    sourceKind: identical(
-      sourceKind,
-      sdkOmittedValue,
-    ) ? this.sourceKind : sourceKind as UpdateProjectCheckResponseSourceKind,
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UpdateProjectCheckResponse(
+        blocks: identical(blocks, sdkOmittedValue)
+            ? this.blocks
+            : blocks as UpdateProjectCheckResponseBlocks,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isRerequestable: identical(
+          isRerequestable,
+          sdkOmittedValue,
+        )
+            ? this.isRerequestable
+            : isRerequestable as UpdateProjectCheckResponseIsRerequestable,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        requires: identical(requires, sdkOmittedValue)
+            ? this.requires
+            : requires as UpdateProjectCheckResponseRequires,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as UpdateProjectCheckResponseSource,
+        sourceIntegrationConfigurationId: identical(
+          sourceIntegrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.sourceIntegrationConfigurationId
+            : sourceIntegrationConfigurationId as String?,
+        sourceKind: identical(
+          sourceKind,
+          sdkOmittedValue,
+        )
+            ? this.sourceKind
+            : sourceKind as UpdateProjectCheckResponseSourceKind,
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as double,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UpdateProjectCheckResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateProjectCheckResponse(
-    blocks: sdkRequired<UpdateProjectCheckResponseBlocks>(
-      json['blocks'] != null ? UpdateProjectCheckResponseBlocks.fromJson(json['blocks'] as String) : null,
-      'blocks',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isRerequestable: sdkRequired<UpdateProjectCheckResponseIsRerequestable>(
-      json['isRerequestable'] != null
-        ? UpdateProjectCheckResponseIsRerequestable.fromJson(json['isRerequestable'] as bool)
-        : null,
-      'isRerequestable',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    requires: sdkRequired<UpdateProjectCheckResponseRequires>(
-      json['requires'] != null ? UpdateProjectCheckResponseRequires.fromJson(json['requires'] as String) : null,
-      'requires',
-    ),
-    source: sdkRequired<UpdateProjectCheckResponseSource>(
-      json['source'] != null ? UpdateProjectCheckResponseSource.fromJson(json['source']) : null,
-      'source',
-    ),
-    sourceIntegrationConfigurationId: json['sourceIntegrationConfigurationId'] as String?,
-    sourceKind: sdkRequired<UpdateProjectCheckResponseSourceKind>(
-      json['sourceKind'] != null ? UpdateProjectCheckResponseSourceKind.fromJson(json['sourceKind'] as String) : null,
-      'sourceKind',
-    ),
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-    timeout: sdkRequired<double>((json['timeout'] as num?)?.toDouble(), 'timeout'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UpdateProjectCheckResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectCheckResponse(
+            blocks: sdkRequired<UpdateProjectCheckResponseBlocks>(
+              json['blocks'] != null
+                  ? UpdateProjectCheckResponseBlocks.fromJson(
+                      json['blocks'] as String)
+                  : null,
+              'blocks',
+            ),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isRerequestable:
+                sdkRequired<UpdateProjectCheckResponseIsRerequestable>(
+              json['isRerequestable'] != null
+                  ? UpdateProjectCheckResponseIsRerequestable.fromJson(
+                      json['isRerequestable'] as bool)
+                  : null,
+              'isRerequestable',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            requires: sdkRequired<UpdateProjectCheckResponseRequires>(
+              json['requires'] != null
+                  ? UpdateProjectCheckResponseRequires.fromJson(
+                      json['requires'] as String)
+                  : null,
+              'requires',
+            ),
+            source: sdkRequired<UpdateProjectCheckResponseSource>(
+              json['source'] != null
+                  ? UpdateProjectCheckResponseSource.fromJson(json['source'])
+                  : null,
+              'source',
+            ),
+            sourceIntegrationConfigurationId:
+                json['sourceIntegrationConfigurationId'] as String?,
+            sourceKind: sdkRequired<UpdateProjectCheckResponseSourceKind>(
+              json['sourceKind'] != null
+                  ? UpdateProjectCheckResponseSourceKind.fromJson(
+                      json['sourceKind'] as String)
+                  : null,
+              'sourceKind',
+            ),
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+            timeout: sdkRequired<double>(
+                (json['timeout'] as num?)?.toDouble(), 'timeout'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'blocks': blocks.toJson(),
-    'createdAt': createdAt,
-    if (deletedAt case final value?) 'deletedAt': value,
-    'id': id,
-    'isRerequestable': isRerequestable.toJson(),
-    'name': name,
-    'ownerId': ownerId,
-    'projectId': projectId,
-    'requires': requires.toJson(),
-    'source': source.toJson(),
-    if (sourceIntegrationConfigurationId case final value?) 'sourceIntegrationConfigurationId': value,
-    'sourceKind': sourceKind.toJson(),
-    'targets': targets,
-    'timeout': timeout,
-    'updatedAt': updatedAt,
-  };
+        'blocks': blocks.toJson(),
+        'createdAt': createdAt,
+        if (deletedAt case final value?) 'deletedAt': value,
+        'id': id,
+        'isRerequestable': isRerequestable.toJson(),
+        'name': name,
+        'ownerId': ownerId,
+        'projectId': projectId,
+        'requires': requires.toJson(),
+        'source': source.toJson(),
+        if (sourceIntegrationConfigurationId case final value?)
+          'sourceIntegrationConfigurationId': value,
+        'sourceKind': sourceKind.toJson(),
+        'targets': targets,
+        'timeout': timeout,
+        'updatedAt': updatedAt,
+      };
 }
 
 class DeleteProjectCheckResponse implements SdkJsonModel {
@@ -530,21 +704,31 @@ class DeleteProjectCheckResponse implements SdkJsonModel {
 
   const DeleteProjectCheckResponse({required this.success});
 
-  DeleteProjectCheckResponse Function({DeleteProjectCheckResponseSuccess success}) get copyWith => _copyWith;
+  DeleteProjectCheckResponse Function(
+      {DeleteProjectCheckResponseSuccess success}) get copyWith => _copyWith;
 
-  DeleteProjectCheckResponse _copyWith({Object? success = sdkOmittedValue}) => DeleteProjectCheckResponse(
-    success: identical(success, sdkOmittedValue) ? this.success : success as DeleteProjectCheckResponseSuccess,
-  );
+  DeleteProjectCheckResponse _copyWith({Object? success = sdkOmittedValue}) =>
+      DeleteProjectCheckResponse(
+        success: identical(success, sdkOmittedValue)
+            ? this.success
+            : success as DeleteProjectCheckResponseSuccess,
+      );
 
-  factory DeleteProjectCheckResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteProjectCheckResponse(
-    success: sdkRequired<DeleteProjectCheckResponseSuccess>(
-      json['success'] != null ? DeleteProjectCheckResponseSuccess.fromJson(json['success'] as bool) : null,
-      'success',
-    ),
-  ), json);
+  factory DeleteProjectCheckResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectCheckResponse(
+            success: sdkRequired<DeleteProjectCheckResponseSuccess>(
+              json['success'] != null
+                  ? DeleteProjectCheckResponseSuccess.fromJson(
+                      json['success'] as bool)
+                  : null,
+              'success',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'success': success.toJson(),
-  };
+        'success': success.toJson(),
+      };
 }

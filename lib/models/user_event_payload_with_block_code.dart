@@ -8,14 +8,19 @@ part of 'user.dart';
 class UserEventPayloadWithBlockCode implements SdkJsonModel {
   /// Present on new events only. Equivalent to "stripe" when absent.
   final UserEventPayloadWithBlockCodeProvider? provider;
+
   /// Present on new events only. Equivalent to `stripeAccount` when absent.
   final String? providerAccount;
+
   /// Present when `provider` is "stripe". Equivalent to `providerAccount`.
   final String? stripeAccount;
+
   /// Present when `provider` is "stripe".
   final String? stripeOrganisation;
+
   /// Required `string` value serialized in the `blockCode` wire field.
   final String blockCode;
+
   /// Required `string` value serialized in the `reason` wire field.
   final String reason;
 
@@ -44,51 +49,71 @@ class UserEventPayloadWithBlockCode implements SdkJsonModel {
     Object? stripeOrganisation = sdkOmittedValue,
     Object? blockCode = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => UserEventPayloadWithBlockCode(
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as UserEventPayloadWithBlockCodeProvider?,
-    providerAccount: identical(providerAccount, sdkOmittedValue) ? this.providerAccount : providerAccount as String?,
-    stripeAccount: identical(stripeAccount, sdkOmittedValue) ? this.stripeAccount : stripeAccount as String?,
-    stripeOrganisation: identical(
-      stripeOrganisation,
-      sdkOmittedValue,
-    ) ? this.stripeOrganisation : stripeOrganisation as String?,
-    blockCode: identical(blockCode, sdkOmittedValue) ? this.blockCode : blockCode as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-  );
+  }) =>
+      UserEventPayloadWithBlockCode(
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as UserEventPayloadWithBlockCodeProvider?,
+        providerAccount: identical(providerAccount, sdkOmittedValue)
+            ? this.providerAccount
+            : providerAccount as String?,
+        stripeAccount: identical(stripeAccount, sdkOmittedValue)
+            ? this.stripeAccount
+            : stripeAccount as String?,
+        stripeOrganisation: identical(
+          stripeOrganisation,
+          sdkOmittedValue,
+        )
+            ? this.stripeOrganisation
+            : stripeOrganisation as String?,
+        blockCode: identical(blockCode, sdkOmittedValue)
+            ? this.blockCode
+            : blockCode as String,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+      );
 
   factory UserEventPayloadWithBlockCode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBlockCode(
-    provider: json['provider'] != null
-      ? UserEventPayloadWithBlockCodeProvider.fromJson(json['provider'] as String)
-      : null,
-    providerAccount: json['providerAccount'] as String?,
-    stripeAccount: json['stripeAccount'] as String?,
-    stripeOrganisation: json['stripeOrganisation'] as String?,
-    blockCode: sdkRequired<String>(json['blockCode'] as String?, 'blockCode'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithBlockCode(
+            provider: json['provider'] != null
+                ? UserEventPayloadWithBlockCodeProvider.fromJson(
+                    json['provider'] as String)
+                : null,
+            providerAccount: json['providerAccount'] as String?,
+            stripeAccount: json['stripeAccount'] as String?,
+            stripeOrganisation: json['stripeOrganisation'] as String?,
+            blockCode:
+                sdkRequired<String>(json['blockCode'] as String?, 'blockCode'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (provider case final value?) 'provider': value.toJson(),
-    if (providerAccount case final value?) 'providerAccount': value,
-    if (stripeAccount case final value?) 'stripeAccount': value,
-    if (stripeOrganisation case final value?) 'stripeOrganisation': value,
-    'blockCode': blockCode,
-    'reason': reason,
-  };
+        if (provider case final value?) 'provider': value.toJson(),
+        if (providerAccount case final value?) 'providerAccount': value,
+        if (stripeAccount case final value?) 'stripeAccount': value,
+        if (stripeOrganisation case final value?) 'stripeOrganisation': value,
+        'blockCode': blockCode,
+        'reason': reason,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithResourceIdAndProjectName implements SdkJsonModel {
   /// Present on new events only. Equivalent to "stripe" when absent.
   final UserEventPayloadWithResourceIdAndProjectNameProvider? provider;
+
   /// Present on new events only. Equivalent to `stripeAccount` when absent.
   final String? providerAccount;
+
   /// Present when `provider` is "stripe". Equivalent to `providerAccount`.
   final String? stripeAccount;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
+
   /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
 
@@ -114,54 +139,78 @@ class UserEventPayloadWithResourceIdAndProjectName implements SdkJsonModel {
     Object? stripeAccount = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => UserEventPayloadWithResourceIdAndProjectName(
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UserEventPayloadWithResourceIdAndProjectNameProvider?,
-    providerAccount: identical(providerAccount, sdkOmittedValue) ? this.providerAccount : providerAccount as String?,
-    stripeAccount: identical(stripeAccount, sdkOmittedValue) ? this.stripeAccount : stripeAccount as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-  );
+  }) =>
+      UserEventPayloadWithResourceIdAndProjectName(
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider as UserEventPayloadWithResourceIdAndProjectNameProvider?,
+        providerAccount: identical(providerAccount, sdkOmittedValue)
+            ? this.providerAccount
+            : providerAccount as String?,
+        stripeAccount: identical(stripeAccount, sdkOmittedValue)
+            ? this.stripeAccount
+            : stripeAccount as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+      );
 
-  factory UserEventPayloadWithResourceIdAndProjectName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithResourceIdAndProjectName(
-    provider: json['provider'] != null
-      ? UserEventPayloadWithResourceIdAndProjectNameProvider.fromJson(json['provider'] as String)
-      : null,
-    providerAccount: json['providerAccount'] as String?,
-    stripeAccount: json['stripeAccount'] as String?,
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-  ), json);
+  factory UserEventPayloadWithResourceIdAndProjectName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithResourceIdAndProjectName(
+            provider: json['provider'] != null
+                ? UserEventPayloadWithResourceIdAndProjectNameProvider.fromJson(
+                    json['provider'] as String)
+                : null,
+            providerAccount: json['providerAccount'] as String?,
+            stripeAccount: json['stripeAccount'] as String?,
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (provider case final value?) 'provider': value.toJson(),
-    if (providerAccount case final value?) 'providerAccount': value,
-    if (stripeAccount case final value?) 'stripeAccount': value,
-    'projectName': projectName,
-    'resourceId': resourceId,
-  };
+        if (provider case final value?) 'provider': value.toJson(),
+        if (providerAccount case final value?) 'providerAccount': value,
+        if (stripeAccount case final value?) 'stripeAccount': value,
+        'projectName': projectName,
+        'resourceId': resourceId,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadAdmin implements SdkJsonModel {
   /// Present on new events only. Equivalent to "stripe" when absent.
   final UserEventPayloadAdminProvider? provider;
+
   /// Present on new events only. Equivalent to `stripeAccount` when absent.
   final String? providerAccount;
+
   /// Present when `provider` is "stripe". Equivalent to `providerAccount`.
   final String? stripeAccount;
+
   /// Present when `provider` is "stripe".
   final String? stripeOrganisation;
+
   /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
+
   /// Okta user id.
   final String actorId;
+
   /// Optional `string` value serialized in the `actorName` wire field.
   final String? actorName;
+
   /// Required enumerated value serialized in the `actorType` wire field.
   final UserEventPayloadAdminActorType actorType;
 
@@ -196,63 +245,95 @@ class UserEventPayloadAdmin implements SdkJsonModel {
     Object? actorId = sdkOmittedValue,
     Object? actorName = sdkOmittedValue,
     Object? actorType = sdkOmittedValue,
-  }) => UserEventPayloadAdmin(
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as UserEventPayloadAdminProvider?,
-    providerAccount: identical(providerAccount, sdkOmittedValue) ? this.providerAccount : providerAccount as String?,
-    stripeAccount: identical(stripeAccount, sdkOmittedValue) ? this.stripeAccount : stripeAccount as String?,
-    stripeOrganisation: identical(
-      stripeOrganisation,
-      sdkOmittedValue,
-    ) ? this.stripeOrganisation : stripeOrganisation as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String,
-    actorName: identical(actorName, sdkOmittedValue) ? this.actorName : actorName as String?,
-    actorType: identical(actorType, sdkOmittedValue) ? this.actorType : actorType as UserEventPayloadAdminActorType,
-  );
+  }) =>
+      UserEventPayloadAdmin(
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as UserEventPayloadAdminProvider?,
+        providerAccount: identical(providerAccount, sdkOmittedValue)
+            ? this.providerAccount
+            : providerAccount as String?,
+        stripeAccount: identical(stripeAccount, sdkOmittedValue)
+            ? this.stripeAccount
+            : stripeAccount as String?,
+        stripeOrganisation: identical(
+          stripeOrganisation,
+          sdkOmittedValue,
+        )
+            ? this.stripeOrganisation
+            : stripeOrganisation as String?,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String,
+        actorName: identical(actorName, sdkOmittedValue)
+            ? this.actorName
+            : actorName as String?,
+        actorType: identical(actorType, sdkOmittedValue)
+            ? this.actorType
+            : actorType as UserEventPayloadAdminActorType,
+      );
 
-  factory UserEventPayloadAdmin.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadAdmin(
-    provider: json['provider'] != null ? UserEventPayloadAdminProvider.fromJson(json['provider'] as String) : null,
-    providerAccount: json['providerAccount'] as String?,
-    stripeAccount: json['stripeAccount'] as String?,
-    stripeOrganisation: json['stripeOrganisation'] as String?,
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
-    actorName: json['actorName'] as String?,
-    actorType: sdkRequired<UserEventPayloadAdminActorType>(
-      json['actorType'] != null ? UserEventPayloadAdminActorType.fromJson(json['actorType'] as String) : null,
-      'actorType',
-    ),
-  ), json);
+  factory UserEventPayloadAdmin.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdmin(
+            provider: json['provider'] != null
+                ? UserEventPayloadAdminProvider.fromJson(
+                    json['provider'] as String)
+                : null,
+            providerAccount: json['providerAccount'] as String?,
+            stripeAccount: json['stripeAccount'] as String?,
+            stripeOrganisation: json['stripeOrganisation'] as String?,
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
+            actorName: json['actorName'] as String?,
+            actorType: sdkRequired<UserEventPayloadAdminActorType>(
+              json['actorType'] != null
+                  ? UserEventPayloadAdminActorType.fromJson(
+                      json['actorType'] as String)
+                  : null,
+              'actorType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (provider case final value?) 'provider': value.toJson(),
-    if (providerAccount case final value?) 'providerAccount': value,
-    if (stripeAccount case final value?) 'stripeAccount': value,
-    if (stripeOrganisation case final value?) 'stripeOrganisation': value,
-    'teamId': teamId,
-    'actorId': actorId,
-    if (actorName case final value?) 'actorName': value,
-    'actorType': actorType.toJson(),
-  };
+        if (provider case final value?) 'provider': value.toJson(),
+        if (providerAccount case final value?) 'providerAccount': value,
+        if (stripeAccount case final value?) 'stripeAccount': value,
+        if (stripeOrganisation case final value?) 'stripeOrganisation': value,
+        'teamId': teamId,
+        'actorId': actorId,
+        if (actorName case final value?) 'actorName': value,
+        'actorType': actorType.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithFromPlan implements SdkJsonModel {
   /// Present on new events only. Equivalent to "stripe" when absent.
   final UserEventPayloadWithFromPlanProvider? provider;
+
   /// Present on new events only. Equivalent to `stripeAccount` when absent.
   final String? providerAccount;
+
   /// Present when `provider` is "stripe". Equivalent to `providerAccount`.
   final String? stripeAccount;
+
   /// Present when `provider` is "stripe".
   final String? stripeOrganisation;
+
   /// Required enumerated value serialized in the `fromPlan` wire field.
   final UserEventPayloadWithFromPlanFromPlan fromPlan;
+
   /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
+
   /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
+
   /// Required enumerated value serialized in the `toPlan` wire field.
   final UserEventPayloadWithFromPlanToPlan toPlan;
 
@@ -287,83 +368,116 @@ class UserEventPayloadWithFromPlan implements SdkJsonModel {
     Object? resourceId = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? toPlan = sdkOmittedValue,
-  }) => UserEventPayloadWithFromPlan(
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as UserEventPayloadWithFromPlanProvider?,
-    providerAccount: identical(providerAccount, sdkOmittedValue) ? this.providerAccount : providerAccount as String?,
-    stripeAccount: identical(stripeAccount, sdkOmittedValue) ? this.stripeAccount : stripeAccount as String?,
-    stripeOrganisation: identical(
-      stripeOrganisation,
-      sdkOmittedValue,
-    ) ? this.stripeOrganisation : stripeOrganisation as String?,
-    fromPlan: identical(fromPlan, sdkOmittedValue) ? this.fromPlan : fromPlan as UserEventPayloadWithFromPlanFromPlan,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    toPlan: identical(toPlan, sdkOmittedValue) ? this.toPlan : toPlan as UserEventPayloadWithFromPlanToPlan,
-  );
+  }) =>
+      UserEventPayloadWithFromPlan(
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as UserEventPayloadWithFromPlanProvider?,
+        providerAccount: identical(providerAccount, sdkOmittedValue)
+            ? this.providerAccount
+            : providerAccount as String?,
+        stripeAccount: identical(stripeAccount, sdkOmittedValue)
+            ? this.stripeAccount
+            : stripeAccount as String?,
+        stripeOrganisation: identical(
+          stripeOrganisation,
+          sdkOmittedValue,
+        )
+            ? this.stripeOrganisation
+            : stripeOrganisation as String?,
+        fromPlan: identical(fromPlan, sdkOmittedValue)
+            ? this.fromPlan
+            : fromPlan as UserEventPayloadWithFromPlanFromPlan,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        toPlan: identical(toPlan, sdkOmittedValue)
+            ? this.toPlan
+            : toPlan as UserEventPayloadWithFromPlanToPlan,
+      );
 
   factory UserEventPayloadWithFromPlan.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithFromPlan(
-    provider: json['provider'] != null
-      ? UserEventPayloadWithFromPlanProvider.fromJson(json['provider'] as String)
-      : null,
-    providerAccount: json['providerAccount'] as String?,
-    stripeAccount: json['stripeAccount'] as String?,
-    stripeOrganisation: json['stripeOrganisation'] as String?,
-    fromPlan: sdkRequired<UserEventPayloadWithFromPlanFromPlan>(
-      json['fromPlan'] != null ? UserEventPayloadWithFromPlanFromPlan.fromJson(json['fromPlan'] as String) : null,
-      'fromPlan',
-    ),
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    toPlan: sdkRequired<UserEventPayloadWithFromPlanToPlan>(
-      json['toPlan'] != null ? UserEventPayloadWithFromPlanToPlan.fromJson(json['toPlan'] as String) : null,
-      'toPlan',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithFromPlan(
+            provider: json['provider'] != null
+                ? UserEventPayloadWithFromPlanProvider.fromJson(
+                    json['provider'] as String)
+                : null,
+            providerAccount: json['providerAccount'] as String?,
+            stripeAccount: json['stripeAccount'] as String?,
+            stripeOrganisation: json['stripeOrganisation'] as String?,
+            fromPlan: sdkRequired<UserEventPayloadWithFromPlanFromPlan>(
+              json['fromPlan'] != null
+                  ? UserEventPayloadWithFromPlanFromPlan.fromJson(
+                      json['fromPlan'] as String)
+                  : null,
+              'fromPlan',
+            ),
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            toPlan: sdkRequired<UserEventPayloadWithFromPlanToPlan>(
+              json['toPlan'] != null
+                  ? UserEventPayloadWithFromPlanToPlan.fromJson(
+                      json['toPlan'] as String)
+                  : null,
+              'toPlan',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (provider case final value?) 'provider': value.toJson(),
-    if (providerAccount case final value?) 'providerAccount': value,
-    if (stripeAccount case final value?) 'stripeAccount': value,
-    if (stripeOrganisation case final value?) 'stripeOrganisation': value,
-    'fromPlan': fromPlan.toJson(),
-    'resourceId': resourceId,
-    'teamId': teamId,
-    'toPlan': toPlan.toJson(),
-  };
+        if (provider case final value?) 'provider': value.toJson(),
+        if (providerAccount case final value?) 'providerAccount': value,
+        if (stripeAccount case final value?) 'stripeAccount': value,
+        if (stripeOrganisation case final value?) 'stripeOrganisation': value,
+        'fromPlan': fromPlan.toJson(),
+        'resourceId': resourceId,
+        'teamId': teamId,
+        'toPlan': toPlan.toJson(),
+      };
 }
 
 /// Required object value serialized in the `accessPolicy` wire field.
 class UserEventPayloadWithOnlyAccessPolicyAccessPolicy implements SdkJsonModel {
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
-  const UserEventPayloadWithOnlyAccessPolicyAccessPolicy({required this.id, required this.name});
+  const UserEventPayloadWithOnlyAccessPolicyAccessPolicy(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithOnlyAccessPolicyAccessPolicy Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyAccessPolicyAccessPolicy Function(
+      {String id, String name}) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyAccessPolicyAccessPolicy _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyAccessPolicyAccessPolicy(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyAccessPolicyAccessPolicy(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithOnlyAccessPolicyAccessPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyAccessPolicyAccessPolicy(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithOnlyAccessPolicyAccessPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyAccessPolicyAccessPolicy(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -373,43 +487,53 @@ class UserEventPayloadWithOnlyAccessPolicy implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyAccessPolicy({required this.accessPolicy});
 
-  UserEventPayloadWithOnlyAccessPolicy Function({
-    UserEventPayloadWithOnlyAccessPolicyAccessPolicy accessPolicy
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyAccessPolicy Function(
+          {UserEventPayloadWithOnlyAccessPolicyAccessPolicy accessPolicy})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyAccessPolicy _copyWith(
-    {Object? accessPolicy = sdkOmittedValue}
-  ) => UserEventPayloadWithOnlyAccessPolicy(
-    accessPolicy: identical(
-      accessPolicy,
-      sdkOmittedValue,
-    ) ? this.accessPolicy : accessPolicy as UserEventPayloadWithOnlyAccessPolicyAccessPolicy,
-  );
+          {Object? accessPolicy = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyAccessPolicy(
+        accessPolicy: identical(
+          accessPolicy,
+          sdkOmittedValue,
+        )
+            ? this.accessPolicy
+            : accessPolicy as UserEventPayloadWithOnlyAccessPolicyAccessPolicy,
+      );
 
-  factory UserEventPayloadWithOnlyAccessPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyAccessPolicy(
-    accessPolicy: sdkRequired<UserEventPayloadWithOnlyAccessPolicyAccessPolicy>(
-      json['accessPolicy'] != null ? UserEventPayloadWithOnlyAccessPolicyAccessPolicy.fromJson(
-        json['accessPolicy'] as Map<String, dynamic>
-      ) : null,
-      'accessPolicy',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyAccessPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyAccessPolicy(
+            accessPolicy:
+                sdkRequired<UserEventPayloadWithOnlyAccessPolicyAccessPolicy>(
+              json['accessPolicy'] != null
+                  ? UserEventPayloadWithOnlyAccessPolicyAccessPolicy.fromJson(
+                      json['accessPolicy'] as Map<String, dynamic>)
+                  : null,
+              'accessPolicy',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessPolicy': accessPolicy.toJson(),
-  };
+        'accessPolicy': accessPolicy.toJson(),
+      };
 }
 
 /// Required object value serialized in the `accessPolicy` wire field.
-class UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy implements SdkJsonModel {
+class UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy
+    implements SdkJsonModel {
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
 
-  const UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy({required this.id, required this.name});
+  const UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy(
+      {required this.id, required this.name});
 
   UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy Function({
     String id,
@@ -419,20 +543,24 @@ class UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy implements
   UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyAccessPolicyAndPreviousNameAccessPolicy(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }

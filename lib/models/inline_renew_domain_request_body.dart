@@ -10,7 +10,10 @@ class RenewDomainRequestBody implements SdkJsonModel {
   final double expectedPrice;
   final RenewDomainRequestBodyContactInformation? contactInformation;
 
-  const RenewDomainRequestBody({required this.years, required this.expectedPrice, this.contactInformation});
+  const RenewDomainRequestBody(
+      {required this.years,
+      required this.expectedPrice,
+      this.contactInformation});
 
   RenewDomainRequestBody Function({
     double years,
@@ -22,36 +25,49 @@ class RenewDomainRequestBody implements SdkJsonModel {
     Object? years = sdkOmittedValue,
     Object? expectedPrice = sdkOmittedValue,
     Object? contactInformation = sdkOmittedValue,
-  }) => RenewDomainRequestBody(
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    expectedPrice: identical(expectedPrice, sdkOmittedValue) ? this.expectedPrice : expectedPrice as double,
-    contactInformation: identical(
-      contactInformation,
-      sdkOmittedValue,
-    ) ? this.contactInformation : contactInformation as RenewDomainRequestBodyContactInformation?,
-  );
+  }) =>
+      RenewDomainRequestBody(
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        expectedPrice: identical(expectedPrice, sdkOmittedValue)
+            ? this.expectedPrice
+            : expectedPrice as double,
+        contactInformation: identical(
+          contactInformation,
+          sdkOmittedValue,
+        )
+            ? this.contactInformation
+            : contactInformation as RenewDomainRequestBodyContactInformation?,
+      );
 
-  factory RenewDomainRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RenewDomainRequestBody(
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    expectedPrice: sdkRequired<double>((json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
-    contactInformation: json['contactInformation'] != null ? RenewDomainRequestBodyContactInformation.fromJson(
-      json['contactInformation'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory RenewDomainRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RenewDomainRequestBody(
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            expectedPrice: sdkRequired<double>(
+                (json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
+            contactInformation: json['contactInformation'] != null
+                ? RenewDomainRequestBodyContactInformation.fromJson(
+                    json['contactInformation'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'years': years,
-    'expectedPrice': expectedPrice,
-    if (contactInformation case final value?) 'contactInformation': value.toJson(),
-  };
+        'years': years,
+        'expectedPrice': expectedPrice,
+        if (contactInformation case final value?)
+          'contactInformation': value.toJson(),
+      };
 }
 
 class RenewDomainResponseLinksValue implements SdkJsonModel {
   final String href;
   final RenewDomainResponseLinksValueMethod method;
 
-  const RenewDomainResponseLinksValue({required this.href, required this.method});
+  const RenewDomainResponseLinksValue(
+      {required this.href, required this.method});
 
   RenewDomainResponseLinksValue Function({
     String href,
@@ -61,25 +77,33 @@ class RenewDomainResponseLinksValue implements SdkJsonModel {
   RenewDomainResponseLinksValue _copyWith({
     Object? href = sdkOmittedValue,
     Object? method = sdkOmittedValue,
-  }) => RenewDomainResponseLinksValue(
-    href: identical(href, sdkOmittedValue) ? this.href : href as String,
-    method: identical(method, sdkOmittedValue) ? this.method : method as RenewDomainResponseLinksValueMethod,
-  );
+  }) =>
+      RenewDomainResponseLinksValue(
+        href: identical(href, sdkOmittedValue) ? this.href : href as String,
+        method: identical(method, sdkOmittedValue)
+            ? this.method
+            : method as RenewDomainResponseLinksValueMethod,
+      );
 
   factory RenewDomainResponseLinksValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RenewDomainResponseLinksValue(
-    href: sdkRequired<String>(json['href'] as String?, 'href'),
-    method: sdkRequired<RenewDomainResponseLinksValueMethod>(
-      json['method'] != null ? RenewDomainResponseLinksValueMethod.fromJson(json['method'] as String) : null,
-      'method',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          RenewDomainResponseLinksValue(
+            href: sdkRequired<String>(json['href'] as String?, 'href'),
+            method: sdkRequired<RenewDomainResponseLinksValueMethod>(
+              json['method'] != null
+                  ? RenewDomainResponseLinksValueMethod.fromJson(
+                      json['method'] as String)
+                  : null,
+              'method',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'href': href,
-    'method': method.toJson(),
-  };
+        'href': href,
+        'method': method.toJson(),
+      };
 }
 
 class RenewDomainResponse implements SdkJsonModel {
@@ -97,26 +121,38 @@ class RenewDomainResponse implements SdkJsonModel {
   RenewDomainResponse _copyWith({
     Object? orderId = sdkOmittedValue,
     Object? links = sdkOmittedValue,
-  }) => RenewDomainResponse(
-    orderId: identical(orderId, sdkOmittedValue) ? this.orderId : orderId as String,
-    links: identical(links, sdkOmittedValue) ? this.links : links as Map<String, RenewDomainResponseLinksValue>,
-  );
+  }) =>
+      RenewDomainResponse(
+        orderId: identical(orderId, sdkOmittedValue)
+            ? this.orderId
+            : orderId as String,
+        links: identical(links, sdkOmittedValue)
+            ? this.links
+            : links as Map<String, RenewDomainResponseLinksValue>,
+      );
 
-  factory RenewDomainResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RenewDomainResponse(
-    orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
-    links: sdkRequired<Map<String, RenewDomainResponseLinksValue>>(
-      json['_links'] == null ? null : Map<String, dynamic>.from(json['_links'] as Map).map(
-        (key, value) => MapEntry(key, RenewDomainResponseLinksValue.fromJson(value as Map<String, dynamic>))
-      ),
-      '_links',
-    ),
-  ), json);
+  factory RenewDomainResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RenewDomainResponse(
+            orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
+            links: sdkRequired<Map<String, RenewDomainResponseLinksValue>>(
+              json['_links'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['_links'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          RenewDomainResponseLinksValue.fromJson(
+                              value as Map<String, dynamic>))),
+              '_links',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'orderId': orderId,
-    '_links': links.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        'orderId': orderId,
+        '_links': links.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 class UpdateDomainAutoRenewRequestBody implements SdkJsonModel {
@@ -124,21 +160,30 @@ class UpdateDomainAutoRenewRequestBody implements SdkJsonModel {
 
   const UpdateDomainAutoRenewRequestBody({required this.autoRenew});
 
-  UpdateDomainAutoRenewRequestBody Function({bool autoRenew}) get copyWith => _copyWith;
+  UpdateDomainAutoRenewRequestBody Function({bool autoRenew}) get copyWith =>
+      _copyWith;
 
-  UpdateDomainAutoRenewRequestBody _copyWith({Object? autoRenew = sdkOmittedValue}) => UpdateDomainAutoRenewRequestBody(
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as bool,
-  );
+  UpdateDomainAutoRenewRequestBody _copyWith(
+          {Object? autoRenew = sdkOmittedValue}) =>
+      UpdateDomainAutoRenewRequestBody(
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as bool,
+      );
 
-  factory UpdateDomainAutoRenewRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDomainAutoRenewRequestBody(
-    autoRenew: sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
-  ), json);
+  factory UpdateDomainAutoRenewRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDomainAutoRenewRequestBody(
+            autoRenew:
+                sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'autoRenew': autoRenew,
-  };
+        'autoRenew': autoRenew,
+      };
 }
 
 class UpdateDomainNameserversRequestBody implements SdkJsonModel {
@@ -146,26 +191,32 @@ class UpdateDomainNameserversRequestBody implements SdkJsonModel {
 
   const UpdateDomainNameserversRequestBody({required this.nameservers});
 
-  UpdateDomainNameserversRequestBody Function({List<String> nameservers}) get copyWith => _copyWith;
+  UpdateDomainNameserversRequestBody Function({List<String> nameservers})
+      get copyWith => _copyWith;
 
   UpdateDomainNameserversRequestBody _copyWith(
-    {Object? nameservers = sdkOmittedValue}
-  ) => UpdateDomainNameserversRequestBody(
-    nameservers: identical(nameservers, sdkOmittedValue) ? this.nameservers : nameservers as List<String>,
-  );
+          {Object? nameservers = sdkOmittedValue}) =>
+      UpdateDomainNameserversRequestBody(
+        nameservers: identical(nameservers, sdkOmittedValue)
+            ? this.nameservers
+            : nameservers as List<String>,
+      );
 
-  factory UpdateDomainNameserversRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDomainNameserversRequestBody(
-    nameservers: sdkRequired<List<String>>(
-      (json['nameservers'] as List?)?.map((e) => e as String).toList(),
-      'nameservers',
-    ),
-  ), json);
+  factory UpdateDomainNameserversRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDomainNameserversRequestBody(
+            nameservers: sdkRequired<List<String>>(
+              (json['nameservers'] as List?)?.map((e) => e as String).toList(),
+              'nameservers',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'nameservers': nameservers,
-  };
+        'nameservers': nameservers,
+      };
 }
 
 class GetOrderResponse implements SdkJsonModel {
@@ -173,10 +224,15 @@ class GetOrderResponse implements SdkJsonModel {
   final String orderId;
   final List<GetOrderResponseDomainsItem> domains;
   final GetOrderResponseStatus status;
+
   /// Typed representation of the `GetOrderResponseError` API schema.
   final GetOrderResponseError? error;
 
-  const GetOrderResponse({required this.orderId, required this.domains, required this.status, this.error});
+  const GetOrderResponse(
+      {required this.orderId,
+      required this.domains,
+      required this.status,
+      this.error});
 
   GetOrderResponse Function({
     String orderId,
@@ -190,36 +246,55 @@ class GetOrderResponse implements SdkJsonModel {
     Object? domains = sdkOmittedValue,
     Object? status = sdkOmittedValue,
     Object? error = sdkOmittedValue,
-  }) => GetOrderResponse(
-    orderId: identical(orderId, sdkOmittedValue) ? this.orderId : orderId as String,
-    domains: identical(domains, sdkOmittedValue) ? this.domains : domains as List<GetOrderResponseDomainsItem>,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetOrderResponseStatus,
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetOrderResponseError?,
-  );
+  }) =>
+      GetOrderResponse(
+        orderId: identical(orderId, sdkOmittedValue)
+            ? this.orderId
+            : orderId as String,
+        domains: identical(domains, sdkOmittedValue)
+            ? this.domains
+            : domains as List<GetOrderResponseDomainsItem>,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetOrderResponseStatus,
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetOrderResponseError?,
+      );
 
-  factory GetOrderResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetOrderResponse(
-    orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
-    domains: sdkRequired<List<GetOrderResponseDomainsItem>>(
-      (json['domains'] as List?)?.map((e) => GetOrderResponseDomainsItem.fromJson(e)).toList(),
-      'domains',
-    ),
-    status: sdkRequired<GetOrderResponseStatus>(
-      json['status'] != null ? GetOrderResponseStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    error: json['error'] != null ? GetOrderResponseError.fromJson(json['error']) : null,
-  ), json);
+  factory GetOrderResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponse(
+            orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
+            domains: sdkRequired<List<GetOrderResponseDomainsItem>>(
+              (json['domains'] as List?)
+                  ?.map((e) => GetOrderResponseDomainsItem.fromJson(e))
+                  .toList(),
+              'domains',
+            ),
+            status: sdkRequired<GetOrderResponseStatus>(
+              json['status'] != null
+                  ? GetOrderResponseStatus.fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            error: json['error'] != null
+                ? GetOrderResponseError.fromJson(json['error'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'orderId': orderId,
-    'domains': domains.map((item) => item.toJson()).toList(),
-    'status': status.toJson(),
-    if (error case final value?) 'error': value.toJson(),
-  };
+        'orderId': orderId,
+        'domains': domains.map((item) => item.toJson()).toList(),
+        'status': status.toJson(),
+        if (error case final value?) 'error': value.toJson(),
+      };
 }
 
-class GetConfigurableLogDrainResponseProjectsMetadataItem implements SdkJsonModel {
+class GetConfigurableLogDrainResponseProjectsMetadataItem
+    implements SdkJsonModel {
   final GetConfigurableLogDrainResponseProjectsMetadataItemFramework? framework;
   final String id;
   final String? latestDeployment;
@@ -244,36 +319,46 @@ class GetConfigurableLogDrainResponseProjectsMetadataItem implements SdkJsonMode
     Object? id = sdkOmittedValue,
     Object? latestDeployment = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetConfigurableLogDrainResponseProjectsMetadataItem(
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as GetConfigurableLogDrainResponseProjectsMetadataItemFramework?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    latestDeployment: identical(
-      latestDeployment,
-      sdkOmittedValue,
-    ) ? this.latestDeployment : latestDeployment as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      GetConfigurableLogDrainResponseProjectsMetadataItem(
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework
+                as GetConfigurableLogDrainResponseProjectsMetadataItemFramework?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        latestDeployment: identical(
+          latestDeployment,
+          sdkOmittedValue,
+        )
+            ? this.latestDeployment
+            : latestDeployment as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory GetConfigurableLogDrainResponseProjectsMetadataItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurableLogDrainResponseProjectsMetadataItem(
-    framework: json['framework'] != null
-      ? GetConfigurableLogDrainResponseProjectsMetadataItemFramework.fromJson(json['framework'] as String)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    latestDeployment: json['latestDeployment'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory GetConfigurableLogDrainResponseProjectsMetadataItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurableLogDrainResponseProjectsMetadataItem(
+            framework: json['framework'] != null
+                ? GetConfigurableLogDrainResponseProjectsMetadataItemFramework
+                    .fromJson(json['framework'] as String)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            latestDeployment: json['latestDeployment'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (framework case final value?) 'framework': value.toJson(),
-    'id': id,
-    if (latestDeployment case final value?) 'latestDeployment': value,
-    'name': name,
-  };
+        if (framework case final value?) 'framework': value.toJson(),
+        'id': id,
+        if (latestDeployment case final value?) 'latestDeployment': value,
+        'name': name,
+      };
 }
 
 class GetConfigurableLogDrainResponse implements SdkJsonModel {
@@ -283,7 +368,8 @@ class GetConfigurableLogDrainResponse implements SdkJsonModel {
   final String? integrationConfigurationUri;
   final String? integrationIcon;
   final String? integrationWebsite;
-  final List<GetConfigurableLogDrainResponseProjectsMetadataItem>? projectsMetadata;
+  final List<GetConfigurableLogDrainResponseProjectsMetadataItem>?
+      projectsMetadata;
 
   const GetConfigurableLogDrainResponse({
     this.clientId,
@@ -313,46 +399,69 @@ class GetConfigurableLogDrainResponse implements SdkJsonModel {
     Object? integrationIcon = sdkOmittedValue,
     Object? integrationWebsite = sdkOmittedValue,
     Object? projectsMetadata = sdkOmittedValue,
-  }) => GetConfigurableLogDrainResponse(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    createdFrom: identical(createdFrom, sdkOmittedValue) ? this.createdFrom : createdFrom as String,
-    integrationConfigurationUri: identical(
-      integrationConfigurationUri,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationUri : integrationConfigurationUri as String?,
-    integrationIcon: identical(integrationIcon, sdkOmittedValue) ? this.integrationIcon : integrationIcon as String?,
-    integrationWebsite: identical(
-      integrationWebsite,
-      sdkOmittedValue,
-    ) ? this.integrationWebsite : integrationWebsite as String?,
-    projectsMetadata: identical(
-      projectsMetadata,
-      sdkOmittedValue,
-    ) ? this.projectsMetadata : projectsMetadata as List<GetConfigurableLogDrainResponseProjectsMetadataItem>?,
-  );
+  }) =>
+      GetConfigurableLogDrainResponse(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        createdFrom: identical(createdFrom, sdkOmittedValue)
+            ? this.createdFrom
+            : createdFrom as String,
+        integrationConfigurationUri: identical(
+          integrationConfigurationUri,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationUri
+            : integrationConfigurationUri as String?,
+        integrationIcon: identical(integrationIcon, sdkOmittedValue)
+            ? this.integrationIcon
+            : integrationIcon as String?,
+        integrationWebsite: identical(
+          integrationWebsite,
+          sdkOmittedValue,
+        )
+            ? this.integrationWebsite
+            : integrationWebsite as String?,
+        projectsMetadata: identical(
+          projectsMetadata,
+          sdkOmittedValue,
+        )
+            ? this.projectsMetadata
+            : projectsMetadata
+                as List<GetConfigurableLogDrainResponseProjectsMetadataItem>?,
+      );
 
   factory GetConfigurableLogDrainResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurableLogDrainResponse(
-    clientId: json['clientId'] as String?,
-    configurationId: json['configurationId'] as String?,
-    createdFrom: sdkRequired<String>(json['createdFrom'] as String?, 'createdFrom'),
-    integrationConfigurationUri: json['integrationConfigurationUri'] as String?,
-    integrationIcon: json['integrationIcon'] as String?,
-    integrationWebsite: json['integrationWebsite'] as String?,
-    projectsMetadata: (json['projectsMetadata'] as List?)?.map(
-      (e) => GetConfigurableLogDrainResponseProjectsMetadataItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+      sdkKeepRawJson(
+          GetConfigurableLogDrainResponse(
+            clientId: json['clientId'] as String?,
+            configurationId: json['configurationId'] as String?,
+            createdFrom: sdkRequired<String>(
+                json['createdFrom'] as String?, 'createdFrom'),
+            integrationConfigurationUri:
+                json['integrationConfigurationUri'] as String?,
+            integrationIcon: json['integrationIcon'] as String?,
+            integrationWebsite: json['integrationWebsite'] as String?,
+            projectsMetadata: (json['projectsMetadata'] as List?)
+                ?.map((e) => GetConfigurableLogDrainResponseProjectsMetadataItem
+                    .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    if (configurationId case final value?) 'configurationId': value,
-    'createdFrom': createdFrom,
-    if (integrationConfigurationUri case final value?) 'integrationConfigurationUri': value,
-    if (integrationIcon case final value?) 'integrationIcon': value,
-    if (integrationWebsite case final value?) 'integrationWebsite': value,
-    if (projectsMetadata case final value?) 'projectsMetadata': value.map((item) => item.toJson()).toList(),
-  };
+        if (clientId case final value?) 'clientId': value,
+        if (configurationId case final value?) 'configurationId': value,
+        'createdFrom': createdFrom,
+        if (integrationConfigurationUri case final value?)
+          'integrationConfigurationUri': value,
+        if (integrationIcon case final value?) 'integrationIcon': value,
+        if (integrationWebsite case final value?) 'integrationWebsite': value,
+        if (projectsMetadata case final value?)
+          'projectsMetadata': value.map((item) => item.toJson()).toList(),
+      };
 }

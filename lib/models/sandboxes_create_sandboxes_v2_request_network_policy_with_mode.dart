@@ -10,18 +10,23 @@ class CreateSandboxesV2RequestNetworkPolicyWithMode implements SdkJsonModel {
   /// The network access policy mode. Use \"allow-all\" to permit all outbound traffic. Use \"deny-all\" to block all
   /// outbound traffic. Use \"custom\" to specify explicit allow/deny rules.
   final CreateSandboxesV2RequestNetworkPolicyWithModeMode mode;
+
   /// List of domain names the sandbox is allowed to connect to. Only applies when mode is \"custom\". Supports wildcard
   /// patterns (e.g., \"*.example.com\" matches all subdomains).
   final List<String>? allowedDomains;
+
   /// List of IP address ranges (in CIDR notation) the sandbox is allowed to connect to. Traffic to these addresses
   /// bypasses domain-based restrictions.
   final List<String>? allowedCidrs;
+
   /// List of IP address ranges (in CIDR notation) the sandbox is blocked from connecting to. These rules take
   /// precedence over all allowed rules.
   final List<String>? deniedCidrs;
+
   /// HTTP header injection rules for outgoing requests matching specific domains. Traffic to matching domains will be
   /// intercepted instead of proxied through encrypted connections.
-  final List<CreateSandboxesV2RequestNetworkPolicyWithModeInjectionRulesItem>? injectionRules;
+  final List<CreateSandboxesV2RequestNetworkPolicyWithModeInjectionRulesItem>?
+      injectionRules;
 
   const CreateSandboxesV2RequestNetworkPolicyWithMode({
     required this.mode,
@@ -36,7 +41,8 @@ class CreateSandboxesV2RequestNetworkPolicyWithMode implements SdkJsonModel {
     List<String>? allowedDomains,
     List<String>? allowedCidrs,
     List<String>? deniedCidrs,
-    List<CreateSandboxesV2RequestNetworkPolicyWithModeInjectionRulesItem>? injectionRules,
+    List<CreateSandboxesV2RequestNetworkPolicyWithModeInjectionRulesItem>?
+        injectionRules,
   }) get copyWith => _copyWith;
 
   CreateSandboxesV2RequestNetworkPolicyWithMode _copyWith({
@@ -45,46 +51,76 @@ class CreateSandboxesV2RequestNetworkPolicyWithMode implements SdkJsonModel {
     Object? allowedCidrs = sdkOmittedValue,
     Object? deniedCidrs = sdkOmittedValue,
     Object? injectionRules = sdkOmittedValue,
-  }) => CreateSandboxesV2RequestNetworkPolicyWithMode(
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as CreateSandboxesV2RequestNetworkPolicyWithModeMode,
-    allowedDomains: identical(allowedDomains, sdkOmittedValue) ? this.allowedDomains : allowedDomains as List<String>?,
-    allowedCidrs: identical(allowedCidrs, sdkOmittedValue) ? this.allowedCidrs : allowedCidrs as List<String>?,
-    deniedCidrs: identical(deniedCidrs, sdkOmittedValue) ? this.deniedCidrs : deniedCidrs as List<String>?,
-    injectionRules: identical(
-      injectionRules,
-      sdkOmittedValue,
-    ) ? this.injectionRules : injectionRules as List<CreateSandboxesV2RequestNetworkPolicyWithModeInjectionRulesItem>?,
-  );
+  }) =>
+      CreateSandboxesV2RequestNetworkPolicyWithMode(
+        mode: identical(mode, sdkOmittedValue)
+            ? this.mode
+            : mode as CreateSandboxesV2RequestNetworkPolicyWithModeMode,
+        allowedDomains: identical(allowedDomains, sdkOmittedValue)
+            ? this.allowedDomains
+            : allowedDomains as List<String>?,
+        allowedCidrs: identical(allowedCidrs, sdkOmittedValue)
+            ? this.allowedCidrs
+            : allowedCidrs as List<String>?,
+        deniedCidrs: identical(deniedCidrs, sdkOmittedValue)
+            ? this.deniedCidrs
+            : deniedCidrs as List<String>?,
+        injectionRules: identical(
+          injectionRules,
+          sdkOmittedValue,
+        )
+            ? this.injectionRules
+            : injectionRules as List<
+                CreateSandboxesV2RequestNetworkPolicyWithModeInjectionRulesItem>?,
+      );
 
-  factory CreateSandboxesV2RequestNetworkPolicyWithMode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV2RequestNetworkPolicyWithMode(
-    mode: sdkRequired<CreateSandboxesV2RequestNetworkPolicyWithModeMode>(
-      json['mode'] != null ? CreateSandboxesV2RequestNetworkPolicyWithModeMode.fromJson(json['mode'] as String) : null,
-      'mode',
-    ),
-    allowedDomains: (json['allowedDomains'] as List?)?.map((e) => e as String).toList(),
-    allowedCidrs: (json['allowedCIDRs'] as List?)?.map((e) => e as String).toList(),
-    deniedCidrs: (json['deniedCIDRs'] as List?)?.map((e) => e as String).toList(),
-    injectionRules: (json['injectionRules'] as List?)?.map(
-      (e) => CreateSandboxesV2RequestNetworkPolicyWithModeInjectionRulesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory CreateSandboxesV2RequestNetworkPolicyWithMode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV2RequestNetworkPolicyWithMode(
+            mode:
+                sdkRequired<CreateSandboxesV2RequestNetworkPolicyWithModeMode>(
+              json['mode'] != null
+                  ? CreateSandboxesV2RequestNetworkPolicyWithModeMode.fromJson(
+                      json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+            allowedDomains: (json['allowedDomains'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            allowedCidrs: (json['allowedCIDRs'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            deniedCidrs: (json['deniedCIDRs'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            injectionRules: (json['injectionRules'] as List?)
+                ?.map((e) =>
+                    CreateSandboxesV2RequestNetworkPolicyWithModeInjectionRulesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mode': mode.toJson(),
-    if (allowedDomains case final value?) 'allowedDomains': value,
-    if (allowedCidrs case final value?) 'allowedCIDRs': value,
-    if (deniedCidrs case final value?) 'deniedCIDRs': value,
-    if (injectionRules case final value?) 'injectionRules': value.map((item) => item.toJson()).toList(),
-  };
+        'mode': mode.toJson(),
+        if (allowedDomains case final value?) 'allowedDomains': value,
+        if (allowedCidrs case final value?) 'allowedCIDRs': value,
+        if (deniedCidrs case final value?) 'deniedCIDRs': value,
+        if (injectionRules case final value?)
+          'injectionRules': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets implements SdkJsonModel {
+class CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets
+    implements SdkJsonModel {
   final List<String>? allow;
   final List<String>? deny;
 
-  const CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets({this.allow, this.deny});
+  const CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets(
+      {this.allow, this.deny});
 
   CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets Function({
     List<String>? allow,
@@ -94,29 +130,38 @@ class CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets implements SdkJsonMo
   CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets _copyWith({
     Object? allow = sdkOmittedValue,
     Object? deny = sdkOmittedValue,
-  }) => CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets(
-    allow: identical(allow, sdkOmittedValue) ? this.allow : allow as List<String>?,
-    deny: identical(deny, sdkOmittedValue) ? this.deny : deny as List<String>?,
-  );
+  }) =>
+      CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets(
+        allow: identical(allow, sdkOmittedValue)
+            ? this.allow
+            : allow as List<String>?,
+        deny: identical(deny, sdkOmittedValue)
+            ? this.deny
+            : deny as List<String>?,
+      );
 
-  factory CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets(
-    allow: (json['allow'] as List?)?.map((e) => e as String).toList(),
-    deny: (json['deny'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets(
+            allow: (json['allow'] as List?)?.map((e) => e as String).toList(),
+            deny: (json['deny'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (allow case final value?) 'allow': value,
-    if (deny case final value?) 'deny': value,
-  };
+        if (allow case final value?) 'allow': value,
+        if (deny case final value?) 'deny': value,
+      };
 }
 
 class CreateSandboxesV2RequestNetworkPolicyWithAllow implements SdkJsonModel {
   final CreateSandboxesV2RequestNetworkPolicyWithAllowAllow? allow;
   final CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets? subnets;
 
-  const CreateSandboxesV2RequestNetworkPolicyWithAllow({this.allow, this.subnets});
+  const CreateSandboxesV2RequestNetworkPolicyWithAllow(
+      {this.allow, this.subnets});
 
   CreateSandboxesV2RequestNetworkPolicyWithAllow Function({
     CreateSandboxesV2RequestNetworkPolicyWithAllowAllow? allow,
@@ -126,30 +171,42 @@ class CreateSandboxesV2RequestNetworkPolicyWithAllow implements SdkJsonModel {
   CreateSandboxesV2RequestNetworkPolicyWithAllow _copyWith({
     Object? allow = sdkOmittedValue,
     Object? subnets = sdkOmittedValue,
-  }) => CreateSandboxesV2RequestNetworkPolicyWithAllow(
-    allow: identical(
-      allow,
-      sdkOmittedValue,
-    ) ? this.allow : allow as CreateSandboxesV2RequestNetworkPolicyWithAllowAllow?,
-    subnets: identical(
-      subnets,
-      sdkOmittedValue,
-    ) ? this.subnets : subnets as CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets?,
-  );
+  }) =>
+      CreateSandboxesV2RequestNetworkPolicyWithAllow(
+        allow: identical(
+          allow,
+          sdkOmittedValue,
+        )
+            ? this.allow
+            : allow as CreateSandboxesV2RequestNetworkPolicyWithAllowAllow?,
+        subnets: identical(
+          subnets,
+          sdkOmittedValue,
+        )
+            ? this.subnets
+            : subnets as CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets?,
+      );
 
-  factory CreateSandboxesV2RequestNetworkPolicyWithAllow.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV2RequestNetworkPolicyWithAllow(
-    allow: json['allow'] != null ? CreateSandboxesV2RequestNetworkPolicyWithAllowAllow.fromJson(json['allow']) : null,
-    subnets: json['subnets'] != null
-      ? CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets.fromJson(json['subnets'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory CreateSandboxesV2RequestNetworkPolicyWithAllow.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV2RequestNetworkPolicyWithAllow(
+            allow: json['allow'] != null
+                ? CreateSandboxesV2RequestNetworkPolicyWithAllowAllow.fromJson(
+                    json['allow'])
+                : null,
+            subnets: json['subnets'] != null
+                ? CreateSandboxesV2RequestNetworkPolicyWithAllowSubnets
+                    .fromJson(json['subnets'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (allow case final value?) 'allow': value.toJson(),
-    if (subnets case final value?) 'subnets': value.toJson(),
-  };
+        if (allow case final value?) 'allow': value.toJson(),
+        if (subnets case final value?) 'subnets': value.toJson(),
+      };
 }
 
 sealed class CreateSandboxesV2RequestNetworkPolicy extends SdkUnion {
@@ -157,13 +214,15 @@ sealed class CreateSandboxesV2RequestNetworkPolicy extends SdkUnion {
   factory CreateSandboxesV2RequestNetworkPolicy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CreateSandboxesV2RequestNetworkPolicyWithMode.fromJson(json);
+        final value =
+            CreateSandboxesV2RequestNetworkPolicyWithMode.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return CreateSandboxesV2RequestNetworkPolicyWithModeModel(value);
         }
       } catch (_) {}
       try {
-        final value = CreateSandboxesV2RequestNetworkPolicyWithAllow.fromJson(json);
+        final value =
+            CreateSandboxesV2RequestNetworkPolicyWithAllow.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return CreateSandboxesV2RequestNetworkPolicyWithAllowModel(value);
         }
@@ -171,26 +230,31 @@ sealed class CreateSandboxesV2RequestNetworkPolicy extends SdkUnion {
     }
     try {
       return CreateSandboxesV2RequestNetworkPolicyWithModeModel(
-        CreateSandboxesV2RequestNetworkPolicyWithMode.fromJson(json as Map<String, dynamic>)
-      );
+          CreateSandboxesV2RequestNetworkPolicyWithMode.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateSandboxesV2RequestNetworkPolicyWithAllowModel(
-        CreateSandboxesV2RequestNetworkPolicyWithAllow.fromJson(json as Map<String, dynamic>)
-      );
+          CreateSandboxesV2RequestNetworkPolicyWithAllow.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateSandboxesV2RequestNetworkPolicy");
+    throw FormatException(
+        "No variant matched for CreateSandboxesV2RequestNetworkPolicy");
   }
 }
 
-final class CreateSandboxesV2RequestNetworkPolicyWithModeModel extends CreateSandboxesV2RequestNetworkPolicy {
+final class CreateSandboxesV2RequestNetworkPolicyWithModeModel
+    extends CreateSandboxesV2RequestNetworkPolicy {
   final CreateSandboxesV2RequestNetworkPolicyWithMode value;
   const CreateSandboxesV2RequestNetworkPolicyWithModeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateSandboxesV2RequestNetworkPolicyWithAllowModel extends CreateSandboxesV2RequestNetworkPolicy {
+final class CreateSandboxesV2RequestNetworkPolicyWithAllowModel
+    extends CreateSandboxesV2RequestNetworkPolicy {
   final CreateSandboxesV2RequestNetworkPolicyWithAllow value;
   const CreateSandboxesV2RequestNetworkPolicyWithAllowModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

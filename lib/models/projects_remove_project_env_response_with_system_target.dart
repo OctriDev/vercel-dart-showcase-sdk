@@ -8,27 +8,33 @@ sealed class RemoveProjectEnvResponseWithSystemTarget extends SdkUnion {
   const RemoveProjectEnvResponseWithSystemTarget();
   factory RemoveProjectEnvResponseWithSystemTarget.fromJson(Object? json) {
     if (json is List) {
-      return RemoveProjectEnvResponseWithSystemTargetList(
-        json.map((item) => RemoveProjectEnvResponseWithSystemTargetItem.fromJson(item as String)).toList()
-      );
+      return RemoveProjectEnvResponseWithSystemTargetList(json
+          .map((item) => RemoveProjectEnvResponseWithSystemTargetItem.fromJson(
+              item as String))
+          .toList());
     }
     try {
       return RemoveProjectEnvResponseWithSystemTargetPresetModel(
-        RemoveProjectEnvResponseWithSystemTargetPreset.fromJson(json as String)
-      );
+          RemoveProjectEnvResponseWithSystemTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for RemoveProjectEnvResponseWithSystemTarget");
+    throw FormatException(
+        "No variant matched for RemoveProjectEnvResponseWithSystemTarget");
   }
 }
 
-final class RemoveProjectEnvResponseWithSystemTargetList extends RemoveProjectEnvResponseWithSystemTarget {
+final class RemoveProjectEnvResponseWithSystemTargetList
+    extends RemoveProjectEnvResponseWithSystemTarget {
   final List<RemoveProjectEnvResponseWithSystemTargetItem> value;
   const RemoveProjectEnvResponseWithSystemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class RemoveProjectEnvResponseWithSystemTargetPresetModel extends RemoveProjectEnvResponseWithSystemTarget {
+final class RemoveProjectEnvResponseWithSystemTargetPresetModel
+    extends RemoveProjectEnvResponseWithSystemTarget {
   final RemoveProjectEnvResponseWithSystemTargetPreset value;
   const RemoveProjectEnvResponseWithSystemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

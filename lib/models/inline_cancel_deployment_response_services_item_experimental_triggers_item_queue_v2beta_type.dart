@@ -9,18 +9,22 @@ enum CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunc
   queueV2beta;
 
   static CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v2beta': return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta;
-      default: throw ArgumentError(
-        'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType: $value'
-      );
+      case 'queue/v2beta':
+        return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta: return 'queue/v2beta';
+      case CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta:
+        return 'queue/v2beta';
     }
   }
 
@@ -33,18 +37,22 @@ enum CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunc
   scheduleV1beta;
 
   static CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'schedule/v1beta': return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta;
-      default: throw ArgumentError(
-        'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value'
-      );
+      case 'schedule/v1beta':
+        return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta: return 'schedule/v1beta';
+      case CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta:
+        return 'schedule/v1beta';
     }
   }
 
@@ -53,27 +61,33 @@ enum CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunc
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
+          ._(value);
 
-  static const max = CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax._('max');
+  static const max =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
+          ._('max');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Event type - must be "queue/v1beta" (REQUIRED)
@@ -81,18 +95,22 @@ enum CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExp
   queueV1beta;
 
   static CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v1beta': return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta;
-      default: throw ArgumentError(
-        'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType: $value'
-      );
+      case 'queue/v1beta':
+        return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta: return 'queue/v1beta';
+      case CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta:
+        return 'queue/v1beta';
     }
   }
 
@@ -105,18 +123,22 @@ enum CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExp
   queueV2beta;
 
   static CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v2beta': return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta;
-      default: throw ArgumentError(
-        'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType: $value'
-      );
+      case 'queue/v2beta':
+        return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta: return 'queue/v2beta';
+      case CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta:
+        return 'queue/v2beta';
     }
   }
 
@@ -129,18 +151,22 @@ enum CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExp
   scheduleV1beta;
 
   static CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'schedule/v1beta': return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta;
-      default: throw ArgumentError(
-        'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType: $value'
-      );
+      case 'schedule/v1beta':
+        return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta: return 'schedule/v1beta';
+      case CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta:
+        return 'schedule/v1beta';
     }
   }
 
@@ -149,175 +175,229 @@ enum CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExp
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
+          ._(value);
 
-  static const max = CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax._('max');
+  static const max =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
+          ._('max');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType
+          ._(value);
 
-  static const host = CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType._('host');
+  static const host =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType
+          ._('host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType
+          ._(value);
 
-  static const cookie = CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType._('cookie');
-  static const header = CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType._('header');
-  static const query = CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType._('query');
+  static const cookie =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType
+          ._('cookie');
+  static const header =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType
+          ._('header');
+  static const query =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType
+          ._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType
+          ._(value);
 
-  static const host = CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType._('host');
+  static const host =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType
+          ._('host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType
+          ._(value);
 
-  static const cookie = CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType._('cookie');
-  static const header = CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType._('header');
-  static const query = CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType._('query');
+  static const cookie =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType
+          ._('cookie');
+  static const header =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType
+          ._('header');
+  static const query =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType
+          ._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType
+          ._(value);
 
-  static const host = CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType._('host');
+  static const host =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType
+          ._('host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType
+          ._(value);
 
-  static const cookie = CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType._('cookie');
-  static const header = CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType._('header');
-  static const query = CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType._('query');
+  static const cookie =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType
+          ._('cookie');
+  static const header =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType
+          ._('header');
+  static const query =
+      CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType
+          ._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -5,316 +5,381 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateDeploymentResponseLambdasFunctionsValueAffinityMode {
-
   final String value;
 
   const CreateDeploymentResponseLambdasFunctionsValueAffinityMode._(this.value);
 
-  factory CreateDeploymentResponseLambdasFunctionsValueAffinityMode.fromJson(String value) =>
-    CreateDeploymentResponseLambdasFunctionsValueAffinityMode._(value);
+  factory CreateDeploymentResponseLambdasFunctionsValueAffinityMode.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasFunctionsValueAffinityMode._(value);
 
-  static const strict = CreateDeploymentResponseLambdasFunctionsValueAffinityMode._('strict');
+  static const strict =
+      CreateDeploymentResponseLambdasFunctionsValueAffinityMode._('strict');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasFunctionsValueAffinityMode && other.value == value;
+      other is CreateDeploymentResponseLambdasFunctionsValueAffinityMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasFunctionsValueArchitecture {
-
   final String value;
 
   const CreateDeploymentResponseLambdasFunctionsValueArchitecture._(this.value);
 
-  factory CreateDeploymentResponseLambdasFunctionsValueArchitecture.fromJson(String value) =>
-    CreateDeploymentResponseLambdasFunctionsValueArchitecture._(value);
+  factory CreateDeploymentResponseLambdasFunctionsValueArchitecture.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasFunctionsValueArchitecture._(value);
 
-  static const arm64 = CreateDeploymentResponseLambdasFunctionsValueArchitecture._('arm64');
-  static const x8664 = CreateDeploymentResponseLambdasFunctionsValueArchitecture._('x86_64');
+  static const arm64 =
+      CreateDeploymentResponseLambdasFunctionsValueArchitecture._('arm64');
+  static const x8664 =
+      CreateDeploymentResponseLambdasFunctionsValueArchitecture._('x86_64');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasFunctionsValueArchitecture && other.value == value;
+      other is CreateDeploymentResponseLambdasFunctionsValueArchitecture &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation._(this.value);
+  const CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation._(value);
+  factory CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation._(
+          value);
 
-  static const false_ = CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation._(false);
-  static const true_ = CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation._(
+          false);
+  static const true_ =
+      CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasFunctionsValueSupportsCancellation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasImagesContentDispositionType {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasImagesContentDispositionType._(this.value);
+  const CreateDeploymentResponseLambdasImagesContentDispositionType._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasImagesContentDispositionType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasImagesContentDispositionType._(value);
+  factory CreateDeploymentResponseLambdasImagesContentDispositionType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasImagesContentDispositionType._(value);
 
-  static const attachment = CreateDeploymentResponseLambdasImagesContentDispositionType._('attachment');
-  static const inline = CreateDeploymentResponseLambdasImagesContentDispositionType._('inline');
+  static const attachment =
+      CreateDeploymentResponseLambdasImagesContentDispositionType._(
+          'attachment');
+  static const inline =
+      CreateDeploymentResponseLambdasImagesContentDispositionType._('inline');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasImagesContentDispositionType && other.value == value;
+      other is CreateDeploymentResponseLambdasImagesContentDispositionType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG._(this.value);
 
-  factory CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG._(value);
+  factory CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG._(false);
-  static const true_ = CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG && other.value == value;
+      other is CreateDeploymentResponseLambdasImagesDangerouslyAllowSVG &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasImagesFormatsItem {
-
   final String value;
 
   const CreateDeploymentResponseLambdasImagesFormatsItem._(this.value);
 
-  factory CreateDeploymentResponseLambdasImagesFormatsItem.fromJson(String value) =>
-    CreateDeploymentResponseLambdasImagesFormatsItem._(value);
+  factory CreateDeploymentResponseLambdasImagesFormatsItem.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasImagesFormatsItem._(value);
 
-  static const imageAvif = CreateDeploymentResponseLambdasImagesFormatsItem._('image/avif');
-  static const imageWebp = CreateDeploymentResponseLambdasImagesFormatsItem._('image/webp');
+  static const imageAvif =
+      CreateDeploymentResponseLambdasImagesFormatsItem._('image/avif');
+  static const imageWebp =
+      CreateDeploymentResponseLambdasImagesFormatsItem._('image/webp');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateDeploymentResponseLambdasImagesFormatsItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateDeploymentResponseLambdasImagesFormatsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Must be `http` or `https`.
 final class CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol._(this.value);
+  const CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol.fromJson(String value) =>
-    CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol._(value);
+  factory CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol._(value);
 
-  static const http = CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol._('http');
-  static const https = CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol._('https');
+  static const http =
+      CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol._('http');
+  static const https =
+      CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol._(
+          'https');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasIntegrationsStatus {
-
   final String value;
 
   const CreateDeploymentResponseLambdasIntegrationsStatus._(this.value);
 
-  factory CreateDeploymentResponseLambdasIntegrationsStatus.fromJson(String value) =>
-    CreateDeploymentResponseLambdasIntegrationsStatus._(value);
+  factory CreateDeploymentResponseLambdasIntegrationsStatus.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasIntegrationsStatus._(value);
 
-  static const error = CreateDeploymentResponseLambdasIntegrationsStatus._('error');
-  static const pending = CreateDeploymentResponseLambdasIntegrationsStatus._('pending');
-  static const ready = CreateDeploymentResponseLambdasIntegrationsStatus._('ready');
-  static const skipped = CreateDeploymentResponseLambdasIntegrationsStatus._('skipped');
-  static const timeout = CreateDeploymentResponseLambdasIntegrationsStatus._('timeout');
+  static const error =
+      CreateDeploymentResponseLambdasIntegrationsStatus._('error');
+  static const pending =
+      CreateDeploymentResponseLambdasIntegrationsStatus._('pending');
+  static const ready =
+      CreateDeploymentResponseLambdasIntegrationsStatus._('ready');
+  static const skipped =
+      CreateDeploymentResponseLambdasIntegrationsStatus._('skipped');
+  static const timeout =
+      CreateDeploymentResponseLambdasIntegrationsStatus._('timeout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateDeploymentResponseLambdasIntegrationsStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateDeploymentResponseLambdasIntegrationsStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasIsFirstBranchDeployment {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasIsFirstBranchDeployment._(this.value);
 
-  factory CreateDeploymentResponseLambdasIsFirstBranchDeployment.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasIsFirstBranchDeployment._(value);
+  factory CreateDeploymentResponseLambdasIsFirstBranchDeployment.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasIsFirstBranchDeployment._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasIsFirstBranchDeployment._(false);
-  static const true_ = CreateDeploymentResponseLambdasIsFirstBranchDeployment._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasIsFirstBranchDeployment._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasIsFirstBranchDeployment._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasIsFirstBranchDeployment && other.value == value;
+      other is CreateDeploymentResponseLambdasIsFirstBranchDeployment &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue._(this.value);
 
-  factory CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue._(value);
+  factory CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue._(false);
-  static const true_ = CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue && other.value == value;
+      other is CreateDeploymentResponseLambdasIsInConcurrentBuildsQueue &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this deployment completed through the instant static fast path.
 final class CreateDeploymentResponseLambdasIsInstantStatic {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasIsInstantStatic._(this.value);
 
   factory CreateDeploymentResponseLambdasIsInstantStatic.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasIsInstantStatic._(value);
+      CreateDeploymentResponseLambdasIsInstantStatic._(value);
 
   static const false_ = CreateDeploymentResponseLambdasIsInstantStatic._(false);
   static const true_ = CreateDeploymentResponseLambdasIsInstantStatic._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateDeploymentResponseLambdasIsInstantStatic && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateDeploymentResponseLambdasIsInstantStatic &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasIsInSystemBuildsQueue {
-
   final bool value;
 
   const CreateDeploymentResponseLambdasIsInSystemBuildsQueue._(this.value);
 
-  factory CreateDeploymentResponseLambdasIsInSystemBuildsQueue.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasIsInSystemBuildsQueue._(value);
+  factory CreateDeploymentResponseLambdasIsInSystemBuildsQueue.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasIsInSystemBuildsQueue._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasIsInSystemBuildsQueue._(false);
-  static const true_ = CreateDeploymentResponseLambdasIsInSystemBuildsQueue._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasIsInSystemBuildsQueue._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasIsInSystemBuildsQueue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasIsInSystemBuildsQueue && other.value == value;
+      other is CreateDeploymentResponseLambdasIsInSystemBuildsQueue &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasLambdasItemReadyState {
-
   final String value;
 
   const CreateDeploymentResponseLambdasLambdasItemReadyState._(this.value);
 
-  factory CreateDeploymentResponseLambdasLambdasItemReadyState.fromJson(String value) =>
-    CreateDeploymentResponseLambdasLambdasItemReadyState._(value);
+  factory CreateDeploymentResponseLambdasLambdasItemReadyState.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasLambdasItemReadyState._(value);
 
-  static const building = CreateDeploymentResponseLambdasLambdasItemReadyState._('BUILDING');
-  static const error = CreateDeploymentResponseLambdasLambdasItemReadyState._('ERROR');
-  static const initializing = CreateDeploymentResponseLambdasLambdasItemReadyState._('INITIALIZING');
-  static const ready = CreateDeploymentResponseLambdasLambdasItemReadyState._('READY');
+  static const building =
+      CreateDeploymentResponseLambdasLambdasItemReadyState._('BUILDING');
+  static const error =
+      CreateDeploymentResponseLambdasLambdasItemReadyState._('ERROR');
+  static const initializing =
+      CreateDeploymentResponseLambdasLambdasItemReadyState._('INITIALIZING');
+  static const ready =
+      CreateDeploymentResponseLambdasLambdasItemReadyState._('READY');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasLambdasItemReadyState && other.value == value;
+      other is CreateDeploymentResponseLambdasLambdasItemReadyState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

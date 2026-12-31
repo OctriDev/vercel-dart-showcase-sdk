@@ -5,36 +5,51 @@ part of 'projects_filter.dart';
 
 // projects_filter domain models
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

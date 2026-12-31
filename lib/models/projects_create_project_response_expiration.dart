@@ -10,54 +10,74 @@ class CreateProjectResponseExpirationWithExpiresAt implements SdkJsonModel {
 
   const CreateProjectResponseExpirationWithExpiresAt({required this.expiresAt});
 
-  CreateProjectResponseExpirationWithExpiresAt Function({double expiresAt}) get copyWith => _copyWith;
+  CreateProjectResponseExpirationWithExpiresAt Function({double expiresAt})
+      get copyWith => _copyWith;
 
   CreateProjectResponseExpirationWithExpiresAt _copyWith(
-    {Object? expiresAt = sdkOmittedValue}
-  ) => CreateProjectResponseExpirationWithExpiresAt(
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-  );
+          {Object? expiresAt = sdkOmittedValue}) =>
+      CreateProjectResponseExpirationWithExpiresAt(
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+      );
 
-  factory CreateProjectResponseExpirationWithExpiresAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseExpirationWithExpiresAt(
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-  ), json);
+  factory CreateProjectResponseExpirationWithExpiresAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseExpirationWithExpiresAt(
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expiresAt': expiresAt,
-  };
+        'expiresAt': expiresAt,
+      };
 }
 
 class CreateProjectResponseExpirationWithLockedAt implements SdkJsonModel {
   /// Unix ms timestamp when the project was locked.
   final double lockedAt;
+
   /// userId of the actor that triggered the lock (system or admin).
   final String lockedBy;
 
-  const CreateProjectResponseExpirationWithLockedAt({required this.lockedAt, required this.lockedBy});
+  const CreateProjectResponseExpirationWithLockedAt(
+      {required this.lockedAt, required this.lockedBy});
 
-  CreateProjectResponseExpirationWithLockedAt Function({double lockedAt, String lockedBy}) get copyWith => _copyWith;
+  CreateProjectResponseExpirationWithLockedAt Function(
+      {double lockedAt, String lockedBy}) get copyWith => _copyWith;
 
   CreateProjectResponseExpirationWithLockedAt _copyWith({
     Object? lockedAt = sdkOmittedValue,
     Object? lockedBy = sdkOmittedValue,
-  }) => CreateProjectResponseExpirationWithLockedAt(
-    lockedAt: identical(lockedAt, sdkOmittedValue) ? this.lockedAt : lockedAt as double,
-    lockedBy: identical(lockedBy, sdkOmittedValue) ? this.lockedBy : lockedBy as String,
-  );
+  }) =>
+      CreateProjectResponseExpirationWithLockedAt(
+        lockedAt: identical(lockedAt, sdkOmittedValue)
+            ? this.lockedAt
+            : lockedAt as double,
+        lockedBy: identical(lockedBy, sdkOmittedValue)
+            ? this.lockedBy
+            : lockedBy as String,
+      );
 
-  factory CreateProjectResponseExpirationWithLockedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseExpirationWithLockedAt(
-    lockedAt: sdkRequired<double>((json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
-    lockedBy: sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
-  ), json);
+  factory CreateProjectResponseExpirationWithLockedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseExpirationWithLockedAt(
+            lockedAt: sdkRequired<double>(
+                (json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
+            lockedBy:
+                sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'lockedAt': lockedAt,
-    'lockedBy': lockedBy,
-  };
+        'lockedAt': lockedAt,
+        'lockedBy': lockedBy,
+      };
 }
 
 sealed class CreateProjectResponseExpiration extends SdkUnion {
@@ -65,36 +85,47 @@ sealed class CreateProjectResponseExpiration extends SdkUnion {
   factory CreateProjectResponseExpiration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CreateProjectResponseExpirationWithExpiresAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseExpirationWithExpiresAtModel(value); }
+        final value =
+            CreateProjectResponseExpirationWithExpiresAt.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return CreateProjectResponseExpirationWithExpiresAtModel(value);
+        }
       } catch (_) {}
       try {
-        final value = CreateProjectResponseExpirationWithLockedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseExpirationWithLockedAtModel(value); }
+        final value =
+            CreateProjectResponseExpirationWithLockedAt.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return CreateProjectResponseExpirationWithLockedAtModel(value);
+        }
       } catch (_) {}
     }
     try {
       return CreateProjectResponseExpirationWithExpiresAtModel(
-        CreateProjectResponseExpirationWithExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
+          CreateProjectResponseExpirationWithExpiresAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateProjectResponseExpirationWithLockedAtModel(
-        CreateProjectResponseExpirationWithLockedAt.fromJson(json as Map<String, dynamic>)
-      );
+          CreateProjectResponseExpirationWithLockedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateProjectResponseExpiration");
+    throw FormatException(
+        "No variant matched for CreateProjectResponseExpiration");
   }
 }
 
-final class CreateProjectResponseExpirationWithExpiresAtModel extends CreateProjectResponseExpiration {
+final class CreateProjectResponseExpirationWithExpiresAtModel
+    extends CreateProjectResponseExpiration {
   final CreateProjectResponseExpirationWithExpiresAt value;
   const CreateProjectResponseExpirationWithExpiresAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseExpirationWithLockedAtModel extends CreateProjectResponseExpiration {
+final class CreateProjectResponseExpirationWithLockedAtModel
+    extends CreateProjectResponseExpiration {
   final CreateProjectResponseExpirationWithLockedAt value;
   const CreateProjectResponseExpirationWithLockedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

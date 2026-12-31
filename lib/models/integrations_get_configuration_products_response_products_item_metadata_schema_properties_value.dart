@@ -4,229 +4,302 @@
 part of 'integrations_get_configuration_products.dart';
 
 // integrations_get_configuration_products domain models
-sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue extends SdkUnion {
+sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue
+    extends SdkUnion {
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue();
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue.fromJson(Object? json) {
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueString.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueString
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumber.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumber
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBoolean.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBoolean
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArray.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArray
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelect.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelect
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelectModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelectModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButton.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButton
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegion.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegion
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountry.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomain.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomain
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomainModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomainModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProviders.fromJson(json);
+        final value =
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProviders
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersModel(value);
+          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueString.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueString
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumber.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumber
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBoolean.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBoolean
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArray.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArray
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelectModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelect.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelect
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButton.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButton
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegion.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegion
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountry.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomainModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomain.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomain
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProviders.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProviders
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue"
-    );
+        "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue");
   }
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueString value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueString
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumber value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumber
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBoolean value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBoolean
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArray value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArray
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelectModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelect value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelect
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButton value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButton
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegion value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegion
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountry value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomainModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomain value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomainModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomain
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomainModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProviders value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProviders
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

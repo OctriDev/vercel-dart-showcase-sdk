@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/global_config.dart' as global_config_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/global_config.dart'
+    as global_config_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -171,9 +173,10 @@ void main() {
       final actual = await global_config_methods.patchEdgeConfigItems(
         config,
         edgeConfigId: 'ecfg_',
-        items: (example.argument('items') as List).map(
-          (element) => PatchEdgeConfigItemsRequestItemsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        items: (example.argument('items') as List)
+            .map((element) => PatchEdgeConfigItemsRequestItemsItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );

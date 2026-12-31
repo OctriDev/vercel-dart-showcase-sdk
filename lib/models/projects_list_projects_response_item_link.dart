@@ -10,123 +10,159 @@ sealed class ListProjectsResponseItemLink extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = ListProjectsResponseItemLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkGithubModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListProjectsResponseItemLinkGithubModel(value);
+        }
       } catch (_) {}
       try {
         final value = ListProjectsResponseItemLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkGithubLimitedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListProjectsResponseItemLinkGithubLimitedModel(value);
+        }
       } catch (_) {}
       try {
-        final value = ListProjectsResponseItemLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkGithubCustomHostModel(value); }
+        final value =
+            ListProjectsResponseItemLinkGithubCustomHost.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListProjectsResponseItemLinkGithubCustomHostModel(value);
+        }
       } catch (_) {}
       try {
         final value = ListProjectsResponseItemLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkGitlabModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListProjectsResponseItemLinkGitlabModel(value);
+        }
       } catch (_) {}
       try {
         final value = ListProjectsResponseItemLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkBitbucketModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListProjectsResponseItemLinkBitbucketModel(value);
+        }
       } catch (_) {}
       try {
         final value = ListProjectsResponseItemLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkVercelModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListProjectsResponseItemLinkVercelModel(value);
+        }
       } catch (_) {}
       try {
         final value = ListProjectsResponseItemLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkV0Model(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListProjectsResponseItemLinkV0Model(value);
+        }
       } catch (_) {}
       try {
         final value = ListProjectsResponseItemLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkCursorOriginModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListProjectsResponseItemLinkCursorOriginModel(value);
+        }
       } catch (_) {}
     }
     try {
       return ListProjectsResponseItemLinkGithubModel(
-        ListProjectsResponseItemLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseItemLinkGithub.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseItemLinkGithubLimitedModel(
-        ListProjectsResponseItemLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseItemLinkGithubLimited.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseItemLinkGithubCustomHostModel(
-        ListProjectsResponseItemLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseItemLinkGithubCustomHost.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseItemLinkGitlabModel(
-        ListProjectsResponseItemLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseItemLinkGitlab.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseItemLinkBitbucketModel(
-        ListProjectsResponseItemLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseItemLinkBitbucket.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseItemLinkVercelModel(
-        ListProjectsResponseItemLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseItemLinkVercel.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return ListProjectsResponseItemLinkV0Model(ListProjectsResponseItemLinkV0.fromJson(json as Map<String, dynamic>));
+      return ListProjectsResponseItemLinkV0Model(
+          ListProjectsResponseItemLinkV0.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ListProjectsResponseItemLinkCursorOriginModel(
-        ListProjectsResponseItemLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseItemLinkCursorOrigin.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for ListProjectsResponseItemLink");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemLink");
   }
 }
 
-final class ListProjectsResponseItemLinkGithubModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkGithubModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkGithub value;
   const ListProjectsResponseItemLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkGithubLimitedModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkGithubLimitedModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkGithubLimited value;
   const ListProjectsResponseItemLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkGithubCustomHostModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkGithubCustomHostModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkGithubCustomHost value;
   const ListProjectsResponseItemLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkGitlabModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkGitlabModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkGitlab value;
   const ListProjectsResponseItemLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkBitbucketModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkBitbucketModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkBitbucket value;
   const ListProjectsResponseItemLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkVercelModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkVercelModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkVercel value;
   const ListProjectsResponseItemLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkV0Model extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkV0Model
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkV0 value;
   const ListProjectsResponseItemLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkCursorOriginModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkCursorOriginModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkCursorOrigin value;
   const ListProjectsResponseItemLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

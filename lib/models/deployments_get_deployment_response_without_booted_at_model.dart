@@ -4,20 +4,25 @@
 part of 'deployments_get_deployment_response.dart';
 
 // deployments_get_deployment_response domain models
-final class GetDeploymentResponseWithoutBootedAtModel extends GetDeploymentResponse {
+final class GetDeploymentResponseWithoutBootedAtModel
+    extends GetDeploymentResponse {
   final GetDeploymentResponseWithoutBootedAt value;
   const GetDeploymentResponseWithoutBootedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasModel extends GetDeploymentResponse {
   final GetDeploymentResponseLambdas value;
   const GetDeploymentResponseLambdasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDeploymentResponseLambdasWithoutBuildModel extends GetDeploymentResponse {
+final class GetDeploymentResponseLambdasWithoutBuildModel
+    extends GetDeploymentResponse {
   final GetDeploymentResponseLambdasWithoutBuild value;
   const GetDeploymentResponseLambdasWithoutBuildModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

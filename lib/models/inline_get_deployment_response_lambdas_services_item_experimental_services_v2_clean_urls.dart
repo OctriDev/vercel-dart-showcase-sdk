@@ -5,216 +5,280 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls {
-
   final bool value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls.fromJson(bool value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls._(
+          value);
 
-  static const false_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls._(false);
-  static const true_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls._(
+          false);
+  static const true_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2CleanUrls &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode {
-
   final String value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode.fromJson(String value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode
+          ._(value);
 
-  static const strict = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode._('strict');
+  static const strict =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode
+          ._('strict');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode
-      && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueAffinityMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture {
-
   final String value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture.fromJson(String value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture
+          ._(value);
 
-  static const arm64 = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture._('arm64');
-  static const x8664 = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture._('x86_64');
+  static const arm64 =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture
+          ._('arm64');
+  static const x8664 =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture
+          ._('x86_64');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture
-      && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueArchitecture &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation {
-
   final bool value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation.fromJson(bool value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation
+          ._(value);
 
-  static const false_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation._(false);
-  static const true_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation
+          ._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation
-      && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent {
-
   final bool value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent.fromJson(bool value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent
+          ._(value);
 
-  static const false_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent._(false);
-  static const true_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent
+          ._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent
-      && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemPermanent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl {
-
   final bool value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl.fromJson(bool value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl
+          ._(value);
 
-  static const false_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl._(false);
-  static const true_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl
+          ._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl
-      && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemRespectOriginCacheControl &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp {
-
   final String value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp.fromJson(String value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp
+          ._(value);
 
-  static const set = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp._('set');
+  static const set =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp
+          ._('set');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp
-      && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType {
-
   final String value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType.fromJson(String value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType
+          ._(value);
 
-  static const requestPath = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType._('request.path');
+  static const requestPath =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType
+          ._('request.path');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType
-      && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemTransformsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema {
   experimentalservicesv2;
 
-  static GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema fromJson(String value) {
+  static GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema
+      fromJson(String value) {
     switch (value) {
-      case 'experimentalServicesV2': return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema.experimentalservicesv2;
-      default: throw ArgumentError(
-        'Unknown GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema: $value'
-      );
+      case 'experimentalServicesV2':
+        return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema
+            .experimentalservicesv2;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema.experimentalservicesv2: return 'experimentalServicesV2';
+      case GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema
+            .experimentalservicesv2:
+        return 'experimentalServicesV2';
     }
   }
 
@@ -223,27 +287,36 @@ enum GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Schema {
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash {
-
   final bool value;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(this.value);
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash.fromJson(bool value) =>
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(value);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash
+          ._(value);
 
-  static const false_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(false);
-  static const true_ = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash
+          ._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash && other.value == value;
+      other
+          is GetDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Event type - must be "queue/v1beta" (REQUIRED)
@@ -251,18 +324,22 @@ enum GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFu
   queueV1beta;
 
   static GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v1beta': return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta;
-      default: throw ArgumentError(
-        'Unknown GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType: $value'
-      );
+      case 'queue/v1beta':
+        return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta: return 'queue/v1beta';
+      case GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta:
+        return 'queue/v1beta';
     }
   }
 
@@ -275,18 +352,22 @@ enum GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFu
   queueV2beta;
 
   static GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v2beta': return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta;
-      default: throw ArgumentError(
-        'Unknown GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType: $value'
-      );
+      case 'queue/v2beta':
+        return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta: return 'queue/v2beta';
+      case GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta:
+        return 'queue/v2beta';
     }
   }
 
@@ -299,18 +380,22 @@ enum GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFu
   scheduleV1beta;
 
   static GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'schedule/v1beta': return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta;
-      default: throw ArgumentError(
-        'Unknown GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value'
-      );
+      case 'schedule/v1beta':
+        return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta: return 'schedule/v1beta';
+      case GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta:
+        return 'schedule/v1beta';
     }
   }
 

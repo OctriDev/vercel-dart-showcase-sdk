@@ -8,31 +8,39 @@ part of 'vercel.dart';
 class VercelBadRequestErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const VercelBadRequestErrorError({required this.code, required this.message});
 
-  VercelBadRequestErrorError Function({String code, String message}) get copyWith => _copyWith;
+  VercelBadRequestErrorError Function({String code, String message})
+      get copyWith => _copyWith;
 
   VercelBadRequestErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => VercelBadRequestErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      VercelBadRequestErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory VercelBadRequestErrorError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelBadRequestErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory VercelBadRequestErrorError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VercelBadRequestErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `VercelBadRequestError` API schema.
@@ -42,82 +50,109 @@ class VercelBadRequestError implements SdkJsonModel {
 
   const VercelBadRequestError({required this.error});
 
-  VercelBadRequestError Function({VercelBadRequestErrorError error}) get copyWith => _copyWith;
+  VercelBadRequestError Function({VercelBadRequestErrorError error})
+      get copyWith => _copyWith;
 
-  VercelBadRequestError _copyWith({Object? error = sdkOmittedValue}) => VercelBadRequestError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as VercelBadRequestErrorError,
-  );
+  VercelBadRequestError _copyWith({Object? error = sdkOmittedValue}) =>
+      VercelBadRequestError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as VercelBadRequestErrorError,
+      );
 
-  factory VercelBadRequestError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelBadRequestError(
-    error: sdkRequired<VercelBadRequestErrorError>(
-      json['error'] != null ? VercelBadRequestErrorError.fromJson(json['error'] as Map<String, dynamic>) : null,
-      'error',
-    ),
-  ), json);
+  factory VercelBadRequestError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VercelBadRequestError(
+            error: sdkRequired<VercelBadRequestErrorError>(
+              json['error'] != null
+                  ? VercelBadRequestErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Typed representation of the `VercelBaseError` API schema.
 class VercelBaseError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const VercelBaseError({required this.code, required this.message});
 
-  VercelBaseError Function({String code, String message}) get copyWith => _copyWith;
+  VercelBaseError Function({String code, String message}) get copyWith =>
+      _copyWith;
 
-  VercelBaseError _copyWith({Object? code = sdkOmittedValue, Object? message = sdkOmittedValue}) => VercelBaseError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  VercelBaseError _copyWith(
+          {Object? code = sdkOmittedValue,
+          Object? message = sdkOmittedValue}) =>
+      VercelBaseError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory VercelBaseError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelBaseError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory VercelBaseError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      VercelBaseError(
+        code: sdkRequired<String>(json['code'] as String?, 'code'),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
 class VercelForbiddenErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const VercelForbiddenErrorError({required this.code, required this.message});
 
-  VercelForbiddenErrorError Function({String code, String message}) get copyWith => _copyWith;
+  VercelForbiddenErrorError Function({String code, String message})
+      get copyWith => _copyWith;
 
   VercelForbiddenErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => VercelForbiddenErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      VercelForbiddenErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory VercelForbiddenErrorError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelForbiddenErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory VercelForbiddenErrorError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VercelForbiddenErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `VercelForbiddenError` API schema.
@@ -127,54 +162,72 @@ class VercelForbiddenError implements SdkJsonModel {
 
   const VercelForbiddenError({required this.error});
 
-  VercelForbiddenError Function({VercelForbiddenErrorError error}) get copyWith => _copyWith;
+  VercelForbiddenError Function({VercelForbiddenErrorError error})
+      get copyWith => _copyWith;
 
-  VercelForbiddenError _copyWith({Object? error = sdkOmittedValue}) => VercelForbiddenError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as VercelForbiddenErrorError,
-  );
+  VercelForbiddenError _copyWith({Object? error = sdkOmittedValue}) =>
+      VercelForbiddenError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as VercelForbiddenErrorError,
+      );
 
-  factory VercelForbiddenError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelForbiddenError(
-    error: sdkRequired<VercelForbiddenErrorError>(
-      json['error'] != null ? VercelForbiddenErrorError.fromJson(json['error'] as Map<String, dynamic>) : null,
-      'error',
-    ),
-  ), json);
+  factory VercelForbiddenError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VercelForbiddenError(
+            error: sdkRequired<VercelForbiddenErrorError>(
+              json['error'] != null
+                  ? VercelForbiddenErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
 class VercelNotFoundErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const VercelNotFoundErrorError({required this.code, required this.message});
 
-  VercelNotFoundErrorError Function({String code, String message}) get copyWith => _copyWith;
+  VercelNotFoundErrorError Function({String code, String message})
+      get copyWith => _copyWith;
 
   VercelNotFoundErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => VercelNotFoundErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      VercelNotFoundErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory VercelNotFoundErrorError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelNotFoundErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory VercelNotFoundErrorError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VercelNotFoundErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `VercelNotFoundError` API schema.
@@ -184,60 +237,87 @@ class VercelNotFoundError implements SdkJsonModel {
 
   const VercelNotFoundError({required this.error});
 
-  VercelNotFoundError Function({VercelNotFoundErrorError error}) get copyWith => _copyWith;
+  VercelNotFoundError Function({VercelNotFoundErrorError error}) get copyWith =>
+      _copyWith;
 
-  VercelNotFoundError _copyWith({Object? error = sdkOmittedValue}) => VercelNotFoundError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as VercelNotFoundErrorError,
-  );
+  VercelNotFoundError _copyWith({Object? error = sdkOmittedValue}) =>
+      VercelNotFoundError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as VercelNotFoundErrorError,
+      );
 
-  factory VercelNotFoundError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelNotFoundError(
-    error: sdkRequired<VercelNotFoundErrorError>(
-      json['error'] != null ? VercelNotFoundErrorError.fromJson(json['error'] as Map<String, dynamic>) : null,
-      'error',
-    ),
-  ), json);
+  factory VercelNotFoundError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VercelNotFoundError(
+            error: sdkRequired<VercelNotFoundErrorError>(
+              json['error'] != null
+                  ? VercelNotFoundErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 /// Required object value serialized in the `error` wire field.
 class VercelRateLimitErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
+
   /// Optional object value serialized in the `limit` wire field.
   final RateLimitNotice? limit;
 
-  const VercelRateLimitErrorError({required this.code, required this.message, this.limit});
+  const VercelRateLimitErrorError(
+      {required this.code, required this.message, this.limit});
 
-  VercelRateLimitErrorError Function({String code, String message, RateLimitNotice? limit}) get copyWith => _copyWith;
+  VercelRateLimitErrorError Function(
+      {String code,
+      String message,
+      RateLimitNotice? limit}) get copyWith => _copyWith;
 
   VercelRateLimitErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => VercelRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as RateLimitNotice?,
-  );
+  }) =>
+      VercelRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue)
+            ? this.limit
+            : limit as RateLimitNotice?,
+      );
 
-  factory VercelRateLimitErrorError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: json['limit'] != null ? RateLimitNotice.fromJson(json['limit'] as Map<String, dynamic>) : null,
-  ), json);
+  factory VercelRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VercelRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: json['limit'] != null
+                ? RateLimitNotice.fromJson(
+                    json['limit'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-    if (limit case final value?) 'limit': value.toJson(),
-  };
+        'code': code,
+        'message': message,
+        if (limit case final value?) 'limit': value.toJson(),
+      };
 }
 
 /// Typed representation of the `VercelRateLimitError` API schema.
@@ -247,21 +327,31 @@ class VercelRateLimitError implements SdkJsonModel {
 
   const VercelRateLimitError({required this.error});
 
-  VercelRateLimitError Function({VercelRateLimitErrorError error}) get copyWith => _copyWith;
+  VercelRateLimitError Function({VercelRateLimitErrorError error})
+      get copyWith => _copyWith;
 
-  VercelRateLimitError _copyWith({Object? error = sdkOmittedValue}) => VercelRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as VercelRateLimitErrorError,
-  );
+  VercelRateLimitError _copyWith({Object? error = sdkOmittedValue}) =>
+      VercelRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as VercelRateLimitErrorError,
+      );
 
-  factory VercelRateLimitError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VercelRateLimitError(
-    error: sdkRequired<VercelRateLimitErrorError>(
-      json['error'] != null ? VercelRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>) : null,
-      'error',
-    ),
-  ), json);
+  factory VercelRateLimitError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VercelRateLimitError(
+            error: sdkRequired<VercelRateLimitErrorError>(
+              json['error'] != null
+                  ? VercelRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

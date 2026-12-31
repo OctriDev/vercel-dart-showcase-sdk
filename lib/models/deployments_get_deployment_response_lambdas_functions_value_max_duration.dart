@@ -4,29 +4,38 @@
 part of 'deployments_get_deployment_response.dart';
 
 // deployments_get_deployment_response domain models
-sealed class GetDeploymentResponseLambdasFunctionsValueMaxDuration extends SdkUnion {
+sealed class GetDeploymentResponseLambdasFunctionsValueMaxDuration
+    extends SdkUnion {
   const GetDeploymentResponseLambdasFunctionsValueMaxDuration();
-  factory GetDeploymentResponseLambdasFunctionsValueMaxDuration.fromJson(Object? json) {
-    if (json is num) { return GetDeploymentResponseLambdasFunctionsValueMaxDurationDouble(json.toDouble()); }
+  factory GetDeploymentResponseLambdasFunctionsValueMaxDuration.fromJson(
+      Object? json) {
+    if (json is num) {
+      return GetDeploymentResponseLambdasFunctionsValueMaxDurationDouble(
+          json.toDouble());
+    }
     try {
       return GetDeploymentResponseLambdasFunctionsValueMaxDurationGetDeploymentResponseLambdasFunctionsValueMaxDurationMax(
-        GetDeploymentResponseLambdasFunctionsValueMaxDurationMax.fromJson(json as String)
-      );
+          GetDeploymentResponseLambdasFunctionsValueMaxDurationMax.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasFunctionsValueMaxDuration");
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasFunctionsValueMaxDuration");
   }
 }
 
 final class GetDeploymentResponseLambdasFunctionsValueMaxDurationDouble
-  extends GetDeploymentResponseLambdasFunctionsValueMaxDuration {
+    extends GetDeploymentResponseLambdasFunctionsValueMaxDuration {
   final double value;
   const GetDeploymentResponseLambdasFunctionsValueMaxDurationDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasFunctionsValueMaxDurationGetDeploymentResponseLambdasFunctionsValueMaxDurationMax
-  extends GetDeploymentResponseLambdasFunctionsValueMaxDuration {
+    extends GetDeploymentResponseLambdasFunctionsValueMaxDuration {
   final GetDeploymentResponseLambdasFunctionsValueMaxDurationMax value;
-  const GetDeploymentResponseLambdasFunctionsValueMaxDurationGetDeploymentResponseLambdasFunctionsValueMaxDurationMax(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDeploymentResponseLambdasFunctionsValueMaxDurationGetDeploymentResponseLambdasFunctionsValueMaxDurationMax(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

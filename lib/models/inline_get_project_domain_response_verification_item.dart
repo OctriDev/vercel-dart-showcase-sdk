@@ -33,28 +33,34 @@ class GetProjectDomainResponseVerificationItem implements SdkJsonModel {
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetProjectDomainResponseVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      GetProjectDomainResponseVerificationItem(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory GetProjectDomainResponseVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectDomainResponseVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetProjectDomainResponseVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectDomainResponseVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
 class GetProjectDomainResponse implements SdkJsonModel {
@@ -67,11 +73,13 @@ class GetProjectDomainResponse implements SdkJsonModel {
   final String? redirect;
   final GetProjectDomainResponseRedirectStatusCode? redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
   final List<GetProjectDomainResponseVerificationItem>? verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
   final GetProjectDomainResponseVerified verified;
@@ -116,77 +124,117 @@ class GetProjectDomainResponse implements SdkJsonModel {
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => GetProjectDomainResponse(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as GetProjectDomainResponseRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    ) ? this.verification : verification as List<GetProjectDomainResponseVerificationItem>?,
-    verified: identical(verified, sdkOmittedValue) ? this.verified : verified as GetProjectDomainResponseVerified,
-  );
+  }) =>
+      GetProjectDomainResponse(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode as GetProjectDomainResponseRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification as List<GetProjectDomainResponseVerificationItem>?,
+        verified: identical(verified, sdkOmittedValue)
+            ? this.verified
+            : verified as GetProjectDomainResponseVerified,
+      );
 
-  factory GetProjectDomainResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetProjectDomainResponse(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null ? GetProjectDomainResponseRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => GetProjectDomainResponseVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<GetProjectDomainResponseVerified>(
-      json['verified'] != null ? GetProjectDomainResponseVerified.fromJson(json['verified'] as bool) : null,
-      'verified',
-    ),
-  ), json);
+  factory GetProjectDomainResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectDomainResponse(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? GetProjectDomainResponseRedirectStatusCode.fromJson(
+                    (json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) => GetProjectDomainResponseVerificationItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<GetProjectDomainResponseVerified>(
+              json['verified'] != null
+                  ? GetProjectDomainResponseVerified.fromJson(
+                      json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }
 
 class UpdateProjectDomainRequestBody implements SdkJsonModel {
   /// Git branch to link the project domain
   final String? gitBranch;
+
   /// Target destination domain for redirect
   final String? redirect;
+
   /// Status code for domain redirect
   final UpdateProjectDomainRequestBodyRedirectStatusCode? redirectStatusCode;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
-  const UpdateProjectDomainRequestBody({this.gitBranch, this.redirect, this.redirectStatusCode, this.clear = const {}});
+  const UpdateProjectDomainRequestBody(
+      {this.gitBranch,
+      this.redirect,
+      this.redirectStatusCode,
+      this.clear = const {}});
 
   UpdateProjectDomainRequestBody Function({
     String? gitBranch,
@@ -198,32 +246,45 @@ class UpdateProjectDomainRequestBody implements SdkJsonModel {
     Object? gitBranch = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
     Object? redirectStatusCode = sdkOmittedValue,
-  }) => UpdateProjectDomainRequestBody(
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as UpdateProjectDomainRequestBodyRedirectStatusCode?,
-    clear: clear,
-  );
+  }) =>
+      UpdateProjectDomainRequestBody(
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as UpdateProjectDomainRequestBodyRedirectStatusCode?,
+        clear: clear,
+      );
 
   factory UpdateProjectDomainRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectDomainRequestBody(
-    gitBranch: json['gitBranch'] as String?,
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null ? UpdateProjectDomainRequestBodyRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toInt()
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectDomainRequestBody(
+            gitBranch: json['gitBranch'] as String?,
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? UpdateProjectDomainRequestBodyRedirectStatusCode.fromJson(
+                    (json['redirectStatusCode'] as num).toInt())
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'gitBranch', 'redirect', 'redirectStatusCode'}),
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-  };
+        ...sdkClearedFields(
+            clear, const {'gitBranch', 'redirect', 'redirectStatusCode'}),
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
@@ -255,28 +316,34 @@ class UpdateProjectDomainResponseVerificationItem implements SdkJsonModel {
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateProjectDomainResponseVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      UpdateProjectDomainResponseVerificationItem(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory UpdateProjectDomainResponseVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectDomainResponseVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UpdateProjectDomainResponseVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectDomainResponseVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
 class UpdateProjectDomainResponse implements SdkJsonModel {
@@ -289,11 +356,13 @@ class UpdateProjectDomainResponse implements SdkJsonModel {
   final String? redirect;
   final UpdateProjectDomainResponseRedirectStatusCode? redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
   final List<UpdateProjectDomainResponseVerificationItem>? verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
   final UpdateProjectDomainResponseVerified verified;
@@ -338,64 +407,100 @@ class UpdateProjectDomainResponse implements SdkJsonModel {
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => UpdateProjectDomainResponse(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as UpdateProjectDomainResponseRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    ) ? this.verification : verification as List<UpdateProjectDomainResponseVerificationItem>?,
-    verified: identical(verified, sdkOmittedValue) ? this.verified : verified as UpdateProjectDomainResponseVerified,
-  );
+  }) =>
+      UpdateProjectDomainResponse(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as UpdateProjectDomainResponseRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification
+                as List<UpdateProjectDomainResponseVerificationItem>?,
+        verified: identical(verified, sdkOmittedValue)
+            ? this.verified
+            : verified as UpdateProjectDomainResponseVerified,
+      );
 
-  factory UpdateProjectDomainResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateProjectDomainResponse(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null ? UpdateProjectDomainResponseRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => UpdateProjectDomainResponseVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<UpdateProjectDomainResponseVerified>(
-      json['verified'] != null ? UpdateProjectDomainResponseVerified.fromJson(json['verified'] as bool) : null,
-      'verified',
-    ),
-  ), json);
+  factory UpdateProjectDomainResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectDomainResponse(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? UpdateProjectDomainResponseRedirectStatusCode.fromJson(
+                    (json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    UpdateProjectDomainResponseVerificationItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<UpdateProjectDomainResponseVerified>(
+              json['verified'] != null
+                  ? UpdateProjectDomainResponseVerified.fromJson(
+                      json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }
 
 class RemoveProjectDomainRequestBody implements SdkJsonModel {
@@ -404,21 +509,26 @@ class RemoveProjectDomainRequestBody implements SdkJsonModel {
 
   const RemoveProjectDomainRequestBody({this.removeRedirects});
 
-  RemoveProjectDomainRequestBody Function({bool? removeRedirects}) get copyWith => _copyWith;
+  RemoveProjectDomainRequestBody Function({bool? removeRedirects})
+      get copyWith => _copyWith;
 
-  RemoveProjectDomainRequestBody _copyWith({
-    Object? removeRedirects = sdkOmittedValue
-  }) => RemoveProjectDomainRequestBody(
-    removeRedirects: identical(removeRedirects, sdkOmittedValue) ? this.removeRedirects : removeRedirects as bool?,
-  );
+  RemoveProjectDomainRequestBody _copyWith(
+          {Object? removeRedirects = sdkOmittedValue}) =>
+      RemoveProjectDomainRequestBody(
+        removeRedirects: identical(removeRedirects, sdkOmittedValue)
+            ? this.removeRedirects
+            : removeRedirects as bool?,
+      );
 
   factory RemoveProjectDomainRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RemoveProjectDomainRequestBody(
-    removeRedirects: json['removeRedirects'] as bool?,
-  ), json);
+      sdkKeepRawJson(
+          RemoveProjectDomainRequestBody(
+            removeRedirects: json['removeRedirects'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (removeRedirects case final value?) 'removeRedirects': value,
-  };
+        if (removeRedirects case final value?) 'removeRedirects': value,
+      };
 }

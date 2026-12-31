@@ -4,8 +4,10 @@
 part of 'deployments_create_deployment_response.dart';
 
 // deployments_create_deployment_response domain models
-class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject implements SdkJsonModel {
-  final CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq? eq;
+class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject
+    implements SdkJsonModel {
+  final CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq?
+      eq;
   final double? gt;
   final double? gte;
   final List<String>? inc;
@@ -31,8 +33,10 @@ class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithK
     this.suf,
   });
 
-  CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject Function({
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq? eq,
+  CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject
+      Function({
+    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq?
+        eq,
     double? gt,
     double? gte,
     List<String>? inc,
@@ -45,7 +49,8 @@ class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithK
     String? suf,
   }) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject _copyWith({
+  CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject
+      _copyWith({
     Object? eq = sdkOmittedValue,
     Object? gt = sdkOmittedValue,
     Object? gte = sdkOmittedValue,
@@ -57,83 +62,102 @@ class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithK
     Object? pre = sdkOmittedValue,
     Object? re = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject(
-    eq: identical(
-      eq,
-      sdkOmittedValue,
-    ) ? this.eq : eq as CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    re: identical(re, sdkOmittedValue) ? this.re : re as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+          CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject(
+            eq: identical(
+              eq,
+              sdkOmittedValue,
+            )
+                ? this.eq
+                : eq
+                    as CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq?,
+            gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+            gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+            inc: identical(inc, sdkOmittedValue)
+                ? this.inc
+                : inc as List<String>?,
+            lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+            lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+            neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+            ninc: identical(ninc, sdkOmittedValue)
+                ? this.ninc
+                : ninc as List<String>?,
+            pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+            re: identical(re, sdkOmittedValue) ? this.re : re as String?,
+            suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+          );
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject(
-    eq: json['eq'] != null
-      ? CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq.fromJson(json['eq'])
-      : null,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    re: json['re'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject(
+            eq: json['eq'] != null
+                ? CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq
+                    .fromJson(json['eq'])
+                : null,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            re: json['re'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value.toJson(),
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (re case final value?) 're': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value.toJson(),
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (re case final value?) 're': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
-sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue();
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue.fromJson(Object? json) {
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueString(json);
+      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueString(
+          json);
     }
     try {
       return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectModel(
-        CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue");
   }
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueString
-  extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue {
+    extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue {
   final String value;
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectModel
-  extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue {
-  final CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject value;
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValue {
+  final CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObject
+      value;
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

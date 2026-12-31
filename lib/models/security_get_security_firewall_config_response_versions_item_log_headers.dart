@@ -4,31 +4,38 @@
 part of 'security_get_security.dart';
 
 // security_get_security domain models
-sealed class GetSecurityFirewallConfigResponseVersionsItemLogHeaders extends SdkUnion {
+sealed class GetSecurityFirewallConfigResponseVersionsItemLogHeaders
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseVersionsItemLogHeaders();
-  factory GetSecurityFirewallConfigResponseVersionsItemLogHeaders.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseVersionsItemLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetSecurityFirewallConfigResponseVersionsItemLogHeadersList(json.map((item) => item as String).toList());
+      return GetSecurityFirewallConfigResponseVersionsItemLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return GetSecurityFirewallConfigResponseVersionsItemLogHeadersPresetModel(
-        GetSecurityFirewallConfigResponseVersionsItemLogHeadersPreset.fromJson(json as String)
-      );
+          GetSecurityFirewallConfigResponseVersionsItemLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetSecurityFirewallConfigResponseVersionsItemLogHeaders");
+    throw FormatException(
+        "No variant matched for GetSecurityFirewallConfigResponseVersionsItemLogHeaders");
   }
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemLogHeadersList
-  extends GetSecurityFirewallConfigResponseVersionsItemLogHeaders {
+    extends GetSecurityFirewallConfigResponseVersionsItemLogHeaders {
   final List<String> value;
   const GetSecurityFirewallConfigResponseVersionsItemLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemLogHeadersPresetModel
-  extends GetSecurityFirewallConfigResponseVersionsItemLogHeaders {
+    extends GetSecurityFirewallConfigResponseVersionsItemLogHeaders {
   final GetSecurityFirewallConfigResponseVersionsItemLogHeadersPreset value;
-  const GetSecurityFirewallConfigResponseVersionsItemLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetSecurityFirewallConfigResponseVersionsItemLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

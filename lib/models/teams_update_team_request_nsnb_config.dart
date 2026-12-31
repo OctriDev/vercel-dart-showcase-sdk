@@ -11,56 +11,69 @@ class UpdateTeamRequestNsnbConfigObject implements SdkJsonModel {
 
   const UpdateTeamRequestNsnbConfigObject({required this.preference});
 
-  UpdateTeamRequestNsnbConfigObject Function({
-    UpdateTeamRequestNsnbConfigObjectPreference preference
-  }) get copyWith => _copyWith;
+  UpdateTeamRequestNsnbConfigObject Function(
+          {UpdateTeamRequestNsnbConfigObjectPreference preference})
+      get copyWith => _copyWith;
 
   UpdateTeamRequestNsnbConfigObject _copyWith(
-    {Object? preference = sdkOmittedValue}
-  ) => UpdateTeamRequestNsnbConfigObject(
-    preference: identical(
-      preference,
-      sdkOmittedValue,
-    ) ? this.preference : preference as UpdateTeamRequestNsnbConfigObjectPreference,
-  );
+          {Object? preference = sdkOmittedValue}) =>
+      UpdateTeamRequestNsnbConfigObject(
+        preference: identical(
+          preference,
+          sdkOmittedValue,
+        )
+            ? this.preference
+            : preference as UpdateTeamRequestNsnbConfigObjectPreference,
+      );
 
-  factory UpdateTeamRequestNsnbConfigObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestNsnbConfigObject(
-    preference: sdkRequired<UpdateTeamRequestNsnbConfigObjectPreference>(
-      json['preference'] != null
-        ? UpdateTeamRequestNsnbConfigObjectPreference.fromJson(json['preference'] as String)
-        : null,
-      'preference',
-    ),
-  ), json);
+  factory UpdateTeamRequestNsnbConfigObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestNsnbConfigObject(
+            preference:
+                sdkRequired<UpdateTeamRequestNsnbConfigObjectPreference>(
+              json['preference'] != null
+                  ? UpdateTeamRequestNsnbConfigObjectPreference.fromJson(
+                      json['preference'] as String)
+                  : null,
+              'preference',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preference': preference.toJson(),
-  };
+        'preference': preference.toJson(),
+      };
 }
 
 sealed class UpdateTeamRequestNsnbConfig extends SdkUnion {
   const UpdateTeamRequestNsnbConfig();
   factory UpdateTeamRequestNsnbConfig.fromJson(Object? json) {
-    if (json is String) { return UpdateTeamRequestNsnbConfigString(json); }
+    if (json is String) {
+      return UpdateTeamRequestNsnbConfigString(json);
+    }
     try {
       return UpdateTeamRequestNsnbConfigObjectModel(
-        UpdateTeamRequestNsnbConfigObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateTeamRequestNsnbConfigObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UpdateTeamRequestNsnbConfig");
   }
 }
 
-final class UpdateTeamRequestNsnbConfigObjectModel extends UpdateTeamRequestNsnbConfig {
+final class UpdateTeamRequestNsnbConfigObjectModel
+    extends UpdateTeamRequestNsnbConfig {
   final UpdateTeamRequestNsnbConfigObject value;
   const UpdateTeamRequestNsnbConfigObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateTeamRequestNsnbConfigString extends UpdateTeamRequestNsnbConfig {
+final class UpdateTeamRequestNsnbConfigString
+    extends UpdateTeamRequestNsnbConfig {
   final String value;
   const UpdateTeamRequestNsnbConfigString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

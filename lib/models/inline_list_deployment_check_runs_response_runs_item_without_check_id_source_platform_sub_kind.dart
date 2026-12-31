@@ -5,36 +5,43 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind {
-
   final String value;
 
-  const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind._(this.value);
+  const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind._(
+      this.value);
 
-  factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind.fromJson(String value) =>
-    ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind._(value);
+  factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind.fromJson(
+          String value) =>
+      ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind
+          ._(value);
 
-  static const vercelCiSentinel = ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind._('vercel-ci-sentinel');
+  static const vercelCiSentinel =
+      ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind
+          ._('vercel-ci-sentinel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind && other.value == value;
+      other
+          is ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformSubKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Categories that group this event type with related event types.
 final class ListEventTypeCategoriesItem {
-
   final String value;
 
   const ListEventTypeCategoriesItem._(this.value);
 
-  factory ListEventTypeCategoriesItem.fromJson(String value) => ListEventTypeCategoriesItem._(value);
+  factory ListEventTypeCategoriesItem.fromJson(String value) =>
+      ListEventTypeCategoriesItem._(value);
 
   static const account = ListEventTypeCategoriesItem._('account');
   static const ai = ListEventTypeCategoriesItem._('ai');
@@ -62,32 +69,38 @@ final class ListEventTypeCategoriesItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListEventTypeCategoriesItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListEventTypeCategoriesItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Present only when this event type is deprecated.
 final class ListEventTypeDeprecated {
-
   final bool value;
 
   const ListEventTypeDeprecated._(this.value);
 
-  factory ListEventTypeDeprecated.fromJson(bool value) => ListEventTypeDeprecated._(value);
+  factory ListEventTypeDeprecated.fromJson(bool value) =>
+      ListEventTypeDeprecated._(value);
 
   static const false_ = ListEventTypeDeprecated._(false);
   static const true_ = ListEventTypeDeprecated._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListEventTypeDeprecated && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListEventTypeDeprecated && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

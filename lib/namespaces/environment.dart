@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class EnvironmentNamespace {
   final ClientConfig _config;
   EnvironmentNamespace(ClientConfig config) : _config = config;
+
   /// Creates one or more shared environment variables for a team. Provide between 1 and 50 entries in `evs`, each with
   /// a `key` and `value`, and specify at least one target or custom-environment scope. A 201 response reports which
   /// entries were created and which failed.
@@ -68,7 +69,8 @@ class EnvironmentNamespace {
   ///
   /// Updates a given Shared Environment Variable for a Team.
   Future<UpdateSharedEnvVariableResponse> updateSharedEnvVariable(
-      {required Map<String, UpdateSharedEnvVariableRequestBodyUpdatesValue> updates,
+      {required Map<String, UpdateSharedEnvVariableRequestBodyUpdatesValue>
+          updates,
       String? teamId,
       String? slug,
       RequestOptions? requestOptions}) async {
@@ -249,9 +251,9 @@ class EnvironmentNamespace {
       environmentSlugOrId: environmentSlugOrId,
       teamId: teamId,
       slug: slug,
-      deleteUnassignedEnvironmentVariables: deleteUnassignedEnvironmentVariables,
+      deleteUnassignedEnvironmentVariables:
+          deleteUnassignedEnvironmentVariables,
       requestOptions: requestOptions,
     );
   }
-
 }

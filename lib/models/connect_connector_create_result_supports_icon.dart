@@ -9,27 +9,32 @@ sealed class ConnectConnectorCreateResultSupportsIcon extends SdkUnion {
   factory ConnectConnectorCreateResultSupportsIcon.fromJson(Object? json) {
     try {
       return ConnectConnectorCreateResultSupportsIconPresetWithFalseModel(
-        ConnectConnectorCreateResultSupportsIconPresetWithFalse.fromJson(json as bool)
-      );
+          ConnectConnectorCreateResultSupportsIconPresetWithFalse.fromJson(
+              json as bool));
     } catch (_) {}
     try {
       return ConnectConnectorCreateResultSupportsIconMaybeModel(
-        ConnectConnectorCreateResultSupportsIconMaybe.fromJson(json as String)
-      );
+          ConnectConnectorCreateResultSupportsIconMaybe.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for ConnectConnectorCreateResultSupportsIcon");
+    throw FormatException(
+        "No variant matched for ConnectConnectorCreateResultSupportsIcon");
   }
 }
 
 final class ConnectConnectorCreateResultSupportsIconPresetWithFalseModel
-  extends ConnectConnectorCreateResultSupportsIcon {
+    extends ConnectConnectorCreateResultSupportsIcon {
   final ConnectConnectorCreateResultSupportsIconPresetWithFalse value;
-  const ConnectConnectorCreateResultSupportsIconPresetWithFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ConnectConnectorCreateResultSupportsIconPresetWithFalseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateResultSupportsIconMaybeModel extends ConnectConnectorCreateResultSupportsIcon {
+final class ConnectConnectorCreateResultSupportsIconMaybeModel
+    extends ConnectConnectorCreateResultSupportsIcon {
   final ConnectConnectorCreateResultSupportsIconMaybe value;
   const ConnectConnectorCreateResultSupportsIconMaybeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

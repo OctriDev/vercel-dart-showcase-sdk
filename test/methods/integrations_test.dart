@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/integrations.dart' as integrations_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/integrations.dart'
+    as integrations_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -31,14 +33,14 @@ void main() {
         integrationProductIdOrSlug: 'iap_postgres_db',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        metadata: (example.argument('metadata') as Map).map(
-          (key, value) => MapEntry((key as String), CreateIntegrationStoreDirectBodyMetadataValue.fromJson(value))
-        ),
+        metadata: (example.argument('metadata') as Map).map((key, value) =>
+            MapEntry((key as String),
+                CreateIntegrationStoreDirectBodyMetadataValue.fromJson(value))),
         externalId: 'dev-db-001',
-        protocolSettings: (example.argument('protocolSettings') as Map).map(
-          (key, value) => MapEntry((key as String), value)
-        ),
-        source: CreateIntegrationStoreDirectRequestBodySource.fromJson('marketplace'),
+        protocolSettings: (example.argument('protocolSettings') as Map)
+            .map((key, value) => MapEntry((key as String), value)),
+        source: CreateIntegrationStoreDirectRequestBodySource.fromJson(
+            'marketplace'),
         billingPlanId: 'bp_abc123def456',
         paymentMethodId: 'pm_1AbcDefGhiJklMno',
         prepaymentAmountCents: 5000,
@@ -97,7 +99,8 @@ void main() {
       final actual = await integrations_methods.getConfigurations(
         config,
         view: GetConfigurationsView.fromJson('account'),
-        installationType: GetConfigurationsInstallationType.fromJson('marketplace'),
+        installationType:
+            GetConfigurationsInstallationType.fromJson('marketplace'),
         integrationIdOrSlug: 'integrationIdOrSlug',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',

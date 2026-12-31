@@ -6,27 +6,34 @@ part of 'projects_create.dart';
 // projects_create domain models
 sealed class CreateProjectResponseTargetsValueAliasAssigned extends SdkUnion {
   const CreateProjectResponseTargetsValueAliasAssigned();
-  factory CreateProjectResponseTargetsValueAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return CreateProjectResponseTargetsValueAliasAssignedDouble(json.toDouble()); }
+  factory CreateProjectResponseTargetsValueAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return CreateProjectResponseTargetsValueAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return CreateProjectResponseTargetsValueAliasAssignedPresetModel(
-        CreateProjectResponseTargetsValueAliasAssignedPreset.fromJson(json as bool)
-      );
+          CreateProjectResponseTargetsValueAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateProjectResponseTargetsValueAliasAssigned");
+    throw FormatException(
+        "No variant matched for CreateProjectResponseTargetsValueAliasAssigned");
   }
 }
 
 final class CreateProjectResponseTargetsValueAliasAssignedDouble
-  extends CreateProjectResponseTargetsValueAliasAssigned {
+    extends CreateProjectResponseTargetsValueAliasAssigned {
   final double value;
   const CreateProjectResponseTargetsValueAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateProjectResponseTargetsValueAliasAssignedPresetModel
-  extends CreateProjectResponseTargetsValueAliasAssigned {
+    extends CreateProjectResponseTargetsValueAliasAssigned {
   final CreateProjectResponseTargetsValueAliasAssignedPreset value;
   const CreateProjectResponseTargetsValueAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,18 +7,24 @@ part of 'inline.dart';
 class UpdateRecordRequestBody implements SdkJsonModel {
   /// The name of the DNS record
   final String? name;
+
   /// The value of the DNS record
   final String? value;
+
   /// The type of the DNS record
   final UpdateRecordRequestBodyType? type;
+
   /// The Time to live (TTL) value of the DNS record
   final int? ttl;
+
   /// The MX priority value of the DNS record
   final int? mxPriority;
   final UpdateRecordRequestBodySrv? srv;
   final UpdateRecordRequestBodyHttps? https;
+
   /// A comment to add context on what this DNS record is for
   final String? comment;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -54,41 +60,72 @@ class UpdateRecordRequestBody implements SdkJsonModel {
     Object? srv = sdkOmittedValue,
     Object? https = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
-  }) => UpdateRecordRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateRecordRequestBodyType?,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as int?,
-    mxPriority: identical(mxPriority, sdkOmittedValue) ? this.mxPriority : mxPriority as int?,
-    srv: identical(srv, sdkOmittedValue) ? this.srv : srv as UpdateRecordRequestBodySrv?,
-    https: identical(https, sdkOmittedValue) ? this.https : https as UpdateRecordRequestBodyHttps?,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    clear: clear,
-  );
+  }) =>
+      UpdateRecordRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateRecordRequestBodyType?,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as int?,
+        mxPriority: identical(mxPriority, sdkOmittedValue)
+            ? this.mxPriority
+            : mxPriority as int?,
+        srv: identical(srv, sdkOmittedValue)
+            ? this.srv
+            : srv as UpdateRecordRequestBodySrv?,
+        https: identical(https, sdkOmittedValue)
+            ? this.https
+            : https as UpdateRecordRequestBodyHttps?,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        clear: clear,
+      );
 
-  factory UpdateRecordRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateRecordRequestBody(
-    name: json['name'] as String?,
-    value: json['value'] as String?,
-    type: json['type'] != null ? UpdateRecordRequestBodyType.fromJson(json['type'] as String) : null,
-    ttl: (json['ttl'] as num?)?.toInt(),
-    mxPriority: (json['mxPriority'] as num?)?.toInt(),
-    srv: json['srv'] != null ? UpdateRecordRequestBodySrv.fromJson(json['srv'] as Map<String, dynamic>) : null,
-    https: json['https'] != null ? UpdateRecordRequestBodyHttps.fromJson(json['https'] as Map<String, dynamic>) : null,
-    comment: json['comment'] as String?,
-  ), json);
+  factory UpdateRecordRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateRecordRequestBody(
+            name: json['name'] as String?,
+            value: json['value'] as String?,
+            type: json['type'] != null
+                ? UpdateRecordRequestBodyType.fromJson(json['type'] as String)
+                : null,
+            ttl: (json['ttl'] as num?)?.toInt(),
+            mxPriority: (json['mxPriority'] as num?)?.toInt(),
+            srv: json['srv'] != null
+                ? UpdateRecordRequestBodySrv.fromJson(
+                    json['srv'] as Map<String, dynamic>)
+                : null,
+            https: json['https'] != null
+                ? UpdateRecordRequestBodyHttps.fromJson(
+                    json['https'] as Map<String, dynamic>)
+                : null,
+            comment: json['comment'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'name', 'value', 'type', 'ttl', 'mxPriority', 'srv', 'https'}),
-    if (name case final value?) 'name': value,
-    if (value case final value?) 'value': value,
-    if (type case final value?) 'type': value.toJson(),
-    if (ttl case final value?) 'ttl': value,
-    if (mxPriority case final value?) 'mxPriority': value,
-    if (srv case final value?) 'srv': value.toJson(),
-    if (https case final value?) 'https': value.toJson(),
-    if (comment case final value?) 'comment': value,
-  };
+        ...sdkClearedFields(clear, const {
+          'name',
+          'value',
+          'type',
+          'ttl',
+          'mxPriority',
+          'srv',
+          'https'
+        }),
+        if (name case final value?) 'name': value,
+        if (value case final value?) 'value': value,
+        if (type case final value?) 'type': value.toJson(),
+        if (ttl case final value?) 'ttl': value,
+        if (mxPriority case final value?) 'mxPriority': value,
+        if (srv case final value?) 'srv': value.toJson(),
+        if (https case final value?) 'https': value.toJson(),
+        if (comment case final value?) 'comment': value,
+      };
 }
 
 class UpdateRecordResponse implements SdkJsonModel {
@@ -140,51 +177,71 @@ class UpdateRecordResponse implements SdkJsonModel {
     Object? ttl = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateRecordResponse(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as String,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    recordType: identical(recordType, sdkOmittedValue) ? this.recordType : recordType as UpdateRecordResponseRecordType,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateRecordResponseType,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      UpdateRecordResponse(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as String,
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        recordType: identical(recordType, sdkOmittedValue)
+            ? this.recordType
+            : recordType as UpdateRecordResponseRecordType,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateRecordResponseType,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory UpdateRecordResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateRecordResponse(
-    comment: json['comment'] as String?,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    creator: sdkRequired<String>(json['creator'] as String?, 'creator'),
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    recordType: sdkRequired<UpdateRecordResponseRecordType>(
-      json['recordType'] != null ? UpdateRecordResponseRecordType.fromJson(json['recordType'] as String) : null,
-      'recordType',
-    ),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    type: sdkRequired<UpdateRecordResponseType>(
-      json['type'] != null ? UpdateRecordResponseType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UpdateRecordResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateRecordResponse(
+            comment: json['comment'] as String?,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            creator: sdkRequired<String>(json['creator'] as String?, 'creator'),
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            recordType: sdkRequired<UpdateRecordResponseRecordType>(
+              json['recordType'] != null
+                  ? UpdateRecordResponseRecordType.fromJson(
+                      json['recordType'] as String)
+                  : null,
+              'recordType',
+            ),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            type: sdkRequired<UpdateRecordResponseType>(
+              json['type'] != null
+                  ? UpdateRecordResponseType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (createdAt case final value?) 'createdAt': value,
-    'creator': creator,
-    'domain': domain,
-    'id': id,
-    'name': name,
-    'recordType': recordType.toJson(),
-    if (ttl case final value?) 'ttl': value,
-    'type': type.toJson(),
-    'value': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (createdAt case final value?) 'createdAt': value,
+        'creator': creator,
+        'domain': domain,
+        'id': id,
+        'name': name,
+        'recordType': recordType.toJson(),
+        if (ttl case final value?) 'ttl': value,
+        'type': type.toJson(),
+        'value': value,
+      };
 }
 
 class ReplaceDomainsByDomainRecordsResponse implements SdkJsonModel {
@@ -192,23 +249,31 @@ class ReplaceDomainsByDomainRecordsResponse implements SdkJsonModel {
 
   const ReplaceDomainsByDomainRecordsResponse({required this.recordIds});
 
-  ReplaceDomainsByDomainRecordsResponse Function({List<String> recordIds}) get copyWith => _copyWith;
+  ReplaceDomainsByDomainRecordsResponse Function({List<String> recordIds})
+      get copyWith => _copyWith;
 
   ReplaceDomainsByDomainRecordsResponse _copyWith(
-    {Object? recordIds = sdkOmittedValue}
-  ) => ReplaceDomainsByDomainRecordsResponse(
-    recordIds: identical(recordIds, sdkOmittedValue) ? this.recordIds : recordIds as List<String>,
-  );
+          {Object? recordIds = sdkOmittedValue}) =>
+      ReplaceDomainsByDomainRecordsResponse(
+        recordIds: identical(recordIds, sdkOmittedValue)
+            ? this.recordIds
+            : recordIds as List<String>,
+      );
 
-  factory ReplaceDomainsByDomainRecordsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ReplaceDomainsByDomainRecordsResponse(
-    recordIds: sdkRequired<List<String>>((json['recordIds'] as List?)?.map((e) => e as String).toList(), 'recordIds'),
-  ), json);
+  factory ReplaceDomainsByDomainRecordsResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ReplaceDomainsByDomainRecordsResponse(
+            recordIds: sdkRequired<List<String>>(
+                (json['recordIds'] as List?)?.map((e) => e as String).toList(),
+                'recordIds'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'recordIds': recordIds,
-  };
+        'recordIds': recordIds,
+      };
 }
 
 class GetDomainsRecordsByRecordIdResponse implements SdkJsonModel {
@@ -260,57 +325,77 @@ class GetDomainsRecordsByRecordIdResponse implements SdkJsonModel {
     Object? ttl = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDomainsRecordsByRecordIdResponse(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as String,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    recordType: identical(
-      recordType,
-      sdkOmittedValue,
-    ) ? this.recordType : recordType as GetDomainsRecordsByRecordIdResponseRecordType,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDomainsRecordsByRecordIdResponseType,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      GetDomainsRecordsByRecordIdResponse(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as String,
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        recordType: identical(
+          recordType,
+          sdkOmittedValue,
+        )
+            ? this.recordType
+            : recordType as GetDomainsRecordsByRecordIdResponseRecordType,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDomainsRecordsByRecordIdResponseType,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory GetDomainsRecordsByRecordIdResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainsRecordsByRecordIdResponse(
-    comment: json['comment'] as String?,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    creator: sdkRequired<String>(json['creator'] as String?, 'creator'),
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    recordType: sdkRequired<GetDomainsRecordsByRecordIdResponseRecordType>(
-      json['recordType'] != null
-        ? GetDomainsRecordsByRecordIdResponseRecordType.fromJson(json['recordType'] as String)
-        : null,
-      'recordType',
-    ),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    type: sdkRequired<GetDomainsRecordsByRecordIdResponseType>(
-      json['type'] != null ? GetDomainsRecordsByRecordIdResponseType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetDomainsRecordsByRecordIdResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainsRecordsByRecordIdResponse(
+            comment: json['comment'] as String?,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            creator: sdkRequired<String>(json['creator'] as String?, 'creator'),
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            recordType:
+                sdkRequired<GetDomainsRecordsByRecordIdResponseRecordType>(
+              json['recordType'] != null
+                  ? GetDomainsRecordsByRecordIdResponseRecordType.fromJson(
+                      json['recordType'] as String)
+                  : null,
+              'recordType',
+            ),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            type: sdkRequired<GetDomainsRecordsByRecordIdResponseType>(
+              json['type'] != null
+                  ? GetDomainsRecordsByRecordIdResponseType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (createdAt case final value?) 'createdAt': value,
-    'creator': creator,
-    'domain': domain,
-    'id': id,
-    'name': name,
-    'recordType': recordType.toJson(),
-    if (ttl case final value?) 'ttl': value,
-    'type': type.toJson(),
-    'value': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (createdAt case final value?) 'createdAt': value,
+        'creator': creator,
+        'domain': domain,
+        'id': id,
+        'name': name,
+        'recordType': recordType.toJson(),
+        if (ttl case final value?) 'ttl': value,
+        'type': type.toJson(),
+        'value': value,
+      };
 }
 
 /// Recommended CNAMEs for the domain. rank=1 is the preferred value to use.
@@ -318,29 +403,36 @@ class GetDomainConfigResponseRecommendedCNAMEItem implements SdkJsonModel {
   final double rank;
   final String value;
 
-  const GetDomainConfigResponseRecommendedCNAMEItem({required this.rank, required this.value});
+  const GetDomainConfigResponseRecommendedCNAMEItem(
+      {required this.rank, required this.value});
 
-  GetDomainConfigResponseRecommendedCNAMEItem Function({double rank, String value}) get copyWith => _copyWith;
+  GetDomainConfigResponseRecommendedCNAMEItem Function(
+      {double rank, String value}) get copyWith => _copyWith;
 
   GetDomainConfigResponseRecommendedCNAMEItem _copyWith({
     Object? rank = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDomainConfigResponseRecommendedCNAMEItem(
-    rank: identical(rank, sdkOmittedValue) ? this.rank : rank as double,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      GetDomainConfigResponseRecommendedCNAMEItem(
+        rank: identical(rank, sdkOmittedValue) ? this.rank : rank as double,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory GetDomainConfigResponseRecommendedCNAMEItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainConfigResponseRecommendedCNAMEItem(
-    rank: sdkRequired<double>((json['rank'] as num?)?.toDouble(), 'rank'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetDomainConfigResponseRecommendedCNAMEItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainConfigResponseRecommendedCNAMEItem(
+            rank:
+                sdkRequired<double>((json['rank'] as num?)?.toDouble(), 'rank'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'rank': rank,
-    'value': value,
-  };
+        'rank': rank,
+        'value': value,
+      };
 }
 
 /// Recommended IPv4s for the domain. rank=1 is the preferred value(s) to use. Only using 1 ip value is acceptable.
@@ -348,42 +440,57 @@ class GetDomainConfigResponseRecommendedIPv4Item implements SdkJsonModel {
   final double rank;
   final List<String> value;
 
-  const GetDomainConfigResponseRecommendedIPv4Item({required this.rank, required this.value});
+  const GetDomainConfigResponseRecommendedIPv4Item(
+      {required this.rank, required this.value});
 
-  GetDomainConfigResponseRecommendedIPv4Item Function({double rank, List<String> value}) get copyWith => _copyWith;
+  GetDomainConfigResponseRecommendedIPv4Item Function(
+      {double rank, List<String> value}) get copyWith => _copyWith;
 
   GetDomainConfigResponseRecommendedIPv4Item _copyWith({
     Object? rank = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDomainConfigResponseRecommendedIPv4Item(
-    rank: identical(rank, sdkOmittedValue) ? this.rank : rank as double,
-    value: identical(value, sdkOmittedValue) ? this.value : value as List<String>,
-  );
+  }) =>
+      GetDomainConfigResponseRecommendedIPv4Item(
+        rank: identical(rank, sdkOmittedValue) ? this.rank : rank as double,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as List<String>,
+      );
 
-  factory GetDomainConfigResponseRecommendedIPv4Item.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainConfigResponseRecommendedIPv4Item(
-    rank: sdkRequired<double>((json['rank'] as num?)?.toDouble(), 'rank'),
-    value: sdkRequired<List<String>>((json['value'] as List?)?.map((e) => e as String).toList(), 'value'),
-  ), json);
+  factory GetDomainConfigResponseRecommendedIPv4Item.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainConfigResponseRecommendedIPv4Item(
+            rank:
+                sdkRequired<double>((json['rank'] as num?)?.toDouble(), 'rank'),
+            value: sdkRequired<List<String>>(
+                (json['value'] as List?)?.map((e) => e as String).toList(),
+                'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'rank': rank,
-    'value': value,
-  };
+        'rank': rank,
+        'value': value,
+      };
 }
 
 class GetDomainConfigResponse implements SdkJsonModel {
   /// Which challenge types the domain can use for issuing certs.
   final List<GetDomainConfigResponseAcceptedChallengesItem> acceptedChallenges;
+
   /// How we see the domain's configuration. - `CNAME`: Domain has a CNAME pointing to Vercel. - `A`: Domain's A record
   /// is resolving to Vercel. - `http`: Domain is resolving to Vercel but may be behind a Proxy. - `dns-01`: Domain is
   /// not resolving to Vercel but dns-01 challenge is enabled. - `null`: Domain is not resolving to Vercel.
   final GetDomainConfigResponseConfiguredBy? configuredBy;
+
   /// Recommended CNAMEs for the domain. rank=1 is the preferred value to use.
   final List<GetDomainConfigResponseRecommendedCNAMEItem> recommendedCname;
+
   /// Recommended IPv4s for the domain. rank=1 is the preferred value(s) to use. Only using 1 ip value is acceptable.
   final List<GetDomainConfigResponseRecommendedIPv4Item> recommendedIPv4;
+
   /// Whether or not the domain is configured AND we can automatically generate a TLS certificate.
   final GetDomainConfigResponseMisconfigured misconfigured;
 
@@ -409,65 +516,96 @@ class GetDomainConfigResponse implements SdkJsonModel {
     Object? recommendedCname = sdkOmittedValue,
     Object? recommendedIPv4 = sdkOmittedValue,
     Object? misconfigured = sdkOmittedValue,
-  }) => GetDomainConfigResponse(
-    acceptedChallenges: identical(
-      acceptedChallenges,
-      sdkOmittedValue,
-    ) ? this.acceptedChallenges : acceptedChallenges as List<GetDomainConfigResponseAcceptedChallengesItem>,
-    configuredBy: identical(
-      configuredBy,
-      sdkOmittedValue,
-    ) ? this.configuredBy : configuredBy as GetDomainConfigResponseConfiguredBy?,
-    recommendedCname: identical(
-      recommendedCname,
-      sdkOmittedValue,
-    ) ? this.recommendedCname : recommendedCname as List<GetDomainConfigResponseRecommendedCNAMEItem>,
-    recommendedIPv4: identical(
-      recommendedIPv4,
-      sdkOmittedValue,
-    ) ? this.recommendedIPv4 : recommendedIPv4 as List<GetDomainConfigResponseRecommendedIPv4Item>,
-    misconfigured: identical(
-      misconfigured,
-      sdkOmittedValue,
-    ) ? this.misconfigured : misconfigured as GetDomainConfigResponseMisconfigured,
-  );
+  }) =>
+      GetDomainConfigResponse(
+        acceptedChallenges: identical(
+          acceptedChallenges,
+          sdkOmittedValue,
+        )
+            ? this.acceptedChallenges
+            : acceptedChallenges
+                as List<GetDomainConfigResponseAcceptedChallengesItem>,
+        configuredBy: identical(
+          configuredBy,
+          sdkOmittedValue,
+        )
+            ? this.configuredBy
+            : configuredBy as GetDomainConfigResponseConfiguredBy?,
+        recommendedCname: identical(
+          recommendedCname,
+          sdkOmittedValue,
+        )
+            ? this.recommendedCname
+            : recommendedCname
+                as List<GetDomainConfigResponseRecommendedCNAMEItem>,
+        recommendedIPv4: identical(
+          recommendedIPv4,
+          sdkOmittedValue,
+        )
+            ? this.recommendedIPv4
+            : recommendedIPv4
+                as List<GetDomainConfigResponseRecommendedIPv4Item>,
+        misconfigured: identical(
+          misconfigured,
+          sdkOmittedValue,
+        )
+            ? this.misconfigured
+            : misconfigured as GetDomainConfigResponseMisconfigured,
+      );
 
-  factory GetDomainConfigResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetDomainConfigResponse(
-    acceptedChallenges: sdkRequired<List<GetDomainConfigResponseAcceptedChallengesItem>>(
-      (json['acceptedChallenges'] as List?)?.map(
-        (e) => GetDomainConfigResponseAcceptedChallengesItem.fromJson(e as String)
-      ).toList(),
-      'acceptedChallenges',
-    ),
-    configuredBy: json['configuredBy'] != null
-      ? GetDomainConfigResponseConfiguredBy.fromJson(json['configuredBy'] as String)
-      : null,
-    recommendedCname: sdkRequired<List<GetDomainConfigResponseRecommendedCNAMEItem>>(
-      (json['recommendedCNAME'] as List?)?.map(
-        (e) => GetDomainConfigResponseRecommendedCNAMEItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'recommendedCNAME',
-    ),
-    recommendedIPv4: sdkRequired<List<GetDomainConfigResponseRecommendedIPv4Item>>(
-      (json['recommendedIPv4'] as List?)?.map(
-        (e) => GetDomainConfigResponseRecommendedIPv4Item.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'recommendedIPv4',
-    ),
-    misconfigured: sdkRequired<GetDomainConfigResponseMisconfigured>(
-      json['misconfigured'] != null
-        ? GetDomainConfigResponseMisconfigured.fromJson(json['misconfigured'] as bool)
-        : null,
-      'misconfigured',
-    ),
-  ), json);
+  factory GetDomainConfigResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainConfigResponse(
+            acceptedChallenges: sdkRequired<
+                List<GetDomainConfigResponseAcceptedChallengesItem>>(
+              (json['acceptedChallenges'] as List?)
+                  ?.map((e) =>
+                      GetDomainConfigResponseAcceptedChallengesItem.fromJson(
+                          e as String))
+                  .toList(),
+              'acceptedChallenges',
+            ),
+            configuredBy: json['configuredBy'] != null
+                ? GetDomainConfigResponseConfiguredBy.fromJson(
+                    json['configuredBy'] as String)
+                : null,
+            recommendedCname:
+                sdkRequired<List<GetDomainConfigResponseRecommendedCNAMEItem>>(
+              (json['recommendedCNAME'] as List?)
+                  ?.map((e) =>
+                      GetDomainConfigResponseRecommendedCNAMEItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'recommendedCNAME',
+            ),
+            recommendedIPv4:
+                sdkRequired<List<GetDomainConfigResponseRecommendedIPv4Item>>(
+              (json['recommendedIPv4'] as List?)
+                  ?.map((e) =>
+                      GetDomainConfigResponseRecommendedIPv4Item.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'recommendedIPv4',
+            ),
+            misconfigured: sdkRequired<GetDomainConfigResponseMisconfigured>(
+              json['misconfigured'] != null
+                  ? GetDomainConfigResponseMisconfigured.fromJson(
+                      json['misconfigured'] as bool)
+                  : null,
+              'misconfigured',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'acceptedChallenges': acceptedChallenges.map((item) => item.toJson()).toList(),
-    'configuredBy': configuredBy?.toJson(),
-    'recommendedCNAME': recommendedCname.map((item) => item.toJson()).toList(),
-    'recommendedIPv4': recommendedIPv4.map((item) => item.toJson()).toList(),
-    'misconfigured': misconfigured.toJson(),
-  };
+        'acceptedChallenges':
+            acceptedChallenges.map((item) => item.toJson()).toList(),
+        'configuredBy': configuredBy?.toJson(),
+        'recommendedCNAME':
+            recommendedCname.map((item) => item.toJson()).toList(),
+        'recommendedIPv4':
+            recommendedIPv4.map((item) => item.toJson()).toList(),
+        'misconfigured': misconfigured.toJson(),
+      };
 }

@@ -4,9 +4,12 @@
 part of 'security_get_security.dart';
 
 // security_get_security domain models
-class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit implements SdkJsonModel {
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAction? action;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo algo;
+class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit
+    implements SdkJsonModel {
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAction?
+      action;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo
+      algo;
   final List<String> keys;
   final double limit;
   final double window;
@@ -19,114 +22,160 @@ class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate
     required this.window,
   });
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit Function({
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAction? action,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo algo,
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit
+      Function({
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAction?
+        action,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo
+        algo,
     List<String> keys,
     double limit,
     double window,
   }) get copyWith => _copyWith;
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit _copyWith({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? algo = sdkOmittedValue,
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAction?,
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    ) ? this.algo : algo as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAction?,
+            algo: identical(
+              algo,
+              sdkOmittedValue,
+            )
+                ? this.algo
+                : algo
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo,
+            keys: identical(keys, sdkOmittedValue)
+                ? this.keys
+                : keys as List<String>,
+            limit: identical(limit, sdkOmittedValue)
+                ? this.limit
+                : limit as double,
+            window: identical(window, sdkOmittedValue)
+                ? this.window
+                : window as double,
+          );
 
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit(
-    action: json['action'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAction.fromJson(json['action'] as String)
-      : null,
-    algo: sdkRequired<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo>(
-      json['algo'] != null
-        ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit(
+            action: json['action'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAction
+                    .fromJson(json['action'] as String)
+                : null,
+            algo: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo>(
+              json['algo'] != null
+                  ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimitAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'algo': algo.toJson(),
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'algo': algo.toJson(),
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
-class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect implements SdkJsonModel {
+class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect
+    implements SdkJsonModel {
   final String location;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent permanent;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent
+      permanent;
 
   const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect({
     required this.location,
     required this.permanent,
   });
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect Function({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect
+      Function({
     String location,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent permanent,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent
+        permanent,
   }) get copyWith => _copyWith;
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect _copyWith({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect
+      _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    )
-      ? this.permanent
-      : permanent as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent,
-  );
+  }) =>
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect(
+            location: identical(location, sdkOmittedValue)
+                ? this.location
+                : location as String,
+            permanent: identical(
+              permanent,
+              sdkOmittedValue,
+            )
+                ? this.permanent
+                : permanent
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent,
+          );
 
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent>(
-      json['permanent'] != null
-        ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent.fromJson(json['permanent'] as bool)
-        : null,
-      'permanent',
-    ),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent>(
+              json['permanent'] != null
+                  ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirectPermanent
+                      .fromJson(json['permanent'] as bool)
+                  : null,
+              'permanent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent.toJson(),
-  };
+        'location': location,
+        'permanent': permanent.toJson(),
+      };
 }
 
-class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate implements SdkJsonModel {
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction action;
+class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate
+    implements SdkJsonModel {
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction
+      action;
   final String? actionDuration;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateBypassSystem? bypassSystem;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders? logHeaders;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit? rateLimit;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect? redirect;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateBypassSystem?
+      bypassSystem;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders?
+      logHeaders;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit?
+      rateLimit;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect?
+      redirect;
 
   const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate({
     required this.action,
@@ -137,127 +186,166 @@ class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate
     this.redirect,
   });
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate Function({
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction action,
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate
+      Function({
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction
+        action,
     String? actionDuration,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateBypassSystem? bypassSystem,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders? logHeaders,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit? rateLimit,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect? redirect,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateBypassSystem?
+        bypassSystem,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders?
+        logHeaders,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit?
+        rateLimit,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect?
+        redirect,
   }) get copyWith => _copyWith;
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate _copyWith({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? actionDuration = sdkOmittedValue,
     Object? bypassSystem = sdkOmittedValue,
     Object? logHeaders = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    bypassSystem: identical(
-      bypassSystem,
-      sdkOmittedValue,
-    )
-      ? this.bypassSystem
-      : bypassSystem as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateBypassSystem?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    )
-      ? this.logHeaders
-      : logHeaders as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    )
-      ? this.rateLimit
-      : rateLimit as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    ) ? this.redirect : redirect as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect?,
-  );
+  }) =>
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction,
+            actionDuration: identical(actionDuration, sdkOmittedValue)
+                ? this.actionDuration
+                : actionDuration as String?,
+            bypassSystem: identical(
+              bypassSystem,
+              sdkOmittedValue,
+            )
+                ? this.bypassSystem
+                : bypassSystem
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateBypassSystem?,
+            logHeaders: identical(
+              logHeaders,
+              sdkOmittedValue,
+            )
+                ? this.logHeaders
+                : logHeaders
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders?,
+            rateLimit: identical(
+              rateLimit,
+              sdkOmittedValue,
+            )
+                ? this.rateLimit
+                : rateLimit
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit?,
+            redirect: identical(
+              redirect,
+              sdkOmittedValue,
+            )
+                ? this.redirect
+                : redirect
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect?,
+          );
 
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate(
-    action: sdkRequired<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction>(
-      json['action'] != null
-        ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    actionDuration: json['actionDuration'] as String?,
-    bypassSystem: json['bypassSystem'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateBypassSystem.fromJson(json['bypassSystem'] as bool)
-      : null,
-    logHeaders: json['logHeaders'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders.fromJson(json['logHeaders'])
-      : null,
-    rateLimit: json['rateLimit'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate(
+            action: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction>(
+              json['action'] != null
+                  ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            actionDuration: json['actionDuration'] as String?,
+            bypassSystem: json['bypassSystem'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateBypassSystem
+                    .fromJson(json['bypassSystem'] as bool)
+                : null,
+            logHeaders: json['logHeaders'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders
+                    .fromJson(json['logHeaders'])
+                : null,
+            rateLimit: json['rateLimit'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRateLimit
+                    .fromJson(json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateRedirect
+                    .fromJson(json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
-    if (logHeaders case final value?) 'logHeaders': value.toJson(),
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action.toJson(),
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
+        if (logHeaders case final value?) 'logHeaders': value.toJson(),
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }
 
-class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction implements SdkJsonModel {
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate? mitigate;
+class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction
+    implements SdkJsonModel {
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate?
+      mitigate;
 
-  const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction({this.mitigate});
+  const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction(
+      {this.mitigate});
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction Function({
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate? mitigate
-  }) get copyWith => _copyWith;
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction Function(
+      {GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate?
+          mitigate}) get copyWith => _copyWith;
 
   GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction _copyWith(
-    {Object? mitigate = sdkOmittedValue}
-  ) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction(
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    ) ? this.mitigate : mitigate as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate?,
-  );
+          {Object? mitigate = sdkOmittedValue}) =>
+      GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction(
+        mitigate: identical(
+          mitigate,
+          sdkOmittedValue,
+        )
+            ? this.mitigate
+            : mitigate
+                as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate?,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction(
-    mitigate: json['mitigate'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate.fromJson(
-      json['mitigate'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction(
+            mitigate: json['mitigate'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigate
+                    .fromJson(json['mitigate'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (mitigate case final value?) 'mitigate': value.toJson(),
-  };
+        if (mitigate case final value?) 'mitigate': value.toJson(),
+      };
 }
 
 class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? key;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemNeg? neg;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp op;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType type;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemValue? value;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemNeg?
+      neg;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp
+      op;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType
+      type;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemValue?
+      value;
 
   const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem({
     this.key,
@@ -267,122 +355,161 @@ class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroup
     this.value,
   });
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem Function({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem
+      Function({
     String? key,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemNeg? neg,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp op,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType type,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemValue? value,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemNeg?
+        neg,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp
+        op,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType
+        type,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem _copyWith({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? neg = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    neg: identical(
-      neg,
-      sdkOmittedValue,
-    )
-      ? this.neg
-      : neg as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemNeg?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemValue?,
-  );
+  }) =>
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+            neg: identical(
+              neg,
+              sdkOmittedValue,
+            )
+                ? this.neg
+                : neg
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemNeg?,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemValue?,
+          );
 
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem(
-    key: json['key'] as String?,
-    neg: json['neg'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemNeg.fromJson(json['neg'] as bool)
-      : null,
-    op: sdkRequired<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp>(
-      json['op'] != null
-        ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    type: sdkRequired<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType>(
-      json['type'] != null
-        ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemValue.fromJson(json['value'])
-      : null,
-  ), json);
-
-  @override
-  Map<String, dynamic> toJson() => {
-    if (key case final value?) 'key': value,
-    if (neg case final value?) 'neg': value.toJson(),
-    'op': op.toJson(),
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
-}
-
-class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem implements SdkJsonModel {
-  final List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem> conditions;
-
-  const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem({required this.conditions});
-
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem Function({
-    List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem> conditions
-  }) get copyWith => _copyWith;
-
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem _copyWith(
-    {Object? conditions = sdkOmittedValue}
-  ) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem(
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    )
-      ? this.conditions
-      : conditions as List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem>,
-  );
-
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem(
-    conditions: sdkRequired<List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem>>(
-      (json['conditions'] as List?)?.map(
-        (e) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditions',
-    ),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem(
+            key: json['key'] as String?,
+            neg: json['neg'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemNeg
+                    .fromJson(json['neg'] as bool)
+                : null,
+            op: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp>(
+              json['op'] != null
+                  ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            type: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType>(
+              json['type'] != null
+                  ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-  };
+        if (key case final value?) 'key': value,
+        if (neg case final value?) 'neg': value.toJson(),
+        'op': op.toJson(),
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
-class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem implements SdkJsonModel {
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive active;
-  final List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem> conditionGroup;
+class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem
+    implements SdkJsonModel {
+  final List<
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem>
+      conditions;
+
+  const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem(
+      {required this.conditions});
+
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem Function(
+      {List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem>
+          conditions}) get copyWith => _copyWith;
+
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem
+      _copyWith({Object? conditions = sdkOmittedValue}) =>
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem(
+            conditions: identical(
+              conditions,
+              sdkOmittedValue,
+            )
+                ? this.conditions
+                : conditions as List<
+                    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem>,
+          );
+
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem(
+            conditions: sdkRequired<
+                List<
+                    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem>>(
+              (json['conditions'] as List?)
+                  ?.map((e) =>
+                      GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItemConditionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditions',
+            ),
+          ),
+          json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+      };
+}
+
+class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem
+    implements SdkJsonModel {
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive
+      active;
+  final List<
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem>
+      conditionGroup;
   final String? description;
   final String id;
   final String name;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction? action;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction?
+      action;
 
   const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem({
     required this.active,
@@ -395,7 +522,8 @@ class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem implements Sd
 
   GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem Function({
     GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive active,
-    List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem> conditionGroup,
+    List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem>
+        conditionGroup,
     String? description,
     String id,
     String name,
@@ -409,62 +537,85 @@ class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem implements Sd
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? action = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem(
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive,
-    conditionGroup: identical(
-      conditionGroup,
-      sdkOmittedValue,
-    )
-      ? this.conditionGroup
-      : conditionGroup as List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem>,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction?,
-  );
+  }) =>
+      GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem(
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive,
+        conditionGroup: identical(
+          conditionGroup,
+          sdkOmittedValue,
+        )
+            ? this.conditionGroup
+            : conditionGroup as List<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem>,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction?,
+      );
 
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem(
-    active: sdkRequired<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive>(
-      json['active'] != null
-        ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-    conditionGroup: sdkRequired<List<GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem>>(
-      (json['conditionGroup'] as List?)?.map(
-        (e) => GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditionGroup',
-    ),
-    description: json['description'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    action: json['action'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction.fromJson(json['action'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectListItem(
+            active: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive>(
+              json['active'] != null
+                  ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+            conditionGroup: sdkRequired<
+                List<
+                    GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem>>(
+              (json['conditionGroup'] as List?)
+                  ?.map((e) =>
+                      GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemConditionGroupItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditionGroup',
+            ),
+            description: json['description'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            action: json['action'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemAction
+                    .fromJson(json['action'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'active': active.toJson(),
-    'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
-    if (description case final value?) 'description': value,
-    'id': id,
-    'name': name,
-    if (action case final value?) 'action': value.toJson(),
-  };
+        'active': active.toJson(),
+        'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
+        if (description case final value?) 'description': value,
+        'id': id,
+        'name': name,
+        if (action case final value?) 'action': value.toJson(),
+      };
 }
 
-class GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit implements SdkJsonModel {
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAction? action;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo algo;
+class GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit
+    implements SdkJsonModel {
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAction?
+      action;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo
+      algo;
   final List<String> keys;
   final double limit;
   final double window;
@@ -477,99 +628,143 @@ class GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit impl
     required this.window,
   });
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit Function({
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAction? action,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo algo,
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit
+      Function({
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAction?
+        action,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo
+        algo,
     List<String> keys,
     double limit,
     double window,
   }) get copyWith => _copyWith;
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit _copyWith({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? algo = sdkOmittedValue,
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAction?,
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    ) ? this.algo : algo as GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAction?,
+            algo: identical(
+              algo,
+              sdkOmittedValue,
+            )
+                ? this.algo
+                : algo
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo,
+            keys: identical(keys, sdkOmittedValue)
+                ? this.keys
+                : keys as List<String>,
+            limit: identical(limit, sdkOmittedValue)
+                ? this.limit
+                : limit as double,
+            window: identical(window, sdkOmittedValue)
+                ? this.window
+                : window as double,
+          );
 
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit(
-    action: json['action'] != null
-      ? GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAction.fromJson(json['action'] as String)
-      : null,
-    algo: sdkRequired<GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo>(
-      json['algo'] != null
-        ? GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimit(
+            action: json['action'] != null
+                ? GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAction
+                    .fromJson(json['action'] as String)
+                : null,
+            algo: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo>(
+              json['algo'] != null
+                  ? GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRateLimitAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'algo': algo.toJson(),
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'algo': algo.toJson(),
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
-class GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect implements SdkJsonModel {
+class GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect
+    implements SdkJsonModel {
   final String location;
-  final GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent permanent;
+  final GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent
+      permanent;
 
   const GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect({
     required this.location,
     required this.permanent,
   });
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect Function({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect
+      Function({
     String location,
-    GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent permanent,
+    GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent
+        permanent,
   }) get copyWith => _copyWith;
 
-  GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect _copyWith({
+  GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect
+      _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    ) ? this.permanent : permanent as GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent,
-  );
+  }) =>
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect(
+            location: identical(location, sdkOmittedValue)
+                ? this.location
+                : location as String,
+            permanent: identical(
+              permanent,
+              sdkOmittedValue,
+            )
+                ? this.permanent
+                : permanent
+                    as GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent,
+          );
 
-  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent>(
-      json['permanent'] != null
-        ? GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent.fromJson(json['permanent'] as bool)
-        : null,
-      'permanent',
-    ),
-  ), json);
+  factory GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirect(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent: sdkRequired<
+                GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent>(
+              json['permanent'] != null
+                  ? GetSecurityFirewallConfigResponseDraftRulesetsObjectMapValueRedirectPermanent
+                      .fromJson(json['permanent'] as bool)
+                  : null,
+              'permanent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent.toJson(),
-  };
+        'location': location,
+        'permanent': permanent.toJson(),
+      };
 }

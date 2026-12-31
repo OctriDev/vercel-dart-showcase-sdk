@@ -5,332 +5,446 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UploadProjectAvatarResponseCustomerSupportCodeVisibility {
-
   final bool value;
 
   const UploadProjectAvatarResponseCustomerSupportCodeVisibility._(this.value);
 
-  factory UploadProjectAvatarResponseCustomerSupportCodeVisibility.fromJson(bool value) =>
-    UploadProjectAvatarResponseCustomerSupportCodeVisibility._(value);
+  factory UploadProjectAvatarResponseCustomerSupportCodeVisibility.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseCustomerSupportCodeVisibility._(value);
 
-  static const false_ = UploadProjectAvatarResponseCustomerSupportCodeVisibility._(false);
-  static const true_ = UploadProjectAvatarResponseCustomerSupportCodeVisibility._(true);
+  static const false_ =
+      UploadProjectAvatarResponseCustomerSupportCodeVisibility._(false);
+  static const true_ =
+      UploadProjectAvatarResponseCustomerSupportCodeVisibility._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseCustomerSupportCodeVisibility && other.value == value;
+      other is UploadProjectAvatarResponseCustomerSupportCodeVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDataCacheUnlimited {
-
   final bool value;
 
   const UploadProjectAvatarResponseDataCacheUnlimited._(this.value);
 
   factory UploadProjectAvatarResponseDataCacheUnlimited.fromJson(bool value) =>
-    UploadProjectAvatarResponseDataCacheUnlimited._(value);
+      UploadProjectAvatarResponseDataCacheUnlimited._(value);
 
   static const false_ = UploadProjectAvatarResponseDataCacheUnlimited._(false);
   static const true_ = UploadProjectAvatarResponseDataCacheUnlimited._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseDataCacheUnlimited && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseDataCacheUnlimited &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDataCacheUserDisabled {
-
   final bool value;
 
   const UploadProjectAvatarResponseDataCacheUserDisabled._(this.value);
 
-  factory UploadProjectAvatarResponseDataCacheUserDisabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseDataCacheUserDisabled._(value);
+  factory UploadProjectAvatarResponseDataCacheUserDisabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDataCacheUserDisabled._(value);
 
-  static const false_ = UploadProjectAvatarResponseDataCacheUserDisabled._(false);
+  static const false_ =
+      UploadProjectAvatarResponseDataCacheUserDisabled._(false);
   static const true_ = UploadProjectAvatarResponseDataCacheUserDisabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseDataCacheUserDisabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseDataCacheUserDisabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason {
-
   final String value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason.fromJson(String value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._(value);
 
-  static const basicFloor = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('basic-floor');
+  static const basicFloor =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('basic-floor');
   static const buildTimeoutFailure =
-    UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('build-timeout-failure');
-  static const enospcFailure = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('enospc-failure');
-  static const enterpriseFloor = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('enterprise-floor');
-  static const highPeakDisk = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('high-peak-disk');
-  static const highPeakMemory = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('high-peak-memory');
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('build-timeout-failure');
+  static const enospcFailure =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('enospc-failure');
+  static const enterpriseFloor =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('enterprise-floor');
+  static const highPeakDisk =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('high-peak-disk');
+  static const highPeakMemory =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('high-peak-memory');
   static const longBuildDuration =
-    UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('long-build-duration');
-  static const oomFailure = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('oom-failure');
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('long-build-duration');
+  static const oomFailure =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('oom-failure');
   static const shortBuildDuration =
-    UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('short-build-duration');
-  static const sustainedHighCpu = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason._('sustained-high-cpu');
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('short-build-duration');
+  static const sustainedHighCpu =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason
+          ._('sustained-high-cpu');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticReason &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection {
-
   final String value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection.fromJson(String value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection
+          ._(value);
 
-  static const downgrade = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection._('downgrade');
-  static const upgrade = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection._('upgrade');
+  static const downgrade =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection
+          ._('downgrade');
+  static const upgrade =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection
+          ._('upgrade');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigBuildMachineElasticTransitionDirection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection {
-
   final String value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection.fromJson(String value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection._(
+          value);
 
-  static const elastic = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection._('elastic');
-  static const fixed = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection._('fixed');
+  static const elastic =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection._(
+          'elastic');
+  static const fixed =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection._(
+          'fixed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigBuildMachineSelection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType {
-
   final String value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType.fromJson(String value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._(value);
 
-  static const basic = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._('basic');
-  static const enhanced = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._('enhanced');
-  static const standard = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._('standard');
-  static const turbo = UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._('turbo');
+  static const basic =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._(
+          'basic');
+  static const enhanced =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._(
+          'enhanced');
+  static const standard =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._(
+          'standard');
+  static const turbo =
+      UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType._(
+          'turbo');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigBuildMachineType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration {
-
   final String value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration.fromJson(String value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration._(
+          value);
 
   static const skipNamespaceQueue =
-    UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
+      UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration._(
+          'SKIP_NAMESPACE_QUEUE');
   static const waitForNamespaceQueue =
-    UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration._('WAIT_FOR_NAMESPACE_QUEUE');
+      UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration._(
+          'WAIT_FOR_NAMESPACE_QUEUE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigBuildQueueConfiguration &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Machine types an elastic decision can effectively apply or persist. The algorithm may consider Basic, but Basic is
 /// normalized to standard before an elastic decision becomes effective.
 final class UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel {
-
   final String value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel.fromJson(String value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel
+          ._(value);
 
-  static const enhanced = UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel._('enhanced');
-  static const standard = UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel._('standard');
-  static const turbo = UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel._('turbo');
+  static const enhanced =
+      UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel
+          ._('enhanced');
+  static const standard =
+      UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel
+          ._('standard');
+  static const turbo =
+      UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel
+          ._('turbo');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigElasticBuildMachineLabel &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled {
-
   final bool value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled
+          ._(value);
 
-  static const false_ = UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled._(false);
-  static const true_ = UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled
+          ._(false);
+  static const true_ =
+      UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigElasticConcurrencyEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta {
-
   final bool value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta.fromJson(bool value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta._(
+          value);
 
-  static const false_ = UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta._(false);
-  static const true_ = UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta._(
+          false);
+  static const true_ =
+      UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigEnableFunctionsBeta &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigFluid {
-
   final bool value;
 
   const UploadProjectAvatarResponseDefaultResourceConfigFluid._(this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigFluid.fromJson(bool value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigFluid._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigFluid.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigFluid._(value);
 
-  static const false_ = UploadProjectAvatarResponseDefaultResourceConfigFluid._(false);
-  static const true_ = UploadProjectAvatarResponseDefaultResourceConfigFluid._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDefaultResourceConfigFluid._(false);
+  static const true_ =
+      UploadProjectAvatarResponseDefaultResourceConfigFluid._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigFluid && other.value == value;
+      other is UploadProjectAvatarResponseDefaultResourceConfigFluid &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType {
-
   final String value;
 
-  const UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType._(this.value);
+  const UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType.fromJson(String value) =>
-    UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType._(value);
+  factory UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._(value);
 
-  static const performance = UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType._('performance');
-  static const performanceXl = UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType._('performance_xl');
-  static const standard = UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType._('standard');
-  static const standardLegacy = UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType._('standard_legacy');
+  static const performance =
+      UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._('performance');
+  static const performanceXl =
+      UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._('performance_xl');
+  static const standard =
+      UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._('standard');
+  static const standardLegacy =
+      UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._('standard_legacy');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType && other.value == value;
+      other
+          is UploadProjectAvatarResponseDefaultResourceConfigFunctionDefaultMemoryType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

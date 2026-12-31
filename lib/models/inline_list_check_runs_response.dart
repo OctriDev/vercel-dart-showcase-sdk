@@ -9,23 +9,32 @@ class ListCheckRunsResponse implements SdkJsonModel {
 
   const ListCheckRunsResponse({required this.runs});
 
-  ListCheckRunsResponse Function({List<ListCheckRunsResponseRunsItem> runs}) get copyWith => _copyWith;
+  ListCheckRunsResponse Function({List<ListCheckRunsResponseRunsItem> runs})
+      get copyWith => _copyWith;
 
-  ListCheckRunsResponse _copyWith({Object? runs = sdkOmittedValue}) => ListCheckRunsResponse(
-    runs: identical(runs, sdkOmittedValue) ? this.runs : runs as List<ListCheckRunsResponseRunsItem>,
-  );
+  ListCheckRunsResponse _copyWith({Object? runs = sdkOmittedValue}) =>
+      ListCheckRunsResponse(
+        runs: identical(runs, sdkOmittedValue)
+            ? this.runs
+            : runs as List<ListCheckRunsResponseRunsItem>,
+      );
 
-  factory ListCheckRunsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListCheckRunsResponse(
-    runs: sdkRequired<List<ListCheckRunsResponseRunsItem>>(
-      (json['runs'] as List?)?.map((e) => ListCheckRunsResponseRunsItem.fromJson(e)).toList(),
-      'runs',
-    ),
-  ), json);
+  factory ListCheckRunsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListCheckRunsResponse(
+            runs: sdkRequired<List<ListCheckRunsResponseRunsItem>>(
+              (json['runs'] as List?)
+                  ?.map((e) => ListCheckRunsResponseRunsItem.fromJson(e))
+                  .toList(),
+              'runs',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'runs': runs.map((item) => item.toJson()).toList(),
-  };
+        'runs': runs.map((item) => item.toJson()).toList(),
+      };
 }
 
 class ListDeploymentCheckRunsResponse implements SdkJsonModel {
@@ -33,26 +42,34 @@ class ListDeploymentCheckRunsResponse implements SdkJsonModel {
 
   const ListDeploymentCheckRunsResponse({required this.runs});
 
-  ListDeploymentCheckRunsResponse Function({
-    List<ListDeploymentCheckRunsResponseRunsItem> runs
-  }) get copyWith => _copyWith;
+  ListDeploymentCheckRunsResponse Function(
+          {List<ListDeploymentCheckRunsResponseRunsItem> runs})
+      get copyWith => _copyWith;
 
-  ListDeploymentCheckRunsResponse _copyWith({Object? runs = sdkOmittedValue}) => ListDeploymentCheckRunsResponse(
-    runs: identical(runs, sdkOmittedValue) ? this.runs : runs as List<ListDeploymentCheckRunsResponseRunsItem>,
-  );
+  ListDeploymentCheckRunsResponse _copyWith({Object? runs = sdkOmittedValue}) =>
+      ListDeploymentCheckRunsResponse(
+        runs: identical(runs, sdkOmittedValue)
+            ? this.runs
+            : runs as List<ListDeploymentCheckRunsResponseRunsItem>,
+      );
 
   factory ListDeploymentCheckRunsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListDeploymentCheckRunsResponse(
-    runs: sdkRequired<List<ListDeploymentCheckRunsResponseRunsItem>>(
-      (json['runs'] as List?)?.map((e) => ListDeploymentCheckRunsResponseRunsItem.fromJson(e)).toList(),
-      'runs',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          ListDeploymentCheckRunsResponse(
+            runs: sdkRequired<List<ListDeploymentCheckRunsResponseRunsItem>>(
+              (json['runs'] as List?)
+                  ?.map((e) =>
+                      ListDeploymentCheckRunsResponseRunsItem.fromJson(e))
+                  .toList(),
+              'runs',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'runs': runs.map((item) => item.toJson()).toList(),
-  };
+        'runs': runs.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateDeploymentCheckRunRequestBody implements SdkJsonModel {
@@ -60,23 +77,29 @@ class CreateDeploymentCheckRunRequestBody implements SdkJsonModel {
 
   const CreateDeploymentCheckRunRequestBody({required this.checkId});
 
-  CreateDeploymentCheckRunRequestBody Function({String checkId}) get copyWith => _copyWith;
+  CreateDeploymentCheckRunRequestBody Function({String checkId}) get copyWith =>
+      _copyWith;
 
   CreateDeploymentCheckRunRequestBody _copyWith(
-    {Object? checkId = sdkOmittedValue}
-  ) => CreateDeploymentCheckRunRequestBody(
-    checkId: identical(checkId, sdkOmittedValue) ? this.checkId : checkId as String,
-  );
+          {Object? checkId = sdkOmittedValue}) =>
+      CreateDeploymentCheckRunRequestBody(
+        checkId: identical(checkId, sdkOmittedValue)
+            ? this.checkId
+            : checkId as String,
+      );
 
-  factory CreateDeploymentCheckRunRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentCheckRunRequestBody(
-    checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
-  ), json);
+  factory CreateDeploymentCheckRunRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentCheckRunRequestBody(
+            checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'checkId': checkId,
-  };
+        'checkId': checkId,
+      };
 }
 
 class UpdateDeploymentCheckRunRequestBody implements SdkJsonModel {
@@ -116,57 +139,84 @@ class UpdateDeploymentCheckRunRequestBody implements SdkJsonModel {
     Object? completedAt = sdkOmittedValue,
     Object? conclusion = sdkOmittedValue,
     Object? conclusionText = sdkOmittedValue,
-  }) => UpdateDeploymentCheckRunRequestBody(
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    externalUrl: identical(externalUrl, sdkOmittedValue) ? this.externalUrl : externalUrl as String?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as UpdateDeploymentCheckRunRequestBodyStatus?,
-    output: identical(output, sdkOmittedValue) ? this.output : output as Map<String, dynamic>?,
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    conclusion: identical(
-      conclusion,
-      sdkOmittedValue,
-    ) ? this.conclusion : conclusion as UpdateDeploymentCheckRunRequestBodyConclusion?,
-    conclusionText: identical(conclusionText, sdkOmittedValue) ? this.conclusionText : conclusionText as String?,
-  );
+  }) =>
+      UpdateDeploymentCheckRunRequestBody(
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        externalUrl: identical(externalUrl, sdkOmittedValue)
+            ? this.externalUrl
+            : externalUrl as String?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as UpdateDeploymentCheckRunRequestBodyStatus?,
+        output: identical(output, sdkOmittedValue)
+            ? this.output
+            : output as Map<String, dynamic>?,
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        conclusion: identical(
+          conclusion,
+          sdkOmittedValue,
+        )
+            ? this.conclusion
+            : conclusion as UpdateDeploymentCheckRunRequestBodyConclusion?,
+        conclusionText: identical(conclusionText, sdkOmittedValue)
+            ? this.conclusionText
+            : conclusionText as String?,
+      );
 
-  factory UpdateDeploymentCheckRunRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDeploymentCheckRunRequestBody(
-    externalId: json['externalId'] as String?,
-    externalUrl: json['externalUrl'] as String?,
-    status: json['status'] != null
-      ? UpdateDeploymentCheckRunRequestBodyStatus.fromJson(json['status'] as String)
-      : null,
-    output: json['output'] == null ? null : json['output'] as Map<String, dynamic>,
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    conclusion: json['conclusion'] != null
-      ? UpdateDeploymentCheckRunRequestBodyConclusion.fromJson(json['conclusion'] as String)
-      : null,
-    conclusionText: json['conclusionText'] as String?,
-  ), json);
+  factory UpdateDeploymentCheckRunRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDeploymentCheckRunRequestBody(
+            externalId: json['externalId'] as String?,
+            externalUrl: json['externalUrl'] as String?,
+            status: json['status'] != null
+                ? UpdateDeploymentCheckRunRequestBodyStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            output: json['output'] == null
+                ? null
+                : json['output'] as Map<String, dynamic>,
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            conclusion: json['conclusion'] != null
+                ? UpdateDeploymentCheckRunRequestBodyConclusion.fromJson(
+                    json['conclusion'] as String)
+                : null,
+            conclusionText: json['conclusionText'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (externalId case final value?) 'externalId': value,
-    if (externalUrl case final value?) 'externalUrl': value,
-    if (status case final value?) 'status': value.toJson(),
-    if (output case final value?) 'output': value,
-    if (completedAt case final value?) 'completedAt': value,
-    if (conclusion case final value?) 'conclusion': value.toJson(),
-    if (conclusionText case final value?) 'conclusionText': value,
-  };
+        if (externalId case final value?) 'externalId': value,
+        if (externalUrl case final value?) 'externalUrl': value,
+        if (status case final value?) 'status': value.toJson(),
+        if (output case final value?) 'output': value,
+        if (completedAt case final value?) 'completedAt': value,
+        if (conclusion case final value?) 'conclusion': value.toJson(),
+        if (conclusionText case final value?) 'conclusionText': value,
+      };
 }
 
 class CreateCheckRequestBody implements SdkJsonModel {
   /// The name of the check being created
   final String name;
+
   /// Path of the page that is being checked
   final String? path;
+
   /// Whether the check should block a deployment from succeeding
   final bool blocking;
+
   /// URL to display for further details
   final String? detailsUrl;
+
   /// An identifier that can be used as an external reference
   final String? externalId;
+
   /// Whether a user should be able to request for the check to be rerun if it fails
   final bool? rerequestable;
 
@@ -195,33 +245,45 @@ class CreateCheckRequestBody implements SdkJsonModel {
     Object? detailsUrl = sdkOmittedValue,
     Object? externalId = sdkOmittedValue,
     Object? rerequestable = sdkOmittedValue,
-  }) => CreateCheckRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    blocking: identical(blocking, sdkOmittedValue) ? this.blocking : blocking as bool,
-    detailsUrl: identical(detailsUrl, sdkOmittedValue) ? this.detailsUrl : detailsUrl as String?,
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    rerequestable: identical(rerequestable, sdkOmittedValue) ? this.rerequestable : rerequestable as bool?,
-  );
+  }) =>
+      CreateCheckRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        blocking: identical(blocking, sdkOmittedValue)
+            ? this.blocking
+            : blocking as bool,
+        detailsUrl: identical(detailsUrl, sdkOmittedValue)
+            ? this.detailsUrl
+            : detailsUrl as String?,
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        rerequestable: identical(rerequestable, sdkOmittedValue)
+            ? this.rerequestable
+            : rerequestable as bool?,
+      );
 
-  factory CreateCheckRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateCheckRequestBody(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    path: json['path'] as String?,
-    blocking: sdkRequired<bool>(json['blocking'] as bool?, 'blocking'),
-    detailsUrl: json['detailsUrl'] as String?,
-    externalId: json['externalId'] as String?,
-    rerequestable: json['rerequestable'] as bool?,
-  ), json);
+  factory CreateCheckRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateCheckRequestBody(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            path: json['path'] as String?,
+            blocking: sdkRequired<bool>(json['blocking'] as bool?, 'blocking'),
+            detailsUrl: json['detailsUrl'] as String?,
+            externalId: json['externalId'] as String?,
+            rerequestable: json['rerequestable'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    if (path case final value?) 'path': value,
-    'blocking': blocking,
-    if (detailsUrl case final value?) 'detailsUrl': value,
-    if (externalId case final value?) 'externalId': value,
-    if (rerequestable case final value?) 'rerequestable': value,
-  };
+        'name': name,
+        if (path case final value?) 'path': value,
+        'blocking': blocking,
+        if (detailsUrl case final value?) 'detailsUrl': value,
+        if (externalId case final value?) 'externalId': value,
+        if (rerequestable case final value?) 'rerequestable': value,
+      };
 }
 
 class CreateCheckResponseOutputMetricsCLS implements SdkJsonModel {
@@ -229,7 +291,8 @@ class CreateCheckResponseOutputMetricsCLS implements SdkJsonModel {
   final CreateCheckResponseOutputMetricsCLSSource source;
   final double? value;
 
-  const CreateCheckResponseOutputMetricsCLS({this.previousValue, required this.source, required this.value});
+  const CreateCheckResponseOutputMetricsCLS(
+      {this.previousValue, required this.source, required this.value});
 
   CreateCheckResponseOutputMetricsCLS Function({
     double? previousValue,
@@ -241,28 +304,40 @@ class CreateCheckResponseOutputMetricsCLS implements SdkJsonModel {
     Object? previousValue = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateCheckResponseOutputMetricsCLS(
-    previousValue: identical(previousValue, sdkOmittedValue) ? this.previousValue : previousValue as double?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateCheckResponseOutputMetricsCLSSource,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double?,
-  );
+  }) =>
+      CreateCheckResponseOutputMetricsCLS(
+        previousValue: identical(previousValue, sdkOmittedValue)
+            ? this.previousValue
+            : previousValue as double?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateCheckResponseOutputMetricsCLSSource,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as double?,
+      );
 
-  factory CreateCheckResponseOutputMetricsCLS.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateCheckResponseOutputMetricsCLS(
-    previousValue: (json['previousValue'] as num?)?.toDouble(),
-    source: sdkRequired<CreateCheckResponseOutputMetricsCLSSource>(
-      json['source'] != null ? CreateCheckResponseOutputMetricsCLSSource.fromJson(json['source'] as String) : null,
-      'source',
-    ),
-    value: (json['value'] as num?)?.toDouble(),
-  ), json);
+  factory CreateCheckResponseOutputMetricsCLS.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateCheckResponseOutputMetricsCLS(
+            previousValue: (json['previousValue'] as num?)?.toDouble(),
+            source: sdkRequired<CreateCheckResponseOutputMetricsCLSSource>(
+              json['source'] != null
+                  ? CreateCheckResponseOutputMetricsCLSSource.fromJson(
+                      json['source'] as String)
+                  : null,
+              'source',
+            ),
+            value: (json['value'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (previousValue case final value?) 'previousValue': value,
-    'source': source.toJson(),
-    'value': value,
-  };
+        if (previousValue case final value?) 'previousValue': value,
+        'source': source.toJson(),
+        'value': value,
+      };
 }
 
 class CreateCheckResponseOutputMetricsFCP implements SdkJsonModel {
@@ -270,7 +345,8 @@ class CreateCheckResponseOutputMetricsFCP implements SdkJsonModel {
   final CreateCheckResponseOutputMetricsFCPSource source;
   final double? value;
 
-  const CreateCheckResponseOutputMetricsFCP({this.previousValue, required this.source, required this.value});
+  const CreateCheckResponseOutputMetricsFCP(
+      {this.previousValue, required this.source, required this.value});
 
   CreateCheckResponseOutputMetricsFCP Function({
     double? previousValue,
@@ -282,28 +358,40 @@ class CreateCheckResponseOutputMetricsFCP implements SdkJsonModel {
     Object? previousValue = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateCheckResponseOutputMetricsFCP(
-    previousValue: identical(previousValue, sdkOmittedValue) ? this.previousValue : previousValue as double?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateCheckResponseOutputMetricsFCPSource,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double?,
-  );
+  }) =>
+      CreateCheckResponseOutputMetricsFCP(
+        previousValue: identical(previousValue, sdkOmittedValue)
+            ? this.previousValue
+            : previousValue as double?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateCheckResponseOutputMetricsFCPSource,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as double?,
+      );
 
-  factory CreateCheckResponseOutputMetricsFCP.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateCheckResponseOutputMetricsFCP(
-    previousValue: (json['previousValue'] as num?)?.toDouble(),
-    source: sdkRequired<CreateCheckResponseOutputMetricsFCPSource>(
-      json['source'] != null ? CreateCheckResponseOutputMetricsFCPSource.fromJson(json['source'] as String) : null,
-      'source',
-    ),
-    value: (json['value'] as num?)?.toDouble(),
-  ), json);
+  factory CreateCheckResponseOutputMetricsFCP.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateCheckResponseOutputMetricsFCP(
+            previousValue: (json['previousValue'] as num?)?.toDouble(),
+            source: sdkRequired<CreateCheckResponseOutputMetricsFCPSource>(
+              json['source'] != null
+                  ? CreateCheckResponseOutputMetricsFCPSource.fromJson(
+                      json['source'] as String)
+                  : null,
+              'source',
+            ),
+            value: (json['value'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (previousValue case final value?) 'previousValue': value,
-    'source': source.toJson(),
-    'value': value,
-  };
+        if (previousValue case final value?) 'previousValue': value,
+        'source': source.toJson(),
+        'value': value,
+      };
 }
 
 class CreateCheckResponseOutputMetricsLCP implements SdkJsonModel {
@@ -311,7 +399,8 @@ class CreateCheckResponseOutputMetricsLCP implements SdkJsonModel {
   final CreateCheckResponseOutputMetricsLCPSource source;
   final double? value;
 
-  const CreateCheckResponseOutputMetricsLCP({this.previousValue, required this.source, required this.value});
+  const CreateCheckResponseOutputMetricsLCP(
+      {this.previousValue, required this.source, required this.value});
 
   CreateCheckResponseOutputMetricsLCP Function({
     double? previousValue,
@@ -323,28 +412,40 @@ class CreateCheckResponseOutputMetricsLCP implements SdkJsonModel {
     Object? previousValue = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateCheckResponseOutputMetricsLCP(
-    previousValue: identical(previousValue, sdkOmittedValue) ? this.previousValue : previousValue as double?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateCheckResponseOutputMetricsLCPSource,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double?,
-  );
+  }) =>
+      CreateCheckResponseOutputMetricsLCP(
+        previousValue: identical(previousValue, sdkOmittedValue)
+            ? this.previousValue
+            : previousValue as double?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateCheckResponseOutputMetricsLCPSource,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as double?,
+      );
 
-  factory CreateCheckResponseOutputMetricsLCP.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateCheckResponseOutputMetricsLCP(
-    previousValue: (json['previousValue'] as num?)?.toDouble(),
-    source: sdkRequired<CreateCheckResponseOutputMetricsLCPSource>(
-      json['source'] != null ? CreateCheckResponseOutputMetricsLCPSource.fromJson(json['source'] as String) : null,
-      'source',
-    ),
-    value: (json['value'] as num?)?.toDouble(),
-  ), json);
+  factory CreateCheckResponseOutputMetricsLCP.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateCheckResponseOutputMetricsLCP(
+            previousValue: (json['previousValue'] as num?)?.toDouble(),
+            source: sdkRequired<CreateCheckResponseOutputMetricsLCPSource>(
+              json['source'] != null
+                  ? CreateCheckResponseOutputMetricsLCPSource.fromJson(
+                      json['source'] as String)
+                  : null,
+              'source',
+            ),
+            value: (json['value'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (previousValue case final value?) 'previousValue': value,
-    'source': source.toJson(),
-    'value': value,
-  };
+        if (previousValue case final value?) 'previousValue': value,
+        'source': source.toJson(),
+        'value': value,
+      };
 }
 
 class CreateCheckResponseOutputMetricsTBT implements SdkJsonModel {
@@ -352,7 +453,8 @@ class CreateCheckResponseOutputMetricsTBT implements SdkJsonModel {
   final CreateCheckResponseOutputMetricsTBTSource source;
   final double? value;
 
-  const CreateCheckResponseOutputMetricsTBT({this.previousValue, required this.source, required this.value});
+  const CreateCheckResponseOutputMetricsTBT(
+      {this.previousValue, required this.source, required this.value});
 
   CreateCheckResponseOutputMetricsTBT Function({
     double? previousValue,
@@ -364,26 +466,38 @@ class CreateCheckResponseOutputMetricsTBT implements SdkJsonModel {
     Object? previousValue = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateCheckResponseOutputMetricsTBT(
-    previousValue: identical(previousValue, sdkOmittedValue) ? this.previousValue : previousValue as double?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateCheckResponseOutputMetricsTBTSource,
-    value: identical(value, sdkOmittedValue) ? this.value : value as double?,
-  );
+  }) =>
+      CreateCheckResponseOutputMetricsTBT(
+        previousValue: identical(previousValue, sdkOmittedValue)
+            ? this.previousValue
+            : previousValue as double?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateCheckResponseOutputMetricsTBTSource,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as double?,
+      );
 
-  factory CreateCheckResponseOutputMetricsTBT.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateCheckResponseOutputMetricsTBT(
-    previousValue: (json['previousValue'] as num?)?.toDouble(),
-    source: sdkRequired<CreateCheckResponseOutputMetricsTBTSource>(
-      json['source'] != null ? CreateCheckResponseOutputMetricsTBTSource.fromJson(json['source'] as String) : null,
-      'source',
-    ),
-    value: (json['value'] as num?)?.toDouble(),
-  ), json);
+  factory CreateCheckResponseOutputMetricsTBT.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateCheckResponseOutputMetricsTBT(
+            previousValue: (json['previousValue'] as num?)?.toDouble(),
+            source: sdkRequired<CreateCheckResponseOutputMetricsTBTSource>(
+              json['source'] != null
+                  ? CreateCheckResponseOutputMetricsTBTSource.fromJson(
+                      json['source'] as String)
+                  : null,
+              'source',
+            ),
+            value: (json['value'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (previousValue case final value?) 'previousValue': value,
-    'source': source.toJson(),
-    'value': value,
-  };
+        if (previousValue case final value?) 'previousValue': value,
+        'source': source.toJson(),
+        'value': value,
+      };
 }

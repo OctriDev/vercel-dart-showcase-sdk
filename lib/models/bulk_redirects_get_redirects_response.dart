@@ -4,7 +4,8 @@
 part of 'bulk_redirects.dart';
 
 // bulk_redirects domain models
-class GetRedirectsResponseWithOptionalVersionPagination implements SdkJsonModel {
+class GetRedirectsResponseWithOptionalVersionPagination
+    implements SdkJsonModel {
   final double numPages;
   final double page;
   final double perPage;
@@ -25,43 +26,60 @@ class GetRedirectsResponseWithOptionalVersionPagination implements SdkJsonModel 
     Object? numPages = sdkOmittedValue,
     Object? page = sdkOmittedValue,
     Object? perPage = sdkOmittedValue,
-  }) => GetRedirectsResponseWithOptionalVersionPagination(
-    numPages: identical(numPages, sdkOmittedValue) ? this.numPages : numPages as double,
-    page: identical(page, sdkOmittedValue) ? this.page : page as double,
-    perPage: identical(perPage, sdkOmittedValue) ? this.perPage : perPage as double,
-  );
+  }) =>
+      GetRedirectsResponseWithOptionalVersionPagination(
+        numPages: identical(numPages, sdkOmittedValue)
+            ? this.numPages
+            : numPages as double,
+        page: identical(page, sdkOmittedValue) ? this.page : page as double,
+        perPage: identical(perPage, sdkOmittedValue)
+            ? this.perPage
+            : perPage as double,
+      );
 
-  factory GetRedirectsResponseWithOptionalVersionPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRedirectsResponseWithOptionalVersionPagination(
-    numPages: sdkRequired<double>((json['numPages'] as num?)?.toDouble(), 'numPages'),
-    page: sdkRequired<double>((json['page'] as num?)?.toDouble(), 'page'),
-    perPage: sdkRequired<double>((json['per_page'] as num?)?.toDouble(), 'per_page'),
-  ), json);
+  factory GetRedirectsResponseWithOptionalVersionPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRedirectsResponseWithOptionalVersionPagination(
+            numPages: sdkRequired<double>(
+                (json['numPages'] as num?)?.toDouble(), 'numPages'),
+            page:
+                sdkRequired<double>((json['page'] as num?)?.toDouble(), 'page'),
+            perPage: sdkRequired<double>(
+                (json['per_page'] as num?)?.toDouble(), 'per_page'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'numPages': numPages,
-    'page': page,
-    'per_page': perPage,
-  };
+        'numPages': numPages,
+        'page': page,
+        'per_page': perPage,
+      };
 }
 
 class GetRedirectsResponseWithOptionalVersionVersion implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
   final String createdBy;
+
   /// The unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final GetRedirectsResponseWithOptionalVersionVersionIsLive? isLive;
+
   /// Whether this version has not been promoted to production yet and is not serving end users.
   final GetRedirectsResponseWithOptionalVersionVersionIsStaging? isStaging;
+
   /// The key of the version. The key may be duplicated across versions if the contents are the same as a different
   /// version.
   final String key;
   final double lastModified;
+
   /// Optional name for the version. If not provided, defaults to an ISO timestamp string.
   final String? name;
+
   /// The number of redirects in this version.
   final double? redirectCount;
 
@@ -99,62 +117,87 @@ class GetRedirectsResponseWithOptionalVersionVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? redirectCount = sdkOmittedValue,
-  }) => GetRedirectsResponseWithOptionalVersionVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(
-      isLive,
-      sdkOmittedValue,
-    ) ? this.isLive : isLive as GetRedirectsResponseWithOptionalVersionVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as GetRedirectsResponseWithOptionalVersionVersionIsStaging?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirectCount: identical(redirectCount, sdkOmittedValue) ? this.redirectCount : redirectCount as double?,
-  );
+  }) =>
+      GetRedirectsResponseWithOptionalVersionVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(
+          isLive,
+          sdkOmittedValue,
+        )
+            ? this.isLive
+            : isLive as GetRedirectsResponseWithOptionalVersionVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging
+                as GetRedirectsResponseWithOptionalVersionVersionIsStaging?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirectCount: identical(redirectCount, sdkOmittedValue)
+            ? this.redirectCount
+            : redirectCount as double?,
+      );
 
-  factory GetRedirectsResponseWithOptionalVersionVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRedirectsResponseWithOptionalVersionVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null
-      ? GetRedirectsResponseWithOptionalVersionVersionIsLive.fromJson(json['isLive'] as bool)
-      : null,
-    isStaging: json['isStaging'] != null
-      ? GetRedirectsResponseWithOptionalVersionVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    name: json['name'] as String?,
-    redirectCount: (json['redirectCount'] as num?)?.toDouble(),
-  ), json);
+  factory GetRedirectsResponseWithOptionalVersionVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRedirectsResponseWithOptionalVersionVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? GetRedirectsResponseWithOptionalVersionVersionIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? GetRedirectsResponseWithOptionalVersionVersionIsStaging
+                    .fromJson(json['isStaging'] as bool)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            name: json['name'] as String?,
+            redirectCount: (json['redirectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'key': key,
-    'lastModified': lastModified,
-    if (name case final value?) 'name': value,
-    if (redirectCount case final value?) 'redirectCount': value,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'key': key,
+        'lastModified': lastModified,
+        if (name case final value?) 'name': value,
+        if (redirectCount case final value?) 'redirectCount': value,
+      };
 }
 
-class GetRedirectsResponseWithOptionalVersionRedirectsItem implements SdkJsonModel {
-  final GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive? caseSensitive;
+class GetRedirectsResponseWithOptionalVersionRedirectsItem
+    implements SdkJsonModel {
+  final GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive?
+      caseSensitive;
   final String destination;
-  final GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent? permanent;
-  final GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams? preserveQueryParams;
+  final GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent?
+      permanent;
+  final GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams?
+      preserveQueryParams;
   final GetRedirectsResponseWithOptionalVersionRedirectsItemQuery? query;
-  final GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive? sensitive;
+  final GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive?
+      sensitive;
   final String source;
   final double? statusCode;
 
@@ -170,10 +213,12 @@ class GetRedirectsResponseWithOptionalVersionRedirectsItem implements SdkJsonMod
   });
 
   GetRedirectsResponseWithOptionalVersionRedirectsItem Function({
-    GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive? caseSensitive,
+    GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive?
+        caseSensitive,
     String destination,
     GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent? permanent,
-    GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams? preserveQueryParams,
+    GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams?
+        preserveQueryParams,
     GetRedirectsResponseWithOptionalVersionRedirectsItemQuery? query,
     GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive? sensitive,
     String source,
@@ -189,67 +234,96 @@ class GetRedirectsResponseWithOptionalVersionRedirectsItem implements SdkJsonMod
     Object? sensitive = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? statusCode = sdkOmittedValue,
-  }) => GetRedirectsResponseWithOptionalVersionRedirectsItem(
-    caseSensitive: identical(
-      caseSensitive,
-      sdkOmittedValue,
-    ) ? this.caseSensitive : caseSensitive as GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive?,
-    destination: identical(destination, sdkOmittedValue) ? this.destination : destination as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    ) ? this.permanent : permanent as GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent?,
-    preserveQueryParams: identical(
-      preserveQueryParams,
-      sdkOmittedValue,
-    )
-      ? this.preserveQueryParams
-      : preserveQueryParams as GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams?,
-    query: identical(
-      query,
-      sdkOmittedValue,
-    ) ? this.query : query as GetRedirectsResponseWithOptionalVersionRedirectsItemQuery?,
-    sensitive: identical(
-      sensitive,
-      sdkOmittedValue,
-    ) ? this.sensitive : sensitive as GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-    statusCode: identical(statusCode, sdkOmittedValue) ? this.statusCode : statusCode as double?,
-  );
+  }) =>
+      GetRedirectsResponseWithOptionalVersionRedirectsItem(
+        caseSensitive: identical(
+          caseSensitive,
+          sdkOmittedValue,
+        )
+            ? this.caseSensitive
+            : caseSensitive
+                as GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive?,
+        destination: identical(destination, sdkOmittedValue)
+            ? this.destination
+            : destination as String,
+        permanent: identical(
+          permanent,
+          sdkOmittedValue,
+        )
+            ? this.permanent
+            : permanent
+                as GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent?,
+        preserveQueryParams: identical(
+          preserveQueryParams,
+          sdkOmittedValue,
+        )
+            ? this.preserveQueryParams
+            : preserveQueryParams
+                as GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams?,
+        query: identical(
+          query,
+          sdkOmittedValue,
+        )
+            ? this.query
+            : query
+                as GetRedirectsResponseWithOptionalVersionRedirectsItemQuery?,
+        sensitive: identical(
+          sensitive,
+          sdkOmittedValue,
+        )
+            ? this.sensitive
+            : sensitive
+                as GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive?,
+        source:
+            identical(source, sdkOmittedValue) ? this.source : source as String,
+        statusCode: identical(statusCode, sdkOmittedValue)
+            ? this.statusCode
+            : statusCode as double?,
+      );
 
-  factory GetRedirectsResponseWithOptionalVersionRedirectsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRedirectsResponseWithOptionalVersionRedirectsItem(
-    caseSensitive: json['caseSensitive'] != null
-      ? GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive.fromJson(json['caseSensitive'] as bool)
-      : null,
-    destination: sdkRequired<String>(json['destination'] as String?, 'destination'),
-    permanent: json['permanent'] != null
-      ? GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent.fromJson(json['permanent'] as bool)
-      : null,
-    preserveQueryParams: json['preserveQueryParams'] != null
-      ? GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams.fromJson(json['preserveQueryParams'] as bool)
-      : null,
-    query: json['query'] != null
-      ? GetRedirectsResponseWithOptionalVersionRedirectsItemQuery.fromJson(json['query'] as bool)
-      : null,
-    sensitive: json['sensitive'] != null
-      ? GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive.fromJson(json['sensitive'] as bool)
-      : null,
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-    statusCode: (json['statusCode'] as num?)?.toDouble(),
-  ), json);
+  factory GetRedirectsResponseWithOptionalVersionRedirectsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRedirectsResponseWithOptionalVersionRedirectsItem(
+            caseSensitive: json['caseSensitive'] != null
+                ? GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive
+                    .fromJson(json['caseSensitive'] as bool)
+                : null,
+            destination: sdkRequired<String>(
+                json['destination'] as String?, 'destination'),
+            permanent: json['permanent'] != null
+                ? GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent
+                    .fromJson(json['permanent'] as bool)
+                : null,
+            preserveQueryParams: json['preserveQueryParams'] != null
+                ? GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams
+                    .fromJson(json['preserveQueryParams'] as bool)
+                : null,
+            query: json['query'] != null
+                ? GetRedirectsResponseWithOptionalVersionRedirectsItemQuery
+                    .fromJson(json['query'] as bool)
+                : null,
+            sensitive: json['sensitive'] != null
+                ? GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive
+                    .fromJson(json['sensitive'] as bool)
+                : null,
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+            statusCode: (json['statusCode'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (caseSensitive case final value?) 'caseSensitive': value.toJson(),
-    'destination': destination,
-    if (permanent case final value?) 'permanent': value.toJson(),
-    if (preserveQueryParams case final value?) 'preserveQueryParams': value.toJson(),
-    if (query case final value?) 'query': value.toJson(),
-    if (sensitive case final value?) 'sensitive': value.toJson(),
-    'source': source,
-    if (statusCode case final value?) 'statusCode': value,
-  };
+        if (caseSensitive case final value?) 'caseSensitive': value.toJson(),
+        'destination': destination,
+        if (permanent case final value?) 'permanent': value.toJson(),
+        if (preserveQueryParams case final value?)
+          'preserveQueryParams': value.toJson(),
+        if (query case final value?) 'query': value.toJson(),
+        if (sensitive case final value?) 'sensitive': value.toJson(),
+        'source': source,
+        if (statusCode case final value?) 'statusCode': value,
+      };
 }
 
 class GetRedirectsResponseWithOptionalVersion implements SdkJsonModel {
@@ -257,7 +331,8 @@ class GetRedirectsResponseWithOptionalVersion implements SdkJsonModel {
   final List<GetRedirectsResponseWithOptionalVersionRedirectsItem> redirects;
   final GetRedirectsResponseWithOptionalVersionVersion? version;
 
-  const GetRedirectsResponseWithOptionalVersion({required this.pagination, required this.redirects, this.version});
+  const GetRedirectsResponseWithOptionalVersion(
+      {required this.pagination, required this.redirects, this.version});
 
   GetRedirectsResponseWithOptionalVersion Function({
     GetRedirectsResponseWithOptionalVersionPagination pagination,
@@ -269,46 +344,63 @@ class GetRedirectsResponseWithOptionalVersion implements SdkJsonModel {
     Object? pagination = sdkOmittedValue,
     Object? redirects = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => GetRedirectsResponseWithOptionalVersion(
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as GetRedirectsResponseWithOptionalVersionPagination,
-    redirects: identical(
-      redirects,
-      sdkOmittedValue,
-    ) ? this.redirects : redirects as List<GetRedirectsResponseWithOptionalVersionRedirectsItem>,
-    version: identical(
-      version,
-      sdkOmittedValue,
-    ) ? this.version : version as GetRedirectsResponseWithOptionalVersionVersion?,
-  );
+  }) =>
+      GetRedirectsResponseWithOptionalVersion(
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as GetRedirectsResponseWithOptionalVersionPagination,
+        redirects: identical(
+          redirects,
+          sdkOmittedValue,
+        )
+            ? this.redirects
+            : redirects
+                as List<GetRedirectsResponseWithOptionalVersionRedirectsItem>,
+        version: identical(
+          version,
+          sdkOmittedValue,
+        )
+            ? this.version
+            : version as GetRedirectsResponseWithOptionalVersionVersion?,
+      );
 
-  factory GetRedirectsResponseWithOptionalVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRedirectsResponseWithOptionalVersion(
-    pagination: sdkRequired<GetRedirectsResponseWithOptionalVersionPagination>(
-      json['pagination'] != null ? GetRedirectsResponseWithOptionalVersionPagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-    redirects: sdkRequired<List<GetRedirectsResponseWithOptionalVersionRedirectsItem>>(
-      (json['redirects'] as List?)?.map(
-        (e) => GetRedirectsResponseWithOptionalVersionRedirectsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'redirects',
-    ),
-    version: json['version'] != null
-      ? GetRedirectsResponseWithOptionalVersionVersion.fromJson(json['version'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory GetRedirectsResponseWithOptionalVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRedirectsResponseWithOptionalVersion(
+            pagination:
+                sdkRequired<GetRedirectsResponseWithOptionalVersionPagination>(
+              json['pagination'] != null
+                  ? GetRedirectsResponseWithOptionalVersionPagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            redirects: sdkRequired<
+                List<GetRedirectsResponseWithOptionalVersionRedirectsItem>>(
+              (json['redirects'] as List?)
+                  ?.map((e) =>
+                      GetRedirectsResponseWithOptionalVersionRedirectsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'redirects',
+            ),
+            version: json['version'] != null
+                ? GetRedirectsResponseWithOptionalVersionVersion.fromJson(
+                    json['version'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'redirects': redirects.map((item) => item.toJson()).toList(),
-    if (version case final value?) 'version': value.toJson(),
-  };
+        'pagination': pagination.toJson(),
+        'redirects': redirects.map((item) => item.toJson()).toList(),
+        if (version case final value?) 'version': value.toJson(),
+      };
 }
 
 class GetRedirectsResponseWithVersionPagination implements SdkJsonModel {
@@ -316,7 +408,8 @@ class GetRedirectsResponseWithVersionPagination implements SdkJsonModel {
   final double page;
   final double perPage;
 
-  const GetRedirectsResponseWithVersionPagination({required this.numPages, required this.page, required this.perPage});
+  const GetRedirectsResponseWithVersionPagination(
+      {required this.numPages, required this.page, required this.perPage});
 
   GetRedirectsResponseWithVersionPagination Function({
     double numPages,
@@ -328,43 +421,60 @@ class GetRedirectsResponseWithVersionPagination implements SdkJsonModel {
     Object? numPages = sdkOmittedValue,
     Object? page = sdkOmittedValue,
     Object? perPage = sdkOmittedValue,
-  }) => GetRedirectsResponseWithVersionPagination(
-    numPages: identical(numPages, sdkOmittedValue) ? this.numPages : numPages as double,
-    page: identical(page, sdkOmittedValue) ? this.page : page as double,
-    perPage: identical(perPage, sdkOmittedValue) ? this.perPage : perPage as double,
-  );
+  }) =>
+      GetRedirectsResponseWithVersionPagination(
+        numPages: identical(numPages, sdkOmittedValue)
+            ? this.numPages
+            : numPages as double,
+        page: identical(page, sdkOmittedValue) ? this.page : page as double,
+        perPage: identical(perPage, sdkOmittedValue)
+            ? this.perPage
+            : perPage as double,
+      );
 
-  factory GetRedirectsResponseWithVersionPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRedirectsResponseWithVersionPagination(
-    numPages: sdkRequired<double>((json['numPages'] as num?)?.toDouble(), 'numPages'),
-    page: sdkRequired<double>((json['page'] as num?)?.toDouble(), 'page'),
-    perPage: sdkRequired<double>((json['per_page'] as num?)?.toDouble(), 'per_page'),
-  ), json);
+  factory GetRedirectsResponseWithVersionPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRedirectsResponseWithVersionPagination(
+            numPages: sdkRequired<double>(
+                (json['numPages'] as num?)?.toDouble(), 'numPages'),
+            page:
+                sdkRequired<double>((json['page'] as num?)?.toDouble(), 'page'),
+            perPage: sdkRequired<double>(
+                (json['per_page'] as num?)?.toDouble(), 'per_page'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'numPages': numPages,
-    'page': page,
-    'per_page': perPage,
-  };
+        'numPages': numPages,
+        'page': page,
+        'per_page': perPage,
+      };
 }
 
 class GetRedirectsResponseWithVersionVersion implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
   final String createdBy;
+
   /// The unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final GetRedirectsResponseWithVersionVersionIsLive? isLive;
+
   /// Whether this version has not been promoted to production yet and is not serving end users.
   final GetRedirectsResponseWithVersionVersionIsStaging? isStaging;
+
   /// The key of the version. The key may be duplicated across versions if the contents are the same as a different
   /// version.
   final String key;
   final double lastModified;
+
   /// Optional name for the version. If not provided, defaults to an ISO timestamp string.
   final String? name;
+
   /// The number of redirects in this version.
   final double? redirectCount;
 
@@ -402,48 +512,67 @@ class GetRedirectsResponseWithVersionVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? redirectCount = sdkOmittedValue,
-  }) => GetRedirectsResponseWithVersionVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(isLive, sdkOmittedValue) ? this.isLive : isLive as GetRedirectsResponseWithVersionVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as GetRedirectsResponseWithVersionVersionIsStaging?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirectCount: identical(redirectCount, sdkOmittedValue) ? this.redirectCount : redirectCount as double?,
-  );
+  }) =>
+      GetRedirectsResponseWithVersionVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(isLive, sdkOmittedValue)
+            ? this.isLive
+            : isLive as GetRedirectsResponseWithVersionVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging as GetRedirectsResponseWithVersionVersionIsStaging?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirectCount: identical(redirectCount, sdkOmittedValue)
+            ? this.redirectCount
+            : redirectCount as double?,
+      );
 
-  factory GetRedirectsResponseWithVersionVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRedirectsResponseWithVersionVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null
-      ? GetRedirectsResponseWithVersionVersionIsLive.fromJson(json['isLive'] as bool)
-      : null,
-    isStaging: json['isStaging'] != null
-      ? GetRedirectsResponseWithVersionVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    name: json['name'] as String?,
-    redirectCount: (json['redirectCount'] as num?)?.toDouble(),
-  ), json);
+  factory GetRedirectsResponseWithVersionVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRedirectsResponseWithVersionVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? GetRedirectsResponseWithVersionVersionIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? GetRedirectsResponseWithVersionVersionIsStaging.fromJson(
+                    json['isStaging'] as bool)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            name: json['name'] as String?,
+            redirectCount: (json['redirectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'key': key,
-    'lastModified': lastModified,
-    if (name case final value?) 'name': value,
-    if (redirectCount case final value?) 'redirectCount': value,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'key': key,
+        'lastModified': lastModified,
+        if (name case final value?) 'name': value,
+        if (redirectCount case final value?) 'redirectCount': value,
+      };
 }

@@ -5,68 +5,89 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy {
-
   final String value;
 
-  const UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy._(this.value);
+  const UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy._(
+      this.value);
 
-  factory UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy.fromJson(String value) =>
-    UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy._(value);
+  factory UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy.fromJson(
+          String value) =>
+      UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
+          ._(value);
 
-  static const drain = UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy._('drain');
-  static const integration = UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy._('integration');
+  static const drain =
+      UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
+          ._('drain');
+  static const integration =
+      UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
+          ._('integration');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy && other.value == value;
+      other
+          is UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Informational marker for a system-owned default drain.
 final class UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor {
-
   final String value;
 
-  const UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor._(this.value);
+  const UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor._(
+      this.value);
 
-  factory UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor.fromJson(String value) =>
-    UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor._(value);
+  factory UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor.fromJson(
+          String value) =>
+      UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor
+          ._(value);
 
-  static const eveTracing = UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor._('eve-tracing');
+  static const eveTracing =
+      UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor
+          ._('eve-tracing');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor && other.value == value;
+      other
+          is UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind {
   selfServed;
 
-  static UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind fromJson(String value) {
+  static UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind
+      fromJson(String value) {
     switch (value) {
-      case 'self-served': return UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind.selfServed;
-      default: throw ArgumentError(
-        'Unknown UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind: $value'
-      );
+      case 'self-served':
+        return UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind
+            .selfServed;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind.selfServed: return 'self-served';
+      case UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind
+            .selfServed:
+        return 'self-served';
     }
   }
 
@@ -77,18 +98,23 @@ enum UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedKind {
 enum UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind {
   integration;
 
-  static UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind fromJson(String value) {
+  static UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind
+      fromJson(String value) {
     switch (value) {
-      case 'integration': return UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind.integration;
-      default: throw ArgumentError(
-        'Unknown UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind: $value'
-      );
+      case 'integration':
+        return UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind.integration: return 'integration';
+      case UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind
+            .integration:
+        return 'integration';
     }
   }
 
@@ -97,68 +123,91 @@ enum UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegrationKind {
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression {
-
   final String value;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression._(this.value);
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression._(
+      this.value);
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression.fromJson(String value) =>
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression._(value);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression.fromJson(
+          String value) =>
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression
+          ._(value);
 
-  static const gzip = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression._('gzip');
-  static const none = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression._('none');
+  static const gzip =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression
+          ._('gzip');
+  static const none =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression
+          ._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression && other.value == value;
+      other
+          is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding {
-
   final String value;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding._(this.value);
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding._(
+      this.value);
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding.fromJson(String value) =>
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding._(value);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding.fromJson(
+          String value) =>
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding
+          ._(value);
 
-  static const json = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding._('json');
-  static const ndjson = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding._('ndjson');
+  static const json =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding
+          ._('json');
+  static const ndjson =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding
+          ._('ndjson');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding && other.value == value;
+      other
+          is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType {
   http;
 
-  static UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType fromJson(String value) {
+  static UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType
+      fromJson(String value) {
     switch (value) {
-      case 'http': return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType.http;
-      default: throw ArgumentError(
-        'Unknown UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType: $value'
-      );
+      case 'http':
+        return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType
+            .http;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType.http: return 'http';
+      case UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType
+            .http:
+        return 'http';
     }
   }
 
@@ -167,44 +216,58 @@ enum UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType {
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding {
-
   final String value;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding._(this.value);
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding._(
+      this.value);
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding.fromJson(String value) =>
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding._(value);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding.fromJson(
+          String value) =>
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding
+          ._(value);
 
-  static const json = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding._('json');
-  static const proto = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding._('proto');
+  static const json =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding
+          ._('json');
+  static const proto =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding
+          ._('proto');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding && other.value == value;
+      other
+          is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType {
   otlphttp;
 
-  static UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType fromJson(String value) {
+  static UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType
+      fromJson(String value) {
     switch (value) {
-      case 'otlphttp': return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType.otlphttp;
-      default: throw ArgumentError(
-        'Unknown UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType: $value'
-      );
+      case 'otlphttp':
+        return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType
+            .otlphttp;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType.otlphttp: return 'otlphttp';
+      case UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType
+            .otlphttp:
+        return 'otlphttp';
     }
   }
 
@@ -215,18 +278,23 @@ enum UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType {
 enum UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType {
   clickhouse;
 
-  static UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType fromJson(String value) {
+  static UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType
+      fromJson(String value) {
     switch (value) {
-      case 'clickhouse': return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType.clickhouse;
-      default: throw ArgumentError(
-        'Unknown UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType: $value'
-      );
+      case 'clickhouse':
+        return UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType
+            .clickhouse;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType.clickhouse: return 'clickhouse';
+      case UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType
+            .clickhouse:
+        return 'clickhouse';
     }
   }
 
@@ -235,71 +303,94 @@ enum UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression {
-
   final String value;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression._(this.value);
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression._(
+      this.value);
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression.fromJson(String value) =>
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression._(value);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression.fromJson(
+          String value) =>
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression
+          ._(value);
 
-  static const none = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression._('none');
+  static const none =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression
+          ._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression && other.value == value;
+      other
+          is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding {
-
   final String value;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding._(this.value);
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding._(
+      this.value);
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding.fromJson(String value) =>
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding._(value);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding.fromJson(
+          String value) =>
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding._(
+          value);
 
-  static const json = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding._('json');
-  static const ndjson = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding._('ndjson');
+  static const json =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding._(
+          'json');
+  static const ndjson =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding._(
+          'ndjson');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding && other.value == value;
+      other
+          is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure {
-
   final String value;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure._(this.value);
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure._(
+      this.value);
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure.fromJson(String value) =>
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure._(value);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure.fromJson(
+          String value) =>
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure
+          ._(value);
 
-  static const hive = UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure._('hive');
+  static const hive =
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure
+          ._('hive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure && other.value == value;
+      other
+          is UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

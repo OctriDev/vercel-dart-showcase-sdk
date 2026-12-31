@@ -8,12 +8,15 @@ part of 'domains_registrar.dart';
 class EmojiTldNotSupported implements SdkJsonModel {
   /// Required enumerated value serialized in the `status` wire field.
   final EmojiTldNotSupportedStatus status;
+
   /// Required enumerated value serialized in the `code` wire field.
   final EmojiTldNotSupportedCode code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const EmojiTldNotSupported({required this.status, required this.code, required this.message});
+  const EmojiTldNotSupported(
+      {required this.status, required this.code, required this.message});
 
   EmojiTldNotSupported Function({
     EmojiTldNotSupportedStatus status,
@@ -25,28 +28,43 @@ class EmojiTldNotSupported implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => EmojiTldNotSupported(
-    status: identical(status, sdkOmittedValue) ? this.status : status as EmojiTldNotSupportedStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as EmojiTldNotSupportedCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      EmojiTldNotSupported(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as EmojiTldNotSupportedStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as EmojiTldNotSupportedCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory EmojiTldNotSupported.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EmojiTldNotSupported(
-    status: sdkRequired<EmojiTldNotSupportedStatus>(
-      json['status'] != null ? EmojiTldNotSupportedStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<EmojiTldNotSupportedCode>(
-      json['code'] != null ? EmojiTldNotSupportedCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory EmojiTldNotSupported.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EmojiTldNotSupported(
+            status: sdkRequired<EmojiTldNotSupportedStatus>(
+              json['status'] != null
+                  ? EmojiTldNotSupportedStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<EmojiTldNotSupportedCode>(
+              json['code'] != null
+                  ? EmojiTldNotSupportedCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

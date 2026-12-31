@@ -43,13 +43,12 @@ Future<List<Network>> listNetworks(ClientConfig config,
             'slug': slug
           },
           operationId: 'listNetworks',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => Network.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => Network.fromJson(item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a Secure Compute network. Supply `cidr`, `name`, and `region`; optionally provide two AWS availability zone
 /// IDs for the network. A 201 response returns the created network while it is being provisioned.
@@ -71,7 +70,8 @@ Future<Network> createNetwork(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateLength('name', name, max: 255);
   if (awsAvailabilityZoneIds != null) {
-    validateItems('awsAvailabilityZoneIds', awsAvailabilityZoneIds, min: 2, max: 2);
+    validateItems('awsAvailabilityZoneIds', awsAvailabilityZoneIds,
+        min: 2, max: 2);
   }
 
   return (await sdkRequest<Network>('POST', '/v1/connect/networks',
@@ -84,11 +84,11 @@ Future<Network> createNetwork(ClientConfig config,
             'awsAvailabilityZoneIds': SdkUtils.optional(awsAvailabilityZoneIds)
           },
           operationId: 'createNetwork',
-          fromJsonRaw: (value) => Network.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              Network.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a Secure Compute network by its identifier. Use `networkId` to select the network and the optional team
 /// parameters to make the request on behalf of a team. A 204 response confirms the deletion without returning a
@@ -114,7 +114,6 @@ Future<void> deleteNetwork(ClientConfig config,
       .data;
 }
 
-
 /// Updates the name of a Secure Compute network. Supply the new `name` in the request body; the network's other
 /// configuration is not changed by this operation. A 200 response returns the updated network object.
 ///
@@ -138,11 +137,11 @@ Future<Network> updateNetwork(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'name': name},
           operationId: 'updateNetwork',
-          fromJsonRaw: (value) => Network.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              Network.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a Secure Compute network by its identifier. Use `networkId` to select the network and the optional team
 /// parameters to make the request on behalf of a team. The response includes network configuration, status, and
@@ -163,11 +162,11 @@ Future<Network> readNetwork(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'readNetwork',
-          fromJsonRaw: (value) => Network.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              Network.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a PrivateLink endpoint connecting a project to an AWS VPC endpoint service. Supply `projectId`, `name`,
 /// `vercelRegion`, and `awsServiceName`; Advanced Networking must be enabled for the project in the selected Vercel
@@ -213,11 +212,11 @@ Future<PrivateLinkEndpoint> createPrivateLinkEndpoint(ClientConfig config,
             'enablePrivateDns': SdkUtils.optional(enablePrivateDns)
           },
           operationId: 'createPrivateLinkEndpoint',
-          fromJsonRaw: (value) => PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists PrivateLink endpoints associated with a project. Supply `projectId` to scope the results, and use the optional
 /// team parameters to make the request on behalf of a team. Each result includes the endpoint's status and connection
@@ -238,13 +237,13 @@ Future<List<PrivateLinkEndpoint>> listPrivateLinkEndpoints(ClientConfig config,
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'listPrivateLinkEndpoints',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => PrivateLinkEndpoint.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) =>
+                  PrivateLinkEndpoint.fromJson(item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a PrivateLink endpoint for a project. Supply `projectId` and `endpointId` to identify the endpoint, and
 /// use the optional team parameters to make the request on behalf of a team. The response includes endpoint status,
@@ -262,17 +261,18 @@ Future<PrivateLinkEndpoint> readPrivateLinkEndpoint(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<PrivateLinkEndpoint>('GET',
+  return (await sdkRequest<PrivateLinkEndpoint>(
+          'GET',
           '/v1/networking/privatelink/endpoints'
-'/${SdkUtils.pathSegment('endpointId', endpointId)}',
+              '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'readPrivateLinkEndpoint',
-          fromJsonRaw: (value) => PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a PrivateLink endpoint, including its project connections and installation records. Use this operation when
 /// you no longer need the endpoint or its associated records.
@@ -289,9 +289,10 @@ Future<void> deletePrivateLinkEndpoint(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/networking/privatelink/endpoints'
-'/${SdkUtils.pathSegment('endpointId', endpointId)}',
+              '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -299,7 +300,6 @@ Future<void> deletePrivateLinkEndpoint(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a PrivateLink endpoint's name or private DNS setting. Supply `name`, `enablePrivateDns`, or both; omitted
 /// values keep their current settings. When `enablePrivateDns` is true, the response includes the endpoint service's
@@ -329,9 +329,10 @@ Future<PrivateLinkEndpoint> updatePrivateLinkEndpoint(ClientConfig config,
     validateLength('name', name, max: 255);
   }
 
-  return (await sdkRequest<PrivateLinkEndpoint>('PATCH',
+  return (await sdkRequest<PrivateLinkEndpoint>(
+          'PATCH',
           '/v1/networking/privatelink/endpoints'
-'/${SdkUtils.pathSegment('endpointId', endpointId)}',
+              '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           body: {
@@ -339,11 +340,11 @@ Future<PrivateLinkEndpoint> updatePrivateLinkEndpoint(ClientConfig config,
             'enablePrivateDns': SdkUtils.optional(enablePrivateDns)
           },
           operationId: 'updatePrivateLinkEndpoint',
-          fromJsonRaw: (value) => PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Configures Static IP settings for a project identified by its ID or name. Set `builds` to control Static IP usage
 /// for builds, or provide `regions` to select up to three regions. Include at least one of these fields to submit a
@@ -366,9 +367,10 @@ Future<List<UpdateStaticIpsResponseItem>> updateStaticIps(ClientConfig config,
     validateItems('regions', regions, min: 0, max: 3);
   }
 
-  return (await sdkRequest<List<UpdateStaticIpsResponseItem>>('PATCH',
+  return (await sdkRequest<List<UpdateStaticIpsResponseItem>>(
+          'PATCH',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/shared-connect-links',
+              '/shared-connect-links',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -376,9 +378,10 @@ Future<List<UpdateStaticIpsResponseItem>> updateStaticIps(ClientConfig config,
             'regions': SdkUtils.optional(regions)
           },
           operationId: 'updateStaticIps',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => UpdateStaticIpsResponseItem.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => UpdateStaticIpsResponseItem.fromJson(
+                  item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }

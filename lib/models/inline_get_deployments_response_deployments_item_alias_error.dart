@@ -9,45 +9,59 @@ class GetDeploymentsResponseDeploymentsItemAliasError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetDeploymentsResponseDeploymentsItemAliasError({required this.code, required this.message});
+  const GetDeploymentsResponseDeploymentsItemAliasError(
+      {required this.code, required this.message});
 
-  GetDeploymentsResponseDeploymentsItemAliasError Function({String code, String message}) get copyWith => _copyWith;
+  GetDeploymentsResponseDeploymentsItemAliasError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetDeploymentsResponseDeploymentsItemAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetDeploymentsResponseDeploymentsItemAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetDeploymentsResponseDeploymentsItemAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Commit metadata from the git commit author
-class GetDeploymentsResponseDeploymentsItemAttributionCommitMeta implements SdkJsonModel {
+class GetDeploymentsResponseDeploymentsItemAttributionCommitMeta
+    implements SdkJsonModel {
   /// Email from git commit author
   final String? email;
+
   /// Whether the commit was signed/verified (GitHub only, others return undefined)
-  final GetDeploymentsResponseDeploymentsItemAttributionCommitMetaIsVerified? isVerified;
+  final GetDeploymentsResponseDeploymentsItemAttributionCommitMetaIsVerified?
+      isVerified;
+
   /// Name from git commit author
   final String? name;
 
-  const GetDeploymentsResponseDeploymentsItemAttributionCommitMeta({this.email, this.isVerified, this.name});
+  const GetDeploymentsResponseDeploymentsItemAttributionCommitMeta(
+      {this.email, this.isVerified, this.name});
 
   GetDeploymentsResponseDeploymentsItemAttributionCommitMeta Function({
     String? email,
-    GetDeploymentsResponseDeploymentsItemAttributionCommitMetaIsVerified? isVerified,
+    GetDeploymentsResponseDeploymentsItemAttributionCommitMetaIsVerified?
+        isVerified,
     String? name,
   }) get copyWith => _copyWith;
 
@@ -55,39 +69,52 @@ class GetDeploymentsResponseDeploymentsItemAttributionCommitMeta implements SdkJ
     Object? email = sdkOmittedValue,
     Object? isVerified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetDeploymentsResponseDeploymentsItemAttributionCommitMeta(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    isVerified: identical(
-      isVerified,
-      sdkOmittedValue,
-    ) ? this.isVerified : isVerified as GetDeploymentsResponseDeploymentsItemAttributionCommitMetaIsVerified?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      GetDeploymentsResponseDeploymentsItemAttributionCommitMeta(
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+        isVerified: identical(
+          isVerified,
+          sdkOmittedValue,
+        )
+            ? this.isVerified
+            : isVerified
+                as GetDeploymentsResponseDeploymentsItemAttributionCommitMetaIsVerified?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemAttributionCommitMeta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemAttributionCommitMeta(
-    email: json['email'] as String?,
-    isVerified: json['isVerified'] != null
-      ? GetDeploymentsResponseDeploymentsItemAttributionCommitMetaIsVerified.fromJson(json['isVerified'] as bool)
-      : null,
-    name: json['name'] as String?,
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemAttributionCommitMeta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemAttributionCommitMeta(
+            email: json['email'] as String?,
+            isVerified: json['isVerified'] != null
+                ? GetDeploymentsResponseDeploymentsItemAttributionCommitMetaIsVerified
+                    .fromJson(json['isVerified'] as bool)
+                : null,
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (email case final value?) 'email': value,
-    if (isVerified case final value?) 'isVerified': value.toJson(),
-    if (name case final value?) 'name': value,
-  };
+        if (email case final value?) 'email': value,
+        if (isVerified case final value?) 'isVerified': value.toJson(),
+        if (name case final value?) 'name': value,
+      };
 }
 
 /// Git provider user associated with the commit author email (only set if resolved)
-class GetDeploymentsResponseDeploymentsItemAttributionGitUser implements SdkJsonModel {
+class GetDeploymentsResponseDeploymentsItemAttributionGitUser
+    implements SdkJsonModel {
   final GetDeploymentsResponseDeploymentsItemAttributionGitUserId id;
+
   /// Git provider username/login
   final String login;
+
   /// The git provider (github, gitlab, bitbucket)
   final String? provider;
+
   /// User type
   final String? type;
 
@@ -110,39 +137,54 @@ class GetDeploymentsResponseDeploymentsItemAttributionGitUser implements SdkJson
     Object? login = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentsResponseDeploymentsItemAttributionGitUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as GetDeploymentsResponseDeploymentsItemAttributionGitUserId,
-    login: identical(login, sdkOmittedValue) ? this.login : login as String,
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String?,
-  );
+  }) =>
+      GetDeploymentsResponseDeploymentsItemAttributionGitUser(
+        id: identical(id, sdkOmittedValue)
+            ? this.id
+            : id as GetDeploymentsResponseDeploymentsItemAttributionGitUserId,
+        login: identical(login, sdkOmittedValue) ? this.login : login as String,
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String?,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemAttributionGitUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemAttributionGitUser(
-    id: sdkRequired<GetDeploymentsResponseDeploymentsItemAttributionGitUserId>(
-      json['id'] != null ? GetDeploymentsResponseDeploymentsItemAttributionGitUserId.fromJson(json['id']) : null,
-      'id',
-    ),
-    login: sdkRequired<String>(json['login'] as String?, 'login'),
-    provider: json['provider'] as String?,
-    type: json['type'] as String?,
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemAttributionGitUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemAttributionGitUser(
+            id: sdkRequired<
+                GetDeploymentsResponseDeploymentsItemAttributionGitUserId>(
+              json['id'] != null
+                  ? GetDeploymentsResponseDeploymentsItemAttributionGitUserId
+                      .fromJson(json['id'])
+                  : null,
+              'id',
+            ),
+            login: sdkRequired<String>(json['login'] as String?, 'login'),
+            provider: json['provider'] as String?,
+            type: json['type'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id.toJson(),
-    'login': login,
-    if (provider case final value?) 'provider': value,
-    if (type case final value?) 'type': value,
-  };
+        'id': id.toJson(),
+        'login': login,
+        if (provider case final value?) 'provider': value,
+        if (type case final value?) 'type': value,
+      };
 }
 
 /// Vercel user linked to the git provider account (only set if resolved)
-class GetDeploymentsResponseDeploymentsItemAttributionVercelUser implements SdkJsonModel {
+class GetDeploymentsResponseDeploymentsItemAttributionVercelUser
+    implements SdkJsonModel {
   /// Vercel user ID
   final String id;
+
   /// Team roles at time of deployment
   final List<String>? teamRoles;
+
   /// Vercel username
   final String username;
 
@@ -162,37 +204,50 @@ class GetDeploymentsResponseDeploymentsItemAttributionVercelUser implements SdkJ
     Object? id = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetDeploymentsResponseDeploymentsItemAttributionVercelUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    teamRoles: identical(teamRoles, sdkOmittedValue) ? this.teamRoles : teamRoles as List<String>?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      GetDeploymentsResponseDeploymentsItemAttributionVercelUser(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        teamRoles: identical(teamRoles, sdkOmittedValue)
+            ? this.teamRoles
+            : teamRoles as List<String>?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemAttributionVercelUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemAttributionVercelUser(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemAttributionVercelUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemAttributionVercelUser(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            teamRoles:
+                (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (teamRoles case final value?) 'teamRoles': value,
-    'username': username,
-  };
+        'id': id,
+        if (teamRoles case final value?) 'teamRoles': value,
+        'username': username,
+      };
 }
 
 /// Commit attribution metadata
 class GetDeploymentsResponseDeploymentsItemAttribution implements SdkJsonModel {
   /// Commit metadata from the git commit author
   final GetDeploymentsResponseDeploymentsItemAttributionCommitMeta? commitMeta;
+
   /// Git provider user associated with the commit author email (only set if resolved)
   final GetDeploymentsResponseDeploymentsItemAttributionGitUser? gitUser;
+
   /// Vercel user linked to the git provider account (only set if resolved)
   final GetDeploymentsResponseDeploymentsItemAttributionVercelUser? vercelUser;
 
-  const GetDeploymentsResponseDeploymentsItemAttribution({this.commitMeta, this.gitUser, this.vercelUser});
+  const GetDeploymentsResponseDeploymentsItemAttribution(
+      {this.commitMeta, this.gitUser, this.vercelUser});
 
   GetDeploymentsResponseDeploymentsItemAttribution Function({
     GetDeploymentsResponseDeploymentsItemAttributionCommitMeta? commitMeta,
@@ -204,45 +259,62 @@ class GetDeploymentsResponseDeploymentsItemAttribution implements SdkJsonModel {
     Object? commitMeta = sdkOmittedValue,
     Object? gitUser = sdkOmittedValue,
     Object? vercelUser = sdkOmittedValue,
-  }) => GetDeploymentsResponseDeploymentsItemAttribution(
-    commitMeta: identical(
-      commitMeta,
-      sdkOmittedValue,
-    ) ? this.commitMeta : commitMeta as GetDeploymentsResponseDeploymentsItemAttributionCommitMeta?,
-    gitUser: identical(
-      gitUser,
-      sdkOmittedValue,
-    ) ? this.gitUser : gitUser as GetDeploymentsResponseDeploymentsItemAttributionGitUser?,
-    vercelUser: identical(
-      vercelUser,
-      sdkOmittedValue,
-    ) ? this.vercelUser : vercelUser as GetDeploymentsResponseDeploymentsItemAttributionVercelUser?,
-  );
+  }) =>
+      GetDeploymentsResponseDeploymentsItemAttribution(
+        commitMeta: identical(
+          commitMeta,
+          sdkOmittedValue,
+        )
+            ? this.commitMeta
+            : commitMeta
+                as GetDeploymentsResponseDeploymentsItemAttributionCommitMeta?,
+        gitUser: identical(
+          gitUser,
+          sdkOmittedValue,
+        )
+            ? this.gitUser
+            : gitUser
+                as GetDeploymentsResponseDeploymentsItemAttributionGitUser?,
+        vercelUser: identical(
+          vercelUser,
+          sdkOmittedValue,
+        )
+            ? this.vercelUser
+            : vercelUser
+                as GetDeploymentsResponseDeploymentsItemAttributionVercelUser?,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemAttribution.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemAttribution(
-    commitMeta: json['commitMeta'] != null ? GetDeploymentsResponseDeploymentsItemAttributionCommitMeta.fromJson(
-      json['commitMeta'] as Map<String, dynamic>
-    ) : null,
-    gitUser: json['gitUser'] != null
-      ? GetDeploymentsResponseDeploymentsItemAttributionGitUser.fromJson(json['gitUser'] as Map<String, dynamic>)
-      : null,
-    vercelUser: json['vercelUser'] != null ? GetDeploymentsResponseDeploymentsItemAttributionVercelUser.fromJson(
-      json['vercelUser'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemAttribution.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemAttribution(
+            commitMeta: json['commitMeta'] != null
+                ? GetDeploymentsResponseDeploymentsItemAttributionCommitMeta
+                    .fromJson(json['commitMeta'] as Map<String, dynamic>)
+                : null,
+            gitUser: json['gitUser'] != null
+                ? GetDeploymentsResponseDeploymentsItemAttributionGitUser
+                    .fromJson(json['gitUser'] as Map<String, dynamic>)
+                : null,
+            vercelUser: json['vercelUser'] != null
+                ? GetDeploymentsResponseDeploymentsItemAttributionVercelUser
+                    .fromJson(json['vercelUser'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitMeta case final value?) 'commitMeta': value.toJson(),
-    if (gitUser case final value?) 'gitUser': value.toJson(),
-    if (vercelUser case final value?) 'vercelUser': value.toJson(),
-  };
+        if (commitMeta case final value?) 'commitMeta': value.toJson(),
+        if (gitUser case final value?) 'gitUser': value.toJson(),
+        if (vercelUser case final value?) 'vercelUser': value.toJson(),
+      };
 }
 
 /// Detailed information about v2 deployment checks. Includes information about blocked workflows in the deployment
 /// lifecycle.
-class GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias implements SdkJsonModel {
+class GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias
+    implements SdkJsonModel {
   final double? completedAt;
   final double startedAt;
   final GetDeploymentsResponseDeploymentsItemChecksDeploymentAliasState state;
@@ -263,33 +335,47 @@ class GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias implements SdkJ
     Object? completedAt = sdkOmittedValue,
     Object? startedAt = sdkOmittedValue,
     Object? state = sdkOmittedValue,
-  }) => GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias(
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    startedAt: identical(startedAt, sdkOmittedValue) ? this.startedAt : startedAt as double,
-    state: identical(
-      state,
-      sdkOmittedValue,
-    ) ? this.state : state as GetDeploymentsResponseDeploymentsItemChecksDeploymentAliasState,
-  );
+  }) =>
+      GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias(
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        startedAt: identical(startedAt, sdkOmittedValue)
+            ? this.startedAt
+            : startedAt as double,
+        state: identical(
+          state,
+          sdkOmittedValue,
+        )
+            ? this.state
+            : state
+                as GetDeploymentsResponseDeploymentsItemChecksDeploymentAliasState,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias(
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    startedAt: sdkRequired<double>((json['startedAt'] as num?)?.toDouble(), 'startedAt'),
-    state: sdkRequired<GetDeploymentsResponseDeploymentsItemChecksDeploymentAliasState>(
-      json['state'] != null
-        ? GetDeploymentsResponseDeploymentsItemChecksDeploymentAliasState.fromJson(json['state'] as String)
-        : null,
-      'state',
-    ),
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias(
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            startedAt: sdkRequired<double>(
+                (json['startedAt'] as num?)?.toDouble(), 'startedAt'),
+            state: sdkRequired<
+                GetDeploymentsResponseDeploymentsItemChecksDeploymentAliasState>(
+              json['state'] != null
+                  ? GetDeploymentsResponseDeploymentsItemChecksDeploymentAliasState
+                      .fromJson(json['state'] as String)
+                  : null,
+              'state',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (completedAt case final value?) 'completedAt': value,
-    'startedAt': startedAt,
-    'state': state.toJson(),
-  };
+        if (completedAt case final value?) 'completedAt': value,
+        'startedAt': startedAt,
+        'state': state.toJson(),
+      };
 }
 
 /// Detailed information about v2 deployment checks. Includes information about blocked workflows in the deployment
@@ -297,53 +383,69 @@ class GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias implements SdkJ
 class GetDeploymentsResponseDeploymentsItemChecks implements SdkJsonModel {
   /// Detailed information about v2 deployment checks. Includes information about blocked workflows in the deployment
   /// lifecycle.
-  final GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias deploymentAlias;
+  final GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias
+      deploymentAlias;
 
-  const GetDeploymentsResponseDeploymentsItemChecks({required this.deploymentAlias});
+  const GetDeploymentsResponseDeploymentsItemChecks(
+      {required this.deploymentAlias});
 
-  GetDeploymentsResponseDeploymentsItemChecks Function({
-    GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias deploymentAlias
-  }) get copyWith => _copyWith;
+  GetDeploymentsResponseDeploymentsItemChecks Function(
+      {GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias
+          deploymentAlias}) get copyWith => _copyWith;
 
-  GetDeploymentsResponseDeploymentsItemChecks _copyWith({
-    Object? deploymentAlias = sdkOmittedValue
-  }) => GetDeploymentsResponseDeploymentsItemChecks(
-    deploymentAlias: identical(
-      deploymentAlias,
-      sdkOmittedValue,
-    ) ? this.deploymentAlias : deploymentAlias as GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias,
-  );
+  GetDeploymentsResponseDeploymentsItemChecks _copyWith(
+          {Object? deploymentAlias = sdkOmittedValue}) =>
+      GetDeploymentsResponseDeploymentsItemChecks(
+        deploymentAlias: identical(
+          deploymentAlias,
+          sdkOmittedValue,
+        )
+            ? this.deploymentAlias
+            : deploymentAlias
+                as GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemChecks.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemChecks(
-    deploymentAlias: sdkRequired<GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias>(
-      json['deployment-alias'] != null ? GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias.fromJson(
-        json['deployment-alias'] as Map<String, dynamic>
-      ) : null,
-      'deployment-alias',
-    ),
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemChecks.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemChecks(
+            deploymentAlias: sdkRequired<
+                GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias>(
+              json['deployment-alias'] != null
+                  ? GetDeploymentsResponseDeploymentsItemChecksDeploymentAlias
+                      .fromJson(
+                          json['deployment-alias'] as Map<String, dynamic>)
+                  : null,
+              'deployment-alias',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deployment-alias': deploymentAlias.toJson(),
-  };
+        'deployment-alias': deploymentAlias.toJson(),
+      };
 }
 
 /// Metadata information of the deployment creator.
 class GetDeploymentsResponseDeploymentsItemCreator implements SdkJsonModel {
   /// The email address of the user.
   final String? email;
+
   /// The GitHub login of the user.
   final String? githubLogin;
+
   /// The GitLab login of the user.
   final String? gitlabLogin;
+
   /// Principal type of the deployment creator. Defaults to `"user"` if absent (legacy deployments created before
   /// principal attribution was recorded).
   final GetDeploymentsResponseDeploymentsItemCreatorType? type;
+
   /// Stable creator id across principal types. This may be a user ID, an app ID, an integration configuration ID, or
   /// `system`.
   final String uid;
+
   /// The username of the user.
   final String? username;
 
@@ -372,64 +474,85 @@ class GetDeploymentsResponseDeploymentsItemCreator implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetDeploymentsResponseDeploymentsItemCreator(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String?,
-    gitlabLogin: identical(gitlabLogin, sdkOmittedValue) ? this.gitlabLogin : gitlabLogin as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentsResponseDeploymentsItemCreatorType?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      GetDeploymentsResponseDeploymentsItemCreator(
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+        githubLogin: identical(githubLogin, sdkOmittedValue)
+            ? this.githubLogin
+            : githubLogin as String?,
+        gitlabLogin: identical(gitlabLogin, sdkOmittedValue)
+            ? this.gitlabLogin
+            : gitlabLogin as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentsResponseDeploymentsItemCreatorType?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemCreator(
-    email: json['email'] as String?,
-    githubLogin: json['githubLogin'] as String?,
-    gitlabLogin: json['gitlabLogin'] as String?,
-    type: json['type'] != null
-      ? GetDeploymentsResponseDeploymentsItemCreatorType.fromJson(json['type'] as String)
-      : null,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: json['username'] as String?,
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemCreator(
+            email: json['email'] as String?,
+            githubLogin: json['githubLogin'] as String?,
+            gitlabLogin: json['gitlabLogin'] as String?,
+            type: json['type'] != null
+                ? GetDeploymentsResponseDeploymentsItemCreatorType.fromJson(
+                    json['type'] as String)
+                : null,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (email case final value?) 'email': value,
-    if (githubLogin case final value?) 'githubLogin': value,
-    if (gitlabLogin case final value?) 'gitlabLogin': value,
-    if (type case final value?) 'type': value.toJson(),
-    'uid': uid,
-    if (username case final value?) 'username': value,
-  };
+        if (email case final value?) 'email': value,
+        if (githubLogin case final value?) 'githubLogin': value,
+        if (gitlabLogin case final value?) 'gitlabLogin': value,
+        if (type case final value?) 'type': value.toJson(),
+        'uid': uid,
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// The custom environment used for this deployment, if any
-class GetDeploymentsResponseDeploymentsItemCustomEnvironment implements SdkJsonModel {
+class GetDeploymentsResponseDeploymentsItemCustomEnvironment
+    implements SdkJsonModel {
   final String id;
   final String? slug;
 
-  const GetDeploymentsResponseDeploymentsItemCustomEnvironment({required this.id, this.slug});
+  const GetDeploymentsResponseDeploymentsItemCustomEnvironment(
+      {required this.id, this.slug});
 
-  GetDeploymentsResponseDeploymentsItemCustomEnvironment Function({String id, String? slug}) get copyWith => _copyWith;
+  GetDeploymentsResponseDeploymentsItemCustomEnvironment Function(
+      {String id, String? slug}) get copyWith => _copyWith;
 
   GetDeploymentsResponseDeploymentsItemCustomEnvironment _copyWith({
     Object? id = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => GetDeploymentsResponseDeploymentsItemCustomEnvironment(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String?,
-  );
+  }) =>
+      GetDeploymentsResponseDeploymentsItemCustomEnvironment(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String?,
+      );
 
-  factory GetDeploymentsResponseDeploymentsItemCustomEnvironment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentsResponseDeploymentsItemCustomEnvironment(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: json['slug'] as String?,
-  ), json);
+  factory GetDeploymentsResponseDeploymentsItemCustomEnvironment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentsResponseDeploymentsItemCustomEnvironment(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: json['slug'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (slug case final value?) 'slug': value,
-  };
+        'id': id,
+        if (slug case final value?) 'slug': value,
+      };
 }

@@ -7,20 +7,29 @@ part of 'teams.dart';
 sealed class TeamMembershipJoinedFromGitUserId extends SdkUnion {
   const TeamMembershipJoinedFromGitUserId();
   factory TeamMembershipJoinedFromGitUserId.fromJson(Object? json) {
-    if (json is String) { return TeamMembershipJoinedFromGitUserIdString(json); }
-    if (json is num) { return TeamMembershipJoinedFromGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for TeamMembershipJoinedFromGitUserId");
+    if (json is String) {
+      return TeamMembershipJoinedFromGitUserIdString(json);
+    }
+    if (json is num) {
+      return TeamMembershipJoinedFromGitUserIdDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for TeamMembershipJoinedFromGitUserId");
   }
 }
 
-final class TeamMembershipJoinedFromGitUserIdString extends TeamMembershipJoinedFromGitUserId {
+final class TeamMembershipJoinedFromGitUserIdString
+    extends TeamMembershipJoinedFromGitUserId {
   final String value;
   const TeamMembershipJoinedFromGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class TeamMembershipJoinedFromGitUserIdDouble extends TeamMembershipJoinedFromGitUserId {
+final class TeamMembershipJoinedFromGitUserIdDouble
+    extends TeamMembershipJoinedFromGitUserId {
   final double value;
   const TeamMembershipJoinedFromGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

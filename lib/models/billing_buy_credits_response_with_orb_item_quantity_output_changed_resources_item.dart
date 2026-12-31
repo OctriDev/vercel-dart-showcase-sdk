@@ -7,19 +7,25 @@ part of 'billing.dart';
 /// Resources that were changed as part of this intent. Tracks all logical changes including the primary change and any
 /// side effects.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Resource IDs that were added.
   final List<String>? addedResourceIds;
+
   /// When this resource change should take effect for downstream consumers.
   final String? effectiveAt;
+
   /// The alias of the product that was changed.
   final String productAlias;
+
   /// The ID of the product that was changed.
   final String productId;
+
   /// The resulting quantity after this change.
   final double quantity;
+
   /// Resource IDs that were removed.
   final List<String>? removedResourceIds;
+
   /// The full set of resource IDs after the change.
   final List<String>? resourceIds;
 
@@ -33,7 +39,8 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     this.resourceIds,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem Function({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem
+      Function({
     List<String>? addedResourceIds,
     String? effectiveAt,
     String productAlias,
@@ -43,7 +50,8 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     List<String>? resourceIds,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem
+      _copyWith({
     Object? addedResourceIds = sdkOmittedValue,
     Object? effectiveAt = sdkOmittedValue,
     Object? productAlias = sdkOmittedValue,
@@ -51,67 +59,107 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     Object? quantity = sdkOmittedValue,
     Object? removedResourceIds = sdkOmittedValue,
     Object? resourceIds = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem(
-    addedResourceIds: identical(
-      addedResourceIds,
-      sdkOmittedValue,
-    ) ? this.addedResourceIds : addedResourceIds as List<String>?,
-    effectiveAt: identical(effectiveAt, sdkOmittedValue) ? this.effectiveAt : effectiveAt as String?,
-    productAlias: identical(productAlias, sdkOmittedValue) ? this.productAlias : productAlias as String,
-    productId: identical(productId, sdkOmittedValue) ? this.productId : productId as String,
-    quantity: identical(quantity, sdkOmittedValue) ? this.quantity : quantity as double,
-    removedResourceIds: identical(
-      removedResourceIds,
-      sdkOmittedValue,
-    ) ? this.removedResourceIds : removedResourceIds as List<String>?,
-    resourceIds: identical(resourceIds, sdkOmittedValue) ? this.resourceIds : resourceIds as List<String>?,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem(
+            addedResourceIds: identical(
+              addedResourceIds,
+              sdkOmittedValue,
+            )
+                ? this.addedResourceIds
+                : addedResourceIds as List<String>?,
+            effectiveAt: identical(effectiveAt, sdkOmittedValue)
+                ? this.effectiveAt
+                : effectiveAt as String?,
+            productAlias: identical(productAlias, sdkOmittedValue)
+                ? this.productAlias
+                : productAlias as String,
+            productId: identical(productId, sdkOmittedValue)
+                ? this.productId
+                : productId as String,
+            quantity: identical(quantity, sdkOmittedValue)
+                ? this.quantity
+                : quantity as double,
+            removedResourceIds: identical(
+              removedResourceIds,
+              sdkOmittedValue,
+            )
+                ? this.removedResourceIds
+                : removedResourceIds as List<String>?,
+            resourceIds: identical(resourceIds, sdkOmittedValue)
+                ? this.resourceIds
+                : resourceIds as List<String>?,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem(
-    addedResourceIds: (json['addedResourceIds'] as List?)?.map((e) => e as String).toList(),
-    effectiveAt: json['effectiveAt'] as String?,
-    productAlias: sdkRequired<String>(json['productAlias'] as String?, 'productAlias'),
-    productId: sdkRequired<String>(json['productId'] as String?, 'productId'),
-    quantity: sdkRequired<double>((json['quantity'] as num?)?.toDouble(), 'quantity'),
-    removedResourceIds: (json['removedResourceIds'] as List?)?.map((e) => e as String).toList(),
-    resourceIds: (json['resourceIds'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem(
+            addedResourceIds: (json['addedResourceIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            effectiveAt: json['effectiveAt'] as String?,
+            productAlias: sdkRequired<String>(
+                json['productAlias'] as String?, 'productAlias'),
+            productId:
+                sdkRequired<String>(json['productId'] as String?, 'productId'),
+            quantity: sdkRequired<double>(
+                (json['quantity'] as num?)?.toDouble(), 'quantity'),
+            removedResourceIds: (json['removedResourceIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            resourceIds: (json['resourceIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (addedResourceIds case final value?) 'addedResourceIds': value,
-    if (effectiveAt case final value?) 'effectiveAt': value,
-    'productAlias': productAlias,
-    'productId': productId,
-    'quantity': quantity,
-    if (removedResourceIds case final value?) 'removedResourceIds': value,
-    if (resourceIds case final value?) 'resourceIds': value,
-  };
+        if (addedResourceIds case final value?) 'addedResourceIds': value,
+        if (effectiveAt case final value?) 'effectiveAt': value,
+        'productAlias': productAlias,
+        'productId': productId,
+        'quantity': quantity,
+        if (removedResourceIds case final value?) 'removedResourceIds': value,
+        if (resourceIds case final value?) 'resourceIds': value,
+      };
 }
 
 /// Output returned after configuring an OrbSubscriptionIntent.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Resources that were changed as part of this intent. Tracks all logical changes including the primary change and
   /// any side effects.
-  final List<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem>? changedResources;
+  final List<
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem>?
+      changedResources;
+
   /// The Orb customer's timezone when the intent was created. Omitted for legacy intents.
   final String? customerTimezone;
+
   /// When the subscription change should take effect.
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior effectiveBehavior;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior
+      effectiveBehavior;
+
   /// Optional metadata associated with the intent to update the Orb subscription with.
   final Map<String, String>? metadata;
+
   /// The Orb price ID for the subscription item being modified.
   final String orbPriceId;
+
   /// The ID of the pending subscription change if there is one.
   final String? pendingSubscriptionChangeId;
+
   /// The source used as the authoritative price for this intent.
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource pricingSource;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource
+      pricingSource;
+
   /// The product ID associated with this intent.
   final String productId;
+
   /// The canonical reference-product billing period at intent creation. Omitted for historical intents.
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputReferenceBillingPeriod? referenceBillingPeriod;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputReferenceBillingPeriod?
+      referenceBillingPeriod;
 
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput({
     this.changedResources,
@@ -125,19 +173,25 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     this.referenceBillingPeriod,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput Function({
-    List<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem>? changedResources,
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput
+      Function({
+    List<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem>?
+        changedResources,
     String? customerTimezone,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior effectiveBehavior,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior
+        effectiveBehavior,
     Map<String, String>? metadata,
     String orbPriceId,
     String? pendingSubscriptionChangeId,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource pricingSource,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource
+        pricingSource,
     String productId,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputReferenceBillingPeriod? referenceBillingPeriod,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputReferenceBillingPeriod?
+        referenceBillingPeriod,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput
+      _copyWith({
     Object? changedResources = sdkOmittedValue,
     Object? customerTimezone = sdkOmittedValue,
     Object? effectiveBehavior = sdkOmittedValue,
@@ -147,96 +201,132 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     Object? pricingSource = sdkOmittedValue,
     Object? productId = sdkOmittedValue,
     Object? referenceBillingPeriod = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput(
-    changedResources: identical(
-      changedResources,
-      sdkOmittedValue,
-    )
-      ? this.changedResources
-      : changedResources as List<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem>?,
-    customerTimezone: identical(
-      customerTimezone,
-      sdkOmittedValue,
-    ) ? this.customerTimezone : customerTimezone as String?,
-    effectiveBehavior: identical(
-      effectiveBehavior,
-      sdkOmittedValue,
-    )
-      ? this.effectiveBehavior
-      : effectiveBehavior as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, String>?,
-    orbPriceId: identical(orbPriceId, sdkOmittedValue) ? this.orbPriceId : orbPriceId as String,
-    pendingSubscriptionChangeId: identical(
-      pendingSubscriptionChangeId,
-      sdkOmittedValue,
-    ) ? this.pendingSubscriptionChangeId : pendingSubscriptionChangeId as String?,
-    pricingSource: identical(
-      pricingSource,
-      sdkOmittedValue,
-    )
-      ? this.pricingSource
-      : pricingSource as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource,
-    productId: identical(productId, sdkOmittedValue) ? this.productId : productId as String,
-    referenceBillingPeriod: identical(
-      referenceBillingPeriod,
-      sdkOmittedValue,
-    )
-      ? this.referenceBillingPeriod
-      : referenceBillingPeriod as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputReferenceBillingPeriod?,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput(
+            changedResources: identical(
+              changedResources,
+              sdkOmittedValue,
+            )
+                ? this.changedResources
+                : changedResources as List<
+                    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem>?,
+            customerTimezone: identical(
+              customerTimezone,
+              sdkOmittedValue,
+            )
+                ? this.customerTimezone
+                : customerTimezone as String?,
+            effectiveBehavior: identical(
+              effectiveBehavior,
+              sdkOmittedValue,
+            )
+                ? this.effectiveBehavior
+                : effectiveBehavior
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior,
+            metadata: identical(metadata, sdkOmittedValue)
+                ? this.metadata
+                : metadata as Map<String, String>?,
+            orbPriceId: identical(orbPriceId, sdkOmittedValue)
+                ? this.orbPriceId
+                : orbPriceId as String,
+            pendingSubscriptionChangeId: identical(
+              pendingSubscriptionChangeId,
+              sdkOmittedValue,
+            )
+                ? this.pendingSubscriptionChangeId
+                : pendingSubscriptionChangeId as String?,
+            pricingSource: identical(
+              pricingSource,
+              sdkOmittedValue,
+            )
+                ? this.pricingSource
+                : pricingSource
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource,
+            productId: identical(productId, sdkOmittedValue)
+                ? this.productId
+                : productId as String,
+            referenceBillingPeriod: identical(
+              referenceBillingPeriod,
+              sdkOmittedValue,
+            )
+                ? this.referenceBillingPeriod
+                : referenceBillingPeriod
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputReferenceBillingPeriod?,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput(
-    changedResources: (json['changedResources'] as List?)?.map(
-      (e) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    customerTimezone: json['customerTimezone'] as String?,
-    effectiveBehavior: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior>(
-      json['effectiveBehavior'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior.fromJson(json['effectiveBehavior'] as String)
-        : null,
-      'effectiveBehavior',
-    ),
-    metadata: json['metadata'] == null ? null : Map<String, dynamic>.from(json['metadata'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    orbPriceId: sdkRequired<String>(json['orbPriceId'] as String?, 'orbPriceId'),
-    pendingSubscriptionChangeId: json['pendingSubscriptionChangeId'] as String?,
-    pricingSource: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource>(
-      json['pricingSource'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource.fromJson(json['pricingSource'] as String)
-        : null,
-      'pricingSource',
-    ),
-    productId: sdkRequired<String>(json['productId'] as String?, 'productId'),
-    referenceBillingPeriod: json['referenceBillingPeriod'] != null
-      ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputReferenceBillingPeriod.fromJson(
-      json['referenceBillingPeriod'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput(
+            changedResources: (json['changedResources'] as List?)
+                ?.map((e) =>
+                    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            customerTimezone: json['customerTimezone'] as String?,
+            effectiveBehavior: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior>(
+              json['effectiveBehavior'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior
+                      .fromJson(json['effectiveBehavior'] as String)
+                  : null,
+              'effectiveBehavior',
+            ),
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            orbPriceId: sdkRequired<String>(
+                json['orbPriceId'] as String?, 'orbPriceId'),
+            pendingSubscriptionChangeId:
+                json['pendingSubscriptionChangeId'] as String?,
+            pricingSource: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource>(
+              json['pricingSource'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource
+                      .fromJson(json['pricingSource'] as String)
+                  : null,
+              'pricingSource',
+            ),
+            productId:
+                sdkRequired<String>(json['productId'] as String?, 'productId'),
+            referenceBillingPeriod: json['referenceBillingPeriod'] != null
+                ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputReferenceBillingPeriod
+                    .fromJson(
+                        json['referenceBillingPeriod'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (changedResources case final value?) 'changedResources': value.map((item) => item.toJson()).toList(),
-    if (customerTimezone case final value?) 'customerTimezone': value,
-    'effectiveBehavior': effectiveBehavior.toJson(),
-    if (metadata case final value?) 'metadata': value,
-    'orbPriceId': orbPriceId,
-    if (pendingSubscriptionChangeId case final value?) 'pendingSubscriptionChangeId': value,
-    'pricingSource': pricingSource.toJson(),
-    'productId': productId,
-    if (referenceBillingPeriod case final value?) 'referenceBillingPeriod': value.toJson(),
-  };
+        if (changedResources case final value?)
+          'changedResources': value.map((item) => item.toJson()).toList(),
+        if (customerTimezone case final value?) 'customerTimezone': value,
+        'effectiveBehavior': effectiveBehavior.toJson(),
+        if (metadata case final value?) 'metadata': value,
+        'orbPriceId': orbPriceId,
+        if (pendingSubscriptionChangeId case final value?)
+          'pendingSubscriptionChangeId': value,
+        'pricingSource': pricingSource.toJson(),
+        'productId': productId,
+        if (referenceBillingPeriod case final value?)
+          'referenceBillingPeriod': value.toJson(),
+      };
 }
 
 /// Configuration for the Orb subscription intent.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Configuration input options for increasing plan item quantity.
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions options;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions
+      options;
+
   /// Output returned after configuring an OrbSubscriptionIntent.
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput output;
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType type;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput
+      output;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType
+      type;
 
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity({
     required this.options,
@@ -244,72 +334,91 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     required this.type,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity Function({
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions options,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput output,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType type,
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity
+      Function({
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions
+        options,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput
+        output,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType
+        type,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity
+      _copyWith({
     Object? options = sdkOmittedValue,
     Object? output = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity(
-    options: identical(
-      options,
-      sdkOmittedValue,
-    )
-      ? this.options
-      : options as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions,
-    output: identical(
-      output,
-      sdkOmittedValue,
-    )
-      ? this.output
-      : output as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity(
+            options: identical(
+              options,
+              sdkOmittedValue,
+            )
+                ? this.options
+                : options
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions,
+            output: identical(
+              output,
+              sdkOmittedValue,
+            )
+                ? this.output
+                : output
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity(
-    options: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions>(
-      json['options'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions.fromJson(json['options'] as Map<String, dynamic>)
-        : null,
-      'options',
-    ),
-    output: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput>(
-      json['output'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput.fromJson(json['output'] as Map<String, dynamic>)
-        : null,
-      'output',
-    ),
-    type: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType>(
-      json['type'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity(
+            options: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions>(
+              json['options'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOptions
+                      .fromJson(json['options'] as Map<String, dynamic>)
+                  : null,
+              'options',
+            ),
+            output: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput>(
+              json['output'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutput
+                      .fromJson(json['output'] as Map<String, dynamic>)
+                  : null,
+              'output',
+            ),
+            type: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType>(
+              json['type'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'options': options.toJson(),
-    'output': output.toJson(),
-    'type': type.toJson(),
-  };
+        'options': options.toJson(),
+        'output': output.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 /// Configuration input options for decreasing plan item quantity.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// The alias of the product to decrease quantity for.
   final String productAlias;
+
   /// The resource IDs to decrementally remove. The quantity of the plan item will be decreased by the number of
   /// resource IDs.
   final List<String> resourceIds;
@@ -319,40 +428,52 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     required this.resourceIds,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions Function({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions
+      Function({
     String productAlias,
     List<String> resourceIds,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions
+      _copyWith({
     Object? productAlias = sdkOmittedValue,
     Object? resourceIds = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions(
-    productAlias: identical(productAlias, sdkOmittedValue) ? this.productAlias : productAlias as String,
-    resourceIds: identical(resourceIds, sdkOmittedValue) ? this.resourceIds : resourceIds as List<String>,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions(
+            productAlias: identical(productAlias, sdkOmittedValue)
+                ? this.productAlias
+                : productAlias as String,
+            resourceIds: identical(resourceIds, sdkOmittedValue)
+                ? this.resourceIds
+                : resourceIds as List<String>,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions(
-    productAlias: sdkRequired<String>(json['productAlias'] as String?, 'productAlias'),
-    resourceIds: sdkRequired<List<String>>(
-      (json['resourceIds'] as List?)?.map((e) => e as String).toList(),
-      'resourceIds',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOptions(
+            productAlias: sdkRequired<String>(
+                json['productAlias'] as String?, 'productAlias'),
+            resourceIds: sdkRequired<List<String>>(
+              (json['resourceIds'] as List?)?.map((e) => e as String).toList(),
+              'resourceIds',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'productAlias': productAlias,
-    'resourceIds': resourceIds,
-  };
+        'productAlias': productAlias,
+        'resourceIds': resourceIds,
+      };
 }
 
 /// The canonical reference-product billing period at intent creation. Omitted for historical intents.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// The exclusive end of the reference billing period.
   final String endDate;
+
   /// The inclusive start of the reference billing period.
   final String startDate;
 
@@ -361,48 +482,65 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     required this.startDate,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod Function({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod
+      Function({
     String endDate,
     String startDate,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod
+      _copyWith({
     Object? endDate = sdkOmittedValue,
     Object? startDate = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod(
-    endDate: identical(endDate, sdkOmittedValue) ? this.endDate : endDate as String,
-    startDate: identical(startDate, sdkOmittedValue) ? this.startDate : startDate as String,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod(
+            endDate: identical(endDate, sdkOmittedValue)
+                ? this.endDate
+                : endDate as String,
+            startDate: identical(startDate, sdkOmittedValue)
+                ? this.startDate
+                : startDate as String,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod(
-    endDate: sdkRequired<String>(json['endDate'] as String?, 'endDate'),
-    startDate: sdkRequired<String>(json['startDate'] as String?, 'startDate'),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputReferenceBillingPeriod(
+            endDate: sdkRequired<String>(json['endDate'] as String?, 'endDate'),
+            startDate:
+                sdkRequired<String>(json['startDate'] as String?, 'startDate'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'endDate': endDate,
-    'startDate': startDate,
-  };
+        'endDate': endDate,
+        'startDate': startDate,
+      };
 }
 
 /// Resources that were changed as part of this intent. Tracks all logical changes including the primary change and any
 /// side effects.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Resource IDs that were added.
   final List<String>? addedResourceIds;
+
   /// When this resource change should take effect for downstream consumers.
   final String? effectiveAt;
+
   /// The alias of the product that was changed.
   final String productAlias;
+
   /// The ID of the product that was changed.
   final String productId;
+
   /// The resulting quantity after this change.
   final double quantity;
+
   /// Resource IDs that were removed.
   final List<String>? removedResourceIds;
+
   /// The full set of resource IDs after the change.
   final List<String>? resourceIds;
 
@@ -416,7 +554,8 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     this.resourceIds,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem Function({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem
+      Function({
     List<String>? addedResourceIds,
     String? effectiveAt,
     String productAlias,
@@ -426,7 +565,8 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     List<String>? resourceIds,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem
+      _copyWith({
     Object? addedResourceIds = sdkOmittedValue,
     Object? effectiveAt = sdkOmittedValue,
     Object? productAlias = sdkOmittedValue,
@@ -434,41 +574,68 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurat
     Object? quantity = sdkOmittedValue,
     Object? removedResourceIds = sdkOmittedValue,
     Object? resourceIds = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem(
-    addedResourceIds: identical(
-      addedResourceIds,
-      sdkOmittedValue,
-    ) ? this.addedResourceIds : addedResourceIds as List<String>?,
-    effectiveAt: identical(effectiveAt, sdkOmittedValue) ? this.effectiveAt : effectiveAt as String?,
-    productAlias: identical(productAlias, sdkOmittedValue) ? this.productAlias : productAlias as String,
-    productId: identical(productId, sdkOmittedValue) ? this.productId : productId as String,
-    quantity: identical(quantity, sdkOmittedValue) ? this.quantity : quantity as double,
-    removedResourceIds: identical(
-      removedResourceIds,
-      sdkOmittedValue,
-    ) ? this.removedResourceIds : removedResourceIds as List<String>?,
-    resourceIds: identical(resourceIds, sdkOmittedValue) ? this.resourceIds : resourceIds as List<String>?,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem(
+            addedResourceIds: identical(
+              addedResourceIds,
+              sdkOmittedValue,
+            )
+                ? this.addedResourceIds
+                : addedResourceIds as List<String>?,
+            effectiveAt: identical(effectiveAt, sdkOmittedValue)
+                ? this.effectiveAt
+                : effectiveAt as String?,
+            productAlias: identical(productAlias, sdkOmittedValue)
+                ? this.productAlias
+                : productAlias as String,
+            productId: identical(productId, sdkOmittedValue)
+                ? this.productId
+                : productId as String,
+            quantity: identical(quantity, sdkOmittedValue)
+                ? this.quantity
+                : quantity as double,
+            removedResourceIds: identical(
+              removedResourceIds,
+              sdkOmittedValue,
+            )
+                ? this.removedResourceIds
+                : removedResourceIds as List<String>?,
+            resourceIds: identical(resourceIds, sdkOmittedValue)
+                ? this.resourceIds
+                : resourceIds as List<String>?,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem(
-    addedResourceIds: (json['addedResourceIds'] as List?)?.map((e) => e as String).toList(),
-    effectiveAt: json['effectiveAt'] as String?,
-    productAlias: sdkRequired<String>(json['productAlias'] as String?, 'productAlias'),
-    productId: sdkRequired<String>(json['productId'] as String?, 'productId'),
-    quantity: sdkRequired<double>((json['quantity'] as num?)?.toDouble(), 'quantity'),
-    removedResourceIds: (json['removedResourceIds'] as List?)?.map((e) => e as String).toList(),
-    resourceIds: (json['resourceIds'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputChangedResourcesItem(
+            addedResourceIds: (json['addedResourceIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            effectiveAt: json['effectiveAt'] as String?,
+            productAlias: sdkRequired<String>(
+                json['productAlias'] as String?, 'productAlias'),
+            productId:
+                sdkRequired<String>(json['productId'] as String?, 'productId'),
+            quantity: sdkRequired<double>(
+                (json['quantity'] as num?)?.toDouble(), 'quantity'),
+            removedResourceIds: (json['removedResourceIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            resourceIds: (json['resourceIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (addedResourceIds case final value?) 'addedResourceIds': value,
-    if (effectiveAt case final value?) 'effectiveAt': value,
-    'productAlias': productAlias,
-    'productId': productId,
-    'quantity': quantity,
-    if (removedResourceIds case final value?) 'removedResourceIds': value,
-    if (resourceIds case final value?) 'resourceIds': value,
-  };
+        if (addedResourceIds case final value?) 'addedResourceIds': value,
+        if (effectiveAt case final value?) 'effectiveAt': value,
+        'productAlias': productAlias,
+        'productId': productId,
+        'quantity': quantity,
+        if (removedResourceIds case final value?) 'removedResourceIds': value,
+        if (resourceIds case final value?) 'resourceIds': value,
+      };
 }

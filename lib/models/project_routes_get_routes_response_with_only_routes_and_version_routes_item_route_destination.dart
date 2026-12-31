@@ -4,13 +4,16 @@
 part of 'project_routes_get_routes_response.dart';
 
 // project_routes_get_routes_response domain models
-class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService implements SdkJsonModel {
+class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService
+    implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;
   final String service;
+
   /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no
   /// longer required.
-  final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType? type;
+  final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType?
+      type;
 
   const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService({
     this.path,
@@ -18,65 +21,90 @@ class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService
     this.type,
   });
 
-  GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService Function({
+  GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService
+      Function({
     String? path,
     String service,
-    GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType? type,
+    GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType?
+        type,
   }) get copyWith => _copyWith;
 
-  GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService _copyWith({
+  GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService
+      _copyWith({
     Object? path = sdkOmittedValue,
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService(
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType?,
-  );
+  }) =>
+          GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService(
+            path:
+                identical(path, sdkOmittedValue) ? this.path : path as String?,
+            service: identical(service, sdkOmittedValue)
+                ? this.service
+                : service as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType?,
+          );
 
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService(
-    path: json['path'] as String?,
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: json['type'] != null
-      ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType.fromJson(json['type'] as String)
-      : null,
-  ), json);
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService(
+            path: json['path'] as String?,
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: json['type'] != null
+                ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType
+                    .fromJson(json['type'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (path case final value?) 'path': value,
-    'service': service,
-    if (type case final value?) 'type': value.toJson(),
-  };
+        if (path case final value?) 'path': value,
+        'service': service,
+        if (type case final value?) 'type': value.toJson(),
+      };
 }
 
-sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination extends SdkUnion {
+sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination
+    extends SdkUnion {
   const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination();
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination.fromJson(Object? json) {
-    if (json is String) { return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationString(json); }
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationString(
+          json);
+    }
     try {
       return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceModel(
-        GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService.fromJson(json as Map<String, dynamic>)
-      );
+          GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination");
+    throw FormatException(
+        "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination");
   }
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationString
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination {
   final String value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceModel
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination {
-  final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestination {
+  final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationService
+      value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

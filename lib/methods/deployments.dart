@@ -25,21 +25,21 @@ import '../types.dart';
 /// [statusCode] HTTP status code range to filter events by.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<List<GetDeploymentEventsResponseItem?>>
-    getDeploymentEvents(ClientConfig config,
-        {required String idOrUrl,
-        GetDeploymentEventsDirection? direction,
-        GetDeploymentEventsFollow? follow,
-        double? limit,
-        String? name,
-        double? since,
-        double? until,
-        GetDeploymentEventsStatusCode? statusCode,
-        GetDeploymentEventsDelimiter? delimiter,
-        GetDeploymentEventsBuilds? builds,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<List<GetDeploymentEventsResponseItem?>> getDeploymentEvents(
+    ClientConfig config,
+    {required String idOrUrl,
+    GetDeploymentEventsDirection? direction,
+    GetDeploymentEventsFollow? follow,
+    double? limit,
+    String? name,
+    double? since,
+    double? until,
+    GetDeploymentEventsStatusCode? statusCode,
+    GetDeploymentEventsDelimiter? delimiter,
+    GetDeploymentEventsBuilds? builds,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<List<GetDeploymentEventsResponseItem?>>('GET',
           '/v3/deployments/${SdkUtils.pathSegment('idOrUrl', idOrUrl)}/events',
           config: config,
@@ -57,13 +57,14 @@ Future<List<GetDeploymentEventsResponseItem?>>
             'slug': slug
           },
           operationId: 'getDeploymentEvents',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => item == null ? null : GetDeploymentEventsResponseItem.fromJson(item)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => item == null
+                  ? null
+                  : GetDeploymentEventsResponseItem.fromJson(item))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates an integration action associated with a deployment resource. Use the path parameters to identify the
 /// deployment, integration installation, resource, and action, then provide any action status or outcome details in the
@@ -85,12 +86,13 @@ Future<void> updateIntegrationDeploymentAction(ClientConfig config,
     sdkValidateUri('statusUrl', statusUrl);
   }
 
-  return (await sdkRequest<void>('PATCH',
+  return (await sdkRequest<void>(
+          'PATCH',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/integrations'
-'/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
-'/resources/${SdkUtils.pathSegment('resourceId', resourceId)}/actions'
-'/${SdkUtils.pathSegment('action', action)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/integrations'
+              '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
+              '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}/actions'
+              '/${SdkUtils.pathSegment('action', action)}',
           config: config,
           body: {
             'status': SdkUtils.optional(status),
@@ -103,7 +105,6 @@ Future<void> updateIntegrationDeploymentAction(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves deployment information by deployment ID or hostname. Use `withGitRepoInfo` to include Git commit, branch,
 /// and repository metadata; the response includes additional private details when the authenticated user or team owns
@@ -137,7 +138,6 @@ Future<GetDeploymentResponse> getDeployment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a deployment for the authenticated team or user. For non-Git deployments, upload files first and reference
 /// them by SHA, or include small files inline; use `deploymentId` to redeploy an existing deployment with its settings
@@ -205,7 +205,8 @@ Future<GetDeploymentResponse> getDeployment(ClientConfig config,
 Future<CreateDeploymentResponse> createDeployment(ClientConfig config,
     {required String name,
     CreateDeploymentForceNew? forceNew,
-    CreateDeploymentSkipAutoDetectionConfirmation? skipAutoDetectionConfirmation,
+    CreateDeploymentSkipAutoDetectionConfirmation?
+        skipAutoDetectionConfirmation,
     String? teamId,
     String? slug,
     CreateDeploymentRequestBodyBuildMachine? buildMachine,
@@ -237,7 +238,8 @@ Future<CreateDeploymentResponse> createDeployment(ClientConfig config,
           body: {
             'name': name,
             'buildMachine': SdkUtils.optional(buildMachine),
-            'customEnvironmentSlugOrId': SdkUtils.optional(customEnvironmentSlugOrId),
+            'customEnvironmentSlugOrId':
+                SdkUtils.optional(customEnvironmentSlugOrId),
             'deploymentId': SdkUtils.optional(deploymentId),
             'files': SdkUtils.optional(files),
             'gitAccessToken': SdkUtils.optional(gitAccessToken),
@@ -255,7 +257,6 @@ Future<CreateDeploymentResponse> createDeployment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Cancels a deployment that is currently in progress, stopping its build before completion. Use this operation to stop
 /// an accidental deployment or a build with known errors; `id` identifies the deployment, and `teamId` or `slug` scopes
@@ -280,11 +281,11 @@ Future<CancelDeploymentResponse> cancelDeployment(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'cancelDeployment',
-          fromJsonRaw: (value) => CancelDeploymentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CancelDeploymentResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads a file for use in a deployment. Send the file content as the request body before creating the deployment
 /// that uses it. A successful response confirms the file is already uploaded or has been uploaded.
@@ -330,7 +331,6 @@ Future<UploadFileResponse> uploadFile(ClientConfig config,
       .data;
 }
 
-
 /// Lists the source file tree for a deployment. Use `id` to identify the deployment; a file tree is available when the
 /// deployment was created with the Vercel CLI or directly through the API using the `files` key. Each entry describes a
 /// file or directory, with child entries included for directories.
@@ -352,13 +352,12 @@ Future<List<FileTree>> listDeploymentFiles(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listDeploymentFiles',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => FileTree.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => FileTree.fromJson(item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Allows to retrieve the content of a file by supplying the file identifier and the deployment unique identifier. The
 /// response body will contain a JSON response containing the contents of the file encoded as base64.
@@ -375,9 +374,10 @@ Future<void> getDeploymentFileContents(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('GET',
+  return (await sdkRequest<void>(
+          'GET',
           '/v8/deployments/${SdkUtils.pathSegment('id', id)}/files'
-'/${SdkUtils.pathSegment('fileId', fileId)}',
+              '/${SdkUtils.pathSegment('fileId', fileId)}',
           config: config,
           query: {'path': path, 'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -385,7 +385,6 @@ Future<void> getDeploymentFileContents(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists deployments for the authenticated user or team. Use filters such as `projectId`, `state`, `branch`, or
 /// `target` to narrow the results, and use `limit` to set the maximum number returned. Incomplete deployments have a
@@ -458,11 +457,11 @@ Future<GetDeploymentsResponse> getDeployments(ClientConfig config,
             'slug': slug
           },
           operationId: 'getDeployments',
-          fromJsonRaw: (value) => GetDeploymentsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDeploymentsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a deployment identified by its ID or URL. Pass `url` to identify a deployment or alias URL; when provided,
 /// `url` takes precedence over `id`. You can obtain a deployment ID by listing deployments.
@@ -486,7 +485,8 @@ Future<DeleteDeploymentResponse> deleteDeployment(ClientConfig config,
           config: config,
           query: {'url': url, 'teamId': teamId, 'slug': slug},
           operationId: 'deleteDeployment',
-          fromJsonRaw: (value) => DeleteDeploymentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteDeploymentResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

@@ -4,25 +4,38 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
-sealed class CancelDeploymentResponseGitSourceGithubCustomHostRepoId extends SdkUnion {
+sealed class CancelDeploymentResponseGitSourceGithubCustomHostRepoId
+    extends SdkUnion {
   const CancelDeploymentResponseGitSourceGithubCustomHostRepoId();
-  factory CancelDeploymentResponseGitSourceGithubCustomHostRepoId.fromJson(Object? json) {
-    if (json is String) { return CancelDeploymentResponseGitSourceGithubCustomHostRepoIdString(json); }
-    if (json is num) { return CancelDeploymentResponseGitSourceGithubCustomHostRepoIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CancelDeploymentResponseGitSourceGithubCustomHostRepoId");
+  factory CancelDeploymentResponseGitSourceGithubCustomHostRepoId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CancelDeploymentResponseGitSourceGithubCustomHostRepoIdString(
+          json);
+    }
+    if (json is num) {
+      return CancelDeploymentResponseGitSourceGithubCustomHostRepoIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseGitSourceGithubCustomHostRepoId");
   }
 }
 
 final class CancelDeploymentResponseGitSourceGithubCustomHostRepoIdString
-  extends CancelDeploymentResponseGitSourceGithubCustomHostRepoId {
+    extends CancelDeploymentResponseGitSourceGithubCustomHostRepoId {
   final String value;
-  const CancelDeploymentResponseGitSourceGithubCustomHostRepoIdString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseGitSourceGithubCustomHostRepoIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseGitSourceGithubCustomHostRepoIdDouble
-  extends CancelDeploymentResponseGitSourceGithubCustomHostRepoId {
+    extends CancelDeploymentResponseGitSourceGithubCustomHostRepoId {
   final double value;
-  const CancelDeploymentResponseGitSourceGithubCustomHostRepoIdDouble(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseGitSourceGithubCustomHostRepoIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

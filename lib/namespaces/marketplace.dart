@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class MarketplaceNamespace {
   final ClientConfig _config;
   MarketplaceNamespace(ClientConfig config) : _config = config;
+
   /// Updates an integration installation's status, external identifier, billing plan, or notification. Supply only the
   /// fields you want to change; `status` must use one of the listed installation states, and sending `null` for
   /// `notification` clears it.
@@ -469,9 +470,12 @@ class MarketplaceNamespace {
       createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems(
           {required String integrationConfigurationId,
           required String resourceId,
-          required List<CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem> items,
+          required List<
+                  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem>
+              items,
           RequestOptions? requestOptions}) async {
-    return marketplace_methods.createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems(
+    return marketplace_methods
+        .createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems(
       _config,
       integrationConfigurationId: integrationConfigurationId,
       resourceId: resourceId,
@@ -492,13 +496,15 @@ class MarketplaceNamespace {
           required String slug,
           required String origin,
           String? name,
-          UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory? category,
+          UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory?
+              category,
           String? description,
           bool? isArchived,
           double? createdAt,
           double? updatedAt,
           RequestOptions? requestOptions}) async {
-    return marketplace_methods.updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
+    return marketplace_methods
+        .updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
       _config,
       integrationConfigurationId: integrationConfigurationId,
       resourceId: resourceId,
@@ -525,7 +531,8 @@ class MarketplaceNamespace {
           required String resourceId,
           required String itemId,
           RequestOptions? requestOptions}) async {
-    return marketplace_methods.deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
+    return marketplace_methods
+        .deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
       _config,
       integrationConfigurationId: integrationConfigurationId,
       resourceId: resourceId,
@@ -545,7 +552,8 @@ class MarketplaceNamespace {
           {required String integrationConfigurationId,
           required String resourceId,
           RequestOptions? requestOptions}) async {
-    return marketplace_methods.headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
+    return marketplace_methods
+        .headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
       _config,
       integrationConfigurationId: integrationConfigurationId,
       resourceId: resourceId,
@@ -564,7 +572,8 @@ class MarketplaceNamespace {
           {required String integrationConfigurationId,
           required String resourceId,
           RequestOptions? requestOptions}) async {
-    return marketplace_methods.getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
+    return marketplace_methods
+        .getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
       _config,
       integrationConfigurationId: integrationConfigurationId,
       resourceId: resourceId,
@@ -584,7 +593,8 @@ class MarketplaceNamespace {
           required String resourceId,
           required Map<String, dynamic> data,
           RequestOptions? requestOptions}) async {
-    return marketplace_methods.replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
+    return marketplace_methods
+        .replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
       _config,
       integrationConfigurationId: integrationConfigurationId,
       resourceId: resourceId,
@@ -592,5 +602,4 @@ class MarketplaceNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

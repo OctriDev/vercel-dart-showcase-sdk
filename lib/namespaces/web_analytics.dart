@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class WebAnalyticsNamespace {
   final ClientConfig _config;
   WebAnalyticsNamespace(ClientConfig config) : _config = config;
+
   /// Aggregates page views for a project within a requested date range. Use `by` to group results by up to two
   /// dimensions and `filter` to restrict the data; `since` and `until` define the inclusive range. The optional `limit`
   /// controls the number of distinct results, with remaining results grouped as “Others.”
@@ -117,5 +118,4 @@ class WebAnalyticsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

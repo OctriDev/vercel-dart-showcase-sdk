@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/checks.dart' as checks_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -75,7 +76,8 @@ void main() {
         status: UpdateCheckRequestBodyStatus.fromJson('running'),
         conclusion: UpdateCheckRequestBodyConclusion.fromJson('canceled'),
         detailsUrl: 'https://example.com/check/run/1234abc',
-        output: UpdateCheckRequestBodyOutput.fromJson((example.argument('output') as Map).cast<String, dynamic>()),
+        output: UpdateCheckRequestBodyOutput.fromJson(
+            (example.argument('output') as Map).cast<String, dynamic>()),
         externalId: '1234abc',
       );
       example.expectAnswer(actual);

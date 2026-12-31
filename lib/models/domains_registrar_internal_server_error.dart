@@ -8,12 +8,15 @@ part of 'domains_registrar.dart';
 class InternalServerError implements SdkJsonModel {
   /// Required enumerated value serialized in the `status` wire field.
   final InternalServerErrorStatus status;
+
   /// Required enumerated value serialized in the `code` wire field.
   final InternalServerErrorCode code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const InternalServerError({required this.status, required this.code, required this.message});
+  const InternalServerError(
+      {required this.status, required this.code, required this.message});
 
   InternalServerError Function({
     InternalServerErrorStatus status,
@@ -25,28 +28,43 @@ class InternalServerError implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => InternalServerError(
-    status: identical(status, sdkOmittedValue) ? this.status : status as InternalServerErrorStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as InternalServerErrorCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      InternalServerError(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as InternalServerErrorStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as InternalServerErrorCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory InternalServerError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(InternalServerError(
-    status: sdkRequired<InternalServerErrorStatus>(
-      json['status'] != null ? InternalServerErrorStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<InternalServerErrorCode>(
-      json['code'] != null ? InternalServerErrorCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory InternalServerError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          InternalServerError(
+            status: sdkRequired<InternalServerErrorStatus>(
+              json['status'] != null
+                  ? InternalServerErrorStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<InternalServerErrorCode>(
+              json['code'] != null
+                  ? InternalServerErrorCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

@@ -76,11 +76,11 @@ Future<AggregatePageviewsResponse> aggregatePageviews(ClientConfig config,
             'slug': slug
           },
           operationId: 'aggregatePageviews',
-          fromJsonRaw: (value) => AggregatePageviewsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AggregatePageviewsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Aggregates custom events for a project within a requested date range. Use `by` to group results by up to two
 /// dimensions and `filter` to restrict the data; `since` and `until` define the inclusive range. The optional `limit`
@@ -152,11 +152,11 @@ Future<AggregateEventsResponse> aggregateEvents(ClientConfig config,
             'slug': slug
           },
           operationId: 'aggregateEvents',
-          fromJsonRaw: (value) => AggregateEventsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AggregateEventsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Counts page views for a project since Web Analytics was enabled; the count covers production data only. Use `since`
 /// and `until` to select a date range, and `filter` to restrict results by supported dimensions. The date bounds accept
@@ -208,11 +208,11 @@ Future<CountPageviewsResponse> countPageviews(ClientConfig config,
             'slug': slug
           },
           operationId: 'countPageviews',
-          fromJsonRaw: (value) => CountPageviewsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CountPageviewsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Counts custom events for a project since Web Analytics was enabled; the count covers production data only. Use
 /// `since` and `until` to select a date range, and `filter` to restrict results by supported dimensions, including
@@ -264,7 +264,8 @@ Future<CountEventsResponse> countEvents(ClientConfig config,
             'slug': slug
           },
           operationId: 'countEvents',
-          fromJsonRaw: (value) => CountEventsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CountEventsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

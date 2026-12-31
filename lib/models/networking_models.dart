@@ -13,18 +13,23 @@ class NetworkHostedZones implements SdkJsonModel {
 
   NetworkHostedZones Function({double count}) get copyWith => _copyWith;
 
-  NetworkHostedZones _copyWith({Object? count = sdkOmittedValue}) => NetworkHostedZones(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-  );
+  NetworkHostedZones _copyWith({Object? count = sdkOmittedValue}) =>
+      NetworkHostedZones(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+      );
 
-  factory NetworkHostedZones.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(NetworkHostedZones(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-  ), json);
+  factory NetworkHostedZones.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          NetworkHostedZones(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-  };
+        'count': count,
+      };
 }
 
 /// Metadata about any AWS Route53 Hosted Zones associated with the Network.
@@ -36,78 +41,105 @@ class NetworkPeeringConnections implements SdkJsonModel {
 
   NetworkPeeringConnections Function({double count}) get copyWith => _copyWith;
 
-  NetworkPeeringConnections _copyWith({Object? count = sdkOmittedValue}) => NetworkPeeringConnections(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-  );
+  NetworkPeeringConnections _copyWith({Object? count = sdkOmittedValue}) =>
+      NetworkPeeringConnections(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+      );
 
-  factory NetworkPeeringConnections.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(NetworkPeeringConnections(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-  ), json);
+  factory NetworkPeeringConnections.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          NetworkPeeringConnections(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-  };
+        'count': count,
+      };
 }
 
 /// Metadata about any projects associated with the Network.
 class NetworkProjects implements SdkJsonModel {
   /// Required `number` value serialized in the `count` wire field.
   final double count;
+
   /// Required array value serialized in the `ids` wire field.
   final List<String> ids;
 
   const NetworkProjects({required this.count, required this.ids});
 
-  NetworkProjects Function({double count, List<String> ids}) get copyWith => _copyWith;
+  NetworkProjects Function({double count, List<String> ids}) get copyWith =>
+      _copyWith;
 
-  NetworkProjects _copyWith({Object? count = sdkOmittedValue, Object? ids = sdkOmittedValue}) => NetworkProjects(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>,
-  );
+  NetworkProjects _copyWith(
+          {Object? count = sdkOmittedValue, Object? ids = sdkOmittedValue}) =>
+      NetworkProjects(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>,
+      );
 
-  factory NetworkProjects.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(NetworkProjects(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    ids: sdkRequired<List<String>>((json['ids'] as List?)?.map((e) => e as String).toList(), 'ids'),
-  ), json);
+  factory NetworkProjects.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      NetworkProjects(
+        count:
+            sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
+        ids: sdkRequired<List<String>>(
+            (json['ids'] as List?)?.map((e) => e as String).toList(), 'ids'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'ids': ids,
-  };
+        'count': count,
+        'ids': ids,
+      };
 }
 
 /// Typed representation of the `Network` API schema.
 class Network implements SdkJsonModel {
   /// The ID of the AWS Account in which the network exists.
   final String awsAccountId;
+
   /// The IDs of the AWS Availability Zones in which the network exists, if specified during creation.
   final List<String>? awsAvailabilityZoneIds;
+
   /// The AWS Region in which the network exists.
   final String awsRegion;
+
   /// The CIDR range of the Network.
   final String cidr;
+
   /// The date at which the Network was created, represented as a UNIX timestamp since EPOCH.
   final double createdAt;
+
   /// Optional array value serialized in the `egressIpAddresses` wire field.
   final List<String>? egressIpAddresses;
+
   /// Metadata about any AWS Route53 Hosted Zones associated with the Network.
   final NetworkHostedZones? hostedZones;
+
   /// The unique identifier of the Network.
   final String id;
+
   /// The name of the network.
   final String name;
+
   /// Metadata about any AWS Route53 Hosted Zones associated with the Network.
   final NetworkPeeringConnections? peeringConnections;
+
   /// Metadata about any projects associated with the Network.
   final NetworkProjects? projects;
+
   /// The Vercel region in which the Network exists.
   final String? region;
+
   /// The status of the Network.
   final NetworkStatus status;
+
   /// The unique identifier of the Team that owns the Network.
   final String teamId;
+
   /// The ID of the VPC which hosts the network.
   final String? vpcId;
 
@@ -163,76 +195,116 @@ class Network implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? vpcId = sdkOmittedValue,
-  }) => Network(
-    awsAccountId: identical(awsAccountId, sdkOmittedValue) ? this.awsAccountId : awsAccountId as String,
-    awsAvailabilityZoneIds: identical(
-      awsAvailabilityZoneIds,
-      sdkOmittedValue,
-    ) ? this.awsAvailabilityZoneIds : awsAvailabilityZoneIds as List<String>?,
-    awsRegion: identical(awsRegion, sdkOmittedValue) ? this.awsRegion : awsRegion as String,
-    cidr: identical(cidr, sdkOmittedValue) ? this.cidr : cidr as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    egressIpAddresses: identical(
-      egressIpAddresses,
-      sdkOmittedValue,
-    ) ? this.egressIpAddresses : egressIpAddresses as List<String>?,
-    hostedZones: identical(hostedZones, sdkOmittedValue) ? this.hostedZones : hostedZones as NetworkHostedZones?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    peeringConnections: identical(
-      peeringConnections,
-      sdkOmittedValue,
-    ) ? this.peeringConnections : peeringConnections as NetworkPeeringConnections?,
-    projects: identical(projects, sdkOmittedValue) ? this.projects : projects as NetworkProjects?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as NetworkStatus,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    vpcId: identical(vpcId, sdkOmittedValue) ? this.vpcId : vpcId as String?,
-  );
+  }) =>
+      Network(
+        awsAccountId: identical(awsAccountId, sdkOmittedValue)
+            ? this.awsAccountId
+            : awsAccountId as String,
+        awsAvailabilityZoneIds: identical(
+          awsAvailabilityZoneIds,
+          sdkOmittedValue,
+        )
+            ? this.awsAvailabilityZoneIds
+            : awsAvailabilityZoneIds as List<String>?,
+        awsRegion: identical(awsRegion, sdkOmittedValue)
+            ? this.awsRegion
+            : awsRegion as String,
+        cidr: identical(cidr, sdkOmittedValue) ? this.cidr : cidr as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        egressIpAddresses: identical(
+          egressIpAddresses,
+          sdkOmittedValue,
+        )
+            ? this.egressIpAddresses
+            : egressIpAddresses as List<String>?,
+        hostedZones: identical(hostedZones, sdkOmittedValue)
+            ? this.hostedZones
+            : hostedZones as NetworkHostedZones?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        peeringConnections: identical(
+          peeringConnections,
+          sdkOmittedValue,
+        )
+            ? this.peeringConnections
+            : peeringConnections as NetworkPeeringConnections?,
+        projects: identical(projects, sdkOmittedValue)
+            ? this.projects
+            : projects as NetworkProjects?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as String?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as NetworkStatus,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        vpcId:
+            identical(vpcId, sdkOmittedValue) ? this.vpcId : vpcId as String?,
+      );
 
-  factory Network.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Network(
-    awsAccountId: sdkRequired<String>(json['awsAccountId'] as String?, 'awsAccountId'),
-    awsAvailabilityZoneIds: (json['awsAvailabilityZoneIds'] as List?)?.map((e) => e as String).toList(),
-    awsRegion: sdkRequired<String>(json['awsRegion'] as String?, 'awsRegion'),
-    cidr: sdkRequired<String>(json['cidr'] as String?, 'cidr'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    egressIpAddresses: (json['egressIpAddresses'] as List?)?.map((e) => e as String).toList(),
-    hostedZones: json['hostedZones'] != null ? NetworkHostedZones.fromJson(
-      json['hostedZones'] as Map<String, dynamic>
-    ) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    peeringConnections: json['peeringConnections'] != null ? NetworkPeeringConnections.fromJson(
-      json['peeringConnections'] as Map<String, dynamic>
-    ) : null,
-    projects: json['projects'] != null ? NetworkProjects.fromJson(json['projects'] as Map<String, dynamic>) : null,
-    region: json['region'] as String?,
-    status: sdkRequired<NetworkStatus>(
-      json['status'] != null ? NetworkStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    vpcId: json['vpcId'] as String?,
-  ), json);
+  factory Network.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Network(
+        awsAccountId: sdkRequired<String>(
+            json['awsAccountId'] as String?, 'awsAccountId'),
+        awsAvailabilityZoneIds: (json['awsAvailabilityZoneIds'] as List?)
+            ?.map((e) => e as String)
+            .toList(),
+        awsRegion:
+            sdkRequired<String>(json['awsRegion'] as String?, 'awsRegion'),
+        cidr: sdkRequired<String>(json['cidr'] as String?, 'cidr'),
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        egressIpAddresses: (json['egressIpAddresses'] as List?)
+            ?.map((e) => e as String)
+            .toList(),
+        hostedZones: json['hostedZones'] != null
+            ? NetworkHostedZones.fromJson(
+                json['hostedZones'] as Map<String, dynamic>)
+            : null,
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        name: sdkRequired<String>(json['name'] as String?, 'name'),
+        peeringConnections: json['peeringConnections'] != null
+            ? NetworkPeeringConnections.fromJson(
+                json['peeringConnections'] as Map<String, dynamic>)
+            : null,
+        projects: json['projects'] != null
+            ? NetworkProjects.fromJson(json['projects'] as Map<String, dynamic>)
+            : null,
+        region: json['region'] as String?,
+        status: sdkRequired<NetworkStatus>(
+          json['status'] != null
+              ? NetworkStatus.fromJson(json['status'] as String)
+              : null,
+          'status',
+        ),
+        teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+        vpcId: json['vpcId'] as String?,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'awsAccountId': awsAccountId,
-    if (awsAvailabilityZoneIds case final value?) 'awsAvailabilityZoneIds': value,
-    'awsRegion': awsRegion,
-    'cidr': cidr,
-    'createdAt': createdAt,
-    if (egressIpAddresses case final value?) 'egressIpAddresses': value,
-    if (hostedZones case final value?) 'hostedZones': value.toJson(),
-    'id': id,
-    'name': name,
-    if (peeringConnections case final value?) 'peeringConnections': value.toJson(),
-    if (projects case final value?) 'projects': value.toJson(),
-    if (region case final value?) 'region': value,
-    'status': status.toJson(),
-    'teamId': teamId,
-    if (vpcId case final value?) 'vpcId': value,
-  };
+        'awsAccountId': awsAccountId,
+        if (awsAvailabilityZoneIds case final value?)
+          'awsAvailabilityZoneIds': value,
+        'awsRegion': awsRegion,
+        'cidr': cidr,
+        'createdAt': createdAt,
+        if (egressIpAddresses case final value?) 'egressIpAddresses': value,
+        if (hostedZones case final value?) 'hostedZones': value.toJson(),
+        'id': id,
+        'name': name,
+        if (peeringConnections case final value?)
+          'peeringConnections': value.toJson(),
+        if (projects case final value?) 'projects': value.toJson(),
+        if (region case final value?) 'region': value,
+        'status': status.toJson(),
+        'teamId': teamId,
+        if (vpcId case final value?) 'vpcId': value,
+      };
 }
 
 /// A PrivateLink endpoint, which connects a project to an AWS VPC endpoint service in a single region so that traffic
@@ -241,33 +313,45 @@ class PrivateLinkEndpoint implements SdkJsonModel {
   /// The regional DNS names assigned to the endpoint by AWS. Use these to reach the service when private DNS is not
   /// enabled.
   final List<String>? awsDnsEntries;
+
   /// The AWS VPC endpoint service the endpoint connects to.
   final String awsServiceName;
+
   /// Timestamp in milliseconds since the UNIX epoch for when the endpoint was created.
   final double createdAt;
+
   /// The unique identifier of the PrivateLink endpoint.
   final String endpointId;
+
   /// The name of the PrivateLink endpoint, shown in the Vercel dashboard.
   final String name;
+
   /// The private DNS names of the endpoint service, populated when private DNS is enabled for the endpoint.
   final List<String>? privateDnsNames;
+
   /// The identifier of the project the PrivateLink endpoint belongs to.
   final String projectId;
+
   /// The current state of the endpoint. - `creating`: the endpoint is being created. - `pending-acceptance`: waiting
   /// for the endpoint service owner to accept the connection. Only occurs for services that require manual acceptance. -
   /// `provisioning`: the connection was accepted and AWS is finishing setup. - `available`: the endpoint is fully
   /// provisioned and ready to use. - `rejected`: the endpoint service owner rejected the connection. - `failed`: the
   /// endpoint could not be provisioned. - `deleting`: the endpoint is being deleted.
   final PrivateLinkEndpointStatus status;
+
   /// A human-readable explanation of why the endpoint could not be provisioned. Only set when `status` is `failed`, and
   /// absent for every other status including `rejected`, since AWS does not report a rejection reason.
   final String? statusMessage;
+
   /// The identifier of the team that owns the PrivateLink endpoint.
   final String teamId;
+
   /// Timestamp in milliseconds since the UNIX epoch for when the endpoint was last updated.
   final double updatedAt;
+
   /// The Vercel region the endpoint is provisioned in.
   final String vercelRegion;
+
   /// The identifier of the underlying AWS VPC endpoint. Absent until AWS has created the endpoint.
   final String? vpcEndpointId;
 
@@ -317,58 +401,97 @@ class PrivateLinkEndpoint implements SdkJsonModel {
     Object? updatedAt = sdkOmittedValue,
     Object? vercelRegion = sdkOmittedValue,
     Object? vpcEndpointId = sdkOmittedValue,
-  }) => PrivateLinkEndpoint(
-    awsDnsEntries: identical(awsDnsEntries, sdkOmittedValue) ? this.awsDnsEntries : awsDnsEntries as List<String>?,
-    awsServiceName: identical(awsServiceName, sdkOmittedValue) ? this.awsServiceName : awsServiceName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    endpointId: identical(endpointId, sdkOmittedValue) ? this.endpointId : endpointId as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    privateDnsNames: identical(
-      privateDnsNames,
-      sdkOmittedValue,
-    ) ? this.privateDnsNames : privateDnsNames as List<String>?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as PrivateLinkEndpointStatus,
-    statusMessage: identical(statusMessage, sdkOmittedValue) ? this.statusMessage : statusMessage as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    vercelRegion: identical(vercelRegion, sdkOmittedValue) ? this.vercelRegion : vercelRegion as String,
-    vpcEndpointId: identical(vpcEndpointId, sdkOmittedValue) ? this.vpcEndpointId : vpcEndpointId as String?,
-  );
+  }) =>
+      PrivateLinkEndpoint(
+        awsDnsEntries: identical(awsDnsEntries, sdkOmittedValue)
+            ? this.awsDnsEntries
+            : awsDnsEntries as List<String>?,
+        awsServiceName: identical(awsServiceName, sdkOmittedValue)
+            ? this.awsServiceName
+            : awsServiceName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        endpointId: identical(endpointId, sdkOmittedValue)
+            ? this.endpointId
+            : endpointId as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        privateDnsNames: identical(
+          privateDnsNames,
+          sdkOmittedValue,
+        )
+            ? this.privateDnsNames
+            : privateDnsNames as List<String>?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as PrivateLinkEndpointStatus,
+        statusMessage: identical(statusMessage, sdkOmittedValue)
+            ? this.statusMessage
+            : statusMessage as String?,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        vercelRegion: identical(vercelRegion, sdkOmittedValue)
+            ? this.vercelRegion
+            : vercelRegion as String,
+        vpcEndpointId: identical(vpcEndpointId, sdkOmittedValue)
+            ? this.vpcEndpointId
+            : vpcEndpointId as String?,
+      );
 
-  factory PrivateLinkEndpoint.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(PrivateLinkEndpoint(
-    awsDnsEntries: (json['awsDnsEntries'] as List?)?.map((e) => e as String).toList(),
-    awsServiceName: sdkRequired<String>(json['awsServiceName'] as String?, 'awsServiceName'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    endpointId: sdkRequired<String>(json['endpointId'] as String?, 'endpointId'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    privateDnsNames: (json['privateDnsNames'] as List?)?.map((e) => e as String).toList(),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    status: sdkRequired<PrivateLinkEndpointStatus>(
-      json['status'] != null ? PrivateLinkEndpointStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    statusMessage: json['statusMessage'] as String?,
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    vercelRegion: sdkRequired<String>(json['vercelRegion'] as String?, 'vercelRegion'),
-    vpcEndpointId: json['vpcEndpointId'] as String?,
-  ), json);
+  factory PrivateLinkEndpoint.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PrivateLinkEndpoint(
+            awsDnsEntries: (json['awsDnsEntries'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            awsServiceName: sdkRequired<String>(
+                json['awsServiceName'] as String?, 'awsServiceName'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            endpointId: sdkRequired<String>(
+                json['endpointId'] as String?, 'endpointId'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            privateDnsNames: (json['privateDnsNames'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            status: sdkRequired<PrivateLinkEndpointStatus>(
+              json['status'] != null
+                  ? PrivateLinkEndpointStatus.fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            statusMessage: json['statusMessage'] as String?,
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            vercelRegion: sdkRequired<String>(
+                json['vercelRegion'] as String?, 'vercelRegion'),
+            vpcEndpointId: json['vpcEndpointId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (awsDnsEntries case final value?) 'awsDnsEntries': value,
-    'awsServiceName': awsServiceName,
-    'createdAt': createdAt,
-    'endpointId': endpointId,
-    'name': name,
-    if (privateDnsNames case final value?) 'privateDnsNames': value,
-    'projectId': projectId,
-    'status': status.toJson(),
-    if (statusMessage case final value?) 'statusMessage': value,
-    'teamId': teamId,
-    'updatedAt': updatedAt,
-    'vercelRegion': vercelRegion,
-    if (vpcEndpointId case final value?) 'vpcEndpointId': value,
-  };
+        if (awsDnsEntries case final value?) 'awsDnsEntries': value,
+        'awsServiceName': awsServiceName,
+        'createdAt': createdAt,
+        'endpointId': endpointId,
+        'name': name,
+        if (privateDnsNames case final value?) 'privateDnsNames': value,
+        'projectId': projectId,
+        'status': status.toJson(),
+        if (statusMessage case final value?) 'statusMessage': value,
+        'teamId': teamId,
+        'updatedAt': updatedAt,
+        'vercelRegion': vercelRegion,
+        if (vpcEndpointId case final value?) 'vpcEndpointId': value,
+      };
 }

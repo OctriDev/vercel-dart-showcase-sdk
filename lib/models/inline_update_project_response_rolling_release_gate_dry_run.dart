@@ -6,110 +6,123 @@ part of 'inline.dart';
 // Inline operation models
 /// When true, a tripped gate is only reported — {@link action} is not taken.
 final class UpdateProjectResponseRollingReleaseGateDryRun {
-
   final bool value;
 
   const UpdateProjectResponseRollingReleaseGateDryRun._(this.value);
 
   factory UpdateProjectResponseRollingReleaseGateDryRun.fromJson(bool value) =>
-    UpdateProjectResponseRollingReleaseGateDryRun._(value);
+      UpdateProjectResponseRollingReleaseGateDryRun._(value);
 
   static const false_ = UpdateProjectResponseRollingReleaseGateDryRun._(false);
   static const true_ = UpdateProjectResponseRollingReleaseGateDryRun._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseRollingReleaseGateDryRun && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseRollingReleaseGateDryRun &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether automated gating is enabled for this project's rollouts.
 final class UpdateProjectResponseRollingReleaseGateEnabled {
-
   final bool value;
 
   const UpdateProjectResponseRollingReleaseGateEnabled._(this.value);
 
   factory UpdateProjectResponseRollingReleaseGateEnabled.fromJson(bool value) =>
-    UpdateProjectResponseRollingReleaseGateEnabled._(value);
+      UpdateProjectResponseRollingReleaseGateEnabled._(value);
 
   static const false_ = UpdateProjectResponseRollingReleaseGateEnabled._(false);
   static const true_ = UpdateProjectResponseRollingReleaseGateEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseRollingReleaseGateEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseRollingReleaseGateEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to linearly shift traffic over the duration of this stage
 final class UpdateProjectResponseRollingReleaseStagesItemLinearShift {
-
   final bool value;
 
   const UpdateProjectResponseRollingReleaseStagesItemLinearShift._(this.value);
 
-  factory UpdateProjectResponseRollingReleaseStagesItemLinearShift.fromJson(bool value) =>
-    UpdateProjectResponseRollingReleaseStagesItemLinearShift._(value);
+  factory UpdateProjectResponseRollingReleaseStagesItemLinearShift.fromJson(
+          bool value) =>
+      UpdateProjectResponseRollingReleaseStagesItemLinearShift._(value);
 
-  static const false_ = UpdateProjectResponseRollingReleaseStagesItemLinearShift._(false);
-  static const true_ = UpdateProjectResponseRollingReleaseStagesItemLinearShift._(true);
+  static const false_ =
+      UpdateProjectResponseRollingReleaseStagesItemLinearShift._(false);
+  static const true_ =
+      UpdateProjectResponseRollingReleaseStagesItemLinearShift._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseRollingReleaseStagesItemLinearShift && other.value == value;
+      other is UpdateProjectResponseRollingReleaseStagesItemLinearShift &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not this stage requires manual approval to proceed
 final class UpdateProjectResponseRollingReleaseStagesItemRequireApproval {
-
   final bool value;
 
-  const UpdateProjectResponseRollingReleaseStagesItemRequireApproval._(this.value);
+  const UpdateProjectResponseRollingReleaseStagesItemRequireApproval._(
+      this.value);
 
-  factory UpdateProjectResponseRollingReleaseStagesItemRequireApproval.fromJson(bool value) =>
-    UpdateProjectResponseRollingReleaseStagesItemRequireApproval._(value);
+  factory UpdateProjectResponseRollingReleaseStagesItemRequireApproval.fromJson(
+          bool value) =>
+      UpdateProjectResponseRollingReleaseStagesItemRequireApproval._(value);
 
-  static const false_ = UpdateProjectResponseRollingReleaseStagesItemRequireApproval._(false);
-  static const true_ = UpdateProjectResponseRollingReleaseStagesItemRequireApproval._(true);
+  static const false_ =
+      UpdateProjectResponseRollingReleaseStagesItemRequireApproval._(false);
+  static const true_ =
+      UpdateProjectResponseRollingReleaseStagesItemRequireApproval._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseRollingReleaseStagesItemRequireApproval && other.value == value;
+      other is UpdateProjectResponseRollingReleaseStagesItemRequireApproval &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseSandboxFailoverRegionsItem {
-
   final String value;
 
   const UpdateProjectResponseSandboxFailoverRegionsItem._(this.value);
 
-  factory UpdateProjectResponseSandboxFailoverRegionsItem.fromJson(String value) =>
-    UpdateProjectResponseSandboxFailoverRegionsItem._(value);
+  factory UpdateProjectResponseSandboxFailoverRegionsItem.fromJson(
+          String value) =>
+      UpdateProjectResponseSandboxFailoverRegionsItem._(value);
 
   static const arn1 = UpdateProjectResponseSandboxFailoverRegionsItem._('arn1');
   static const bom1 = UpdateProjectResponseSandboxFailoverRegionsItem._('bom1');
@@ -133,22 +146,25 @@ final class UpdateProjectResponseSandboxFailoverRegionsItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseSandboxFailoverRegionsItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseSandboxFailoverRegionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseSandboxRegion {
-
   final String value;
 
   const UpdateProjectResponseSandboxRegion._(this.value);
 
-  factory UpdateProjectResponseSandboxRegion.fromJson(String value) => UpdateProjectResponseSandboxRegion._(value);
+  factory UpdateProjectResponseSandboxRegion.fromJson(String value) =>
+      UpdateProjectResponseSandboxRegion._(value);
 
   static const arn1 = UpdateProjectResponseSandboxRegion._('arn1');
   static const bom1 = UpdateProjectResponseSandboxRegion._('bom1');
@@ -172,147 +188,164 @@ final class UpdateProjectResponseSandboxRegion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponseSandboxRegion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseSandboxRegion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseSecurityAttackModeEnabled {
-
   final bool value;
 
   const UpdateProjectResponseSecurityAttackModeEnabled._(this.value);
 
   factory UpdateProjectResponseSecurityAttackModeEnabled.fromJson(bool value) =>
-    UpdateProjectResponseSecurityAttackModeEnabled._(value);
+      UpdateProjectResponseSecurityAttackModeEnabled._(value);
 
   static const false_ = UpdateProjectResponseSecurityAttackModeEnabled._(false);
   static const true_ = UpdateProjectResponseSecurityAttackModeEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseSecurityAttackModeEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseSecurityAttackModeEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseSecurityBotIdEnabled {
-
   final bool value;
 
   const UpdateProjectResponseSecurityBotIdEnabled._(this.value);
 
   factory UpdateProjectResponseSecurityBotIdEnabled.fromJson(bool value) =>
-    UpdateProjectResponseSecurityBotIdEnabled._(value);
+      UpdateProjectResponseSecurityBotIdEnabled._(value);
 
   static const false_ = UpdateProjectResponseSecurityBotIdEnabled._(false);
   static const true_ = UpdateProjectResponseSecurityBotIdEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseSecurityBotIdEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseSecurityBotIdEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseSecurityFirewallEnabled {
-
   final bool value;
 
   const UpdateProjectResponseSecurityFirewallEnabled._(this.value);
 
   factory UpdateProjectResponseSecurityFirewallEnabled.fromJson(bool value) =>
-    UpdateProjectResponseSecurityFirewallEnabled._(value);
+      UpdateProjectResponseSecurityFirewallEnabled._(value);
 
   static const false_ = UpdateProjectResponseSecurityFirewallEnabled._(false);
   static const true_ = UpdateProjectResponseSecurityFirewallEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseSecurityFirewallEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseSecurityFirewallEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseSecurityFirewallSeawallEnabled {
-
   final bool value;
 
   const UpdateProjectResponseSecurityFirewallSeawallEnabled._(this.value);
 
-  factory UpdateProjectResponseSecurityFirewallSeawallEnabled.fromJson(bool value) =>
-    UpdateProjectResponseSecurityFirewallSeawallEnabled._(value);
+  factory UpdateProjectResponseSecurityFirewallSeawallEnabled.fromJson(
+          bool value) =>
+      UpdateProjectResponseSecurityFirewallSeawallEnabled._(value);
 
-  static const false_ = UpdateProjectResponseSecurityFirewallSeawallEnabled._(false);
-  static const true_ = UpdateProjectResponseSecurityFirewallSeawallEnabled._(true);
+  static const false_ =
+      UpdateProjectResponseSecurityFirewallSeawallEnabled._(false);
+  static const true_ =
+      UpdateProjectResponseSecurityFirewallSeawallEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseSecurityFirewallSeawallEnabled && other.value == value;
+      other is UpdateProjectResponseSecurityFirewallSeawallEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseSecurityJa3Enabled {
-
   final bool value;
 
   const UpdateProjectResponseSecurityJa3Enabled._(this.value);
 
   factory UpdateProjectResponseSecurityJa3Enabled.fromJson(bool value) =>
-    UpdateProjectResponseSecurityJa3Enabled._(value);
+      UpdateProjectResponseSecurityJa3Enabled._(value);
 
   static const false_ = UpdateProjectResponseSecurityJa3Enabled._(false);
   static const true_ = UpdateProjectResponseSecurityJa3Enabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponseSecurityJa3Enabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseSecurityJa3Enabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseSecurityJa4Enabled {
-
   final bool value;
 
   const UpdateProjectResponseSecurityJa4Enabled._(this.value);
 
   factory UpdateProjectResponseSecurityJa4Enabled.fromJson(bool value) =>
-    UpdateProjectResponseSecurityJa4Enabled._(value);
+      UpdateProjectResponseSecurityJa4Enabled._(value);
 
   static const false_ = UpdateProjectResponseSecurityJa4Enabled._(false);
   static const true_ = UpdateProjectResponseSecurityJa4Enabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponseSecurityJa4Enabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseSecurityJa4Enabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

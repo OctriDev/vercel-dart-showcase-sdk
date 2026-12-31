@@ -4,7 +4,8 @@
 part of 'deployments_update.dart';
 
 // deployments_update domain models
-class UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem implements SdkJsonModel {
+class UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem
+    implements SdkJsonModel {
   final String name;
   final String value;
 
@@ -13,75 +14,101 @@ class UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem
     required this.value,
   });
 
-  UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem Function({
+  UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem
+      Function({
     String name,
     String value,
   }) get copyWith => _copyWith;
 
-  UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem _copyWith({
+  UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem
+      _copyWith({
     Object? name = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem(
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'value': value,
-  };
+        'name': name,
+        'value': value,
+      };
 }
 
-class UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets implements SdkJsonModel {
+class UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets
+    implements SdkJsonModel {
   final String kind;
-  final List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem> secrets;
+  final List<
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem>
+      secrets;
 
-  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets({required this.kind, required this.secrets});
+  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets(
+      {required this.kind, required this.secrets});
 
   UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets Function({
     String kind,
-    List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem> secrets,
+    List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem>
+        secrets,
   }) get copyWith => _copyWith;
 
   UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets _copyWith({
     Object? kind = sdkOmittedValue,
     Object? secrets = sdkOmittedValue,
-  }) => UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets(
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    secrets: identical(
-      secrets,
-      sdkOmittedValue,
-    ) ? this.secrets : secrets as List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem>,
-  );
+  }) =>
+      UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets(
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        secrets: identical(
+          secrets,
+          sdkOmittedValue,
+        )
+            ? this.secrets
+            : secrets as List<
+                UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem>,
+      );
 
-  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets(
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    secrets: sdkRequired<List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem>>(
-      (json['secrets'] as List?)?.map(
-        (e) => UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'secrets',
-    ),
-  ), json);
+  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets(
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            secrets: sdkRequired<
+                List<
+                    UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem>>(
+              (json['secrets'] as List?)
+                  ?.map((e) =>
+                      UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'secrets',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind,
-    'secrets': secrets.map((item) => item.toJson()).toList(),
-  };
+        'kind': kind,
+        'secrets': secrets.map((item) => item.toJson()).toList(),
+      };
 }
 
-class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen implements SdkJsonModel {
+class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen
+    implements SdkJsonModel {
   /// Applies only when the token is minted for one of these roles.
   final List<String>? role;
+
   /// Applies only when the token is minted for one of these environments: `production`, `preview`, `development`, or a
   /// custom environment slug. A custom environment also matches `preview`.
   final List<String>? environment;
@@ -91,96 +118,135 @@ class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRul
     this.environment,
   });
 
-  UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen Function({
+  UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen
+      Function({
     List<String>? role,
     List<String>? environment,
   }) get copyWith => _copyWith;
 
-  UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen _copyWith({
+  UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen
+      _copyWith({
     Object? role = sdkOmittedValue,
     Object? environment = sdkOmittedValue,
-  }) => UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen(
-    role: identical(role, sdkOmittedValue) ? this.role : role as List<String>?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as List<String>?,
-  );
+  }) =>
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen(
+            role: identical(role, sdkOmittedValue)
+                ? this.role
+                : role as List<String>?,
+            environment: identical(environment, sdkOmittedValue)
+                ? this.environment
+                : environment as List<String>?,
+          );
 
-  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen(
-    role: (json['role'] as List?)?.map((e) => e as String).toList(),
-    environment: (json['environment'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen(
+            role: (json['role'] as List?)?.map((e) => e as String).toList(),
+            environment: (json['environment'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (role case final value?) 'role': value,
-    if (environment case final value?) 'environment': value,
-  };
+        if (role case final value?) 'role': value,
+        if (environment case final value?) 'environment': value,
+      };
 }
 
-class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem implements SdkJsonModel {
-  final UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen? when;
+class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem
+    implements SdkJsonModel {
+  final UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen?
+      when;
+
   /// Claims to set (string, number, boolean, or array of strings), shallow-merged over earlier rules and over the
   /// default claims. `null` removes a claim. Reserved claims cannot be set; `aud` and `sub` can be overridden with a
   /// string but not removed.
-  final Map<String, UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue?> claims;
+  final Map<String,
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue?>
+      claims;
 
   const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem({
     this.when,
     required this.claims,
   });
 
-  UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem Function({
-    UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen? when,
-    Map<String, UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue?> claims,
+  UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem
+      Function({
+    UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen?
+        when,
+    Map<String,
+            UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue?>
+        claims,
   }) get copyWith => _copyWith;
 
-  UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem _copyWith({
+  UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem
+      _copyWith({
     Object? when = sdkOmittedValue,
     Object? claims = sdkOmittedValue,
-  }) => UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem(
-    when: identical(
-      when,
-      sdkOmittedValue,
-    ) ? this.when : when as UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen?,
-    claims: identical(
-      claims,
-      sdkOmittedValue,
-    )
-      ? this.claims
-      : claims as Map<String, UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue?>,
-  );
+  }) =>
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem(
+            when: identical(
+              when,
+              sdkOmittedValue,
+            )
+                ? this.when
+                : when
+                    as UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen?,
+            claims: identical(
+              claims,
+              sdkOmittedValue,
+            )
+                ? this.claims
+                : claims as Map<String,
+                    UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue?>,
+          );
 
-  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem(
-    when: json['when'] != null
-      ? UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen.fromJson(json['when'] as Map<String, dynamic>)
-      : null,
-    claims: sdkRequired<Map<String, UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue?>>(
-      json['claims'] == null ? null : Map<String, dynamic>.from(json['claims'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          value == null
-            ? null
-            : UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue.fromJson(value),
-        )
-      ),
-      'claims',
-    ),
-  ), json);
+  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem(
+            when: json['when'] != null
+                ? UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemWhen
+                    .fromJson(json['when'] as Map<String, dynamic>)
+                : null,
+            claims: sdkRequired<
+                Map<String,
+                    UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue?>>(
+              json['claims'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['claims'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            value == null
+                                ? null
+                                : UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue
+                                    .fromJson(value),
+                          )),
+              'claims',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (when case final value?) 'when': value.toJson(),
-    'claims': claims.map((key, value) => MapEntry(key, value?.toJson())),
-  };
+        if (when case final value?) 'when': value.toJson(),
+        'claims': claims.map((key, value) => MapEntry(key, value?.toJson())),
+      };
 }
 
 /// Claim rules applied after the resource’s own rules when this deployment mints a resource token. Reserved claims
 /// cannot be set.
-class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules implements SdkJsonModel {
+class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules
+    implements SdkJsonModel {
   final String kind;
+
   /// Ordered rules resolved at mint time. Later rules win and shallow-merge over earlier ones.
-  final List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem> claimRules;
+  final List<
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem>
+      claimRules;
 
   const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules({
     required this.kind,
@@ -189,133 +255,167 @@ class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules impleme
 
   UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules Function({
     String kind,
-    List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem> claimRules,
+    List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem>
+        claimRules,
   }) get copyWith => _copyWith;
 
   UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules _copyWith({
     Object? kind = sdkOmittedValue,
     Object? claimRules = sdkOmittedValue,
-  }) => UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules(
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    claimRules: identical(
-      claimRules,
-      sdkOmittedValue,
-    )
-      ? this.claimRules
-      : claimRules as List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem>,
-  );
+  }) =>
+      UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules(
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        claimRules: identical(
+          claimRules,
+          sdkOmittedValue,
+        )
+            ? this.claimRules
+            : claimRules as List<
+                UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem>,
+      );
 
-  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules(
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    claimRules: sdkRequired<List<UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem>>(
-      (json['claimRules'] as List?)?.map(
-        (e) => UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'claimRules',
-    ),
-  ), json);
+  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules(
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            claimRules: sdkRequired<
+                List<
+                    UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem>>(
+              (json['claimRules'] as List?)
+                  ?.map((e) =>
+                      UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'claimRules',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind,
-    'claimRules': claimRules.map((item) => item.toJson()).toList(),
-  };
+        'kind': kind,
+        'claimRules': claimRules.map((item) => item.toJson()).toList(),
+      };
 }
 
-sealed class UpdateIntegrationDeploymentActionRequestOutcomesItem extends SdkUnion {
+sealed class UpdateIntegrationDeploymentActionRequestOutcomesItem
+    extends SdkUnion {
   const UpdateIntegrationDeploymentActionRequestOutcomesItem();
-  factory UpdateIntegrationDeploymentActionRequestOutcomesItem.fromJson(Object? json) {
+  factory UpdateIntegrationDeploymentActionRequestOutcomesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets.fromJson(json);
+        final value =
+            UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel(value);
+          return UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules.fromJson(json);
+        final value =
+            UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel(value);
+          return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel(
-        UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel(
-        UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateIntegrationDeploymentActionRequestOutcomesItem");
+    throw FormatException(
+        "No variant matched for UpdateIntegrationDeploymentActionRequestOutcomesItem");
   }
 }
 
 final class UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel
-  extends UpdateIntegrationDeploymentActionRequestOutcomesItem {
+    extends UpdateIntegrationDeploymentActionRequestOutcomesItem {
   final UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets value;
-  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel
-  extends UpdateIntegrationDeploymentActionRequestOutcomesItem {
-  final UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules value;
-  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateIntegrationDeploymentActionRequestOutcomesItem {
+  final UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules
+      value;
+  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue
-  extends SdkUnion {
+    extends SdkUnion {
   const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue();
-  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue.fromJson(Object? json) {
+  factory UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueString(json);
+      return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueString(
+          json);
     }
     if (json is num) {
-      return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueDouble(json.toDouble());
+      return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueDouble(
+          json.toDouble());
     }
     if (json is bool) {
-      return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueBool(json);
+      return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueBool(
+          json);
     }
     if (json is List) {
       return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue"
-    );
+        "No variant matched for UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue");
   }
 }
 
 final class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueString
-  extends UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue {
+    extends UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue {
   final String value;
-  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueString(this.value);
-  @override Object? toJson() => value;
+  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueDouble
-  extends UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue {
+    extends UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue {
   final double value;
-  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueDouble(this.value);
-  @override Object? toJson() => value;
+  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueBool
-  extends UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue {
+    extends UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue {
   final bool value;
-  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueBool(this.value);
-  @override Object? toJson() => value;
+  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueBool(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueList
-  extends UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue {
+    extends UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValue {
   final List<String> value;
-  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueList(this.value);
-  @override Object? toJson() => value;
+  const UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesClaimRulesItemClaimsValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

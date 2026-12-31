@@ -8,27 +8,32 @@ sealed class ListProjectsResponseItemEnvItemTarget extends SdkUnion {
   const ListProjectsResponseItemEnvItemTarget();
   factory ListProjectsResponseItemEnvItemTarget.fromJson(Object? json) {
     if (json is List) {
-      return ListProjectsResponseItemEnvItemTargetList(
-        json.map((item) => ListProjectsResponseItemEnvItemTargetItem.fromJson(item as String)).toList()
-      );
+      return ListProjectsResponseItemEnvItemTargetList(json
+          .map((item) => ListProjectsResponseItemEnvItemTargetItem.fromJson(
+              item as String))
+          .toList());
     }
     try {
       return ListProjectsResponseItemEnvItemTargetPresetModel(
-        ListProjectsResponseItemEnvItemTargetPreset.fromJson(json as String)
-      );
+          ListProjectsResponseItemEnvItemTargetPreset.fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for ListProjectsResponseItemEnvItemTarget");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemEnvItemTarget");
   }
 }
 
-final class ListProjectsResponseItemEnvItemTargetList extends ListProjectsResponseItemEnvItemTarget {
+final class ListProjectsResponseItemEnvItemTargetList
+    extends ListProjectsResponseItemEnvItemTarget {
   final List<ListProjectsResponseItemEnvItemTargetItem> value;
   const ListProjectsResponseItemEnvItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class ListProjectsResponseItemEnvItemTargetPresetModel extends ListProjectsResponseItemEnvItemTarget {
+final class ListProjectsResponseItemEnvItemTargetPresetModel
+    extends ListProjectsResponseItemEnvItemTarget {
   final ListProjectsResponseItemEnvItemTargetPreset value;
   const ListProjectsResponseItemEnvItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

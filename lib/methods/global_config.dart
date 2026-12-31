@@ -21,13 +21,13 @@ Future<List<GetEdgeConfigsResponseItem>> getEdgeConfigs(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getEdgeConfigs',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => GetEdgeConfigsResponseItem.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => GetEdgeConfigsResponseItem.fromJson(
+                  item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a Global Config for the authenticated user or specified team. Supply a `slug` that is at most 64 characters
 /// and contains only letters, numbers, underscores, or hyphens; you can also provide initial `items`.
@@ -51,11 +51,11 @@ Future<CreateEdgeConfigResponse> createEdgeConfig(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug_2},
           body: {'slug': slug, 'items': SdkUtils.optional(items)},
           operationId: 'createEdgeConfig',
-          fromJsonRaw: (value) => CreateEdgeConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateEdgeConfigResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a Global Config by its identifier. Use `teamId` or `slug` to make the request on behalf of a team when
 /// needed.
@@ -69,17 +69,18 @@ Future<GetEdgeConfigResponse> getEdgeConfig(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetEdgeConfigResponse>('GET',
+  return (await sdkRequest<GetEdgeConfigResponse>(
+          'GET',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getEdgeConfig',
-          fromJsonRaw: (value) => GetEdgeConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetEdgeConfigResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Replaces a Global Config's name. Supply the required `slug` in the request body; use `teamId` or `slug` to make the
 /// request on behalf of a team when needed.
@@ -97,18 +98,19 @@ Future<UpdateEdgeConfigResponse> updateEdgeConfig(ClientConfig config,
   validateLength('slug', slug, max: 64);
   sdkValidatePattern('slug', slug, '^[\\w-]+\$');
 
-  return (await sdkRequest<UpdateEdgeConfigResponse>('PUT',
+  return (await sdkRequest<UpdateEdgeConfigResponse>(
+          'PUT',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug_2},
           body: {'slug': slug},
           operationId: 'updateEdgeConfig',
-          fromJsonRaw: (value) => UpdateEdgeConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateEdgeConfigResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a Global Config by its identifier. Use `teamId` or `slug` to make the request on behalf of a team when
 /// needed; deletion removes the specified Global Config.
@@ -122,9 +124,10 @@ Future<void> deleteEdgeConfig(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -132,7 +135,6 @@ Future<void> deleteEdgeConfig(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists all items in a Global Config. Use `edgeConfigId` to select the configuration, and `teamId` or `slug` to make
 /// the request on behalf of a team.
@@ -148,19 +150,20 @@ Future<List<GlobalConfigItem>> getEdgeConfigItems(ClientConfig config,
     RequestOptions? requestOptions}) async {
   sdkValidatePattern('edgeConfigId', edgeConfigId, '^ecfg_');
 
-  return (await sdkRequest<List<GlobalConfigItem>>('GET',
+  return (await sdkRequest<List<GlobalConfigItem>>(
+          'GET',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/items',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/items',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getEdgeConfigItems',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => GlobalConfigItem.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) =>
+                  GlobalConfigItem.fromJson(item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates multiple items in a Global Config in one request. Supply the required `items` array with the item operations
 /// to apply; the `edgeConfigId` must begin with the `ecfg_` prefix.
@@ -177,18 +180,19 @@ Future<PatchEdgeConfigItemsResponse> patchEdgeConfigItems(ClientConfig config,
     RequestOptions? requestOptions}) async {
   sdkValidatePattern('edgeConfigId', edgeConfigId, '^ecfg_');
 
-  return (await sdkRequest<PatchEdgeConfigItemsResponse>('PATCH',
+  return (await sdkRequest<PatchEdgeConfigItemsResponse>(
+          'PATCH',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/items',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/items',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'items': items},
           operationId: 'patchEdgeConfigItems',
-          fromJsonRaw: (value) => PatchEdgeConfigItemsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => PatchEdgeConfigItemsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the schema associated with a Global Config. Use `edgeConfigId` to select the config and `teamId` or `slug`
 /// to make the request on behalf of a team when needed.
@@ -202,9 +206,10 @@ Future<Map<String, dynamic>> getEdgeConfigSchema(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Map<String, dynamic>>('GET',
+  return (await sdkRequest<Map<String, dynamic>>(
+          'GET',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/schema',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/schema',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getEdgeConfigSchema',
@@ -212,7 +217,6 @@ Future<Map<String, dynamic>> getEdgeConfigSchema(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates the schema for a Global Config. Supply the required `definition` object; use `dryRun` to request a schema
 /// update without applying it, if supported by the API.
@@ -228,9 +232,10 @@ Future<Map<String, dynamic>> patchEdgeConfigSchema(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Map<String, dynamic>>('POST',
+  return (await sdkRequest<Map<String, dynamic>>(
+          'POST',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/schema',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/schema',
           config: config,
           query: {'dryRun': dryRun, 'teamId': teamId, 'slug': slug},
           body: {'definition': definition},
@@ -239,7 +244,6 @@ Future<Map<String, dynamic>> patchEdgeConfigSchema(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes the schema associated with a Global Config. Use `edgeConfigId` to select the config and `teamId` or `slug`
 /// to make the request on behalf of a team when needed.
@@ -253,9 +257,10 @@ Future<void> deleteEdgeConfigSchema(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/schema',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/schema',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -263,7 +268,6 @@ Future<void> deleteEdgeConfigSchema(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a specific item from a Global Config. Use `edgeConfigId` to select the configuration and
 /// `edgeConfigItemKey` to identify the item; `edgeConfigId` must begin with `ecfg_`.
@@ -280,18 +284,19 @@ Future<GlobalConfigItem> getEdgeConfigItem(ClientConfig config,
     RequestOptions? requestOptions}) async {
   sdkValidatePattern('edgeConfigId', edgeConfigId, '^ecfg_');
 
-  return (await sdkRequest<GlobalConfigItem>('GET',
+  return (await sdkRequest<GlobalConfigItem>(
+          'GET',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/item'
-'/${SdkUtils.pathSegment('edgeConfigItemKey', edgeConfigItemKey)}',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/item'
+              '/${SdkUtils.pathSegment('edgeConfigItemKey', edgeConfigItemKey)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getEdgeConfigItem',
-          fromJsonRaw: (value) => GlobalConfigItem.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GlobalConfigItem.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the tokens associated with a Global Config. Use `edgeConfigId` to select the Global Config and optionally
 /// `teamId` or `slug` to make the request on behalf of a team. The response includes token metadata and a masked token
@@ -306,19 +311,20 @@ Future<List<GlobalConfigToken>> getEdgeConfigTokens(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<List<GlobalConfigToken>>('GET',
+  return (await sdkRequest<List<GlobalConfigToken>>(
+          'GET',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/tokens',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/tokens',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getEdgeConfigTokens',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => GlobalConfigToken.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) =>
+                  GlobalConfigToken.fromJson(item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes one or more tokens from an existing Global Config. Provide token values or token IDs in the request body to
 /// choose which tokens to delete. Each supplied list must contain at least one item.
@@ -342,9 +348,10 @@ Future<void> deleteEdgeConfigTokens(ClientConfig config,
     validateItems('ids', ids, min: 1);
   }
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/tokens',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/tokens',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -356,7 +363,6 @@ Future<void> deleteEdgeConfigTokens(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves metadata for a specific Global Config token. Use `edgeConfigId` and `token` to identify the token whose
 /// metadata you need. The response includes a partially masked token representation and may include the full token for
@@ -372,18 +378,19 @@ Future<GlobalConfigToken> getEdgeConfigToken(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GlobalConfigToken>('GET',
+  return (await sdkRequest<GlobalConfigToken>(
+          'GET',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/token'
-'/${SdkUtils.pathSegment('token', token)}',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/token'
+              '/${SdkUtils.pathSegment('token', token)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getEdgeConfigToken',
-          fromJsonRaw: (value) => GlobalConfigToken.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GlobalConfigToken.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a token for an existing Global Config. Provide a `label` to identify the token, with a maximum length of 52
 /// characters. The 201 response includes the new token and its ID.
@@ -401,18 +408,19 @@ Future<CreateEdgeConfigTokenResponse> createEdgeConfigToken(ClientConfig config,
   sdkValidatePattern('edgeConfigId', edgeConfigId, '^ecfg_');
   validateLength('label', label, max: 52);
 
-  return (await sdkRequest<CreateEdgeConfigTokenResponse>('POST',
+  return (await sdkRequest<CreateEdgeConfigTokenResponse>(
+          'POST',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/token',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/token',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'label': label},
           operationId: 'createEdgeConfigToken',
-          fromJsonRaw: (value) => CreateEdgeConfigTokenResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateEdgeConfigTokenResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a specific version of a Global Config from backup storage. Use `edgeConfigId` and
 /// `edgeConfigBackupVersionId` to identify the configuration and backup version, and `teamId` or `slug` to make the
@@ -428,10 +436,11 @@ Future<GetEdgeConfigBackupResponse> getEdgeConfigBackup(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetEdgeConfigBackupResponse>('GET',
+  return (await sdkRequest<GetEdgeConfigBackupResponse>(
+          'GET',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/backups'
-'/${SdkUtils.pathSegment('edgeConfigBackupVersionId', edgeConfigBackupVersionId)}',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/backups'
+              '/${SdkUtils.pathSegment('edgeConfigBackupVersionId', edgeConfigBackupVersionId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getEdgeConfigBackup',
@@ -439,7 +448,6 @@ Future<GetEdgeConfigBackupResponse> getEdgeConfigBackup(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Restores a specific backup version of a Global Config. Use `edgeConfigId` and `edgeConfigBackupVersionId` to select
 /// the Global Config and the version to restore. The response reports the resulting digest, previous digest, restored
@@ -449,28 +457,29 @@ Future<GetEdgeConfigBackupResponse> getEdgeConfigBackup(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<RestoreEdgeConfigBackupResponse>
-    restoreEdgeConfigBackup(ClientConfig config,
-        {required String edgeConfigId,
-        required String edgeConfigBackupVersionId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<RestoreEdgeConfigBackupResponse> restoreEdgeConfigBackup(
+    ClientConfig config,
+    {required String edgeConfigId,
+    required String edgeConfigBackupVersionId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   sdkValidatePattern('edgeConfigId', edgeConfigId, '^ecfg_');
 
-  return (await sdkRequest<RestoreEdgeConfigBackupResponse>('POST',
+  return (await sdkRequest<RestoreEdgeConfigBackupResponse>(
+          'POST',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/backups'
-'/${SdkUtils.pathSegment('edgeConfigBackupVersionId', edgeConfigBackupVersionId)}'
-'/restore',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/backups'
+              '/${SdkUtils.pathSegment('edgeConfigBackupVersionId', edgeConfigBackupVersionId)}'
+              '/restore',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'restoreEdgeConfigBackup',
-          fromJsonRaw: (value) => RestoreEdgeConfigBackupResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RestoreEdgeConfigBackupResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists backups of a Global Config. Use `next` to continue from a pagination cursor, `limit` to control the number of
 /// results, and `metadata` to filter the backups. The response includes backup records and pagination information.
@@ -491,9 +500,10 @@ Future<GetEdgeConfigBackupsResponse> getEdgeConfigBackups(ClientConfig config,
     validateRange('limit', limit, min: 0, max: 50);
   }
 
-  return (await sdkRequest<GetEdgeConfigBackupsResponse>('GET',
+  return (await sdkRequest<GetEdgeConfigBackupsResponse>(
+          'GET',
           '/v1/global-config'
-'/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/backups',
+              '/${SdkUtils.pathSegment('edgeConfigId', edgeConfigId)}/backups',
           config: config,
           query: {
             'next': next,
@@ -503,7 +513,8 @@ Future<GetEdgeConfigBackupsResponse> getEdgeConfigBackups(ClientConfig config,
             'slug': slug
           },
           operationId: 'getEdgeConfigBackups',
-          fromJsonRaw: (value) => GetEdgeConfigBackupsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetEdgeConfigBackupsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

@@ -6,7 +6,6 @@ part of 'sandboxes_list.dart';
 // sandboxes_list domain models
 /// Field to sort drives by.
 final class ListDrivesSortBy {
-
   final String value;
 
   const ListDrivesSortBy._(this.value);
@@ -19,32 +18,38 @@ final class ListDrivesSortBy {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListDrivesSortBy && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListDrivesSortBy && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Sort direction for results.
 final class ListDrivesSortOrder {
-
   final String value;
 
   const ListDrivesSortOrder._(this.value);
 
-  factory ListDrivesSortOrder.fromJson(String value) => ListDrivesSortOrder._(value);
+  factory ListDrivesSortOrder.fromJson(String value) =>
+      ListDrivesSortOrder._(value);
 
   static const asc = ListDrivesSortOrder._('asc');
   static const desc = ListDrivesSortOrder._('desc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListDrivesSortOrder && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListDrivesSortOrder && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -7,16 +7,20 @@ part of 'projects_list_projects_response.dart';
 /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of
 /// this at the team level as a default policy that gets applied to new projects.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Minimum number of production deployments to keep for this project, even if they are over the production expiration
   /// limit.
   final double? deploymentsToKeep;
+
   /// Number of days to keep non-production deployments (mostly preview deployments) before soft deletion.
   final double? expirationDays;
+
   /// Number of days to keep canceled deployments before soft deletion.
   final double? expirationDaysCanceled;
+
   /// Number of days to keep errored deployments before soft deletion.
   final double? expirationDaysErrored;
+
   /// Number of days to keep production deployments before soft deletion.
   final double? expirationDaysProduction;
 
@@ -28,7 +32,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDe
     this.expirationDaysProduction,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration
+      Function({
     double? deploymentsToKeep,
     double? expirationDays,
     double? expirationDaysCanceled,
@@ -36,189 +41,254 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDe
     double? expirationDaysProduction,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration
+      _copyWith({
     Object? deploymentsToKeep = sdkOmittedValue,
     Object? expirationDays = sdkOmittedValue,
     Object? expirationDaysCanceled = sdkOmittedValue,
     Object? expirationDaysErrored = sdkOmittedValue,
     Object? expirationDaysProduction = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration(
-    deploymentsToKeep: identical(
-      deploymentsToKeep,
-      sdkOmittedValue,
-    ) ? this.deploymentsToKeep : deploymentsToKeep as double?,
-    expirationDays: identical(expirationDays, sdkOmittedValue) ? this.expirationDays : expirationDays as double?,
-    expirationDaysCanceled: identical(
-      expirationDaysCanceled,
-      sdkOmittedValue,
-    ) ? this.expirationDaysCanceled : expirationDaysCanceled as double?,
-    expirationDaysErrored: identical(
-      expirationDaysErrored,
-      sdkOmittedValue,
-    ) ? this.expirationDaysErrored : expirationDaysErrored as double?,
-    expirationDaysProduction: identical(
-      expirationDaysProduction,
-      sdkOmittedValue,
-    ) ? this.expirationDaysProduction : expirationDaysProduction as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration(
+            deploymentsToKeep: identical(
+              deploymentsToKeep,
+              sdkOmittedValue,
+            )
+                ? this.deploymentsToKeep
+                : deploymentsToKeep as double?,
+            expirationDays: identical(expirationDays, sdkOmittedValue)
+                ? this.expirationDays
+                : expirationDays as double?,
+            expirationDaysCanceled: identical(
+              expirationDaysCanceled,
+              sdkOmittedValue,
+            )
+                ? this.expirationDaysCanceled
+                : expirationDaysCanceled as double?,
+            expirationDaysErrored: identical(
+              expirationDaysErrored,
+              sdkOmittedValue,
+            )
+                ? this.expirationDaysErrored
+                : expirationDaysErrored as double?,
+            expirationDaysProduction: identical(
+              expirationDaysProduction,
+              sdkOmittedValue,
+            )
+                ? this.expirationDaysProduction
+                : expirationDaysProduction as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration(
-    deploymentsToKeep: (json['deploymentsToKeep'] as num?)?.toDouble(),
-    expirationDays: (json['expirationDays'] as num?)?.toDouble(),
-    expirationDaysCanceled: (json['expirationDaysCanceled'] as num?)?.toDouble(),
-    expirationDaysErrored: (json['expirationDaysErrored'] as num?)?.toDouble(),
-    expirationDaysProduction: (json['expirationDaysProduction'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration(
+            deploymentsToKeep: (json['deploymentsToKeep'] as num?)?.toDouble(),
+            expirationDays: (json['expirationDays'] as num?)?.toDouble(),
+            expirationDaysCanceled:
+                (json['expirationDaysCanceled'] as num?)?.toDouble(),
+            expirationDaysErrored:
+                (json['expirationDaysErrored'] as num?)?.toDouble(),
+            expirationDaysProduction:
+                (json['expirationDaysProduction'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentsToKeep case final value?) 'deploymentsToKeep': value,
-    if (expirationDays case final value?) 'expirationDays': value,
-    if (expirationDaysCanceled case final value?) 'expirationDaysCanceled': value,
-    if (expirationDaysErrored case final value?) 'expirationDaysErrored': value,
-    if (expirationDaysProduction case final value?) 'expirationDaysProduction': value,
-  };
+        if (deploymentsToKeep case final value?) 'deploymentsToKeep': value,
+        if (expirationDays case final value?) 'expirationDays': value,
+        if (expirationDaysCanceled case final value?)
+          'expirationDaysCanceled': value,
+        if (expirationDaysErrored case final value?)
+          'expirationDaysErrored': value,
+        if (expirationDaysProduction case final value?)
+          'expirationDaysProduction': value,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments
+    implements SdkJsonModel {
   /// Whether the Vercel bot should comment on commits
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit onCommit;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit
+      onCommit;
+
   /// Whether the Vercel bot should comment on PRs
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest onPullRequest;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest
+      onPullRequest;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments({
     required this.onCommit,
     required this.onPullRequest,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit onCommit,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest onPullRequest,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit
+        onCommit,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest
+        onPullRequest,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments
+      _copyWith({
     Object? onCommit = sdkOmittedValue,
     Object? onPullRequest = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments(
-    onCommit: identical(
-      onCommit,
-      sdkOmittedValue,
-    )
-      ? this.onCommit
-      : onCommit as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit,
-    onPullRequest: identical(
-      onPullRequest,
-      sdkOmittedValue,
-    )
-      ? this.onPullRequest
-      : onPullRequest as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments(
+            onCommit: identical(
+              onCommit,
+              sdkOmittedValue,
+            )
+                ? this.onCommit
+                : onCommit
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit,
+            onPullRequest: identical(
+              onPullRequest,
+              sdkOmittedValue,
+            )
+                ? this.onPullRequest
+                : onPullRequest
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments(
-    onCommit: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit>(
-      json['onCommit'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit.fromJson(json['onCommit'] as bool)
-        : null,
-      'onCommit',
-    ),
-    onPullRequest: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest>(
-      json['onPullRequest'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
-        : null,
-      'onPullRequest',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitComments(
+            onCommit: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit>(
+              json['onCommit'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit
+                      .fromJson(json['onCommit'] as bool)
+                  : null,
+              'onCommit',
+            ),
+            onPullRequest: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest>(
+              json['onPullRequest'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest
+                      .fromJson(json['onPullRequest'] as bool)
+                  : null,
+              'onPullRequest',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'onCommit': onCommit.toJson(),
-    'onPullRequest': onPullRequest.toJson(),
-  };
+        'onCommit': onCommit.toJson(),
+        'onPullRequest': onPullRequest.toJson(),
+      };
 }
 
 /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
 /// commit status instead of individual statuses for each deployment.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Whether consolidated commit status is enabled.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+      enabled;
+
   /// Whether to propagate individual deployment failures to the consolidated status.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+      propagateFailures;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus({
     required this.enabled,
     required this.propagateFailures,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+        enabled,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+        propagateFailures,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus
+      _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? propagateFailures = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    )
-      ? this.enabled
-      : enabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled,
-    propagateFailures: identical(
-      propagateFailures,
-      sdkOmittedValue,
-    )
-      ? this.propagateFailures
-      : propagateFailures as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled,
+            propagateFailures: identical(
+              propagateFailures,
+              sdkOmittedValue,
+            )
+                ? this.propagateFailures
+                : propagateFailures
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
-      json['enabled'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    propagateFailures: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
-      json['propagateFailures'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(json['propagateFailures'] as bool)
-        : null,
-      'propagateFailures',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
+              json['enabled'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            propagateFailures: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
+              json['propagateFailures'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+                      .fromJson(json['propagateFailures'] as bool)
+                  : null,
+              'propagateFailures',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'propagateFailures': propagateFailures.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'propagateFailures': propagateFailures.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
   /// commit status instead of individual statuses for each deployment.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus?
+      consolidatedGitCommitStatus;
+
   /// Whether the Vercel bot should automatically create GitHub deployments
   /// https://docs.github.com/en/rest/deployments/deployments#about-deployments NOTE: repository-dispatch events should
   /// be used instead
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments createDeployments;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments
+      createDeployments;
+
   /// Whether the Vercel bot should not automatically create GitHub repository-dispatch events on deployment events.
   /// https://vercel.com/docs/git/vercel-for-github#repository-dispatch-events - `true`: disable repository-dispatch
   /// events for this project (explicit override of the team setting). - `false`: enable repository-dispatch events for
   /// this project (explicit override of the team setting). - absent: inherit from
   /// `team.disableRepositoryDispatchEvents`.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsDisableRepositoryDispatchEvents?
+      disableRepositoryDispatchEvents;
+
   /// Whether Vercel should post commit statuses for this project. When omitted, commit statuses remain enabled.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsGitCommitStatus? gitCommitStatus;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsGitCommitStatus?
+      gitCommitStatus;
+
   /// Whether the project requires commits to be signed & verified before deployments will be created. - `true`: require
   /// verified commits for this project (explicit override of the team setting). - `false`: do not require verified
   /// commits (explicit override of the team setting). - absent: inherit from `team.requireVerifiedCommits`.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsRequireVerifiedCommits?
+      requireVerifiedCommits;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions({
     this.consolidatedGitCommitStatus,
@@ -228,188 +298,248 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGi
     this.requireVerifiedCommits,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments createDeployments,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsGitCommitStatus? gitCommitStatus,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus?
+        consolidatedGitCommitStatus,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments
+        createDeployments,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsDisableRepositoryDispatchEvents?
+        disableRepositoryDispatchEvents,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsGitCommitStatus?
+        gitCommitStatus,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsRequireVerifiedCommits?
+        requireVerifiedCommits,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions
+      _copyWith({
     Object? consolidatedGitCommitStatus = sdkOmittedValue,
     Object? createDeployments = sdkOmittedValue,
     Object? disableRepositoryDispatchEvents = sdkOmittedValue,
     Object? gitCommitStatus = sdkOmittedValue,
     Object? requireVerifiedCommits = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions(
-    consolidatedGitCommitStatus: identical(
-      consolidatedGitCommitStatus,
-      sdkOmittedValue,
-    )
-      ? this.consolidatedGitCommitStatus
-      : consolidatedGitCommitStatus as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus?,
-    createDeployments: identical(
-      createDeployments,
-      sdkOmittedValue,
-    )
-      ? this.createDeployments
-      : createDeployments as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments,
-    disableRepositoryDispatchEvents: identical(
-      disableRepositoryDispatchEvents,
-      sdkOmittedValue,
-    )
-      ? this.disableRepositoryDispatchEvents
-      : disableRepositoryDispatchEvents as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsDisableRepositoryDispatchEvents?,
-    gitCommitStatus: identical(
-      gitCommitStatus,
-      sdkOmittedValue,
-    )
-      ? this.gitCommitStatus
-      : gitCommitStatus as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsGitCommitStatus?,
-    requireVerifiedCommits: identical(
-      requireVerifiedCommits,
-      sdkOmittedValue,
-    )
-      ? this.requireVerifiedCommits
-      : requireVerifiedCommits as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsRequireVerifiedCommits?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions(
+            consolidatedGitCommitStatus: identical(
+              consolidatedGitCommitStatus,
+              sdkOmittedValue,
+            )
+                ? this.consolidatedGitCommitStatus
+                : consolidatedGitCommitStatus
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus?,
+            createDeployments: identical(
+              createDeployments,
+              sdkOmittedValue,
+            )
+                ? this.createDeployments
+                : createDeployments
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments,
+            disableRepositoryDispatchEvents: identical(
+              disableRepositoryDispatchEvents,
+              sdkOmittedValue,
+            )
+                ? this.disableRepositoryDispatchEvents
+                : disableRepositoryDispatchEvents
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsDisableRepositoryDispatchEvents?,
+            gitCommitStatus: identical(
+              gitCommitStatus,
+              sdkOmittedValue,
+            )
+                ? this.gitCommitStatus
+                : gitCommitStatus
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsGitCommitStatus?,
+            requireVerifiedCommits: identical(
+              requireVerifiedCommits,
+              sdkOmittedValue,
+            )
+                ? this.requireVerifiedCommits
+                : requireVerifiedCommits
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsRequireVerifiedCommits?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions(
-    consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
-      json['consolidatedGitCommitStatus'] as Map<String, dynamic>
-    ) : null,
-    createDeployments: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments>(
-      json['createDeployments'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments.fromJson(json['createDeployments'] as String)
-        : null,
-      'createDeployments',
-    ),
-    disableRepositoryDispatchEvents: json['disableRepositoryDispatchEvents'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsDisableRepositoryDispatchEvents.fromJson(
-      json['disableRepositoryDispatchEvents'] as bool
-    ) : null,
-    gitCommitStatus: json['gitCommitStatus'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsGitCommitStatus.fromJson(json['gitCommitStatus'] as bool)
-      : null,
-    requireVerifiedCommits: json['requireVerifiedCommits'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsRequireVerifiedCommits.fromJson(json['requireVerifiedCommits'] as bool)
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptions(
+            consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] !=
+                    null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatus
+                    .fromJson(json['consolidatedGitCommitStatus']
+                        as Map<String, dynamic>)
+                : null,
+            createDeployments: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments>(
+              json['createDeployments'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsCreateDeployments
+                      .fromJson(json['createDeployments'] as String)
+                  : null,
+              'createDeployments',
+            ),
+            disableRepositoryDispatchEvents: json[
+                        'disableRepositoryDispatchEvents'] !=
+                    null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsDisableRepositoryDispatchEvents
+                    .fromJson(json['disableRepositoryDispatchEvents'] as bool)
+                : null,
+            gitCommitStatus: json['gitCommitStatus'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsGitCommitStatus
+                    .fromJson(json['gitCommitStatus'] as bool)
+                : null,
+            requireVerifiedCommits: json['requireVerifiedCommits'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsRequireVerifiedCommits
+                    .fromJson(json['requireVerifiedCommits'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (consolidatedGitCommitStatus case final value?) 'consolidatedGitCommitStatus': value.toJson(),
-    'createDeployments': createDeployments.toJson(),
-    if (disableRepositoryDispatchEvents case final value?) 'disableRepositoryDispatchEvents': value.toJson(),
-    if (gitCommitStatus case final value?) 'gitCommitStatus': value.toJson(),
-    if (requireVerifiedCommits case final value?) 'requireVerifiedCommits': value.toJson(),
-  };
+        if (consolidatedGitCommitStatus case final value?)
+          'consolidatedGitCommitStatus': value.toJson(),
+        'createDeployments': createDeployments.toJson(),
+        if (disableRepositoryDispatchEvents case final value?)
+          'disableRepositoryDispatchEvents': value.toJson(),
+        if (gitCommitStatus case final value?)
+          'gitCommitStatus': value.toJson(),
+        if (requireVerifiedCommits case final value?)
+          'requireVerifiedCommits': value.toJson(),
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig
+    implements SdkJsonModel {
   /// Whether or not to generate OpenID Connect JSON Web Tokens.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigEnabled? enabled;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigEnabled?
+      enabled;
+
   /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigIssuerMode? issuerMode;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigIssuerMode?
+      issuerMode;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig({
     this.enabled,
     this.issuerMode,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigEnabled? enabled,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigIssuerMode? issuerMode,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigEnabled?
+        enabled,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigIssuerMode?
+        issuerMode,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig
+      _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? issuerMode = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    )
-      ? this.enabled
-      : enabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigEnabled?,
-    issuerMode: identical(
-      issuerMode,
-      sdkOmittedValue,
-    )
-      ? this.issuerMode
-      : issuerMode as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigIssuerMode?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig(
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigEnabled?,
+            issuerMode: identical(
+              issuerMode,
+              sdkOmittedValue,
+            )
+                ? this.issuerMode
+                : issuerMode
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigIssuerMode?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig(
-    enabled: json['enabled'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigEnabled.fromJson(json['enabled'] as bool)
-      : null,
-    issuerMode: json['issuerMode'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigIssuerMode.fromJson(json['issuerMode'] as String)
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfig(
+            enabled: json['enabled'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigEnabled
+                    .fromJson(json['enabled'] as bool)
+                : null,
+            issuerMode: json['issuerMode'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemOidcTokenConfigIssuerMode
+                    .fromJson(json['issuerMode'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value.toJson(),
-    if (issuerMode case final value?) 'issuerMode': value.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value.toJson(),
+        if (issuerMode case final value?) 'issuerMode': value.toJson(),
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport
+    implements SdkJsonModel {
   final String connectorId;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType deploymentType;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType
+      deploymentType;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport({
     required this.connectorId,
     required this.deploymentType,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport
+      Function({
     String connectorId,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType deploymentType,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport
+      _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport(
+            connectorId: identical(connectorId, sdkOmittedValue)
+                ? this.connectorId
+                : connectorId as String,
+            deploymentType: identical(
+              deploymentType,
+              sdkOmittedValue,
+            )
+                ? this.deploymentType
+                : deploymentType
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType>(
-      json['deploymentType'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemPassportDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String algorithmVersion;
   final double at;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection direction;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection
+      direction;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition({
     required this.algorithmVersion,
@@ -417,91 +547,111 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemRe
     required this.direction,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition
+      Function({
     String algorithmVersion,
     double at,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection direction,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection
+        direction,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition
+      _copyWith({
     Object? algorithmVersion = sdkOmittedValue,
     Object? at = sdkOmittedValue,
     Object? direction = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: identical(algorithmVersion, sdkOmittedValue) ? this.algorithmVersion : algorithmVersion as String,
-    at: identical(at, sdkOmittedValue) ? this.at : at as double,
-    direction: identical(
-      direction,
-      sdkOmittedValue,
-    )
-      ? this.direction
-      : direction as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: identical(algorithmVersion, sdkOmittedValue)
+                ? this.algorithmVersion
+                : algorithmVersion as String,
+            at: identical(at, sdkOmittedValue) ? this.at : at as double,
+            direction: identical(
+              direction,
+              sdkOmittedValue,
+            )
+                ? this.direction
+                : direction
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: sdkRequired<String>(json['algorithmVersion'] as String?, 'algorithmVersion'),
-    at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
-    direction: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection>(
-      json['direction'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection.fromJson(json['direction'] as String)
-        : null,
-      'direction',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: sdkRequired<String>(
+                json['algorithmVersion'] as String?, 'algorithmVersion'),
+            at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
+            direction: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection>(
+              json['direction'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildMachineElasticTransitionDirection
+                      .fromJson(json['direction'] as String)
+                  : null,
+              'direction',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithmVersion': algorithmVersion,
-    'at': at,
-    'direction': direction.toJson(),
-  };
+        'algorithmVersion': algorithmVersion,
+        'at': at,
+        'direction': direction.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueueConfiguration? configuration;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueueConfiguration?
+      configuration;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue(
-    {this.configuration}
-  );
+      {this.configuration});
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue Function(
+      {ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    )
-      ? this.configuration
-      : configuration as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueueConfiguration?,
-  );
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue
+      _copyWith({Object? configuration = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue(
+            configuration: identical(
+              configuration,
+              sdkOmittedValue,
+            )
+                ? this.configuration
+                : configuration
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueueConfiguration?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }
 
 /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
 /// measured in MiB.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final double cores;
+
   /// Machine types an elastic decision can effectively apply or persist. The algorithm may consider Basic, but Basic is
   /// normalized to standard before an elastic decision becomes effective.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel label;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel
+      label;
   final double memory;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine({
@@ -510,43 +660,59 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemRe
     required this.memory,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine
+      Function({
     double cores,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel label,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel
+        label,
     double memory,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine
+      _copyWith({
     Object? cores = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? memory = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine(
-    cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
-    label: identical(
-      label,
-      sdkOmittedValue,
-    )
-      ? this.label
-      : label as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine(
+            cores: identical(cores, sdkOmittedValue)
+                ? this.cores
+                : cores as double,
+            label: identical(
+              label,
+              sdkOmittedValue,
+            )
+                ? this.label
+                : label
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel,
+            memory: identical(memory, sdkOmittedValue)
+                ? this.memory
+                : memory as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine(
-    cores: sdkRequired<double>((json['cores'] as num?)?.toDouble(), 'cores'),
-    label: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel>(
-      json['label'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel.fromJson(json['label'] as String)
-        : null,
-      'label',
-    ),
-    memory: sdkRequired<double>((json['memory'] as num?)?.toDouble(), 'memory'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachine(
+            cores: sdkRequired<double>(
+                (json['cores'] as num?)?.toDouble(), 'cores'),
+            label: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel>(
+              json['label'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemResourceConfigElasticBuildMachineLabel
+                      .fromJson(json['label'] as String)
+                  : null,
+              'label',
+            ),
+            memory: sdkRequired<double>(
+                (json['memory'] as num?)?.toDouble(), 'memory'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cores': cores,
-    'label': label.toJson(),
-    'memory': memory,
-  };
+        'cores': cores,
+        'label': label.toJson(),
+        'memory': memory,
+      };
 }

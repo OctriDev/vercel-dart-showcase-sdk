@@ -5,19 +5,26 @@ part of 'user.dart';
 
 // user domain models
 /// Required object value serialized in the `prevProjectAnalytics` wire field.
-class UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics implements SdkJsonModel {
+class UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics
+    implements SdkJsonModel {
   /// Optional `number` value serialized in the `canceledAt` wire field.
   final double? canceledAt;
+
   /// Required `number` value serialized in the `disabledAt` wire field.
   final double disabledAt;
+
   /// Required `number` value serialized in the `enabledAt` wire field.
   final double enabledAt;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Optional `number` value serialized in the `paidAt` wire field.
   final double? paidAt;
+
   /// Optional `number` value serialized in the `sampleRatePercent` wire field.
   final double? sampleRatePercent;
+
   /// Optional `number` value serialized in the `spendLimitInDollars` wire field.
   final double? spendLimitInDollars;
 
@@ -49,59 +56,85 @@ class UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics implements Sd
     Object? paidAt = sdkOmittedValue,
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+      UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        paidAt: identical(paidAt, sdkOmittedValue)
+            ? this.paidAt
+            : paidAt as double?,
+        sampleRatePercent: identical(
+          sampleRatePercent,
+          sdkOmittedValue,
+        )
+            ? this.sampleRatePercent
+            : sampleRatePercent as double?,
+        spendLimitInDollars: identical(
+          spendLimitInDollars,
+          sdkOmittedValue,
+        )
+            ? this.spendLimitInDollars
+            : spendLimitInDollars as double?,
+      );
 
-  factory UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: sdkRequired<double>((json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: sdkRequired<double>(
+                (json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-    if (sampleRatePercent case final value?) 'sampleRatePercent': value,
-    if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+        if (sampleRatePercent case final value?) 'sampleRatePercent': value,
+        if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
+      };
 }
 
 /// Required object value serialized in the `projectAnalytics` wire field.
-class UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics implements SdkJsonModel {
+class UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics
+    implements SdkJsonModel {
   /// Optional `number` value serialized in the `canceledAt` wire field.
   final double? canceledAt;
+
   /// Required `number` value serialized in the `disabledAt` wire field.
   final double disabledAt;
+
   /// Required `number` value serialized in the `enabledAt` wire field.
   final double enabledAt;
+
   /// Required `string` value serialized in the `id` wire field.
   final String id;
+
   /// Optional `number` value serialized in the `paidAt` wire field.
   final double? paidAt;
+
   /// Optional `number` value serialized in the `sampleRatePercent` wire field.
   final double? sampleRatePercent;
+
   /// Optional `number` value serialized in the `spendLimitInDollars` wire field.
   final double? spendLimitInDollars;
 
@@ -133,53 +166,77 @@ class UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics implements SdkJso
     Object? paidAt = sdkOmittedValue,
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+      UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        paidAt: identical(paidAt, sdkOmittedValue)
+            ? this.paidAt
+            : paidAt as double?,
+        sampleRatePercent: identical(
+          sampleRatePercent,
+          sdkOmittedValue,
+        )
+            ? this.sampleRatePercent
+            : sampleRatePercent as double?,
+        spendLimitInDollars: identical(
+          spendLimitInDollars,
+          sdkOmittedValue,
+        )
+            ? this.spendLimitInDollars
+            : spendLimitInDollars as double?,
+      );
 
-  factory UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: sdkRequired<double>((json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: sdkRequired<double>(
+                (json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-    if (sampleRatePercent case final value?) 'sampleRatePercent': value,
-    if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+        if (sampleRatePercent case final value?) 'sampleRatePercent': value,
+        if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithPrevProjectAnalytics implements SdkJsonModel {
   /// Required object value serialized in the `prevProjectAnalytics` wire field.
-  final UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics? prevProjectAnalytics;
+  final UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics?
+      prevProjectAnalytics;
+
   /// Required object value serialized in the `projectAnalytics` wire field.
-  final UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics? projectAnalytics;
+  final UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics?
+      projectAnalytics;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
 
@@ -191,7 +248,8 @@ class UserEventPayloadWithPrevProjectAnalytics implements SdkJsonModel {
   });
 
   UserEventPayloadWithPrevProjectAnalytics Function({
-    UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics? prevProjectAnalytics,
+    UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics?
+        prevProjectAnalytics,
     UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics? projectAnalytics,
     String projectId,
     String? projectName,
@@ -202,52 +260,69 @@ class UserEventPayloadWithPrevProjectAnalytics implements SdkJsonModel {
     Object? projectAnalytics = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithPrevProjectAnalytics(
-    prevProjectAnalytics: identical(
-      prevProjectAnalytics,
-      sdkOmittedValue,
-    )
-      ? this.prevProjectAnalytics
-      : prevProjectAnalytics as UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics?,
-    projectAnalytics: identical(
-      projectAnalytics,
-      sdkOmittedValue,
-    ) ? this.projectAnalytics : projectAnalytics as UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-  );
+  }) =>
+      UserEventPayloadWithPrevProjectAnalytics(
+        prevProjectAnalytics: identical(
+          prevProjectAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.prevProjectAnalytics
+            : prevProjectAnalytics
+                as UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics?,
+        projectAnalytics: identical(
+          projectAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.projectAnalytics
+            : projectAnalytics
+                as UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+      );
 
-  factory UserEventPayloadWithPrevProjectAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPrevProjectAnalytics(
-    prevProjectAnalytics: json['prevProjectAnalytics'] != null
-      ? UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics.fromJson(
-      json['prevProjectAnalytics'] as Map<String, dynamic>
-    ) : null,
-    projectAnalytics: json['projectAnalytics'] != null
-      ? UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics.fromJson(
-      json['projectAnalytics'] as Map<String, dynamic>
-    ) : null,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: json['projectName'] as String?,
-  ), json);
+  factory UserEventPayloadWithPrevProjectAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPrevProjectAnalytics(
+            prevProjectAnalytics: json['prevProjectAnalytics'] != null
+                ? UserEventPayloadWithPrevProjectAnalyticsPrevProjectAnalytics
+                    .fromJson(
+                        json['prevProjectAnalytics'] as Map<String, dynamic>)
+                : null,
+            projectAnalytics: json['projectAnalytics'] != null
+                ? UserEventPayloadWithPrevProjectAnalyticsProjectAnalytics
+                    .fromJson(json['projectAnalytics'] as Map<String, dynamic>)
+                : null,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: json['projectName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'prevProjectAnalytics': prevProjectAnalytics?.toJson(),
-    'projectAnalytics': projectAnalytics?.toJson(),
-    'projectId': projectId,
-    if (projectName case final value?) 'projectName': value,
-  };
+        'prevProjectAnalytics': prevProjectAnalytics?.toJson(),
+        'projectAnalytics': projectAnalytics?.toJson(),
+        'projectId': projectId,
+        if (projectName case final value?) 'projectName': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithMapPrevProjectAnalytics implements SdkJsonModel {
   /// Optional object value serialized in the `prevProjectAnalytics` wire field.
   final Map<String, Object?>? prevProjectAnalytics;
+
   /// Optional object value serialized in the `projectAnalytics` wire field.
   final Map<String, Object?>? projectAnalytics;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
 
@@ -270,50 +345,70 @@ class UserEventPayloadWithMapPrevProjectAnalytics implements SdkJsonModel {
     Object? projectAnalytics = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithMapPrevProjectAnalytics(
-    prevProjectAnalytics: identical(
-      prevProjectAnalytics,
-      sdkOmittedValue,
-    ) ? this.prevProjectAnalytics : prevProjectAnalytics as Map<String, Object?>?,
-    projectAnalytics: identical(
-      projectAnalytics,
-      sdkOmittedValue,
-    ) ? this.projectAnalytics : projectAnalytics as Map<String, Object?>?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-  );
+  }) =>
+      UserEventPayloadWithMapPrevProjectAnalytics(
+        prevProjectAnalytics: identical(
+          prevProjectAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.prevProjectAnalytics
+            : prevProjectAnalytics as Map<String, Object?>?,
+        projectAnalytics: identical(
+          projectAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.projectAnalytics
+            : projectAnalytics as Map<String, Object?>?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+      );
 
-  factory UserEventPayloadWithMapPrevProjectAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMapPrevProjectAnalytics(
-    prevProjectAnalytics: json['prevProjectAnalytics'] == null
-      ? null
-      : Map<String, dynamic>.from(json['prevProjectAnalytics'] as Map).map((key, value) => MapEntry(key, value)),
-    projectAnalytics: json['projectAnalytics'] == null
-      ? null
-      : Map<String, dynamic>.from(json['projectAnalytics'] as Map).map((key, value) => MapEntry(key, value)),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: json['projectName'] as String?,
-  ), json);
+  factory UserEventPayloadWithMapPrevProjectAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMapPrevProjectAnalytics(
+            prevProjectAnalytics: json['prevProjectAnalytics'] == null
+                ? null
+                : Map<String, dynamic>.from(json['prevProjectAnalytics'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            projectAnalytics: json['projectAnalytics'] == null
+                ? null
+                : Map<String, dynamic>.from(json['projectAnalytics'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: json['projectName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (prevProjectAnalytics case final value?) 'prevProjectAnalytics': value,
-    if (projectAnalytics case final value?) 'projectAnalytics': value,
-    'projectId': projectId,
-    if (projectName case final value?) 'projectName': value,
-  };
+        if (prevProjectAnalytics case final value?)
+          'prevProjectAnalytics': value,
+        if (projectAnalytics case final value?) 'projectAnalytics': value,
+        'projectId': projectId,
+        if (projectName case final value?) 'projectName': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithIsEnvVar implements SdkJsonModel {
   /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadWithIsEnvVarAction action;
+
   /// Optional enumerated value serialized in the `isEnvVar` wire field.
   final UserEventPayloadWithIsEnvVarIsEnvVar? isEnvVar;
+
   /// Optional `string` value serialized in the `note` wire field.
   final String? note;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -339,42 +434,63 @@ class UserEventPayloadWithIsEnvVar implements SdkJsonModel {
     Object? note = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithIsEnvVar(
-    action: identical(action, sdkOmittedValue) ? this.action : action as UserEventPayloadWithIsEnvVarAction,
-    isEnvVar: identical(isEnvVar, sdkOmittedValue) ? this.isEnvVar : isEnvVar as UserEventPayloadWithIsEnvVarIsEnvVar?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithIsEnvVar(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as UserEventPayloadWithIsEnvVarAction,
+        isEnvVar: identical(isEnvVar, sdkOmittedValue)
+            ? this.isEnvVar
+            : isEnvVar as UserEventPayloadWithIsEnvVarIsEnvVar?,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
   factory UserEventPayloadWithIsEnvVar.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithIsEnvVar(
-    action: sdkRequired<UserEventPayloadWithIsEnvVarAction>(
-      json['action'] != null ? UserEventPayloadWithIsEnvVarAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    isEnvVar: json['isEnvVar'] != null ? UserEventPayloadWithIsEnvVarIsEnvVar.fromJson(json['isEnvVar'] as bool) : null,
-    note: json['note'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithIsEnvVar(
+            action: sdkRequired<UserEventPayloadWithIsEnvVarAction>(
+              json['action'] != null
+                  ? UserEventPayloadWithIsEnvVarAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            isEnvVar: json['isEnvVar'] != null
+                ? UserEventPayloadWithIsEnvVarIsEnvVar.fromJson(
+                    json['isEnvVar'] as bool)
+                : null,
+            note: json['note'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
-    if (note case final value?) 'note': value,
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'action': action.toJson(),
+        if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
+        if (note case final value?) 'note': value,
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOptionalAvatarAndProjectId implements SdkJsonModel {
   /// Optional `string` value serialized in the `avatar` wire field.
   final String? avatar;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
@@ -394,37 +510,54 @@ class UserEventPayloadWithOptionalAvatarAndProjectId implements SdkJsonModel {
     Object? avatar = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalAvatarAndProjectId(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithOptionalAvatarAndProjectId(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithOptionalAvatarAndProjectId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalAvatarAndProjectId(
-    avatar: json['avatar'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithOptionalAvatarAndProjectId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalAvatarAndProjectId(
+            avatar: json['avatar'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithAvatarDarkMode implements SdkJsonModel {
   /// Optional `string` value serialized in the `avatarDarkMode` wire field.
   final String? avatarDarkMode;
+
   /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
+
   /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
-  const UserEventPayloadWithAvatarDarkMode({this.avatarDarkMode, required this.projectId, required this.projectName});
+  const UserEventPayloadWithAvatarDarkMode(
+      {this.avatarDarkMode,
+      required this.projectId,
+      required this.projectName});
 
   UserEventPayloadWithAvatarDarkMode Function({
     String? avatarDarkMode,
@@ -436,23 +569,35 @@ class UserEventPayloadWithAvatarDarkMode implements SdkJsonModel {
     Object? avatarDarkMode = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithAvatarDarkMode(
-    avatarDarkMode: identical(avatarDarkMode, sdkOmittedValue) ? this.avatarDarkMode : avatarDarkMode as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithAvatarDarkMode(
+        avatarDarkMode: identical(avatarDarkMode, sdkOmittedValue)
+            ? this.avatarDarkMode
+            : avatarDarkMode as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithAvatarDarkMode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAvatarDarkMode(
-    avatarDarkMode: json['avatarDarkMode'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithAvatarDarkMode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAvatarDarkMode(
+            avatarDarkMode: json['avatarDarkMode'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatarDarkMode case final value?) 'avatarDarkMode': value,
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        if (avatarDarkMode case final value?) 'avatarDarkMode': value,
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }

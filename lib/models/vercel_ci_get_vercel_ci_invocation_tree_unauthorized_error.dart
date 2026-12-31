@@ -8,32 +8,41 @@ part of 'vercel_ci_get_vercel_ci.dart';
 class GetVercelCiInvocationTreeUnauthorizedErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const GetVercelCiInvocationTreeUnauthorizedErrorError({required this.code, required this.message});
+  const GetVercelCiInvocationTreeUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  GetVercelCiInvocationTreeUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  GetVercelCiInvocationTreeUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetVercelCiInvocationTreeUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetVercelCiInvocationTreeUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetVercelCiInvocationTreeUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetVercelCiInvocationTreeUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationTreeUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetVercelCiInvocationTreeUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationTreeUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `GetVercelCiInvocationTreeUnauthorizedError` API schema.
@@ -43,28 +52,34 @@ class GetVercelCiInvocationTreeUnauthorizedError implements SdkJsonModel {
 
   const GetVercelCiInvocationTreeUnauthorizedError({required this.error});
 
-  GetVercelCiInvocationTreeUnauthorizedError Function({
-    GetVercelCiInvocationTreeUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationTreeUnauthorizedError Function(
+          {GetVercelCiInvocationTreeUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationTreeUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => GetVercelCiInvocationTreeUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiInvocationTreeUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiInvocationTreeUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiInvocationTreeUnauthorizedErrorError,
+      );
 
-  factory GetVercelCiInvocationTreeUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationTreeUnauthorizedError(
-    error: sdkRequired<GetVercelCiInvocationTreeUnauthorizedErrorError>(
-      json['error'] != null
-        ? GetVercelCiInvocationTreeUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiInvocationTreeUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationTreeUnauthorizedError(
+            error: sdkRequired<GetVercelCiInvocationTreeUnauthorizedErrorError>(
+              json['error'] != null
+                  ? GetVercelCiInvocationTreeUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

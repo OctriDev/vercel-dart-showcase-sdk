@@ -5,7 +5,7 @@ part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? cookie;
   final Map<String, String>? redirect;
 
@@ -14,95 +14,130 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCa
     this.redirect,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
+      Function({
     String? cookie,
     Map<String, String>? redirect,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
+      _copyWith({
     Object? cookie = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale(
-    cookie: identical(cookie, sdkOmittedValue) ? this.cookie : cookie as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as Map<String, String>?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale(
+            cookie: identical(cookie, sdkOmittedValue)
+                ? this.cookie
+                : cookie as String?,
+            redirect: identical(redirect, sdkOmittedValue)
+                ? this.redirect
+                : redirect as Map<String, String>?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale(
-    cookie: json['cookie'] as String?,
-    redirect: json['redirect'] == null ? null : Map<String, dynamic>.from(json['redirect'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale(
+            cookie: json['cookie'] as String?,
+            redirect: json['redirect'] == null
+                ? null
+                : Map<String, dynamic>.from(json['redirect'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cookie case final value?) 'cookie': value,
-    if (redirect case final value?) 'redirect': value,
-  };
+        if (cookie case final value?) 'cookie': value,
+        if (redirect case final value?) 'redirect': value,
+      };
 }
 
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate
-  implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction action;
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction
+      action;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
-    {required this.action}
-  );
+      {required this.action});
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction action
-  }) get copyWith => _copyWith;
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate Function(
+      {CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction
+          action}) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction,
-  );
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate
+      _copyWith({Object? action = sdkOmittedValue}) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
-    action: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction>(
-      json['action'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
+            action: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction>(
+              json['action'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive? caseSensitive;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck? check;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue? continue_;
+class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive?
+      caseSensitive;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck?
+      check;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue?
+      continue_;
   final String? dest;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination? destination;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination?
+      destination;
   final List<String>? env;
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>? has;
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>?
+      has;
   final Map<String, String>? headers;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant? important;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale? locale;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant?
+      important;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale?
+      locale;
   final List<String>? methods;
+
   /// A middleware index in the `middleware` key under the build result
   final double? middleware;
+
   /// A middleware key within the `output` key under the build result. Overrides a `middleware` definition.
   final String? middlewarePath;
+
   /// The original middleware matchers.
   final List<String>? middlewareRawSrc;
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>? missing;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate? mitigate;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride? override_;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl? respectOriginCacheControl;
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>?
+      missing;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate?
+      mitigate;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride?
+      override_;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl?
+      respectOriginCacheControl;
+
   /// Aliases for `src`, `dest`, and `status`. These provide consistency with the `rewrites`, `redirects`, and `headers`
   /// fields which use `source`, `destination`, and `statusCode`. During normalization, the string forms are converted
   /// to their canonical forms (`src`, `dest`, `status`) and stripped from the route object. `destination` may also be a
@@ -112,7 +147,9 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCa
   final String src;
   final double? status;
   final double? statusCode;
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>? transforms;
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>?
+      transforms;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive({
     this.caseSensitive,
@@ -140,33 +177,47 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCa
     this.transforms,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive? caseSensitive,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck? check,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue? continue_,
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+      Function({
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive?
+        caseSensitive,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck?
+        check,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue?
+        continue_,
     String? dest,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination? destination,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination?
+        destination,
     List<String>? env,
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>? has,
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>?
+        has,
     Map<String, String>? headers,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant? important,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale? locale,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant?
+        important,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale?
+        locale,
     List<String>? methods,
     double? middleware,
     String? middlewarePath,
     List<String>? middlewareRawSrc,
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>? missing,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate? mitigate,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride? override_,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl? respectOriginCacheControl,
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>?
+        missing,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate?
+        mitigate,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride?
+        override_,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl?
+        respectOriginCacheControl,
     String? source,
     String src,
     double? status,
     double? statusCode,
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>? transforms,
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>?
+        transforms,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+      _copyWith({
     Object? caseSensitive = sdkOmittedValue,
     Object? check = sdkOmittedValue,
     Object? continue_ = sdkOmittedValue,
@@ -190,174 +241,236 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCa
     Object? status = sdkOmittedValue,
     Object? statusCode = sdkOmittedValue,
     Object? transforms = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive(
-    caseSensitive: identical(
-      caseSensitive,
-      sdkOmittedValue,
-    )
-      ? this.caseSensitive
-      : caseSensitive as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive?,
-    check: identical(
-      check,
-      sdkOmittedValue,
-    )
-      ? this.check
-      : check as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck?,
-    continue_: identical(
-      continue_,
-      sdkOmittedValue,
-    )
-      ? this.continue_
-      : continue_ as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue?,
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    destination: identical(
-      destination,
-      sdkOmittedValue,
-    )
-      ? this.destination
-      : destination as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    has: identical(
-      has,
-      sdkOmittedValue,
-    )
-      ? this.has
-      : has as List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>?,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>?,
-    important: identical(important, sdkOmittedValue) ? this.important : important as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant?,
-    locale: identical(
-      locale,
-      sdkOmittedValue,
-    )
-      ? this.locale
-      : locale as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale?,
-    methods: identical(methods, sdkOmittedValue) ? this.methods : methods as List<String>?,
-    middleware: identical(middleware, sdkOmittedValue) ? this.middleware : middleware as double?,
-    middlewarePath: identical(middlewarePath, sdkOmittedValue) ? this.middlewarePath : middlewarePath as String?,
-    middlewareRawSrc: identical(
-      middlewareRawSrc,
-      sdkOmittedValue,
-    ) ? this.middlewareRawSrc : middlewareRawSrc as List<String>?,
-    missing: identical(
-      missing,
-      sdkOmittedValue,
-    )
-      ? this.missing
-      : missing as List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>?,
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    )
-      ? this.mitigate
-      : mitigate as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate?,
-    override_: identical(
-      override_,
-      sdkOmittedValue,
-    )
-      ? this.override_
-      : override_ as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride?,
-    respectOriginCacheControl: identical(
-      respectOriginCacheControl,
-      sdkOmittedValue,
-    )
-      ? this.respectOriginCacheControl
-      : respectOriginCacheControl as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double?,
-    statusCode: identical(statusCode, sdkOmittedValue) ? this.statusCode : statusCode as double?,
-    transforms: identical(
-      transforms,
-      sdkOmittedValue,
-    )
-      ? this.transforms
-      : transforms as List<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive(
+            caseSensitive: identical(
+              caseSensitive,
+              sdkOmittedValue,
+            )
+                ? this.caseSensitive
+                : caseSensitive
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive?,
+            check: identical(
+              check,
+              sdkOmittedValue,
+            )
+                ? this.check
+                : check
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck?,
+            continue_: identical(
+              continue_,
+              sdkOmittedValue,
+            )
+                ? this.continue_
+                : continue_
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue?,
+            dest:
+                identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+            destination: identical(
+              destination,
+              sdkOmittedValue,
+            )
+                ? this.destination
+                : destination
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination?,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            has: identical(
+              has,
+              sdkOmittedValue,
+            )
+                ? this.has
+                : has as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>?,
+            headers: identical(headers, sdkOmittedValue)
+                ? this.headers
+                : headers as Map<String, String>?,
+            important: identical(important, sdkOmittedValue)
+                ? this.important
+                : important
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant?,
+            locale: identical(
+              locale,
+              sdkOmittedValue,
+            )
+                ? this.locale
+                : locale
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale?,
+            methods: identical(methods, sdkOmittedValue)
+                ? this.methods
+                : methods as List<String>?,
+            middleware: identical(middleware, sdkOmittedValue)
+                ? this.middleware
+                : middleware as double?,
+            middlewarePath: identical(middlewarePath, sdkOmittedValue)
+                ? this.middlewarePath
+                : middlewarePath as String?,
+            middlewareRawSrc: identical(
+              middlewareRawSrc,
+              sdkOmittedValue,
+            )
+                ? this.middlewareRawSrc
+                : middlewareRawSrc as List<String>?,
+            missing: identical(
+              missing,
+              sdkOmittedValue,
+            )
+                ? this.missing
+                : missing as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>?,
+            mitigate: identical(
+              mitigate,
+              sdkOmittedValue,
+            )
+                ? this.mitigate
+                : mitigate
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate?,
+            override_: identical(
+              override_,
+              sdkOmittedValue,
+            )
+                ? this.override_
+                : override_
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride?,
+            respectOriginCacheControl: identical(
+              respectOriginCacheControl,
+              sdkOmittedValue,
+            )
+                ? this.respectOriginCacheControl
+                : respectOriginCacheControl
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl?,
+            source: identical(source, sdkOmittedValue)
+                ? this.source
+                : source as String?,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String,
+            status: identical(status, sdkOmittedValue)
+                ? this.status
+                : status as double?,
+            statusCode: identical(statusCode, sdkOmittedValue)
+                ? this.statusCode
+                : statusCode as double?,
+            transforms: identical(
+              transforms,
+              sdkOmittedValue,
+            )
+                ? this.transforms
+                : transforms as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive(
-    caseSensitive: json['caseSensitive'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive.fromJson(json['caseSensitive'] as bool)
-      : null,
-    check: json['check'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck.fromJson(json['check'] as bool)
-      : null,
-    continue_: json['continue'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue.fromJson(json['continue'] as bool)
-      : null,
-    dest: json['dest'] as String?,
-    destination: json['destination'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination.fromJson(json['destination'])
-      : null,
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    has: (json['has'] as List?)?.map(
-      (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem.fromJson(e)
-    ).toList(),
-    headers: json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    important: json['important'] != null ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant.fromJson(json['important'] as bool) : null,
-    locale: json['locale'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale.fromJson(json['locale'] as Map<String, dynamic>)
-      : null,
-    methods: (json['methods'] as List?)?.map((e) => e as String).toList(),
-    middleware: (json['middleware'] as num?)?.toDouble(),
-    middlewarePath: json['middlewarePath'] as String?,
-    middlewareRawSrc: (json['middlewareRawSrc'] as List?)?.map((e) => e as String).toList(),
-    missing: (json['missing'] as List?)?.map(
-      (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem.fromJson(e)
-    ).toList(),
-    mitigate: json['mitigate'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate.fromJson(
-      json['mitigate'] as Map<String, dynamic>
-    ) : null,
-    override_: json['override'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride.fromJson(json['override'] as bool)
-      : null,
-    respectOriginCacheControl: json['respectOriginCacheControl'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl.fromJson(
-      json['respectOriginCacheControl'] as bool
-    ) : null,
-    source: json['source'] as String?,
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    status: (json['status'] as num?)?.toDouble(),
-    statusCode: (json['statusCode'] as num?)?.toDouble(),
-    transforms: (json['transforms'] as List?)?.map(
-      (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem.fromJson(e)
-    ).toList(),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive(
+            caseSensitive: json['caseSensitive'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive
+                    .fromJson(json['caseSensitive'] as bool)
+                : null,
+            check: json['check'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck
+                    .fromJson(json['check'] as bool)
+                : null,
+            continue_: json['continue'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue
+                    .fromJson(json['continue'] as bool)
+                : null,
+            dest: json['dest'] as String?,
+            destination: json['destination'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination
+                    .fromJson(json['destination'])
+                : null,
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            has: (json['has'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem
+                        .fromJson(e))
+                .toList(),
+            headers: json['headers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['headers'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            important: json['important'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant
+                    .fromJson(json['important'] as bool)
+                : null,
+            locale: json['locale'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
+                    .fromJson(json['locale'] as Map<String, dynamic>)
+                : null,
+            methods:
+                (json['methods'] as List?)?.map((e) => e as String).toList(),
+            middleware: (json['middleware'] as num?)?.toDouble(),
+            middlewarePath: json['middlewarePath'] as String?,
+            middlewareRawSrc: (json['middlewareRawSrc'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            missing: (json['missing'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem
+                        .fromJson(e))
+                .toList(),
+            mitigate: json['mitigate'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate
+                    .fromJson(json['mitigate'] as Map<String, dynamic>)
+                : null,
+            override_: json['override'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride
+                    .fromJson(json['override'] as bool)
+                : null,
+            respectOriginCacheControl: json['respectOriginCacheControl'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl
+                    .fromJson(json['respectOriginCacheControl'] as bool)
+                : null,
+            source: json['source'] as String?,
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            status: (json['status'] as num?)?.toDouble(),
+            statusCode: (json['statusCode'] as num?)?.toDouble(),
+            transforms: (json['transforms'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem
+                        .fromJson(e))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (caseSensitive case final value?) 'caseSensitive': value.toJson(),
-    if (check case final value?) 'check': value.toJson(),
-    if (continue_ case final value?) 'continue': value.toJson(),
-    if (dest case final value?) 'dest': value,
-    if (destination case final value?) 'destination': value.toJson(),
-    if (env case final value?) 'env': value,
-    if (has case final value?) 'has': value.map((item) => item.toJson()).toList(),
-    if (headers case final value?) 'headers': value,
-    if (important case final value?) 'important': value.toJson(),
-    if (locale case final value?) 'locale': value.toJson(),
-    if (methods case final value?) 'methods': value,
-    if (middleware case final value?) 'middleware': value,
-    if (middlewarePath case final value?) 'middlewarePath': value,
-    if (middlewareRawSrc case final value?) 'middlewareRawSrc': value,
-    if (missing case final value?) 'missing': value.map((item) => item.toJson()).toList(),
-    if (mitigate case final value?) 'mitigate': value.toJson(),
-    if (override_ case final value?) 'override': value.toJson(),
-    if (respectOriginCacheControl case final value?) 'respectOriginCacheControl': value.toJson(),
-    if (source case final value?) 'source': value,
-    'src': src,
-    if (status case final value?) 'status': value,
-    if (statusCode case final value?) 'statusCode': value,
-    if (transforms case final value?) 'transforms': value.map((item) => item.toJson()).toList(),
-  };
+        if (caseSensitive case final value?) 'caseSensitive': value.toJson(),
+        if (check case final value?) 'check': value.toJson(),
+        if (continue_ case final value?) 'continue': value.toJson(),
+        if (dest case final value?) 'dest': value,
+        if (destination case final value?) 'destination': value.toJson(),
+        if (env case final value?) 'env': value,
+        if (has case final value?)
+          'has': value.map((item) => item.toJson()).toList(),
+        if (headers case final value?) 'headers': value,
+        if (important case final value?) 'important': value.toJson(),
+        if (locale case final value?) 'locale': value.toJson(),
+        if (methods case final value?) 'methods': value,
+        if (middleware case final value?) 'middleware': value,
+        if (middlewarePath case final value?) 'middlewarePath': value,
+        if (middlewareRawSrc case final value?) 'middlewareRawSrc': value,
+        if (missing case final value?)
+          'missing': value.map((item) => item.toJson()).toList(),
+        if (mitigate case final value?) 'mitigate': value.toJson(),
+        if (override_ case final value?) 'override': value.toJson(),
+        if (respectOriginCacheControl case final value?)
+          'respectOriginCacheControl': value.toJson(),
+        if (source case final value?) 'source': value,
+        'src': src,
+        if (status case final value?) 'status': value,
+        if (statusCode case final value?) 'statusCode': value,
+        if (transforms case final value?)
+          'transforms': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle
+    implements SdkJsonModel {
   final String? dest;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle handle;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle
+      handle;
   final String? src;
   final double? status;
 
@@ -368,93 +481,121 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHa
     this.status,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle
+      Function({
     String? dest,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle handle,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle
+        handle,
     String? src,
     double? status,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle
+      _copyWith({
     Object? dest = sdkOmittedValue,
     Object? handle = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle(
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    handle: identical(
-      handle,
-      sdkOmittedValue,
-    ) ? this.handle : handle as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle(
+            dest:
+                identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+            handle: identical(
+              handle,
+              sdkOmittedValue,
+            )
+                ? this.handle
+                : handle
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+            status: identical(status, sdkOmittedValue)
+                ? this.status
+                : status as double?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle(
-    dest: json['dest'] as String?,
-    handle: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle>(
-      json['handle'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle.fromJson(json['handle'] as String)
-        : null,
-      'handle',
-    ),
-    src: json['src'] as String?,
-    status: (json['status'] as num?)?.toDouble(),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle(
+            dest: json['dest'] as String?,
+            handle: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle>(
+              json['handle'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleHandle
+                      .fromJson(json['handle'] as String)
+                  : null,
+              'handle',
+            ),
+            src: json['src'] as String?,
+            status: (json['status'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (dest case final value?) 'dest': value,
-    'handle': handle.toJson(),
-    if (src case final value?) 'src': value,
-    if (status case final value?) 'status': value,
-  };
+        if (dest case final value?) 'dest': value,
+        'handle': handle.toJson(),
+        if (src case final value?) 'src': value,
+        if (status case final value?) 'status': value,
+      };
 }
 
-sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem extends SdkUnion {
+sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(json);
+        final value =
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(value);
+          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(json);
+        final value =
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleModel(value);
+          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandle
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithHandleModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

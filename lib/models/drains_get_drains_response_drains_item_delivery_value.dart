@@ -37,82 +37,117 @@ class GetDrainsResponseDrainsItemDeliveryValueHttp implements SdkJsonModel {
     Object? headers = sdkOmittedValue,
     Object? secret = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemDeliveryValueHttp(
-    compression: identical(
-      compression,
-      sdkOmittedValue,
-    ) ? this.compression : compression as GetDrainsResponseDrainsItemDeliveryValueHttpCompression?,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as GetDrainsResponseDrainsItemDeliveryValueHttpEncoding,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    secret: identical(
-      secret,
-      sdkOmittedValue,
-    ) ? this.secret : secret as GetDrainsResponseDrainsItemDeliveryValueHttpSecret?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDrainsResponseDrainsItemDeliveryValueHttpType,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemDeliveryValueHttp(
+        compression: identical(
+          compression,
+          sdkOmittedValue,
+        )
+            ? this.compression
+            : compression
+                as GetDrainsResponseDrainsItemDeliveryValueHttpCompression?,
+        encoding: identical(
+          encoding,
+          sdkOmittedValue,
+        )
+            ? this.encoding
+            : encoding as GetDrainsResponseDrainsItemDeliveryValueHttpEncoding,
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>,
+        secret: identical(
+          secret,
+          sdkOmittedValue,
+        )
+            ? this.secret
+            : secret as GetDrainsResponseDrainsItemDeliveryValueHttpSecret?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDrainsResponseDrainsItemDeliveryValueHttpType,
+      );
 
-  factory GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemDeliveryValueHttp(
-    compression: json['compression'] != null
-      ? GetDrainsResponseDrainsItemDeliveryValueHttpCompression.fromJson(json['compression'] as String)
-      : null,
-    encoding: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueHttpEncoding>(
-      json['encoding'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueHttpEncoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    secret: json['secret'] != null ? GetDrainsResponseDrainsItemDeliveryValueHttpSecret.fromJson(json['secret']) : null,
-    type: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueHttpType>(
-      json['type'] != null ? GetDrainsResponseDrainsItemDeliveryValueHttpType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemDeliveryValueHttp(
+            compression: json['compression'] != null
+                ? GetDrainsResponseDrainsItemDeliveryValueHttpCompression
+                    .fromJson(json['compression'] as String)
+                : null,
+            encoding: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueHttpEncoding>(
+              json['encoding'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueHttpEncoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            secret: json['secret'] != null
+                ? GetDrainsResponseDrainsItemDeliveryValueHttpSecret.fromJson(
+                    json['secret'])
+                : null,
+            type: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueHttpType>(
+              json['type'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueHttpType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (compression case final value?) 'compression': value.toJson(),
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint,
-    'headers': headers,
-    if (secret case final value?) 'secret': value.toJson(),
-    'type': type.toJson(),
-  };
+        if (compression case final value?) 'compression': value.toJson(),
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint,
+        'headers': headers,
+        if (secret case final value?) 'secret': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint implements SdkJsonModel {
+class GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint
+    implements SdkJsonModel {
   final String traces;
 
-  const GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint({required this.traces});
+  const GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint(
+      {required this.traces});
 
-  GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint Function({String traces}) get copyWith => _copyWith;
+  GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint Function(
+      {String traces}) get copyWith => _copyWith;
 
   GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint _copyWith(
-    {Object? traces = sdkOmittedValue}
-  ) => GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint(
-    traces: identical(traces, sdkOmittedValue) ? this.traces : traces as String,
-  );
+          {Object? traces = sdkOmittedValue}) =>
+      GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint(
+        traces:
+            identical(traces, sdkOmittedValue) ? this.traces : traces as String,
+      );
 
-  factory GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint(
-    traces: sdkRequired<String>(json['traces'] as String?, 'traces'),
-  ), json);
+  factory GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint(
+            traces: sdkRequired<String>(json['traces'] as String?, 'traces'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'traces': traces,
-  };
+        'traces': traces,
+      };
 }
 
 class GetDrainsResponseDrainsItemDeliveryValueOtlphttp implements SdkJsonModel {
@@ -144,65 +179,90 @@ class GetDrainsResponseDrainsItemDeliveryValueOtlphttp implements SdkJsonModel {
     Object? headers = sdkOmittedValue,
     Object? secret = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemDeliveryValueOtlphttp(
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as GetDrainsResponseDrainsItemDeliveryValueOtlphttpEncoding,
-    endpoint: identical(
-      endpoint,
-      sdkOmittedValue,
-    ) ? this.endpoint : endpoint as GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    secret: identical(
-      secret,
-      sdkOmittedValue,
-    ) ? this.secret : secret as GetDrainsResponseDrainsItemDeliveryValueOtlphttpSecret?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDrainsResponseDrainsItemDeliveryValueOtlphttpType,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemDeliveryValueOtlphttp(
+        encoding: identical(
+          encoding,
+          sdkOmittedValue,
+        )
+            ? this.encoding
+            : encoding
+                as GetDrainsResponseDrainsItemDeliveryValueOtlphttpEncoding,
+        endpoint: identical(
+          endpoint,
+          sdkOmittedValue,
+        )
+            ? this.endpoint
+            : endpoint
+                as GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>,
+        secret: identical(
+          secret,
+          sdkOmittedValue,
+        )
+            ? this.secret
+            : secret as GetDrainsResponseDrainsItemDeliveryValueOtlphttpSecret?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDrainsResponseDrainsItemDeliveryValueOtlphttpType,
+      );
 
-  factory GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemDeliveryValueOtlphttp(
-    encoding: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueOtlphttpEncoding>(
-      json['encoding'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueOtlphttpEncoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint>(
-      json['endpoint'] != null ? GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint.fromJson(
-        json['endpoint'] as Map<String, dynamic>
-      ) : null,
-      'endpoint',
-    ),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    secret: json['secret'] != null
-      ? GetDrainsResponseDrainsItemDeliveryValueOtlphttpSecret.fromJson(json['secret'])
-      : null,
-    type: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueOtlphttpType>(
-      json['type'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueOtlphttpType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemDeliveryValueOtlphttp(
+            encoding: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueOtlphttpEncoding>(
+              json['encoding'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueOtlphttpEncoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint>(
+              json['endpoint'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueOtlphttpEndpoint
+                      .fromJson(json['endpoint'] as Map<String, dynamic>)
+                  : null,
+              'endpoint',
+            ),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            secret: json['secret'] != null
+                ? GetDrainsResponseDrainsItemDeliveryValueOtlphttpSecret
+                    .fromJson(json['secret'])
+                : null,
+            type: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueOtlphttpType>(
+              json['type'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueOtlphttpType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint.toJson(),
-    'headers': headers,
-    if (secret case final value?) 'secret': value.toJson(),
-    'type': type.toJson(),
-  };
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint.toJson(),
+        'headers': headers,
+        if (secret case final value?) 'secret': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetDrainsResponseDrainsItemDeliveryValueClickhouse implements SdkJsonModel {
+class GetDrainsResponseDrainsItemDeliveryValueClickhouse
+    implements SdkJsonModel {
   final String endpoint;
   final String table;
   final GetDrainsResponseDrainsItemDeliveryValueClickhouseType type;
@@ -223,30 +283,41 @@ class GetDrainsResponseDrainsItemDeliveryValueClickhouse implements SdkJsonModel
     Object? endpoint = sdkOmittedValue,
     Object? table = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemDeliveryValueClickhouse(
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    table: identical(table, sdkOmittedValue) ? this.table : table as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDrainsResponseDrainsItemDeliveryValueClickhouseType,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemDeliveryValueClickhouse(
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        table: identical(table, sdkOmittedValue) ? this.table : table as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDrainsResponseDrainsItemDeliveryValueClickhouseType,
+      );
 
-  factory GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemDeliveryValueClickhouse(
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    table: sdkRequired<String>(json['table'] as String?, 'table'),
-    type: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueClickhouseType>(
-      json['type'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueClickhouseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemDeliveryValueClickhouse(
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            table: sdkRequired<String>(json['table'] as String?, 'table'),
+            type: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueClickhouseType>(
+              json['type'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueClickhouseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'endpoint': endpoint,
-    'table': table,
-    'type': type.toJson(),
-  };
+        'endpoint': endpoint,
+        'table': table,
+        'type': type.toJson(),
+      };
 }
 
 class GetDrainsResponseDrainsItemDeliveryValueS3 implements SdkJsonModel {
@@ -257,7 +328,8 @@ class GetDrainsResponseDrainsItemDeliveryValueS3 implements SdkJsonModel {
   final GetDrainsResponseDrainsItemDeliveryValueS3ObjectAcl? objectAcl;
   final String region;
   final String roleArn;
-  final GetDrainsResponseDrainsItemDeliveryValueS3ServerSideEncryption? serverSideEncryption;
+  final GetDrainsResponseDrainsItemDeliveryValueS3ServerSideEncryption?
+      serverSideEncryption;
   final GetDrainsResponseDrainsItemDeliveryValueS3Type type;
 
   const GetDrainsResponseDrainsItemDeliveryValueS3({
@@ -280,7 +352,8 @@ class GetDrainsResponseDrainsItemDeliveryValueS3 implements SdkJsonModel {
     GetDrainsResponseDrainsItemDeliveryValueS3ObjectAcl? objectAcl,
     String region,
     String roleArn,
-    GetDrainsResponseDrainsItemDeliveryValueS3ServerSideEncryption? serverSideEncryption,
+    GetDrainsResponseDrainsItemDeliveryValueS3ServerSideEncryption?
+        serverSideEncryption,
     GetDrainsResponseDrainsItemDeliveryValueS3Type type,
   }) get copyWith => _copyWith;
 
@@ -294,89 +367,125 @@ class GetDrainsResponseDrainsItemDeliveryValueS3 implements SdkJsonModel {
     Object? roleArn = sdkOmittedValue,
     Object? serverSideEncryption = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemDeliveryValueS3(
-    compression: identical(
-      compression,
-      sdkOmittedValue,
-    ) ? this.compression : compression as GetDrainsResponseDrainsItemDeliveryValueS3Compression,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as GetDrainsResponseDrainsItemDeliveryValueS3Encoding,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    fileStructure: identical(
-      fileStructure,
-      sdkOmittedValue,
-    ) ? this.fileStructure : fileStructure as GetDrainsResponseDrainsItemDeliveryValueS3FileStructure,
-    objectAcl: identical(
-      objectAcl,
-      sdkOmittedValue,
-    ) ? this.objectAcl : objectAcl as GetDrainsResponseDrainsItemDeliveryValueS3ObjectAcl?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String,
-    roleArn: identical(roleArn, sdkOmittedValue) ? this.roleArn : roleArn as String,
-    serverSideEncryption: identical(
-      serverSideEncryption,
-      sdkOmittedValue,
-    )
-      ? this.serverSideEncryption
-      : serverSideEncryption as GetDrainsResponseDrainsItemDeliveryValueS3ServerSideEncryption?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDrainsResponseDrainsItemDeliveryValueS3Type,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemDeliveryValueS3(
+        compression: identical(
+          compression,
+          sdkOmittedValue,
+        )
+            ? this.compression
+            : compression
+                as GetDrainsResponseDrainsItemDeliveryValueS3Compression,
+        encoding: identical(
+          encoding,
+          sdkOmittedValue,
+        )
+            ? this.encoding
+            : encoding as GetDrainsResponseDrainsItemDeliveryValueS3Encoding,
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        fileStructure: identical(
+          fileStructure,
+          sdkOmittedValue,
+        )
+            ? this.fileStructure
+            : fileStructure
+                as GetDrainsResponseDrainsItemDeliveryValueS3FileStructure,
+        objectAcl: identical(
+          objectAcl,
+          sdkOmittedValue,
+        )
+            ? this.objectAcl
+            : objectAcl as GetDrainsResponseDrainsItemDeliveryValueS3ObjectAcl?,
+        region:
+            identical(region, sdkOmittedValue) ? this.region : region as String,
+        roleArn: identical(roleArn, sdkOmittedValue)
+            ? this.roleArn
+            : roleArn as String,
+        serverSideEncryption: identical(
+          serverSideEncryption,
+          sdkOmittedValue,
+        )
+            ? this.serverSideEncryption
+            : serverSideEncryption
+                as GetDrainsResponseDrainsItemDeliveryValueS3ServerSideEncryption?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDrainsResponseDrainsItemDeliveryValueS3Type,
+      );
 
-  factory GetDrainsResponseDrainsItemDeliveryValueS3.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemDeliveryValueS3(
-    compression: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueS3Compression>(
-      json['compression'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueS3Compression.fromJson(json['compression'] as String)
-        : null,
-      'compression',
-    ),
-    encoding: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueS3Encoding>(
-      json['encoding'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueS3Encoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    fileStructure: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueS3FileStructure>(
-      json['fileStructure'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueS3FileStructure.fromJson(json['fileStructure'] as String)
-        : null,
-      'fileStructure',
-    ),
-    objectAcl: json['objectAcl'] != null
-      ? GetDrainsResponseDrainsItemDeliveryValueS3ObjectAcl.fromJson(json['objectAcl'] as String)
-      : null,
-    region: sdkRequired<String>(json['region'] as String?, 'region'),
-    roleArn: sdkRequired<String>(json['roleArn'] as String?, 'roleArn'),
-    serverSideEncryption: json['serverSideEncryption'] != null
-      ? GetDrainsResponseDrainsItemDeliveryValueS3ServerSideEncryption.fromJson(json['serverSideEncryption'] as String)
-      : null,
-    type: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueS3Type>(
-      json['type'] != null ? GetDrainsResponseDrainsItemDeliveryValueS3Type.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemDeliveryValueS3.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemDeliveryValueS3(
+            compression: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueS3Compression>(
+              json['compression'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueS3Compression
+                      .fromJson(json['compression'] as String)
+                  : null,
+              'compression',
+            ),
+            encoding:
+                sdkRequired<GetDrainsResponseDrainsItemDeliveryValueS3Encoding>(
+              json['encoding'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueS3Encoding.fromJson(
+                      json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            fileStructure: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueS3FileStructure>(
+              json['fileStructure'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueS3FileStructure
+                      .fromJson(json['fileStructure'] as String)
+                  : null,
+              'fileStructure',
+            ),
+            objectAcl: json['objectAcl'] != null
+                ? GetDrainsResponseDrainsItemDeliveryValueS3ObjectAcl.fromJson(
+                    json['objectAcl'] as String)
+                : null,
+            region: sdkRequired<String>(json['region'] as String?, 'region'),
+            roleArn: sdkRequired<String>(json['roleArn'] as String?, 'roleArn'),
+            serverSideEncryption: json['serverSideEncryption'] != null
+                ? GetDrainsResponseDrainsItemDeliveryValueS3ServerSideEncryption
+                    .fromJson(json['serverSideEncryption'] as String)
+                : null,
+            type: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueS3Type>(
+              json['type'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueS3Type.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'compression': compression.toJson(),
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint,
-    'fileStructure': fileStructure.toJson(),
-    if (objectAcl case final value?) 'objectAcl': value.toJson(),
-    'region': region,
-    'roleArn': roleArn,
-    if (serverSideEncryption case final value?) 'serverSideEncryption': value.toJson(),
-    'type': type.toJson(),
-  };
+        'compression': compression.toJson(),
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint,
+        'fileStructure': fileStructure.toJson(),
+        if (objectAcl case final value?) 'objectAcl': value.toJson(),
+        'region': region,
+        'roleArn': roleArn,
+        if (serverSideEncryption case final value?)
+          'serverSideEncryption': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class GetDrainsResponseDrainsItemDeliveryValueInternal implements SdkJsonModel {
   final GetDrainsResponseDrainsItemDeliveryValueInternalTarget target;
   final GetDrainsResponseDrainsItemDeliveryValueInternalType type;
 
-  const GetDrainsResponseDrainsItemDeliveryValueInternal({required this.target, required this.type});
+  const GetDrainsResponseDrainsItemDeliveryValueInternal(
+      {required this.target, required this.type});
 
   GetDrainsResponseDrainsItemDeliveryValueInternal Function({
     GetDrainsResponseDrainsItemDeliveryValueInternalTarget target,
@@ -386,35 +495,47 @@ class GetDrainsResponseDrainsItemDeliveryValueInternal implements SdkJsonModel {
   GetDrainsResponseDrainsItemDeliveryValueInternal _copyWith({
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemDeliveryValueInternal(
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetDrainsResponseDrainsItemDeliveryValueInternalTarget,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDrainsResponseDrainsItemDeliveryValueInternalType,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemDeliveryValueInternal(
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target as GetDrainsResponseDrainsItemDeliveryValueInternalTarget,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDrainsResponseDrainsItemDeliveryValueInternalType,
+      );
 
-  factory GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemDeliveryValueInternal(
-    target: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueInternalTarget>(
-      json['target'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueInternalTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueInternalType>(
-      json['type'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueInternalType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemDeliveryValueInternal(
+            target: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueInternalTarget>(
+              json['target'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueInternalTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueInternalType>(
+              json['type'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueInternalType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 sealed class GetDrainsResponseDrainsItemDeliveryValue extends SdkUnion {
@@ -422,27 +543,35 @@ sealed class GetDrainsResponseDrainsItemDeliveryValue extends SdkUnion {
   factory GetDrainsResponseDrainsItemDeliveryValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemDeliveryValueHttpModel(value); }
+        final value =
+            GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDrainsResponseDrainsItemDeliveryValueHttpModel(value);
+        }
       } catch (_) {}
       try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(json);
+        final value =
+            GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetDrainsResponseDrainsItemDeliveryValueOtlphttpModel(value);
         }
       } catch (_) {}
       try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(json);
+        final value =
+            GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetDrainsResponseDrainsItemDeliveryValueClickhouseModel(value);
         }
       } catch (_) {}
       try {
         final value = GetDrainsResponseDrainsItemDeliveryValueS3.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemDeliveryValueS3Model(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetDrainsResponseDrainsItemDeliveryValueS3Model(value);
+        }
       } catch (_) {}
       try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(json);
+        final value =
+            GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return GetDrainsResponseDrainsItemDeliveryValueInternalModel(value);
         }
@@ -450,59 +579,70 @@ sealed class GetDrainsResponseDrainsItemDeliveryValue extends SdkUnion {
     }
     try {
       return GetDrainsResponseDrainsItemDeliveryValueHttpModel(
-        GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDrainsResponseDrainsItemDeliveryValueOtlphttpModel(
-        GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDrainsResponseDrainsItemDeliveryValueClickhouseModel(
-        GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDrainsResponseDrainsItemDeliveryValueS3Model(
-        GetDrainsResponseDrainsItemDeliveryValueS3.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemDeliveryValueS3.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDrainsResponseDrainsItemDeliveryValueInternalModel(
-        GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDrainsResponseDrainsItemDeliveryValue");
+    throw FormatException(
+        "No variant matched for GetDrainsResponseDrainsItemDeliveryValue");
   }
 }
 
-final class GetDrainsResponseDrainsItemDeliveryValueHttpModel extends GetDrainsResponseDrainsItemDeliveryValue {
+final class GetDrainsResponseDrainsItemDeliveryValueHttpModel
+    extends GetDrainsResponseDrainsItemDeliveryValue {
   final GetDrainsResponseDrainsItemDeliveryValueHttp value;
   const GetDrainsResponseDrainsItemDeliveryValueHttpModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDrainsResponseDrainsItemDeliveryValueOtlphttpModel extends GetDrainsResponseDrainsItemDeliveryValue {
+final class GetDrainsResponseDrainsItemDeliveryValueOtlphttpModel
+    extends GetDrainsResponseDrainsItemDeliveryValue {
   final GetDrainsResponseDrainsItemDeliveryValueOtlphttp value;
   const GetDrainsResponseDrainsItemDeliveryValueOtlphttpModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDrainsResponseDrainsItemDeliveryValueClickhouseModel extends GetDrainsResponseDrainsItemDeliveryValue {
+final class GetDrainsResponseDrainsItemDeliveryValueClickhouseModel
+    extends GetDrainsResponseDrainsItemDeliveryValue {
   final GetDrainsResponseDrainsItemDeliveryValueClickhouse value;
   const GetDrainsResponseDrainsItemDeliveryValueClickhouseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDrainsResponseDrainsItemDeliveryValueS3Model extends GetDrainsResponseDrainsItemDeliveryValue {
+final class GetDrainsResponseDrainsItemDeliveryValueS3Model
+    extends GetDrainsResponseDrainsItemDeliveryValue {
   final GetDrainsResponseDrainsItemDeliveryValueS3 value;
   const GetDrainsResponseDrainsItemDeliveryValueS3Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDrainsResponseDrainsItemDeliveryValueInternalModel extends GetDrainsResponseDrainsItemDeliveryValue {
+final class GetDrainsResponseDrainsItemDeliveryValueInternalModel
+    extends GetDrainsResponseDrainsItemDeliveryValue {
   final GetDrainsResponseDrainsItemDeliveryValueInternal value;
   const GetDrainsResponseDrainsItemDeliveryValueInternalModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

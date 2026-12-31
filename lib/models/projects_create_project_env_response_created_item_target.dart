@@ -8,25 +8,31 @@ sealed class CreateProjectEnvResponseCreatedItemTarget extends SdkUnion {
   const CreateProjectEnvResponseCreatedItemTarget();
   factory CreateProjectEnvResponseCreatedItemTarget.fromJson(Object? json) {
     if (json is List) {
-      return CreateProjectEnvResponseCreatedItemTargetList(json.map((item) => item as String).toList());
+      return CreateProjectEnvResponseCreatedItemTargetList(
+          json.map((item) => item as String).toList());
     }
     try {
       return CreateProjectEnvResponseCreatedItemTargetPresetModel(
-        CreateProjectEnvResponseCreatedItemTargetPreset.fromJson(json as String)
-      );
+          CreateProjectEnvResponseCreatedItemTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateProjectEnvResponseCreatedItemTarget");
+    throw FormatException(
+        "No variant matched for CreateProjectEnvResponseCreatedItemTarget");
   }
 }
 
-final class CreateProjectEnvResponseCreatedItemTargetList extends CreateProjectEnvResponseCreatedItemTarget {
+final class CreateProjectEnvResponseCreatedItemTargetList
+    extends CreateProjectEnvResponseCreatedItemTarget {
   final List<String> value;
   const CreateProjectEnvResponseCreatedItemTargetList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class CreateProjectEnvResponseCreatedItemTargetPresetModel extends CreateProjectEnvResponseCreatedItemTarget {
+final class CreateProjectEnvResponseCreatedItemTargetPresetModel
+    extends CreateProjectEnvResponseCreatedItemTarget {
   final CreateProjectEnvResponseCreatedItemTargetPreset value;
   const CreateProjectEnvResponseCreatedItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

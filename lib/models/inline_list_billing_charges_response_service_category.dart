@@ -6,257 +6,297 @@ part of 'inline.dart';
 // Inline operation models
 /// High-level category of the service
 final class ListBillingChargesResponseServiceCategory {
-
   final String value;
 
   const ListBillingChargesResponseServiceCategory._(this.value);
 
   factory ListBillingChargesResponseServiceCategory.fromJson(String value) =>
-    ListBillingChargesResponseServiceCategory._(value);
+      ListBillingChargesResponseServiceCategory._(value);
 
-  static const aiAndMachineLearning = ListBillingChargesResponseServiceCategory._('AI and Machine Learning');
-  static const analytics = ListBillingChargesResponseServiceCategory._('Analytics');
-  static const businessApplications = ListBillingChargesResponseServiceCategory._('Business Applications');
+  static const aiAndMachineLearning =
+      ListBillingChargesResponseServiceCategory._('AI and Machine Learning');
+  static const analytics =
+      ListBillingChargesResponseServiceCategory._('Analytics');
+  static const businessApplications =
+      ListBillingChargesResponseServiceCategory._('Business Applications');
   static const compute = ListBillingChargesResponseServiceCategory._('Compute');
-  static const databases = ListBillingChargesResponseServiceCategory._('Databases');
-  static const developerTools = ListBillingChargesResponseServiceCategory._('Developer Tools');
-  static const identity = ListBillingChargesResponseServiceCategory._('Identity');
-  static const integration = ListBillingChargesResponseServiceCategory._('Integration');
-  static const internetOfThings = ListBillingChargesResponseServiceCategory._('Internet of Things');
-  static const managementAndGovernance = ListBillingChargesResponseServiceCategory._('Management and Governance');
+  static const databases =
+      ListBillingChargesResponseServiceCategory._('Databases');
+  static const developerTools =
+      ListBillingChargesResponseServiceCategory._('Developer Tools');
+  static const identity =
+      ListBillingChargesResponseServiceCategory._('Identity');
+  static const integration =
+      ListBillingChargesResponseServiceCategory._('Integration');
+  static const internetOfThings =
+      ListBillingChargesResponseServiceCategory._('Internet of Things');
+  static const managementAndGovernance =
+      ListBillingChargesResponseServiceCategory._('Management and Governance');
   static const media = ListBillingChargesResponseServiceCategory._('Media');
-  static const migration = ListBillingChargesResponseServiceCategory._('Migration');
+  static const migration =
+      ListBillingChargesResponseServiceCategory._('Migration');
   static const mobile = ListBillingChargesResponseServiceCategory._('Mobile');
-  static const multicloud = ListBillingChargesResponseServiceCategory._('Multicloud');
-  static const networking = ListBillingChargesResponseServiceCategory._('Networking');
+  static const multicloud =
+      ListBillingChargesResponseServiceCategory._('Multicloud');
+  static const networking =
+      ListBillingChargesResponseServiceCategory._('Networking');
   static const other = ListBillingChargesResponseServiceCategory._('Other');
-  static const security = ListBillingChargesResponseServiceCategory._('Security');
+  static const security =
+      ListBillingChargesResponseServiceCategory._('Security');
   static const storage = ListBillingChargesResponseServiceCategory._('Storage');
   static const web = ListBillingChargesResponseServiceCategory._('Web');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListBillingChargesResponseServiceCategory && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListBillingChargesResponseServiceCategory &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Highest-level classification of the contract commitment. 'Spend' for Pro ($20/month), 'Usage' for Enterprise (MIU
 /// allocation).
 final class ListContractCommitmentsResponseContractCommitmentCategory {
-
   final String value;
 
   const ListContractCommitmentsResponseContractCommitmentCategory._(this.value);
 
-  factory ListContractCommitmentsResponseContractCommitmentCategory.fromJson(String value) =>
-    ListContractCommitmentsResponseContractCommitmentCategory._(value);
+  factory ListContractCommitmentsResponseContractCommitmentCategory.fromJson(
+          String value) =>
+      ListContractCommitmentsResponseContractCommitmentCategory._(value);
 
-  static const spend = ListContractCommitmentsResponseContractCommitmentCategory._('Spend');
-  static const usage = ListContractCommitmentsResponseContractCommitmentCategory._('Usage');
+  static const spend =
+      ListContractCommitmentsResponseContractCommitmentCategory._('Spend');
+  static const usage =
+      ListContractCommitmentsResponseContractCommitmentCategory._('Usage');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListContractCommitmentsResponseContractCommitmentCategory && other.value == value;
+      other is ListContractCommitmentsResponseContractCommitmentCategory &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class EditRedirectResponseVersionIsLive {
-
   final bool value;
 
   const EditRedirectResponseVersionIsLive._(this.value);
 
-  factory EditRedirectResponseVersionIsLive.fromJson(bool value) => EditRedirectResponseVersionIsLive._(value);
+  factory EditRedirectResponseVersionIsLive.fromJson(bool value) =>
+      EditRedirectResponseVersionIsLive._(value);
 
   static const false_ = EditRedirectResponseVersionIsLive._(false);
   static const true_ = EditRedirectResponseVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRedirectResponseVersionIsLive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRedirectResponseVersionIsLive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class EditRedirectResponseVersionIsStaging {
-
   final bool value;
 
   const EditRedirectResponseVersionIsStaging._(this.value);
 
-  factory EditRedirectResponseVersionIsStaging.fromJson(bool value) => EditRedirectResponseVersionIsStaging._(value);
+  factory EditRedirectResponseVersionIsStaging.fromJson(bool value) =>
+      EditRedirectResponseVersionIsStaging._(value);
 
   static const false_ = EditRedirectResponseVersionIsStaging._(false);
   static const true_ = EditRedirectResponseVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EditRedirectResponseVersionIsStaging && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EditRedirectResponseVersionIsStaging && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class StageRedirectsResponseVersionIsLive {
-
   final bool value;
 
   const StageRedirectsResponseVersionIsLive._(this.value);
 
-  factory StageRedirectsResponseVersionIsLive.fromJson(bool value) => StageRedirectsResponseVersionIsLive._(value);
+  factory StageRedirectsResponseVersionIsLive.fromJson(bool value) =>
+      StageRedirectsResponseVersionIsLive._(value);
 
   static const false_ = StageRedirectsResponseVersionIsLive._(false);
   static const true_ = StageRedirectsResponseVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is StageRedirectsResponseVersionIsLive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is StageRedirectsResponseVersionIsLive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class StageRedirectsResponseVersionIsStaging {
-
   final bool value;
 
   const StageRedirectsResponseVersionIsStaging._(this.value);
 
   factory StageRedirectsResponseVersionIsStaging.fromJson(bool value) =>
-    StageRedirectsResponseVersionIsStaging._(value);
+      StageRedirectsResponseVersionIsStaging._(value);
 
   static const false_ = StageRedirectsResponseVersionIsStaging._(false);
   static const true_ = StageRedirectsResponseVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is StageRedirectsResponseVersionIsStaging && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is StageRedirectsResponseVersionIsStaging && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class RestoreRedirectsResponseVersionIsLive {
-
   final bool value;
 
   const RestoreRedirectsResponseVersionIsLive._(this.value);
 
-  factory RestoreRedirectsResponseVersionIsLive.fromJson(bool value) => RestoreRedirectsResponseVersionIsLive._(value);
+  factory RestoreRedirectsResponseVersionIsLive.fromJson(bool value) =>
+      RestoreRedirectsResponseVersionIsLive._(value);
 
   static const false_ = RestoreRedirectsResponseVersionIsLive._(false);
   static const true_ = RestoreRedirectsResponseVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is RestoreRedirectsResponseVersionIsLive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is RestoreRedirectsResponseVersionIsLive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class RestoreRedirectsResponseVersionIsStaging {
-
   final bool value;
 
   const RestoreRedirectsResponseVersionIsStaging._(this.value);
 
   factory RestoreRedirectsResponseVersionIsStaging.fromJson(bool value) =>
-    RestoreRedirectsResponseVersionIsStaging._(value);
+      RestoreRedirectsResponseVersionIsStaging._(value);
 
   static const false_ = RestoreRedirectsResponseVersionIsStaging._(false);
   static const true_ = RestoreRedirectsResponseVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is RestoreRedirectsResponseVersionIsStaging && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is RestoreRedirectsResponseVersionIsStaging && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class GetVersionsResponseVersionsItemIsLive {
-
   final bool value;
 
   const GetVersionsResponseVersionsItemIsLive._(this.value);
 
-  factory GetVersionsResponseVersionsItemIsLive.fromJson(bool value) => GetVersionsResponseVersionsItemIsLive._(value);
+  factory GetVersionsResponseVersionsItemIsLive.fromJson(bool value) =>
+      GetVersionsResponseVersionsItemIsLive._(value);
 
   static const false_ = GetVersionsResponseVersionsItemIsLive._(false);
   static const true_ = GetVersionsResponseVersionsItemIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetVersionsResponseVersionsItemIsLive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetVersionsResponseVersionsItemIsLive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class GetVersionsResponseVersionsItemIsStaging {
-
   final bool value;
 
   const GetVersionsResponseVersionsItemIsStaging._(this.value);
 
   factory GetVersionsResponseVersionsItemIsStaging.fromJson(bool value) =>
-    GetVersionsResponseVersionsItemIsStaging._(value);
+      GetVersionsResponseVersionsItemIsStaging._(value);
 
   static const false_ = GetVersionsResponseVersionsItemIsStaging._(false);
   static const true_ = GetVersionsResponseVersionsItemIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetVersionsResponseVersionsItemIsStaging && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetVersionsResponseVersionsItemIsStaging && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateVersionRequestBodyAction {
-
   final String value;
 
   const UpdateVersionRequestBodyAction._(this.value);
 
-  factory UpdateVersionRequestBodyAction.fromJson(String value) => UpdateVersionRequestBodyAction._(value);
+  factory UpdateVersionRequestBodyAction.fromJson(String value) =>
+      UpdateVersionRequestBodyAction._(value);
 
   static const promote = UpdateVersionRequestBodyAction._('promote');
   static const restore = UpdateVersionRequestBodyAction._('restore');
@@ -264,32 +304,38 @@ final class UpdateVersionRequestBodyAction {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateVersionRequestBodyAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateVersionRequestBodyAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class UpdateVersionResponseVersionIsLive {
-
   final bool value;
 
   const UpdateVersionResponseVersionIsLive._(this.value);
 
-  factory UpdateVersionResponseVersionIsLive.fromJson(bool value) => UpdateVersionResponseVersionIsLive._(value);
+  factory UpdateVersionResponseVersionIsLive.fromJson(bool value) =>
+      UpdateVersionResponseVersionIsLive._(value);
 
   static const false_ = UpdateVersionResponseVersionIsLive._(false);
   static const true_ = UpdateVersionResponseVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateVersionResponseVersionIsLive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateVersionResponseVersionIsLive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

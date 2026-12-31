@@ -27,18 +27,23 @@ Future<SearchDomainsResponse> searchDomains(ClientConfig config,
           query: {'teamId': teamId},
           body: {'domains': domains},
           operationId: 'searchDomains',
-          fromJsonRaw: (value) => SearchDomainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              SearchDomainsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Lists the top-level domains supported for domain registration. Use this operation to discover which TLDs are
 /// available before requesting TLD metadata or checking domain availability. The response is an array of TLD names.
@@ -50,18 +55,23 @@ Future<List<String>> getSupportedTlds(ClientConfig config,
           config: config,
           query: {'teamId': teamId},
           operationId: 'getSupportedTlds',
-          fromJsonRaw: (value) => (value as List).map((item) => item as String).toList(),
+          fromJsonRaw: (value) =>
+              (value as List).map((item) => item as String).toList(),
           options: requestOptions,
           errors: {
-            '400': (value) => HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves metadata for a specific top-level domain. Use this operation to find the language codes supported for the
 /// TLD and their corresponding language names. The response contains a map of supported language codes.
@@ -76,18 +86,22 @@ Future<GetTldResponse> getTld(ClientConfig config,
           config: config,
           query: {'teamId': teamId},
           operationId: 'getTld',
-          fromJsonRaw: (value) => GetTldResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetTldResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => GetTldBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves base price data for a top-level domain (TLD); premium domains may have different prices. Use `years` to
 /// request a registration term, or omit it to use the TLD's minimum term. For premium-domain pricing, use the endpoint
@@ -110,18 +124,22 @@ Future<GetTldPriceResponse> getTldPrice(ClientConfig config,
           config: config,
           query: {'years': years, 'teamId': teamId},
           operationId: 'getTldPrice',
-          fromJsonRaw: (value) => GetTldPriceResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetTldPriceResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => GetTldPriceBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves the availability status for a specific domain. Use `domain` to check whether the name is available before
 /// attempting to purchase it. If it is available, you can purchase it through the single-domain or multiple-domain
@@ -135,25 +153,31 @@ Future<GetDomainAvailabilityResponse> getDomainAvailability(ClientConfig config,
     {required String domain,
     String? teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDomainAvailabilityResponse>('GET',
+  return (await sdkRequest<GetDomainAvailabilityResponse>(
+          'GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/availability',
+              '/availability',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getDomainAvailability',
-          fromJsonRaw: (value) => GetDomainAvailabilityResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDomainAvailabilityResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
             '404': (value) => NotFound.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves price data for a specific domain, including purchase, renewal, and transfer prices. Use `years` to request
 /// pricing for a particular term, or omit it to use the minimum term for the domain's TLD.
@@ -167,24 +191,29 @@ Future<GetDomainPriceResponse> getDomainPrice(ClientConfig config,
     String? years,
     String? teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDomainPriceResponse>('GET',
+  return (await sdkRequest<GetDomainPriceResponse>(
+          'GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/price',
+              '/price',
           config: config,
           query: {'years': years, 'teamId': teamId},
           operationId: 'getDomainPrice',
-          fromJsonRaw: (value) => GetDomainPriceResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDomainPriceResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => GetDomainPriceBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves price data for multiple domains in one request. Supply `domains` with the names to price, and optionally
 /// set `years` to request a specific term; omitted terms use the minimum term for each TLD. Use the returned prices to
@@ -208,18 +237,22 @@ Future<GetBulkPriceResponse> getBulkPrice(ClientConfig config,
           query: {'teamId': teamId},
           body: {'domains': domains, 'years': SdkUtils.optional(years)},
           operationId: 'getBulkPrice',
-          fromJsonRaw: (value) => GetBulkPriceResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetBulkPriceResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => GetBulkPriceBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Checks the availability of multiple domains in one request. Supply `domains` with the names to check, up to 50 per
 /// request. If domains are available, you can purchase them through the single-domain or multiple-domain purchase
@@ -243,18 +276,23 @@ Future<GetBulkAvailabilityResponse> getBulkAvailability(ClientConfig config,
           query: {'teamId': teamId},
           body: {'domains': domains},
           operationId: 'getBulkAvailability',
-          fromJsonRaw: (value) => GetBulkAvailabilityResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetBulkAvailabilityResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves the contact information schema for a domain's TLD. Use the schema to identify any TLD-specific contact
 /// fields you need to supply when registering a domain. The required fields can differ between TLDs.
@@ -265,24 +303,29 @@ Future<Map<String, dynamic>> getContactInfoSchema(ClientConfig config,
     {required String domain,
     String? teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Map<String, dynamic>>('GET',
+  return (await sdkRequest<Map<String, dynamic>>(
+          'GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/contact-info/schema',
+              '/contact-info/schema',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getContactInfoSchema',
           fromJsonRaw: (value) => value as Map<String, dynamic>,
           options: requestOptions,
           errors: {
-            '400': (value) => GetContactInfoSchemaBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                GetContactInfoSchemaBadRequestError.fromJson(value),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                NotAuthorizedForScope.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves the authorization code for a domain registered with the domain registrar. Use this code when transferring
 /// the domain from the registrar to another registrar. The domain must be eligible for transfer out before its code can
@@ -293,26 +336,33 @@ Future<GetDomainAuthCodeResponse> getDomainAuthCode(ClientConfig config,
     {required String domain,
     String? teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDomainAuthCodeResponse>('GET',
+  return (await sdkRequest<GetDomainAuthCodeResponse>(
+          'GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/auth-code',
+              '/auth-code',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getDomainAuthCode',
-          fromJsonRaw: (value) => GetDomainAuthCodeResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDomainAuthCodeResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => GetDomainAuthCodeBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetDomainAuthCodePermissionDeniedError.fromJson(value),
-            '404': (value) => DomainNotFound.fromJson(value as Map<String, dynamic>),
-            '409': (value) => DomainCannotBeTransferedOutUntil.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                GetDomainAuthCodePermissionDeniedError.fromJson(value),
+            '404': (value) =>
+                DomainNotFound.fromJson(value as Map<String, dynamic>),
+            '409': (value) => DomainCannotBeTransferedOutUntil.fromJson(
+                value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Purchases a domain using the supplied registration term, renewal preference, expected price, and contact
 /// information. Provide `contactInformation` with the required registrant details and use the TLD contact schema to
@@ -358,18 +408,22 @@ Future<BuySingleDomainResponse> buySingleDomain(ClientConfig config,
             'languageCode': SdkUtils.optional(languageCode)
           },
           operationId: 'buySingleDomain',
-          fromJsonRaw: (value) => BuySingleDomainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              BuySingleDomainResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => BuySingleDomainBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => BuySingleDomainPermissionDeniedError.fromJson(value),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                BuySingleDomainPermissionDeniedError.fromJson(value),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Purchases multiple domains in one order using shared contact information. Supply `domains` with each domain's
 /// renewal preference, term, and expected price, and provide the registrant details in `contactInformation`. Include
@@ -394,18 +448,21 @@ Future<BuyDomainsResponse> buyDomains(ClientConfig config,
           query: {'teamId': teamId},
           body: {'domains': domains, 'contactInformation': contactInformation},
           operationId: 'buyDomains',
-          fromJsonRaw: (value) => BuyDomainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              BuyDomainsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => BuyDomainsBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
             '403': (value) => BuyDomainsPermissionDeniedError.fromJson(value),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Transfers a domain to the account from another registrar. Provide the losing registrar's `authCode`, the transfer
 /// term in `years`, the `expectedPrice`, and registrant `contactInformation`; set `autoRenew` to control future
@@ -433,9 +490,10 @@ Future<TransferInDomainResponse> transferInDomain(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateRange('expectedPrice', expectedPrice, min: 0.01);
 
-  return (await sdkRequest<TransferInDomainResponse>('POST',
+  return (await sdkRequest<TransferInDomainResponse>(
+          'POST',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/transfer',
+              '/transfer',
           config: config,
           query: {'teamId': teamId},
           body: {
@@ -446,18 +504,22 @@ Future<TransferInDomainResponse> transferInDomain(ClientConfig config,
             'contactInformation': contactInformation
           },
           operationId: 'transferInDomain',
-          fromJsonRaw: (value) => TransferInDomainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              TransferInDomainResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => TransferInDomainBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => TransferInDomainPermissionDeniedError.fromJson(value),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                TransferInDomainPermissionDeniedError.fromJson(value),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves the transfer status for a domain. Use the status to check the progress or outcome of an incoming domain
 /// transfer. The response reports the transfer's current state.
@@ -467,25 +529,31 @@ Future<GetDomainTransferInResponse> getDomainTransferIn(ClientConfig config,
     {required String domain,
     String? teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDomainTransferInResponse>('GET',
+  return (await sdkRequest<GetDomainTransferInResponse>(
+          'GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/transfer',
+              '/transfer',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getDomainTransferIn',
-          fromJsonRaw: (value) => GetDomainTransferInResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDomainTransferInResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetDomainTransferInPermissionDeniedError.fromJson(value),
+            '400': (value) =>
+                HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                GetDomainTransferInPermissionDeniedError.fromJson(value),
             '404': (value) => NotFound.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Renews a domain registered with Vercel for the specified number of years. Provide `years` and `expectedPrice`, and
 /// include `contactInformation` when updating the registrant details as part of the renewal. A 200 response includes
@@ -503,9 +571,10 @@ Future<RenewDomainResponse> renewDomain(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateRange('expectedPrice', expectedPrice, min: 0.01);
 
-  return (await sdkRequest<RenewDomainResponse>('POST',
+  return (await sdkRequest<RenewDomainResponse>(
+          'POST',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/renew',
+              '/renew',
           config: config,
           query: {'teamId': teamId},
           body: {
@@ -514,19 +583,23 @@ Future<RenewDomainResponse> renewDomain(ClientConfig config,
             'contactInformation': SdkUtils.optional(contactInformation)
           },
           operationId: 'renewDomain',
-          fromJsonRaw: (value) => RenewDomainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              RenewDomainResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
             '400': (value) => RenewDomainBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
             '403': (value) => RenewDomainPermissionDeniedError.fromJson(value),
-            '404': (value) => DomainNotFound.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '404': (value) =>
+                DomainNotFound.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Updates whether a domain is set to renew automatically. Set `autoRenew` to `true` or `false` to enable or disable
 /// automatic renewal for the specified domain. A 204 response confirms the setting was updated and contains no response
@@ -538,9 +611,10 @@ Future<void> updateDomainAutoRenew(ClientConfig config,
     required bool autoRenew,
     String? teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('PATCH',
+  return (await sdkRequest<void>(
+          'PATCH',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/auto-renew',
+              '/auto-renew',
           config: config,
           query: {'teamId': teamId},
           body: {'autoRenew': autoRenew},
@@ -548,16 +622,21 @@ Future<void> updateDomainAutoRenew(ClientConfig config,
           operationId: 'updateDomainAutoRenew',
           options: requestOptions,
           errors: {
-            '400': (value) => UpdateDomainAutoRenewBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => UpdateDomainAutoRenewPermissionDeniedError.fromJson(value),
-            '404': (value) => DomainNotFound.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                UpdateDomainAutoRenewBadRequestError.fromJson(value),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                UpdateDomainAutoRenewPermissionDeniedError.fromJson(value),
+            '404': (value) =>
+                DomainNotFound.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Updates the nameservers assigned to a domain. Provide `nameservers` as an array of valid nameserver values, or pass
 /// an empty array to use Vercel's default nameservers. A 204 response confirms the change and contains no response
@@ -569,9 +648,10 @@ Future<void> updateDomainNameservers(ClientConfig config,
     required List<String> nameservers,
     String? teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('PATCH',
+  return (await sdkRequest<void>(
+          'PATCH',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/nameservers',
+              '/nameservers',
           config: config,
           query: {'teamId': teamId},
           body: {'nameservers': nameservers},
@@ -579,16 +659,21 @@ Future<void> updateDomainNameservers(ClientConfig config,
           operationId: 'updateDomainNameservers',
           options: requestOptions,
           errors: {
-            '400': (value) => UpdateDomainNameserversBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => UpdateDomainNameserversPermissionDeniedError.fromJson(value),
-            '404': (value) => DomainNotFound.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                UpdateDomainNameserversBadRequestError.fromJson(value),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                UpdateDomainNameserversPermissionDeniedError.fromJson(value),
+            '404': (value) =>
+                DomainNotFound.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves the registrant contact verification status for a domain. Use this after purchasing a domain to check
 /// whether its registrant contact has been verified. A 400 is returned if the domain was bought less than 30 minutes
@@ -597,30 +682,38 @@ Future<void> updateDomainNameservers(ClientConfig config,
 /// Get the registrant contact verification status for a domain. Use this after purchasing a domain to determine whether
 /// the contact has been verified. Note that a bought_too_recently error will be returned if the domain was bought less
 /// than 30 minutes before the request.
-Future<GetDomainContactVerificationResponse>
-    getDomainContactVerification(ClientConfig config,
-        {required String domain,
-        String? teamId,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDomainContactVerificationResponse>('GET',
+Future<GetDomainContactVerificationResponse> getDomainContactVerification(
+    ClientConfig config,
+    {required String domain,
+    String? teamId,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetDomainContactVerificationResponse>(
+          'GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/contact-verification',
+              '/contact-verification',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getDomainContactVerification',
-          fromJsonRaw: (value) => GetDomainContactVerificationResponse.fromJson(value),
+          fromJsonRaw: (value) =>
+              GetDomainContactVerificationResponse.fromJson(value),
           options: requestOptions,
           errors: {
-            '400': (value) => GetDomainContactVerificationBadRequestError.fromJson(value),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetDomainContactVerificationPermissionDeniedError.fromJson(value),
-            '404': (value) => DomainNotFound.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                GetDomainContactVerificationBadRequestError.fromJson(value),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                GetDomainContactVerificationPermissionDeniedError.fromJson(
+                    value),
+            '404': (value) =>
+                DomainNotFound.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
-
 
 /// Retrieves information about a domain order using its order ID. Use the response to inspect the domains included in
 /// the order and its current status. The status is one of `draft`, `purchasing`, `completed`, or `failed`.
@@ -635,15 +728,20 @@ Future<GetOrderResponse> getOrder(ClientConfig config,
           config: config,
           query: {'teamId': teamId},
           operationId: 'getOrder',
-          fromJsonRaw: (value) => GetOrderResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetOrderResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '400': (value) => HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
-            '401': (value) => Unauthorized.fromJson(value as Map<String, dynamic>),
+            '400': (value) =>
+                HttpApiDecodeError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                Unauthorized.fromJson(value as Map<String, dynamic>),
             '403': (value) => GetOrderPermissionDeniedError.fromJson(value),
             '404': (value) => NotFound.fromJson(value as Map<String, dynamic>),
-            '429': (value) => TooManyRequests.fromJson(value as Map<String, dynamic>),
-            '500': (value) => InternalServerError.fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                TooManyRequests.fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                InternalServerError.fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }

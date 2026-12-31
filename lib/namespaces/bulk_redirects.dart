@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class BulkRedirectsNamespace {
   final ClientConfig _config;
   BulkRedirectsNamespace(ClientConfig config) : _config = config;
+
   /// Stages a new version of bulk redirects for a project. Supply `projectId` and `teamId` in the request body;
   /// `redirects` defaults to an empty array when omitted. A successful response includes the staged version and its
   /// alias.
@@ -179,5 +180,4 @@ class BulkRedirectsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

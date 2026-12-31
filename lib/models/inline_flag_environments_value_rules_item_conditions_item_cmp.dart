@@ -5,76 +5,99 @@ part of 'inline.dart';
 
 // Inline operation models
 final class FlagEnvironmentsValueRulesItemConditionsItemCmp {
-
   final String value;
 
   const FlagEnvironmentsValueRulesItemConditionsItemCmp._(this.value);
 
-  factory FlagEnvironmentsValueRulesItemConditionsItemCmp.fromJson(String value) =>
-    FlagEnvironmentsValueRulesItemConditionsItemCmp._(value);
+  factory FlagEnvironmentsValueRulesItemConditionsItemCmp.fromJson(
+          String value) =>
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._(value);
 
-  static const contains = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!contains');
-  static const endswith = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!endsWith');
+  static const contains =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!contains');
+  static const endswith =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!endsWith');
   static const eq = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!eq');
   static const ex = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!ex');
-  static const oneof = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!oneOf');
-  static const regex = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!regex');
-  static const startswith = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!startsWith');
-  static const after = FlagEnvironmentsValueRulesItemConditionsItemCmp._('after');
-  static const before = FlagEnvironmentsValueRulesItemConditionsItemCmp._('before');
-  static const contains2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('contains');
-  static const containsallof = FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsNoneOf');
-  static const endswith2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('endsWith');
+  static const oneof =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!oneOf');
+  static const regex =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!regex');
+  static const startswith =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!startsWith');
+  static const after =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('after');
+  static const before =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('before');
+  static const contains2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('contains');
+  static const containsallof =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsAllOf');
+  static const containsanyof =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsAnyOf');
+  static const containsnoneof =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsNoneOf');
+  static const endswith2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('endsWith');
   static const eq2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('eq');
   static const ex2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('ex');
   static const gt = FlagEnvironmentsValueRulesItemConditionsItemCmp._('gt');
   static const gte = FlagEnvironmentsValueRulesItemConditionsItemCmp._('gte');
   static const lt = FlagEnvironmentsValueRulesItemConditionsItemCmp._('lt');
   static const lte = FlagEnvironmentsValueRulesItemConditionsItemCmp._('lte');
-  static const oneof2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('oneOf');
-  static const regex2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('regex');
-  static const startswith2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('startsWith');
+  static const oneof2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('oneOf');
+  static const regex2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('regex');
+  static const startswith2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is FlagEnvironmentsValueRulesItemConditionsItemCmp && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase {
-
-  final bool value;
-
-  const FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(this.value);
-
-  factory FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(bool value) =>
-    FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
-
-  static const false_ = FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
-  static const true_ = FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
-
-  bool toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase && other.value == value;
+      other is FlagEnvironmentsValueRulesItemConditionsItemCmp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase {
+  final bool value;
+
+  const FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(
+      this.value);
+
+  factory FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(
+          bool value) =>
+      FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
+
+  static const false_ =
+      FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
+  static const true_ =
+      FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
+
+  bool toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `kind` wire field.
 final class FlagKind {
-
   final String value;
 
   const FlagKind._(this.value);
@@ -88,17 +111,18 @@ final class FlagKind {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagKind && other.value == value;
+  @override
+  bool operator ==(Object other) => other is FlagKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `permanent` wire field.
 final class FlagPermanent {
-
   final bool value;
 
   const FlagPermanent._(this.value);
@@ -110,39 +134,44 @@ final class FlagPermanent {
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagPermanent && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagPermanent && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional enumerated value serialized in the `seenInProduction` wire field.
 final class FlagSeenInProduction {
-
   final bool value;
 
   const FlagSeenInProduction._(this.value);
 
-  factory FlagSeenInProduction.fromJson(bool value) => FlagSeenInProduction._(value);
+  factory FlagSeenInProduction.fromJson(bool value) =>
+      FlagSeenInProduction._(value);
 
   static const false_ = FlagSeenInProduction._(false);
   static const true_ = FlagSeenInProduction._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagSeenInProduction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagSeenInProduction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `state` wire field.
 final class FlagState {
-
   final String value;
 
   const FlagState._(this.value);
@@ -154,12 +183,14 @@ final class FlagState {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagState && other.value == value;
+  @override
+  bool operator ==(Object other) => other is FlagState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `typeName` wire field.
@@ -168,14 +199,17 @@ enum FlagTypeName {
 
   static FlagTypeName fromJson(String value) {
     switch (value) {
-      case 'flag': return FlagTypeName.flag;
-      default: throw ArgumentError('Unknown FlagTypeName: $value');
+      case 'flag':
+        return FlagTypeName.flag;
+      default:
+        throw ArgumentError('Unknown FlagTypeName: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FlagTypeName.flag: return 'flag';
+      case FlagTypeName.flag:
+        return 'flag';
     }
   }
 
@@ -188,14 +222,18 @@ enum FlagEnvironmentsValueFallthroughVariantType {
 
   static FlagEnvironmentsValueFallthroughVariantType fromJson(String value) {
     switch (value) {
-      case 'variant': return FlagEnvironmentsValueFallthroughVariantType.variant;
-      default: throw ArgumentError('Unknown FlagEnvironmentsValueFallthroughVariantType: $value');
+      case 'variant':
+        return FlagEnvironmentsValueFallthroughVariantType.variant;
+      default:
+        throw ArgumentError(
+            'Unknown FlagEnvironmentsValueFallthroughVariantType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FlagEnvironmentsValueFallthroughVariantType.variant: return 'variant';
+      case FlagEnvironmentsValueFallthroughVariantType.variant:
+        return 'variant';
     }
   }
 
@@ -204,25 +242,29 @@ enum FlagEnvironmentsValueFallthroughVariantType {
 }
 
 final class FlagEnvironmentsValueFallthroughSplitBaseType {
-
   final String value;
 
   const FlagEnvironmentsValueFallthroughSplitBaseType._(this.value);
 
-  factory FlagEnvironmentsValueFallthroughSplitBaseType.fromJson(String value) =>
-    FlagEnvironmentsValueFallthroughSplitBaseType._(value);
+  factory FlagEnvironmentsValueFallthroughSplitBaseType.fromJson(
+          String value) =>
+      FlagEnvironmentsValueFallthroughSplitBaseType._(value);
 
-  static const entity = FlagEnvironmentsValueFallthroughSplitBaseType._('entity');
+  static const entity =
+      FlagEnvironmentsValueFallthroughSplitBaseType._('entity');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is FlagEnvironmentsValueFallthroughSplitBaseType && other.value == value;
+  bool operator ==(Object other) =>
+      other is FlagEnvironmentsValueFallthroughSplitBaseType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum FlagEnvironmentsValueFallthroughSplitType {
@@ -230,14 +272,18 @@ enum FlagEnvironmentsValueFallthroughSplitType {
 
   static FlagEnvironmentsValueFallthroughSplitType fromJson(String value) {
     switch (value) {
-      case 'split': return FlagEnvironmentsValueFallthroughSplitType.split;
-      default: throw ArgumentError('Unknown FlagEnvironmentsValueFallthroughSplitType: $value');
+      case 'split':
+        return FlagEnvironmentsValueFallthroughSplitType.split;
+      default:
+        throw ArgumentError(
+            'Unknown FlagEnvironmentsValueFallthroughSplitType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FlagEnvironmentsValueFallthroughSplitType.split: return 'split';
+      case FlagEnvironmentsValueFallthroughSplitType.split:
+        return 'split';
     }
   }
 
@@ -246,25 +292,29 @@ enum FlagEnvironmentsValueFallthroughSplitType {
 }
 
 final class FlagEnvironmentsValueFallthroughRolloutBaseType {
-
   final String value;
 
   const FlagEnvironmentsValueFallthroughRolloutBaseType._(this.value);
 
-  factory FlagEnvironmentsValueFallthroughRolloutBaseType.fromJson(String value) =>
-    FlagEnvironmentsValueFallthroughRolloutBaseType._(value);
+  factory FlagEnvironmentsValueFallthroughRolloutBaseType.fromJson(
+          String value) =>
+      FlagEnvironmentsValueFallthroughRolloutBaseType._(value);
 
-  static const entity = FlagEnvironmentsValueFallthroughRolloutBaseType._('entity');
+  static const entity =
+      FlagEnvironmentsValueFallthroughRolloutBaseType._('entity');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is FlagEnvironmentsValueFallthroughRolloutBaseType && other.value == value;
+  bool operator ==(Object other) =>
+      other is FlagEnvironmentsValueFallthroughRolloutBaseType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum FlagEnvironmentsValueFallthroughRolloutType {
@@ -272,14 +322,18 @@ enum FlagEnvironmentsValueFallthroughRolloutType {
 
   static FlagEnvironmentsValueFallthroughRolloutType fromJson(String value) {
     switch (value) {
-      case 'rollout': return FlagEnvironmentsValueFallthroughRolloutType.rollout;
-      default: throw ArgumentError('Unknown FlagEnvironmentsValueFallthroughRolloutType: $value');
+      case 'rollout':
+        return FlagEnvironmentsValueFallthroughRolloutType.rollout;
+      default:
+        throw ArgumentError(
+            'Unknown FlagEnvironmentsValueFallthroughRolloutType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FlagEnvironmentsValueFallthroughRolloutType.rollout: return 'rollout';
+      case FlagEnvironmentsValueFallthroughRolloutType.rollout:
+        return 'rollout';
     }
   }
 

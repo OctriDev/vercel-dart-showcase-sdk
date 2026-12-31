@@ -8,32 +8,44 @@ class GetDomainVerificationRecordResponse implements SdkJsonModel {
   final String txtRecord;
   final String verificationDomain;
 
-  const GetDomainVerificationRecordResponse({required this.txtRecord, required this.verificationDomain});
+  const GetDomainVerificationRecordResponse(
+      {required this.txtRecord, required this.verificationDomain});
 
-  GetDomainVerificationRecordResponse Function({String txtRecord, String verificationDomain}) get copyWith => _copyWith;
+  GetDomainVerificationRecordResponse Function(
+      {String txtRecord, String verificationDomain}) get copyWith => _copyWith;
 
   GetDomainVerificationRecordResponse _copyWith({
     Object? txtRecord = sdkOmittedValue,
     Object? verificationDomain = sdkOmittedValue,
-  }) => GetDomainVerificationRecordResponse(
-    txtRecord: identical(txtRecord, sdkOmittedValue) ? this.txtRecord : txtRecord as String,
-    verificationDomain: identical(
-      verificationDomain,
-      sdkOmittedValue,
-    ) ? this.verificationDomain : verificationDomain as String,
-  );
+  }) =>
+      GetDomainVerificationRecordResponse(
+        txtRecord: identical(txtRecord, sdkOmittedValue)
+            ? this.txtRecord
+            : txtRecord as String,
+        verificationDomain: identical(
+          verificationDomain,
+          sdkOmittedValue,
+        )
+            ? this.verificationDomain
+            : verificationDomain as String,
+      );
 
-  factory GetDomainVerificationRecordResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainVerificationRecordResponse(
-    txtRecord: sdkRequired<String>(json['txtRecord'] as String?, 'txtRecord'),
-    verificationDomain: sdkRequired<String>(json['verificationDomain'] as String?, 'verificationDomain'),
-  ), json);
+  factory GetDomainVerificationRecordResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainVerificationRecordResponse(
+            txtRecord:
+                sdkRequired<String>(json['txtRecord'] as String?, 'txtRecord'),
+            verificationDomain: sdkRequired<String>(
+                json['verificationDomain'] as String?, 'verificationDomain'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'txtRecord': txtRecord,
-    'verificationDomain': verificationDomain,
-  };
+        'txtRecord': txtRecord,
+        'verificationDomain': verificationDomain,
+      };
 }
 
 /// An object containing information of the domain creator, including the user's id, username, and email.
@@ -41,7 +53,8 @@ class ClaimDomainOwnershipResponseDomainCreator implements SdkJsonModel {
   final String? customerId;
   final String email;
   final String id;
-  final ClaimDomainOwnershipResponseDomainCreatorIsDomainReseller? isDomainReseller;
+  final ClaimDomainOwnershipResponseDomainCreatorIsDomainReseller?
+      isDomainReseller;
   final String username;
 
   const ClaimDomainOwnershipResponseDomainCreator({
@@ -66,72 +79,100 @@ class ClaimDomainOwnershipResponseDomainCreator implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? isDomainReseller = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => ClaimDomainOwnershipResponseDomainCreator(
-    customerId: identical(customerId, sdkOmittedValue) ? this.customerId : customerId as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isDomainReseller: identical(
-      isDomainReseller,
-      sdkOmittedValue,
-    ) ? this.isDomainReseller : isDomainReseller as ClaimDomainOwnershipResponseDomainCreatorIsDomainReseller?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      ClaimDomainOwnershipResponseDomainCreator(
+        customerId: identical(customerId, sdkOmittedValue)
+            ? this.customerId
+            : customerId as String?,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isDomainReseller: identical(
+          isDomainReseller,
+          sdkOmittedValue,
+        )
+            ? this.isDomainReseller
+            : isDomainReseller
+                as ClaimDomainOwnershipResponseDomainCreatorIsDomainReseller?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory ClaimDomainOwnershipResponseDomainCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ClaimDomainOwnershipResponseDomainCreator(
-    customerId: json['customerId'] as String?,
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isDomainReseller: json['isDomainReseller'] != null
-      ? ClaimDomainOwnershipResponseDomainCreatorIsDomainReseller.fromJson(json['isDomainReseller'] as bool)
-      : null,
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory ClaimDomainOwnershipResponseDomainCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ClaimDomainOwnershipResponseDomainCreator(
+            customerId: json['customerId'] as String?,
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isDomainReseller: json['isDomainReseller'] != null
+                ? ClaimDomainOwnershipResponseDomainCreatorIsDomainReseller
+                    .fromJson(json['isDomainReseller'] as bool)
+                : null,
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customerId case final value?) 'customerId': value,
-    'email': email,
-    'id': id,
-    if (isDomainReseller case final value?) 'isDomainReseller': value.toJson(),
-    'username': username,
-  };
+        if (customerId case final value?) 'customerId': value,
+        'email': email,
+        'id': id,
+        if (isDomainReseller case final value?)
+          'isDomainReseller': value.toJson(),
+        'username': username,
+      };
 }
 
 class ClaimDomainOwnershipResponseDomain implements SdkJsonModel {
   /// If it was purchased through Vercel, the timestamp in milliseconds when it was purchased.
   final double? boughtAt;
+
   /// Timestamp in milliseconds when the domain was created in the registry.
   final double createdAt;
+
   /// An object containing information of the domain creator, including the user's id, username, and email.
   final ClaimDomainOwnershipResponseDomainCreator creator;
+
   /// A list of custom nameservers for the domain to point to. Only applies to domains purchased with Vercel.
   final List<String>? customNameservers;
+
   /// Whether the domain is enrolled in Encrypted Client Hello. `auto` leaves the decision to Vercel, `enabled` always
   /// enrolls, and `disabled` never enrolls and opts out of automatic enrollment.
   final ClaimDomainOwnershipResponseDomainEchMode echMode;
+
   /// Timestamp in milliseconds at which the domain is set to expire. null if not bought with Vercel.
   final double? expiresAt;
+
   /// The unique identifier of the domain.
   final String id;
+
   /// A list of the intended nameservers for the domain to point to Vercel DNS.
   final List<String> intendedNameservers;
+
   /// The domain name.
   final String name;
+
   /// A list of the current nameservers of the domain.
   final List<String> nameservers;
+
   /// Indicates whether the domain is set to automatically renew.
   final ClaimDomainOwnershipResponseDomainRenew? renew;
+
   /// The type of service the domain is handled by. `external` if the DNS is externally handled, `zeit.world` if handled
   /// with Vercel, or `na` if the service is not available.
   final ClaimDomainOwnershipResponseDomainServiceType serviceType;
   final String? teamId;
+
   /// Timestamp in milliseconds at which the domain was successfully transferred into Vercel. `null` if the transfer is
   /// still processing or was never transferred in.
   final double? transferredAt;
+
   /// If transferred into Vercel, timestamp in milliseconds when the domain transfer was initiated.
   final double? transferStartedAt;
   final String userId;
+
   /// If the domain has the ownership verified.
   final ClaimDomainOwnershipResponseDomainVerified verified;
 
@@ -193,104 +234,154 @@ class ClaimDomainOwnershipResponseDomain implements SdkJsonModel {
     Object? transferStartedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => ClaimDomainOwnershipResponseDomain(
-    boughtAt: identical(boughtAt, sdkOmittedValue) ? this.boughtAt : boughtAt as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as ClaimDomainOwnershipResponseDomainCreator,
-    customNameservers: identical(
-      customNameservers,
-      sdkOmittedValue,
-    ) ? this.customNameservers : customNameservers as List<String>?,
-    echMode: identical(echMode, sdkOmittedValue) ? this.echMode : echMode as ClaimDomainOwnershipResponseDomainEchMode,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    intendedNameservers: identical(
-      intendedNameservers,
-      sdkOmittedValue,
-    ) ? this.intendedNameservers : intendedNameservers as List<String>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nameservers: identical(nameservers, sdkOmittedValue) ? this.nameservers : nameservers as List<String>,
-    renew: identical(renew, sdkOmittedValue) ? this.renew : renew as ClaimDomainOwnershipResponseDomainRenew?,
-    serviceType: identical(
-      serviceType,
-      sdkOmittedValue,
-    ) ? this.serviceType : serviceType as ClaimDomainOwnershipResponseDomainServiceType,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    transferredAt: identical(transferredAt, sdkOmittedValue) ? this.transferredAt : transferredAt as double?,
-    transferStartedAt: identical(
-      transferStartedAt,
-      sdkOmittedValue,
-    ) ? this.transferStartedAt : transferStartedAt as double?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as ClaimDomainOwnershipResponseDomainVerified,
-  );
+  }) =>
+      ClaimDomainOwnershipResponseDomain(
+        boughtAt: identical(boughtAt, sdkOmittedValue)
+            ? this.boughtAt
+            : boughtAt as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as ClaimDomainOwnershipResponseDomainCreator,
+        customNameservers: identical(
+          customNameservers,
+          sdkOmittedValue,
+        )
+            ? this.customNameservers
+            : customNameservers as List<String>?,
+        echMode: identical(echMode, sdkOmittedValue)
+            ? this.echMode
+            : echMode as ClaimDomainOwnershipResponseDomainEchMode,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        intendedNameservers: identical(
+          intendedNameservers,
+          sdkOmittedValue,
+        )
+            ? this.intendedNameservers
+            : intendedNameservers as List<String>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nameservers: identical(nameservers, sdkOmittedValue)
+            ? this.nameservers
+            : nameservers as List<String>,
+        renew: identical(renew, sdkOmittedValue)
+            ? this.renew
+            : renew as ClaimDomainOwnershipResponseDomainRenew?,
+        serviceType: identical(
+          serviceType,
+          sdkOmittedValue,
+        )
+            ? this.serviceType
+            : serviceType as ClaimDomainOwnershipResponseDomainServiceType,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        transferredAt: identical(transferredAt, sdkOmittedValue)
+            ? this.transferredAt
+            : transferredAt as double?,
+        transferStartedAt: identical(
+          transferStartedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferStartedAt
+            : transferStartedAt as double?,
+        userId:
+            identical(userId, sdkOmittedValue) ? this.userId : userId as String,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified as ClaimDomainOwnershipResponseDomainVerified,
+      );
 
-  factory ClaimDomainOwnershipResponseDomain.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ClaimDomainOwnershipResponseDomain(
-    boughtAt: (json['boughtAt'] as num?)?.toDouble(),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    creator: sdkRequired<ClaimDomainOwnershipResponseDomainCreator>(
-      json['creator'] != null
-        ? ClaimDomainOwnershipResponseDomainCreator.fromJson(json['creator'] as Map<String, dynamic>)
-        : null,
-      'creator',
-    ),
-    customNameservers: (json['customNameservers'] as List?)?.map((e) => e as String).toList(),
-    echMode: sdkRequired<ClaimDomainOwnershipResponseDomainEchMode>(
-      json['echMode'] != null ? ClaimDomainOwnershipResponseDomainEchMode.fromJson(json['echMode'] as String) : null,
-      'echMode',
-    ),
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    intendedNameservers: sdkRequired<List<String>>(
-      (json['intendedNameservers'] as List?)?.map((e) => e as String).toList(),
-      'intendedNameservers',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nameservers: sdkRequired<List<String>>(
-      (json['nameservers'] as List?)?.map((e) => e as String).toList(),
-      'nameservers',
-    ),
-    renew: json['renew'] != null ? ClaimDomainOwnershipResponseDomainRenew.fromJson(json['renew'] as bool) : null,
-    serviceType: sdkRequired<ClaimDomainOwnershipResponseDomainServiceType>(
-      json['serviceType'] != null
-        ? ClaimDomainOwnershipResponseDomainServiceType.fromJson(json['serviceType'] as String)
-        : null,
-      'serviceType',
-    ),
-    teamId: json['teamId'] as String?,
-    transferredAt: (json['transferredAt'] as num?)?.toDouble(),
-    transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
-    userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
-    verified: sdkRequired<ClaimDomainOwnershipResponseDomainVerified>(
-      json['verified'] != null ? ClaimDomainOwnershipResponseDomainVerified.fromJson(json['verified'] as bool) : null,
-      'verified',
-    ),
-  ), json);
+  factory ClaimDomainOwnershipResponseDomain.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ClaimDomainOwnershipResponseDomain(
+            boughtAt: (json['boughtAt'] as num?)?.toDouble(),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            creator: sdkRequired<ClaimDomainOwnershipResponseDomainCreator>(
+              json['creator'] != null
+                  ? ClaimDomainOwnershipResponseDomainCreator.fromJson(
+                      json['creator'] as Map<String, dynamic>)
+                  : null,
+              'creator',
+            ),
+            customNameservers: (json['customNameservers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            echMode: sdkRequired<ClaimDomainOwnershipResponseDomainEchMode>(
+              json['echMode'] != null
+                  ? ClaimDomainOwnershipResponseDomainEchMode.fromJson(
+                      json['echMode'] as String)
+                  : null,
+              'echMode',
+            ),
+            expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            intendedNameservers: sdkRequired<List<String>>(
+              (json['intendedNameservers'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'intendedNameservers',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nameservers: sdkRequired<List<String>>(
+              (json['nameservers'] as List?)?.map((e) => e as String).toList(),
+              'nameservers',
+            ),
+            renew: json['renew'] != null
+                ? ClaimDomainOwnershipResponseDomainRenew.fromJson(
+                    json['renew'] as bool)
+                : null,
+            serviceType:
+                sdkRequired<ClaimDomainOwnershipResponseDomainServiceType>(
+              json['serviceType'] != null
+                  ? ClaimDomainOwnershipResponseDomainServiceType.fromJson(
+                      json['serviceType'] as String)
+                  : null,
+              'serviceType',
+            ),
+            teamId: json['teamId'] as String?,
+            transferredAt: (json['transferredAt'] as num?)?.toDouble(),
+            transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
+            userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
+            verified: sdkRequired<ClaimDomainOwnershipResponseDomainVerified>(
+              json['verified'] != null
+                  ? ClaimDomainOwnershipResponseDomainVerified.fromJson(
+                      json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'boughtAt': boughtAt,
-    'createdAt': createdAt,
-    'creator': creator.toJson(),
-    if (customNameservers case final value?) 'customNameservers': value,
-    'echMode': echMode.toJson(),
-    'expiresAt': expiresAt,
-    'id': id,
-    'intendedNameservers': intendedNameservers,
-    'name': name,
-    'nameservers': nameservers,
-    if (renew case final value?) 'renew': value.toJson(),
-    'serviceType': serviceType.toJson(),
-    'teamId': teamId,
-    if (transferredAt case final value?) 'transferredAt': value,
-    if (transferStartedAt case final value?) 'transferStartedAt': value,
-    'userId': userId,
-    'verified': verified.toJson(),
-  };
+        'boughtAt': boughtAt,
+        'createdAt': createdAt,
+        'creator': creator.toJson(),
+        if (customNameservers case final value?) 'customNameservers': value,
+        'echMode': echMode.toJson(),
+        'expiresAt': expiresAt,
+        'id': id,
+        'intendedNameservers': intendedNameservers,
+        'name': name,
+        'nameservers': nameservers,
+        if (renew case final value?) 'renew': value.toJson(),
+        'serviceType': serviceType.toJson(),
+        'teamId': teamId,
+        if (transferredAt case final value?) 'transferredAt': value,
+        if (transferStartedAt case final value?) 'transferStartedAt': value,
+        'userId': userId,
+        'verified': verified.toJson(),
+      };
 }
 
 class ClaimDomainOwnershipResponse implements SdkJsonModel {
@@ -298,33 +389,41 @@ class ClaimDomainOwnershipResponse implements SdkJsonModel {
 
   const ClaimDomainOwnershipResponse({required this.domain});
 
-  ClaimDomainOwnershipResponse Function({ClaimDomainOwnershipResponseDomain domain}) get copyWith => _copyWith;
+  ClaimDomainOwnershipResponse Function(
+      {ClaimDomainOwnershipResponseDomain domain}) get copyWith => _copyWith;
 
-  ClaimDomainOwnershipResponse _copyWith({Object? domain = sdkOmittedValue}) => ClaimDomainOwnershipResponse(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as ClaimDomainOwnershipResponseDomain,
-  );
+  ClaimDomainOwnershipResponse _copyWith({Object? domain = sdkOmittedValue}) =>
+      ClaimDomainOwnershipResponse(
+        domain: identical(domain, sdkOmittedValue)
+            ? this.domain
+            : domain as ClaimDomainOwnershipResponseDomain,
+      );
 
   factory ClaimDomainOwnershipResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ClaimDomainOwnershipResponse(
-    domain: sdkRequired<ClaimDomainOwnershipResponseDomain>(
-      json['domain'] != null
-        ? ClaimDomainOwnershipResponseDomain.fromJson(json['domain'] as Map<String, dynamic>)
-        : null,
-      'domain',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          ClaimDomainOwnershipResponse(
+            domain: sdkRequired<ClaimDomainOwnershipResponseDomain>(
+              json['domain'] != null
+                  ? ClaimDomainOwnershipResponseDomain.fromJson(
+                      json['domain'] as Map<String, dynamic>)
+                  : null,
+              'domain',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain.toJson(),
-  };
+        'domain': domain.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
 /// the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
-class GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem implements SdkJsonModel {
+class GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -349,31 +448,38 @@ class GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem implemen
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
-class GetDomainProjectDomainsResponseProjectDomainsItem implements SdkJsonModel {
+class GetDomainProjectDomainsResponseProjectDomainsItem
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -381,13 +487,17 @@ class GetDomainProjectDomainsResponseProjectDomainsItem implements SdkJsonModel 
   final String name;
   final String projectId;
   final String? redirect;
-  final GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode? redirectStatusCode;
+  final GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem>? verification;
+  final List<GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
   final GetDomainProjectDomainsResponseProjectDomainsItemVerified verified;
@@ -414,9 +524,11 @@ class GetDomainProjectDomainsResponseProjectDomainsItem implements SdkJsonModel 
     String name,
     String projectId,
     String? redirect,
-    GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode? redirectStatusCode,
+    GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem>? verification,
+    List<GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem>?
+        verification,
     GetDomainProjectDomainsResponseProjectDomainsItemVerified verified,
   }) get copyWith => _copyWith;
 
@@ -432,71 +544,104 @@ class GetDomainProjectDomainsResponseProjectDomainsItem implements SdkJsonModel 
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => GetDomainProjectDomainsResponseProjectDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    ) ? this.verification : verification as List<GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as GetDomainProjectDomainsResponseProjectDomainsItemVerified,
-  );
+  }) =>
+      GetDomainProjectDomainsResponseProjectDomainsItem(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification as List<
+                GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem>?,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified
+                as GetDomainProjectDomainsResponseProjectDomainsItemVerified,
+      );
 
-  factory GetDomainProjectDomainsResponseProjectDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainProjectDomainsResponseProjectDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<GetDomainProjectDomainsResponseProjectDomainsItemVerified>(
-      json['verified'] != null
-        ? GetDomainProjectDomainsResponseProjectDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory GetDomainProjectDomainsResponseProjectDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainProjectDomainsResponseProjectDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                GetDomainProjectDomainsResponseProjectDomainsItemVerified>(
+              json['verified'] != null
+                  ? GetDomainProjectDomainsResponseProjectDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }

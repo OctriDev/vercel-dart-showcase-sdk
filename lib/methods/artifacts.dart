@@ -33,7 +33,8 @@ Future<void> recordEvents(ClientConfig config,
     validateLength('x-artifact-client-ci', xArtifactClientCi, max: 50);
   }
   if (xArtifactClientInteractive != null) {
-    validateRange('x-artifact-client-interactive', xArtifactClientInteractive, min: 0, max: 1);
+    validateRange('x-artifact-client-interactive', xArtifactClientInteractive,
+        min: 0, max: 1);
   }
 
   return (await sdkRequest<void>('POST', '/v8/artifacts/events',
@@ -49,7 +50,6 @@ Future<void> recordEvents(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the Remote Caching status for a team or user. Use `teamId` or `slug` to make the request on behalf of a
 /// team; the response indicates whether Remote Caching is enabled, disabled, or disabled due to usage limits.
@@ -69,7 +69,6 @@ Future<StatusResponse> status(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads an artifact to the cache using its hash. Send the artifact as an octet-stream body and provide its size in
 /// the `Content-Length` header. The uploaded artifact can then be downloaded using the same hash.
@@ -109,7 +108,8 @@ Future<UploadArtifactResponse> uploadArtifact(ClientConfig config,
     validateLength('x-artifact-client-ci', xArtifactClientCi, max: 50);
   }
   if (xArtifactClientInteractive != null) {
-    validateRange('x-artifact-client-interactive', xArtifactClientInteractive, min: 0, max: 1);
+    validateRange('x-artifact-client-interactive', xArtifactClientInteractive,
+        min: 0, max: 1);
   }
   if (xArtifactTag != null) {
     validateLength('x-artifact-tag', xArtifactTag, max: 600);
@@ -136,11 +136,11 @@ Future<UploadArtifactResponse> uploadArtifact(ClientConfig config,
             'x-artifact-dirty-hash': xArtifactDirtyHash,
           }),
           operationId: 'uploadArtifact',
-          fromJsonRaw: (value) => UploadArtifactResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UploadArtifactResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves an artifact from the cache by its hash. Use `hash` to identify the artifact and check the response content
 /// length and body when downloading the octet-stream data. You can use the client headers to identify the CI
@@ -167,7 +167,8 @@ Future<List<int>> downloadArtifact(ClientConfig config,
     validateLength('x-artifact-client-ci', xArtifactClientCi, max: 50);
   }
   if (xArtifactClientInteractive != null) {
-    validateRange('x-artifact-client-interactive', xArtifactClientInteractive, min: 0, max: 1);
+    validateRange('x-artifact-client-interactive', xArtifactClientInteractive,
+        min: 0, max: 1);
   }
 
   return (await sdkRequest<List<int>>(
@@ -183,7 +184,6 @@ Future<List<int>> downloadArtifact(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Checks whether an artifact with the specified hash exists in the cache. Use `hash` to identify the artifact; the
 /// response contains headers only and no body. The request otherwise has the same behavior as a `GET` request to the
@@ -210,7 +210,6 @@ Future<void> artifactExists(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves cache information for multiple artifacts. Supply the artifact hashes in the `hashes` array to query
 /// information about each one. Use `teamId` or `slug` to make the request on behalf of a team.
 ///
@@ -219,12 +218,12 @@ Future<void> artifactExists(ClientConfig config,
 /// [hashes] artifact hashes
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<Map<String, ArtifactQueryResponseValue?>>
-    artifactQuery(ClientConfig config,
-        {required List<String> hashes,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<Map<String, ArtifactQueryResponseValue?>> artifactQuery(
+    ClientConfig config,
+    {required List<String> hashes,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, ArtifactQueryResponseValue?>>(
           'POST', '/v8/artifacts',
           config: config,
@@ -232,12 +231,14 @@ Future<Map<String, ArtifactQueryResponseValue?>>
           body: {'hashes': hashes},
           operationId: 'artifactQuery',
           fromJsonRaw: (value) => Map<String, dynamic>.from(value as Map).map(
-            (key, value) => MapEntry(key, value == null ? null : ArtifactQueryResponseValue.fromJson(value))
-          ),
+              (key, value) => MapEntry(
+                  key,
+                  value == null
+                      ? null
+                      : ArtifactQueryResponseValue.fromJson(value))),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes all cache artifacts stored for the authenticated team or user, clearing the Remote Cache. Use `teamId` or
 /// `slug` to select a team; subsequent builds repopulate the cache.
@@ -254,7 +255,8 @@ Future<DeleteAllArtifactsResponse> deleteAllArtifacts(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteAllArtifacts',
-          fromJsonRaw: (value) => DeleteAllArtifactsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => DeleteAllArtifactsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

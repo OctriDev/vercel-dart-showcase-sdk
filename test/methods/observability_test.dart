@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/observability.dart' as observability_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/observability.dart'
+    as observability_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -20,7 +22,8 @@ void main() {
         filter: 'filter',
         limit: 1,
         orderBy: 'orderBy',
-        orderDirection: CreateObservabilityQueryRequestBodyOrderDirection.fromJson('asc'),
+        orderDirection:
+            CreateObservabilityQueryRequestBodyOrderDirection.fromJson('asc'),
         granularity: {},
         startTime: '2024-01-01T00:00:00Z',
         endTime: '2024-01-01T00:00:00Z',
@@ -31,7 +34,8 @@ void main() {
 
     test('getObservabilityConfigurationProjects', () async {
       final example = MethodExample('getObservabilityConfigurationProjects');
-      final actual = await observability_methods.getObservabilityConfigurationProjects(
+      final actual =
+          await observability_methods.getObservabilityConfigurationProjects(
         config,
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
@@ -47,13 +51,15 @@ void main() {
 
     test('getObservabilitySchemaByMetricId', () async {
       final example = MethodExample('getObservabilitySchemaByMetricId');
-      final actual = await observability_methods.getObservabilitySchemaByMetricId(config, metricId: 'metric-1');
+      final actual = await observability_methods
+          .getObservabilitySchemaByMetricId(config, metricId: 'metric-1');
       example.expectAnswer(actual);
     });
 
     test('updateObservabilityConfigurationProject', () async {
       final example = MethodExample('updateObservabilityConfigurationProject');
-      final actual = await observability_methods.updateObservabilityConfigurationProject(
+      final actual =
+          await observability_methods.updateObservabilityConfigurationProject(
         config,
         projectIdOrName: 'Example Name',
         disabled: false,

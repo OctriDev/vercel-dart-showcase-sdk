@@ -9,7 +9,8 @@ class PutFirewallConfigResponseActiveCrsSqli implements SdkJsonModel {
   final PutFirewallConfigResponseActiveCrsSqliAction action;
   final PutFirewallConfigResponseActiveCrsSqliActive active;
 
-  const PutFirewallConfigResponseActiveCrsSqli({required this.action, required this.active});
+  const PutFirewallConfigResponseActiveCrsSqli(
+      {required this.action, required this.active});
 
   PutFirewallConfigResponseActiveCrsSqli Function({
     PutFirewallConfigResponseActiveCrsSqliAction action,
@@ -19,28 +20,42 @@ class PutFirewallConfigResponseActiveCrsSqli implements SdkJsonModel {
   PutFirewallConfigResponseActiveCrsSqli _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => PutFirewallConfigResponseActiveCrsSqli(
-    action: identical(action, sdkOmittedValue) ? this.action : action as PutFirewallConfigResponseActiveCrsSqliAction,
-    active: identical(active, sdkOmittedValue) ? this.active : active as PutFirewallConfigResponseActiveCrsSqliActive,
-  );
+  }) =>
+      PutFirewallConfigResponseActiveCrsSqli(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as PutFirewallConfigResponseActiveCrsSqliAction,
+        active: identical(active, sdkOmittedValue)
+            ? this.active
+            : active as PutFirewallConfigResponseActiveCrsSqliActive,
+      );
 
-  factory PutFirewallConfigResponseActiveCrsSqli.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigResponseActiveCrsSqli(
-    action: sdkRequired<PutFirewallConfigResponseActiveCrsSqliAction>(
-      json['action'] != null ? PutFirewallConfigResponseActiveCrsSqliAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    active: sdkRequired<PutFirewallConfigResponseActiveCrsSqliActive>(
-      json['active'] != null ? PutFirewallConfigResponseActiveCrsSqliActive.fromJson(json['active'] as bool) : null,
-      'active',
-    ),
-  ), json);
+  factory PutFirewallConfigResponseActiveCrsSqli.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigResponseActiveCrsSqli(
+            action: sdkRequired<PutFirewallConfigResponseActiveCrsSqliAction>(
+              json['action'] != null
+                  ? PutFirewallConfigResponseActiveCrsSqliAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            active: sdkRequired<PutFirewallConfigResponseActiveCrsSqliActive>(
+              json['active'] != null
+                  ? PutFirewallConfigResponseActiveCrsSqliActive.fromJson(
+                      json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'active': active.toJson(),
-  };
+        'action': action.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 /// XSS Attack - Prevent injection of malicious scripts into trusted webpages.
@@ -48,7 +63,8 @@ class PutFirewallConfigResponseActiveCrsXss implements SdkJsonModel {
   final PutFirewallConfigResponseActiveCrsXssAction action;
   final PutFirewallConfigResponseActiveCrsXssActive active;
 
-  const PutFirewallConfigResponseActiveCrsXss({required this.action, required this.active});
+  const PutFirewallConfigResponseActiveCrsXss(
+      {required this.action, required this.active});
 
   PutFirewallConfigResponseActiveCrsXss Function({
     PutFirewallConfigResponseActiveCrsXssAction action,
@@ -58,52 +74,76 @@ class PutFirewallConfigResponseActiveCrsXss implements SdkJsonModel {
   PutFirewallConfigResponseActiveCrsXss _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => PutFirewallConfigResponseActiveCrsXss(
-    action: identical(action, sdkOmittedValue) ? this.action : action as PutFirewallConfigResponseActiveCrsXssAction,
-    active: identical(active, sdkOmittedValue) ? this.active : active as PutFirewallConfigResponseActiveCrsXssActive,
-  );
+  }) =>
+      PutFirewallConfigResponseActiveCrsXss(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as PutFirewallConfigResponseActiveCrsXssAction,
+        active: identical(active, sdkOmittedValue)
+            ? this.active
+            : active as PutFirewallConfigResponseActiveCrsXssActive,
+      );
 
-  factory PutFirewallConfigResponseActiveCrsXss.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigResponseActiveCrsXss(
-    action: sdkRequired<PutFirewallConfigResponseActiveCrsXssAction>(
-      json['action'] != null ? PutFirewallConfigResponseActiveCrsXssAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    active: sdkRequired<PutFirewallConfigResponseActiveCrsXssActive>(
-      json['active'] != null ? PutFirewallConfigResponseActiveCrsXssActive.fromJson(json['active'] as bool) : null,
-      'active',
-    ),
-  ), json);
+  factory PutFirewallConfigResponseActiveCrsXss.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigResponseActiveCrsXss(
+            action: sdkRequired<PutFirewallConfigResponseActiveCrsXssAction>(
+              json['action'] != null
+                  ? PutFirewallConfigResponseActiveCrsXssAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            active: sdkRequired<PutFirewallConfigResponseActiveCrsXssActive>(
+              json['active'] != null
+                  ? PutFirewallConfigResponseActiveCrsXssActive.fromJson(
+                      json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'active': active.toJson(),
-  };
+        'action': action.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 /// Custom Ruleset
 class PutFirewallConfigResponseActiveCrs implements SdkJsonModel {
   /// Generic Attack - Provide broad protection from various undefined or novel attack vectors.
   final PutFirewallConfigResponseActiveCrsGen gen;
+
   /// Java Attack - Mitigate risks of exploitation targeting Java-based applications or components.
   final PutFirewallConfigResponseActiveCrsJava java;
+
   /// Local File Inclusion Attack - Prevent unauthorized access to local files through web applications.
   final PutFirewallConfigResponseActiveCrsLfi lfi;
+
   /// Multipart Attack - Block attempts to bypass security controls using multipart/form-data encoding.
   final PutFirewallConfigResponseActiveCrsMa ma;
+
   /// PHP Attack - Safeguard against vulnerability exploits in PHP-based applications.
   final PutFirewallConfigResponseActiveCrsPhp php;
+
   /// Remote Execution Attack - Prevent unauthorized execution of remote scripts or commands.
   final PutFirewallConfigResponseActiveCrsRce rce;
+
   /// Remote File Inclusion Attack - Prohibit unauthorized upload or execution of remote files.
   final PutFirewallConfigResponseActiveCrsRfi rfi;
+
   /// Scanner Detection - Detect and prevent reconnaissance activities from network scanning tools.
   final PutFirewallConfigResponseActiveCrsSd sd;
+
   /// Session Fixation Attack - Prevent unauthorized takeover of user sessions by enforcing unique session IDs.
   final PutFirewallConfigResponseActiveCrsSf sf;
+
   /// SQL Injection Attack - Prohibit unauthorized use of SQL commands to manipulate databases.
   final PutFirewallConfigResponseActiveCrsSqli sqli;
+
   /// XSS Attack - Prevent injection of malicious scripts into trusted webpages.
   final PutFirewallConfigResponseActiveCrsXss xss;
 
@@ -147,86 +187,141 @@ class PutFirewallConfigResponseActiveCrs implements SdkJsonModel {
     Object? sf = sdkOmittedValue,
     Object? sqli = sdkOmittedValue,
     Object? xss = sdkOmittedValue,
-  }) => PutFirewallConfigResponseActiveCrs(
-    gen: identical(gen, sdkOmittedValue) ? this.gen : gen as PutFirewallConfigResponseActiveCrsGen,
-    java: identical(java, sdkOmittedValue) ? this.java : java as PutFirewallConfigResponseActiveCrsJava,
-    lfi: identical(lfi, sdkOmittedValue) ? this.lfi : lfi as PutFirewallConfigResponseActiveCrsLfi,
-    ma: identical(ma, sdkOmittedValue) ? this.ma : ma as PutFirewallConfigResponseActiveCrsMa,
-    php: identical(php, sdkOmittedValue) ? this.php : php as PutFirewallConfigResponseActiveCrsPhp,
-    rce: identical(rce, sdkOmittedValue) ? this.rce : rce as PutFirewallConfigResponseActiveCrsRce,
-    rfi: identical(rfi, sdkOmittedValue) ? this.rfi : rfi as PutFirewallConfigResponseActiveCrsRfi,
-    sd: identical(sd, sdkOmittedValue) ? this.sd : sd as PutFirewallConfigResponseActiveCrsSd,
-    sf: identical(sf, sdkOmittedValue) ? this.sf : sf as PutFirewallConfigResponseActiveCrsSf,
-    sqli: identical(sqli, sdkOmittedValue) ? this.sqli : sqli as PutFirewallConfigResponseActiveCrsSqli,
-    xss: identical(xss, sdkOmittedValue) ? this.xss : xss as PutFirewallConfigResponseActiveCrsXss,
-  );
+  }) =>
+      PutFirewallConfigResponseActiveCrs(
+        gen: identical(gen, sdkOmittedValue)
+            ? this.gen
+            : gen as PutFirewallConfigResponseActiveCrsGen,
+        java: identical(java, sdkOmittedValue)
+            ? this.java
+            : java as PutFirewallConfigResponseActiveCrsJava,
+        lfi: identical(lfi, sdkOmittedValue)
+            ? this.lfi
+            : lfi as PutFirewallConfigResponseActiveCrsLfi,
+        ma: identical(ma, sdkOmittedValue)
+            ? this.ma
+            : ma as PutFirewallConfigResponseActiveCrsMa,
+        php: identical(php, sdkOmittedValue)
+            ? this.php
+            : php as PutFirewallConfigResponseActiveCrsPhp,
+        rce: identical(rce, sdkOmittedValue)
+            ? this.rce
+            : rce as PutFirewallConfigResponseActiveCrsRce,
+        rfi: identical(rfi, sdkOmittedValue)
+            ? this.rfi
+            : rfi as PutFirewallConfigResponseActiveCrsRfi,
+        sd: identical(sd, sdkOmittedValue)
+            ? this.sd
+            : sd as PutFirewallConfigResponseActiveCrsSd,
+        sf: identical(sf, sdkOmittedValue)
+            ? this.sf
+            : sf as PutFirewallConfigResponseActiveCrsSf,
+        sqli: identical(sqli, sdkOmittedValue)
+            ? this.sqli
+            : sqli as PutFirewallConfigResponseActiveCrsSqli,
+        xss: identical(xss, sdkOmittedValue)
+            ? this.xss
+            : xss as PutFirewallConfigResponseActiveCrsXss,
+      );
 
-  factory PutFirewallConfigResponseActiveCrs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigResponseActiveCrs(
-    gen: sdkRequired<PutFirewallConfigResponseActiveCrsGen>(
-      json['gen'] != null ? PutFirewallConfigResponseActiveCrsGen.fromJson(json['gen'] as Map<String, dynamic>) : null,
-      'gen',
-    ),
-    java: sdkRequired<PutFirewallConfigResponseActiveCrsJava>(
-      json['java'] != null
-        ? PutFirewallConfigResponseActiveCrsJava.fromJson(json['java'] as Map<String, dynamic>)
-        : null,
-      'java',
-    ),
-    lfi: sdkRequired<PutFirewallConfigResponseActiveCrsLfi>(
-      json['lfi'] != null ? PutFirewallConfigResponseActiveCrsLfi.fromJson(json['lfi'] as Map<String, dynamic>) : null,
-      'lfi',
-    ),
-    ma: sdkRequired<PutFirewallConfigResponseActiveCrsMa>(
-      json['ma'] != null ? PutFirewallConfigResponseActiveCrsMa.fromJson(json['ma'] as Map<String, dynamic>) : null,
-      'ma',
-    ),
-    php: sdkRequired<PutFirewallConfigResponseActiveCrsPhp>(
-      json['php'] != null ? PutFirewallConfigResponseActiveCrsPhp.fromJson(json['php'] as Map<String, dynamic>) : null,
-      'php',
-    ),
-    rce: sdkRequired<PutFirewallConfigResponseActiveCrsRce>(
-      json['rce'] != null ? PutFirewallConfigResponseActiveCrsRce.fromJson(json['rce'] as Map<String, dynamic>) : null,
-      'rce',
-    ),
-    rfi: sdkRequired<PutFirewallConfigResponseActiveCrsRfi>(
-      json['rfi'] != null ? PutFirewallConfigResponseActiveCrsRfi.fromJson(json['rfi'] as Map<String, dynamic>) : null,
-      'rfi',
-    ),
-    sd: sdkRequired<PutFirewallConfigResponseActiveCrsSd>(
-      json['sd'] != null ? PutFirewallConfigResponseActiveCrsSd.fromJson(json['sd'] as Map<String, dynamic>) : null,
-      'sd',
-    ),
-    sf: sdkRequired<PutFirewallConfigResponseActiveCrsSf>(
-      json['sf'] != null ? PutFirewallConfigResponseActiveCrsSf.fromJson(json['sf'] as Map<String, dynamic>) : null,
-      'sf',
-    ),
-    sqli: sdkRequired<PutFirewallConfigResponseActiveCrsSqli>(
-      json['sqli'] != null
-        ? PutFirewallConfigResponseActiveCrsSqli.fromJson(json['sqli'] as Map<String, dynamic>)
-        : null,
-      'sqli',
-    ),
-    xss: sdkRequired<PutFirewallConfigResponseActiveCrsXss>(
-      json['xss'] != null ? PutFirewallConfigResponseActiveCrsXss.fromJson(json['xss'] as Map<String, dynamic>) : null,
-      'xss',
-    ),
-  ), json);
+  factory PutFirewallConfigResponseActiveCrs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigResponseActiveCrs(
+            gen: sdkRequired<PutFirewallConfigResponseActiveCrsGen>(
+              json['gen'] != null
+                  ? PutFirewallConfigResponseActiveCrsGen.fromJson(
+                      json['gen'] as Map<String, dynamic>)
+                  : null,
+              'gen',
+            ),
+            java: sdkRequired<PutFirewallConfigResponseActiveCrsJava>(
+              json['java'] != null
+                  ? PutFirewallConfigResponseActiveCrsJava.fromJson(
+                      json['java'] as Map<String, dynamic>)
+                  : null,
+              'java',
+            ),
+            lfi: sdkRequired<PutFirewallConfigResponseActiveCrsLfi>(
+              json['lfi'] != null
+                  ? PutFirewallConfigResponseActiveCrsLfi.fromJson(
+                      json['lfi'] as Map<String, dynamic>)
+                  : null,
+              'lfi',
+            ),
+            ma: sdkRequired<PutFirewallConfigResponseActiveCrsMa>(
+              json['ma'] != null
+                  ? PutFirewallConfigResponseActiveCrsMa.fromJson(
+                      json['ma'] as Map<String, dynamic>)
+                  : null,
+              'ma',
+            ),
+            php: sdkRequired<PutFirewallConfigResponseActiveCrsPhp>(
+              json['php'] != null
+                  ? PutFirewallConfigResponseActiveCrsPhp.fromJson(
+                      json['php'] as Map<String, dynamic>)
+                  : null,
+              'php',
+            ),
+            rce: sdkRequired<PutFirewallConfigResponseActiveCrsRce>(
+              json['rce'] != null
+                  ? PutFirewallConfigResponseActiveCrsRce.fromJson(
+                      json['rce'] as Map<String, dynamic>)
+                  : null,
+              'rce',
+            ),
+            rfi: sdkRequired<PutFirewallConfigResponseActiveCrsRfi>(
+              json['rfi'] != null
+                  ? PutFirewallConfigResponseActiveCrsRfi.fromJson(
+                      json['rfi'] as Map<String, dynamic>)
+                  : null,
+              'rfi',
+            ),
+            sd: sdkRequired<PutFirewallConfigResponseActiveCrsSd>(
+              json['sd'] != null
+                  ? PutFirewallConfigResponseActiveCrsSd.fromJson(
+                      json['sd'] as Map<String, dynamic>)
+                  : null,
+              'sd',
+            ),
+            sf: sdkRequired<PutFirewallConfigResponseActiveCrsSf>(
+              json['sf'] != null
+                  ? PutFirewallConfigResponseActiveCrsSf.fromJson(
+                      json['sf'] as Map<String, dynamic>)
+                  : null,
+              'sf',
+            ),
+            sqli: sdkRequired<PutFirewallConfigResponseActiveCrsSqli>(
+              json['sqli'] != null
+                  ? PutFirewallConfigResponseActiveCrsSqli.fromJson(
+                      json['sqli'] as Map<String, dynamic>)
+                  : null,
+              'sqli',
+            ),
+            xss: sdkRequired<PutFirewallConfigResponseActiveCrsXss>(
+              json['xss'] != null
+                  ? PutFirewallConfigResponseActiveCrsXss.fromJson(
+                      json['xss'] as Map<String, dynamic>)
+                  : null,
+              'xss',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gen': gen.toJson(),
-    'java': java.toJson(),
-    'lfi': lfi.toJson(),
-    'ma': ma.toJson(),
-    'php': php.toJson(),
-    'rce': rce.toJson(),
-    'rfi': rfi.toJson(),
-    'sd': sd.toJson(),
-    'sf': sf.toJson(),
-    'sqli': sqli.toJson(),
-    'xss': xss.toJson(),
-  };
+        'gen': gen.toJson(),
+        'java': java.toJson(),
+        'lfi': lfi.toJson(),
+        'ma': ma.toJson(),
+        'php': php.toJson(),
+        'rce': rce.toJson(),
+        'rfi': rfi.toJson(),
+        'sd': sd.toJson(),
+        'sf': sf.toJson(),
+        'sqli': sqli.toJson(),
+        'xss': xss.toJson(),
+      };
 }
 
 class PutFirewallConfigResponseActiveIpsItem implements SdkJsonModel {
@@ -258,37 +353,51 @@ class PutFirewallConfigResponseActiveIpsItem implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? ip = sdkOmittedValue,
     Object? notes = sdkOmittedValue,
-  }) => PutFirewallConfigResponseActiveIpsItem(
-    action: identical(action, sdkOmittedValue) ? this.action : action as PutFirewallConfigResponseActiveIpsItemAction,
-    hostname: identical(hostname, sdkOmittedValue) ? this.hostname : hostname as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String,
-    notes: identical(notes, sdkOmittedValue) ? this.notes : notes as String?,
-  );
+  }) =>
+      PutFirewallConfigResponseActiveIpsItem(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as PutFirewallConfigResponseActiveIpsItemAction,
+        hostname: identical(hostname, sdkOmittedValue)
+            ? this.hostname
+            : hostname as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String,
+        notes:
+            identical(notes, sdkOmittedValue) ? this.notes : notes as String?,
+      );
 
-  factory PutFirewallConfigResponseActiveIpsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigResponseActiveIpsItem(
-    action: sdkRequired<PutFirewallConfigResponseActiveIpsItemAction>(
-      json['action'] != null ? PutFirewallConfigResponseActiveIpsItemAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    hostname: sdkRequired<String>(json['hostname'] as String?, 'hostname'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    ip: sdkRequired<String>(json['ip'] as String?, 'ip'),
-    notes: json['notes'] as String?,
-  ), json);
+  factory PutFirewallConfigResponseActiveIpsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigResponseActiveIpsItem(
+            action: sdkRequired<PutFirewallConfigResponseActiveIpsItemAction>(
+              json['action'] != null
+                  ? PutFirewallConfigResponseActiveIpsItemAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            hostname:
+                sdkRequired<String>(json['hostname'] as String?, 'hostname'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            ip: sdkRequired<String>(json['ip'] as String?, 'ip'),
+            notes: json['notes'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'hostname': hostname,
-    'id': id,
-    'ip': ip,
-    if (notes case final value?) 'notes': value,
-  };
+        'action': action.toJson(),
+        'hostname': hostname,
+        'id': id,
+        'ip': ip,
+        if (notes case final value?) 'notes': value,
+      };
 }
 
-class PutFirewallConfigResponseActiveManagedRulesAiBots implements SdkJsonModel {
+class PutFirewallConfigResponseActiveManagedRulesAiBots
+    implements SdkJsonModel {
   final PutFirewallConfigResponseActiveManagedRulesAiBotsAction? action;
   final PutFirewallConfigResponseActiveManagedRulesAiBotsActive active;
   final String? updatedAt;
@@ -317,47 +426,66 @@ class PutFirewallConfigResponseActiveManagedRulesAiBots implements SdkJsonModel 
     Object? updatedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => PutFirewallConfigResponseActiveManagedRulesAiBots(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as PutFirewallConfigResponseActiveManagedRulesAiBotsAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as PutFirewallConfigResponseActiveManagedRulesAiBotsActive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      PutFirewallConfigResponseActiveManagedRulesAiBots(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as PutFirewallConfigResponseActiveManagedRulesAiBotsAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as PutFirewallConfigResponseActiveManagedRulesAiBotsActive,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory PutFirewallConfigResponseActiveManagedRulesAiBots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigResponseActiveManagedRulesAiBots(
-    action: json['action'] != null
-      ? PutFirewallConfigResponseActiveManagedRulesAiBotsAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<PutFirewallConfigResponseActiveManagedRulesAiBotsActive>(
-      json['active'] != null
-        ? PutFirewallConfigResponseActiveManagedRulesAiBotsActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-    updatedAt: json['updatedAt'] as String?,
-    userId: json['userId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory PutFirewallConfigResponseActiveManagedRulesAiBots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigResponseActiveManagedRulesAiBots(
+            action: json['action'] != null
+                ? PutFirewallConfigResponseActiveManagedRulesAiBotsAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                PutFirewallConfigResponseActiveManagedRulesAiBotsActive>(
+              json['active'] != null
+                  ? PutFirewallConfigResponseActiveManagedRulesAiBotsActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+            updatedAt: json['updatedAt'] as String?,
+            userId: json['userId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (userId case final value?) 'userId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (userId case final value?) 'userId': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
-class PutFirewallConfigResponseActiveManagedRulesBotProtection implements SdkJsonModel {
+class PutFirewallConfigResponseActiveManagedRulesBotProtection
+    implements SdkJsonModel {
   final PutFirewallConfigResponseActiveManagedRulesBotProtectionAction? action;
   final PutFirewallConfigResponseActiveManagedRulesBotProtectionActive active;
   final String? updatedAt;
@@ -386,44 +514,63 @@ class PutFirewallConfigResponseActiveManagedRulesBotProtection implements SdkJso
     Object? updatedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => PutFirewallConfigResponseActiveManagedRulesBotProtection(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as PutFirewallConfigResponseActiveManagedRulesBotProtectionAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as PutFirewallConfigResponseActiveManagedRulesBotProtectionActive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      PutFirewallConfigResponseActiveManagedRulesBotProtection(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as PutFirewallConfigResponseActiveManagedRulesBotProtectionAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as PutFirewallConfigResponseActiveManagedRulesBotProtectionActive,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory PutFirewallConfigResponseActiveManagedRulesBotProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigResponseActiveManagedRulesBotProtection(
-    action: json['action'] != null
-      ? PutFirewallConfigResponseActiveManagedRulesBotProtectionAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<PutFirewallConfigResponseActiveManagedRulesBotProtectionActive>(
-      json['active'] != null
-        ? PutFirewallConfigResponseActiveManagedRulesBotProtectionActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-    updatedAt: json['updatedAt'] as String?,
-    userId: json['userId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory PutFirewallConfigResponseActiveManagedRulesBotProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigResponseActiveManagedRulesBotProtection(
+            action: json['action'] != null
+                ? PutFirewallConfigResponseActiveManagedRulesBotProtectionAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                PutFirewallConfigResponseActiveManagedRulesBotProtectionActive>(
+              json['active'] != null
+                  ? PutFirewallConfigResponseActiveManagedRulesBotProtectionActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+            updatedAt: json['updatedAt'] as String?,
+            userId: json['userId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (userId case final value?) 'userId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (userId case final value?) 'userId': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
 class PutFirewallConfigResponseActiveManagedRulesOwasp implements SdkJsonModel {
@@ -455,42 +602,59 @@ class PutFirewallConfigResponseActiveManagedRulesOwasp implements SdkJsonModel {
     Object? updatedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => PutFirewallConfigResponseActiveManagedRulesOwasp(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as PutFirewallConfigResponseActiveManagedRulesOwaspAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as PutFirewallConfigResponseActiveManagedRulesOwaspActive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      PutFirewallConfigResponseActiveManagedRulesOwasp(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as PutFirewallConfigResponseActiveManagedRulesOwaspAction?,
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active as PutFirewallConfigResponseActiveManagedRulesOwaspActive,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory PutFirewallConfigResponseActiveManagedRulesOwasp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigResponseActiveManagedRulesOwasp(
-    action: json['action'] != null
-      ? PutFirewallConfigResponseActiveManagedRulesOwaspAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<PutFirewallConfigResponseActiveManagedRulesOwaspActive>(
-      json['active'] != null
-        ? PutFirewallConfigResponseActiveManagedRulesOwaspActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-    updatedAt: json['updatedAt'] as String?,
-    userId: json['userId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory PutFirewallConfigResponseActiveManagedRulesOwasp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigResponseActiveManagedRulesOwasp(
+            action: json['action'] != null
+                ? PutFirewallConfigResponseActiveManagedRulesOwaspAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                PutFirewallConfigResponseActiveManagedRulesOwaspActive>(
+              json['active'] != null
+                  ? PutFirewallConfigResponseActiveManagedRulesOwaspActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+            updatedAt: json['updatedAt'] as String?,
+            userId: json['userId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (userId case final value?) 'userId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (userId case final value?) 'userId': value,
+        if (username case final value?) 'username': value,
+      };
 }

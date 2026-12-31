@@ -49,66 +49,92 @@ class ListFlagVersionsResponseVersionsItem implements SdkJsonModel {
     Object? revision = sdkOmittedValue,
     Object? data = sdkOmittedValue,
     Object? metadata = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItem(
-    changedEnvironments: identical(
-      changedEnvironments,
-      sdkOmittedValue,
-    ) ? this.changedEnvironments : changedEnvironments as List<String>,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    flagId: identical(flagId, sdkOmittedValue) ? this.flagId : flagId as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String?,
-    revision: identical(revision, sdkOmittedValue) ? this.revision : revision as double,
-    data: identical(data, sdkOmittedValue) ? this.data : data as ListFlagVersionsResponseVersionsItemData,
-    metadata: identical(
-      metadata,
-      sdkOmittedValue,
-    ) ? this.metadata : metadata as ListFlagVersionsResponseVersionsItemMetadata?,
-  );
+  }) =>
+      ListFlagVersionsResponseVersionsItem(
+        changedEnvironments: identical(
+          changedEnvironments,
+          sdkOmittedValue,
+        )
+            ? this.changedEnvironments
+            : changedEnvironments as List<String>,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        flagId:
+            identical(flagId, sdkOmittedValue) ? this.flagId : flagId as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String?,
+        revision: identical(revision, sdkOmittedValue)
+            ? this.revision
+            : revision as double,
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as ListFlagVersionsResponseVersionsItemData,
+        metadata: identical(
+          metadata,
+          sdkOmittedValue,
+        )
+            ? this.metadata
+            : metadata as ListFlagVersionsResponseVersionsItemMetadata?,
+      );
 
-  factory ListFlagVersionsResponseVersionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItem(
-    changedEnvironments: sdkRequired<List<String>>(
-      (json['changedEnvironments'] as List?)?.map((e) => e as String).toList(),
-      'changedEnvironments',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: json['createdBy'] as String?,
-    flagId: sdkRequired<String>(json['flagId'] as String?, 'flagId'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    message: json['message'] as String?,
-    revision: sdkRequired<double>((json['revision'] as num?)?.toDouble(), 'revision'),
-    data: sdkRequired<ListFlagVersionsResponseVersionsItemData>(
-      json['data'] != null
-        ? ListFlagVersionsResponseVersionsItemData.fromJson(json['data'] as Map<String, dynamic>)
-        : null,
-      'data',
-    ),
-    metadata: json['metadata'] != null ? ListFlagVersionsResponseVersionsItemMetadata.fromJson(
-      json['metadata'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ListFlagVersionsResponseVersionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItem(
+            changedEnvironments: sdkRequired<List<String>>(
+              (json['changedEnvironments'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'changedEnvironments',
+            ),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy: json['createdBy'] as String?,
+            flagId: sdkRequired<String>(json['flagId'] as String?, 'flagId'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            message: json['message'] as String?,
+            revision: sdkRequired<double>(
+                (json['revision'] as num?)?.toDouble(), 'revision'),
+            data: sdkRequired<ListFlagVersionsResponseVersionsItemData>(
+              json['data'] != null
+                  ? ListFlagVersionsResponseVersionsItemData.fromJson(
+                      json['data'] as Map<String, dynamic>)
+                  : null,
+              'data',
+            ),
+            metadata: json['metadata'] != null
+                ? ListFlagVersionsResponseVersionsItemMetadata.fromJson(
+                    json['metadata'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'changedEnvironments': changedEnvironments,
-    'createdAt': createdAt,
-    if (createdBy case final value?) 'createdBy': value,
-    'flagId': flagId,
-    'id': id,
-    if (message case final value?) 'message': value,
-    'revision': revision,
-    'data': data.toJson(),
-    if (metadata case final value?) 'metadata': value.toJson(),
-  };
+        'changedEnvironments': changedEnvironments,
+        'createdAt': createdAt,
+        if (createdBy case final value?) 'createdBy': value,
+        'flagId': flagId,
+        'id': id,
+        if (message case final value?) 'message': value,
+        'revision': revision,
+        'data': data.toJson(),
+        if (metadata case final value?) 'metadata': value.toJson(),
+      };
 }
 
 class ListFlagVersionsResponse implements SdkJsonModel {
   final Map<String, dynamic> pagination;
   final List<ListFlagVersionsResponseVersionsItem> versions;
 
-  const ListFlagVersionsResponse({required this.pagination, required this.versions});
+  const ListFlagVersionsResponse(
+      {required this.pagination, required this.versions});
 
   ListFlagVersionsResponse Function({
     Map<String, dynamic> pagination,
@@ -118,39 +144,52 @@ class ListFlagVersionsResponse implements SdkJsonModel {
   ListFlagVersionsResponse _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? versions = sdkOmittedValue,
-  }) => ListFlagVersionsResponse(
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as Map<String, dynamic>,
-    versions: identical(
-      versions,
-      sdkOmittedValue,
-    ) ? this.versions : versions as List<ListFlagVersionsResponseVersionsItem>,
-  );
+  }) =>
+      ListFlagVersionsResponse(
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as Map<String, dynamic>,
+        versions: identical(
+          versions,
+          sdkOmittedValue,
+        )
+            ? this.versions
+            : versions as List<ListFlagVersionsResponseVersionsItem>,
+      );
 
-  factory ListFlagVersionsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListFlagVersionsResponse(
-    pagination: sdkRequired<Map<String, dynamic>>(
-      json['pagination'] == null ? null : json['pagination'] as Map<String, dynamic>,
-      'pagination',
-    ),
-    versions: sdkRequired<List<ListFlagVersionsResponseVersionsItem>>(
-      (json['versions'] as List?)?.map(
-        (e) => ListFlagVersionsResponseVersionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'versions',
-    ),
-  ), json);
+  factory ListFlagVersionsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponse(
+            pagination: sdkRequired<Map<String, dynamic>>(
+              json['pagination'] == null
+                  ? null
+                  : json['pagination'] as Map<String, dynamic>,
+              'pagination',
+            ),
+            versions: sdkRequired<List<ListFlagVersionsResponseVersionsItem>>(
+              (json['versions'] as List?)
+                  ?.map((e) => ListFlagVersionsResponseVersionsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'versions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination,
-    'versions': versions.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination,
+        'versions': versions.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem implements SdkJsonModel {
+class GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem
+    implements SdkJsonModel {
   final String label;
   final String value;
 
-  const GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem({required this.label, required this.value});
+  const GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem(
+      {required this.label, required this.value});
 
   GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem Function({
     String label,
@@ -160,30 +199,37 @@ class GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem implements Sdk
   GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    'value': value,
-  };
+        'label': label,
+        'value': value,
+      };
 }
 
-class GetFlagSettingsResponseEntitiesItemAttributesItem implements SdkJsonModel {
+class GetFlagSettingsResponseEntitiesItemAttributesItem
+    implements SdkJsonModel {
   final String key;
-  final List<GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem>? labels;
+  final List<GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem>?
+      labels;
   final String type;
 
-  const GetFlagSettingsResponseEntitiesItemAttributesItem({required this.key, this.labels, required this.type});
+  const GetFlagSettingsResponseEntitiesItemAttributesItem(
+      {required this.key, this.labels, required this.type});
 
   GetFlagSettingsResponseEntitiesItemAttributesItem Function({
     String key,
@@ -195,30 +241,40 @@ class GetFlagSettingsResponseEntitiesItemAttributesItem implements SdkJsonModel 
     Object? key = sdkOmittedValue,
     Object? labels = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetFlagSettingsResponseEntitiesItemAttributesItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    labels: identical(
-      labels,
-      sdkOmittedValue,
-    ) ? this.labels : labels as List<GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem>?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-  );
+  }) =>
+      GetFlagSettingsResponseEntitiesItemAttributesItem(
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        labels: identical(
+          labels,
+          sdkOmittedValue,
+        )
+            ? this.labels
+            : labels as List<
+                GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem>?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+      );
 
-  factory GetFlagSettingsResponseEntitiesItemAttributesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetFlagSettingsResponseEntitiesItemAttributesItem(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    labels: (json['labels'] as List?)?.map(
-      (e) => GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-  ), json);
+  factory GetFlagSettingsResponseEntitiesItemAttributesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetFlagSettingsResponseEntitiesItemAttributesItem(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            labels: (json['labels'] as List?)
+                ?.map((e) =>
+                    GetFlagSettingsResponseEntitiesItemAttributesItemLabelsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    if (labels case final value?) 'labels': value.map((item) => item.toJson()).toList(),
-    'type': type,
-  };
+        'key': key,
+        if (labels case final value?)
+          'labels': value.map((item) => item.toJson()).toList(),
+        'type': type,
+      };
 }
 
 class GetFlagSettingsResponseEntitiesItem implements SdkJsonModel {
@@ -226,7 +282,8 @@ class GetFlagSettingsResponseEntitiesItem implements SdkJsonModel {
   final String kind;
   final String label;
 
-  const GetFlagSettingsResponseEntitiesItem({required this.attributes, required this.kind, required this.label});
+  const GetFlagSettingsResponseEntitiesItem(
+      {required this.attributes, required this.kind, required this.label});
 
   GetFlagSettingsResponseEntitiesItem Function({
     List<GetFlagSettingsResponseEntitiesItemAttributesItem> attributes,
@@ -238,33 +295,42 @@ class GetFlagSettingsResponseEntitiesItem implements SdkJsonModel {
     Object? attributes = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? label = sdkOmittedValue,
-  }) => GetFlagSettingsResponseEntitiesItem(
-    attributes: identical(
-      attributes,
-      sdkOmittedValue,
-    ) ? this.attributes : attributes as List<GetFlagSettingsResponseEntitiesItemAttributesItem>,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-  );
+  }) =>
+      GetFlagSettingsResponseEntitiesItem(
+        attributes: identical(
+          attributes,
+          sdkOmittedValue,
+        )
+            ? this.attributes
+            : attributes
+                as List<GetFlagSettingsResponseEntitiesItemAttributesItem>,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+      );
 
-  factory GetFlagSettingsResponseEntitiesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetFlagSettingsResponseEntitiesItem(
-    attributes: sdkRequired<List<GetFlagSettingsResponseEntitiesItemAttributesItem>>(
-      (json['attributes'] as List?)?.map(
-        (e) => GetFlagSettingsResponseEntitiesItemAttributesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'attributes',
-    ),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-  ), json);
+  factory GetFlagSettingsResponseEntitiesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetFlagSettingsResponseEntitiesItem(
+            attributes: sdkRequired<
+                List<GetFlagSettingsResponseEntitiesItemAttributesItem>>(
+              (json['attributes'] as List?)
+                  ?.map((e) => GetFlagSettingsResponseEntitiesItemAttributesItem
+                      .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'attributes',
+            ),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attributes': attributes.map((item) => item.toJson()).toList(),
-    'kind': kind,
-    'label': label,
-  };
+        'attributes': attributes.map((item) => item.toJson()).toList(),
+        'kind': kind,
+        'label': label,
+      };
 }
 
 class GetFlagSettingsResponseMetadata implements SdkJsonModel {
@@ -300,37 +366,59 @@ class GetFlagSettingsResponseMetadata implements SdkJsonModel {
     Object? packRevision = sdkOmittedValue,
     Object? packSizeInBytes = sdkOmittedValue,
     Object? segmentCount = sdkOmittedValue,
-  }) => GetFlagSettingsResponseMetadata(
-    activeFlagCount: identical(activeFlagCount, sdkOmittedValue) ? this.activeFlagCount : activeFlagCount as double,
-    archivedFlagCount: identical(
-      archivedFlagCount,
-      sdkOmittedValue,
-    ) ? this.archivedFlagCount : archivedFlagCount as double,
-    configUpdatedAt: identical(configUpdatedAt, sdkOmittedValue) ? this.configUpdatedAt : configUpdatedAt as double?,
-    packRevision: identical(packRevision, sdkOmittedValue) ? this.packRevision : packRevision as double?,
-    packSizeInBytes: identical(packSizeInBytes, sdkOmittedValue) ? this.packSizeInBytes : packSizeInBytes as double,
-    segmentCount: identical(segmentCount, sdkOmittedValue) ? this.segmentCount : segmentCount as double,
-  );
+  }) =>
+      GetFlagSettingsResponseMetadata(
+        activeFlagCount: identical(activeFlagCount, sdkOmittedValue)
+            ? this.activeFlagCount
+            : activeFlagCount as double,
+        archivedFlagCount: identical(
+          archivedFlagCount,
+          sdkOmittedValue,
+        )
+            ? this.archivedFlagCount
+            : archivedFlagCount as double,
+        configUpdatedAt: identical(configUpdatedAt, sdkOmittedValue)
+            ? this.configUpdatedAt
+            : configUpdatedAt as double?,
+        packRevision: identical(packRevision, sdkOmittedValue)
+            ? this.packRevision
+            : packRevision as double?,
+        packSizeInBytes: identical(packSizeInBytes, sdkOmittedValue)
+            ? this.packSizeInBytes
+            : packSizeInBytes as double,
+        segmentCount: identical(segmentCount, sdkOmittedValue)
+            ? this.segmentCount
+            : segmentCount as double,
+      );
 
   factory GetFlagSettingsResponseMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetFlagSettingsResponseMetadata(
-    activeFlagCount: sdkRequired<double>((json['activeFlagCount'] as num?)?.toDouble(), 'activeFlagCount'),
-    archivedFlagCount: sdkRequired<double>((json['archivedFlagCount'] as num?)?.toDouble(), 'archivedFlagCount'),
-    configUpdatedAt: (json['configUpdatedAt'] as num?)?.toDouble(),
-    packRevision: (json['packRevision'] as num?)?.toDouble(),
-    packSizeInBytes: sdkRequired<double>((json['packSizeInBytes'] as num?)?.toDouble(), 'packSizeInBytes'),
-    segmentCount: sdkRequired<double>((json['segmentCount'] as num?)?.toDouble(), 'segmentCount'),
-  ), json);
+      sdkKeepRawJson(
+          GetFlagSettingsResponseMetadata(
+            activeFlagCount: sdkRequired<double>(
+                (json['activeFlagCount'] as num?)?.toDouble(),
+                'activeFlagCount'),
+            archivedFlagCount: sdkRequired<double>(
+                (json['archivedFlagCount'] as num?)?.toDouble(),
+                'archivedFlagCount'),
+            configUpdatedAt: (json['configUpdatedAt'] as num?)?.toDouble(),
+            packRevision: (json['packRevision'] as num?)?.toDouble(),
+            packSizeInBytes: sdkRequired<double>(
+                (json['packSizeInBytes'] as num?)?.toDouble(),
+                'packSizeInBytes'),
+            segmentCount: sdkRequired<double>(
+                (json['segmentCount'] as num?)?.toDouble(), 'segmentCount'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'activeFlagCount': activeFlagCount,
-    'archivedFlagCount': archivedFlagCount,
-    if (configUpdatedAt case final value?) 'configUpdatedAt': value,
-    if (packRevision case final value?) 'packRevision': value,
-    'packSizeInBytes': packSizeInBytes,
-    'segmentCount': segmentCount,
-  };
+        'activeFlagCount': activeFlagCount,
+        'archivedFlagCount': archivedFlagCount,
+        if (configUpdatedAt case final value?) 'configUpdatedAt': value,
+        if (packRevision case final value?) 'packRevision': value,
+        'packSizeInBytes': packSizeInBytes,
+        'segmentCount': segmentCount,
+      };
 }
 
 class GetFlagSettingsResponse implements SdkJsonModel {
@@ -378,71 +466,104 @@ class GetFlagSettingsResponse implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? typeName = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetFlagSettingsResponse(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as GetFlagSettingsResponseEnabled,
-    entities: identical(
-      entities,
-      sdkOmittedValue,
-    ) ? this.entities : entities as List<GetFlagSettingsResponseEntitiesItem>,
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as GetFlagSettingsResponseMetadata,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    typeName: identical(typeName, sdkOmittedValue) ? this.typeName : typeName as GetFlagSettingsResponseTypeName,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-  );
+  }) =>
+      GetFlagSettingsResponse(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as GetFlagSettingsResponseEnabled,
+        entities: identical(
+          entities,
+          sdkOmittedValue,
+        )
+            ? this.entities
+            : entities as List<GetFlagSettingsResponseEntitiesItem>,
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<String>,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as GetFlagSettingsResponseMetadata,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        typeName: identical(typeName, sdkOmittedValue)
+            ? this.typeName
+            : typeName as GetFlagSettingsResponseTypeName,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+      );
 
-  factory GetFlagSettingsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetFlagSettingsResponse(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    enabled: sdkRequired<GetFlagSettingsResponseEnabled>(
-      json['enabled'] != null ? GetFlagSettingsResponseEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    entities: sdkRequired<List<GetFlagSettingsResponseEntitiesItem>>(
-      (json['entities'] as List?)?.map(
-        (e) => GetFlagSettingsResponseEntitiesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'entities',
-    ),
-    environments: sdkRequired<List<String>>(
-      (json['environments'] as List?)?.map((e) => e as String).toList(),
-      'environments',
-    ),
-    metadata: sdkRequired<GetFlagSettingsResponseMetadata>(
-      json['metadata'] != null ? GetFlagSettingsResponseMetadata.fromJson(
-        json['metadata'] as Map<String, dynamic>
-      ) : null,
-      'metadata',
-    ),
-    ownerId: json['ownerId'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    typeName: sdkRequired<GetFlagSettingsResponseTypeName>(
-      json['typeName'] != null ? GetFlagSettingsResponseTypeName.fromJson(json['typeName'] as String) : null,
-      'typeName',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-  ), json);
+  factory GetFlagSettingsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetFlagSettingsResponse(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            enabled: sdkRequired<GetFlagSettingsResponseEnabled>(
+              json['enabled'] != null
+                  ? GetFlagSettingsResponseEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            entities: sdkRequired<List<GetFlagSettingsResponseEntitiesItem>>(
+              (json['entities'] as List?)
+                  ?.map((e) => GetFlagSettingsResponseEntitiesItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'entities',
+            ),
+            environments: sdkRequired<List<String>>(
+              (json['environments'] as List?)?.map((e) => e as String).toList(),
+              'environments',
+            ),
+            metadata: sdkRequired<GetFlagSettingsResponseMetadata>(
+              json['metadata'] != null
+                  ? GetFlagSettingsResponseMetadata.fromJson(
+                      json['metadata'] as Map<String, dynamic>)
+                  : null,
+              'metadata',
+            ),
+            ownerId: json['ownerId'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            typeName: sdkRequired<GetFlagSettingsResponseTypeName>(
+              json['typeName'] != null
+                  ? GetFlagSettingsResponseTypeName.fromJson(
+                      json['typeName'] as String)
+                  : null,
+              'typeName',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'enabled': enabled.toJson(),
-    'entities': entities.map((item) => item.toJson()).toList(),
-    'environments': environments,
-    'metadata': metadata.toJson(),
-    if (ownerId case final value?) 'ownerId': value,
-    'projectId': projectId,
-    'typeName': typeName.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'enabled': enabled.toJson(),
+        'entities': entities.map((item) => item.toJson()).toList(),
+        'environments': environments,
+        'metadata': metadata.toJson(),
+        if (ownerId case final value?) 'ownerId': value,
+        'projectId': projectId,
+        'typeName': typeName.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+      };
 }
 
-class UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem implements SdkJsonModel {
+class UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem
+    implements SdkJsonModel {
   final String label;
   final String value;
 
-  const UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem({required this.label, required this.value});
+  const UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem(
+      {required this.label, required this.value});
 
   UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem Function({
     String label,
@@ -452,20 +573,24 @@ class UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem implemen
   UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSettingsRequestBodyEntitiesItemAttributesItemLabelsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    'value': value,
-  };
+        'label': label,
+        'value': value,
+      };
 }

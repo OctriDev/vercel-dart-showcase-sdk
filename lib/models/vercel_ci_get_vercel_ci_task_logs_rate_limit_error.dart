@@ -8,10 +8,13 @@ part of 'vercel_ci_get_vercel_ci.dart';
 class GetVercelCiTaskLogsRateLimitErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `name` wire field.
   final String name;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
+
   /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
@@ -34,28 +37,35 @@ class GetVercelCiTaskLogsRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => GetVercelCiTaskLogsRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      GetVercelCiTaskLogsRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory GetVercelCiTaskLogsRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiTaskLogsRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory GetVercelCiTaskLogsRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiTaskLogsRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 /// Typed representation of the `GetVercelCiTaskLogsRateLimitError` API schema.
@@ -65,24 +75,33 @@ class GetVercelCiTaskLogsRateLimitError implements SdkJsonModel {
 
   const GetVercelCiTaskLogsRateLimitError({required this.error});
 
-  GetVercelCiTaskLogsRateLimitError Function({GetVercelCiTaskLogsRateLimitErrorError error}) get copyWith => _copyWith;
+  GetVercelCiTaskLogsRateLimitError Function(
+      {GetVercelCiTaskLogsRateLimitErrorError error}) get copyWith => _copyWith;
 
-  GetVercelCiTaskLogsRateLimitError _copyWith({Object? error = sdkOmittedValue}) => GetVercelCiTaskLogsRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiTaskLogsRateLimitErrorError,
-  );
+  GetVercelCiTaskLogsRateLimitError _copyWith(
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiTaskLogsRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiTaskLogsRateLimitErrorError,
+      );
 
-  factory GetVercelCiTaskLogsRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiTaskLogsRateLimitError(
-    error: sdkRequired<GetVercelCiTaskLogsRateLimitErrorError>(
-      json['error'] != null
-        ? GetVercelCiTaskLogsRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiTaskLogsRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiTaskLogsRateLimitError(
+            error: sdkRequired<GetVercelCiTaskLogsRateLimitErrorError>(
+              json['error'] != null
+                  ? GetVercelCiTaskLogsRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

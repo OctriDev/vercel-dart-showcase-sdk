@@ -7,35 +7,45 @@ part of 'domains_registrar_get.dart';
 final class GetOrderResponseErrorTldOutageModel extends GetOrderResponseError {
   final GetOrderResponseErrorTldOutage value;
   const GetOrderResponseErrorTldOutageModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseErrorPriceMismatchModel extends GetOrderResponseError {
+final class GetOrderResponseErrorPriceMismatchModel
+    extends GetOrderResponseError {
   final GetOrderResponseErrorPriceMismatch value;
   const GetOrderResponseErrorPriceMismatchModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseErrorUnexpected extends GetOrderResponseError {
   final GetOrderResponseErrorUnexpectedError value;
   const GetOrderResponseErrorUnexpected(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseErrorClaimsRequiredModel extends GetOrderResponseError {
+final class GetOrderResponseErrorClaimsRequiredModel
+    extends GetOrderResponseError {
   final GetOrderResponseErrorClaimsRequired value;
   const GetOrderResponseErrorClaimsRequiredModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseErrorDomainMismatchModel extends GetOrderResponseError {
+final class GetOrderResponseErrorDomainMismatchModel
+    extends GetOrderResponseError {
   final GetOrderResponseErrorDomainMismatch value;
   const GetOrderResponseErrorDomainMismatchModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseErrorWithStringCodeModel extends GetOrderResponseError {
+final class GetOrderResponseErrorWithStringCodeModel
+    extends GetOrderResponseError {
   final GetOrderResponseErrorWithStringCode value;
   const GetOrderResponseErrorWithStringCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -4,29 +4,38 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
-sealed class CancelDeploymentResponseServicesItemExperimentalServicesSchedule extends SdkUnion {
+sealed class CancelDeploymentResponseServicesItemExperimentalServicesSchedule
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesSchedule();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesSchedule.fromJson(Object? json) {
-    if (json is String) { return CancelDeploymentResponseServicesItemExperimentalServicesScheduleString(json); }
+  factory CancelDeploymentResponseServicesItemExperimentalServicesSchedule.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CancelDeploymentResponseServicesItemExperimentalServicesScheduleString(
+          json);
+    }
     if (json is List) {
       return CancelDeploymentResponseServicesItemExperimentalServicesScheduleList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
-    throw FormatException("No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesSchedule");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesSchedule");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesScheduleString
-  extends CancelDeploymentResponseServicesItemExperimentalServicesSchedule {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesSchedule {
   final String value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesScheduleString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesScheduleString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesScheduleList
-  extends CancelDeploymentResponseServicesItemExperimentalServicesSchedule {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesSchedule {
   final List<String> value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesScheduleList(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesScheduleList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

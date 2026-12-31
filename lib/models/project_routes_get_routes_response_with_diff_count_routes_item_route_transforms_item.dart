@@ -4,46 +4,62 @@
 part of 'project_routes_get_routes_response.dart';
 
 // project_routes_get_routes_response domain models
-class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget implements SdkJsonModel {
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey key;
+class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget
+    implements SdkJsonModel {
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey
+      key;
 
-  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget({required this.key});
+  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget(
+      {required this.key});
 
-  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget Function({
-    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey key
-  }) get copyWith => _copyWith;
+  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget Function(
+      {GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey
+          key}) get copyWith => _copyWith;
 
-  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget _copyWith(
-    {Object? key = sdkOmittedValue}
-  ) => GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey,
-  );
+  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget
+      _copyWith({Object? key = sdkOmittedValue}) =>
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget(
+            key: identical(
+              key,
+              sdkOmittedValue,
+            )
+                ? this.key
+                : key
+                    as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey,
+          );
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget(
-    key: sdkRequired<GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey>(
-      json['key'] != null
-        ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey.fromJson(json['key'])
-        : null,
-      'key',
-    ),
-  ), json);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget(
+            key: sdkRequired<
+                GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey>(
+              json['key'] != null
+                  ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey
+                      .fromJson(json['key'])
+                  : null,
+              'key',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key.toJson(),
-  };
+        'key': key.toJson(),
+      };
 }
 
-class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget implements SdkJsonModel {
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs? args;
+class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget
+    implements SdkJsonModel {
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs?
+      args;
   final List<String>? env;
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp op;
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget target;
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType type;
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp
+      op;
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget
+      target;
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType
+      type;
 
   const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget({
     this.args,
@@ -53,81 +69,114 @@ class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget impl
     required this.type,
   });
 
-  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget Function({
-    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs? args,
+  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget
+      Function({
+    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs?
+        args,
     List<String>? env,
     GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp op,
-    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget target,
-    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType type,
+    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget
+        target,
+    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType
+        type,
   }) get copyWith => _copyWith;
 
-  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget _copyWith({
+  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget
+      _copyWith({
     Object? args = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget(
-    args: identical(
-      args,
-      sdkOmittedValue,
-    ) ? this.args : args as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType,
-  );
+  }) =>
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget(
+            args: identical(
+              args,
+              sdkOmittedValue,
+            )
+                ? this.args
+                : args
+                    as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs?,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType,
+          );
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget(
-    args: json['args'] != null
-      ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs.fromJson(json['args'])
-      : null,
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    op: sdkRequired<GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp>(
-      json['op'] != null
-        ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    target: sdkRequired<GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget>(
-      json['target'] != null
-        ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget.fromJson(json['target'] as Map<String, dynamic>)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType>(
-      json['type'] != null
-        ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget(
+            args: json['args'] != null
+                ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs
+                    .fromJson(json['args'])
+                : null,
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            op: sdkRequired<
+                GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp>(
+              json['op'] != null
+                  ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            target: sdkRequired<
+                GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget>(
+              json['target'] != null
+                  ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarget
+                      .fromJson(json['target'] as Map<String, dynamic>)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType>(
+              json['type'] != null
+                  ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (args case final value?) 'args': value.toJson(),
-    if (env case final value?) 'env': value,
-    'op': op.toJson(),
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        if (args case final value?) 'args': value.toJson(),
+        if (env case final value?) 'env': value,
+        'op': op.toJson(),
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath implements SdkJsonModel {
+class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath
+    implements SdkJsonModel {
   final String args;
   final List<String>? env;
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp op;
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType type;
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp
+      op;
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType
+      type;
 
   const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath({
     required this.args,
@@ -136,99 +185,133 @@ class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath imp
     required this.type,
   });
 
-  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath Function({
+  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath
+      Function({
     String args,
     List<String>? env,
     GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp op,
-    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType type,
+    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType
+        type,
   }) get copyWith => _copyWith;
 
-  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath _copyWith({
+  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath
+      _copyWith({
     Object? args = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath(
-    args: identical(args, sdkOmittedValue) ? this.args : args as String,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType,
-  );
+  }) =>
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath(
+            args: identical(args, sdkOmittedValue) ? this.args : args as String,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType,
+          );
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath(
-    args: sdkRequired<String>(json['args'] as String?, 'args'),
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    op: sdkRequired<GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp>(
-      json['op'] != null
-        ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    type: sdkRequired<GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType>(
-      json['type'] != null
-        ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath(
+            args: sdkRequired<String>(json['args'] as String?, 'args'),
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            op: sdkRequired<
+                GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp>(
+              json['op'] != null
+                  ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            type: sdkRequired<
+                GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType>(
+              json['type'] != null
+                  ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'args': args,
-    if (env case final value?) 'env': value,
-    'op': op.toJson(),
-    'type': type.toJson(),
-  };
+        'args': args,
+        if (env case final value?) 'env': value,
+        'op': op.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-sealed class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem extends SdkUnion {
+sealed class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem
+    extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem();
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem.fromJson(Object? json) {
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget.fromJson(json);
+        final value =
+            GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemTarget(value);
+          return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemTarget(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath.fromJson(json);
+        final value =
+            GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathModel(value);
+          return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemTarget(
-        GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget.fromJson(json as Map<String, dynamic>)
-      );
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathModel(
-        GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath.fromJson(json as Map<String, dynamic>)
-      );
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem");
+    throw FormatException(
+        "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem");
   }
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemTarget
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem {
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemTarget(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem {
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTarget
+      value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemTarget(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathModel
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem {
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItem {
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPath
+      value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemRequestPathModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

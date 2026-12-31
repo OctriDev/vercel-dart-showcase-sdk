@@ -7,20 +7,29 @@ part of 'kms.dart';
 sealed class CreateKmsSigningKeyBodyRevokePreviousAt extends SdkUnion {
   const CreateKmsSigningKeyBodyRevokePreviousAt();
   factory CreateKmsSigningKeyBodyRevokePreviousAt.fromJson(Object? json) {
-    if (json is String) { return CreateKmsSigningKeyBodyRevokePreviousAtString(json); }
-    if (json is num) { return CreateKmsSigningKeyBodyRevokePreviousAtDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CreateKmsSigningKeyBodyRevokePreviousAt");
+    if (json is String) {
+      return CreateKmsSigningKeyBodyRevokePreviousAtString(json);
+    }
+    if (json is num) {
+      return CreateKmsSigningKeyBodyRevokePreviousAtDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CreateKmsSigningKeyBodyRevokePreviousAt");
   }
 }
 
-final class CreateKmsSigningKeyBodyRevokePreviousAtString extends CreateKmsSigningKeyBodyRevokePreviousAt {
+final class CreateKmsSigningKeyBodyRevokePreviousAtString
+    extends CreateKmsSigningKeyBodyRevokePreviousAt {
   final String value;
   const CreateKmsSigningKeyBodyRevokePreviousAtString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class CreateKmsSigningKeyBodyRevokePreviousAtDouble extends CreateKmsSigningKeyBodyRevokePreviousAt {
+final class CreateKmsSigningKeyBodyRevokePreviousAtDouble
+    extends CreateKmsSigningKeyBodyRevokePreviousAt {
   final double value;
   const CreateKmsSigningKeyBodyRevokePreviousAtDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

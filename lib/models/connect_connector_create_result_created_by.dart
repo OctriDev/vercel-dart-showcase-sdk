@@ -10,10 +10,12 @@ part of 'connect.dart';
 class ConnectConnectorCreateResultCreatedByUser implements SdkJsonModel {
   /// Vercel user ID.
   final String id;
+
   /// Principal kind.
   final ConnectConnectorCreateResultCreatedByUserType type;
 
-  const ConnectConnectorCreateResultCreatedByUser({required this.id, required this.type});
+  const ConnectConnectorCreateResultCreatedByUser(
+      {required this.id, required this.type});
 
   ConnectConnectorCreateResultCreatedByUser Function({
     String id,
@@ -23,25 +25,34 @@ class ConnectConnectorCreateResultCreatedByUser implements SdkJsonModel {
   ConnectConnectorCreateResultCreatedByUser _copyWith({
     Object? id = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ConnectConnectorCreateResultCreatedByUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as ConnectConnectorCreateResultCreatedByUserType,
-  );
+  }) =>
+      ConnectConnectorCreateResultCreatedByUser(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as ConnectConnectorCreateResultCreatedByUserType,
+      );
 
-  factory ConnectConnectorCreateResultCreatedByUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateResultCreatedByUser(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    type: sdkRequired<ConnectConnectorCreateResultCreatedByUserType>(
-      json['type'] != null ? ConnectConnectorCreateResultCreatedByUserType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory ConnectConnectorCreateResultCreatedByUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateResultCreatedByUser(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            type: sdkRequired<ConnectConnectorCreateResultCreatedByUserType>(
+              json['type'] != null
+                  ? ConnectConnectorCreateResultCreatedByUserType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'type': type.toJson(),
-  };
+        'id': id,
+        'type': type.toJson(),
+      };
 }
 
 /// Principal that originally created the connector — either a Vercel user (interactive dashboard / CLI flow) or a
@@ -50,12 +61,15 @@ class ConnectConnectorCreateResultCreatedByUser implements SdkJsonModel {
 class ConnectConnectorCreateResultCreatedByProject implements SdkJsonModel {
   /// Deployment environment of the project principal.
   final ConnectConnectorCreateResultCreatedByProjectEnvironment environment;
+
   /// Vercel project ID.
   final String id;
+
   /// Principal kind.
   final ConnectConnectorCreateResultCreatedByProjectType type;
 
-  const ConnectConnectorCreateResultCreatedByProject({required this.environment, required this.id, required this.type});
+  const ConnectConnectorCreateResultCreatedByProject(
+      {required this.environment, required this.id, required this.type});
 
   ConnectConnectorCreateResultCreatedByProject Function({
     ConnectConnectorCreateResultCreatedByProjectEnvironment environment,
@@ -67,36 +81,50 @@ class ConnectConnectorCreateResultCreatedByProject implements SdkJsonModel {
     Object? environment = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ConnectConnectorCreateResultCreatedByProject(
-    environment: identical(
-      environment,
-      sdkOmittedValue,
-    ) ? this.environment : environment as ConnectConnectorCreateResultCreatedByProjectEnvironment,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as ConnectConnectorCreateResultCreatedByProjectType,
-  );
+  }) =>
+      ConnectConnectorCreateResultCreatedByProject(
+        environment: identical(
+          environment,
+          sdkOmittedValue,
+        )
+            ? this.environment
+            : environment
+                as ConnectConnectorCreateResultCreatedByProjectEnvironment,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as ConnectConnectorCreateResultCreatedByProjectType,
+      );
 
-  factory ConnectConnectorCreateResultCreatedByProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateResultCreatedByProject(
-    environment: sdkRequired<ConnectConnectorCreateResultCreatedByProjectEnvironment>(
-      json['environment'] != null
-        ? ConnectConnectorCreateResultCreatedByProjectEnvironment.fromJson(json['environment'] as String)
-        : null,
-      'environment',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    type: sdkRequired<ConnectConnectorCreateResultCreatedByProjectType>(
-      json['type'] != null ? ConnectConnectorCreateResultCreatedByProjectType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory ConnectConnectorCreateResultCreatedByProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateResultCreatedByProject(
+            environment: sdkRequired<
+                ConnectConnectorCreateResultCreatedByProjectEnvironment>(
+              json['environment'] != null
+                  ? ConnectConnectorCreateResultCreatedByProjectEnvironment
+                      .fromJson(json['environment'] as String)
+                  : null,
+              'environment',
+            ),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            type: sdkRequired<ConnectConnectorCreateResultCreatedByProjectType>(
+              json['type'] != null
+                  ? ConnectConnectorCreateResultCreatedByProjectType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'environment': environment.toJson(),
-    'id': id,
-    'type': type.toJson(),
-  };
+        'environment': environment.toJson(),
+        'id': id,
+        'type': type.toJson(),
+      };
 }
 
 sealed class ConnectConnectorCreateResultCreatedBy extends SdkUnion {
@@ -105,35 +133,45 @@ sealed class ConnectConnectorCreateResultCreatedBy extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = ConnectConnectorCreateResultCreatedByUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateResultCreatedByUserModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateResultCreatedByUserModel(value);
+        }
       } catch (_) {}
       try {
-        final value = ConnectConnectorCreateResultCreatedByProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateResultCreatedByProjectModel(value); }
+        final value =
+            ConnectConnectorCreateResultCreatedByProject.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateResultCreatedByProjectModel(value);
+        }
       } catch (_) {}
     }
     try {
       return ConnectConnectorCreateResultCreatedByUserModel(
-        ConnectConnectorCreateResultCreatedByUser.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateResultCreatedByUser.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateResultCreatedByProjectModel(
-        ConnectConnectorCreateResultCreatedByProject.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateResultCreatedByProject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for ConnectConnectorCreateResultCreatedBy");
+    throw FormatException(
+        "No variant matched for ConnectConnectorCreateResultCreatedBy");
   }
 }
 
-final class ConnectConnectorCreateResultCreatedByUserModel extends ConnectConnectorCreateResultCreatedBy {
+final class ConnectConnectorCreateResultCreatedByUserModel
+    extends ConnectConnectorCreateResultCreatedBy {
   final ConnectConnectorCreateResultCreatedByUser value;
   const ConnectConnectorCreateResultCreatedByUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateResultCreatedByProjectModel extends ConnectConnectorCreateResultCreatedBy {
+final class ConnectConnectorCreateResultCreatedByProjectModel
+    extends ConnectConnectorCreateResultCreatedBy {
   final ConnectConnectorCreateResultCreatedByProject value;
   const ConnectConnectorCreateResultCreatedByProjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

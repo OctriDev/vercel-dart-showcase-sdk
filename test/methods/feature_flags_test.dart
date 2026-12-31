@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/feature_flags.dart' as feature_flags_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/feature_flags.dart'
+    as feature_flags_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -16,17 +18,18 @@ void main() {
         projectIdOrName: 'Example Name',
         slug: 'a',
         kind: CreateFlagRequestBodyKind.fromJson('boolean'),
-        environments: (example.argument('environments') as Map).map(
-          (key, value) => MapEntry(
-            (key as String),
-            CreateFlagRequestBodyEnvironmentsValue.fromJson((value as Map).cast<String, dynamic>()),
-          )
-        ),
+        environments: (example.argument('environments') as Map)
+            .map((key, value) => MapEntry(
+                  (key as String),
+                  CreateFlagRequestBodyEnvironmentsValue.fromJson(
+                      (value as Map).cast<String, dynamic>()),
+                )),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug_2: 'my-team-url-slug',
-        variants: (example.argument('variants') as List).map(
-          (element) => CreateFlagRequestBodyVariantsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        variants: (example.argument('variants') as List)
+            .map((element) => CreateFlagRequestBodyVariantsItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
         seed: 0,
         description: 'example text',
         state: CreateFlagRequestBodyState.fromJson('active'),
@@ -44,7 +47,8 @@ void main() {
         projectIdOrName: 'Example Name',
         slug: 'slug',
         label: 'label',
-        data: CreateFlagSegmentRequestBodyData.fromJson((example.argument('data') as Map).cast<String, dynamic>()),
+        data: CreateFlagSegmentRequestBodyData.fromJson(
+            (example.argument('data') as Map).cast<String, dynamic>()),
         hint: 'hint',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug_2: 'my-team-url-slug',
@@ -285,15 +289,16 @@ void main() {
         slug: 'my-team-url-slug',
         createdBy: 'createdBy',
         message: 'example text',
-        variants: (example.argument('variants') as List).map(
-          (element) => UpdateFlagRequestBodyVariantsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
-        environments: (example.argument('environments') as Map).map(
-          (key, value) => MapEntry(
-            (key as String),
-            UpdateFlagRequestBodyEnvironmentsValue.fromJson((value as Map).cast<String, dynamic>()),
-          )
-        ),
+        variants: (example.argument('variants') as List)
+            .map((element) => UpdateFlagRequestBodyVariantsItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
+        environments: (example.argument('environments') as Map)
+            .map((key, value) => MapEntry(
+                  (key as String),
+                  UpdateFlagRequestBodyEnvironmentsValue.fromJson(
+                      (value as Map).cast<String, dynamic>()),
+                )),
         seed: 0,
         description: 'example text',
         state: UpdateFlagRequestBodyState.fromJson('active'),
@@ -313,12 +318,15 @@ void main() {
         withMetadata: false,
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        operations: (example.argument('operations') as List).map(
-          (element) => UpdateFlagSegmentRequestBodyOperationsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        operations: (example.argument('operations') as List)
+            .map((element) =>
+                UpdateFlagSegmentRequestBodyOperationsItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
         label: 'label',
         description: 'example text',
-        data: UpdateFlagSegmentRequestBodyData.fromJson((example.argument('data') as Map).cast<String, dynamic>()),
+        data: UpdateFlagSegmentRequestBodyData.fromJson(
+            (example.argument('data') as Map).cast<String, dynamic>()),
         hint: 'hint',
       );
       example.expectAnswer(actual);
@@ -332,9 +340,11 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         enabled: false,
-        entities: (example.argument('entities') as List).map(
-          (element) => UpdateFlagSettingsRequestBodyEntitiesItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        entities: (example.argument('entities') as List)
+            .map((element) =>
+                UpdateFlagSettingsRequestBodyEntitiesItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
         environments: ['environments'],
       );
       example.expectAnswer(actual);

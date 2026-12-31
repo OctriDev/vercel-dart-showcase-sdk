@@ -5,7 +5,7 @@ part of 'projects_list_projects_response.dart';
 
 // projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final double? createdAt;
   final String id;
   final String name;
@@ -20,7 +20,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     required this.url,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem
+      Function({
     double? createdAt,
     String id,
     String name,
@@ -28,52 +29,65 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     String url,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+            url: identical(url, sdkOmittedValue) ? this.url : url as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'id': id,
-    'name': name,
-    'ref': ref,
-    'url': url,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'id': id,
+        'name': name,
+        'ref': ref,
+        'url': url,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub
+    implements SdkJsonModel {
   final double? createdAt;
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem> deployHooks;
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem>
+      deployHooks;
   final String gitCredentialId;
   final String org;
   final String productionBranch;
   final String? repo;
   final double? repoId;
+
   /// A new field, should be included in all new project links, is being added just in time when a deployment is
   /// created. This is needed for Protected Git scopes.
   final double? repoOwnerId;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubSourceless? sourceless;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubSourceless?
+      sourceless;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType
+      type;
   final double? updatedAt;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub({
@@ -90,21 +104,26 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     this.updatedAt,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub
+      Function({
     double? createdAt,
-    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem> deployHooks,
+    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem>
+        deployHooks,
     String gitCredentialId,
     String org,
     String productionBranch,
     String? repo,
     double? repoId,
     double? repoOwnerId,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubSourceless? sourceless,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubSourceless?
+        sourceless,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType
+        type,
     double? updatedAt,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? deployHooks = sdkOmittedValue,
     Object? gitCredentialId = sdkOmittedValue,
@@ -116,78 +135,109 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     Object? sourceless = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    deployHooks: identical(
-      deployHooks,
-      sdkOmittedValue,
-    )
-      ? this.deployHooks
-      : deployHooks as List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem>,
-    gitCredentialId: identical(gitCredentialId, sdkOmittedValue) ? this.gitCredentialId : gitCredentialId as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    productionBranch: identical(productionBranch, sdkOmittedValue) ? this.productionBranch : productionBranch as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double?,
-    repoOwnerId: identical(repoOwnerId, sdkOmittedValue) ? this.repoOwnerId : repoOwnerId as double?,
-    sourceless: identical(
-      sourceless,
-      sdkOmittedValue,
-    )
-      ? this.sourceless
-      : sourceless as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubSourceless?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            deployHooks: identical(
+              deployHooks,
+              sdkOmittedValue,
+            )
+                ? this.deployHooks
+                : deployHooks as List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem>,
+            gitCredentialId: identical(gitCredentialId, sdkOmittedValue)
+                ? this.gitCredentialId
+                : gitCredentialId as String,
+            org: identical(org, sdkOmittedValue) ? this.org : org as String,
+            productionBranch: identical(productionBranch, sdkOmittedValue)
+                ? this.productionBranch
+                : productionBranch as String,
+            repo:
+                identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+            repoId: identical(repoId, sdkOmittedValue)
+                ? this.repoId
+                : repoId as double?,
+            repoOwnerId: identical(repoOwnerId, sdkOmittedValue)
+                ? this.repoOwnerId
+                : repoOwnerId as double?,
+            sourceless: identical(
+              sourceless,
+              sdkOmittedValue,
+            )
+                ? this.sourceless
+                : sourceless
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubSourceless?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    deployHooks: sdkRequired<List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem>>(
-      (json['deployHooks'] as List?)?.map(
-        (e) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'deployHooks',
-    ),
-    gitCredentialId: sdkRequired<String>(json['gitCredentialId'] as String?, 'gitCredentialId'),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    productionBranch: sdkRequired<String>(json['productionBranch'] as String?, 'productionBranch'),
-    repo: json['repo'] as String?,
-    repoId: (json['repoId'] as num?)?.toDouble(),
-    repoOwnerId: (json['repoOwnerId'] as num?)?.toDouble(),
-    sourceless: json['sourceless'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubSourceless.fromJson(json['sourceless'] as bool)
-      : null,
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            deployHooks: sdkRequired<
+                List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem>>(
+              (json['deployHooks'] as List?)
+                  ?.map((e) =>
+                      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubDeployHooksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'deployHooks',
+            ),
+            gitCredentialId: sdkRequired<String>(
+                json['gitCredentialId'] as String?, 'gitCredentialId'),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            productionBranch: sdkRequired<String>(
+                json['productionBranch'] as String?, 'productionBranch'),
+            repo: json['repo'] as String?,
+            repoId: (json['repoId'] as num?)?.toDouble(),
+            repoOwnerId: (json['repoOwnerId'] as num?)?.toDouble(),
+            sourceless: json['sourceless'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubSourceless
+                    .fromJson(json['sourceless'] as bool)
+                : null,
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'deployHooks': deployHooks.map((item) => item.toJson()).toList(),
-    'gitCredentialId': gitCredentialId,
-    'org': org,
-    'productionBranch': productionBranch,
-    if (repo case final value?) 'repo': value,
-    if (repoId case final value?) 'repoId': value,
-    if (repoOwnerId case final value?) 'repoOwnerId': value,
-    if (sourceless case final value?) 'sourceless': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'deployHooks': deployHooks.map((item) => item.toJson()).toList(),
+        'gitCredentialId': gitCredentialId,
+        'org': org,
+        'productionBranch': productionBranch,
+        if (repo case final value?) 'repo': value,
+        if (repoId case final value?) 'repoId': value,
+        if (repoOwnerId case final value?) 'repoOwnerId': value,
+        if (sourceless case final value?) 'sourceless': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final double? createdAt;
   final String id;
   final String name;
@@ -202,7 +252,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     required this.url,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem
+      Function({
     double? createdAt,
     String id,
     String name,
@@ -210,53 +261,65 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     String url,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+            url: identical(url, sdkOmittedValue) ? this.url : url as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'id': id,
-    'name': name,
-    'ref': ref,
-    'url': url,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'id': id,
+        'name': name,
+        'ref': ref,
+        'url': url,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final double? createdAt;
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem> deployHooks;
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem>
+      deployHooks;
   final String gitCredentialId;
   final String org;
   final String productionBranch;
   final String? repo;
   final double? repoId;
+
   /// A new field, should be included in all new project links, is being added just in time when a deployment is
   /// created. This is needed for Protected Git scopes.
   final double? repoOwnerId;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedSourceless? sourceless;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedSourceless?
+      sourceless;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType
+      type;
   final double? updatedAt;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited({
@@ -273,21 +336,26 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     this.updatedAt,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited
+      Function({
     double? createdAt,
-    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem> deployHooks,
+    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem>
+        deployHooks,
     String gitCredentialId,
     String org,
     String productionBranch,
     String? repo,
     double? repoId,
     double? repoOwnerId,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedSourceless? sourceless,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedSourceless?
+        sourceless,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType
+        type,
     double? updatedAt,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? deployHooks = sdkOmittedValue,
     Object? gitCredentialId = sdkOmittedValue,
@@ -299,80 +367,109 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     Object? sourceless = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    deployHooks: identical(
-      deployHooks,
-      sdkOmittedValue,
-    )
-      ? this.deployHooks
-      : deployHooks as List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem>,
-    gitCredentialId: identical(gitCredentialId, sdkOmittedValue) ? this.gitCredentialId : gitCredentialId as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    productionBranch: identical(productionBranch, sdkOmittedValue) ? this.productionBranch : productionBranch as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double?,
-    repoOwnerId: identical(repoOwnerId, sdkOmittedValue) ? this.repoOwnerId : repoOwnerId as double?,
-    sourceless: identical(
-      sourceless,
-      sdkOmittedValue,
-    )
-      ? this.sourceless
-      : sourceless as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedSourceless?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            deployHooks: identical(
+              deployHooks,
+              sdkOmittedValue,
+            )
+                ? this.deployHooks
+                : deployHooks as List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem>,
+            gitCredentialId: identical(gitCredentialId, sdkOmittedValue)
+                ? this.gitCredentialId
+                : gitCredentialId as String,
+            org: identical(org, sdkOmittedValue) ? this.org : org as String,
+            productionBranch: identical(productionBranch, sdkOmittedValue)
+                ? this.productionBranch
+                : productionBranch as String,
+            repo:
+                identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+            repoId: identical(repoId, sdkOmittedValue)
+                ? this.repoId
+                : repoId as double?,
+            repoOwnerId: identical(repoOwnerId, sdkOmittedValue)
+                ? this.repoOwnerId
+                : repoOwnerId as double?,
+            sourceless: identical(
+              sourceless,
+              sdkOmittedValue,
+            )
+                ? this.sourceless
+                : sourceless
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedSourceless?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    deployHooks: sdkRequired<List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem>>(
-      (json['deployHooks'] as List?)?.map(
-        (e) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'deployHooks',
-    ),
-    gitCredentialId: sdkRequired<String>(json['gitCredentialId'] as String?, 'gitCredentialId'),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    productionBranch: sdkRequired<String>(json['productionBranch'] as String?, 'productionBranch'),
-    repo: json['repo'] as String?,
-    repoId: (json['repoId'] as num?)?.toDouble(),
-    repoOwnerId: (json['repoOwnerId'] as num?)?.toDouble(),
-    sourceless: json['sourceless'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedSourceless.fromJson(json['sourceless'] as bool)
-      : null,
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            deployHooks: sdkRequired<
+                List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem>>(
+              (json['deployHooks'] as List?)
+                  ?.map((e) =>
+                      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedDeployHooksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'deployHooks',
+            ),
+            gitCredentialId: sdkRequired<String>(
+                json['gitCredentialId'] as String?, 'gitCredentialId'),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            productionBranch: sdkRequired<String>(
+                json['productionBranch'] as String?, 'productionBranch'),
+            repo: json['repo'] as String?,
+            repoId: (json['repoId'] as num?)?.toDouble(),
+            repoOwnerId: (json['repoOwnerId'] as num?)?.toDouble(),
+            sourceless: json['sourceless'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedSourceless
+                    .fromJson(json['sourceless'] as bool)
+                : null,
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'deployHooks': deployHooks.map((item) => item.toJson()).toList(),
-    'gitCredentialId': gitCredentialId,
-    'org': org,
-    'productionBranch': productionBranch,
-    if (repo case final value?) 'repo': value,
-    if (repoId case final value?) 'repoId': value,
-    if (repoOwnerId case final value?) 'repoOwnerId': value,
-    if (sourceless case final value?) 'sourceless': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'deployHooks': deployHooks.map((item) => item.toJson()).toList(),
+        'gitCredentialId': gitCredentialId,
+        'org': org,
+        'productionBranch': productionBranch,
+        if (repo case final value?) 'repo': value,
+        if (repoId case final value?) 'repoId': value,
+        if (repoOwnerId case final value?) 'repoOwnerId': value,
+        if (sourceless case final value?) 'sourceless': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final double? createdAt;
   final String id;
   final String name;
@@ -387,7 +484,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     required this.url,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem
+      Function({
     double? createdAt,
     String id,
     String name,
@@ -395,35 +493,42 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLi
     String url,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+            url: identical(url, sdkOmittedValue) ? this.url : url as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostDeployHooksItem(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    'id': id,
-    'name': name,
-    'ref': ref,
-    'url': url,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        'id': id,
+        'name': name,
+        'ref': ref,
+        'url': url,
+      };
 }

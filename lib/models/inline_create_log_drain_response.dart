@@ -7,35 +7,50 @@ part of 'inline.dart';
 class CreateLogDrainResponse implements SdkJsonModel {
   /// The branch regexp of log drain
   final String? branch;
+
   /// The oauth2 client application id that created this log drain
   final String? clientId;
+
   /// The client configuration this log drain was created with
   final String? configurationId;
+
   /// A timestamp that tells you when the log drain was created
   final double createdAt;
+
   /// Whether the log drain was created by an integration or by a user
   final CreateLogDrainResponseCreatedFrom? createdFrom;
+
   /// The delivery log format
   final CreateLogDrainResponseDeliveryFormat? deliveryFormat;
+
   /// The environment of log drain
   final List<CreateLogDrainResponseEnvironmentsItem>? environments;
+
   /// The headers to send with the request
   final Map<String, String>? headers;
+
   /// The unique identifier of the log drain. Always prefixed with `ld_`
   final String id;
+
   /// The name of the log drain
   final String name;
+
   /// The identifier of the team or user whose events will trigger the log drain
   final String ownerId;
   final String? projectId;
+
   /// The identifier of the projects this log drain is associated with
   final List<String>? projectIds;
+
   /// The sampling rate of log drain
   final double? samplingRate;
+
   /// Typed representation of the `CreateLogDrainResponseSource` API schema.
   final CreateLogDrainResponseSource source;
+
   /// The sources from which logs are currently being delivered to this log drain.
   final List<CreateLogDrainResponseSourcesItem>? sources;
+
   /// The URL to call when logs are generated
   final String url;
 
@@ -97,94 +112,141 @@ class CreateLogDrainResponse implements SdkJsonModel {
     Object? source = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => CreateLogDrainResponse(
-    branch: identical(branch, sdkOmittedValue) ? this.branch : branch as String?,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdFrom: identical(
-      createdFrom,
-      sdkOmittedValue,
-    ) ? this.createdFrom : createdFrom as CreateLogDrainResponseCreatedFrom?,
-    deliveryFormat: identical(
-      deliveryFormat,
-      sdkOmittedValue,
-    ) ? this.deliveryFormat : deliveryFormat as CreateLogDrainResponseDeliveryFormat?,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    ) ? this.environments : environments as List<CreateLogDrainResponseEnvironmentsItem>?,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>?,
-    samplingRate: identical(samplingRate, sdkOmittedValue) ? this.samplingRate : samplingRate as double?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateLogDrainResponseSource,
-    sources: identical(sources, sdkOmittedValue) ? this.sources : sources as List<CreateLogDrainResponseSourcesItem>?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      CreateLogDrainResponse(
+        branch: identical(branch, sdkOmittedValue)
+            ? this.branch
+            : branch as String?,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdFrom: identical(
+          createdFrom,
+          sdkOmittedValue,
+        )
+            ? this.createdFrom
+            : createdFrom as CreateLogDrainResponseCreatedFrom?,
+        deliveryFormat: identical(
+          deliveryFormat,
+          sdkOmittedValue,
+        )
+            ? this.deliveryFormat
+            : deliveryFormat as CreateLogDrainResponseDeliveryFormat?,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<CreateLogDrainResponseEnvironmentsItem>?,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>?,
+        samplingRate: identical(samplingRate, sdkOmittedValue)
+            ? this.samplingRate
+            : samplingRate as double?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateLogDrainResponseSource,
+        sources: identical(sources, sdkOmittedValue)
+            ? this.sources
+            : sources as List<CreateLogDrainResponseSourcesItem>?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory CreateLogDrainResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateLogDrainResponse(
-    branch: json['branch'] as String?,
-    clientId: json['clientId'] as String?,
-    configurationId: json['configurationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdFrom: json['createdFrom'] != null
-      ? CreateLogDrainResponseCreatedFrom.fromJson(json['createdFrom'] as String)
-      : null,
-    deliveryFormat: json['deliveryFormat'] != null
-      ? CreateLogDrainResponseDeliveryFormat.fromJson(json['deliveryFormat'] as String)
-      : null,
-    environments: (json['environments'] as List?)?.map(
-      (e) => CreateLogDrainResponseEnvironmentsItem.fromJson(e as String)
-    ).toList(),
-    headers: json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectId: json['projectId'] as String?,
-    projectIds: (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-    samplingRate: (json['samplingRate'] as num?)?.toDouble(),
-    source: sdkRequired<CreateLogDrainResponseSource>(
-      json['source'] != null ? CreateLogDrainResponseSource.fromJson(json['source']) : null,
-      'source',
-    ),
-    sources: (json['sources'] as List?)?.map((e) => CreateLogDrainResponseSourcesItem.fromJson(e as String)).toList(),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory CreateLogDrainResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateLogDrainResponse(
+            branch: json['branch'] as String?,
+            clientId: json['clientId'] as String?,
+            configurationId: json['configurationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdFrom: json['createdFrom'] != null
+                ? CreateLogDrainResponseCreatedFrom.fromJson(
+                    json['createdFrom'] as String)
+                : null,
+            deliveryFormat: json['deliveryFormat'] != null
+                ? CreateLogDrainResponseDeliveryFormat.fromJson(
+                    json['deliveryFormat'] as String)
+                : null,
+            environments: (json['environments'] as List?)
+                ?.map((e) => CreateLogDrainResponseEnvironmentsItem.fromJson(
+                    e as String))
+                .toList(),
+            headers: json['headers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['headers'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectId: json['projectId'] as String?,
+            projectIds:
+                (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+            samplingRate: (json['samplingRate'] as num?)?.toDouble(),
+            source: sdkRequired<CreateLogDrainResponseSource>(
+              json['source'] != null
+                  ? CreateLogDrainResponseSource.fromJson(json['source'])
+                  : null,
+              'source',
+            ),
+            sources: (json['sources'] as List?)
+                ?.map((e) =>
+                    CreateLogDrainResponseSourcesItem.fromJson(e as String))
+                .toList(),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (branch case final value?) 'branch': value,
-    if (clientId case final value?) 'clientId': value,
-    if (configurationId case final value?) 'configurationId': value,
-    'createdAt': createdAt,
-    if (createdFrom case final value?) 'createdFrom': value.toJson(),
-    if (deliveryFormat case final value?) 'deliveryFormat': value.toJson(),
-    if (environments case final value?) 'environments': value.map((item) => item.toJson()).toList(),
-    if (headers case final value?) 'headers': value,
-    'id': id,
-    'name': name,
-    'ownerId': ownerId,
-    if (projectId case final value?) 'projectId': value,
-    if (projectIds case final value?) 'projectIds': value,
-    if (samplingRate case final value?) 'samplingRate': value,
-    'source': source.toJson(),
-    if (sources case final value?) 'sources': value.map((item) => item.toJson()).toList(),
-    'url': url,
-  };
+        if (branch case final value?) 'branch': value,
+        if (clientId case final value?) 'clientId': value,
+        if (configurationId case final value?) 'configurationId': value,
+        'createdAt': createdAt,
+        if (createdFrom case final value?) 'createdFrom': value.toJson(),
+        if (deliveryFormat case final value?) 'deliveryFormat': value.toJson(),
+        if (environments case final value?)
+          'environments': value.map((item) => item.toJson()).toList(),
+        if (headers case final value?) 'headers': value,
+        'id': id,
+        'name': name,
+        'ownerId': ownerId,
+        if (projectId case final value?) 'projectId': value,
+        if (projectIds case final value?) 'projectIds': value,
+        if (samplingRate case final value?) 'samplingRate': value,
+        'source': source.toJson(),
+        if (sources case final value?)
+          'sources': value.map((item) => item.toJson()).toList(),
+        'url': url,
+      };
 }
 
 class CreateDrainRequestBodyFilter implements SdkJsonModel {
   final String version;
+
   /// Typed representation of the `CreateDrainRequestFilterFilter` API schema.
   final CreateDrainRequestFilterFilter filter;
 
-  const CreateDrainRequestBodyFilter({required this.version, required this.filter});
+  const CreateDrainRequestBodyFilter(
+      {required this.version, required this.filter});
 
   CreateDrainRequestBodyFilter Function({
     String version,
@@ -194,25 +256,34 @@ class CreateDrainRequestBodyFilter implements SdkJsonModel {
   CreateDrainRequestBodyFilter _copyWith({
     Object? version = sdkOmittedValue,
     Object? filter = sdkOmittedValue,
-  }) => CreateDrainRequestBodyFilter(
-    version: identical(version, sdkOmittedValue) ? this.version : version as String,
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as CreateDrainRequestFilterFilter,
-  );
+  }) =>
+      CreateDrainRequestBodyFilter(
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as String,
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as CreateDrainRequestFilterFilter,
+      );
 
   factory CreateDrainRequestBodyFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainRequestBodyFilter(
-    version: sdkRequired<String>(json['version'] as String?, 'version'),
-    filter: sdkRequired<CreateDrainRequestFilterFilter>(
-      json['filter'] != null ? CreateDrainRequestFilterFilter.fromJson(json['filter']) : null,
-      'filter',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          CreateDrainRequestBodyFilter(
+            version: sdkRequired<String>(json['version'] as String?, 'version'),
+            filter: sdkRequired<CreateDrainRequestFilterFilter>(
+              json['filter'] != null
+                  ? CreateDrainRequestFilterFilter.fromJson(json['filter'])
+                  : null,
+              'filter',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'version': version,
-    'filter': filter.toJson(),
-  };
+        'version': version,
+        'filter': filter.toJson(),
+      };
 }
 
 class CreateDrainRequestBodySchemasValue implements SdkJsonModel {
@@ -220,35 +291,45 @@ class CreateDrainRequestBodySchemasValue implements SdkJsonModel {
 
   const CreateDrainRequestBodySchemasValue({required this.version});
 
-  CreateDrainRequestBodySchemasValue Function({String version}) get copyWith => _copyWith;
+  CreateDrainRequestBodySchemasValue Function({String version}) get copyWith =>
+      _copyWith;
 
   CreateDrainRequestBodySchemasValue _copyWith(
-    {Object? version = sdkOmittedValue}
-  ) => CreateDrainRequestBodySchemasValue(
-    version: identical(version, sdkOmittedValue) ? this.version : version as String,
-  );
+          {Object? version = sdkOmittedValue}) =>
+      CreateDrainRequestBodySchemasValue(
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as String,
+      );
 
-  factory CreateDrainRequestBodySchemasValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainRequestBodySchemasValue(
-    version: sdkRequired<String>(json['version'] as String?, 'version'),
-  ), json);
+  factory CreateDrainRequestBodySchemasValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainRequestBodySchemasValue(
+            version: sdkRequired<String>(json['version'] as String?, 'version'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'version': version,
-  };
+        'version': version,
+      };
 }
 
 class CreateDrainRequestBodySamplingItem implements SdkJsonModel {
   final String type;
+
   /// Sampling rate from 0 to 1 (e.g., 0.1 for 10%)
   final double rate;
+
   /// Environment to apply sampling to
   final CreateDrainRequestBodySamplingItemEnv? env;
+
   /// Request path prefix to apply the sampling rule to
   final String? requestPath;
 
-  const CreateDrainRequestBodySamplingItem({required this.type, required this.rate, this.env, this.requestPath});
+  const CreateDrainRequestBodySamplingItem(
+      {required this.type, required this.rate, this.env, this.requestPath});
 
   CreateDrainRequestBodySamplingItem Function({
     String type,
@@ -262,28 +343,40 @@ class CreateDrainRequestBodySamplingItem implements SdkJsonModel {
     Object? rate = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? requestPath = sdkOmittedValue,
-  }) => CreateDrainRequestBodySamplingItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
-    env: identical(env, sdkOmittedValue) ? this.env : env as CreateDrainRequestBodySamplingItemEnv?,
-    requestPath: identical(requestPath, sdkOmittedValue) ? this.requestPath : requestPath as String?,
-  );
+  }) =>
+      CreateDrainRequestBodySamplingItem(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as CreateDrainRequestBodySamplingItemEnv?,
+        requestPath: identical(requestPath, sdkOmittedValue)
+            ? this.requestPath
+            : requestPath as String?,
+      );
 
-  factory CreateDrainRequestBodySamplingItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainRequestBodySamplingItem(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    rate: sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
-    env: json['env'] != null ? CreateDrainRequestBodySamplingItemEnv.fromJson(json['env'] as String) : null,
-    requestPath: json['requestPath'] as String?,
-  ), json);
+  factory CreateDrainRequestBodySamplingItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainRequestBodySamplingItem(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            rate:
+                sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
+            env: json['env'] != null
+                ? CreateDrainRequestBodySamplingItemEnv.fromJson(
+                    json['env'] as String)
+                : null,
+            requestPath: json['requestPath'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'rate': rate,
-    if (env case final value?) 'env': value.toJson(),
-    if (requestPath case final value?) 'requestPath': value,
-  };
+        'type': type,
+        'rate': rate,
+        if (env case final value?) 'env': value.toJson(),
+        if (requestPath case final value?) 'requestPath': value,
+      };
 }
 
 class CreateDrainRequestBodyTransformsItem implements SdkJsonModel {
@@ -291,23 +384,27 @@ class CreateDrainRequestBodyTransformsItem implements SdkJsonModel {
 
   const CreateDrainRequestBodyTransformsItem({required this.id});
 
-  CreateDrainRequestBodyTransformsItem Function({String id}) get copyWith => _copyWith;
+  CreateDrainRequestBodyTransformsItem Function({String id}) get copyWith =>
+      _copyWith;
 
   CreateDrainRequestBodyTransformsItem _copyWith(
-    {Object? id = sdkOmittedValue}
-  ) => CreateDrainRequestBodyTransformsItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+          {Object? id = sdkOmittedValue}) =>
+      CreateDrainRequestBodyTransformsItem(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory CreateDrainRequestBodyTransformsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainRequestBodyTransformsItem(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory CreateDrainRequestBodyTransformsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainRequestBodyTransformsItem(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 class CreateDrainRequestBody implements SdkJsonModel {
@@ -316,10 +413,12 @@ class CreateDrainRequestBody implements SdkJsonModel {
   final List<String>? projectIds;
   final CreateDrainRequestBodyFilter? filter;
   final Map<String, CreateDrainRequestBodySchemasValue> schemas;
+
   /// Typed representation of the `CreateDrainRequestDelivery` API schema.
   final CreateDrainRequestDelivery? delivery;
   final List<CreateDrainRequestBodySamplingItem>? sampling;
   final List<CreateDrainRequestBodyTransformsItem>? transforms;
+
   /// Typed representation of the `CreateDrainRequestSource` API schema.
   final CreateDrainRequestSource? source;
 
@@ -357,65 +456,103 @@ class CreateDrainRequestBody implements SdkJsonModel {
     Object? sampling = sdkOmittedValue,
     Object? transforms = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => CreateDrainRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projects: identical(projects, sdkOmittedValue) ? this.projects : projects as CreateDrainRequestBodyProjects,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>?,
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as CreateDrainRequestBodyFilter?,
-    schemas: identical(
-      schemas,
-      sdkOmittedValue,
-    ) ? this.schemas : schemas as Map<String, CreateDrainRequestBodySchemasValue>,
-    delivery: identical(delivery, sdkOmittedValue) ? this.delivery : delivery as CreateDrainRequestDelivery?,
-    sampling: identical(
-      sampling,
-      sdkOmittedValue,
-    ) ? this.sampling : sampling as List<CreateDrainRequestBodySamplingItem>?,
-    transforms: identical(
-      transforms,
-      sdkOmittedValue,
-    ) ? this.transforms : transforms as List<CreateDrainRequestBodyTransformsItem>?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateDrainRequestSource?,
-  );
+  }) =>
+      CreateDrainRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projects: identical(projects, sdkOmittedValue)
+            ? this.projects
+            : projects as CreateDrainRequestBodyProjects,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>?,
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as CreateDrainRequestBodyFilter?,
+        schemas: identical(
+          schemas,
+          sdkOmittedValue,
+        )
+            ? this.schemas
+            : schemas as Map<String, CreateDrainRequestBodySchemasValue>,
+        delivery: identical(delivery, sdkOmittedValue)
+            ? this.delivery
+            : delivery as CreateDrainRequestDelivery?,
+        sampling: identical(
+          sampling,
+          sdkOmittedValue,
+        )
+            ? this.sampling
+            : sampling as List<CreateDrainRequestBodySamplingItem>?,
+        transforms: identical(
+          transforms,
+          sdkOmittedValue,
+        )
+            ? this.transforms
+            : transforms as List<CreateDrainRequestBodyTransformsItem>?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateDrainRequestSource?,
+      );
 
-  factory CreateDrainRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateDrainRequestBody(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projects: sdkRequired<CreateDrainRequestBodyProjects>(
-      json['projects'] != null ? CreateDrainRequestBodyProjects.fromJson(json['projects'] as String) : null,
-      'projects',
-    ),
-    projectIds: (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-    filter: json['filter'] != null
-      ? CreateDrainRequestBodyFilter.fromJson(json['filter'] as Map<String, dynamic>)
-      : null,
-    schemas: sdkRequired<Map<String, CreateDrainRequestBodySchemasValue>>(
-      json['schemas'] == null ? null : Map<String, dynamic>.from(json['schemas'] as Map).map(
-        (key, value) => MapEntry(key, CreateDrainRequestBodySchemasValue.fromJson(value as Map<String, dynamic>))
-      ),
-      'schemas',
-    ),
-    delivery: json['delivery'] != null ? CreateDrainRequestDelivery.fromJson(json['delivery']) : null,
-    sampling: (json['sampling'] as List?)?.map(
-      (e) => CreateDrainRequestBodySamplingItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    transforms: (json['transforms'] as List?)?.map(
-      (e) => CreateDrainRequestBodyTransformsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    source: json['source'] != null ? CreateDrainRequestSource.fromJson(json['source']) : null,
-  ), json);
+  factory CreateDrainRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainRequestBody(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projects: sdkRequired<CreateDrainRequestBodyProjects>(
+              json['projects'] != null
+                  ? CreateDrainRequestBodyProjects.fromJson(
+                      json['projects'] as String)
+                  : null,
+              'projects',
+            ),
+            projectIds:
+                (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+            filter: json['filter'] != null
+                ? CreateDrainRequestBodyFilter.fromJson(
+                    json['filter'] as Map<String, dynamic>)
+                : null,
+            schemas:
+                sdkRequired<Map<String, CreateDrainRequestBodySchemasValue>>(
+              json['schemas'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['schemas'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          CreateDrainRequestBodySchemasValue.fromJson(
+                              value as Map<String, dynamic>))),
+              'schemas',
+            ),
+            delivery: json['delivery'] != null
+                ? CreateDrainRequestDelivery.fromJson(json['delivery'])
+                : null,
+            sampling: (json['sampling'] as List?)
+                ?.map((e) => CreateDrainRequestBodySamplingItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            transforms: (json['transforms'] as List?)
+                ?.map((e) => CreateDrainRequestBodyTransformsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            source: json['source'] != null
+                ? CreateDrainRequestSource.fromJson(json['source'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'projects': projects.toJson(),
-    if (projectIds case final value?) 'projectIds': value,
-    if (filter case final value?) 'filter': value.toJson(),
-    'schemas': schemas.map((key, value) => MapEntry(key, value.toJson())),
-    if (delivery case final value?) 'delivery': value.toJson(),
-    if (sampling case final value?) 'sampling': value.map((item) => item.toJson()).toList(),
-    if (transforms case final value?) 'transforms': value.map((item) => item.toJson()).toList(),
-    if (source case final value?) 'source': value.toJson(),
-  };
+        'name': name,
+        'projects': projects.toJson(),
+        if (projectIds case final value?) 'projectIds': value,
+        if (filter case final value?) 'filter': value.toJson(),
+        'schemas': schemas.map((key, value) => MapEntry(key, value.toJson())),
+        if (delivery case final value?) 'delivery': value.toJson(),
+        if (sampling case final value?)
+          'sampling': value.map((item) => item.toJson()).toList(),
+        if (transforms case final value?)
+          'transforms': value.map((item) => item.toJson()).toList(),
+        if (source case final value?) 'source': value.toJson(),
+      };
 }
 
 class GetDrainsResponse implements SdkJsonModel {
@@ -423,21 +560,30 @@ class GetDrainsResponse implements SdkJsonModel {
 
   const GetDrainsResponse({required this.drains});
 
-  GetDrainsResponse Function({GetDrainsResponseDrains drains}) get copyWith => _copyWith;
+  GetDrainsResponse Function({GetDrainsResponseDrains drains}) get copyWith =>
+      _copyWith;
 
-  GetDrainsResponse _copyWith({Object? drains = sdkOmittedValue}) => GetDrainsResponse(
-    drains: identical(drains, sdkOmittedValue) ? this.drains : drains as GetDrainsResponseDrains,
-  );
+  GetDrainsResponse _copyWith({Object? drains = sdkOmittedValue}) =>
+      GetDrainsResponse(
+        drains: identical(drains, sdkOmittedValue)
+            ? this.drains
+            : drains as GetDrainsResponseDrains,
+      );
 
-  factory GetDrainsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetDrainsResponse(
-    drains: sdkRequired<GetDrainsResponseDrains>(
-      json['drains'] != null ? GetDrainsResponseDrains.fromJson(json['drains']) : null,
-      'drains',
-    ),
-  ), json);
+  factory GetDrainsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponse(
+            drains: sdkRequired<GetDrainsResponseDrains>(
+              json['drains'] != null
+                  ? GetDrainsResponseDrains.fromJson(json['drains'])
+                  : null,
+              'drains',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'drains': drains.toJson(),
-  };
+        'drains': drains.toJson(),
+      };
 }

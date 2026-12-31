@@ -7,11 +7,14 @@ part of 'inline.dart';
 class SignKmsMessageResponse implements SdkJsonModel {
   /// Algorithm of the signing key.
   final String algorithm;
+
   /// SHA-256 fingerprint of the signing key's public key (`SHA256:&lt;base64&gt;`).
   final String fingerprint;
+
   /// Key id of the signing key. Matches the JWKS `kid` so verifiers can select the key after rotation without
   /// trial-verifying every published key.
   final String keyId;
+
   /// Standard-base64 encoding of the raw signature over the decoded message bytes.
   final String signature;
 
@@ -34,40 +37,57 @@ class SignKmsMessageResponse implements SdkJsonModel {
     Object? fingerprint = sdkOmittedValue,
     Object? keyId = sdkOmittedValue,
     Object? signature = sdkOmittedValue,
-  }) => SignKmsMessageResponse(
-    algorithm: identical(algorithm, sdkOmittedValue) ? this.algorithm : algorithm as String,
-    fingerprint: identical(fingerprint, sdkOmittedValue) ? this.fingerprint : fingerprint as String,
-    keyId: identical(keyId, sdkOmittedValue) ? this.keyId : keyId as String,
-    signature: identical(signature, sdkOmittedValue) ? this.signature : signature as String,
-  );
+  }) =>
+      SignKmsMessageResponse(
+        algorithm: identical(algorithm, sdkOmittedValue)
+            ? this.algorithm
+            : algorithm as String,
+        fingerprint: identical(fingerprint, sdkOmittedValue)
+            ? this.fingerprint
+            : fingerprint as String,
+        keyId: identical(keyId, sdkOmittedValue) ? this.keyId : keyId as String,
+        signature: identical(signature, sdkOmittedValue)
+            ? this.signature
+            : signature as String,
+      );
 
-  factory SignKmsMessageResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SignKmsMessageResponse(
-    algorithm: sdkRequired<String>(json['algorithm'] as String?, 'algorithm'),
-    fingerprint: sdkRequired<String>(json['fingerprint'] as String?, 'fingerprint'),
-    keyId: sdkRequired<String>(json['keyId'] as String?, 'keyId'),
-    signature: sdkRequired<String>(json['signature'] as String?, 'signature'),
-  ), json);
+  factory SignKmsMessageResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SignKmsMessageResponse(
+            algorithm:
+                sdkRequired<String>(json['algorithm'] as String?, 'algorithm'),
+            fingerprint: sdkRequired<String>(
+                json['fingerprint'] as String?, 'fingerprint'),
+            keyId: sdkRequired<String>(json['keyId'] as String?, 'keyId'),
+            signature:
+                sdkRequired<String>(json['signature'] as String?, 'signature'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithm': algorithm,
-    'fingerprint': fingerprint,
-    'keyId': keyId,
-    'signature': signature,
-  };
+        'algorithm': algorithm,
+        'fingerprint': fingerprint,
+        'keyId': keyId,
+        'signature': signature,
+      };
 }
 
 class SignKmsTokenRequestBody implements SdkJsonModel {
   /// The claims to include in the token.
   final Map<String, dynamic>? claims;
+
   /// Additional headers to include in the token.
   final Map<String, dynamic>? headers;
+
   /// The time-to-live for the token, in seconds.
   final double? ttl;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
-  const SignKmsTokenRequestBody({this.claims, this.headers, this.ttl, this.clear = const {}});
+  const SignKmsTokenRequestBody(
+      {this.claims, this.headers, this.ttl, this.clear = const {}});
 
   SignKmsTokenRequestBody Function({
     Map<String, dynamic>? claims,
@@ -79,36 +99,51 @@ class SignKmsTokenRequestBody implements SdkJsonModel {
     Object? claims = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? ttl = sdkOmittedValue,
-  }) => SignKmsTokenRequestBody(
-    claims: identical(claims, sdkOmittedValue) ? this.claims : claims as Map<String, dynamic>?,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, dynamic>?,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    clear: clear,
-  );
+  }) =>
+      SignKmsTokenRequestBody(
+        claims: identical(claims, sdkOmittedValue)
+            ? this.claims
+            : claims as Map<String, dynamic>?,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, dynamic>?,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        clear: clear,
+      );
 
-  factory SignKmsTokenRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SignKmsTokenRequestBody(
-    claims: json['claims'] == null ? null : json['claims'] as Map<String, dynamic>,
-    headers: json['headers'] == null ? null : json['headers'] as Map<String, dynamic>,
-    ttl: (json['ttl'] as num?)?.toDouble(),
-  ), json);
+  factory SignKmsTokenRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SignKmsTokenRequestBody(
+            claims: json['claims'] == null
+                ? null
+                : json['claims'] as Map<String, dynamic>,
+            headers: json['headers'] == null
+                ? null
+                : json['headers'] as Map<String, dynamic>,
+            ttl: (json['ttl'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'ttl'}),
-    if (claims case final value?) 'claims': value,
-    if (headers case final value?) 'headers': value,
-    if (ttl case final value?) 'ttl': value,
-  };
+        ...sdkClearedFields(clear, const {'ttl'}),
+        if (claims case final value?) 'claims': value,
+        if (headers case final value?) 'headers': value,
+        if (ttl case final value?) 'ttl': value,
+      };
 }
 
 class SignKmsTokenResponse implements SdkJsonModel {
   /// Algorithm of the signing key.
   final String algorithm;
+
   /// SHA-256 fingerprint of the signing key's public key (`SHA256:&lt;base64&gt;`).
   final String fingerprint;
+
   /// Key id of the signing key. Matches the JWKS `kid` so verifiers can select the key after rotation without
   /// trial-verifying every published key.
   final String keyId;
+
   /// Compact JWT signed by the issuer's active signing key.
   final String token;
 
@@ -131,38 +166,51 @@ class SignKmsTokenResponse implements SdkJsonModel {
     Object? fingerprint = sdkOmittedValue,
     Object? keyId = sdkOmittedValue,
     Object? token = sdkOmittedValue,
-  }) => SignKmsTokenResponse(
-    algorithm: identical(algorithm, sdkOmittedValue) ? this.algorithm : algorithm as String,
-    fingerprint: identical(fingerprint, sdkOmittedValue) ? this.fingerprint : fingerprint as String,
-    keyId: identical(keyId, sdkOmittedValue) ? this.keyId : keyId as String,
-    token: identical(token, sdkOmittedValue) ? this.token : token as String,
-  );
+  }) =>
+      SignKmsTokenResponse(
+        algorithm: identical(algorithm, sdkOmittedValue)
+            ? this.algorithm
+            : algorithm as String,
+        fingerprint: identical(fingerprint, sdkOmittedValue)
+            ? this.fingerprint
+            : fingerprint as String,
+        keyId: identical(keyId, sdkOmittedValue) ? this.keyId : keyId as String,
+        token: identical(token, sdkOmittedValue) ? this.token : token as String,
+      );
 
-  factory SignKmsTokenResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SignKmsTokenResponse(
-    algorithm: sdkRequired<String>(json['algorithm'] as String?, 'algorithm'),
-    fingerprint: sdkRequired<String>(json['fingerprint'] as String?, 'fingerprint'),
-    keyId: sdkRequired<String>(json['keyId'] as String?, 'keyId'),
-    token: sdkRequired<String>(json['token'] as String?, 'token'),
-  ), json);
+  factory SignKmsTokenResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SignKmsTokenResponse(
+            algorithm:
+                sdkRequired<String>(json['algorithm'] as String?, 'algorithm'),
+            fingerprint: sdkRequired<String>(
+                json['fingerprint'] as String?, 'fingerprint'),
+            keyId: sdkRequired<String>(json['keyId'] as String?, 'keyId'),
+            token: sdkRequired<String>(json['token'] as String?, 'token'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithm': algorithm,
-    'fingerprint': fingerprint,
-    'keyId': keyId,
-    'token': token,
-  };
+        'algorithm': algorithm,
+        'fingerprint': fingerprint,
+        'keyId': keyId,
+        'token': token,
+      };
 }
 
-class ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey implements SdkJsonModel {
+class ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey
+    implements SdkJsonModel {
   final String? alg;
   final List<String>? keyOps;
   final String? kid;
   final String? kty;
   final String? use;
+
   /// The X.509 certificate chain (RFC 7517 §4.7). Each entry is the base64 DER (not base64url) of a certificate. For
   /// keys minted with a stored certificate this holds the single self-signed cert as `[x5c]`.
   final List<String>? x5c;
+
   /// The base64url SHA-256 thumbprint of the DER certificate in `x5c[0]` (RFC 7517 §4.9).
   final String? x5tS256;
 
@@ -194,57 +242,71 @@ class ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey implements SdkJs
     Object? use = sdkOmittedValue,
     Object? x5c = sdkOmittedValue,
     Object? x5tS256 = sdkOmittedValue,
-  }) => ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey(
-    alg: identical(alg, sdkOmittedValue) ? this.alg : alg as String?,
-    keyOps: identical(keyOps, sdkOmittedValue) ? this.keyOps : keyOps as List<String>?,
-    kid: identical(kid, sdkOmittedValue) ? this.kid : kid as String?,
-    kty: identical(kty, sdkOmittedValue) ? this.kty : kty as String?,
-    use: identical(use, sdkOmittedValue) ? this.use : use as String?,
-    x5c: identical(x5c, sdkOmittedValue) ? this.x5c : x5c as List<String>?,
-    x5tS256: identical(x5tS256, sdkOmittedValue) ? this.x5tS256 : x5tS256 as String?,
-  );
+  }) =>
+      ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey(
+        alg: identical(alg, sdkOmittedValue) ? this.alg : alg as String?,
+        keyOps: identical(keyOps, sdkOmittedValue)
+            ? this.keyOps
+            : keyOps as List<String>?,
+        kid: identical(kid, sdkOmittedValue) ? this.kid : kid as String?,
+        kty: identical(kty, sdkOmittedValue) ? this.kty : kty as String?,
+        use: identical(use, sdkOmittedValue) ? this.use : use as String?,
+        x5c: identical(x5c, sdkOmittedValue) ? this.x5c : x5c as List<String>?,
+        x5tS256: identical(x5tS256, sdkOmittedValue)
+            ? this.x5tS256
+            : x5tS256 as String?,
+      );
 
-  factory ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey(
-    alg: json['alg'] as String?,
-    keyOps: (json['key_ops'] as List?)?.map((e) => e as String).toList(),
-    kid: json['kid'] as String?,
-    kty: json['kty'] as String?,
-    use: json['use'] as String?,
-    x5c: (json['x5c'] as List?)?.map((e) => e as String).toList(),
-    x5tS256: json['x5t#S256'] as String?,
-  ), json);
+  factory ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey(
+            alg: json['alg'] as String?,
+            keyOps:
+                (json['key_ops'] as List?)?.map((e) => e as String).toList(),
+            kid: json['kid'] as String?,
+            kty: json['kty'] as String?,
+            use: json['use'] as String?,
+            x5c: (json['x5c'] as List?)?.map((e) => e as String).toList(),
+            x5tS256: json['x5t#S256'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alg case final value?) 'alg': value,
-    if (keyOps case final value?) 'key_ops': value,
-    if (kid case final value?) 'kid': value,
-    if (kty case final value?) 'kty': value,
-    if (use case final value?) 'use': value,
-    if (x5c case final value?) 'x5c': value,
-    if (x5tS256 case final value?) 'x5t#S256': value,
-  };
+        if (alg case final value?) 'alg': value,
+        if (keyOps case final value?) 'key_ops': value,
+        if (kid case final value?) 'kid': value,
+        if (kty case final value?) 'kty': value,
+        if (use case final value?) 'use': value,
+        if (x5c case final value?) 'x5c': value,
+        if (x5tS256 case final value?) 'x5t#S256': value,
+      };
 }
 
 class ListKmsIssuersResponseIssuersItemSigningKeysItem implements SdkJsonModel {
   final String? activateAt;
+
   /// When the key became the active signer. Present for active and revoking keys (and absent for pending keys and rows
   /// predating this field).
   final String? activatedAt;
   final String algorithm;
+
   /// The stored X.509 certificate (from `publicKey.x5c[0]`) in PEM form, ready to render. Present only for keys created
   /// with a stored certificate; omitted for keys created before certificates were stored.
   final String? certificatePem;
   final String createdAt;
+
   /// The caller-supplied key id (imported keys only), used as the JWT/JWKS `kid`. Not unique across an issuer's keys;
   /// omitted for generated keys.
   final String? importKeyId;
   final String issuerId;
+
   /// The server-minted, unique record identifier. Use this to address the key on the activate / certificate endpoints.
   final String keyId;
   final ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey? publicKey;
   final String publicKeyFingerprint;
+
   /// The public key in SPKI PEM form, ready to render. Present whenever the key has public key material. Derived from
   /// `publicKey`; the embedded certificate members (`x5c`/`x5t#S256`) do not affect it.
   final String? publicKeyPem;
@@ -301,74 +363,114 @@ class ListKmsIssuersResponseIssuersItemSigningKeysItem implements SdkJsonModel {
     Object? revokeAt = sdkOmittedValue,
     Object? status = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListKmsIssuersResponseIssuersItemSigningKeysItem(
-    activateAt: identical(activateAt, sdkOmittedValue) ? this.activateAt : activateAt as String?,
-    activatedAt: identical(activatedAt, sdkOmittedValue) ? this.activatedAt : activatedAt as String?,
-    algorithm: identical(algorithm, sdkOmittedValue) ? this.algorithm : algorithm as String,
-    certificatePem: identical(certificatePem, sdkOmittedValue) ? this.certificatePem : certificatePem as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    importKeyId: identical(importKeyId, sdkOmittedValue) ? this.importKeyId : importKeyId as String?,
-    issuerId: identical(issuerId, sdkOmittedValue) ? this.issuerId : issuerId as String,
-    keyId: identical(keyId, sdkOmittedValue) ? this.keyId : keyId as String,
-    publicKey: identical(
-      publicKey,
-      sdkOmittedValue,
-    ) ? this.publicKey : publicKey as ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey?,
-    publicKeyFingerprint: identical(
-      publicKeyFingerprint,
-      sdkOmittedValue,
-    ) ? this.publicKeyFingerprint : publicKeyFingerprint as String,
-    publicKeyPem: identical(publicKeyPem, sdkOmittedValue) ? this.publicKeyPem : publicKeyPem as String?,
-    revokeAt: identical(revokeAt, sdkOmittedValue) ? this.revokeAt : revokeAt as String?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as ListKmsIssuersResponseIssuersItemSigningKeysItemStatus,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      ListKmsIssuersResponseIssuersItemSigningKeysItem(
+        activateAt: identical(activateAt, sdkOmittedValue)
+            ? this.activateAt
+            : activateAt as String?,
+        activatedAt: identical(activatedAt, sdkOmittedValue)
+            ? this.activatedAt
+            : activatedAt as String?,
+        algorithm: identical(algorithm, sdkOmittedValue)
+            ? this.algorithm
+            : algorithm as String,
+        certificatePem: identical(certificatePem, sdkOmittedValue)
+            ? this.certificatePem
+            : certificatePem as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        importKeyId: identical(importKeyId, sdkOmittedValue)
+            ? this.importKeyId
+            : importKeyId as String?,
+        issuerId: identical(issuerId, sdkOmittedValue)
+            ? this.issuerId
+            : issuerId as String,
+        keyId: identical(keyId, sdkOmittedValue) ? this.keyId : keyId as String,
+        publicKey: identical(
+          publicKey,
+          sdkOmittedValue,
+        )
+            ? this.publicKey
+            : publicKey
+                as ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey?,
+        publicKeyFingerprint: identical(
+          publicKeyFingerprint,
+          sdkOmittedValue,
+        )
+            ? this.publicKeyFingerprint
+            : publicKeyFingerprint as String,
+        publicKeyPem: identical(publicKeyPem, sdkOmittedValue)
+            ? this.publicKeyPem
+            : publicKeyPem as String?,
+        revokeAt: identical(revokeAt, sdkOmittedValue)
+            ? this.revokeAt
+            : revokeAt as String?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status as ListKmsIssuersResponseIssuersItemSigningKeysItemStatus,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory ListKmsIssuersResponseIssuersItemSigningKeysItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListKmsIssuersResponseIssuersItemSigningKeysItem(
-    activateAt: json['activateAt'] as String?,
-    activatedAt: json['activatedAt'] as String?,
-    algorithm: sdkRequired<String>(json['algorithm'] as String?, 'algorithm'),
-    certificatePem: json['certificatePem'] as String?,
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    importKeyId: json['importKeyId'] as String?,
-    issuerId: sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
-    keyId: sdkRequired<String>(json['keyId'] as String?, 'keyId'),
-    publicKey: json['publicKey'] != null ? ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey.fromJson(
-      json['publicKey'] as Map<String, dynamic>
-    ) : null,
-    publicKeyFingerprint: sdkRequired<String>(json['publicKeyFingerprint'] as String?, 'publicKeyFingerprint'),
-    publicKeyPem: json['publicKeyPem'] as String?,
-    revokeAt: json['revokeAt'] as String?,
-    status: sdkRequired<ListKmsIssuersResponseIssuersItemSigningKeysItemStatus>(
-      json['status'] != null
-        ? ListKmsIssuersResponseIssuersItemSigningKeysItemStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory ListKmsIssuersResponseIssuersItemSigningKeysItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListKmsIssuersResponseIssuersItemSigningKeysItem(
+            activateAt: json['activateAt'] as String?,
+            activatedAt: json['activatedAt'] as String?,
+            algorithm:
+                sdkRequired<String>(json['algorithm'] as String?, 'algorithm'),
+            certificatePem: json['certificatePem'] as String?,
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            importKeyId: json['importKeyId'] as String?,
+            issuerId:
+                sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
+            keyId: sdkRequired<String>(json['keyId'] as String?, 'keyId'),
+            publicKey: json['publicKey'] != null
+                ? ListKmsIssuersResponseIssuersItemSigningKeysItemPublicKey
+                    .fromJson(json['publicKey'] as Map<String, dynamic>)
+                : null,
+            publicKeyFingerprint: sdkRequired<String>(
+                json['publicKeyFingerprint'] as String?,
+                'publicKeyFingerprint'),
+            publicKeyPem: json['publicKeyPem'] as String?,
+            revokeAt: json['revokeAt'] as String?,
+            status: sdkRequired<
+                ListKmsIssuersResponseIssuersItemSigningKeysItemStatus>(
+              json['status'] != null
+                  ? ListKmsIssuersResponseIssuersItemSigningKeysItemStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (activateAt case final value?) 'activateAt': value,
-    if (activatedAt case final value?) 'activatedAt': value,
-    'algorithm': algorithm,
-    if (certificatePem case final value?) 'certificatePem': value,
-    'createdAt': createdAt,
-    if (importKeyId case final value?) 'importKeyId': value,
-    'issuerId': issuerId,
-    'keyId': keyId,
-    if (publicKey case final value?) 'publicKey': value.toJson(),
-    'publicKeyFingerprint': publicKeyFingerprint,
-    if (publicKeyPem case final value?) 'publicKeyPem': value,
-    if (revokeAt case final value?) 'revokeAt': value,
-    'status': status.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (activateAt case final value?) 'activateAt': value,
+        if (activatedAt case final value?) 'activatedAt': value,
+        'algorithm': algorithm,
+        if (certificatePem case final value?) 'certificatePem': value,
+        'createdAt': createdAt,
+        if (importKeyId case final value?) 'importKeyId': value,
+        'issuerId': issuerId,
+        'keyId': keyId,
+        if (publicKey case final value?) 'publicKey': value.toJson(),
+        'publicKeyFingerprint': publicKeyFingerprint,
+        if (publicKeyPem case final value?) 'publicKeyPem': value,
+        if (revokeAt case final value?) 'revokeAt': value,
+        'status': status.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class ListKmsIssuersResponseIssuersItem implements SdkJsonModel {
@@ -424,74 +526,111 @@ class ListKmsIssuersResponseIssuersItem implements SdkJsonModel {
     Object? policies = sdkOmittedValue,
     Object? signingKeys = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListKmsIssuersResponseIssuersItem(
-    algorithm: identical(
-      algorithm,
-      sdkOmittedValue,
-    ) ? this.algorithm : algorithm as ListKmsIssuersResponseIssuersItemAlgorithm,
-    claimsSchema: identical(claimsSchema, sdkOmittedValue) ? this.claimsSchema : claimsSchema as Map<String, Object?>?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    managedBy: identical(managedBy, sdkOmittedValue) ? this.managedBy : managedBy as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as ListKmsIssuersResponseIssuersItemOrigin,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    policies: identical(
-      policies,
-      sdkOmittedValue,
-    ) ? this.policies : policies as List<ListKmsIssuersResponseIssuersItemPoliciesItem>,
-    signingKeys: identical(
-      signingKeys,
-      sdkOmittedValue,
-    ) ? this.signingKeys : signingKeys as List<ListKmsIssuersResponseIssuersItemSigningKeysItem>,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      ListKmsIssuersResponseIssuersItem(
+        algorithm: identical(
+          algorithm,
+          sdkOmittedValue,
+        )
+            ? this.algorithm
+            : algorithm as ListKmsIssuersResponseIssuersItemAlgorithm,
+        claimsSchema: identical(claimsSchema, sdkOmittedValue)
+            ? this.claimsSchema
+            : claimsSchema as Map<String, Object?>?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        managedBy: identical(managedBy, sdkOmittedValue)
+            ? this.managedBy
+            : managedBy as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as ListKmsIssuersResponseIssuersItemOrigin,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        policies: identical(
+          policies,
+          sdkOmittedValue,
+        )
+            ? this.policies
+            : policies as List<ListKmsIssuersResponseIssuersItemPoliciesItem>,
+        signingKeys: identical(
+          signingKeys,
+          sdkOmittedValue,
+        )
+            ? this.signingKeys
+            : signingKeys
+                as List<ListKmsIssuersResponseIssuersItemSigningKeysItem>,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory ListKmsIssuersResponseIssuersItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListKmsIssuersResponseIssuersItem(
-    algorithm: sdkRequired<ListKmsIssuersResponseIssuersItemAlgorithm>(
-      json['algorithm'] != null
-        ? ListKmsIssuersResponseIssuersItemAlgorithm.fromJson(json['algorithm'] as String)
-        : null,
-      'algorithm',
-    ),
-    claimsSchema: json['claimsSchema'] == null
-      ? null
-      : Map<String, dynamic>.from(json['claimsSchema'] as Map).map((key, value) => MapEntry(key, value)),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    managedBy: json['managedBy'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    origin: sdkRequired<ListKmsIssuersResponseIssuersItemOrigin>(
-      json['origin'] != null ? ListKmsIssuersResponseIssuersItemOrigin.fromJson(json['origin'] as String) : null,
-      'origin',
-    ),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    policies: sdkRequired<List<ListKmsIssuersResponseIssuersItemPoliciesItem>>(
-      (json['policies'] as List?)?.map((e) => ListKmsIssuersResponseIssuersItemPoliciesItem.fromJson(e)).toList(),
-      'policies',
-    ),
-    signingKeys: sdkRequired<List<ListKmsIssuersResponseIssuersItemSigningKeysItem>>(
-      (json['signingKeys'] as List?)?.map(
-        (e) => ListKmsIssuersResponseIssuersItemSigningKeysItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'signingKeys',
-    ),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory ListKmsIssuersResponseIssuersItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListKmsIssuersResponseIssuersItem(
+            algorithm: sdkRequired<ListKmsIssuersResponseIssuersItemAlgorithm>(
+              json['algorithm'] != null
+                  ? ListKmsIssuersResponseIssuersItemAlgorithm.fromJson(
+                      json['algorithm'] as String)
+                  : null,
+              'algorithm',
+            ),
+            claimsSchema: json['claimsSchema'] == null
+                ? null
+                : Map<String, dynamic>.from(json['claimsSchema'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            managedBy: json['managedBy'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            origin: sdkRequired<ListKmsIssuersResponseIssuersItemOrigin>(
+              json['origin'] != null
+                  ? ListKmsIssuersResponseIssuersItemOrigin.fromJson(
+                      json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            policies: sdkRequired<
+                List<ListKmsIssuersResponseIssuersItemPoliciesItem>>(
+              (json['policies'] as List?)
+                  ?.map((e) =>
+                      ListKmsIssuersResponseIssuersItemPoliciesItem.fromJson(e))
+                  .toList(),
+              'policies',
+            ),
+            signingKeys: sdkRequired<
+                List<ListKmsIssuersResponseIssuersItemSigningKeysItem>>(
+              (json['signingKeys'] as List?)
+                  ?.map((e) =>
+                      ListKmsIssuersResponseIssuersItemSigningKeysItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'signingKeys',
+            ),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithm': algorithm.toJson(),
-    if (claimsSchema case final value?) 'claimsSchema': value,
-    'createdAt': createdAt,
-    'id': id,
-    if (managedBy case final value?) 'managedBy': value,
-    'name': name,
-    'origin': origin.toJson(),
-    'ownerId': ownerId,
-    'policies': policies.map((item) => item.toJson()).toList(),
-    'signingKeys': signingKeys.map((item) => item.toJson()).toList(),
-    'updatedAt': updatedAt,
-  };
+        'algorithm': algorithm.toJson(),
+        if (claimsSchema case final value?) 'claimsSchema': value,
+        'createdAt': createdAt,
+        'id': id,
+        if (managedBy case final value?) 'managedBy': value,
+        'name': name,
+        'origin': origin.toJson(),
+        'ownerId': ownerId,
+        'policies': policies.map((item) => item.toJson()).toList(),
+        'signingKeys': signingKeys.map((item) => item.toJson()).toList(),
+        'updatedAt': updatedAt,
+      };
 }

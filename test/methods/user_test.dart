@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/user.dart' as user_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -48,7 +49,10 @@ void main() {
       final example = MethodExample('requestDelete');
       final actual = await user_methods.requestDelete(
         config,
-        reasons: [RequestDeleteRequestBodyReasonsItem.fromJson({'slug': 'slug', 'description': 'example text'})],
+        reasons: [
+          RequestDeleteRequestBodyReasonsItem.fromJson(
+              {'slug': 'slug', 'description': 'example text'})
+        ],
       );
       example.expectAnswer(actual);
     });

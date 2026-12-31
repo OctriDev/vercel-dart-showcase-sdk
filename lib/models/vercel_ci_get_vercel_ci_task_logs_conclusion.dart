@@ -5,12 +5,12 @@ part of 'vercel_ci_get_vercel_ci.dart';
 
 // vercel_ci_get_vercel_ci domain models
 final class GetVercelCiTaskLogsConclusion {
-
   final String value;
 
   const GetVercelCiTaskLogsConclusion._(this.value);
 
-  factory GetVercelCiTaskLogsConclusion.fromJson(String value) => GetVercelCiTaskLogsConclusion._(value);
+  factory GetVercelCiTaskLogsConclusion.fromJson(String value) =>
+      GetVercelCiTaskLogsConclusion._(value);
 
   static const succeeded = GetVercelCiTaskLogsConclusion._('succeeded');
   static const cached = GetVercelCiTaskLogsConclusion._('cached');
@@ -19,10 +19,13 @@ final class GetVercelCiTaskLogsConclusion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetVercelCiTaskLogsConclusion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetVercelCiTaskLogsConclusion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

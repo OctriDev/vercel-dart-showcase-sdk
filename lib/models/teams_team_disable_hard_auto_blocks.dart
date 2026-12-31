@@ -7,9 +7,12 @@ part of 'teams.dart';
 sealed class TeamDisableHardAutoBlocks extends SdkUnion {
   const TeamDisableHardAutoBlocks();
   factory TeamDisableHardAutoBlocks.fromJson(Object? json) {
-    if (json is num) { return TeamDisableHardAutoBlocksDouble(json.toDouble()); }
+    if (json is num) {
+      return TeamDisableHardAutoBlocksDouble(json.toDouble());
+    }
     try {
-      return TeamDisableHardAutoBlocksPresetModel(TeamDisableHardAutoBlocksPreset.fromJson(json as bool));
+      return TeamDisableHardAutoBlocksPresetModel(
+          TeamDisableHardAutoBlocksPreset.fromJson(json as bool));
     } catch (_) {}
     throw FormatException("No variant matched for TeamDisableHardAutoBlocks");
   }
@@ -18,11 +21,14 @@ sealed class TeamDisableHardAutoBlocks extends SdkUnion {
 final class TeamDisableHardAutoBlocksDouble extends TeamDisableHardAutoBlocks {
   final double value;
   const TeamDisableHardAutoBlocksDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class TeamDisableHardAutoBlocksPresetModel extends TeamDisableHardAutoBlocks {
+final class TeamDisableHardAutoBlocksPresetModel
+    extends TeamDisableHardAutoBlocks {
   final TeamDisableHardAutoBlocksPreset value;
   const TeamDisableHardAutoBlocksPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

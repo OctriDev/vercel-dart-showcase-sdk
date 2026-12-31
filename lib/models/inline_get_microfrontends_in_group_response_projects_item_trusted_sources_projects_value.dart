@@ -4,54 +4,79 @@
 part of 'inline.dart';
 
 // Inline operation models
-class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue
+    implements SdkJsonModel {
   /// Optional overrides for the default same-env-by-slug matching. Provide explicit rules to allow cross-env access or
   /// presets. An empty array denies all access and is only allowed for the current project.
-  final List<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItem>? customAllow;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItem>?
+      customAllow;
   final String? label;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue({this.customAllow, this.label});
+  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue(
+      {this.customAllow, this.label});
 
-  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue Function({
-    List<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItem>? customAllow,
+  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue
+      Function({
+    List<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItem>?
+        customAllow,
     String? label,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue
+      _copyWith({
     Object? customAllow = sdkOmittedValue,
     Object? label = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue(
-    customAllow: identical(
-      customAllow,
-      sdkOmittedValue,
-    )
-      ? this.customAllow
-      : customAllow as List<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItem>?,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue(
+            customAllow: identical(
+              customAllow,
+              sdkOmittedValue,
+            )
+                ? this.customAllow
+                : customAllow as List<
+                    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItem>?,
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String?,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue(
-    customAllow: (json['customAllow'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    label: json['label'] as String?,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue(
+            customAllow: (json['customAllow'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            label: json['label'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customAllow case final value?) 'customAllow': value.map((item) => item.toJson()).toList(),
-    if (label case final value?) 'label': value,
-  };
+        if (customAllow case final value?)
+          'customAllow': value.map((item) => item.toJson()).toList(),
+        if (label case final value?) 'label': value,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemTrustedSources implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemTrustedSources
+    implements SdkJsonModel {
   /// Allow same-team Vercel CI access to preview and production deployments built from the CI run's repository, using
   /// the deployment source rather than the current project repository link. Defaults to enabled when not stored;
   /// omitted or null Trusted Sources updates preserve the stored value.
-  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesEnableVercelCiSameRepository? enableVercelCiSameRepository;
-  final Map<String, List<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItem>>? oidcProviders;
-  final Map<String, GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue>? projects;
+  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesEnableVercelCiSameRepository?
+      enableVercelCiSameRepository;
+  final Map<
+          String,
+          List<
+              GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItem>>?
+      oidcProviders;
+  final Map<String,
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue>?
+      projects;
 
   const GetMicrofrontendsInGroupResponseProjectsItemTrustedSources({
     this.enableVercelCiSameRepository,
@@ -60,80 +85,112 @@ class GetMicrofrontendsInGroupResponseProjectsItemTrustedSources implements SdkJ
   });
 
   GetMicrofrontendsInGroupResponseProjectsItemTrustedSources Function({
-    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesEnableVercelCiSameRepository? enableVercelCiSameRepository,
-    Map<String, List<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItem>>? oidcProviders,
-    Map<String, GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue>? projects,
+    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesEnableVercelCiSameRepository?
+        enableVercelCiSameRepository,
+    Map<
+            String,
+            List<
+                GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItem>>?
+        oidcProviders,
+    Map<String,
+            GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue>?
+        projects,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemTrustedSources _copyWith({
     Object? enableVercelCiSameRepository = sdkOmittedValue,
     Object? oidcProviders = sdkOmittedValue,
     Object? projects = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemTrustedSources(
-    enableVercelCiSameRepository: identical(
-      enableVercelCiSameRepository,
-      sdkOmittedValue,
-    )
-      ? this.enableVercelCiSameRepository
-      : enableVercelCiSameRepository as GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesEnableVercelCiSameRepository?,
-    oidcProviders: identical(
-      oidcProviders,
-      sdkOmittedValue,
-    )
-      ? this.oidcProviders
-      : oidcProviders as Map<String, List<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItem>>?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    )
-      ? this.projects
-      : projects as Map<String, GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue>?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTrustedSources(
+        enableVercelCiSameRepository: identical(
+          enableVercelCiSameRepository,
+          sdkOmittedValue,
+        )
+            ? this.enableVercelCiSameRepository
+            : enableVercelCiSameRepository
+                as GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesEnableVercelCiSameRepository?,
+        oidcProviders: identical(
+          oidcProviders,
+          sdkOmittedValue,
+        )
+            ? this.oidcProviders
+            : oidcProviders as Map<
+                String,
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItem>>?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as Map<String,
+                GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue>?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemTrustedSources(
-    enableVercelCiSameRepository: json['enableVercelCiSameRepository'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesEnableVercelCiSameRepository.fromJson(
-      json['enableVercelCiSameRepository'] as bool
-    ) : null,
-    oidcProviders: json['oidcProviders'] == null ? null : Map<String, dynamic>.from(json['oidcProviders'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        (value as List).map(
-          (item) => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItem.fromJson(item as Map<String, dynamic>)
-        ).toList(),
-      )
-    ),
-    projects: json['projects'] == null ? null : Map<String, dynamic>.from(json['projects'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSources(
+            enableVercelCiSameRepository: json[
+                        'enableVercelCiSameRepository'] !=
+                    null
+                ? GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesEnableVercelCiSameRepository
+                    .fromJson(json['enableVercelCiSameRepository'] as bool)
+                : null,
+            oidcProviders: json['oidcProviders'] == null
+                ? null
+                : Map<String, dynamic>.from(json['oidcProviders'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          (value as List)
+                              .map((item) =>
+                                  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItem
+                                      .fromJson(item as Map<String, dynamic>))
+                              .toList(),
+                        )),
+            projects: json['projects'] == null
+                ? null
+                : Map<String, dynamic>.from(json['projects'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enableVercelCiSameRepository case final value?) 'enableVercelCiSameRepository': value.toJson(),
-    if (oidcProviders case final value?) 'oidcProviders': value.map(
-      (key, value) => MapEntry(key, value.map((item) => item.toJson()).toList())
-    ),
-    if (projects case final value?) 'projects': value.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        if (enableVercelCiSameRepository case final value?)
+          'enableVercelCiSameRepository': value.toJson(),
+        if (oidcProviders case final value?)
+          'oidcProviders': value.map((key, value) =>
+              MapEntry(key, value.map((item) => item.toJson()).toList())),
+        if (projects case final value?)
+          'projects': value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemUsageStatus implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemUsageStatus
+    implements SdkJsonModel {
   /// Timestamp until which throttling is bypassed (project pays list rates for overage).
   final double? bypassThrottleUntil;
+
   /// Timestamp until which the project has exceeded its CDN allowance.
   final double? exceededAllowanceUntil;
+
   /// Billing mode. Always 'flat' for flat-rate projects.
   final GetMicrofrontendsInGroupResponseProjectsItemUsageStatusKind kind;
+
   /// Synced from `team.billing.usageStatus.throttled`. When `true`, the team has throttled all of its projects
   /// regardless of `throttled`. The effective throttle the CDN enforces is `throttled || teamThrottled`.
-  final GetMicrofrontendsInGroupResponseProjectsItemUsageStatusTeamThrottled? teamThrottled;
+  final GetMicrofrontendsInGroupResponseProjectsItemUsageStatusTeamThrottled?
+      teamThrottled;
+
   /// Per-project throttle, set explicitly for this project (e.g. via the per-project Flat Rate CDN endpoint).
-  final GetMicrofrontendsInGroupResponseProjectsItemUsageStatusThrottled? throttled;
+  final GetMicrofrontendsInGroupResponseProjectsItemUsageStatusThrottled?
+      throttled;
 
   const GetMicrofrontendsInGroupResponseProjectsItemUsageStatus({
     this.bypassThrottleUntil,
@@ -147,7 +204,8 @@ class GetMicrofrontendsInGroupResponseProjectsItemUsageStatus implements SdkJson
     double? bypassThrottleUntil,
     double? exceededAllowanceUntil,
     GetMicrofrontendsInGroupResponseProjectsItemUsageStatusKind kind,
-    GetMicrofrontendsInGroupResponseProjectsItemUsageStatusTeamThrottled? teamThrottled,
+    GetMicrofrontendsInGroupResponseProjectsItemUsageStatusTeamThrottled?
+        teamThrottled,
     GetMicrofrontendsInGroupResponseProjectsItemUsageStatusThrottled? throttled,
   }) get copyWith => _copyWith;
 
@@ -157,62 +215,88 @@ class GetMicrofrontendsInGroupResponseProjectsItemUsageStatus implements SdkJson
     Object? kind = sdkOmittedValue,
     Object? teamThrottled = sdkOmittedValue,
     Object? throttled = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemUsageStatus(
-    bypassThrottleUntil: identical(
-      bypassThrottleUntil,
-      sdkOmittedValue,
-    ) ? this.bypassThrottleUntil : bypassThrottleUntil as double?,
-    exceededAllowanceUntil: identical(
-      exceededAllowanceUntil,
-      sdkOmittedValue,
-    ) ? this.exceededAllowanceUntil : exceededAllowanceUntil as double?,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetMicrofrontendsInGroupResponseProjectsItemUsageStatusKind,
-    teamThrottled: identical(
-      teamThrottled,
-      sdkOmittedValue,
-    ) ? this.teamThrottled : teamThrottled as GetMicrofrontendsInGroupResponseProjectsItemUsageStatusTeamThrottled?,
-    throttled: identical(
-      throttled,
-      sdkOmittedValue,
-    ) ? this.throttled : throttled as GetMicrofrontendsInGroupResponseProjectsItemUsageStatusThrottled?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemUsageStatus(
+        bypassThrottleUntil: identical(
+          bypassThrottleUntil,
+          sdkOmittedValue,
+        )
+            ? this.bypassThrottleUntil
+            : bypassThrottleUntil as double?,
+        exceededAllowanceUntil: identical(
+          exceededAllowanceUntil,
+          sdkOmittedValue,
+        )
+            ? this.exceededAllowanceUntil
+            : exceededAllowanceUntil as double?,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind
+                as GetMicrofrontendsInGroupResponseProjectsItemUsageStatusKind,
+        teamThrottled: identical(
+          teamThrottled,
+          sdkOmittedValue,
+        )
+            ? this.teamThrottled
+            : teamThrottled
+                as GetMicrofrontendsInGroupResponseProjectsItemUsageStatusTeamThrottled?,
+        throttled: identical(
+          throttled,
+          sdkOmittedValue,
+        )
+            ? this.throttled
+            : throttled
+                as GetMicrofrontendsInGroupResponseProjectsItemUsageStatusThrottled?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemUsageStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemUsageStatus(
-    bypassThrottleUntil: (json['bypassThrottleUntil'] as num?)?.toDouble(),
-    exceededAllowanceUntil: (json['exceededAllowanceUntil'] as num?)?.toDouble(),
-    kind: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemUsageStatusKind>(
-      json['kind'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemUsageStatusKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    teamThrottled: json['teamThrottled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemUsageStatusTeamThrottled.fromJson(json['teamThrottled'] as bool)
-      : null,
-    throttled: json['throttled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemUsageStatusThrottled.fromJson(json['throttled'] as bool)
-      : null,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemUsageStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemUsageStatus(
+            bypassThrottleUntil:
+                (json['bypassThrottleUntil'] as num?)?.toDouble(),
+            exceededAllowanceUntil:
+                (json['exceededAllowanceUntil'] as num?)?.toDouble(),
+            kind: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemUsageStatusKind>(
+              json['kind'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemUsageStatusKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            teamThrottled: json['teamThrottled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemUsageStatusTeamThrottled
+                    .fromJson(json['teamThrottled'] as bool)
+                : null,
+            throttled: json['throttled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemUsageStatusThrottled
+                    .fromJson(json['throttled'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (bypassThrottleUntil case final value?) 'bypassThrottleUntil': value,
-    if (exceededAllowanceUntil case final value?) 'exceededAllowanceUntil': value,
-    'kind': kind.toJson(),
-    if (teamThrottled case final value?) 'teamThrottled': value.toJson(),
-    if (throttled case final value?) 'throttled': value.toJson(),
-  };
+        if (bypassThrottleUntil case final value?) 'bypassThrottleUntil': value,
+        if (exceededAllowanceUntil case final value?)
+          'exceededAllowanceUntil': value,
+        'kind': kind.toJson(),
+        if (teamThrottled case final value?) 'teamThrottled': value.toJson(),
+        if (throttled case final value?) 'throttled': value.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics
+    implements SdkJsonModel {
   final double? canceledAt;
   final double? disabledAt;
   final double? enabledAt;
-  final GetMicrofrontendsInGroupResponseProjectsItemWebAnalyticsHasData? hasData;
+  final GetMicrofrontendsInGroupResponseProjectsItemWebAnalyticsHasData?
+      hasData;
   final String id;
 
   const GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics({
@@ -237,34 +321,48 @@ class GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics implements SdkJso
     Object? enabledAt = sdkOmittedValue,
     Object? hasData = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double?,
-    hasData: identical(
-      hasData,
-      sdkOmittedValue,
-    ) ? this.hasData : hasData as GetMicrofrontendsInGroupResponseProjectsItemWebAnalyticsHasData?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double?,
+        hasData: identical(
+          hasData,
+          sdkOmittedValue,
+        )
+            ? this.hasData
+            : hasData
+                as GetMicrofrontendsInGroupResponseProjectsItemWebAnalyticsHasData?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: (json['enabledAt'] as num?)?.toDouble(),
-    hasData: json['hasData'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemWebAnalyticsHasData.fromJson(json['hasData'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemWebAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: (json['enabledAt'] as num?)?.toDouble(),
+            hasData: json['hasData'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemWebAnalyticsHasData
+                    .fromJson(json['hasData'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (enabledAt case final value?) 'enabledAt': value,
-    if (hasData case final value?) 'hasData': value.toJson(),
-    'id': id,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (enabledAt case final value?) 'enabledAt': value,
+        if (hasData case final value?) 'hasData': value.toJson(),
+        'id': id,
+      };
 }

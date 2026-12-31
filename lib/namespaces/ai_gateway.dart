@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class AiGatewayNamespace {
   final ClientConfig _config;
   AiGatewayNamespace(ClientConfig config) : _config = config;
+
   /// Creates a virtual model configuration (VMC) for a team. Use `teamId` or `slug` to select the team on whose behalf
   /// to make the request. A 201 response returns the created VMC.
   ///
@@ -227,7 +228,8 @@ class AiGatewayNamespace {
   /// Create a routing rule
   Future<AiGatewayRule> createRule(
       {String? teamId, String? slug, RequestOptions? requestOptions}) async {
-    return ai_gateway_methods.createAiGatewayRule(_config, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return ai_gateway_methods.createAiGatewayRule(_config,
+        teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Lists the authenticated team's AI Gateway routing rules, ordered from oldest to newest. Use `includeDisabled` to
@@ -287,7 +289,8 @@ class AiGatewayNamespace {
   /// Update a routing rule (enabled, action, or description)
   Future<AiGatewayRule> updateRule(
       {String? teamId, String? slug, RequestOptions? requestOptions}) async {
-    return ai_gateway_methods.updateAiGatewayRule(_config, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return ai_gateway_methods.updateAiGatewayRule(_config,
+        teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Deletes a routing rule from the authenticated team's active rules; deletion is soft, so the rule is not
@@ -380,7 +383,8 @@ class AiGatewayNamespace {
       String? userId,
       UpsertAiGatewayBudgetRequestBodyRefreshPeriod? refreshPeriod,
       bool? includeByokInQuota,
-      List<UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem>? alertThresholds,
+      List<UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem>?
+          alertThresholds,
       RequestOptions? requestOptions}) async {
     return ai_gateway_methods.upsertAiGatewayBudget(
       _config,
@@ -446,7 +450,8 @@ class AiGatewayNamespace {
       String? teamId,
       String? slug,
       UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod? refreshPeriod,
-      List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>? alertThresholds,
+      List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>?
+          alertThresholds,
       RequestOptions? requestOptions}) async {
     return ai_gateway_methods.upsertAiGatewayBudgetDefault(
       _config,
@@ -477,5 +482,4 @@ class AiGatewayNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

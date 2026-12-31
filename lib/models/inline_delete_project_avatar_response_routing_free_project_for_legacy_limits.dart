@@ -9,143 +9,183 @@ part of 'inline.dart';
 /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
 /// charged for and we do not call any billing APIs for this project.
 final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(false);
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(false);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
+          ._(false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether observability data should be routed to this microfrontend project or a root project.
 final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(false);
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled._(false);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled._(false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(false);
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope {
   integrationAutomationBypass;
 
-  static DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope fromJson(String value) {
+  static DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+      fromJson(String value) {
     switch (value) {
-      case 'integration-automation-bypass': return DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope.integrationAutomationBypass;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope: $value'
-      );
+      case 'integration-automation-bypass':
+        return DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+            .integrationAutomationBypass;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope.integrationAutomationBypass: return 'integration-automation-bypass';
+      case DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+            .integrationAutomationBypass:
+        return 'integration-automation-bypass';
     }
   }
 
@@ -158,44 +198,58 @@ enum DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
 /// field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one must be the
 /// env var.
 final class DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar._(this.value);
+  const DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(bool value) =>
-    DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar._(value);
+  factory DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar._(false);
-  static const true_ = DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar && other.value == value;
+      other
+          is DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope {
   automationBypass;
 
-  static DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope fromJson(String value) {
+  static DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope
+      fromJson(String value) {
     switch (value) {
-      case 'automation-bypass': return DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope.automationBypass;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope: $value'
-      );
+      case 'automation-bypass':
+        return DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope
+            .automationBypass;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope.automationBypass: return 'automation-bypass';
+      case DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope
+            .automationBypass:
+        return 'automation-bypass';
     }
   }
 
@@ -204,124 +258,156 @@ enum DeleteProjectAvatarResponseProtectionBypassValueAutomationBypassScope {
 }
 
 final class DeleteProjectAvatarResponseSecurityLogHeadersPreset {
-
   final String value;
 
   const DeleteProjectAvatarResponseSecurityLogHeadersPreset._(this.value);
 
-  factory DeleteProjectAvatarResponseSecurityLogHeadersPreset.fromJson(String value) =>
-    DeleteProjectAvatarResponseSecurityLogHeadersPreset._(value);
+  factory DeleteProjectAvatarResponseSecurityLogHeadersPreset.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseSecurityLogHeadersPreset._(value);
 
-  static const unknown = DeleteProjectAvatarResponseSecurityLogHeadersPreset._('*');
+  static const unknown =
+      DeleteProjectAvatarResponseSecurityLogHeadersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseSecurityLogHeadersPreset && other.value == value;
+      other is DeleteProjectAvatarResponseSecurityLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset {
-
   final String value;
 
-  const DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset._(this.value);
+  const DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset.fromJson(String value) =>
-    DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset._(value);
+  factory DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset._(value);
 
-  static const unknown = DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset._('*');
+  static const unknown =
+      DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset && other.value == value;
+      other
+          is DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset._(this.value);
+  const DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset.fromJson(bool value) =>
-    DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset._(value);
+  factory DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset._(value);
 
-  static const false_ = DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset._(false);
-  static const true_ = DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset && other.value == value;
+      other is DeleteProjectAvatarResponseTargetsValueAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType {
-
   final String value;
 
-  const DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(this.value);
+  const DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType.fromJson(String value) =>
-    DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(value);
+  factory DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(value);
 
-  static const all = DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('all');
+  static const all =
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('all');
   static const allExceptCustomDomains =
-    DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('all_except_custom_domains');
-  static const preview = DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('preview');
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('production');
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType && other.value == value;
+      other
+          is DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode {
-
   final String value;
 
-  const DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(this.value);
+  const DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode.fromJson(String value) =>
-    DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(value);
+  factory DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(value);
 
-  static const additional = DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._('additional');
-  static const exclusive = DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
+  static const additional =
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(
+          'additional');
+  static const exclusive =
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(
+          'exclusive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode && other.value == value;
+      other
+          is DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

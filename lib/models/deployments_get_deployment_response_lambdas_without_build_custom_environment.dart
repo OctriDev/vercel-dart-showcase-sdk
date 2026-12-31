@@ -5,49 +5,66 @@ part of 'deployments_get_deployment_response.dart';
 
 // deployments_get_deployment_response domain models
 /// Configuration for matching git branches to this environment
-class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher implements SdkJsonModel {
+class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
-  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType type;
+  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType
+      type;
 
   const GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher({
     required this.pattern,
     required this.type,
   });
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher Function({
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher
+      Function({
     String pattern,
-    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType type,
+    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType
+        type,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher _copyWith({
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher
+      _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType,
-  );
+  }) =>
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher(
+            pattern: identical(pattern, sdkOmittedValue)
+                ? this.pattern
+                : pattern as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType,
+          );
 
-  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
@@ -55,7 +72,7 @@ class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBran
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
 class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -68,44 +85,57 @@ class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDoma
     required this.value,
   });
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem Function({
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem
+      Function({
     String domain,
     String reason,
     String type,
     String value,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem _copyWith({
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem
+      _copyWith({
     Object? domain = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem(
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String,
+            type: identical(type, sdkOmittedValue) ? this.type : type as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
 /// List of domains associated with this environment
-class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem implements SdkJsonModel {
+class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -113,16 +143,22 @@ class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDoma
   final String name;
   final String projectId;
   final String? redirect;
-  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode? redirectStatusCode;
+  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>? verification;
+  final List<
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
-  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified verified;
+  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified
+      verified;
 
   const GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem({
     required this.apexName,
@@ -138,7 +174,8 @@ class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDoma
     required this.verified,
   });
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem Function({
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem
+      Function({
     String apexName,
     double? createdAt,
     String? customEnvironmentId,
@@ -146,13 +183,17 @@ class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDoma
     String name,
     String projectId,
     String? redirect,
-    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode? redirectStatusCode,
+    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>? verification,
-    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified verified,
+    List<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>?
+        verification,
+    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified
+        verified,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem _copyWith({
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem
+      _copyWith({
     Object? apexName = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? customEnvironmentId = sdkOmittedValue,
@@ -164,98 +205,140 @@ class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDoma
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    )
-      ? this.verification
-      : verification as List<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    )
-      ? this.verified
-      : verified as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified,
-  );
+  }) =>
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem(
+            apexName: identical(apexName, sdkOmittedValue)
+                ? this.apexName
+                : apexName as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            customEnvironmentId: identical(
+              customEnvironmentId,
+              sdkOmittedValue,
+            )
+                ? this.customEnvironmentId
+                : customEnvironmentId as String?,
+            gitBranch: identical(gitBranch, sdkOmittedValue)
+                ? this.gitBranch
+                : gitBranch as String?,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            redirect: identical(redirect, sdkOmittedValue)
+                ? this.redirect
+                : redirect as String?,
+            redirectStatusCode: identical(
+              redirectStatusCode,
+              sdkOmittedValue,
+            )
+                ? this.redirectStatusCode
+                : redirectStatusCode
+                    as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double?,
+            verification: identical(
+              verification,
+              sdkOmittedValue,
+            )
+                ? this.verification
+                : verification as List<
+                    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem>?,
+            verified: identical(
+              verified,
+              sdkOmittedValue,
+            )
+                ? this.verified
+                : verified
+                    as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified,
+          );
 
-  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified>(
-      json['verified'] != null
-        ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified>(
+              json['verified'] != null
+                  ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }
 
 /// If the deployment was created using a Custom Environment, then this property contains information regarding the
 /// environment used.
-class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt implements SdkJsonModel {
+class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt
+    implements SdkJsonModel {
   /// Configuration for matching git branches to this environment
-  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher? branchMatcher;
+  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher?
+      branchMatcher;
+
   /// Timestamp when the environment was created
   final double createdAt;
+
   /// List of aliases for the current deployment
   final List<String>? currentDeploymentAliases;
+
   /// Optional description of the environment's purpose
   final String? description;
+
   /// List of domains associated with this environment
-  final List<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem>? domains;
+  final List<
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem>?
+      domains;
+
   /// Unique identifier for the custom environment (format: env_*)
   final String id;
+
   /// URL-friendly name of the environment
   final String slug;
+
   /// The type of environment (production, preview, or development)
-  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType type;
+  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType
+      type;
+
   /// Timestamp when the environment was last updated
   final double updatedAt;
 
@@ -271,19 +354,24 @@ class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt imp
     required this.updatedAt,
   });
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt Function({
-    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher? branchMatcher,
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt
+      Function({
+    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher?
+        branchMatcher,
     double createdAt,
     List<String>? currentDeploymentAliases,
     String? description,
-    List<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem>? domains,
+    List<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem>?
+        domains,
     String id,
     String slug,
-    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType type,
+    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType
+        type,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt _copyWith({
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt
+      _copyWith({
     Object? branchMatcher = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? currentDeploymentAliases = sdkOmittedValue,
@@ -293,138 +381,187 @@ class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt imp
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt(
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    )
-      ? this.branchMatcher
-      : branchMatcher as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    currentDeploymentAliases: identical(
-      currentDeploymentAliases,
-      sdkOmittedValue,
-    ) ? this.currentDeploymentAliases : currentDeploymentAliases as List<String>?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    domains: identical(
-      domains,
-      sdkOmittedValue,
-    )
-      ? this.domains
-      : domains as List<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt(
+            branchMatcher: identical(
+              branchMatcher,
+              sdkOmittedValue,
+            )
+                ? this.branchMatcher
+                : branchMatcher
+                    as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher?,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            currentDeploymentAliases: identical(
+              currentDeploymentAliases,
+              sdkOmittedValue,
+            )
+                ? this.currentDeploymentAliases
+                : currentDeploymentAliases as List<String>?,
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            domains: identical(
+              domains,
+              sdkOmittedValue,
+            )
+                ? this.domains
+                : domains as List<
+                    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem>?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt(
-    branchMatcher: json['branchMatcher'] != null
-      ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    currentDeploymentAliases: (json['currentDeploymentAliases'] as List?)?.map((e) => e as String).toList(),
-    description: json['description'] as String?,
-    domains: (json['domains'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt(
+            branchMatcher: json['branchMatcher'] != null
+                ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            currentDeploymentAliases:
+                (json['currentDeploymentAliases'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+            description: json['description'] as String?,
+            domains: (json['domains'] as List?)
+                ?.map((e) =>
+                    GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtDomainsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    'createdAt': createdAt,
-    if (currentDeploymentAliases case final value?) 'currentDeploymentAliases': value,
-    if (description case final value?) 'description': value,
-    if (domains case final value?) 'domains': value.map((item) => item.toJson()).toList(),
-    'id': id,
-    'slug': slug,
-    'type': type.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        'createdAt': createdAt,
+        if (currentDeploymentAliases case final value?)
+          'currentDeploymentAliases': value,
+        if (description case final value?) 'description': value,
+        if (domains case final value?)
+          'domains': value.map((item) => item.toJson()).toList(),
+        'id': id,
+        'slug': slug,
+        'type': type.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 /// If the deployment was created using a Custom Environment, then this property contains information regarding the
 /// environment used.
-class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId implements SdkJsonModel {
+class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId
+    implements SdkJsonModel {
   final String id;
 
-  const GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId({required this.id});
+  const GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId(
+      {required this.id});
 
-  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId Function({String id}) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId Function(
+      {String id}) get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId _copyWith(
-    {Object? id = sdkOmittedValue}
-  ) => GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+          {Object? id = sdkOmittedValue}) =>
+      GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
-sealed class GetDeploymentResponseLambdasWithoutBuildCustomEnvironment extends SdkUnion {
+sealed class GetDeploymentResponseLambdasWithoutBuildCustomEnvironment
+    extends SdkUnion {
   const GetDeploymentResponseLambdasWithoutBuildCustomEnvironment();
-  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironment.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasWithoutBuildCustomEnvironment.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt.fromJson(json);
+        final value =
+            GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtModel(value);
+          return GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId.fromJson(json);
+        final value =
+            GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyIdModel(value);
+          return GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyIdModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtModel(
-        GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyIdModel(
-        GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasWithoutBuildCustomEnvironment");
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasWithoutBuildCustomEnvironment");
   }
 }
 
 final class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtModel
-  extends GetDeploymentResponseLambdasWithoutBuildCustomEnvironment {
-  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt value;
-  const GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasWithoutBuildCustomEnvironment {
+  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAt
+      value;
+  const GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithCreatedAtModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyIdModel
-  extends GetDeploymentResponseLambdasWithoutBuildCustomEnvironment {
-  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId value;
-  const GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasWithoutBuildCustomEnvironment {
+  final GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyId
+      value;
+  const GetDeploymentResponseLambdasWithoutBuildCustomEnvironmentWithOnlyIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

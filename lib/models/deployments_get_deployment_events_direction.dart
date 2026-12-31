@@ -6,22 +6,25 @@ part of 'deployments_get_deployment_events.dart';
 // deployments_get_deployment_events domain models
 /// Order of the returned events based on the timestamp.
 final class GetDeploymentEventsDirection {
-
   final String value;
 
   const GetDeploymentEventsDirection._(this.value);
 
-  factory GetDeploymentEventsDirection.fromJson(String value) => GetDeploymentEventsDirection._(value);
+  factory GetDeploymentEventsDirection.fromJson(String value) =>
+      GetDeploymentEventsDirection._(value);
 
   static const backward = GetDeploymentEventsDirection._('backward');
   static const forward = GetDeploymentEventsDirection._('forward');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetDeploymentEventsDirection && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetDeploymentEventsDirection && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

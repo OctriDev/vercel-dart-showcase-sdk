@@ -4,9 +4,12 @@
 part of 'projects_delete.dart';
 
 // projects_delete domain models
-class DeleteProjectAvatarResponseDismissedToastsItemValueObject implements SdkJsonModel {
-  final DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue currentValue;
-  final DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue previousValue;
+class DeleteProjectAvatarResponseDismissedToastsItemValueObject
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue
+      currentValue;
+  final DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue
+      previousValue;
 
   const DeleteProjectAvatarResponseDismissedToastsItemValueObject({
     required this.currentValue,
@@ -14,90 +17,120 @@ class DeleteProjectAvatarResponseDismissedToastsItemValueObject implements SdkJs
   });
 
   DeleteProjectAvatarResponseDismissedToastsItemValueObject Function({
-    DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue currentValue,
-    DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue previousValue,
+    DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue
+        currentValue,
+    DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue
+        previousValue,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseDismissedToastsItemValueObject _copyWith({
     Object? currentValue = sdkOmittedValue,
     Object? previousValue = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseDismissedToastsItemValueObject(
-    currentValue: identical(
-      currentValue,
-      sdkOmittedValue,
-    ) ? this.currentValue : currentValue as DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue,
-    previousValue: identical(
-      previousValue,
-      sdkOmittedValue,
-    ) ? this.previousValue : previousValue as DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue,
-  );
+  }) =>
+      DeleteProjectAvatarResponseDismissedToastsItemValueObject(
+        currentValue: identical(
+          currentValue,
+          sdkOmittedValue,
+        )
+            ? this.currentValue
+            : currentValue
+                as DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue,
+        previousValue: identical(
+          previousValue,
+          sdkOmittedValue,
+        )
+            ? this.previousValue
+            : previousValue
+                as DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue,
+      );
 
-  factory DeleteProjectAvatarResponseDismissedToastsItemValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseDismissedToastsItemValueObject(
-    currentValue: sdkRequired<DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue>(
-      json['currentValue'] != null
-        ? DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue.fromJson(json['currentValue'])
-        : null,
-      'currentValue',
-    ),
-    previousValue: sdkRequired<DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue>(
-      json['previousValue'] != null
-        ? DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue.fromJson(json['previousValue'])
-        : null,
-      'previousValue',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseDismissedToastsItemValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseDismissedToastsItemValueObject(
+            currentValue: sdkRequired<
+                DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue>(
+              json['currentValue'] != null
+                  ? DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue
+                      .fromJson(json['currentValue'])
+                  : null,
+              'currentValue',
+            ),
+            previousValue: sdkRequired<
+                DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue>(
+              json['previousValue'] != null
+                  ? DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue
+                      .fromJson(json['previousValue'])
+                  : null,
+              'previousValue',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'currentValue': currentValue.toJson(),
-    'previousValue': previousValue.toJson(),
-  };
+        'currentValue': currentValue.toJson(),
+        'previousValue': previousValue.toJson(),
+      };
 }
 
-sealed class DeleteProjectAvatarResponseDismissedToastsItemValue extends SdkUnion {
+sealed class DeleteProjectAvatarResponseDismissedToastsItemValue
+    extends SdkUnion {
   const DeleteProjectAvatarResponseDismissedToastsItemValue();
-  factory DeleteProjectAvatarResponseDismissedToastsItemValue.fromJson(Object? json) {
-    if (json is String) { return DeleteProjectAvatarResponseDismissedToastsItemValueString(json); }
-    if (json is num) { return DeleteProjectAvatarResponseDismissedToastsItemValueDouble(json.toDouble()); }
+  factory DeleteProjectAvatarResponseDismissedToastsItemValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return DeleteProjectAvatarResponseDismissedToastsItemValueString(json);
+    }
+    if (json is num) {
+      return DeleteProjectAvatarResponseDismissedToastsItemValueDouble(
+          json.toDouble());
+    }
     try {
       return DeleteProjectAvatarResponseDismissedToastsItemValueObjectModel(
-        DeleteProjectAvatarResponseDismissedToastsItemValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          DeleteProjectAvatarResponseDismissedToastsItemValueObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return DeleteProjectAvatarResponseDismissedToastsItemValuePresetModel(
-        DeleteProjectAvatarResponseDismissedToastsItemValuePreset.fromJson(json as bool)
-      );
+          DeleteProjectAvatarResponseDismissedToastsItemValuePreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseDismissedToastsItemValue");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseDismissedToastsItemValue");
   }
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValueString
-  extends DeleteProjectAvatarResponseDismissedToastsItemValue {
+    extends DeleteProjectAvatarResponseDismissedToastsItemValue {
   final String value;
   const DeleteProjectAvatarResponseDismissedToastsItemValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValueDouble
-  extends DeleteProjectAvatarResponseDismissedToastsItemValue {
+    extends DeleteProjectAvatarResponseDismissedToastsItemValue {
   final double value;
   const DeleteProjectAvatarResponseDismissedToastsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValueObjectModel
-  extends DeleteProjectAvatarResponseDismissedToastsItemValue {
+    extends DeleteProjectAvatarResponseDismissedToastsItemValue {
   final DeleteProjectAvatarResponseDismissedToastsItemValueObject value;
-  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValuePresetModel
-  extends DeleteProjectAvatarResponseDismissedToastsItemValue {
+    extends DeleteProjectAvatarResponseDismissedToastsItemValue {
   final DeleteProjectAvatarResponseDismissedToastsItemValuePreset value;
-  const DeleteProjectAvatarResponseDismissedToastsItemValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseDismissedToastsItemValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

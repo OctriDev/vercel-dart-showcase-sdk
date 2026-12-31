@@ -4,33 +4,39 @@
 part of 'projects_upload.dart';
 
 // projects_upload domain models
-sealed class UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders extends SdkUnion {
+sealed class UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders
+    extends SdkUnion {
   const UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders();
-  factory UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders.fromJson(Object? json) {
+  factory UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersPresetModel(
-        UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset.fromJson(json as String)
-      );
+          UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders");
   }
 }
 
 final class UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersList
-  extends UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders {
+    extends UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders {
   final List<String> value;
-  const UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersPresetModel
-  extends UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders {
+    extends UploadProjectAvatarResponseSecurityRulesetsValueLogHeaders {
   final UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset value;
-  const UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UploadProjectAvatarResponseSecurityRulesetsValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

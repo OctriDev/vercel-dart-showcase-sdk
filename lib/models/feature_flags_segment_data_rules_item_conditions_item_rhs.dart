@@ -8,10 +8,12 @@ part of 'feature_flags_segment.dart';
 class SegmentDataRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
   /// Required array value serialized in the `items` wire field.
   final List<SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem> items;
+
   /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemConditionsItemRhsWithItemsType type;
 
-  const SegmentDataRulesItemConditionsItemRhsWithItems({required this.items, required this.type});
+  const SegmentDataRulesItemConditionsItemRhsWithItems(
+      {required this.items, required this.type});
 
   SegmentDataRulesItemConditionsItemRhsWithItems Function({
     List<SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem> items,
@@ -21,45 +23,64 @@ class SegmentDataRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
   SegmentDataRulesItemConditionsItemRhsWithItems _copyWith({
     Object? items = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => SegmentDataRulesItemConditionsItemRhsWithItems(
-    items: identical(
-      items,
-      sdkOmittedValue,
-    ) ? this.items : items as List<SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem>,
-    type: identical(type, sdkOmittedValue) ? this.type : type as SegmentDataRulesItemConditionsItemRhsWithItemsType,
-  );
+  }) =>
+      SegmentDataRulesItemConditionsItemRhsWithItems(
+        items: identical(
+          items,
+          sdkOmittedValue,
+        )
+            ? this.items
+            : items as List<
+                SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem>,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as SegmentDataRulesItemConditionsItemRhsWithItemsType,
+      );
 
-  factory SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemConditionsItemRhsWithItems(
-    items: sdkRequired<List<SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem>>(
-      (json['items'] as List?)?.map(
-        (e) => SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(e)
-      ).toList(),
-      'items',
-    ),
-    type: sdkRequired<SegmentDataRulesItemConditionsItemRhsWithItemsType>(
-      json['type'] != null ? SegmentDataRulesItemConditionsItemRhsWithItemsType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemConditionsItemRhsWithItems(
+            items: sdkRequired<
+                List<SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem>>(
+              (json['items'] as List?)
+                  ?.map((e) =>
+                      SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem
+                          .fromJson(e))
+                  .toList(),
+              'items',
+            ),
+            type:
+                sdkRequired<SegmentDataRulesItemConditionsItemRhsWithItemsType>(
+              json['type'] != null
+                  ? SegmentDataRulesItemConditionsItemRhsWithItemsType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'items': items.map((item) => item.toJson()).toList(),
-    'type': type.toJson(),
-  };
+        'items': items.map((item) => item.toJson()).toList(),
+        'type': type.toJson(),
+      };
 }
 
 /// Optional object value serialized in the `rhs` wire field.
 class SegmentDataRulesItemConditionsItemRhsRegex implements SdkJsonModel {
   /// Required `string` value serialized in the `flags` wire field.
   final String flags;
+
   /// Required `string` value serialized in the `pattern` wire field.
   final String pattern;
+
   /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemConditionsItemRhsRegexType type;
 
-  const SegmentDataRulesItemConditionsItemRhsRegex({required this.flags, required this.pattern, required this.type});
+  const SegmentDataRulesItemConditionsItemRhsRegex(
+      {required this.flags, required this.pattern, required this.type});
 
   SegmentDataRulesItemConditionsItemRhsRegex Function({
     String flags,
@@ -71,92 +92,120 @@ class SegmentDataRulesItemConditionsItemRhsRegex implements SdkJsonModel {
     Object? flags = sdkOmittedValue,
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => SegmentDataRulesItemConditionsItemRhsRegex(
-    flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String,
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as SegmentDataRulesItemConditionsItemRhsRegexType,
-  );
+  }) =>
+      SegmentDataRulesItemConditionsItemRhsRegex(
+        flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String,
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as SegmentDataRulesItemConditionsItemRhsRegexType,
+      );
 
-  factory SegmentDataRulesItemConditionsItemRhsRegex.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemConditionsItemRhsRegex(
-    flags: sdkRequired<String>(json['flags'] as String?, 'flags'),
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<SegmentDataRulesItemConditionsItemRhsRegexType>(
-      json['type'] != null ? SegmentDataRulesItemConditionsItemRhsRegexType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory SegmentDataRulesItemConditionsItemRhsRegex.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemConditionsItemRhsRegex(
+            flags: sdkRequired<String>(json['flags'] as String?, 'flags'),
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<SegmentDataRulesItemConditionsItemRhsRegexType>(
+              json['type'] != null
+                  ? SegmentDataRulesItemConditionsItemRhsRegexType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'flags': flags,
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'flags': flags,
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 sealed class SegmentDataRulesItemConditionsItemRhs extends SdkUnion {
   const SegmentDataRulesItemConditionsItemRhs();
   factory SegmentDataRulesItemConditionsItemRhs.fromJson(Object? json) {
-    if (json is String) { return SegmentDataRulesItemConditionsItemRhsString(json); }
-    if (json is num) { return SegmentDataRulesItemConditionsItemRhsDouble(json.toDouble()); }
+    if (json is String) {
+      return SegmentDataRulesItemConditionsItemRhsString(json);
+    }
+    if (json is num) {
+      return SegmentDataRulesItemConditionsItemRhsDouble(json.toDouble());
+    }
     if (json is Map<String, dynamic>) {
       try {
-        final value = SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(json);
+        final value =
+            SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return SegmentDataRulesItemConditionsItemRhsWithItemsModel(value);
         }
       } catch (_) {}
       try {
         final value = SegmentDataRulesItemConditionsItemRhsRegex.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return SegmentDataRulesItemConditionsItemRhsRegexModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return SegmentDataRulesItemConditionsItemRhsRegexModel(value);
+        }
       } catch (_) {}
     }
     try {
       return SegmentDataRulesItemConditionsItemRhsWithItemsModel(
-        SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(json as Map<String, dynamic>)
-      );
+          SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return SegmentDataRulesItemConditionsItemRhsRegexModel(
-        SegmentDataRulesItemConditionsItemRhsRegex.fromJson(json as Map<String, dynamic>)
-      );
+          SegmentDataRulesItemConditionsItemRhsRegex.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return SegmentDataRulesItemConditionsItemRhsPresetModel(
-        SegmentDataRulesItemConditionsItemRhsPreset.fromJson(json as bool)
-      );
+          SegmentDataRulesItemConditionsItemRhsPreset.fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for SegmentDataRulesItemConditionsItemRhs");
+    throw FormatException(
+        "No variant matched for SegmentDataRulesItemConditionsItemRhs");
   }
 }
 
-final class SegmentDataRulesItemConditionsItemRhsString extends SegmentDataRulesItemConditionsItemRhs {
+final class SegmentDataRulesItemConditionsItemRhsString
+    extends SegmentDataRulesItemConditionsItemRhs {
   final String value;
   const SegmentDataRulesItemConditionsItemRhsString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class SegmentDataRulesItemConditionsItemRhsDouble extends SegmentDataRulesItemConditionsItemRhs {
+final class SegmentDataRulesItemConditionsItemRhsDouble
+    extends SegmentDataRulesItemConditionsItemRhs {
   final double value;
   const SegmentDataRulesItemConditionsItemRhsDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class SegmentDataRulesItemConditionsItemRhsWithItemsModel extends SegmentDataRulesItemConditionsItemRhs {
+final class SegmentDataRulesItemConditionsItemRhsWithItemsModel
+    extends SegmentDataRulesItemConditionsItemRhs {
   final SegmentDataRulesItemConditionsItemRhsWithItems value;
   const SegmentDataRulesItemConditionsItemRhsWithItemsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class SegmentDataRulesItemConditionsItemRhsRegexModel extends SegmentDataRulesItemConditionsItemRhs {
+final class SegmentDataRulesItemConditionsItemRhsRegexModel
+    extends SegmentDataRulesItemConditionsItemRhs {
   final SegmentDataRulesItemConditionsItemRhsRegex value;
   const SegmentDataRulesItemConditionsItemRhsRegexModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class SegmentDataRulesItemConditionsItemRhsPresetModel extends SegmentDataRulesItemConditionsItemRhs {
+final class SegmentDataRulesItemConditionsItemRhsPresetModel
+    extends SegmentDataRulesItemConditionsItemRhs {
   final SegmentDataRulesItemConditionsItemRhsPreset value;
   const SegmentDataRulesItemConditionsItemRhsPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

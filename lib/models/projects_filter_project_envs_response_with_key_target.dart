@@ -8,27 +8,33 @@ sealed class FilterProjectEnvsResponseWithKeyTarget extends SdkUnion {
   const FilterProjectEnvsResponseWithKeyTarget();
   factory FilterProjectEnvsResponseWithKeyTarget.fromJson(Object? json) {
     if (json is List) {
-      return FilterProjectEnvsResponseWithKeyTargetList(
-        json.map((item) => FilterProjectEnvsResponseWithKeyTargetItem.fromJson(item as String)).toList()
-      );
+      return FilterProjectEnvsResponseWithKeyTargetList(json
+          .map((item) => FilterProjectEnvsResponseWithKeyTargetItem.fromJson(
+              item as String))
+          .toList());
     }
     try {
       return FilterProjectEnvsResponseWithKeyTargetPresetModel(
-        FilterProjectEnvsResponseWithKeyTargetPreset.fromJson(json as String)
-      );
+          FilterProjectEnvsResponseWithKeyTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for FilterProjectEnvsResponseWithKeyTarget");
+    throw FormatException(
+        "No variant matched for FilterProjectEnvsResponseWithKeyTarget");
   }
 }
 
-final class FilterProjectEnvsResponseWithKeyTargetList extends FilterProjectEnvsResponseWithKeyTarget {
+final class FilterProjectEnvsResponseWithKeyTargetList
+    extends FilterProjectEnvsResponseWithKeyTarget {
   final List<FilterProjectEnvsResponseWithKeyTargetItem> value;
   const FilterProjectEnvsResponseWithKeyTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class FilterProjectEnvsResponseWithKeyTargetPresetModel extends FilterProjectEnvsResponseWithKeyTarget {
+final class FilterProjectEnvsResponseWithKeyTargetPresetModel
+    extends FilterProjectEnvsResponseWithKeyTarget {
   final FilterProjectEnvsResponseWithKeyTargetPreset value;
   const FilterProjectEnvsResponseWithKeyTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

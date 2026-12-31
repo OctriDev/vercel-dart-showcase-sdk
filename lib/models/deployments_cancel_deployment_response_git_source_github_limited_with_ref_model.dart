@@ -4,32 +4,42 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 // deployments_cancel_deployment_response domain models
-final class CancelDeploymentResponseGitSourceGithubLimitedWithRefModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubLimitedWithRefModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubLimitedWithRef value;
   const CancelDeploymentResponseGitSourceGithubLimitedWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGitlabWithRefModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGitlabWithRefModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGitlabWithRef value;
   const CancelDeploymentResponseGitSourceGitlabWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceBitbucketWithRefModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceBitbucketWithRefModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceBitbucketWithRef value;
   const CancelDeploymentResponseGitSourceBitbucketWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceVercelWithOrgModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceVercelWithOrgModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceVercelWithOrg value;
   const CancelDeploymentResponseGitSourceVercelWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceCursorOriginWithOwnerModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceCursorOriginWithOwnerModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceCursorOriginWithOwner value;
   const CancelDeploymentResponseGitSourceCursorOriginWithOwnerModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

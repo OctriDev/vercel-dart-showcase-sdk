@@ -8,32 +8,41 @@ part of 'api_keys.dart';
 class CreateApiKeysUnauthorizedErrorError implements SdkJsonModel {
   /// Required `string` value serialized in the `code` wire field.
   final String code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const CreateApiKeysUnauthorizedErrorError({required this.code, required this.message});
+  const CreateApiKeysUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  CreateApiKeysUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  CreateApiKeysUnauthorizedErrorError Function({String code, String message})
+      get copyWith => _copyWith;
 
   CreateApiKeysUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateApiKeysUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CreateApiKeysUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CreateApiKeysUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateApiKeysUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateApiKeysUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateApiKeysUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 /// Typed representation of the `CreateApiKeysUnauthorizedError` API schema.
@@ -43,24 +52,31 @@ class CreateApiKeysUnauthorizedError implements SdkJsonModel {
 
   const CreateApiKeysUnauthorizedError({required this.error});
 
-  CreateApiKeysUnauthorizedError Function({CreateApiKeysUnauthorizedErrorError error}) get copyWith => _copyWith;
+  CreateApiKeysUnauthorizedError Function(
+      {CreateApiKeysUnauthorizedErrorError error}) get copyWith => _copyWith;
 
-  CreateApiKeysUnauthorizedError _copyWith({Object? error = sdkOmittedValue}) => CreateApiKeysUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as CreateApiKeysUnauthorizedErrorError,
-  );
+  CreateApiKeysUnauthorizedError _copyWith({Object? error = sdkOmittedValue}) =>
+      CreateApiKeysUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as CreateApiKeysUnauthorizedErrorError,
+      );
 
   factory CreateApiKeysUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateApiKeysUnauthorizedError(
-    error: sdkRequired<CreateApiKeysUnauthorizedErrorError>(
-      json['error'] != null
-        ? CreateApiKeysUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          CreateApiKeysUnauthorizedError(
+            error: sdkRequired<CreateApiKeysUnauthorizedErrorError>(
+              json['error'] != null
+                  ? CreateApiKeysUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

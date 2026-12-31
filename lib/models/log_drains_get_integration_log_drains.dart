@@ -4,12 +4,15 @@
 part of 'log_drains.dart';
 
 // log_drains domain models
-class GetIntegrationLogDrainsResponseItemSourceSelfServed implements SdkJsonModel {
+class GetIntegrationLogDrainsResponseItemSourceSelfServed
+    implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
-  final GetIntegrationLogDrainsResponseItemSourceSelfServedDefaultFor? defaultFor;
+  final GetIntegrationLogDrainsResponseItemSourceSelfServedDefaultFor?
+      defaultFor;
   final GetIntegrationLogDrainsResponseItemSourceSelfServedKind kind;
 
-  const GetIntegrationLogDrainsResponseItemSourceSelfServed({this.defaultFor, required this.kind});
+  const GetIntegrationLogDrainsResponseItemSourceSelfServed(
+      {this.defaultFor, required this.kind});
 
   GetIntegrationLogDrainsResponseItemSourceSelfServed Function({
     GetIntegrationLogDrainsResponseItemSourceSelfServedDefaultFor? defaultFor,
@@ -19,38 +22,51 @@ class GetIntegrationLogDrainsResponseItemSourceSelfServed implements SdkJsonMode
   GetIntegrationLogDrainsResponseItemSourceSelfServed _copyWith({
     Object? defaultFor = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
-  }) => GetIntegrationLogDrainsResponseItemSourceSelfServed(
-    defaultFor: identical(
-      defaultFor,
-      sdkOmittedValue,
-    ) ? this.defaultFor : defaultFor as GetIntegrationLogDrainsResponseItemSourceSelfServedDefaultFor?,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetIntegrationLogDrainsResponseItemSourceSelfServedKind,
-  );
+  }) =>
+      GetIntegrationLogDrainsResponseItemSourceSelfServed(
+        defaultFor: identical(
+          defaultFor,
+          sdkOmittedValue,
+        )
+            ? this.defaultFor
+            : defaultFor
+                as GetIntegrationLogDrainsResponseItemSourceSelfServedDefaultFor?,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind as GetIntegrationLogDrainsResponseItemSourceSelfServedKind,
+      );
 
-  factory GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationLogDrainsResponseItemSourceSelfServed(
-    defaultFor: json['defaultFor'] != null
-      ? GetIntegrationLogDrainsResponseItemSourceSelfServedDefaultFor.fromJson(json['defaultFor'] as String)
-      : null,
-    kind: sdkRequired<GetIntegrationLogDrainsResponseItemSourceSelfServedKind>(
-      json['kind'] != null
-        ? GetIntegrationLogDrainsResponseItemSourceSelfServedKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationLogDrainsResponseItemSourceSelfServed(
+            defaultFor: json['defaultFor'] != null
+                ? GetIntegrationLogDrainsResponseItemSourceSelfServedDefaultFor
+                    .fromJson(json['defaultFor'] as String)
+                : null,
+            kind: sdkRequired<
+                GetIntegrationLogDrainsResponseItemSourceSelfServedKind>(
+              json['kind'] != null
+                  ? GetIntegrationLogDrainsResponseItemSourceSelfServedKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultFor case final value?) 'defaultFor': value.toJson(),
-    'kind': kind.toJson(),
-  };
+        if (defaultFor case final value?) 'defaultFor': value.toJson(),
+        'kind': kind.toJson(),
+      };
 }
 
-class GetIntegrationLogDrainsResponseItemSourceIntegration implements SdkJsonModel {
+class GetIntegrationLogDrainsResponseItemSourceIntegration
+    implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
   final String integrationId;
@@ -79,48 +95,65 @@ class GetIntegrationLogDrainsResponseItemSourceIntegration implements SdkJsonMod
     Object? integrationId = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => GetIntegrationLogDrainsResponseItemSourceIntegration(
-    externalResourceId: identical(
-      externalResourceId,
-      sdkOmittedValue,
-    ) ? this.externalResourceId : externalResourceId as String?,
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetIntegrationLogDrainsResponseItemSourceIntegrationKind,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-  );
+  }) =>
+      GetIntegrationLogDrainsResponseItemSourceIntegration(
+        externalResourceId: identical(
+          externalResourceId,
+          sdkOmittedValue,
+        )
+            ? this.externalResourceId
+            : externalResourceId as String?,
+        integrationConfigurationId: identical(
+          integrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationId
+            : integrationConfigurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind as GetIntegrationLogDrainsResponseItemSourceIntegrationKind,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+      );
 
-  factory GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationLogDrainsResponseItemSourceIntegration(
-    externalResourceId: json['externalResourceId'] as String?,
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    kind: sdkRequired<GetIntegrationLogDrainsResponseItemSourceIntegrationKind>(
-      json['kind'] != null
-        ? GetIntegrationLogDrainsResponseItemSourceIntegrationKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    resourceId: json['resourceId'] as String?,
-  ), json);
+  factory GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationLogDrainsResponseItemSourceIntegration(
+            externalResourceId: json['externalResourceId'] as String?,
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            kind: sdkRequired<
+                GetIntegrationLogDrainsResponseItemSourceIntegrationKind>(
+              json['kind'] != null
+                  ? GetIntegrationLogDrainsResponseItemSourceIntegrationKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            resourceId: json['resourceId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (externalResourceId case final value?) 'externalResourceId': value,
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'kind': kind.toJson(),
-    if (resourceId case final value?) 'resourceId': value,
-  };
+        if (externalResourceId case final value?) 'externalResourceId': value,
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'kind': kind.toJson(),
+        if (resourceId case final value?) 'resourceId': value,
+      };
 }
 
 sealed class GetIntegrationLogDrainsResponseItemSource extends SdkUnion {
@@ -128,41 +161,50 @@ sealed class GetIntegrationLogDrainsResponseItemSource extends SdkUnion {
   factory GetIntegrationLogDrainsResponseItemSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(json);
+        final value =
+            GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetIntegrationLogDrainsResponseItemSourceSelfServedModel(value);
+          return GetIntegrationLogDrainsResponseItemSourceSelfServedModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(json);
+        final value =
+            GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration(value);
+          return GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetIntegrationLogDrainsResponseItemSourceSelfServedModel(
-        GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(json as Map<String, dynamic>)
-      );
+          GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration(
-        GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
+          GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetIntegrationLogDrainsResponseItemSource");
+    throw FormatException(
+        "No variant matched for GetIntegrationLogDrainsResponseItemSource");
   }
 }
 
-final class GetIntegrationLogDrainsResponseItemSourceSelfServedModel extends GetIntegrationLogDrainsResponseItemSource {
+final class GetIntegrationLogDrainsResponseItemSourceSelfServedModel
+    extends GetIntegrationLogDrainsResponseItemSource {
   final GetIntegrationLogDrainsResponseItemSourceSelfServed value;
   const GetIntegrationLogDrainsResponseItemSourceSelfServedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration
-  extends GetIntegrationLogDrainsResponseItemSource {
+    extends GetIntegrationLogDrainsResponseItemSource {
   final GetIntegrationLogDrainsResponseItemSourceIntegration value;
-  const GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

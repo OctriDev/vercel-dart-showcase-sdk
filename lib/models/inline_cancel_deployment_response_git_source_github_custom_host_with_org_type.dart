@@ -5,206 +5,244 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType {
-
   final String value;
 
-  const CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType._(this.value);
+  const CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType._(
+      this.value);
 
-  factory CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType._(value);
+  factory CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType._(value);
 
-  static const githubCustomHost = CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType._('github-custom-host');
+  static const githubCustomHost =
+      CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType._(
+          'github-custom-host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType && other.value == value;
+      other is CancelDeploymentResponseGitSourceGithubCustomHostWithOrgType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceGithubLimitedType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGithubLimitedType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceGithubLimitedType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubLimitedType._(value);
+  factory CancelDeploymentResponseGitSourceGithubLimitedType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGithubLimitedType._(value);
 
-  static const githubLimited = CancelDeploymentResponseGitSourceGithubLimitedType._('github-limited');
+  static const githubLimited =
+      CancelDeploymentResponseGitSourceGithubLimitedType._('github-limited');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceGithubLimitedType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceGithubLimitedType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceGithubLimitedWithOrgType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGithubLimitedWithOrgType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceGithubLimitedWithOrgType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGithubLimitedWithOrgType._(value);
+  factory CancelDeploymentResponseGitSourceGithubLimitedWithOrgType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceGithubLimitedWithOrgType._(value);
 
-  static const githubLimited = CancelDeploymentResponseGitSourceGithubLimitedWithOrgType._('github-limited');
+  static const githubLimited =
+      CancelDeploymentResponseGitSourceGithubLimitedWithOrgType._(
+          'github-limited');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitSourceGithubLimitedWithOrgType && other.value == value;
+      other is CancelDeploymentResponseGitSourceGithubLimitedWithOrgType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceGitlabType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceGitlabType._(this.value);
 
   factory CancelDeploymentResponseGitSourceGitlabType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceGitlabType._(value);
+      CancelDeploymentResponseGitSourceGitlabType._(value);
 
   static const gitlab = CancelDeploymentResponseGitSourceGitlabType._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceGitlabType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceGitlabType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceBitbucketType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceBitbucketType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceBitbucketType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceBitbucketType._(value);
+  factory CancelDeploymentResponseGitSourceBitbucketType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceBitbucketType._(value);
 
-  static const bitbucket = CancelDeploymentResponseGitSourceBitbucketType._('bitbucket');
+  static const bitbucket =
+      CancelDeploymentResponseGitSourceBitbucketType._('bitbucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceBitbucketType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceBitbucketType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceBitbucketWithOwnerType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceBitbucketWithOwnerType._(this.value);
 
-  factory CancelDeploymentResponseGitSourceBitbucketWithOwnerType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceBitbucketWithOwnerType._(value);
+  factory CancelDeploymentResponseGitSourceBitbucketWithOwnerType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitSourceBitbucketWithOwnerType._(value);
 
-  static const bitbucket = CancelDeploymentResponseGitSourceBitbucketWithOwnerType._('bitbucket');
+  static const bitbucket =
+      CancelDeploymentResponseGitSourceBitbucketWithOwnerType._('bitbucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseGitSourceBitbucketWithOwnerType && other.value == value;
+      other is CancelDeploymentResponseGitSourceBitbucketWithOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitSourceVercelType {
-
   final String value;
 
   const CancelDeploymentResponseGitSourceVercelType._(this.value);
 
   factory CancelDeploymentResponseGitSourceVercelType.fromJson(String value) =>
-    CancelDeploymentResponseGitSourceVercelType._(value);
+      CancelDeploymentResponseGitSourceVercelType._(value);
 
   static const vercel = CancelDeploymentResponseGitSourceVercelType._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitSourceVercelType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitSourceVercelType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp {
-
   final bool value;
 
-  const CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp._(this.value);
+  const CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp._(
+      this.value);
 
-  factory CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp.fromJson(bool value) =>
-    CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp._(value);
+  factory CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp.fromJson(
+          bool value) =>
+      CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp._(
+          value);
 
-  static const false_ = CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp._(false);
+  static const false_ =
+      CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp._(
+          false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp && other.value == value;
+      other
+          is CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp {
-
   final bool value;
 
-  const CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp._(this.value);
+  const CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp._(
+      this.value);
 
-  factory CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp.fromJson(bool value) =>
-    CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp._(value);
+  factory CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp.fromJson(
+          bool value) =>
+      CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+          ._(value);
 
-  static const true_ = CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp._(true);
+  static const true_ =
+      CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp && other.value == value;
+      other
+          is CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The result of the microfrontends config upload during deployment creation / build. Only set for default app
@@ -220,122 +258,153 @@ final class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateIsDefa
 /// deployment's files. - `undefined` - Legacy deployments, or there was an error uploading the config during deployment
 /// create.
 final class CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState {
-
   final String value;
 
-  const CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._(this.value);
+  const CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._(
+      this.value);
 
-  factory CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState.fromJson(String value) =>
-    CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._(value);
+  factory CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState.fromJson(
+          String value) =>
+      CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+          ._(value);
 
-  static const noConfig = CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._('no_config');
-  static const success = CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._('success');
-  static const waitingOnBuild = CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._('waiting_on_build');
+  static const noConfig =
+      CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+          ._('no_config');
+  static const success =
+      CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+          ._('success');
+  static const waitingOnBuild =
+      CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+          ._('waiting_on_build');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState && other.value == value;
+      other
+          is CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive {
-
   final bool value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive.fromJson(bool value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive.fromJson(
+          bool value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive._(value);
 
-  static const false_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive._(false);
-  static const true_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive._(true);
+  static const false_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive._(false);
+  static const true_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveCaseSensitive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck {
-
   final bool value;
 
   const CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck._(this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck.fromJson(bool value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck.fromJson(
+          bool value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck._(value);
 
-  static const false_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck._(false);
-  static const true_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck._(true);
+  static const false_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck._(false);
+  static const true_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck && other.value == value;
+      other is CancelDeploymentResponseRoutesItemWithCaseSensitiveCheck &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue {
-
   final bool value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue.fromJson(bool value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue.fromJson(
+          bool value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue._(value);
 
-  static const false_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue._(false);
-  static const true_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue._(true);
+  static const false_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue._(false);
+  static const true_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue && other.value == value;
+      other is CancelDeploymentResponseRoutesItemWithCaseSensitiveContinue &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant {
-
   final bool value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant.fromJson(bool value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant.fromJson(
+          bool value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant._(value);
 
-  static const false_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant._(false);
-  static const true_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant._(true);
+  static const false_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant._(false);
+  static const true_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant && other.value == value;
+      other is CancelDeploymentResponseRoutesItemWithCaseSensitiveImportant &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

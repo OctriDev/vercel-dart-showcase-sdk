@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class SpeedInsightsNamespace {
   final ClientConfig _config;
   SpeedInsightsNamespace(ClientConfig config) : _config = config;
+
   /// Updates the Speed Insights toggle for a project. Provide the `value` field to set the toggle state, and use
   /// `projectId` to select the project. The response confirms the resulting toggle value.
   Future<CreateSpeedInsightsToggleResponse> createToggle(
@@ -19,5 +20,4 @@ class SpeedInsightsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

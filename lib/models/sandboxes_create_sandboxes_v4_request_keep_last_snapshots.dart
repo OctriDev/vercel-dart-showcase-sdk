@@ -7,10 +7,13 @@ part of 'sandboxes_create.dart';
 class CreateSandboxesV4RequestKeepLastSnapshotsObject implements SdkJsonModel {
   /// Number of most recent snapshots to keep.
   final int count;
+
   /// Expiration time in milliseconds for kept snapshots. Falls back to snapshotExpiration.
   final CreateSandboxesV4RequestKeepLastSnapshotsObjectExpiration? expiration;
+
   /// Whether to immediately delete evicted snapshots. Defaults to true.
   final bool? deleteEvicted;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -31,55 +34,72 @@ class CreateSandboxesV4RequestKeepLastSnapshotsObject implements SdkJsonModel {
     Object? count = sdkOmittedValue,
     Object? expiration = sdkOmittedValue,
     Object? deleteEvicted = sdkOmittedValue,
-  }) => CreateSandboxesV4RequestKeepLastSnapshotsObject(
-    count: identical(count, sdkOmittedValue) ? this.count : count as int,
-    expiration: identical(
-      expiration,
-      sdkOmittedValue,
-    ) ? this.expiration : expiration as CreateSandboxesV4RequestKeepLastSnapshotsObjectExpiration?,
-    deleteEvicted: identical(deleteEvicted, sdkOmittedValue) ? this.deleteEvicted : deleteEvicted as bool?,
-    clear: clear,
-  );
+  }) =>
+      CreateSandboxesV4RequestKeepLastSnapshotsObject(
+        count: identical(count, sdkOmittedValue) ? this.count : count as int,
+        expiration: identical(
+          expiration,
+          sdkOmittedValue,
+        )
+            ? this.expiration
+            : expiration
+                as CreateSandboxesV4RequestKeepLastSnapshotsObjectExpiration?,
+        deleteEvicted: identical(deleteEvicted, sdkOmittedValue)
+            ? this.deleteEvicted
+            : deleteEvicted as bool?,
+        clear: clear,
+      );
 
-  factory CreateSandboxesV4RequestKeepLastSnapshotsObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV4RequestKeepLastSnapshotsObject(
-    count: sdkRequired<int>((json['count'] as num?)?.toInt(), 'count'),
-    expiration: json['expiration'] != null
-      ? CreateSandboxesV4RequestKeepLastSnapshotsObjectExpiration.fromJson(json['expiration'])
-      : null,
-    deleteEvicted: json['deleteEvicted'] as bool?,
-  ), json);
+  factory CreateSandboxesV4RequestKeepLastSnapshotsObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV4RequestKeepLastSnapshotsObject(
+            count: sdkRequired<int>((json['count'] as num?)?.toInt(), 'count'),
+            expiration: json['expiration'] != null
+                ? CreateSandboxesV4RequestKeepLastSnapshotsObjectExpiration
+                    .fromJson(json['expiration'])
+                : null,
+            deleteEvicted: json['deleteEvicted'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'expiration'}),
-    'count': count,
-    if (expiration case final value?) 'expiration': value.toJson(),
-    if (deleteEvicted case final value?) 'deleteEvicted': value,
-  };
+        ...sdkClearedFields(clear, const {'expiration'}),
+        'count': count,
+        if (expiration case final value?) 'expiration': value.toJson(),
+        if (deleteEvicted case final value?) 'deleteEvicted': value,
+      };
 }
 
 sealed class CreateSandboxesV4RequestKeepLastSnapshots extends SdkUnion {
   const CreateSandboxesV4RequestKeepLastSnapshots();
   factory CreateSandboxesV4RequestKeepLastSnapshots.fromJson(Object? json) {
-    if (json is String) { return CreateSandboxesV4RequestKeepLastSnapshotsString(json); }
+    if (json is String) {
+      return CreateSandboxesV4RequestKeepLastSnapshotsString(json);
+    }
     try {
       return CreateSandboxesV4RequestKeepLastSnapshotsObjectModel(
-        CreateSandboxesV4RequestKeepLastSnapshotsObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateSandboxesV4RequestKeepLastSnapshotsObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateSandboxesV4RequestKeepLastSnapshots");
+    throw FormatException(
+        "No variant matched for CreateSandboxesV4RequestKeepLastSnapshots");
   }
 }
 
-final class CreateSandboxesV4RequestKeepLastSnapshotsString extends CreateSandboxesV4RequestKeepLastSnapshots {
+final class CreateSandboxesV4RequestKeepLastSnapshotsString
+    extends CreateSandboxesV4RequestKeepLastSnapshots {
   final String value;
   const CreateSandboxesV4RequestKeepLastSnapshotsString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class CreateSandboxesV4RequestKeepLastSnapshotsObjectModel extends CreateSandboxesV4RequestKeepLastSnapshots {
+final class CreateSandboxesV4RequestKeepLastSnapshotsObjectModel
+    extends CreateSandboxesV4RequestKeepLastSnapshots {
   final CreateSandboxesV4RequestKeepLastSnapshotsObject value;
   const CreateSandboxesV4RequestKeepLastSnapshotsObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

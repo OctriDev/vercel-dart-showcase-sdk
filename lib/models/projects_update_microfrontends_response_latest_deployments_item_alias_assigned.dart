@@ -4,29 +4,40 @@
 part of 'projects_update_microfrontends.dart';
 
 // projects_update_microfrontends domain models
-sealed class UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned extends SdkUnion {
+sealed class UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned
+    extends SdkUnion {
   const UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned();
-  factory UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedDouble(json.toDouble()); }
+  factory UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPresetModel(
-        UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(json as bool)
-      );
+          UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned");
   }
 }
 
 final class UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedDouble
-  extends UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned {
+    extends UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned {
   final double value;
-  const UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  const UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPresetModel
-  extends UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned {
-  final UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset value;
-  const UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned {
+  final UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPreset
+      value;
+  const UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -29,75 +29,106 @@ class GetDomainPriceResponse implements SdkJsonModel {
     Object? purchasePrice = sdkOmittedValue,
     Object? renewalPrice = sdkOmittedValue,
     Object? transferPrice = sdkOmittedValue,
-  }) => GetDomainPriceResponse(
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    purchasePrice: identical(
-      purchasePrice,
-      sdkOmittedValue,
-    ) ? this.purchasePrice : purchasePrice as GetDomainPriceResponsePurchasePrice,
-    renewalPrice: identical(
-      renewalPrice,
-      sdkOmittedValue,
-    ) ? this.renewalPrice : renewalPrice as GetDomainPriceResponseRenewalPrice,
-    transferPrice: identical(
-      transferPrice,
-      sdkOmittedValue,
-    ) ? this.transferPrice : transferPrice as GetDomainPriceResponseTransferPrice,
-  );
+  }) =>
+      GetDomainPriceResponse(
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        purchasePrice: identical(
+          purchasePrice,
+          sdkOmittedValue,
+        )
+            ? this.purchasePrice
+            : purchasePrice as GetDomainPriceResponsePurchasePrice,
+        renewalPrice: identical(
+          renewalPrice,
+          sdkOmittedValue,
+        )
+            ? this.renewalPrice
+            : renewalPrice as GetDomainPriceResponseRenewalPrice,
+        transferPrice: identical(
+          transferPrice,
+          sdkOmittedValue,
+        )
+            ? this.transferPrice
+            : transferPrice as GetDomainPriceResponseTransferPrice,
+      );
 
-  factory GetDomainPriceResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetDomainPriceResponse(
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    purchasePrice: sdkRequired<GetDomainPriceResponsePurchasePrice>(
-      json['purchasePrice'] != null ? GetDomainPriceResponsePurchasePrice.fromJson(json['purchasePrice']) : null,
-      'purchasePrice',
-    ),
-    renewalPrice: sdkRequired<GetDomainPriceResponseRenewalPrice>(
-      json['renewalPrice'] != null ? GetDomainPriceResponseRenewalPrice.fromJson(json['renewalPrice']) : null,
-      'renewalPrice',
-    ),
-    transferPrice: sdkRequired<GetDomainPriceResponseTransferPrice>(
-      json['transferPrice'] != null ? GetDomainPriceResponseTransferPrice.fromJson(json['transferPrice']) : null,
-      'transferPrice',
-    ),
-  ), json);
+  factory GetDomainPriceResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainPriceResponse(
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            purchasePrice: sdkRequired<GetDomainPriceResponsePurchasePrice>(
+              json['purchasePrice'] != null
+                  ? GetDomainPriceResponsePurchasePrice.fromJson(
+                      json['purchasePrice'])
+                  : null,
+              'purchasePrice',
+            ),
+            renewalPrice: sdkRequired<GetDomainPriceResponseRenewalPrice>(
+              json['renewalPrice'] != null
+                  ? GetDomainPriceResponseRenewalPrice.fromJson(
+                      json['renewalPrice'])
+                  : null,
+              'renewalPrice',
+            ),
+            transferPrice: sdkRequired<GetDomainPriceResponseTransferPrice>(
+              json['transferPrice'] != null
+                  ? GetDomainPriceResponseTransferPrice.fromJson(
+                      json['transferPrice'])
+                  : null,
+              'transferPrice',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'years': years,
-    'purchasePrice': purchasePrice.toJson(),
-    'renewalPrice': renewalPrice.toJson(),
-    'transferPrice': transferPrice.toJson(),
-  };
+        'years': years,
+        'purchasePrice': purchasePrice.toJson(),
+        'renewalPrice': renewalPrice.toJson(),
+        'transferPrice': transferPrice.toJson(),
+      };
 }
 
 class GetBulkPriceRequestBody implements SdkJsonModel {
   /// an array of at most 50 item(s)
   final List<String> domains;
+
   /// The number of years to get the price for. If not provided, the minimum number of years for the TLD will be used.
   final double? years;
 
   const GetBulkPriceRequestBody({required this.domains, this.years});
 
-  GetBulkPriceRequestBody Function({List<String> domains, double? years}) get copyWith => _copyWith;
+  GetBulkPriceRequestBody Function({List<String> domains, double? years})
+      get copyWith => _copyWith;
 
   GetBulkPriceRequestBody _copyWith({
     Object? domains = sdkOmittedValue,
     Object? years = sdkOmittedValue,
-  }) => GetBulkPriceRequestBody(
-    domains: identical(domains, sdkOmittedValue) ? this.domains : domains as List<String>,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double?,
-  );
+  }) =>
+      GetBulkPriceRequestBody(
+        domains: identical(domains, sdkOmittedValue)
+            ? this.domains
+            : domains as List<String>,
+        years:
+            identical(years, sdkOmittedValue) ? this.years : years as double?,
+      );
 
-  factory GetBulkPriceRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetBulkPriceRequestBody(
-    domains: sdkRequired<List<String>>((json['domains'] as List?)?.map((e) => e as String).toList(), 'domains'),
-    years: (json['years'] as num?)?.toDouble(),
-  ), json);
+  factory GetBulkPriceRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetBulkPriceRequestBody(
+            domains: sdkRequired<List<String>>(
+                (json['domains'] as List?)?.map((e) => e as String).toList(),
+                'domains'),
+            years: (json['years'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domains': domains,
-    if (years case final value?) 'years': value,
-  };
+        'domains': domains,
+        if (years case final value?) 'years': value,
+      };
 }
 
 class GetBulkPriceResponseResultsItem implements SdkJsonModel {
@@ -130,53 +161,72 @@ class GetBulkPriceResponseResultsItem implements SdkJsonModel {
     Object? purchasePrice = sdkOmittedValue,
     Object? renewalPrice = sdkOmittedValue,
     Object? transferPrice = sdkOmittedValue,
-  }) => GetBulkPriceResponseResultsItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    purchasePrice: identical(
-      purchasePrice,
-      sdkOmittedValue,
-    ) ? this.purchasePrice : purchasePrice as GetBulkPriceResponseResultsItemPurchasePrice,
-    renewalPrice: identical(
-      renewalPrice,
-      sdkOmittedValue,
-    ) ? this.renewalPrice : renewalPrice as GetBulkPriceResponseResultsItemRenewalPrice,
-    transferPrice: identical(
-      transferPrice,
-      sdkOmittedValue,
-    ) ? this.transferPrice : transferPrice as GetBulkPriceResponseResultsItemTransferPrice,
-  );
+  }) =>
+      GetBulkPriceResponseResultsItem(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        purchasePrice: identical(
+          purchasePrice,
+          sdkOmittedValue,
+        )
+            ? this.purchasePrice
+            : purchasePrice as GetBulkPriceResponseResultsItemPurchasePrice,
+        renewalPrice: identical(
+          renewalPrice,
+          sdkOmittedValue,
+        )
+            ? this.renewalPrice
+            : renewalPrice as GetBulkPriceResponseResultsItemRenewalPrice,
+        transferPrice: identical(
+          transferPrice,
+          sdkOmittedValue,
+        )
+            ? this.transferPrice
+            : transferPrice as GetBulkPriceResponseResultsItemTransferPrice,
+      );
 
   factory GetBulkPriceResponseResultsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetBulkPriceResponseResultsItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    purchasePrice: sdkRequired<GetBulkPriceResponseResultsItemPurchasePrice>(
-      json['purchasePrice'] != null
-        ? GetBulkPriceResponseResultsItemPurchasePrice.fromJson(json['purchasePrice'])
-        : null,
-      'purchasePrice',
-    ),
-    renewalPrice: sdkRequired<GetBulkPriceResponseResultsItemRenewalPrice>(
-      json['renewalPrice'] != null ? GetBulkPriceResponseResultsItemRenewalPrice.fromJson(json['renewalPrice']) : null,
-      'renewalPrice',
-    ),
-    transferPrice: sdkRequired<GetBulkPriceResponseResultsItemTransferPrice>(
-      json['transferPrice'] != null
-        ? GetBulkPriceResponseResultsItemTransferPrice.fromJson(json['transferPrice'])
-        : null,
-      'transferPrice',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetBulkPriceResponseResultsItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            purchasePrice:
+                sdkRequired<GetBulkPriceResponseResultsItemPurchasePrice>(
+              json['purchasePrice'] != null
+                  ? GetBulkPriceResponseResultsItemPurchasePrice.fromJson(
+                      json['purchasePrice'])
+                  : null,
+              'purchasePrice',
+            ),
+            renewalPrice:
+                sdkRequired<GetBulkPriceResponseResultsItemRenewalPrice>(
+              json['renewalPrice'] != null
+                  ? GetBulkPriceResponseResultsItemRenewalPrice.fromJson(
+                      json['renewalPrice'])
+                  : null,
+              'renewalPrice',
+            ),
+            transferPrice:
+                sdkRequired<GetBulkPriceResponseResultsItemTransferPrice>(
+              json['transferPrice'] != null
+                  ? GetBulkPriceResponseResultsItemTransferPrice.fromJson(
+                      json['transferPrice'])
+                  : null,
+              'transferPrice',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'years': years,
-    'purchasePrice': purchasePrice.toJson(),
-    'renewalPrice': renewalPrice.toJson(),
-    'transferPrice': transferPrice.toJson(),
-  };
+        'domain': domain,
+        'years': years,
+        'purchasePrice': purchasePrice.toJson(),
+        'renewalPrice': renewalPrice.toJson(),
+        'transferPrice': transferPrice.toJson(),
+      };
 }
 
 class GetBulkPriceResponse implements SdkJsonModel {
@@ -184,25 +234,33 @@ class GetBulkPriceResponse implements SdkJsonModel {
 
   const GetBulkPriceResponse({required this.results});
 
-  GetBulkPriceResponse Function({List<GetBulkPriceResponseResultsItem> results}) get copyWith => _copyWith;
+  GetBulkPriceResponse Function({List<GetBulkPriceResponseResultsItem> results})
+      get copyWith => _copyWith;
 
-  GetBulkPriceResponse _copyWith({Object? results = sdkOmittedValue}) => GetBulkPriceResponse(
-    results: identical(results, sdkOmittedValue) ? this.results : results as List<GetBulkPriceResponseResultsItem>,
-  );
+  GetBulkPriceResponse _copyWith({Object? results = sdkOmittedValue}) =>
+      GetBulkPriceResponse(
+        results: identical(results, sdkOmittedValue)
+            ? this.results
+            : results as List<GetBulkPriceResponseResultsItem>,
+      );
 
-  factory GetBulkPriceResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetBulkPriceResponse(
-    results: sdkRequired<List<GetBulkPriceResponseResultsItem>>(
-      (json['results'] as List?)?.map(
-        (e) => GetBulkPriceResponseResultsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'results',
-    ),
-  ), json);
+  factory GetBulkPriceResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetBulkPriceResponse(
+            results: sdkRequired<List<GetBulkPriceResponseResultsItem>>(
+              (json['results'] as List?)
+                  ?.map((e) => GetBulkPriceResponseResultsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'results',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'results': results.map((item) => item.toJson()).toList(),
-  };
+        'results': results.map((item) => item.toJson()).toList(),
+      };
 }
 
 class GetBulkAvailabilityRequestBody implements SdkJsonModel {
@@ -211,21 +269,30 @@ class GetBulkAvailabilityRequestBody implements SdkJsonModel {
 
   const GetBulkAvailabilityRequestBody({required this.domains});
 
-  GetBulkAvailabilityRequestBody Function({List<String> domains}) get copyWith => _copyWith;
+  GetBulkAvailabilityRequestBody Function({List<String> domains})
+      get copyWith => _copyWith;
 
-  GetBulkAvailabilityRequestBody _copyWith({Object? domains = sdkOmittedValue}) => GetBulkAvailabilityRequestBody(
-    domains: identical(domains, sdkOmittedValue) ? this.domains : domains as List<String>,
-  );
+  GetBulkAvailabilityRequestBody _copyWith(
+          {Object? domains = sdkOmittedValue}) =>
+      GetBulkAvailabilityRequestBody(
+        domains: identical(domains, sdkOmittedValue)
+            ? this.domains
+            : domains as List<String>,
+      );
 
   factory GetBulkAvailabilityRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetBulkAvailabilityRequestBody(
-    domains: sdkRequired<List<String>>((json['domains'] as List?)?.map((e) => e as String).toList(), 'domains'),
-  ), json);
+      sdkKeepRawJson(
+          GetBulkAvailabilityRequestBody(
+            domains: sdkRequired<List<String>>(
+                (json['domains'] as List?)?.map((e) => e as String).toList(),
+                'domains'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domains': domains,
-  };
+        'domains': domains,
+      };
 }
 
 class GetBulkAvailabilityResponseResultsItem implements SdkJsonModel {
@@ -233,29 +300,39 @@ class GetBulkAvailabilityResponseResultsItem implements SdkJsonModel {
   final String domain;
   final bool available;
 
-  const GetBulkAvailabilityResponseResultsItem({required this.domain, required this.available});
+  const GetBulkAvailabilityResponseResultsItem(
+      {required this.domain, required this.available});
 
-  GetBulkAvailabilityResponseResultsItem Function({String domain, bool available}) get copyWith => _copyWith;
+  GetBulkAvailabilityResponseResultsItem Function(
+      {String domain, bool available}) get copyWith => _copyWith;
 
   GetBulkAvailabilityResponseResultsItem _copyWith({
     Object? domain = sdkOmittedValue,
     Object? available = sdkOmittedValue,
-  }) => GetBulkAvailabilityResponseResultsItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    available: identical(available, sdkOmittedValue) ? this.available : available as bool,
-  );
+  }) =>
+      GetBulkAvailabilityResponseResultsItem(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        available: identical(available, sdkOmittedValue)
+            ? this.available
+            : available as bool,
+      );
 
-  factory GetBulkAvailabilityResponseResultsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetBulkAvailabilityResponseResultsItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    available: sdkRequired<bool>(json['available'] as bool?, 'available'),
-  ), json);
+  factory GetBulkAvailabilityResponseResultsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetBulkAvailabilityResponseResultsItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            available:
+                sdkRequired<bool>(json['available'] as bool?, 'available'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'available': available,
-  };
+        'domain': domain,
+        'available': available,
+      };
 }
 
 class GetBulkAvailabilityResponse implements SdkJsonModel {
@@ -263,30 +340,37 @@ class GetBulkAvailabilityResponse implements SdkJsonModel {
 
   const GetBulkAvailabilityResponse({required this.results});
 
-  GetBulkAvailabilityResponse Function({
-    List<GetBulkAvailabilityResponseResultsItem> results
-  }) get copyWith => _copyWith;
+  GetBulkAvailabilityResponse Function(
+          {List<GetBulkAvailabilityResponseResultsItem> results})
+      get copyWith => _copyWith;
 
-  GetBulkAvailabilityResponse _copyWith({Object? results = sdkOmittedValue}) => GetBulkAvailabilityResponse(
-    results: identical(
-      results,
-      sdkOmittedValue,
-    ) ? this.results : results as List<GetBulkAvailabilityResponseResultsItem>,
-  );
+  GetBulkAvailabilityResponse _copyWith({Object? results = sdkOmittedValue}) =>
+      GetBulkAvailabilityResponse(
+        results: identical(
+          results,
+          sdkOmittedValue,
+        )
+            ? this.results
+            : results as List<GetBulkAvailabilityResponseResultsItem>,
+      );
 
-  factory GetBulkAvailabilityResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetBulkAvailabilityResponse(
-    results: sdkRequired<List<GetBulkAvailabilityResponseResultsItem>>(
-      (json['results'] as List?)?.map(
-        (e) => GetBulkAvailabilityResponseResultsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'results',
-    ),
-  ), json);
+  factory GetBulkAvailabilityResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetBulkAvailabilityResponse(
+            results: sdkRequired<List<GetBulkAvailabilityResponseResultsItem>>(
+              (json['results'] as List?)
+                  ?.map((e) => GetBulkAvailabilityResponseResultsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'results',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'results': results.map((item) => item.toJson()).toList(),
-  };
+        'results': results.map((item) => item.toJson()).toList(),
+      };
 }
 
 class GetDomainAuthCodeResponse implements SdkJsonModel {
@@ -294,20 +378,28 @@ class GetDomainAuthCodeResponse implements SdkJsonModel {
 
   const GetDomainAuthCodeResponse({required this.authCode});
 
-  GetDomainAuthCodeResponse Function({String authCode}) get copyWith => _copyWith;
+  GetDomainAuthCodeResponse Function({String authCode}) get copyWith =>
+      _copyWith;
 
-  GetDomainAuthCodeResponse _copyWith({Object? authCode = sdkOmittedValue}) => GetDomainAuthCodeResponse(
-    authCode: identical(authCode, sdkOmittedValue) ? this.authCode : authCode as String,
-  );
+  GetDomainAuthCodeResponse _copyWith({Object? authCode = sdkOmittedValue}) =>
+      GetDomainAuthCodeResponse(
+        authCode: identical(authCode, sdkOmittedValue)
+            ? this.authCode
+            : authCode as String,
+      );
 
-  factory GetDomainAuthCodeResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetDomainAuthCodeResponse(
-    authCode: sdkRequired<String>(json['authCode'] as String?, 'authCode'),
-  ), json);
+  factory GetDomainAuthCodeResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainAuthCodeResponse(
+            authCode:
+                sdkRequired<String>(json['authCode'] as String?, 'authCode'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'authCode': authCode,
-  };
+        'authCode': authCode,
+      };
 }
 
 /// The contact information for the domain. Some TLDs require additional contact information. Use the [Get contact info
@@ -316,26 +408,37 @@ class GetDomainAuthCodeResponse implements SdkJsonModel {
 class BuySingleDomainRequestBodyContactInformation implements SdkJsonModel {
   /// a non empty string
   final String firstName;
+
   /// a non empty string
   final String lastName;
+
   /// A valid RFC 5322 email address
   final String email;
+
   /// A valid E.164 phone number
   final String phone;
+
   /// a non empty string
   final String address1;
+
   /// a non empty string
   final String? address2;
+
   /// a non empty string
   final String city;
+
   /// a non empty string
   final String state;
+
   /// a non empty string
   final String zip;
+
   /// A valid ISO 3166-1 alpha-2 country code
   final String country;
+
   /// a non empty string
   final String? companyName;
+
   /// A valid E.164 phone number
   final String? fax;
   final Map<String, dynamic>? additional;
@@ -386,53 +489,76 @@ class BuySingleDomainRequestBodyContactInformation implements SdkJsonModel {
     Object? companyName = sdkOmittedValue,
     Object? fax = sdkOmittedValue,
     Object? additional = sdkOmittedValue,
-  }) => BuySingleDomainRequestBodyContactInformation(
-    firstName: identical(firstName, sdkOmittedValue) ? this.firstName : firstName as String,
-    lastName: identical(lastName, sdkOmittedValue) ? this.lastName : lastName as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    phone: identical(phone, sdkOmittedValue) ? this.phone : phone as String,
-    address1: identical(address1, sdkOmittedValue) ? this.address1 : address1 as String,
-    address2: identical(address2, sdkOmittedValue) ? this.address2 : address2 as String?,
-    city: identical(city, sdkOmittedValue) ? this.city : city as String,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String,
-    zip: identical(zip, sdkOmittedValue) ? this.zip : zip as String,
-    country: identical(country, sdkOmittedValue) ? this.country : country as String,
-    companyName: identical(companyName, sdkOmittedValue) ? this.companyName : companyName as String?,
-    fax: identical(fax, sdkOmittedValue) ? this.fax : fax as String?,
-    additional: identical(additional, sdkOmittedValue) ? this.additional : additional as Map<String, dynamic>?,
-  );
+  }) =>
+      BuySingleDomainRequestBodyContactInformation(
+        firstName: identical(firstName, sdkOmittedValue)
+            ? this.firstName
+            : firstName as String,
+        lastName: identical(lastName, sdkOmittedValue)
+            ? this.lastName
+            : lastName as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        phone: identical(phone, sdkOmittedValue) ? this.phone : phone as String,
+        address1: identical(address1, sdkOmittedValue)
+            ? this.address1
+            : address1 as String,
+        address2: identical(address2, sdkOmittedValue)
+            ? this.address2
+            : address2 as String?,
+        city: identical(city, sdkOmittedValue) ? this.city : city as String,
+        state: identical(state, sdkOmittedValue) ? this.state : state as String,
+        zip: identical(zip, sdkOmittedValue) ? this.zip : zip as String,
+        country: identical(country, sdkOmittedValue)
+            ? this.country
+            : country as String,
+        companyName: identical(companyName, sdkOmittedValue)
+            ? this.companyName
+            : companyName as String?,
+        fax: identical(fax, sdkOmittedValue) ? this.fax : fax as String?,
+        additional: identical(additional, sdkOmittedValue)
+            ? this.additional
+            : additional as Map<String, dynamic>?,
+      );
 
-  factory BuySingleDomainRequestBodyContactInformation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuySingleDomainRequestBodyContactInformation(
-    firstName: sdkRequired<String>(json['firstName'] as String?, 'firstName'),
-    lastName: sdkRequired<String>(json['lastName'] as String?, 'lastName'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    phone: sdkRequired<String>(json['phone'] as String?, 'phone'),
-    address1: sdkRequired<String>(json['address1'] as String?, 'address1'),
-    address2: json['address2'] as String?,
-    city: sdkRequired<String>(json['city'] as String?, 'city'),
-    state: sdkRequired<String>(json['state'] as String?, 'state'),
-    zip: sdkRequired<String>(json['zip'] as String?, 'zip'),
-    country: sdkRequired<String>(json['country'] as String?, 'country'),
-    companyName: json['companyName'] as String?,
-    fax: json['fax'] as String?,
-    additional: json['additional'] == null ? null : json['additional'] as Map<String, dynamic>,
-  ), json);
+  factory BuySingleDomainRequestBodyContactInformation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuySingleDomainRequestBodyContactInformation(
+            firstName:
+                sdkRequired<String>(json['firstName'] as String?, 'firstName'),
+            lastName:
+                sdkRequired<String>(json['lastName'] as String?, 'lastName'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            phone: sdkRequired<String>(json['phone'] as String?, 'phone'),
+            address1:
+                sdkRequired<String>(json['address1'] as String?, 'address1'),
+            address2: json['address2'] as String?,
+            city: sdkRequired<String>(json['city'] as String?, 'city'),
+            state: sdkRequired<String>(json['state'] as String?, 'state'),
+            zip: sdkRequired<String>(json['zip'] as String?, 'zip'),
+            country: sdkRequired<String>(json['country'] as String?, 'country'),
+            companyName: json['companyName'] as String?,
+            fax: json['fax'] as String?,
+            additional: json['additional'] == null
+                ? null
+                : json['additional'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'firstName': firstName,
-    'lastName': lastName,
-    'email': email,
-    'phone': phone,
-    'address1': address1,
-    if (address2 case final value?) 'address2': value,
-    'city': city,
-    'state': state,
-    'zip': zip,
-    'country': country,
-    if (companyName case final value?) 'companyName': value,
-    if (fax case final value?) 'fax': value,
-    if (additional case final value?) 'additional': value,
-  };
+        'firstName': firstName,
+        'lastName': lastName,
+        'email': email,
+        'phone': phone,
+        'address1': address1,
+        if (address2 case final value?) 'address2': value,
+        'city': city,
+        'state': state,
+        'zip': zip,
+        'country': country,
+        if (companyName case final value?) 'companyName': value,
+        if (fax case final value?) 'fax': value,
+        if (additional case final value?) 'additional': value,
+      };
 }

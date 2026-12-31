@@ -6,11 +6,14 @@ part of 'inline.dart';
 // Inline operation models
 /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
 /// measured in MiB.
-class UpdateProjectResponseDefaultResourceConfigElasticBuildMachine implements SdkJsonModel {
+class UpdateProjectResponseDefaultResourceConfigElasticBuildMachine
+    implements SdkJsonModel {
   final double cores;
+
   /// Machine types an elastic decision can effectively apply or persist. The algorithm may consider Basic, but Basic is
   /// normalized to standard before an elastic decision becomes effective.
-  final UpdateProjectResponseDefaultResourceConfigElasticBuildMachineLabel label;
+  final UpdateProjectResponseDefaultResourceConfigElasticBuildMachineLabel
+      label;
   final double memory;
 
   const UpdateProjectResponseDefaultResourceConfigElasticBuildMachine({
@@ -29,53 +32,76 @@ class UpdateProjectResponseDefaultResourceConfigElasticBuildMachine implements S
     Object? cores = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? memory = sdkOmittedValue,
-  }) => UpdateProjectResponseDefaultResourceConfigElasticBuildMachine(
-    cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
-    label: identical(
-      label,
-      sdkOmittedValue,
-    ) ? this.label : label as UpdateProjectResponseDefaultResourceConfigElasticBuildMachineLabel,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double,
-  );
+  }) =>
+      UpdateProjectResponseDefaultResourceConfigElasticBuildMachine(
+        cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
+        label: identical(
+          label,
+          sdkOmittedValue,
+        )
+            ? this.label
+            : label
+                as UpdateProjectResponseDefaultResourceConfigElasticBuildMachineLabel,
+        memory:
+            identical(memory, sdkOmittedValue) ? this.memory : memory as double,
+      );
 
-  factory UpdateProjectResponseDefaultResourceConfigElasticBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDefaultResourceConfigElasticBuildMachine(
-    cores: sdkRequired<double>((json['cores'] as num?)?.toDouble(), 'cores'),
-    label: sdkRequired<UpdateProjectResponseDefaultResourceConfigElasticBuildMachineLabel>(
-      json['label'] != null
-        ? UpdateProjectResponseDefaultResourceConfigElasticBuildMachineLabel.fromJson(json['label'] as String)
-        : null,
-      'label',
-    ),
-    memory: sdkRequired<double>((json['memory'] as num?)?.toDouble(), 'memory'),
-  ), json);
+  factory UpdateProjectResponseDefaultResourceConfigElasticBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDefaultResourceConfigElasticBuildMachine(
+            cores: sdkRequired<double>(
+                (json['cores'] as num?)?.toDouble(), 'cores'),
+            label: sdkRequired<
+                UpdateProjectResponseDefaultResourceConfigElasticBuildMachineLabel>(
+              json['label'] != null
+                  ? UpdateProjectResponseDefaultResourceConfigElasticBuildMachineLabel
+                      .fromJson(json['label'] as String)
+                  : null,
+              'label',
+            ),
+            memory: sdkRequired<double>(
+                (json['memory'] as num?)?.toDouble(), 'memory'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cores': cores,
-    'label': label.toJson(),
-    'memory': memory,
-  };
+        'cores': cores,
+        'label': label.toJson(),
+        'memory': memory,
+      };
 }
 
 class UpdateProjectResponseDefaultResourceConfig implements SdkJsonModel {
   final double? buildMachineElasticLastUpdated;
-  final UpdateProjectResponseDefaultResourceConfigBuildMachineElasticReason? buildMachineElasticReason;
-  final UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition;
-  final UpdateProjectResponseDefaultResourceConfigBuildMachineSelection? buildMachineSelection;
-  final UpdateProjectResponseDefaultResourceConfigBuildMachineType? buildMachineType;
+  final UpdateProjectResponseDefaultResourceConfigBuildMachineElasticReason?
+      buildMachineElasticReason;
+  final UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition?
+      buildMachineElasticTransition;
+  final UpdateProjectResponseDefaultResourceConfigBuildMachineSelection?
+      buildMachineSelection;
+  final UpdateProjectResponseDefaultResourceConfigBuildMachineType?
+      buildMachineType;
   final UpdateProjectResponseDefaultResourceConfigBuildQueue? buildQueue;
-  final UpdateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled;
-  final UpdateProjectResponseDefaultResourceConfigEnableFunctionsBeta? enableFunctionsBeta;
+  final UpdateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled?
+      elasticConcurrencyEnabled;
+  final UpdateProjectResponseDefaultResourceConfigEnableFunctionsBeta?
+      enableFunctionsBeta;
   final UpdateProjectResponseDefaultResourceConfigFluid? fluid;
-  final UpdateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType? functionDefaultMemoryType;
+  final UpdateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType?
+      functionDefaultMemoryType;
   final List<String> functionDefaultRegions;
   final double? functionDefaultTimeout;
-  final UpdateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover? functionZeroConfigFailover;
-  final UpdateProjectResponseDefaultResourceConfigIsNSNBDisabled? isNsnbDisabled;
+  final UpdateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover?
+      functionZeroConfigFailover;
+  final UpdateProjectResponseDefaultResourceConfigIsNSNBDisabled?
+      isNsnbDisabled;
+
   /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
   /// measured in MiB.
-  final UpdateProjectResponseDefaultResourceConfigElasticBuildMachine? elasticBuildMachine;
+  final UpdateProjectResponseDefaultResourceConfigElasticBuildMachine?
+      elasticBuildMachine;
 
   const UpdateProjectResponseDefaultResourceConfig({
     this.buildMachineElasticLastUpdated,
@@ -97,20 +123,29 @@ class UpdateProjectResponseDefaultResourceConfig implements SdkJsonModel {
 
   UpdateProjectResponseDefaultResourceConfig Function({
     double? buildMachineElasticLastUpdated,
-    UpdateProjectResponseDefaultResourceConfigBuildMachineElasticReason? buildMachineElasticReason,
-    UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition,
-    UpdateProjectResponseDefaultResourceConfigBuildMachineSelection? buildMachineSelection,
-    UpdateProjectResponseDefaultResourceConfigBuildMachineType? buildMachineType,
+    UpdateProjectResponseDefaultResourceConfigBuildMachineElasticReason?
+        buildMachineElasticReason,
+    UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition?
+        buildMachineElasticTransition,
+    UpdateProjectResponseDefaultResourceConfigBuildMachineSelection?
+        buildMachineSelection,
+    UpdateProjectResponseDefaultResourceConfigBuildMachineType?
+        buildMachineType,
     UpdateProjectResponseDefaultResourceConfigBuildQueue? buildQueue,
-    UpdateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled,
-    UpdateProjectResponseDefaultResourceConfigEnableFunctionsBeta? enableFunctionsBeta,
+    UpdateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled?
+        elasticConcurrencyEnabled,
+    UpdateProjectResponseDefaultResourceConfigEnableFunctionsBeta?
+        enableFunctionsBeta,
     UpdateProjectResponseDefaultResourceConfigFluid? fluid,
-    UpdateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType? functionDefaultMemoryType,
+    UpdateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType?
+        functionDefaultMemoryType,
     List<String> functionDefaultRegions,
     double? functionDefaultTimeout,
-    UpdateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover? functionZeroConfigFailover,
+    UpdateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover?
+        functionZeroConfigFailover,
     UpdateProjectResponseDefaultResourceConfigIsNSNBDisabled? isNsnbDisabled,
-    UpdateProjectResponseDefaultResourceConfigElasticBuildMachine? elasticBuildMachine,
+    UpdateProjectResponseDefaultResourceConfigElasticBuildMachine?
+        elasticBuildMachine,
   }) get copyWith => _copyWith;
 
   UpdateProjectResponseDefaultResourceConfig _copyWith({
@@ -129,152 +164,207 @@ class UpdateProjectResponseDefaultResourceConfig implements SdkJsonModel {
     Object? functionZeroConfigFailover = sdkOmittedValue,
     Object? isNsnbDisabled = sdkOmittedValue,
     Object? elasticBuildMachine = sdkOmittedValue,
-  }) => UpdateProjectResponseDefaultResourceConfig(
-    buildMachineElasticLastUpdated: identical(
-      buildMachineElasticLastUpdated,
-      sdkOmittedValue,
-    ) ? this.buildMachineElasticLastUpdated : buildMachineElasticLastUpdated as double?,
-    buildMachineElasticReason: identical(
-      buildMachineElasticReason,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineElasticReason
-      : buildMachineElasticReason as UpdateProjectResponseDefaultResourceConfigBuildMachineElasticReason?,
-    buildMachineElasticTransition: identical(
-      buildMachineElasticTransition,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineElasticTransition
-      : buildMachineElasticTransition as UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition?,
-    buildMachineSelection: identical(
-      buildMachineSelection,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineSelection
-      : buildMachineSelection as UpdateProjectResponseDefaultResourceConfigBuildMachineSelection?,
-    buildMachineType: identical(
-      buildMachineType,
-      sdkOmittedValue,
-    ) ? this.buildMachineType : buildMachineType as UpdateProjectResponseDefaultResourceConfigBuildMachineType?,
-    buildQueue: identical(
-      buildQueue,
-      sdkOmittedValue,
-    ) ? this.buildQueue : buildQueue as UpdateProjectResponseDefaultResourceConfigBuildQueue?,
-    elasticConcurrencyEnabled: identical(
-      elasticConcurrencyEnabled,
-      sdkOmittedValue,
-    )
-      ? this.elasticConcurrencyEnabled
-      : elasticConcurrencyEnabled as UpdateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled?,
-    enableFunctionsBeta: identical(
-      enableFunctionsBeta,
-      sdkOmittedValue,
-    )
-      ? this.enableFunctionsBeta
-      : enableFunctionsBeta as UpdateProjectResponseDefaultResourceConfigEnableFunctionsBeta?,
-    fluid: identical(fluid, sdkOmittedValue) ? this.fluid : fluid as UpdateProjectResponseDefaultResourceConfigFluid?,
-    functionDefaultMemoryType: identical(
-      functionDefaultMemoryType,
-      sdkOmittedValue,
-    )
-      ? this.functionDefaultMemoryType
-      : functionDefaultMemoryType as UpdateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType?,
-    functionDefaultRegions: identical(
-      functionDefaultRegions,
-      sdkOmittedValue,
-    ) ? this.functionDefaultRegions : functionDefaultRegions as List<String>,
-    functionDefaultTimeout: identical(
-      functionDefaultTimeout,
-      sdkOmittedValue,
-    ) ? this.functionDefaultTimeout : functionDefaultTimeout as double?,
-    functionZeroConfigFailover: identical(
-      functionZeroConfigFailover,
-      sdkOmittedValue,
-    )
-      ? this.functionZeroConfigFailover
-      : functionZeroConfigFailover as UpdateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover?,
-    isNsnbDisabled: identical(
-      isNsnbDisabled,
-      sdkOmittedValue,
-    ) ? this.isNsnbDisabled : isNsnbDisabled as UpdateProjectResponseDefaultResourceConfigIsNSNBDisabled?,
-    elasticBuildMachine: identical(
-      elasticBuildMachine,
-      sdkOmittedValue,
-    )
-      ? this.elasticBuildMachine
-      : elasticBuildMachine as UpdateProjectResponseDefaultResourceConfigElasticBuildMachine?,
-  );
+  }) =>
+      UpdateProjectResponseDefaultResourceConfig(
+        buildMachineElasticLastUpdated: identical(
+          buildMachineElasticLastUpdated,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticLastUpdated
+            : buildMachineElasticLastUpdated as double?,
+        buildMachineElasticReason: identical(
+          buildMachineElasticReason,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticReason
+            : buildMachineElasticReason
+                as UpdateProjectResponseDefaultResourceConfigBuildMachineElasticReason?,
+        buildMachineElasticTransition: identical(
+          buildMachineElasticTransition,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticTransition
+            : buildMachineElasticTransition
+                as UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition?,
+        buildMachineSelection: identical(
+          buildMachineSelection,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineSelection
+            : buildMachineSelection
+                as UpdateProjectResponseDefaultResourceConfigBuildMachineSelection?,
+        buildMachineType: identical(
+          buildMachineType,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineType
+            : buildMachineType
+                as UpdateProjectResponseDefaultResourceConfigBuildMachineType?,
+        buildQueue: identical(
+          buildQueue,
+          sdkOmittedValue,
+        )
+            ? this.buildQueue
+            : buildQueue
+                as UpdateProjectResponseDefaultResourceConfigBuildQueue?,
+        elasticConcurrencyEnabled: identical(
+          elasticConcurrencyEnabled,
+          sdkOmittedValue,
+        )
+            ? this.elasticConcurrencyEnabled
+            : elasticConcurrencyEnabled
+                as UpdateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled?,
+        enableFunctionsBeta: identical(
+          enableFunctionsBeta,
+          sdkOmittedValue,
+        )
+            ? this.enableFunctionsBeta
+            : enableFunctionsBeta
+                as UpdateProjectResponseDefaultResourceConfigEnableFunctionsBeta?,
+        fluid: identical(fluid, sdkOmittedValue)
+            ? this.fluid
+            : fluid as UpdateProjectResponseDefaultResourceConfigFluid?,
+        functionDefaultMemoryType: identical(
+          functionDefaultMemoryType,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultMemoryType
+            : functionDefaultMemoryType
+                as UpdateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType?,
+        functionDefaultRegions: identical(
+          functionDefaultRegions,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultRegions
+            : functionDefaultRegions as List<String>,
+        functionDefaultTimeout: identical(
+          functionDefaultTimeout,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultTimeout
+            : functionDefaultTimeout as double?,
+        functionZeroConfigFailover: identical(
+          functionZeroConfigFailover,
+          sdkOmittedValue,
+        )
+            ? this.functionZeroConfigFailover
+            : functionZeroConfigFailover
+                as UpdateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover?,
+        isNsnbDisabled: identical(
+          isNsnbDisabled,
+          sdkOmittedValue,
+        )
+            ? this.isNsnbDisabled
+            : isNsnbDisabled
+                as UpdateProjectResponseDefaultResourceConfigIsNSNBDisabled?,
+        elasticBuildMachine: identical(
+          elasticBuildMachine,
+          sdkOmittedValue,
+        )
+            ? this.elasticBuildMachine
+            : elasticBuildMachine
+                as UpdateProjectResponseDefaultResourceConfigElasticBuildMachine?,
+      );
 
-  factory UpdateProjectResponseDefaultResourceConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDefaultResourceConfig(
-    buildMachineElasticLastUpdated: (json['buildMachineElasticLastUpdated'] as num?)?.toDouble(),
-    buildMachineElasticReason: json['buildMachineElasticReason'] != null
-      ? UpdateProjectResponseDefaultResourceConfigBuildMachineElasticReason.fromJson(
-      json['buildMachineElasticReason'] as String
-    ) : null,
-    buildMachineElasticTransition: json['buildMachineElasticTransition'] != null
-      ? UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition.fromJson(
-      json['buildMachineElasticTransition'] as Map<String, dynamic>
-    ) : null,
-    buildMachineSelection: json['buildMachineSelection'] != null
-      ? UpdateProjectResponseDefaultResourceConfigBuildMachineSelection.fromJson(json['buildMachineSelection'] as String)
-      : null,
-    buildMachineType: json['buildMachineType'] != null
-      ? UpdateProjectResponseDefaultResourceConfigBuildMachineType.fromJson(json['buildMachineType'] as String)
-      : null,
-    buildQueue: json['buildQueue'] != null ? UpdateProjectResponseDefaultResourceConfigBuildQueue.fromJson(
-      json['buildQueue'] as Map<String, dynamic>
-    ) : null,
-    elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
-      ? UpdateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled.fromJson(
-      json['elasticConcurrencyEnabled'] as bool
-    ) : null,
-    enableFunctionsBeta: json['enableFunctionsBeta'] != null
-      ? UpdateProjectResponseDefaultResourceConfigEnableFunctionsBeta.fromJson(json['enableFunctionsBeta'] as bool)
-      : null,
-    fluid: json['fluid'] != null
-      ? UpdateProjectResponseDefaultResourceConfigFluid.fromJson(json['fluid'] as bool)
-      : null,
-    functionDefaultMemoryType: json['functionDefaultMemoryType'] != null
-      ? UpdateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType.fromJson(
-      json['functionDefaultMemoryType'] as String
-    ) : null,
-    functionDefaultRegions: sdkRequired<List<String>>(
-      (json['functionDefaultRegions'] as List?)?.map((e) => e as String).toList(),
-      'functionDefaultRegions',
-    ),
-    functionDefaultTimeout: (json['functionDefaultTimeout'] as num?)?.toDouble(),
-    functionZeroConfigFailover: json['functionZeroConfigFailover'] != null
-      ? UpdateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover.fromJson(
-      json['functionZeroConfigFailover'] as bool
-    ) : null,
-    isNsnbDisabled: json['isNSNBDisabled'] != null
-      ? UpdateProjectResponseDefaultResourceConfigIsNSNBDisabled.fromJson(json['isNSNBDisabled'] as bool)
-      : null,
-    elasticBuildMachine: json['elasticBuildMachine'] != null
-      ? UpdateProjectResponseDefaultResourceConfigElasticBuildMachine.fromJson(
-      json['elasticBuildMachine'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateProjectResponseDefaultResourceConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDefaultResourceConfig(
+            buildMachineElasticLastUpdated:
+                (json['buildMachineElasticLastUpdated'] as num?)?.toDouble(),
+            buildMachineElasticReason: json['buildMachineElasticReason'] != null
+                ? UpdateProjectResponseDefaultResourceConfigBuildMachineElasticReason
+                    .fromJson(json['buildMachineElasticReason'] as String)
+                : null,
+            buildMachineElasticTransition: json[
+                        'buildMachineElasticTransition'] !=
+                    null
+                ? UpdateProjectResponseDefaultResourceConfigBuildMachineElasticTransition
+                    .fromJson(json['buildMachineElasticTransition']
+                        as Map<String, dynamic>)
+                : null,
+            buildMachineSelection: json['buildMachineSelection'] != null
+                ? UpdateProjectResponseDefaultResourceConfigBuildMachineSelection
+                    .fromJson(json['buildMachineSelection'] as String)
+                : null,
+            buildMachineType: json['buildMachineType'] != null
+                ? UpdateProjectResponseDefaultResourceConfigBuildMachineType
+                    .fromJson(json['buildMachineType'] as String)
+                : null,
+            buildQueue: json['buildQueue'] != null
+                ? UpdateProjectResponseDefaultResourceConfigBuildQueue.fromJson(
+                    json['buildQueue'] as Map<String, dynamic>)
+                : null,
+            elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
+                ? UpdateProjectResponseDefaultResourceConfigElasticConcurrencyEnabled
+                    .fromJson(json['elasticConcurrencyEnabled'] as bool)
+                : null,
+            enableFunctionsBeta: json['enableFunctionsBeta'] != null
+                ? UpdateProjectResponseDefaultResourceConfigEnableFunctionsBeta
+                    .fromJson(json['enableFunctionsBeta'] as bool)
+                : null,
+            fluid: json['fluid'] != null
+                ? UpdateProjectResponseDefaultResourceConfigFluid.fromJson(
+                    json['fluid'] as bool)
+                : null,
+            functionDefaultMemoryType: json['functionDefaultMemoryType'] != null
+                ? UpdateProjectResponseDefaultResourceConfigFunctionDefaultMemoryType
+                    .fromJson(json['functionDefaultMemoryType'] as String)
+                : null,
+            functionDefaultRegions: sdkRequired<List<String>>(
+              (json['functionDefaultRegions'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'functionDefaultRegions',
+            ),
+            functionDefaultTimeout:
+                (json['functionDefaultTimeout'] as num?)?.toDouble(),
+            functionZeroConfigFailover: json['functionZeroConfigFailover'] !=
+                    null
+                ? UpdateProjectResponseDefaultResourceConfigFunctionZeroConfigFailover
+                    .fromJson(json['functionZeroConfigFailover'] as bool)
+                : null,
+            isNsnbDisabled: json['isNSNBDisabled'] != null
+                ? UpdateProjectResponseDefaultResourceConfigIsNSNBDisabled
+                    .fromJson(json['isNSNBDisabled'] as bool)
+                : null,
+            elasticBuildMachine: json['elasticBuildMachine'] != null
+                ? UpdateProjectResponseDefaultResourceConfigElasticBuildMachine
+                    .fromJson(
+                        json['elasticBuildMachine'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildMachineElasticLastUpdated case final value?) 'buildMachineElasticLastUpdated': value,
-    if (buildMachineElasticReason case final value?) 'buildMachineElasticReason': value.toJson(),
-    if (buildMachineElasticTransition case final value?) 'buildMachineElasticTransition': value.toJson(),
-    if (buildMachineSelection case final value?) 'buildMachineSelection': value.toJson(),
-    if (buildMachineType case final value?) 'buildMachineType': value.toJson(),
-    if (buildQueue case final value?) 'buildQueue': value.toJson(),
-    if (elasticConcurrencyEnabled case final value?) 'elasticConcurrencyEnabled': value.toJson(),
-    if (enableFunctionsBeta case final value?) 'enableFunctionsBeta': value.toJson(),
-    if (fluid case final value?) 'fluid': value.toJson(),
-    if (functionDefaultMemoryType case final value?) 'functionDefaultMemoryType': value.toJson(),
-    'functionDefaultRegions': functionDefaultRegions,
-    if (functionDefaultTimeout case final value?) 'functionDefaultTimeout': value,
-    if (functionZeroConfigFailover case final value?) 'functionZeroConfigFailover': value.toJson(),
-    if (isNsnbDisabled case final value?) 'isNSNBDisabled': value.toJson(),
-    if (elasticBuildMachine case final value?) 'elasticBuildMachine': value.toJson(),
-  };
+        if (buildMachineElasticLastUpdated case final value?)
+          'buildMachineElasticLastUpdated': value,
+        if (buildMachineElasticReason case final value?)
+          'buildMachineElasticReason': value.toJson(),
+        if (buildMachineElasticTransition case final value?)
+          'buildMachineElasticTransition': value.toJson(),
+        if (buildMachineSelection case final value?)
+          'buildMachineSelection': value.toJson(),
+        if (buildMachineType case final value?)
+          'buildMachineType': value.toJson(),
+        if (buildQueue case final value?) 'buildQueue': value.toJson(),
+        if (elasticConcurrencyEnabled case final value?)
+          'elasticConcurrencyEnabled': value.toJson(),
+        if (enableFunctionsBeta case final value?)
+          'enableFunctionsBeta': value.toJson(),
+        if (fluid case final value?) 'fluid': value.toJson(),
+        if (functionDefaultMemoryType case final value?)
+          'functionDefaultMemoryType': value.toJson(),
+        'functionDefaultRegions': functionDefaultRegions,
+        if (functionDefaultTimeout case final value?)
+          'functionDefaultTimeout': value,
+        if (functionZeroConfigFailover case final value?)
+          'functionZeroConfigFailover': value.toJson(),
+        if (isNsnbDisabled case final value?) 'isNSNBDisabled': value.toJson(),
+        if (elasticBuildMachine case final value?)
+          'elasticBuildMachine': value.toJson(),
+      };
 }
 
 /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of
@@ -283,12 +373,16 @@ class UpdateProjectResponseDeploymentExpiration implements SdkJsonModel {
   /// Minimum number of production deployments to keep for this project, even if they are over the production expiration
   /// limit.
   final double? deploymentsToKeep;
+
   /// Number of days to keep non-production deployments (mostly preview deployments) before soft deletion.
   final double? expirationDays;
+
   /// Number of days to keep canceled deployments before soft deletion.
   final double? expirationDaysCanceled;
+
   /// Number of days to keep errored deployments before soft deletion.
   final double? expirationDaysErrored;
+
   /// Number of days to keep production deployments before soft deletion.
   final double? expirationDaysProduction;
 
@@ -314,50 +408,76 @@ class UpdateProjectResponseDeploymentExpiration implements SdkJsonModel {
     Object? expirationDaysCanceled = sdkOmittedValue,
     Object? expirationDaysErrored = sdkOmittedValue,
     Object? expirationDaysProduction = sdkOmittedValue,
-  }) => UpdateProjectResponseDeploymentExpiration(
-    deploymentsToKeep: identical(
-      deploymentsToKeep,
-      sdkOmittedValue,
-    ) ? this.deploymentsToKeep : deploymentsToKeep as double?,
-    expirationDays: identical(expirationDays, sdkOmittedValue) ? this.expirationDays : expirationDays as double?,
-    expirationDaysCanceled: identical(
-      expirationDaysCanceled,
-      sdkOmittedValue,
-    ) ? this.expirationDaysCanceled : expirationDaysCanceled as double?,
-    expirationDaysErrored: identical(
-      expirationDaysErrored,
-      sdkOmittedValue,
-    ) ? this.expirationDaysErrored : expirationDaysErrored as double?,
-    expirationDaysProduction: identical(
-      expirationDaysProduction,
-      sdkOmittedValue,
-    ) ? this.expirationDaysProduction : expirationDaysProduction as double?,
-  );
+  }) =>
+      UpdateProjectResponseDeploymentExpiration(
+        deploymentsToKeep: identical(
+          deploymentsToKeep,
+          sdkOmittedValue,
+        )
+            ? this.deploymentsToKeep
+            : deploymentsToKeep as double?,
+        expirationDays: identical(expirationDays, sdkOmittedValue)
+            ? this.expirationDays
+            : expirationDays as double?,
+        expirationDaysCanceled: identical(
+          expirationDaysCanceled,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysCanceled
+            : expirationDaysCanceled as double?,
+        expirationDaysErrored: identical(
+          expirationDaysErrored,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysErrored
+            : expirationDaysErrored as double?,
+        expirationDaysProduction: identical(
+          expirationDaysProduction,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysProduction
+            : expirationDaysProduction as double?,
+      );
 
-  factory UpdateProjectResponseDeploymentExpiration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDeploymentExpiration(
-    deploymentsToKeep: (json['deploymentsToKeep'] as num?)?.toDouble(),
-    expirationDays: (json['expirationDays'] as num?)?.toDouble(),
-    expirationDaysCanceled: (json['expirationDaysCanceled'] as num?)?.toDouble(),
-    expirationDaysErrored: (json['expirationDaysErrored'] as num?)?.toDouble(),
-    expirationDaysProduction: (json['expirationDaysProduction'] as num?)?.toDouble(),
-  ), json);
+  factory UpdateProjectResponseDeploymentExpiration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDeploymentExpiration(
+            deploymentsToKeep: (json['deploymentsToKeep'] as num?)?.toDouble(),
+            expirationDays: (json['expirationDays'] as num?)?.toDouble(),
+            expirationDaysCanceled:
+                (json['expirationDaysCanceled'] as num?)?.toDouble(),
+            expirationDaysErrored:
+                (json['expirationDaysErrored'] as num?)?.toDouble(),
+            expirationDaysProduction:
+                (json['expirationDaysProduction'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentsToKeep case final value?) 'deploymentsToKeep': value,
-    if (expirationDays case final value?) 'expirationDays': value,
-    if (expirationDaysCanceled case final value?) 'expirationDaysCanceled': value,
-    if (expirationDaysErrored case final value?) 'expirationDaysErrored': value,
-    if (expirationDaysProduction case final value?) 'expirationDaysProduction': value,
-  };
+        if (deploymentsToKeep case final value?) 'deploymentsToKeep': value,
+        if (expirationDays case final value?) 'expirationDays': value,
+        if (expirationDaysCanceled case final value?)
+          'expirationDaysCanceled': value,
+        if (expirationDaysErrored case final value?)
+          'expirationDaysErrored': value,
+        if (expirationDaysProduction case final value?)
+          'expirationDaysProduction': value,
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
-class UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
-  final UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled;
-  final List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments;
-  final List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources;
+class UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem
+    implements SdkJsonModel {
+  final UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled
+      enabled;
+  final List<
+          UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+      sources;
 
   const UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem({
     required this.enabled,
@@ -367,66 +487,93 @@ class UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem implements SdkJ
 
   UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem Function({
     UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled,
-    List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments,
-    List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources,
+    List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+        environments,
+    List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
-  );
+  }) =>
+      UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
+      );
 
-  factory UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: sdkRequired<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
-      json['enabled'] != null
-        ? UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(e as String)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem(
+            enabled: sdkRequired<
+                UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
-class UpdateProjectResponseDeploymentPolicyGitSourcesItem implements SdkJsonModel {
+class UpdateProjectResponseDeploymentPolicyGitSourcesItem
+    implements SdkJsonModel {
   final UpdateProjectResponseDeploymentPolicyGitSourcesItemEnabled enabled;
-  final List<UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments;
-  final List<UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem> sources;
+  final List<
+          UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+      environments;
+  final List<UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem>
+      sources;
 
   const UpdateProjectResponseDeploymentPolicyGitSourcesItem({
     required this.enabled,
@@ -436,108 +583,152 @@ class UpdateProjectResponseDeploymentPolicyGitSourcesItem implements SdkJsonMode
 
   UpdateProjectResponseDeploymentPolicyGitSourcesItem Function({
     UpdateProjectResponseDeploymentPolicyGitSourcesItemEnabled enabled,
-    List<UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments,
-    List<UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem> sources,
+    List<UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+        environments,
+    List<UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   UpdateProjectResponseDeploymentPolicyGitSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => UpdateProjectResponseDeploymentPolicyGitSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UpdateProjectResponseDeploymentPolicyGitSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    ) ? this.environments : environments as List<UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem>,
-  );
+  }) =>
+      UpdateProjectResponseDeploymentPolicyGitSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UpdateProjectResponseDeploymentPolicyGitSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem>,
+      );
 
-  factory UpdateProjectResponseDeploymentPolicyGitSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDeploymentPolicyGitSourcesItem(
-    enabled: sdkRequired<UpdateProjectResponseDeploymentPolicyGitSourcesItemEnabled>(
-      json['enabled'] != null
-        ? UpdateProjectResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(e)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory UpdateProjectResponseDeploymentPolicyGitSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDeploymentPolicyGitSourcesItem(
+            enabled: sdkRequired<
+                UpdateProjectResponseDeploymentPolicyGitSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? UpdateProjectResponseDeploymentPolicyGitSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem
+                          .fromJson(e))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Project shape. `null` on a rule list clears the project's override for that rule type (fall back to team for every
 /// env); omitting is equivalent. Setting `deploymentPolicy` itself to `null` clears every override at once. Kept
 /// structurally distinct from {@link TeamDeploymentPolicy} so the two storage locations don't share a type by accident.
 class UpdateProjectResponseDeploymentPolicy implements SdkJsonModel {
-  final List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources;
+  final List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem>?
+      deploymentSources;
   final List<UpdateProjectResponseDeploymentPolicyGitSourcesItem>? gitSources;
 
-  const UpdateProjectResponseDeploymentPolicy({this.deploymentSources, this.gitSources});
+  const UpdateProjectResponseDeploymentPolicy(
+      {this.deploymentSources, this.gitSources});
 
   UpdateProjectResponseDeploymentPolicy Function({
-    List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources,
+    List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem>?
+        deploymentSources,
     List<UpdateProjectResponseDeploymentPolicyGitSourcesItem>? gitSources,
   }) get copyWith => _copyWith;
 
   UpdateProjectResponseDeploymentPolicy _copyWith({
     Object? deploymentSources = sdkOmittedValue,
     Object? gitSources = sdkOmittedValue,
-  }) => UpdateProjectResponseDeploymentPolicy(
-    deploymentSources: identical(
-      deploymentSources,
-      sdkOmittedValue,
-    ) ? this.deploymentSources : deploymentSources as List<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem>?,
-    gitSources: identical(
-      gitSources,
-      sdkOmittedValue,
-    ) ? this.gitSources : gitSources as List<UpdateProjectResponseDeploymentPolicyGitSourcesItem>?,
-  );
+  }) =>
+      UpdateProjectResponseDeploymentPolicy(
+        deploymentSources: identical(
+          deploymentSources,
+          sdkOmittedValue,
+        )
+            ? this.deploymentSources
+            : deploymentSources as List<
+                UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem>?,
+        gitSources: identical(
+          gitSources,
+          sdkOmittedValue,
+        )
+            ? this.gitSources
+            : gitSources
+                as List<UpdateProjectResponseDeploymentPolicyGitSourcesItem>?,
+      );
 
-  factory UpdateProjectResponseDeploymentPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDeploymentPolicy(
-    deploymentSources: (json['deploymentSources'] as List?)?.map(
-      (e) => UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    gitSources: (json['gitSources'] as List?)?.map(
-      (e) => UpdateProjectResponseDeploymentPolicyGitSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory UpdateProjectResponseDeploymentPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDeploymentPolicy(
+            deploymentSources: (json['deploymentSources'] as List?)
+                ?.map((e) =>
+                    UpdateProjectResponseDeploymentPolicyDeploymentSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            gitSources: (json['gitSources'] as List?)
+                ?.map((e) => UpdateProjectResponseDeploymentPolicyGitSourcesItem
+                    .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentSources case final value?) 'deploymentSources': value.map((item) => item.toJson()).toList(),
-    if (gitSources case final value?) 'gitSources': value.map((item) => item.toJson()).toList(),
-  };
+        if (deploymentSources case final value?)
+          'deploymentSources': value.map((item) => item.toJson()).toList(),
+        if (gitSources case final value?)
+          'gitSources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UpdateProjectResponseDismissedToastsItem implements SdkJsonModel {
   final UpdateProjectResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
+
   /// Typed representation of the `UpdateProjectResponseDismissedToastsItemValue` API schema.
   final UpdateProjectResponseDismissedToastsItemValue? value;
 
@@ -560,29 +751,46 @@ class UpdateProjectResponseDismissedToastsItem implements SdkJsonModel {
     Object? dismissedAt = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateProjectResponseDismissedToastsItem(
-    action: identical(action, sdkOmittedValue) ? this.action : action as UpdateProjectResponseDismissedToastsItemAction,
-    dismissedAt: identical(dismissedAt, sdkOmittedValue) ? this.dismissedAt : dismissedAt as double,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as UpdateProjectResponseDismissedToastsItemValue?,
-  );
+  }) =>
+      UpdateProjectResponseDismissedToastsItem(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as UpdateProjectResponseDismissedToastsItemAction,
+        dismissedAt: identical(dismissedAt, sdkOmittedValue)
+            ? this.dismissedAt
+            : dismissedAt as double,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as UpdateProjectResponseDismissedToastsItemValue?,
+      );
 
-  factory UpdateProjectResponseDismissedToastsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseDismissedToastsItem(
-    action: sdkRequired<UpdateProjectResponseDismissedToastsItemAction>(
-      json['action'] != null ? UpdateProjectResponseDismissedToastsItemAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    dismissedAt: sdkRequired<double>((json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'] != null ? UpdateProjectResponseDismissedToastsItemValue.fromJson(json['value']) : null,
-  ), json);
+  factory UpdateProjectResponseDismissedToastsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseDismissedToastsItem(
+            action: sdkRequired<UpdateProjectResponseDismissedToastsItemAction>(
+              json['action'] != null
+                  ? UpdateProjectResponseDismissedToastsItemAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            dismissedAt: sdkRequired<double>(
+                (json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'] != null
+                ? UpdateProjectResponseDismissedToastsItemValue.fromJson(
+                    json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'dismissedAt': dismissedAt,
-    'key': key,
-    'value': value?.toJson(),
-  };
+        'action': action.toJson(),
+        'dismissedAt': dismissedAt,
+        'key': key,
+        'value': value?.toJson(),
+      };
 }

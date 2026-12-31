@@ -7,13 +7,18 @@ part of 'sandboxes_create.dart';
 sealed class CreateSandboxesV3BodySnapshotExpiration extends SdkUnion {
   const CreateSandboxesV3BodySnapshotExpiration();
   factory CreateSandboxesV3BodySnapshotExpiration.fromJson(Object? json) {
-    if (json is num) { return CreateSandboxesV3BodySnapshotExpirationInt(json.toInt()); }
-    throw FormatException("No variant matched for CreateSandboxesV3BodySnapshotExpiration");
+    if (json is num) {
+      return CreateSandboxesV3BodySnapshotExpirationInt(json.toInt());
+    }
+    throw FormatException(
+        "No variant matched for CreateSandboxesV3BodySnapshotExpiration");
   }
 }
 
-final class CreateSandboxesV3BodySnapshotExpirationInt extends CreateSandboxesV3BodySnapshotExpiration {
+final class CreateSandboxesV3BodySnapshotExpirationInt
+    extends CreateSandboxesV3BodySnapshotExpiration {
   final int value;
   const CreateSandboxesV3BodySnapshotExpirationInt(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

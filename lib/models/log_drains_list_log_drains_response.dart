@@ -29,36 +29,46 @@ class ListLogDrainsResponseItemProjectsMetadataItem implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? latestDeployment = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => ListLogDrainsResponseItemProjectsMetadataItem(
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as ListLogDrainsResponseItemProjectsMetadataItemFramework?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    latestDeployment: identical(
-      latestDeployment,
-      sdkOmittedValue,
-    ) ? this.latestDeployment : latestDeployment as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      ListLogDrainsResponseItemProjectsMetadataItem(
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework
+                as ListLogDrainsResponseItemProjectsMetadataItemFramework?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        latestDeployment: identical(
+          latestDeployment,
+          sdkOmittedValue,
+        )
+            ? this.latestDeployment
+            : latestDeployment as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory ListLogDrainsResponseItemProjectsMetadataItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseItemProjectsMetadataItem(
-    framework: json['framework'] != null
-      ? ListLogDrainsResponseItemProjectsMetadataItemFramework.fromJson(json['framework'] as String)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    latestDeployment: json['latestDeployment'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory ListLogDrainsResponseItemProjectsMetadataItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseItemProjectsMetadataItem(
+            framework: json['framework'] != null
+                ? ListLogDrainsResponseItemProjectsMetadataItemFramework
+                    .fromJson(json['framework'] as String)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            latestDeployment: json['latestDeployment'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (framework case final value?) 'framework': value.toJson(),
-    'id': id,
-    if (latestDeployment case final value?) 'latestDeployment': value,
-    'name': name,
-  };
+        if (framework case final value?) 'framework': value.toJson(),
+        'id': id,
+        if (latestDeployment case final value?) 'latestDeployment': value,
+        'name': name,
+      };
 }
 
 class ListLogDrainsResponseItem implements SdkJsonModel {
@@ -98,47 +108,72 @@ class ListLogDrainsResponseItem implements SdkJsonModel {
     Object? integrationIcon = sdkOmittedValue,
     Object? integrationWebsite = sdkOmittedValue,
     Object? projectsMetadata = sdkOmittedValue,
-  }) => ListLogDrainsResponseItem(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    createdFrom: identical(createdFrom, sdkOmittedValue) ? this.createdFrom : createdFrom as String,
-    integrationConfigurationUri: identical(
-      integrationConfigurationUri,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationUri : integrationConfigurationUri as String?,
-    integrationIcon: identical(integrationIcon, sdkOmittedValue) ? this.integrationIcon : integrationIcon as String?,
-    integrationWebsite: identical(
-      integrationWebsite,
-      sdkOmittedValue,
-    ) ? this.integrationWebsite : integrationWebsite as String?,
-    projectsMetadata: identical(
-      projectsMetadata,
-      sdkOmittedValue,
-    ) ? this.projectsMetadata : projectsMetadata as List<ListLogDrainsResponseItemProjectsMetadataItem>?,
-  );
+  }) =>
+      ListLogDrainsResponseItem(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        createdFrom: identical(createdFrom, sdkOmittedValue)
+            ? this.createdFrom
+            : createdFrom as String,
+        integrationConfigurationUri: identical(
+          integrationConfigurationUri,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationUri
+            : integrationConfigurationUri as String?,
+        integrationIcon: identical(integrationIcon, sdkOmittedValue)
+            ? this.integrationIcon
+            : integrationIcon as String?,
+        integrationWebsite: identical(
+          integrationWebsite,
+          sdkOmittedValue,
+        )
+            ? this.integrationWebsite
+            : integrationWebsite as String?,
+        projectsMetadata: identical(
+          projectsMetadata,
+          sdkOmittedValue,
+        )
+            ? this.projectsMetadata
+            : projectsMetadata
+                as List<ListLogDrainsResponseItemProjectsMetadataItem>?,
+      );
 
-  factory ListLogDrainsResponseItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListLogDrainsResponseItem(
-    clientId: json['clientId'] as String?,
-    configurationId: json['configurationId'] as String?,
-    createdFrom: sdkRequired<String>(json['createdFrom'] as String?, 'createdFrom'),
-    integrationConfigurationUri: json['integrationConfigurationUri'] as String?,
-    integrationIcon: json['integrationIcon'] as String?,
-    integrationWebsite: json['integrationWebsite'] as String?,
-    projectsMetadata: (json['projectsMetadata'] as List?)?.map(
-      (e) => ListLogDrainsResponseItemProjectsMetadataItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory ListLogDrainsResponseItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseItem(
+            clientId: json['clientId'] as String?,
+            configurationId: json['configurationId'] as String?,
+            createdFrom: sdkRequired<String>(
+                json['createdFrom'] as String?, 'createdFrom'),
+            integrationConfigurationUri:
+                json['integrationConfigurationUri'] as String?,
+            integrationIcon: json['integrationIcon'] as String?,
+            integrationWebsite: json['integrationWebsite'] as String?,
+            projectsMetadata: (json['projectsMetadata'] as List?)
+                ?.map((e) =>
+                    ListLogDrainsResponseItemProjectsMetadataItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    if (configurationId case final value?) 'configurationId': value,
-    'createdFrom': createdFrom,
-    if (integrationConfigurationUri case final value?) 'integrationConfigurationUri': value,
-    if (integrationIcon case final value?) 'integrationIcon': value,
-    if (integrationWebsite case final value?) 'integrationWebsite': value,
-    if (projectsMetadata case final value?) 'projectsMetadata': value.map((item) => item.toJson()).toList(),
-  };
+        if (clientId case final value?) 'clientId': value,
+        if (configurationId case final value?) 'configurationId': value,
+        'createdFrom': createdFrom,
+        if (integrationConfigurationUri case final value?)
+          'integrationConfigurationUri': value,
+        if (integrationIcon case final value?) 'integrationIcon': value,
+        if (integrationWebsite case final value?) 'integrationWebsite': value,
+        if (projectsMetadata case final value?)
+          'projectsMetadata': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class ListLogDrainsResponseObject implements SdkJsonModel {
@@ -146,31 +181,44 @@ class ListLogDrainsResponseObject implements SdkJsonModel {
 
   const ListLogDrainsResponseObject({required this.drains});
 
-  ListLogDrainsResponseObject Function({ListLogDrainsResponseObjectDrains drains}) get copyWith => _copyWith;
+  ListLogDrainsResponseObject Function(
+      {ListLogDrainsResponseObjectDrains drains}) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObject _copyWith({Object? drains = sdkOmittedValue}) => ListLogDrainsResponseObject(
-    drains: identical(drains, sdkOmittedValue) ? this.drains : drains as ListLogDrainsResponseObjectDrains,
-  );
+  ListLogDrainsResponseObject _copyWith({Object? drains = sdkOmittedValue}) =>
+      ListLogDrainsResponseObject(
+        drains: identical(drains, sdkOmittedValue)
+            ? this.drains
+            : drains as ListLogDrainsResponseObjectDrains,
+      );
 
-  factory ListLogDrainsResponseObject.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListLogDrainsResponseObject(
-    drains: sdkRequired<ListLogDrainsResponseObjectDrains>(
-      json['drains'] != null ? ListLogDrainsResponseObjectDrains.fromJson(json['drains']) : null,
-      'drains',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObject.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObject(
+            drains: sdkRequired<ListLogDrainsResponseObjectDrains>(
+              json['drains'] != null
+                  ? ListLogDrainsResponseObjectDrains.fromJson(json['drains'])
+                  : null,
+              'drains',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'drains': drains.toJson(),
-  };
+        'drains': drains.toJson(),
+      };
 }
 
 sealed class ListLogDrainsResponse extends SdkUnion {
   const ListLogDrainsResponse();
   factory ListLogDrainsResponse.fromJson(Object? json) {
-    if (json is List) { return ListLogDrainsResponseList(json.map((item) => item as Map<String, dynamic>).toList()); }
+    if (json is List) {
+      return ListLogDrainsResponseList(
+          json.map((item) => item as Map<String, dynamic>).toList());
+    }
     try {
-      return ListLogDrainsResponseObjectModel(ListLogDrainsResponseObject.fromJson(json as Map<String, dynamic>));
+      return ListLogDrainsResponseObjectModel(
+          ListLogDrainsResponseObject.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for ListLogDrainsResponse");
   }
@@ -179,11 +227,13 @@ sealed class ListLogDrainsResponse extends SdkUnion {
 final class ListLogDrainsResponseList extends ListLogDrainsResponse {
   final List<Map<String, dynamic>> value;
   const ListLogDrainsResponseList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class ListLogDrainsResponseObjectModel extends ListLogDrainsResponse {
   final ListLogDrainsResponseObject value;
   const ListLogDrainsResponseObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

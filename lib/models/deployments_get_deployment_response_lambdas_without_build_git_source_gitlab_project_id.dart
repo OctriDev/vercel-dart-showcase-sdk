@@ -4,25 +4,38 @@
 part of 'deployments_get_deployment_response.dart';
 
 // deployments_get_deployment_response domain models
-sealed class GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId extends SdkUnion {
+sealed class GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId
+    extends SdkUnion {
   const GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId();
-  factory GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId.fromJson(Object? json) {
-    if (json is String) { return GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdString(json); }
-    if (json is num) { return GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId");
+  factory GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdString(
+          json);
+    }
+    if (json is num) {
+      return GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId");
   }
 }
 
 final class GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdString
-  extends GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId {
+    extends GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId {
   final String value;
-  const GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdDouble
-  extends GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId {
+    extends GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectId {
   final double value;
-  const GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdDouble(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasWithoutBuildGitSourceGitlabProjectIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

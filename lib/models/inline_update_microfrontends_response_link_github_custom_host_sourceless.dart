@@ -5,42 +5,54 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless._(this.value);
+  const UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless._(value);
+  factory UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless._(false);
-  static const true_ = UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless && other.value == value;
+      other is UpdateMicrofrontendsResponseLinkGithubCustomHostSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseLinkGithubCustomHostType {
   githubCustomHost;
 
-  static UpdateMicrofrontendsResponseLinkGithubCustomHostType fromJson(String value) {
+  static UpdateMicrofrontendsResponseLinkGithubCustomHostType fromJson(
+      String value) {
     switch (value) {
-      case 'github-custom-host': return UpdateMicrofrontendsResponseLinkGithubCustomHostType.githubCustomHost;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseLinkGithubCustomHostType: $value');
+      case 'github-custom-host':
+        return UpdateMicrofrontendsResponseLinkGithubCustomHostType
+            .githubCustomHost;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseLinkGithubCustomHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseLinkGithubCustomHostType.githubCustomHost: return 'github-custom-host';
+      case UpdateMicrofrontendsResponseLinkGithubCustomHostType
+            .githubCustomHost:
+        return 'github-custom-host';
     }
   }
 
@@ -49,26 +61,30 @@ enum UpdateMicrofrontendsResponseLinkGithubCustomHostType {
 }
 
 final class UpdateMicrofrontendsResponseLinkGitlabSourceless {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseLinkGitlabSourceless._(this.value);
 
-  factory UpdateMicrofrontendsResponseLinkGitlabSourceless.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLinkGitlabSourceless._(value);
+  factory UpdateMicrofrontendsResponseLinkGitlabSourceless.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseLinkGitlabSourceless._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseLinkGitlabSourceless._(false);
+  static const false_ =
+      UpdateMicrofrontendsResponseLinkGitlabSourceless._(false);
   static const true_ = UpdateMicrofrontendsResponseLinkGitlabSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseLinkGitlabSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseLinkGitlabSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseLinkGitlabType {
@@ -76,14 +92,18 @@ enum UpdateMicrofrontendsResponseLinkGitlabType {
 
   static UpdateMicrofrontendsResponseLinkGitlabType fromJson(String value) {
     switch (value) {
-      case 'gitlab': return UpdateMicrofrontendsResponseLinkGitlabType.gitlab;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseLinkGitlabType: $value');
+      case 'gitlab':
+        return UpdateMicrofrontendsResponseLinkGitlabType.gitlab;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseLinkGitlabType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseLinkGitlabType.gitlab: return 'gitlab';
+      case UpdateMicrofrontendsResponseLinkGitlabType.gitlab:
+        return 'gitlab';
     }
   }
 
@@ -92,27 +112,31 @@ enum UpdateMicrofrontendsResponseLinkGitlabType {
 }
 
 final class UpdateMicrofrontendsResponseLinkBitbucketSourceless {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseLinkBitbucketSourceless._(this.value);
 
-  factory UpdateMicrofrontendsResponseLinkBitbucketSourceless.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLinkBitbucketSourceless._(value);
+  factory UpdateMicrofrontendsResponseLinkBitbucketSourceless.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseLinkBitbucketSourceless._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseLinkBitbucketSourceless._(false);
-  static const true_ = UpdateMicrofrontendsResponseLinkBitbucketSourceless._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseLinkBitbucketSourceless._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseLinkBitbucketSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseLinkBitbucketSourceless && other.value == value;
+      other is UpdateMicrofrontendsResponseLinkBitbucketSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseLinkBitbucketType {
@@ -120,14 +144,18 @@ enum UpdateMicrofrontendsResponseLinkBitbucketType {
 
   static UpdateMicrofrontendsResponseLinkBitbucketType fromJson(String value) {
     switch (value) {
-      case 'bitbucket': return UpdateMicrofrontendsResponseLinkBitbucketType.bitbucket;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseLinkBitbucketType: $value');
+      case 'bitbucket':
+        return UpdateMicrofrontendsResponseLinkBitbucketType.bitbucket;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseLinkBitbucketType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseLinkBitbucketType.bitbucket: return 'bitbucket';
+      case UpdateMicrofrontendsResponseLinkBitbucketType.bitbucket:
+        return 'bitbucket';
     }
   }
 
@@ -136,26 +164,30 @@ enum UpdateMicrofrontendsResponseLinkBitbucketType {
 }
 
 final class UpdateMicrofrontendsResponseLinkVercelSourceless {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseLinkVercelSourceless._(this.value);
 
-  factory UpdateMicrofrontendsResponseLinkVercelSourceless.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLinkVercelSourceless._(value);
+  factory UpdateMicrofrontendsResponseLinkVercelSourceless.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseLinkVercelSourceless._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseLinkVercelSourceless._(false);
+  static const false_ =
+      UpdateMicrofrontendsResponseLinkVercelSourceless._(false);
   static const true_ = UpdateMicrofrontendsResponseLinkVercelSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseLinkVercelSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseLinkVercelSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseLinkVercelType {
@@ -163,14 +195,18 @@ enum UpdateMicrofrontendsResponseLinkVercelType {
 
   static UpdateMicrofrontendsResponseLinkVercelType fromJson(String value) {
     switch (value) {
-      case 'vercel': return UpdateMicrofrontendsResponseLinkVercelType.vercel;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseLinkVercelType: $value');
+      case 'vercel':
+        return UpdateMicrofrontendsResponseLinkVercelType.vercel;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseLinkVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseLinkVercelType.vercel: return 'vercel';
+      case UpdateMicrofrontendsResponseLinkVercelType.vercel:
+        return 'vercel';
     }
   }
 
@@ -179,26 +215,28 @@ enum UpdateMicrofrontendsResponseLinkVercelType {
 }
 
 final class UpdateMicrofrontendsResponseLinkV0Sourceless {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseLinkV0Sourceless._(this.value);
 
   factory UpdateMicrofrontendsResponseLinkV0Sourceless.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLinkV0Sourceless._(value);
+      UpdateMicrofrontendsResponseLinkV0Sourceless._(value);
 
   static const false_ = UpdateMicrofrontendsResponseLinkV0Sourceless._(false);
   static const true_ = UpdateMicrofrontendsResponseLinkV0Sourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseLinkV0Sourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseLinkV0Sourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseLinkV0Type {
@@ -206,14 +244,18 @@ enum UpdateMicrofrontendsResponseLinkV0Type {
 
   static UpdateMicrofrontendsResponseLinkV0Type fromJson(String value) {
     switch (value) {
-      case 'v0': return UpdateMicrofrontendsResponseLinkV0Type.v0;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseLinkV0Type: $value');
+      case 'v0':
+        return UpdateMicrofrontendsResponseLinkV0Type.v0;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseLinkV0Type: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseLinkV0Type.v0: return 'v0';
+      case UpdateMicrofrontendsResponseLinkV0Type.v0:
+        return 'v0';
     }
   }
 
@@ -222,42 +264,51 @@ enum UpdateMicrofrontendsResponseLinkV0Type {
 }
 
 final class UpdateMicrofrontendsResponseLinkCursorOriginSourceless {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseLinkCursorOriginSourceless._(this.value);
 
-  factory UpdateMicrofrontendsResponseLinkCursorOriginSourceless.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseLinkCursorOriginSourceless._(value);
+  factory UpdateMicrofrontendsResponseLinkCursorOriginSourceless.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseLinkCursorOriginSourceless._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseLinkCursorOriginSourceless._(false);
-  static const true_ = UpdateMicrofrontendsResponseLinkCursorOriginSourceless._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseLinkCursorOriginSourceless._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseLinkCursorOriginSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseLinkCursorOriginSourceless && other.value == value;
+      other is UpdateMicrofrontendsResponseLinkCursorOriginSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateMicrofrontendsResponseLinkCursorOriginType {
   cursorOrigin;
 
-  static UpdateMicrofrontendsResponseLinkCursorOriginType fromJson(String value) {
+  static UpdateMicrofrontendsResponseLinkCursorOriginType fromJson(
+      String value) {
     switch (value) {
-      case 'cursor-origin': return UpdateMicrofrontendsResponseLinkCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown UpdateMicrofrontendsResponseLinkCursorOriginType: $value');
+      case 'cursor-origin':
+        return UpdateMicrofrontendsResponseLinkCursorOriginType.cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateMicrofrontendsResponseLinkCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateMicrofrontendsResponseLinkCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case UpdateMicrofrontendsResponseLinkCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 
@@ -267,24 +318,30 @@ enum UpdateMicrofrontendsResponseLinkCursorOriginType {
 
 /// Whether microfrontends are enabled for this project.
 final class UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled._(this.value);
+  const UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled._(value);
+  factory UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled._(
+          value);
 
-  static const true_ = UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled._(true);
+  static const true_ =
+      UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseMicrofrontendsWithIsDefaultAppEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

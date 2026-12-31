@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult {
   cached;
 
-  static ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult fromJson(String value) {
+  static ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult
+      fromJson(String value) {
     switch (value) {
-      case 'cached': return ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult.cached;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult: $value'
-      );
+      case 'cached':
+        return ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult
+            .cached;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult.cached: return 'cached';
+      case ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult
+            .cached:
+        return 'cached';
     }
   }
 
@@ -29,18 +34,23 @@ enum ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionCachedResult {
 enum ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult {
   failed;
 
-  static ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult fromJson(String value) {
+  static ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult
+      fromJson(String value) {
     switch (value) {
-      case 'failed': return ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult.failed;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult: $value'
-      );
+      case 'failed':
+        return ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult
+            .failed;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult.failed: return 'failed';
+      case ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult
+            .failed:
+        return 'failed';
     }
   }
 
@@ -51,18 +61,23 @@ enum ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionFailedResult {
 enum ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult {
   skipped;
 
-  static ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult fromJson(String value) {
+  static ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult
+      fromJson(String value) {
     switch (value) {
-      case 'skipped': return ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult.skipped;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult: $value'
-      );
+      case 'skipped':
+        return ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult
+            .skipped;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult.skipped: return 'skipped';
+      case ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult
+            .skipped:
+        return 'skipped';
     }
   }
 
@@ -72,46 +87,52 @@ enum ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult {
 
 /// Optional enumerated value serialized in the `category` wire field.
 final class MarketplaceFlagCategory {
-
   final String value;
 
   const MarketplaceFlagCategory._(this.value);
 
-  factory MarketplaceFlagCategory.fromJson(String value) => MarketplaceFlagCategory._(value);
+  factory MarketplaceFlagCategory.fromJson(String value) =>
+      MarketplaceFlagCategory._(value);
 
   static const experiment = MarketplaceFlagCategory._('experiment');
   static const flag = MarketplaceFlagCategory._('flag');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is MarketplaceFlagCategory && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is MarketplaceFlagCategory && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `state` wire field.
 final class MarketplaceFlagState {
-
   final String value;
 
   const MarketplaceFlagState._(this.value);
 
-  factory MarketplaceFlagState.fromJson(String value) => MarketplaceFlagState._(value);
+  factory MarketplaceFlagState.fromJson(String value) =>
+      MarketplaceFlagState._(value);
 
   static const active = MarketplaceFlagState._('active');
   static const archived = MarketplaceFlagState._('archived');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is MarketplaceFlagState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is MarketplaceFlagState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `typeName` wire field.
@@ -120,14 +141,17 @@ enum MarketplaceFlagTypeName {
 
   static MarketplaceFlagTypeName fromJson(String value) {
     switch (value) {
-      case 'marketplaceFlag': return MarketplaceFlagTypeName.marketplaceflag;
-      default: throw ArgumentError('Unknown MarketplaceFlagTypeName: $value');
+      case 'marketplaceFlag':
+        return MarketplaceFlagTypeName.marketplaceflag;
+      default:
+        throw ArgumentError('Unknown MarketplaceFlagTypeName: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case MarketplaceFlagTypeName.marketplaceflag: return 'marketplaceFlag';
+      case MarketplaceFlagTypeName.marketplaceflag:
+        return 'marketplaceFlag';
     }
   }
 
@@ -137,34 +161,37 @@ enum MarketplaceFlagTypeName {
 
 /// CPU architecture of the sandbox. This value does not change.
 final class NamedSandboxArchitecture {
-
   final String value;
 
   const NamedSandboxArchitecture._(this.value);
 
-  factory NamedSandboxArchitecture.fromJson(String value) => NamedSandboxArchitecture._(value);
+  factory NamedSandboxArchitecture.fromJson(String value) =>
+      NamedSandboxArchitecture._(value);
 
   static const amd64 = NamedSandboxArchitecture._('amd64');
   static const arm64 = NamedSandboxArchitecture._('arm64');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NamedSandboxArchitecture && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NamedSandboxArchitecture && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The regions the sandbox fails over to. Empty when it does not fail over.
 final class NamedSandboxFailoverRegionsItem {
-
   final String value;
 
   const NamedSandboxFailoverRegionsItem._(this.value);
 
-  factory NamedSandboxFailoverRegionsItem.fromJson(String value) => NamedSandboxFailoverRegionsItem._(value);
+  factory NamedSandboxFailoverRegionsItem.fromJson(String value) =>
+      NamedSandboxFailoverRegionsItem._(value);
 
   static const arn1 = NamedSandboxFailoverRegionsItem._('arn1');
   static const bom1 = NamedSandboxFailoverRegionsItem._('bom1');
@@ -188,45 +215,50 @@ final class NamedSandboxFailoverRegionsItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NamedSandboxFailoverRegionsItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NamedSandboxFailoverRegionsItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to immediately delete evicted snapshots.
 final class NamedSandboxKeepLastSnapshotsDeleteEvicted {
-
   final bool value;
 
   const NamedSandboxKeepLastSnapshotsDeleteEvicted._(this.value);
 
   factory NamedSandboxKeepLastSnapshotsDeleteEvicted.fromJson(bool value) =>
-    NamedSandboxKeepLastSnapshotsDeleteEvicted._(value);
+      NamedSandboxKeepLastSnapshotsDeleteEvicted._(value);
 
   static const false_ = NamedSandboxKeepLastSnapshotsDeleteEvicted._(false);
   static const true_ = NamedSandboxKeepLastSnapshotsDeleteEvicted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is NamedSandboxKeepLastSnapshotsDeleteEvicted && other.value == value;
+  bool operator ==(Object other) =>
+      other is NamedSandboxKeepLastSnapshotsDeleteEvicted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class NamedSandboxMountsValueMode {
-
   final String value;
 
   const NamedSandboxMountsValueMode._(this.value);
 
-  factory NamedSandboxMountsValueMode.fromJson(String value) => NamedSandboxMountsValueMode._(value);
+  factory NamedSandboxMountsValueMode.fromJson(String value) =>
+      NamedSandboxMountsValueMode._(value);
 
   static const readOnly = NamedSandboxMountsValueMode._('read-only');
   static const readWrite = NamedSandboxMountsValueMode._('read-write');
@@ -234,22 +266,25 @@ final class NamedSandboxMountsValueMode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NamedSandboxMountsValueMode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NamedSandboxMountsValueMode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `mode` wire field.
 final class NamedSandboxNetworkPolicyMode {
-
   final String value;
 
   const NamedSandboxNetworkPolicyMode._(this.value);
 
-  factory NamedSandboxNetworkPolicyMode.fromJson(String value) => NamedSandboxNetworkPolicyMode._(value);
+  factory NamedSandboxNetworkPolicyMode.fromJson(String value) =>
+      NamedSandboxNetworkPolicyMode._(value);
 
   static const allowAll = NamedSandboxNetworkPolicyMode._('allow-all');
   static const custom = NamedSandboxNetworkPolicyMode._('custom');
@@ -259,32 +294,38 @@ final class NamedSandboxNetworkPolicyMode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NamedSandboxNetworkPolicyMode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NamedSandboxNetworkPolicyMode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the sandbox persists its state across restarts via automatic snapshots.
 final class NamedSandboxPersistent {
-
   final bool value;
 
   const NamedSandboxPersistent._(this.value);
 
-  factory NamedSandboxPersistent.fromJson(bool value) => NamedSandboxPersistent._(value);
+  factory NamedSandboxPersistent.fromJson(bool value) =>
+      NamedSandboxPersistent._(value);
 
   static const false_ = NamedSandboxPersistent._(false);
   static const true_ = NamedSandboxPersistent._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NamedSandboxPersistent && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NamedSandboxPersistent && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

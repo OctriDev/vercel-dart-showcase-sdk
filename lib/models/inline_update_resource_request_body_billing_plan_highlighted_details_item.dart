@@ -4,11 +4,13 @@
 part of 'inline.dart';
 
 // Inline operation models
-class UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem implements SdkJsonModel {
+class UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem
+    implements SdkJsonModel {
   final String label;
   final String? value;
 
-  const UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem({required this.label, this.value});
+  const UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem(
+      {required this.label, this.value});
 
   UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem Function({
     String label,
@@ -18,22 +20,27 @@ class UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem implements SdkJ
   UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: json['value'] as String?,
-  ), json);
+  factory UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    if (value case final value?) 'value': value,
-  };
+        'label': label,
+        if (value case final value?) 'value': value,
+      };
 }
 
 class UpdateResourceRequestBodyBillingPlan implements SdkJsonModel {
@@ -44,7 +51,8 @@ class UpdateResourceRequestBodyBillingPlan implements SdkJsonModel {
   final bool? paymentMethodRequired;
   final String? cost;
   final List<UpdateResourceRequestBodyBillingPlanDetailsItem>? details;
-  final List<UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem>? highlightedDetails;
+  final List<UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem>?
+      highlightedDetails;
   final String? effectiveDate;
   final Map<String, dynamic> additionalProperties;
 
@@ -58,8 +66,7 @@ class UpdateResourceRequestBodyBillingPlan implements SdkJsonModel {
     this.details,
     this.highlightedDetails,
     this.effectiveDate,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   UpdateResourceRequestBodyBillingPlan Function({
@@ -70,7 +77,8 @@ class UpdateResourceRequestBodyBillingPlan implements SdkJsonModel {
     bool? paymentMethodRequired,
     String? cost,
     List<UpdateResourceRequestBodyBillingPlanDetailsItem>? details,
-    List<UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem>? highlightedDetails,
+    List<UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem>?
+        highlightedDetails,
     String? effectiveDate,
   }) get copyWith => _copyWith;
 
@@ -84,86 +92,113 @@ class UpdateResourceRequestBodyBillingPlan implements SdkJsonModel {
     Object? details = sdkOmittedValue,
     Object? highlightedDetails = sdkOmittedValue,
     Object? effectiveDate = sdkOmittedValue,
-  }) => UpdateResourceRequestBodyBillingPlan(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateResourceRequestBodyBillingPlanType,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    paymentMethodRequired: identical(
-      paymentMethodRequired,
-      sdkOmittedValue,
-    ) ? this.paymentMethodRequired : paymentMethodRequired as bool?,
-    cost: identical(cost, sdkOmittedValue) ? this.cost : cost as String?,
-    details: identical(
-      details,
-      sdkOmittedValue,
-    ) ? this.details : details as List<UpdateResourceRequestBodyBillingPlanDetailsItem>?,
-    highlightedDetails: identical(
-      highlightedDetails,
-      sdkOmittedValue,
-    )
-      ? this.highlightedDetails
-      : highlightedDetails as List<UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem>?,
-    effectiveDate: identical(effectiveDate, sdkOmittedValue) ? this.effectiveDate : effectiveDate as String?,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      UpdateResourceRequestBodyBillingPlan(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateResourceRequestBodyBillingPlanType,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        paymentMethodRequired: identical(
+          paymentMethodRequired,
+          sdkOmittedValue,
+        )
+            ? this.paymentMethodRequired
+            : paymentMethodRequired as bool?,
+        cost: identical(cost, sdkOmittedValue) ? this.cost : cost as String?,
+        details: identical(
+          details,
+          sdkOmittedValue,
+        )
+            ? this.details
+            : details as List<UpdateResourceRequestBodyBillingPlanDetailsItem>?,
+        highlightedDetails: identical(
+          highlightedDetails,
+          sdkOmittedValue,
+        )
+            ? this.highlightedDetails
+            : highlightedDetails as List<
+                UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem>?,
+        effectiveDate: identical(effectiveDate, sdkOmittedValue)
+            ? this.effectiveDate
+            : effectiveDate as String?,
+        additionalProperties: additionalProperties,
+      );
 
-  factory UpdateResourceRequestBodyBillingPlan.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceRequestBodyBillingPlan(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    type: sdkRequired<UpdateResourceRequestBodyBillingPlanType>(
-      json['type'] != null ? UpdateResourceRequestBodyBillingPlanType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    description: json['description'] as String?,
-    paymentMethodRequired: json['paymentMethodRequired'] as bool?,
-    cost: json['cost'] as String?,
-    details: (json['details'] as List?)?.map(
-      (e) => UpdateResourceRequestBodyBillingPlanDetailsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    highlightedDetails: (json['highlightedDetails'] as List?)?.map(
-      (e) => UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    effectiveDate: json['effectiveDate'] as String?,
-    additionalProperties: Map.of(json)..removeWhere(
-      (key, _) => const <String>{
-        'id',
-        'type',
-        'name',
-        'description',
-        'paymentMethodRequired',
-        'cost',
-        'details',
-        'highlightedDetails',
-        'effectiveDate',
-      }.contains(key)
-    ),
-  ), json);
+  factory UpdateResourceRequestBodyBillingPlan.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceRequestBodyBillingPlan(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            type: sdkRequired<UpdateResourceRequestBodyBillingPlanType>(
+              json['type'] != null
+                  ? UpdateResourceRequestBodyBillingPlanType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            description: json['description'] as String?,
+            paymentMethodRequired: json['paymentMethodRequired'] as bool?,
+            cost: json['cost'] as String?,
+            details: (json['details'] as List?)
+                ?.map((e) =>
+                    UpdateResourceRequestBodyBillingPlanDetailsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            highlightedDetails: (json['highlightedDetails'] as List?)
+                ?.map((e) =>
+                    UpdateResourceRequestBodyBillingPlanHighlightedDetailsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            effectiveDate: json['effectiveDate'] as String?,
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{
+                    'id',
+                    'type',
+                    'name',
+                    'description',
+                    'paymentMethodRequired',
+                    'cost',
+                    'details',
+                    'highlightedDetails',
+                    'effectiveDate',
+                  }.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'id': id,
-    'type': type.toJson(),
-    'name': name,
-    if (description case final value?) 'description': value,
-    if (paymentMethodRequired case final value?) 'paymentMethodRequired': value,
-    if (cost case final value?) 'cost': value,
-    if (details case final value?) 'details': value.map((item) => item.toJson()).toList(),
-    if (highlightedDetails case final value?) 'highlightedDetails': value.map((item) => item.toJson()).toList(),
-    if (effectiveDate case final value?) 'effectiveDate': value,
-  };
+        ...additionalProperties,
+        'id': id,
+        'type': type.toJson(),
+        'name': name,
+        if (description case final value?) 'description': value,
+        if (paymentMethodRequired case final value?)
+          'paymentMethodRequired': value,
+        if (cost case final value?) 'cost': value,
+        if (details case final value?)
+          'details': value.map((item) => item.toJson()).toList(),
+        if (highlightedDetails case final value?)
+          'highlightedDetails': value.map((item) => item.toJson()).toList(),
+        if (effectiveDate case final value?) 'effectiveDate': value,
+      };
 }
 
-class UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen implements SdkJsonModel {
+class UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen
+    implements SdkJsonModel {
   /// Applies only when the token is minted for one of these roles.
   final List<String>? role;
+
   /// Applies only when the token is minted for one of these environments: `production`, `preview`, `development`, or a
   /// custom environment slug. A custom environment also matches `preview`.
   final List<String>? environment;
 
-  const UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen({this.role, this.environment});
+  const UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen(
+      {this.role, this.environment});
 
   UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen Function({
     List<String>? role,
@@ -173,85 +208,119 @@ class UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen implements SdkJson
   UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen _copyWith({
     Object? role = sdkOmittedValue,
     Object? environment = sdkOmittedValue,
-  }) => UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen(
-    role: identical(role, sdkOmittedValue) ? this.role : role as List<String>?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as List<String>?,
-  );
+  }) =>
+      UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen(
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as List<String>?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as List<String>?,
+      );
 
-  factory UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen(
-    role: (json['role'] as List?)?.map((e) => e as String).toList(),
-    environment: (json['environment'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen(
+            role: (json['role'] as List?)?.map((e) => e as String).toList(),
+            environment: (json['environment'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (role case final value?) 'role': value,
-    if (environment case final value?) 'environment': value,
-  };
+        if (role case final value?) 'role': value,
+        if (environment case final value?) 'environment': value,
+      };
 }
 
-class UpdateResourceRequestBodyCustomClaimsClaimRulesItem implements SdkJsonModel {
+class UpdateResourceRequestBodyCustomClaimsClaimRulesItem
+    implements SdkJsonModel {
   final UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen? when;
+
   /// Claims to set (string, number, boolean, or array of strings), shallow-merged over earlier rules and over the
   /// default claims. `null` removes a claim. Reserved claims cannot be set; `aud` and `sub` can be overridden with a
   /// string but not removed.
-  final Map<String, UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue?> claims;
+  final Map<String, UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue?>
+      claims;
 
-  const UpdateResourceRequestBodyCustomClaimsClaimRulesItem({this.when, required this.claims});
+  const UpdateResourceRequestBodyCustomClaimsClaimRulesItem(
+      {this.when, required this.claims});
 
   UpdateResourceRequestBodyCustomClaimsClaimRulesItem Function({
     UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen? when,
-    Map<String, UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue?> claims,
+    Map<String, UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue?>
+        claims,
   }) get copyWith => _copyWith;
 
   UpdateResourceRequestBodyCustomClaimsClaimRulesItem _copyWith({
     Object? when = sdkOmittedValue,
     Object? claims = sdkOmittedValue,
-  }) => UpdateResourceRequestBodyCustomClaimsClaimRulesItem(
-    when: identical(
-      when,
-      sdkOmittedValue,
-    ) ? this.when : when as UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen?,
-    claims: identical(
-      claims,
-      sdkOmittedValue,
-    ) ? this.claims : claims as Map<String, UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue?>,
-  );
-
-  factory UpdateResourceRequestBodyCustomClaimsClaimRulesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceRequestBodyCustomClaimsClaimRulesItem(
-    when: json['when'] != null
-      ? UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen.fromJson(json['when'] as Map<String, dynamic>)
-      : null,
-    claims: sdkRequired<Map<String, UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue?>>(
-      json['claims'] == null ? null : Map<String, dynamic>.from(json['claims'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          value == null ? null : UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue.fromJson(value),
+  }) =>
+      UpdateResourceRequestBodyCustomClaimsClaimRulesItem(
+        when: identical(
+          when,
+          sdkOmittedValue,
         )
-      ),
-      'claims',
-    ),
-  ), json);
+            ? this.when
+            : when as UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen?,
+        claims: identical(
+          claims,
+          sdkOmittedValue,
+        )
+            ? this.claims
+            : claims as Map<String,
+                UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue?>,
+      );
+
+  factory UpdateResourceRequestBodyCustomClaimsClaimRulesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceRequestBodyCustomClaimsClaimRulesItem(
+            when: json['when'] != null
+                ? UpdateResourceRequestBodyCustomClaimsClaimRulesItemWhen
+                    .fromJson(json['when'] as Map<String, dynamic>)
+                : null,
+            claims: sdkRequired<
+                Map<String,
+                    UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue?>>(
+              json['claims'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['claims'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            value == null
+                                ? null
+                                : UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue
+                                    .fromJson(value),
+                          )),
+              'claims',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (when case final value?) 'when': value.toJson(),
-    'claims': claims.map((key, value) => MapEntry(key, value?.toJson())),
-  };
+        if (when case final value?) 'when': value.toJson(),
+        'claims': claims.map((key, value) => MapEntry(key, value?.toJson())),
+      };
 }
 
 /// Custom claims embedded in the resource tokens Vercel mints for this resource.
 class UpdateResourceRequestBodyCustomClaims implements SdkJsonModel {
   /// Roles a deployment may request when minting a token. The selected role becomes the `sub` claim.
   final List<String>? roles;
+
   /// Role used when the deployment does not request one. Required when `roles` is set.
   final String? defaultRole;
+
   /// Ordered rules resolved at mint time. Later rules win and shallow-merge over earlier ones.
   final List<UpdateResourceRequestBodyCustomClaimsClaimRulesItem>? claimRules;
 
-  const UpdateResourceRequestBodyCustomClaims({this.roles, this.defaultRole, this.claimRules});
+  const UpdateResourceRequestBodyCustomClaims(
+      {this.roles, this.defaultRole, this.claimRules});
 
   UpdateResourceRequestBodyCustomClaims Function({
     List<String>? roles,
@@ -263,30 +332,43 @@ class UpdateResourceRequestBodyCustomClaims implements SdkJsonModel {
     Object? roles = sdkOmittedValue,
     Object? defaultRole = sdkOmittedValue,
     Object? claimRules = sdkOmittedValue,
-  }) => UpdateResourceRequestBodyCustomClaims(
-    roles: identical(roles, sdkOmittedValue) ? this.roles : roles as List<String>?,
-    defaultRole: identical(defaultRole, sdkOmittedValue) ? this.defaultRole : defaultRole as String?,
-    claimRules: identical(
-      claimRules,
-      sdkOmittedValue,
-    ) ? this.claimRules : claimRules as List<UpdateResourceRequestBodyCustomClaimsClaimRulesItem>?,
-  );
+  }) =>
+      UpdateResourceRequestBodyCustomClaims(
+        roles: identical(roles, sdkOmittedValue)
+            ? this.roles
+            : roles as List<String>?,
+        defaultRole: identical(defaultRole, sdkOmittedValue)
+            ? this.defaultRole
+            : defaultRole as String?,
+        claimRules: identical(
+          claimRules,
+          sdkOmittedValue,
+        )
+            ? this.claimRules
+            : claimRules
+                as List<UpdateResourceRequestBodyCustomClaimsClaimRulesItem>?,
+      );
 
-  factory UpdateResourceRequestBodyCustomClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceRequestBodyCustomClaims(
-    roles: (json['roles'] as List?)?.map((e) => e as String).toList(),
-    defaultRole: json['defaultRole'] as String?,
-    claimRules: (json['claimRules'] as List?)?.map(
-      (e) => UpdateResourceRequestBodyCustomClaimsClaimRulesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory UpdateResourceRequestBodyCustomClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceRequestBodyCustomClaims(
+            roles: (json['roles'] as List?)?.map((e) => e as String).toList(),
+            defaultRole: json['defaultRole'] as String?,
+            claimRules: (json['claimRules'] as List?)
+                ?.map((e) => UpdateResourceRequestBodyCustomClaimsClaimRulesItem
+                    .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (roles case final value?) 'roles': value,
-    if (defaultRole case final value?) 'defaultRole': value,
-    if (claimRules case final value?) 'claimRules': value.map((item) => item.toJson()).toList(),
-  };
+        if (roles case final value?) 'roles': value,
+        if (defaultRole case final value?) 'defaultRole': value,
+        if (claimRules case final value?)
+          'claimRules': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UpdateResourceRequestBody implements SdkJsonModel {
@@ -295,10 +377,12 @@ class UpdateResourceRequestBody implements SdkJsonModel {
   final UpdateResourceRequestBodyStatus? status;
   final Map<String, Object?>? metadata;
   final UpdateResourceRequestBodyBillingPlan? billingPlan;
+
   /// Typed representation of the `UpdateResourceRequestNotification` API schema.
   final UpdateResourceRequestNotification? notification;
   final Map<String, Object?>? extras;
   final UpdateResourceBodySecrets? secrets;
+
   /// Custom claims embedded in the resource tokens Vercel mints for this resource.
   final UpdateResourceRequestBodyCustomClaims? customClaims;
 
@@ -336,66 +420,97 @@ class UpdateResourceRequestBody implements SdkJsonModel {
     Object? extras = sdkOmittedValue,
     Object? secrets = sdkOmittedValue,
     Object? customClaims = sdkOmittedValue,
-  }) => UpdateResourceRequestBody(
-    ownership: identical(
-      ownership,
-      sdkOmittedValue,
-    ) ? this.ownership : ownership as UpdateResourceRequestBodyOwnership?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as UpdateResourceRequestBodyStatus?,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, Object?>?,
-    billingPlan: identical(
-      billingPlan,
-      sdkOmittedValue,
-    ) ? this.billingPlan : billingPlan as UpdateResourceRequestBodyBillingPlan?,
-    notification: identical(
-      notification,
-      sdkOmittedValue,
-    ) ? this.notification : notification as UpdateResourceRequestNotification?,
-    extras: identical(extras, sdkOmittedValue) ? this.extras : extras as Map<String, Object?>?,
-    secrets: identical(secrets, sdkOmittedValue) ? this.secrets : secrets as UpdateResourceBodySecrets?,
-    customClaims: identical(
-      customClaims,
-      sdkOmittedValue,
-    ) ? this.customClaims : customClaims as UpdateResourceRequestBodyCustomClaims?,
-  );
+  }) =>
+      UpdateResourceRequestBody(
+        ownership: identical(
+          ownership,
+          sdkOmittedValue,
+        )
+            ? this.ownership
+            : ownership as UpdateResourceRequestBodyOwnership?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as UpdateResourceRequestBodyStatus?,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as Map<String, Object?>?,
+        billingPlan: identical(
+          billingPlan,
+          sdkOmittedValue,
+        )
+            ? this.billingPlan
+            : billingPlan as UpdateResourceRequestBodyBillingPlan?,
+        notification: identical(
+          notification,
+          sdkOmittedValue,
+        )
+            ? this.notification
+            : notification as UpdateResourceRequestNotification?,
+        extras: identical(extras, sdkOmittedValue)
+            ? this.extras
+            : extras as Map<String, Object?>?,
+        secrets: identical(secrets, sdkOmittedValue)
+            ? this.secrets
+            : secrets as UpdateResourceBodySecrets?,
+        customClaims: identical(
+          customClaims,
+          sdkOmittedValue,
+        )
+            ? this.customClaims
+            : customClaims as UpdateResourceRequestBodyCustomClaims?,
+      );
 
-  factory UpdateResourceRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateResourceRequestBody(
-    ownership: json['ownership'] != null
-      ? UpdateResourceRequestBodyOwnership.fromJson(json['ownership'] as String)
-      : null,
-    name: json['name'] as String?,
-    status: json['status'] != null ? UpdateResourceRequestBodyStatus.fromJson(json['status'] as String) : null,
-    metadata: json['metadata'] == null
-      ? null
-      : Map<String, dynamic>.from(json['metadata'] as Map).map((key, value) => MapEntry(key, value)),
-    billingPlan: json['billingPlan'] != null ? UpdateResourceRequestBodyBillingPlan.fromJson(
-      json['billingPlan'] as Map<String, dynamic>
-    ) : null,
-    notification: json['notification'] != null
-      ? UpdateResourceRequestNotification.fromJson(json['notification'])
-      : null,
-    extras: json['extras'] == null
-      ? null
-      : Map<String, dynamic>.from(json['extras'] as Map).map((key, value) => MapEntry(key, value)),
-    secrets: json['secrets'] != null ? UpdateResourceBodySecrets.fromJson(json['secrets']) : null,
-    customClaims: json['customClaims'] != null ? UpdateResourceRequestBodyCustomClaims.fromJson(
-      json['customClaims'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateResourceRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceRequestBody(
+            ownership: json['ownership'] != null
+                ? UpdateResourceRequestBodyOwnership.fromJson(
+                    json['ownership'] as String)
+                : null,
+            name: json['name'] as String?,
+            status: json['status'] != null
+                ? UpdateResourceRequestBodyStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            billingPlan: json['billingPlan'] != null
+                ? UpdateResourceRequestBodyBillingPlan.fromJson(
+                    json['billingPlan'] as Map<String, dynamic>)
+                : null,
+            notification: json['notification'] != null
+                ? UpdateResourceRequestNotification.fromJson(
+                    json['notification'])
+                : null,
+            extras: json['extras'] == null
+                ? null
+                : Map<String, dynamic>.from(json['extras'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            secrets: json['secrets'] != null
+                ? UpdateResourceBodySecrets.fromJson(json['secrets'])
+                : null,
+            customClaims: json['customClaims'] != null
+                ? UpdateResourceRequestBodyCustomClaims.fromJson(
+                    json['customClaims'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ownership case final value?) 'ownership': value.toJson(),
-    if (name case final value?) 'name': value,
-    if (status case final value?) 'status': value.toJson(),
-    if (metadata case final value?) 'metadata': value,
-    if (billingPlan case final value?) 'billingPlan': value.toJson(),
-    if (notification case final value?) 'notification': value.toJson(),
-    if (extras case final value?) 'extras': value,
-    if (secrets case final value?) 'secrets': value.toJson(),
-    if (customClaims case final value?) 'customClaims': value.toJson(),
-  };
+        if (ownership case final value?) 'ownership': value.toJson(),
+        if (name case final value?) 'name': value,
+        if (status case final value?) 'status': value.toJson(),
+        if (metadata case final value?) 'metadata': value,
+        if (billingPlan case final value?) 'billingPlan': value.toJson(),
+        if (notification case final value?) 'notification': value.toJson(),
+        if (extras case final value?) 'extras': value,
+        if (secrets case final value?) 'secrets': value.toJson(),
+        if (customClaims case final value?) 'customClaims': value.toJson(),
+      };
 }
 
 class UpdateResourceResponse implements SdkJsonModel {
@@ -405,18 +520,22 @@ class UpdateResourceResponse implements SdkJsonModel {
 
   UpdateResourceResponse Function({String name}) get copyWith => _copyWith;
 
-  UpdateResourceResponse _copyWith({Object? name = sdkOmittedValue}) => UpdateResourceResponse(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  UpdateResourceResponse _copyWith({Object? name = sdkOmittedValue}) =>
+      UpdateResourceResponse(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UpdateResourceResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateResourceResponse(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UpdateResourceResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceResponse(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 /// Period for the billing cycle. The period end date cannot be older than 24 hours earlier than our current server's
@@ -425,27 +544,33 @@ class SubmitBillingDataRequestBodyPeriod implements SdkJsonModel {
   final String start;
   final String end;
 
-  const SubmitBillingDataRequestBodyPeriod({required this.start, required this.end});
+  const SubmitBillingDataRequestBodyPeriod(
+      {required this.start, required this.end});
 
-  SubmitBillingDataRequestBodyPeriod Function({String start, String end}) get copyWith => _copyWith;
+  SubmitBillingDataRequestBodyPeriod Function({String start, String end})
+      get copyWith => _copyWith;
 
   SubmitBillingDataRequestBodyPeriod _copyWith({
     Object? start = sdkOmittedValue,
     Object? end = sdkOmittedValue,
-  }) => SubmitBillingDataRequestBodyPeriod(
-    start: identical(start, sdkOmittedValue) ? this.start : start as String,
-    end: identical(end, sdkOmittedValue) ? this.end : end as String,
-  );
+  }) =>
+      SubmitBillingDataRequestBodyPeriod(
+        start: identical(start, sdkOmittedValue) ? this.start : start as String,
+        end: identical(end, sdkOmittedValue) ? this.end : end as String,
+      );
 
-  factory SubmitBillingDataRequestBodyPeriod.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SubmitBillingDataRequestBodyPeriod(
-    start: sdkRequired<String>(json['start'] as String?, 'start'),
-    end: sdkRequired<String>(json['end'] as String?, 'end'),
-  ), json);
+  factory SubmitBillingDataRequestBodyPeriod.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SubmitBillingDataRequestBodyPeriod(
+            start: sdkRequired<String>(json['start'] as String?, 'start'),
+            end: sdkRequired<String>(json['end'] as String?, 'end'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'start': start,
-    'end': end,
-  };
+        'start': start,
+        'end': end,
+      };
 }

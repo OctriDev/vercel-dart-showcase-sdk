@@ -5,15 +5,20 @@ part of 'user.dart';
 
 // user domain models
 /// Required object value serialized in the `factors[]` wire field.
-class UserEventPayloadWithChoiceFactorsFactorsObjectListItem implements SdkJsonModel {
+class UserEventPayloadWithChoiceFactorsFactorsObjectListItem
+    implements SdkJsonModel {
   /// Optional enumerated value serialized in the `legacy` wire field.
   final UserEventPayloadWithChoiceFactorsFactorsObjectListItemLegacy? legacy;
+
   /// Required enumerated value serialized in the `origin` wire field.
   final UserEventPayloadWithChoiceFactorsFactorsObjectListItemOrigin origin;
+
   /// Optional `string` value serialized in the `ssoType` wire field.
   final String? ssoType;
+
   /// Optional `string` value serialized in the `teamId` wire field.
   final String? teamId;
+
   /// Optional `string` value serialized in the `username` wire field.
   final String? username;
 
@@ -39,44 +44,63 @@ class UserEventPayloadWithChoiceFactorsFactorsObjectListItem implements SdkJsonM
     Object? ssoType = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceFactorsFactorsObjectListItem(
-    legacy: identical(
-      legacy,
-      sdkOmittedValue,
-    ) ? this.legacy : legacy as UserEventPayloadWithChoiceFactorsFactorsObjectListItemLegacy?,
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as UserEventPayloadWithChoiceFactorsFactorsObjectListItemOrigin,
-    ssoType: identical(ssoType, sdkOmittedValue) ? this.ssoType : ssoType as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithChoiceFactorsFactorsObjectListItem(
+        legacy: identical(
+          legacy,
+          sdkOmittedValue,
+        )
+            ? this.legacy
+            : legacy
+                as UserEventPayloadWithChoiceFactorsFactorsObjectListItemLegacy?,
+        origin: identical(
+          origin,
+          sdkOmittedValue,
+        )
+            ? this.origin
+            : origin
+                as UserEventPayloadWithChoiceFactorsFactorsObjectListItemOrigin,
+        ssoType: identical(ssoType, sdkOmittedValue)
+            ? this.ssoType
+            : ssoType as String?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithChoiceFactorsFactorsObjectListItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceFactorsFactorsObjectListItem(
-    legacy: json['legacy'] != null
-      ? UserEventPayloadWithChoiceFactorsFactorsObjectListItemLegacy.fromJson(json['legacy'] as bool)
-      : null,
-    origin: sdkRequired<UserEventPayloadWithChoiceFactorsFactorsObjectListItemOrigin>(
-      json['origin'] != null
-        ? UserEventPayloadWithChoiceFactorsFactorsObjectListItemOrigin.fromJson(json['origin'] as String)
-        : null,
-      'origin',
-    ),
-    ssoType: json['ssoType'] as String?,
-    teamId: json['teamId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithChoiceFactorsFactorsObjectListItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceFactorsFactorsObjectListItem(
+            legacy: json['legacy'] != null
+                ? UserEventPayloadWithChoiceFactorsFactorsObjectListItemLegacy
+                    .fromJson(json['legacy'] as bool)
+                : null,
+            origin: sdkRequired<
+                UserEventPayloadWithChoiceFactorsFactorsObjectListItemOrigin>(
+              json['origin'] != null
+                  ? UserEventPayloadWithChoiceFactorsFactorsObjectListItemOrigin
+                      .fromJson(json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            ssoType: json['ssoType'] as String?,
+            teamId: json['teamId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (legacy case final value?) 'legacy': value.toJson(),
-    'origin': origin.toJson(),
-    if (ssoType case final value?) 'ssoType': value,
-    if (teamId case final value?) 'teamId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (legacy case final value?) 'legacy': value.toJson(),
+        'origin': origin.toJson(),
+        if (ssoType case final value?) 'ssoType': value,
+        if (teamId case final value?) 'teamId': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
 sealed class UserEventPayloadWithChoiceFactorsFactors extends SdkUnion {
@@ -85,31 +109,38 @@ sealed class UserEventPayloadWithChoiceFactorsFactors extends SdkUnion {
     if (json is List) {
       try {
         return UserEventPayloadWithChoiceFactorsFactorsListMapStringdynamic(
-          json.map((item) => item as Map<String, dynamic>).toList()
-        );
+            json.map((item) => item as Map<String, dynamic>).toList());
       } catch (_) {}
     }
     if (json is List) {
       try {
         return UserEventPayloadWithChoiceFactorsFactorsListUserEventPayloadWithChoiceFactorsFactorsChoiceListItem(
-          json.map((item) => UserEventPayloadWithChoiceFactorsFactorsChoiceListItem.fromJson(item)).toList()
-        );
+            json
+                .map((item) =>
+                    UserEventPayloadWithChoiceFactorsFactorsChoiceListItem
+                        .fromJson(item))
+                .toList());
       } catch (_) {}
     }
-    throw FormatException("No variant matched for UserEventPayloadWithChoiceFactorsFactors");
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithChoiceFactorsFactors");
   }
 }
 
 final class UserEventPayloadWithChoiceFactorsFactorsListMapStringdynamic
-  extends UserEventPayloadWithChoiceFactorsFactors {
+    extends UserEventPayloadWithChoiceFactorsFactors {
   final List<Map<String, dynamic>> value;
-  const UserEventPayloadWithChoiceFactorsFactorsListMapStringdynamic(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithChoiceFactorsFactorsListMapStringdynamic(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UserEventPayloadWithChoiceFactorsFactorsListUserEventPayloadWithChoiceFactorsFactorsChoiceListItem
-  extends UserEventPayloadWithChoiceFactorsFactors {
+    extends UserEventPayloadWithChoiceFactorsFactors {
   final List<UserEventPayloadWithChoiceFactorsFactorsChoiceListItem> value;
-  const UserEventPayloadWithChoiceFactorsFactorsListUserEventPayloadWithChoiceFactorsFactorsChoiceListItem(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  const UserEventPayloadWithChoiceFactorsFactorsListUserEventPayloadWithChoiceFactorsFactorsChoiceListItem(
+      this.value);
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }

@@ -5,36 +5,48 @@ part of 'projects_delete.dart';
 
 // projects_delete domain models
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresPassword value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabase value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
-  final DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret value;
-  const DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
+  final DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret
+      value;
+  const DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
-  final DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString value;
-  const DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
+  final DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString
+      value;
+  const DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

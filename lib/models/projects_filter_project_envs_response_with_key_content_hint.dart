@@ -4,11 +4,13 @@
 part of 'projects_filter.dart';
 
 // projects_filter domain models
-class FilterProjectEnvsResponseWithKeyContentHintRedisUrl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintRedisUrl
+    implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintRedisUrlType type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintRedisUrl({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintRedisUrl(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintRedisUrl Function({
     String storeId,
@@ -18,37 +20,49 @@ class FilterProjectEnvsResponseWithKeyContentHintRedisUrl implements SdkJsonMode
   FilterProjectEnvsResponseWithKeyContentHintRedisUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintRedisUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintRedisUrlType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintRedisUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as FilterProjectEnvsResponseWithKeyContentHintRedisUrlType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintRedisUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintRedisUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintRedisUrlType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintRedisUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintRedisUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintRedisUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintRedisUrlType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintRedisUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl
+    implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrlType type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl Function({
     String storeId,
@@ -58,37 +72,50 @@ class FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl implements SdkJ
   FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrlType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrlType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrlType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrlType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintRedisRestApiUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken
+    implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintRedisRestApiTokenType type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken Function({
     String storeId,
@@ -98,80 +125,109 @@ class FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken implements Sd
   FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintRedisRestApiTokenType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintRedisRestApiTokenType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintRedisRestApiTokenType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintRedisRestApiTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintRedisRestApiToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintRedisRestApiTokenType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintRedisRestApiTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType type;
+  final FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType
+      type;
 
   const FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken Function({
+  FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType type,
+    FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken _copyWith({
+  FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType,
+          );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintRedisRestApiReadOnlyTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken
+    implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteTokenType type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken Function({
     String storeId,
@@ -181,37 +237,50 @@ class FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken implements S
   FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteTokenType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteTokenType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteTokenType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteTokenType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintBlobReadWriteTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintBlobStoreId implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintBlobStoreId
+    implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintBlobStoreIdType type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintBlobStoreId({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintBlobStoreId(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintBlobStoreId Function({
     String storeId,
@@ -221,37 +290,51 @@ class FilterProjectEnvsResponseWithKeyContentHintBlobStoreId implements SdkJsonM
   FilterProjectEnvsResponseWithKeyContentHintBlobStoreId _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintBlobStoreId(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintBlobStoreIdType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintBlobStoreId(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintBlobStoreIdType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintBlobStoreId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintBlobStoreId(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintBlobStoreIdType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintBlobStoreIdType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintBlobStoreId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintBlobStoreId(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintBlobStoreIdType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintBlobStoreIdType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKeyType type;
+  final FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKeyType
+      type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey Function({
     String storeId,
@@ -261,37 +344,50 @@ class FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey implements
   FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKeyType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKeyType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKeyType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKey(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKeyType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintBlobWebhookPublicKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintPostgresUrl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintPostgresUrl
+    implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintPostgresUrlType type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintPostgresUrl({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintPostgresUrl(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintPostgresUrl Function({
     String storeId,
@@ -301,37 +397,51 @@ class FilterProjectEnvsResponseWithKeyContentHintPostgresUrl implements SdkJsonM
   FilterProjectEnvsResponseWithKeyContentHintPostgresUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintPostgresUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintPostgresUrlType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintPostgresUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintPostgresUrlType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintPostgresUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintPostgresUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintPostgresUrlType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintPostgresUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintPostgresUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintPostgresUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintPostgresUrlType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintPostgresUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPoolingType type;
+  final FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPoolingType
+      type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling Function({
     String storeId,
@@ -341,37 +451,50 @@ class FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling implement
   FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPoolingType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPoolingType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPoolingType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPoolingType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPooling(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPoolingType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNonPoolingType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl
+    implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrlType type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl Function({
     String storeId,
@@ -381,37 +504,50 @@ class FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl implements Sd
   FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrlType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrlType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrlType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrlType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintPostgresPrismaUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithKeyContentHintPostgresUser implements SdkJsonModel {
+class FilterProjectEnvsResponseWithKeyContentHintPostgresUser
+    implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintPostgresUserType type;
 
-  const FilterProjectEnvsResponseWithKeyContentHintPostgresUser({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithKeyContentHintPostgresUser(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithKeyContentHintPostgresUser Function({
     String storeId,
@@ -421,28 +557,39 @@ class FilterProjectEnvsResponseWithKeyContentHintPostgresUser implements SdkJson
   FilterProjectEnvsResponseWithKeyContentHintPostgresUser _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithKeyContentHintPostgresUser(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithKeyContentHintPostgresUserType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithKeyContentHintPostgresUser(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithKeyContentHintPostgresUserType,
+      );
 
-  factory FilterProjectEnvsResponseWithKeyContentHintPostgresUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithKeyContentHintPostgresUser(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithKeyContentHintPostgresUserType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithKeyContentHintPostgresUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithKeyContentHintPostgresUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithKeyContentHintPostgresUser(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithKeyContentHintPostgresUserType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithKeyContentHintPostgresUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }

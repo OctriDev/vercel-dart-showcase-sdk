@@ -8,10 +8,12 @@ part of 'vcr.dart';
 class VcrRepositoryPermissionList implements SdkJsonModel {
   /// Cursor to fetch the next page of results, when more are available.
   final String? nextCursor;
+
   /// Required array value serialized in the `permissions` wire field.
   final List<VcrRepositoryPermission> permissions;
 
-  const VcrRepositoryPermissionList({this.nextCursor, required this.permissions});
+  const VcrRepositoryPermissionList(
+      {this.nextCursor, required this.permissions});
 
   VcrRepositoryPermissionList Function({
     String? nextCursor,
@@ -21,25 +23,36 @@ class VcrRepositoryPermissionList implements SdkJsonModel {
   VcrRepositoryPermissionList _copyWith({
     Object? nextCursor = sdkOmittedValue,
     Object? permissions = sdkOmittedValue,
-  }) => VcrRepositoryPermissionList(
-    nextCursor: identical(nextCursor, sdkOmittedValue) ? this.nextCursor : nextCursor as String?,
-    permissions: identical(
-      permissions,
-      sdkOmittedValue,
-    ) ? this.permissions : permissions as List<VcrRepositoryPermission>,
-  );
+  }) =>
+      VcrRepositoryPermissionList(
+        nextCursor: identical(nextCursor, sdkOmittedValue)
+            ? this.nextCursor
+            : nextCursor as String?,
+        permissions: identical(
+          permissions,
+          sdkOmittedValue,
+        )
+            ? this.permissions
+            : permissions as List<VcrRepositoryPermission>,
+      );
 
-  factory VcrRepositoryPermissionList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrRepositoryPermissionList(
-    nextCursor: json['nextCursor'] as String?,
-    permissions: sdkRequired<List<VcrRepositoryPermission>>(
-      (json['permissions'] as List?)?.map((e) => VcrRepositoryPermission.fromJson(e as Map<String, dynamic>)).toList(),
-      'permissions',
-    ),
-  ), json);
+  factory VcrRepositoryPermissionList.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VcrRepositoryPermissionList(
+            nextCursor: json['nextCursor'] as String?,
+            permissions: sdkRequired<List<VcrRepositoryPermission>>(
+              (json['permissions'] as List?)
+                  ?.map((e) => VcrRepositoryPermission.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'permissions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (nextCursor case final value?) 'nextCursor': value,
-    'permissions': permissions.map((item) => item.toJson()).toList(),
-  };
+        if (nextCursor case final value?) 'nextCursor': value,
+        'permissions': permissions.map((item) => item.toJson()).toList(),
+      };
 }

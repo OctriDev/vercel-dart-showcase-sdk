@@ -4,11 +4,13 @@
 part of 'projects_get.dart';
 
 // projects_get domain models
-class GetProjectsResponseTrustedIpsWithAddressesAddressesItem implements SdkJsonModel {
+class GetProjectsResponseTrustedIpsWithAddressesAddressesItem
+    implements SdkJsonModel {
   final String? note;
   final String value;
 
-  const GetProjectsResponseTrustedIpsWithAddressesAddressesItem({this.note, required this.value});
+  const GetProjectsResponseTrustedIpsWithAddressesAddressesItem(
+      {this.note, required this.value});
 
   GetProjectsResponseTrustedIpsWithAddressesAddressesItem Function({
     String? note,
@@ -18,22 +20,26 @@ class GetProjectsResponseTrustedIpsWithAddressesAddressesItem implements SdkJson
   GetProjectsResponseTrustedIpsWithAddressesAddressesItem _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetProjectsResponseTrustedIpsWithAddressesAddressesItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      GetProjectsResponseTrustedIpsWithAddressesAddressesItem(
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory GetProjectsResponseTrustedIpsWithAddressesAddressesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseTrustedIpsWithAddressesAddressesItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetProjectsResponseTrustedIpsWithAddressesAddressesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseTrustedIpsWithAddressesAddressesItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
 class GetProjectsResponseTrustedIpsWithAddresses implements SdkJsonModel {
@@ -57,83 +63,114 @@ class GetProjectsResponseTrustedIpsWithAddresses implements SdkJsonModel {
     Object? addresses = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
     Object? protectionMode = sdkOmittedValue,
-  }) => GetProjectsResponseTrustedIpsWithAddresses(
-    addresses: identical(
-      addresses,
-      sdkOmittedValue,
-    ) ? this.addresses : addresses as List<GetProjectsResponseTrustedIpsWithAddressesAddressesItem>,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as GetProjectsResponseTrustedIpsWithAddressesDeploymentType,
-    protectionMode: identical(
-      protectionMode,
-      sdkOmittedValue,
-    ) ? this.protectionMode : protectionMode as GetProjectsResponseTrustedIpsWithAddressesProtectionMode,
-  );
+  }) =>
+      GetProjectsResponseTrustedIpsWithAddresses(
+        addresses: identical(
+          addresses,
+          sdkOmittedValue,
+        )
+            ? this.addresses
+            : addresses as List<
+                GetProjectsResponseTrustedIpsWithAddressesAddressesItem>,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as GetProjectsResponseTrustedIpsWithAddressesDeploymentType,
+        protectionMode: identical(
+          protectionMode,
+          sdkOmittedValue,
+        )
+            ? this.protectionMode
+            : protectionMode
+                as GetProjectsResponseTrustedIpsWithAddressesProtectionMode,
+      );
 
-  factory GetProjectsResponseTrustedIpsWithAddresses.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseTrustedIpsWithAddresses(
-    addresses: sdkRequired<List<GetProjectsResponseTrustedIpsWithAddressesAddressesItem>>(
-      (json['addresses'] as List?)?.map(
-        (e) => GetProjectsResponseTrustedIpsWithAddressesAddressesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'addresses',
-    ),
-    deploymentType: sdkRequired<GetProjectsResponseTrustedIpsWithAddressesDeploymentType>(
-      json['deploymentType'] != null
-        ? GetProjectsResponseTrustedIpsWithAddressesDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-    protectionMode: sdkRequired<GetProjectsResponseTrustedIpsWithAddressesProtectionMode>(
-      json['protectionMode'] != null
-        ? GetProjectsResponseTrustedIpsWithAddressesProtectionMode.fromJson(json['protectionMode'] as String)
-        : null,
-      'protectionMode',
-    ),
-  ), json);
+  factory GetProjectsResponseTrustedIpsWithAddresses.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseTrustedIpsWithAddresses(
+            addresses: sdkRequired<
+                List<GetProjectsResponseTrustedIpsWithAddressesAddressesItem>>(
+              (json['addresses'] as List?)
+                  ?.map((e) =>
+                      GetProjectsResponseTrustedIpsWithAddressesAddressesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'addresses',
+            ),
+            deploymentType: sdkRequired<
+                GetProjectsResponseTrustedIpsWithAddressesDeploymentType>(
+              json['deploymentType'] != null
+                  ? GetProjectsResponseTrustedIpsWithAddressesDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+            protectionMode: sdkRequired<
+                GetProjectsResponseTrustedIpsWithAddressesProtectionMode>(
+              json['protectionMode'] != null
+                  ? GetProjectsResponseTrustedIpsWithAddressesProtectionMode
+                      .fromJson(json['protectionMode'] as String)
+                  : null,
+              'protectionMode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'addresses': addresses.map((item) => item.toJson()).toList(),
-    'deploymentType': deploymentType.toJson(),
-    'protectionMode': protectionMode.toJson(),
-  };
+        'addresses': addresses.map((item) => item.toJson()).toList(),
+        'deploymentType': deploymentType.toJson(),
+        'protectionMode': protectionMode.toJson(),
+      };
 }
 
-class GetProjectsResponseTrustedIpsWithOnlyDeploymentType implements SdkJsonModel {
-  final GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType deploymentType;
+class GetProjectsResponseTrustedIpsWithOnlyDeploymentType
+    implements SdkJsonModel {
+  final GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+      deploymentType;
 
-  const GetProjectsResponseTrustedIpsWithOnlyDeploymentType({required this.deploymentType});
+  const GetProjectsResponseTrustedIpsWithOnlyDeploymentType(
+      {required this.deploymentType});
 
-  GetProjectsResponseTrustedIpsWithOnlyDeploymentType Function({
-    GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  GetProjectsResponseTrustedIpsWithOnlyDeploymentType Function(
+      {GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  GetProjectsResponseTrustedIpsWithOnlyDeploymentType _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => GetProjectsResponseTrustedIpsWithOnlyDeploymentType(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType,
-  );
+  GetProjectsResponseTrustedIpsWithOnlyDeploymentType _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      GetProjectsResponseTrustedIpsWithOnlyDeploymentType(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType,
+      );
 
-  factory GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseTrustedIpsWithOnlyDeploymentType(
-    deploymentType: sdkRequired<GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType>(
-      json['deploymentType'] != null
-        ? GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseTrustedIpsWithOnlyDeploymentType(
+            deploymentType: sdkRequired<
+                GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType>(
+              json['deploymentType'] != null
+                  ? GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 sealed class GetProjectsResponseTrustedIps extends SdkUnion {
@@ -142,37 +179,46 @@ sealed class GetProjectsResponseTrustedIps extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = GetProjectsResponseTrustedIpsWithAddresses.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectsResponseTrustedIpsWithAddressesModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetProjectsResponseTrustedIpsWithAddressesModel(value);
+        }
       } catch (_) {}
       try {
-        final value = GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json);
+        final value =
+            GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel(value);
+          return GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetProjectsResponseTrustedIpsWithAddressesModel(
-        GetProjectsResponseTrustedIpsWithAddresses.fromJson(json as Map<String, dynamic>)
-      );
+          GetProjectsResponseTrustedIpsWithAddresses.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel(
-        GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json as Map<String, dynamic>)
-      );
+          GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetProjectsResponseTrustedIps");
+    throw FormatException(
+        "No variant matched for GetProjectsResponseTrustedIps");
   }
 }
 
-final class GetProjectsResponseTrustedIpsWithAddressesModel extends GetProjectsResponseTrustedIps {
+final class GetProjectsResponseTrustedIpsWithAddressesModel
+    extends GetProjectsResponseTrustedIps {
   final GetProjectsResponseTrustedIpsWithAddresses value;
   const GetProjectsResponseTrustedIpsWithAddressesModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel extends GetProjectsResponseTrustedIps {
+final class GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel
+    extends GetProjectsResponseTrustedIps {
   final GetProjectsResponseTrustedIpsWithOnlyDeploymentType value;
   const GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

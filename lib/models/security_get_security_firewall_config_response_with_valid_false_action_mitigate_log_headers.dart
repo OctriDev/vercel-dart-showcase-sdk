@@ -4,35 +4,40 @@
 part of 'security_get_security.dart';
 
 // security_get_security domain models
-sealed class GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders extends SdkUnion {
+sealed class GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders();
-  factory GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersPresetModel(
-        GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersPreset.fromJson(json as String)
-      );
+          GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders"
-    );
+        "No variant matched for GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders");
   }
 }
 
 final class GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersList
-  extends GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders {
+    extends GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders {
   final List<String> value;
-  const GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersPresetModel
-  extends GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders {
-  final GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersPreset value;
-  const GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders {
+  final GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersPreset
+      value;
+  const GetSecurityFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

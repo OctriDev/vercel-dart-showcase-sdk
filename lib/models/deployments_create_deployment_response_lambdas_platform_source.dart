@@ -11,23 +11,27 @@ class CreateDeploymentResponseLambdasPlatformSource implements SdkJsonModel {
 
   const CreateDeploymentResponseLambdasPlatformSource({required this.name});
 
-  CreateDeploymentResponseLambdasPlatformSource Function({String name}) get copyWith => _copyWith;
+  CreateDeploymentResponseLambdasPlatformSource Function({String name})
+      get copyWith => _copyWith;
 
   CreateDeploymentResponseLambdasPlatformSource _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => CreateDeploymentResponseLambdasPlatformSource(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      CreateDeploymentResponseLambdasPlatformSource(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory CreateDeploymentResponseLambdasPlatformSource.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasPlatformSource(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory CreateDeploymentResponseLambdasPlatformSource.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasPlatformSource(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 /// Metadata about the source platform that triggered the deployment. Allows us to map a deployment back to a platform
@@ -35,10 +39,13 @@ class CreateDeploymentResponseLambdasPlatformSource implements SdkJsonModel {
 class CreateDeploymentResponseLambdasPlatform implements SdkJsonModel {
   /// The user on the external platform who triggered the deployment.
   final CreateDeploymentResponseLambdasPlatformCreator creator;
+
   /// Arbitrary key-value metadata provided by the platform.
   final Map<String, String>? meta;
+
   /// Reference back to the entity on the platform that initiated the deployment.
   final CreateDeploymentResponseLambdasPlatformOrigin origin;
+
   /// The external platform that created the deployment (e.g. its display name).
   final CreateDeploymentResponseLambdasPlatformSource source;
 
@@ -61,48 +68,65 @@ class CreateDeploymentResponseLambdasPlatform implements SdkJsonModel {
     Object? meta = sdkOmittedValue,
     Object? origin = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasPlatform(
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as CreateDeploymentResponseLambdasPlatformCreator,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as CreateDeploymentResponseLambdasPlatformOrigin,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateDeploymentResponseLambdasPlatformSource,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasPlatform(
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator as CreateDeploymentResponseLambdasPlatformCreator,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as CreateDeploymentResponseLambdasPlatformOrigin,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateDeploymentResponseLambdasPlatformSource,
+      );
 
-  factory CreateDeploymentResponseLambdasPlatform.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasPlatform(
-    creator: sdkRequired<CreateDeploymentResponseLambdasPlatformCreator>(
-      json['creator'] != null
-        ? CreateDeploymentResponseLambdasPlatformCreator.fromJson(json['creator'] as Map<String, dynamic>)
-        : null,
-      'creator',
-    ),
-    meta: json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    origin: sdkRequired<CreateDeploymentResponseLambdasPlatformOrigin>(
-      json['origin'] != null
-        ? CreateDeploymentResponseLambdasPlatformOrigin.fromJson(json['origin'] as Map<String, dynamic>)
-        : null,
-      'origin',
-    ),
-    source: sdkRequired<CreateDeploymentResponseLambdasPlatformSource>(
-      json['source'] != null
-        ? CreateDeploymentResponseLambdasPlatformSource.fromJson(json['source'] as Map<String, dynamic>)
-        : null,
-      'source',
-    ),
-  ), json);
+  factory CreateDeploymentResponseLambdasPlatform.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasPlatform(
+            creator:
+                sdkRequired<CreateDeploymentResponseLambdasPlatformCreator>(
+              json['creator'] != null
+                  ? CreateDeploymentResponseLambdasPlatformCreator.fromJson(
+                      json['creator'] as Map<String, dynamic>)
+                  : null,
+              'creator',
+            ),
+            meta: json['meta'] == null
+                ? null
+                : Map<String, dynamic>.from(json['meta'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            origin: sdkRequired<CreateDeploymentResponseLambdasPlatformOrigin>(
+              json['origin'] != null
+                  ? CreateDeploymentResponseLambdasPlatformOrigin.fromJson(
+                      json['origin'] as Map<String, dynamic>)
+                  : null,
+              'origin',
+            ),
+            source: sdkRequired<CreateDeploymentResponseLambdasPlatformSource>(
+              json['source'] != null
+                  ? CreateDeploymentResponseLambdasPlatformSource.fromJson(
+                      json['source'] as Map<String, dynamic>)
+                  : null,
+              'source',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'creator': creator.toJson(),
-    if (meta case final value?) 'meta': value,
-    'origin': origin.toJson(),
-    'source': source.toJson(),
-  };
+        'creator': creator.toJson(),
+        if (meta case final value?) 'meta': value,
+        'origin': origin.toJson(),
+        'source': source.toJson(),
+      };
 }
 
 /// The public project information associated with the deployment.
@@ -111,7 +135,8 @@ class CreateDeploymentResponseLambdasProject implements SdkJsonModel {
   final String id;
   final String name;
 
-  const CreateDeploymentResponseLambdasProject({this.framework, required this.id, required this.name});
+  const CreateDeploymentResponseLambdasProject(
+      {this.framework, required this.id, required this.name});
 
   CreateDeploymentResponseLambdasProject Function({
     String? framework,
@@ -123,36 +148,45 @@ class CreateDeploymentResponseLambdasProject implements SdkJsonModel {
     Object? framework = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasProject(
-    framework: identical(framework, sdkOmittedValue) ? this.framework : framework as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasProject(
+        framework: identical(framework, sdkOmittedValue)
+            ? this.framework
+            : framework as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory CreateDeploymentResponseLambdasProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasProject(
-    framework: json['framework'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory CreateDeploymentResponseLambdasProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasProject(
+            framework: json['framework'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (framework case final value?) 'framework': value,
-    'id': id,
-    'name': name,
-  };
+        if (framework case final value?) 'framework': value,
+        'id': id,
+        'name': name,
+      };
 }
 
-class CreateDeploymentResponseLambdasProjectSettingsSpeedInsights implements SdkJsonModel {
+class CreateDeploymentResponseLambdasProjectSettingsSpeedInsights
+    implements SdkJsonModel {
   final double? canceledAt;
+
   /// When the first free (not Speed Insights Plus) production data point was observed, in ms. Set once by
   /// subscriber-analytics-events; projects that already had data before this field shipped get it backfilled on their
   /// next batch, so it reads "first free data point observed", not necessarily "first ever".
   final double? dataReceivedAt;
   final double? disabledAt;
   final double? enabledAt;
-  final CreateDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData? hasData;
+  final CreateDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData?
+      hasData;
   final String id;
   final double? paidAt;
 
@@ -184,49 +218,69 @@ class CreateDeploymentResponseLambdasProjectSettingsSpeedInsights implements Sdk
     Object? hasData = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? paidAt = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasProjectSettingsSpeedInsights(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    dataReceivedAt: identical(dataReceivedAt, sdkOmittedValue) ? this.dataReceivedAt : dataReceivedAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double?,
-    hasData: identical(
-      hasData,
-      sdkOmittedValue,
-    ) ? this.hasData : hasData as CreateDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasProjectSettingsSpeedInsights(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        dataReceivedAt: identical(dataReceivedAt, sdkOmittedValue)
+            ? this.dataReceivedAt
+            : dataReceivedAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double?,
+        hasData: identical(
+          hasData,
+          sdkOmittedValue,
+        )
+            ? this.hasData
+            : hasData
+                as CreateDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        paidAt: identical(paidAt, sdkOmittedValue)
+            ? this.paidAt
+            : paidAt as double?,
+      );
 
-  factory CreateDeploymentResponseLambdasProjectSettingsSpeedInsights.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasProjectSettingsSpeedInsights(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    dataReceivedAt: (json['dataReceivedAt'] as num?)?.toDouble(),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: (json['enabledAt'] as num?)?.toDouble(),
-    hasData: json['hasData'] != null
-      ? CreateDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData.fromJson(json['hasData'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-  ), json);
+  factory CreateDeploymentResponseLambdasProjectSettingsSpeedInsights.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasProjectSettingsSpeedInsights(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            dataReceivedAt: (json['dataReceivedAt'] as num?)?.toDouble(),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: (json['enabledAt'] as num?)?.toDouble(),
+            hasData: json['hasData'] != null
+                ? CreateDeploymentResponseLambdasProjectSettingsSpeedInsightsHasData
+                    .fromJson(json['hasData'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    if (dataReceivedAt case final value?) 'dataReceivedAt': value,
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (enabledAt case final value?) 'enabledAt': value,
-    if (hasData case final value?) 'hasData': value.toJson(),
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        if (dataReceivedAt case final value?) 'dataReceivedAt': value,
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (enabledAt case final value?) 'enabledAt': value,
+        if (hasData case final value?) 'hasData': value.toJson(),
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+      };
 }
 
-class CreateDeploymentResponseLambdasProjectSettingsWebAnalytics implements SdkJsonModel {
+class CreateDeploymentResponseLambdasProjectSettingsWebAnalytics
+    implements SdkJsonModel {
   final double? canceledAt;
   final double? disabledAt;
   final double? enabledAt;
-  final CreateDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData? hasData;
+  final CreateDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData?
+      hasData;
   final String id;
 
   const CreateDeploymentResponseLambdasProjectSettingsWebAnalytics({
@@ -251,36 +305,50 @@ class CreateDeploymentResponseLambdasProjectSettingsWebAnalytics implements SdkJ
     Object? enabledAt = sdkOmittedValue,
     Object? hasData = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasProjectSettingsWebAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double?,
-    hasData: identical(
-      hasData,
-      sdkOmittedValue,
-    ) ? this.hasData : hasData as CreateDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasProjectSettingsWebAnalytics(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double?,
+        hasData: identical(
+          hasData,
+          sdkOmittedValue,
+        )
+            ? this.hasData
+            : hasData
+                as CreateDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory CreateDeploymentResponseLambdasProjectSettingsWebAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasProjectSettingsWebAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: (json['enabledAt'] as num?)?.toDouble(),
-    hasData: json['hasData'] != null
-      ? CreateDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData.fromJson(json['hasData'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory CreateDeploymentResponseLambdasProjectSettingsWebAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasProjectSettingsWebAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: (json['enabledAt'] as num?)?.toDouble(),
+            hasData: json['hasData'] != null
+                ? CreateDeploymentResponseLambdasProjectSettingsWebAnalyticsHasData
+                    .fromJson(json['hasData'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (enabledAt case final value?) 'enabledAt': value,
-    if (hasData case final value?) 'hasData': value.toJson(),
-    'id': id,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (enabledAt case final value?) 'enabledAt': value,
+        if (hasData case final value?) 'hasData': value.toJson(),
+        'id': id,
+      };
 }
 
 class CreateDeploymentResponseLambdasProjectSettings implements SdkJsonModel {
@@ -291,8 +359,10 @@ class CreateDeploymentResponseLambdasProjectSettings implements SdkJsonModel {
   final String? installCommand;
   final CreateDeploymentResponseLambdasProjectSettingsNodeVersion? nodeVersion;
   final String? outputDirectory;
-  final CreateDeploymentResponseLambdasProjectSettingsSpeedInsights? speedInsights;
-  final CreateDeploymentResponseLambdasProjectSettingsWebAnalytics? webAnalytics;
+  final CreateDeploymentResponseLambdasProjectSettingsSpeedInsights?
+      speedInsights;
+  final CreateDeploymentResponseLambdasProjectSettingsWebAnalytics?
+      webAnalytics;
 
   const CreateDeploymentResponseLambdasProjectSettings({
     this.buildCommand,
@@ -328,86 +398,128 @@ class CreateDeploymentResponseLambdasProjectSettings implements SdkJsonModel {
     Object? outputDirectory = sdkOmittedValue,
     Object? speedInsights = sdkOmittedValue,
     Object? webAnalytics = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasProjectSettings(
-    buildCommand: identical(buildCommand, sdkOmittedValue) ? this.buildCommand : buildCommand as String?,
-    commandForIgnoringBuildStep: identical(
-      commandForIgnoringBuildStep,
-      sdkOmittedValue,
-    ) ? this.commandForIgnoringBuildStep : commandForIgnoringBuildStep as String?,
-    devCommand: identical(devCommand, sdkOmittedValue) ? this.devCommand : devCommand as String?,
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as CreateDeploymentResponseLambdasProjectSettingsFramework?,
-    installCommand: identical(installCommand, sdkOmittedValue) ? this.installCommand : installCommand as String?,
-    nodeVersion: identical(
-      nodeVersion,
-      sdkOmittedValue,
-    ) ? this.nodeVersion : nodeVersion as CreateDeploymentResponseLambdasProjectSettingsNodeVersion?,
-    outputDirectory: identical(outputDirectory, sdkOmittedValue) ? this.outputDirectory : outputDirectory as String?,
-    speedInsights: identical(
-      speedInsights,
-      sdkOmittedValue,
-    ) ? this.speedInsights : speedInsights as CreateDeploymentResponseLambdasProjectSettingsSpeedInsights?,
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as CreateDeploymentResponseLambdasProjectSettingsWebAnalytics?,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasProjectSettings(
+        buildCommand: identical(buildCommand, sdkOmittedValue)
+            ? this.buildCommand
+            : buildCommand as String?,
+        commandForIgnoringBuildStep: identical(
+          commandForIgnoringBuildStep,
+          sdkOmittedValue,
+        )
+            ? this.commandForIgnoringBuildStep
+            : commandForIgnoringBuildStep as String?,
+        devCommand: identical(devCommand, sdkOmittedValue)
+            ? this.devCommand
+            : devCommand as String?,
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework
+                as CreateDeploymentResponseLambdasProjectSettingsFramework?,
+        installCommand: identical(installCommand, sdkOmittedValue)
+            ? this.installCommand
+            : installCommand as String?,
+        nodeVersion: identical(
+          nodeVersion,
+          sdkOmittedValue,
+        )
+            ? this.nodeVersion
+            : nodeVersion
+                as CreateDeploymentResponseLambdasProjectSettingsNodeVersion?,
+        outputDirectory: identical(outputDirectory, sdkOmittedValue)
+            ? this.outputDirectory
+            : outputDirectory as String?,
+        speedInsights: identical(
+          speedInsights,
+          sdkOmittedValue,
+        )
+            ? this.speedInsights
+            : speedInsights
+                as CreateDeploymentResponseLambdasProjectSettingsSpeedInsights?,
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics
+                as CreateDeploymentResponseLambdasProjectSettingsWebAnalytics?,
+      );
 
-  factory CreateDeploymentResponseLambdasProjectSettings.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasProjectSettings(
-    buildCommand: json['buildCommand'] as String?,
-    commandForIgnoringBuildStep: json['commandForIgnoringBuildStep'] as String?,
-    devCommand: json['devCommand'] as String?,
-    framework: json['framework'] != null
-      ? CreateDeploymentResponseLambdasProjectSettingsFramework.fromJson(json['framework'] as String)
-      : null,
-    installCommand: json['installCommand'] as String?,
-    nodeVersion: json['nodeVersion'] != null
-      ? CreateDeploymentResponseLambdasProjectSettingsNodeVersion.fromJson(json['nodeVersion'] as String)
-      : null,
-    outputDirectory: json['outputDirectory'] as String?,
-    speedInsights: json['speedInsights'] != null ? CreateDeploymentResponseLambdasProjectSettingsSpeedInsights.fromJson(
-      json['speedInsights'] as Map<String, dynamic>
-    ) : null,
-    webAnalytics: json['webAnalytics'] != null ? CreateDeploymentResponseLambdasProjectSettingsWebAnalytics.fromJson(
-      json['webAnalytics'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory CreateDeploymentResponseLambdasProjectSettings.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasProjectSettings(
+            buildCommand: json['buildCommand'] as String?,
+            commandForIgnoringBuildStep:
+                json['commandForIgnoringBuildStep'] as String?,
+            devCommand: json['devCommand'] as String?,
+            framework: json['framework'] != null
+                ? CreateDeploymentResponseLambdasProjectSettingsFramework
+                    .fromJson(json['framework'] as String)
+                : null,
+            installCommand: json['installCommand'] as String?,
+            nodeVersion: json['nodeVersion'] != null
+                ? CreateDeploymentResponseLambdasProjectSettingsNodeVersion
+                    .fromJson(json['nodeVersion'] as String)
+                : null,
+            outputDirectory: json['outputDirectory'] as String?,
+            speedInsights: json['speedInsights'] != null
+                ? CreateDeploymentResponseLambdasProjectSettingsSpeedInsights
+                    .fromJson(json['speedInsights'] as Map<String, dynamic>)
+                : null,
+            webAnalytics: json['webAnalytics'] != null
+                ? CreateDeploymentResponseLambdasProjectSettingsWebAnalytics
+                    .fromJson(json['webAnalytics'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildCommand case final value?) 'buildCommand': value,
-    if (commandForIgnoringBuildStep case final value?) 'commandForIgnoringBuildStep': value,
-    if (devCommand case final value?) 'devCommand': value,
-    if (framework case final value?) 'framework': value.toJson(),
-    if (installCommand case final value?) 'installCommand': value,
-    if (nodeVersion case final value?) 'nodeVersion': value.toJson(),
-    if (outputDirectory case final value?) 'outputDirectory': value,
-    if (speedInsights case final value?) 'speedInsights': value.toJson(),
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        if (buildCommand case final value?) 'buildCommand': value,
+        if (commandForIgnoringBuildStep case final value?)
+          'commandForIgnoringBuildStep': value,
+        if (devCommand case final value?) 'devCommand': value,
+        if (framework case final value?) 'framework': value.toJson(),
+        if (installCommand case final value?) 'installCommand': value,
+        if (nodeVersion case final value?) 'nodeVersion': value.toJson(),
+        if (outputDirectory case final value?) 'outputDirectory': value,
+        if (speedInsights case final value?) 'speedInsights': value.toJson(),
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }
 
 /// Build machine configuration recorded for this deployment's build. See {@link DeploymentBuildMachine}. Distinct from
 /// the team/user `resourceConfig.buildMachine`, which only carries `default`.
-class CreateDeploymentResponseLambdasResourceConfigBuildMachine implements SdkJsonModel {
+class CreateDeploymentResponseLambdasResourceConfigBuildMachine
+    implements SdkJsonModel {
   /// Number of cores the build machine ran with. Set at dispatch time once the build lands on a hive.
   final double? cores;
+
   /// The build machine tier included with the customer's plan. For most customers this is standard; enhanced
   /// entitlements include enhanced, while `none` means every build is billed at its purchase type.
-  final CreateDeploymentResponseLambdasResourceConfigBuildMachineDefaultPurchaseType? defaultPurchaseType;
+  final CreateDeploymentResponseLambdasResourceConfigBuildMachineDefaultPurchaseType?
+      defaultPurchaseType;
+
   /// Whether the build ran on a fixed or elastic machine. Used to drive billing for the build.
-  final CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType? machineSelectionType;
+  final CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType?
+      machineSelectionType;
+
   /// Memory, in MiB, the build machine ran with. Set at dispatch time once the build lands on a hive.
   final double? memory;
+
   /// Machine type which was purchased/selected for this build. `basic` is the 2vCPU tier, recorded on the deployment so
   /// the build pipeline can detect a basic build without consulting the project.
-  final CreateDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType? purchaseType;
+  final CreateDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType?
+      purchaseType;
+
   /// The setting which selected the build machine when the deployment was created. Frozen here so later project or team
   /// changes do not rewrite its history.
-  final CreateDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource? selectionSource;
+  final CreateDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource?
+      selectionSource;
 
   const CreateDeploymentResponseLambdasResourceConfigBuildMachine({
     this.cores,
@@ -420,11 +532,15 @@ class CreateDeploymentResponseLambdasResourceConfigBuildMachine implements SdkJs
 
   CreateDeploymentResponseLambdasResourceConfigBuildMachine Function({
     double? cores,
-    CreateDeploymentResponseLambdasResourceConfigBuildMachineDefaultPurchaseType? defaultPurchaseType,
-    CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType? machineSelectionType,
+    CreateDeploymentResponseLambdasResourceConfigBuildMachineDefaultPurchaseType?
+        defaultPurchaseType,
+    CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType?
+        machineSelectionType,
     double? memory,
-    CreateDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType? purchaseType,
-    CreateDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource? selectionSource,
+    CreateDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType?
+        purchaseType,
+    CreateDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource?
+        selectionSource,
   }) get copyWith => _copyWith;
 
   CreateDeploymentResponseLambdasResourceConfigBuildMachine _copyWith({
@@ -434,58 +550,78 @@ class CreateDeploymentResponseLambdasResourceConfigBuildMachine implements SdkJs
     Object? memory = sdkOmittedValue,
     Object? purchaseType = sdkOmittedValue,
     Object? selectionSource = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasResourceConfigBuildMachine(
-    cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double?,
-    defaultPurchaseType: identical(
-      defaultPurchaseType,
-      sdkOmittedValue,
-    )
-      ? this.defaultPurchaseType
-      : defaultPurchaseType as CreateDeploymentResponseLambdasResourceConfigBuildMachineDefaultPurchaseType?,
-    machineSelectionType: identical(
-      machineSelectionType,
-      sdkOmittedValue,
-    )
-      ? this.machineSelectionType
-      : machineSelectionType as CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType?,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double?,
-    purchaseType: identical(
-      purchaseType,
-      sdkOmittedValue,
-    ) ? this.purchaseType : purchaseType as CreateDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType?,
-    selectionSource: identical(
-      selectionSource,
-      sdkOmittedValue,
-    )
-      ? this.selectionSource
-      : selectionSource as CreateDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource?,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasResourceConfigBuildMachine(
+        cores:
+            identical(cores, sdkOmittedValue) ? this.cores : cores as double?,
+        defaultPurchaseType: identical(
+          defaultPurchaseType,
+          sdkOmittedValue,
+        )
+            ? this.defaultPurchaseType
+            : defaultPurchaseType
+                as CreateDeploymentResponseLambdasResourceConfigBuildMachineDefaultPurchaseType?,
+        machineSelectionType: identical(
+          machineSelectionType,
+          sdkOmittedValue,
+        )
+            ? this.machineSelectionType
+            : machineSelectionType
+                as CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType?,
+        memory: identical(memory, sdkOmittedValue)
+            ? this.memory
+            : memory as double?,
+        purchaseType: identical(
+          purchaseType,
+          sdkOmittedValue,
+        )
+            ? this.purchaseType
+            : purchaseType
+                as CreateDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType?,
+        selectionSource: identical(
+          selectionSource,
+          sdkOmittedValue,
+        )
+            ? this.selectionSource
+            : selectionSource
+                as CreateDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource?,
+      );
 
-  factory CreateDeploymentResponseLambdasResourceConfigBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasResourceConfigBuildMachine(
-    cores: (json['cores'] as num?)?.toDouble(),
-    defaultPurchaseType: json['defaultPurchaseType'] != null
-      ? CreateDeploymentResponseLambdasResourceConfigBuildMachineDefaultPurchaseType.fromJson(json['defaultPurchaseType'] as String)
-      : null,
-    machineSelectionType: json['machineSelectionType'] != null
-      ? CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType.fromJson(json['machineSelectionType'] as String)
-      : null,
-    memory: (json['memory'] as num?)?.toDouble(),
-    purchaseType: json['purchaseType'] != null
-      ? CreateDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType.fromJson(json['purchaseType'] as String)
-      : null,
-    selectionSource: json['selectionSource'] != null
-      ? CreateDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource.fromJson(json['selectionSource'] as String)
-      : null,
-  ), json);
+  factory CreateDeploymentResponseLambdasResourceConfigBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasResourceConfigBuildMachine(
+            cores: (json['cores'] as num?)?.toDouble(),
+            defaultPurchaseType: json['defaultPurchaseType'] != null
+                ? CreateDeploymentResponseLambdasResourceConfigBuildMachineDefaultPurchaseType
+                    .fromJson(json['defaultPurchaseType'] as String)
+                : null,
+            machineSelectionType: json['machineSelectionType'] != null
+                ? CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType
+                    .fromJson(json['machineSelectionType'] as String)
+                : null,
+            memory: (json['memory'] as num?)?.toDouble(),
+            purchaseType: json['purchaseType'] != null
+                ? CreateDeploymentResponseLambdasResourceConfigBuildMachinePurchaseType
+                    .fromJson(json['purchaseType'] as String)
+                : null,
+            selectionSource: json['selectionSource'] != null
+                ? CreateDeploymentResponseLambdasResourceConfigBuildMachineSelectionSource
+                    .fromJson(json['selectionSource'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cores case final value?) 'cores': value,
-    if (defaultPurchaseType case final value?) 'defaultPurchaseType': value.toJson(),
-    if (machineSelectionType case final value?) 'machineSelectionType': value.toJson(),
-    if (memory case final value?) 'memory': value,
-    if (purchaseType case final value?) 'purchaseType': value.toJson(),
-    if (selectionSource case final value?) 'selectionSource': value.toJson(),
-  };
+        if (cores case final value?) 'cores': value,
+        if (defaultPurchaseType case final value?)
+          'defaultPurchaseType': value.toJson(),
+        if (machineSelectionType case final value?)
+          'machineSelectionType': value.toJson(),
+        if (memory case final value?) 'memory': value,
+        if (purchaseType case final value?) 'purchaseType': value.toJson(),
+        if (selectionSource case final value?)
+          'selectionSource': value.toJson(),
+      };
 }

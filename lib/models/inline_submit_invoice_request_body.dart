@@ -7,17 +7,22 @@ part of 'inline.dart';
 class SubmitInvoiceRequestBody implements SdkJsonModel {
   /// Partner-provided invoice identifier. If provided, it must be unique for this installation.
   final String? externalId;
+
   /// Invoice date. Must be within the period's start and end.
   final String invoiceDate;
+
   /// Additional memo for the invoice.
   final String? memo;
+
   /// Subscription period for this billing cycle.
   final SubmitInvoiceRequestBodyPeriod period;
   final List<SubmitInvoiceRequestBodyItemsItem> items;
   final List<SubmitInvoiceRequestBodyDiscountsItem>? discounts;
+
   /// Set this to `true` if this is the final invoice for the installation. Can only be set when the installation is
   /// pending deletion.
   final bool? final_;
+
   /// Test mode
   final SubmitInvoiceRequestBodyTest? test;
 
@@ -52,52 +57,79 @@ class SubmitInvoiceRequestBody implements SdkJsonModel {
     Object? discounts = sdkOmittedValue,
     Object? final_ = sdkOmittedValue,
     Object? test = sdkOmittedValue,
-  }) => SubmitInvoiceRequestBody(
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    invoiceDate: identical(invoiceDate, sdkOmittedValue) ? this.invoiceDate : invoiceDate as String,
-    memo: identical(memo, sdkOmittedValue) ? this.memo : memo as String?,
-    period: identical(period, sdkOmittedValue) ? this.period : period as SubmitInvoiceRequestBodyPeriod,
-    items: identical(items, sdkOmittedValue) ? this.items : items as List<SubmitInvoiceRequestBodyItemsItem>,
-    discounts: identical(
-      discounts,
-      sdkOmittedValue,
-    ) ? this.discounts : discounts as List<SubmitInvoiceRequestBodyDiscountsItem>?,
-    final_: identical(final_, sdkOmittedValue) ? this.final_ : final_ as bool?,
-    test: identical(test, sdkOmittedValue) ? this.test : test as SubmitInvoiceRequestBodyTest?,
-  );
+  }) =>
+      SubmitInvoiceRequestBody(
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        invoiceDate: identical(invoiceDate, sdkOmittedValue)
+            ? this.invoiceDate
+            : invoiceDate as String,
+        memo: identical(memo, sdkOmittedValue) ? this.memo : memo as String?,
+        period: identical(period, sdkOmittedValue)
+            ? this.period
+            : period as SubmitInvoiceRequestBodyPeriod,
+        items: identical(items, sdkOmittedValue)
+            ? this.items
+            : items as List<SubmitInvoiceRequestBodyItemsItem>,
+        discounts: identical(
+          discounts,
+          sdkOmittedValue,
+        )
+            ? this.discounts
+            : discounts as List<SubmitInvoiceRequestBodyDiscountsItem>?,
+        final_:
+            identical(final_, sdkOmittedValue) ? this.final_ : final_ as bool?,
+        test: identical(test, sdkOmittedValue)
+            ? this.test
+            : test as SubmitInvoiceRequestBodyTest?,
+      );
 
-  factory SubmitInvoiceRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SubmitInvoiceRequestBody(
-    externalId: json['externalId'] as String?,
-    invoiceDate: sdkRequired<String>(json['invoiceDate'] as String?, 'invoiceDate'),
-    memo: json['memo'] as String?,
-    period: sdkRequired<SubmitInvoiceRequestBodyPeriod>(
-      json['period'] != null ? SubmitInvoiceRequestBodyPeriod.fromJson(json['period'] as Map<String, dynamic>) : null,
-      'period',
-    ),
-    items: sdkRequired<List<SubmitInvoiceRequestBodyItemsItem>>(
-      (json['items'] as List?)?.map(
-        (e) => SubmitInvoiceRequestBodyItemsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'items',
-    ),
-    discounts: (json['discounts'] as List?)?.map(
-      (e) => SubmitInvoiceRequestBodyDiscountsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    final_: json['final'] as bool?,
-    test: json['test'] != null ? SubmitInvoiceRequestBodyTest.fromJson(json['test'] as Map<String, dynamic>) : null,
-  ), json);
+  factory SubmitInvoiceRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SubmitInvoiceRequestBody(
+            externalId: json['externalId'] as String?,
+            invoiceDate: sdkRequired<String>(
+                json['invoiceDate'] as String?, 'invoiceDate'),
+            memo: json['memo'] as String?,
+            period: sdkRequired<SubmitInvoiceRequestBodyPeriod>(
+              json['period'] != null
+                  ? SubmitInvoiceRequestBodyPeriod.fromJson(
+                      json['period'] as Map<String, dynamic>)
+                  : null,
+              'period',
+            ),
+            items: sdkRequired<List<SubmitInvoiceRequestBodyItemsItem>>(
+              (json['items'] as List?)
+                  ?.map((e) => SubmitInvoiceRequestBodyItemsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'items',
+            ),
+            discounts: (json['discounts'] as List?)
+                ?.map((e) => SubmitInvoiceRequestBodyDiscountsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            final_: json['final'] as bool?,
+            test: json['test'] != null
+                ? SubmitInvoiceRequestBodyTest.fromJson(
+                    json['test'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (externalId case final value?) 'externalId': value,
-    'invoiceDate': invoiceDate,
-    if (memo case final value?) 'memo': value,
-    'period': period.toJson(),
-    'items': items.map((item) => item.toJson()).toList(),
-    if (discounts case final value?) 'discounts': value.map((item) => item.toJson()).toList(),
-    if (final_ case final value?) 'final': value,
-    if (test case final value?) 'test': value.toJson(),
-  };
+        if (externalId case final value?) 'externalId': value,
+        'invoiceDate': invoiceDate,
+        if (memo case final value?) 'memo': value,
+        'period': period.toJson(),
+        'items': items.map((item) => item.toJson()).toList(),
+        if (discounts case final value?)
+          'discounts': value.map((item) => item.toJson()).toList(),
+        if (final_ case final value?) 'final': value,
+        if (test case final value?) 'test': value.toJson(),
+      };
 }
 
 class SubmitInvoiceResponse implements SdkJsonModel {
@@ -105,7 +137,8 @@ class SubmitInvoiceResponse implements SdkJsonModel {
   final SubmitInvoiceResponseTest? test;
   final List<String>? validationErrors;
 
-  const SubmitInvoiceResponse({this.invoiceId, this.test, this.validationErrors});
+  const SubmitInvoiceResponse(
+      {this.invoiceId, this.test, this.validationErrors});
 
   SubmitInvoiceResponse Function({
     String? invoiceId,
@@ -117,43 +150,63 @@ class SubmitInvoiceResponse implements SdkJsonModel {
     Object? invoiceId = sdkOmittedValue,
     Object? test = sdkOmittedValue,
     Object? validationErrors = sdkOmittedValue,
-  }) => SubmitInvoiceResponse(
-    invoiceId: identical(invoiceId, sdkOmittedValue) ? this.invoiceId : invoiceId as String?,
-    test: identical(test, sdkOmittedValue) ? this.test : test as SubmitInvoiceResponseTest?,
-    validationErrors: identical(
-      validationErrors,
-      sdkOmittedValue,
-    ) ? this.validationErrors : validationErrors as List<String>?,
-  );
+  }) =>
+      SubmitInvoiceResponse(
+        invoiceId: identical(invoiceId, sdkOmittedValue)
+            ? this.invoiceId
+            : invoiceId as String?,
+        test: identical(test, sdkOmittedValue)
+            ? this.test
+            : test as SubmitInvoiceResponseTest?,
+        validationErrors: identical(
+          validationErrors,
+          sdkOmittedValue,
+        )
+            ? this.validationErrors
+            : validationErrors as List<String>?,
+      );
 
-  factory SubmitInvoiceResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SubmitInvoiceResponse(
-    invoiceId: json['invoiceId'] as String?,
-    test: json['test'] != null ? SubmitInvoiceResponseTest.fromJson(json['test'] as bool) : null,
-    validationErrors: (json['validationErrors'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory SubmitInvoiceResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SubmitInvoiceResponse(
+            invoiceId: json['invoiceId'] as String?,
+            test: json['test'] != null
+                ? SubmitInvoiceResponseTest.fromJson(json['test'] as bool)
+                : null,
+            validationErrors: (json['validationErrors'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (invoiceId case final value?) 'invoiceId': value,
-    if (test case final value?) 'test': value.toJson(),
-    if (validationErrors case final value?) 'validationErrors': value,
-  };
+        if (invoiceId case final value?) 'invoiceId': value,
+        if (test case final value?) 'test': value.toJson(),
+        if (validationErrors case final value?) 'validationErrors': value,
+      };
 }
 
 /// Invoice discounts.
 class GetInvoiceResponseDiscountsItem implements SdkJsonModel {
   /// Discount amount. A dollar-based decimal string.
   final String amount;
+
   /// Partner's billing plan ID.
   final String billingPlanId;
+
   /// Additional discount details.
   final String? details;
+
   /// Start and end are only needed if different from the period's start/end. ISO 8601 timestamp.
   final String? end;
+
   /// Discount name.
   final String name;
+
   /// Partner's resource ID. If not specified, indicates installation-wide discount.
   final String? resourceId;
+
   /// Start and end are only needed if different from the period's start/end. ISO 8601 timestamp.
   final String? start;
 
@@ -185,59 +238,80 @@ class GetInvoiceResponseDiscountsItem implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
     Object? start = sdkOmittedValue,
-  }) => GetInvoiceResponseDiscountsItem(
-    amount: identical(amount, sdkOmittedValue) ? this.amount : amount as String,
-    billingPlanId: identical(billingPlanId, sdkOmittedValue) ? this.billingPlanId : billingPlanId as String,
-    details: identical(details, sdkOmittedValue) ? this.details : details as String?,
-    end: identical(end, sdkOmittedValue) ? this.end : end as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-    start: identical(start, sdkOmittedValue) ? this.start : start as String?,
-  );
+  }) =>
+      GetInvoiceResponseDiscountsItem(
+        amount:
+            identical(amount, sdkOmittedValue) ? this.amount : amount as String,
+        billingPlanId: identical(billingPlanId, sdkOmittedValue)
+            ? this.billingPlanId
+            : billingPlanId as String,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as String?,
+        end: identical(end, sdkOmittedValue) ? this.end : end as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+        start:
+            identical(start, sdkOmittedValue) ? this.start : start as String?,
+      );
 
   factory GetInvoiceResponseDiscountsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetInvoiceResponseDiscountsItem(
-    amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
-    billingPlanId: sdkRequired<String>(json['billingPlanId'] as String?, 'billingPlanId'),
-    details: json['details'] as String?,
-    end: json['end'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    resourceId: json['resourceId'] as String?,
-    start: json['start'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          GetInvoiceResponseDiscountsItem(
+            amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
+            billingPlanId: sdkRequired<String>(
+                json['billingPlanId'] as String?, 'billingPlanId'),
+            details: json['details'] as String?,
+            end: json['end'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            resourceId: json['resourceId'] as String?,
+            start: json['start'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'amount': amount,
-    'billingPlanId': billingPlanId,
-    if (details case final value?) 'details': value,
-    if (end case final value?) 'end': value,
-    'name': name,
-    if (resourceId case final value?) 'resourceId': value,
-    if (start case final value?) 'start': value,
-  };
+        'amount': amount,
+        'billingPlanId': billingPlanId,
+        if (details case final value?) 'details': value,
+        if (end case final value?) 'end': value,
+        'name': name,
+        if (resourceId case final value?) 'resourceId': value,
+        if (start case final value?) 'start': value,
+      };
 }
 
 /// Invoice items.
 class GetInvoiceResponseItemsItem implements SdkJsonModel {
   /// Partner's billing plan ID.
   final String billingPlanId;
+
   /// Additional item details.
   final String? details;
+
   /// Start and end are only needed if different from the period's start/end. ISO 8601 timestamp.
   final String? end;
+
   /// Invoice item name.
   final String name;
+
   /// Item price. A dollar-based decimal string.
   final String price;
+
   /// Item quantity.
   final double quantity;
+
   /// Partner's resource ID. If not specified, indicates installation-wide item.
   final String? resourceId;
+
   /// Start and end are only needed if different from the period's start/end. ISO 8601 timestamp.
   final String? start;
+
   /// Item total. A dollar-based decimal string.
   final String total;
+
   /// Units for item's quantity.
   final String units;
 
@@ -278,45 +352,60 @@ class GetInvoiceResponseItemsItem implements SdkJsonModel {
     Object? start = sdkOmittedValue,
     Object? total = sdkOmittedValue,
     Object? units = sdkOmittedValue,
-  }) => GetInvoiceResponseItemsItem(
-    billingPlanId: identical(billingPlanId, sdkOmittedValue) ? this.billingPlanId : billingPlanId as String,
-    details: identical(details, sdkOmittedValue) ? this.details : details as String?,
-    end: identical(end, sdkOmittedValue) ? this.end : end as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    price: identical(price, sdkOmittedValue) ? this.price : price as String,
-    quantity: identical(quantity, sdkOmittedValue) ? this.quantity : quantity as double,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-    start: identical(start, sdkOmittedValue) ? this.start : start as String?,
-    total: identical(total, sdkOmittedValue) ? this.total : total as String,
-    units: identical(units, sdkOmittedValue) ? this.units : units as String,
-  );
+  }) =>
+      GetInvoiceResponseItemsItem(
+        billingPlanId: identical(billingPlanId, sdkOmittedValue)
+            ? this.billingPlanId
+            : billingPlanId as String,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as String?,
+        end: identical(end, sdkOmittedValue) ? this.end : end as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        price: identical(price, sdkOmittedValue) ? this.price : price as String,
+        quantity: identical(quantity, sdkOmittedValue)
+            ? this.quantity
+            : quantity as double,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+        start:
+            identical(start, sdkOmittedValue) ? this.start : start as String?,
+        total: identical(total, sdkOmittedValue) ? this.total : total as String,
+        units: identical(units, sdkOmittedValue) ? this.units : units as String,
+      );
 
-  factory GetInvoiceResponseItemsItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetInvoiceResponseItemsItem(
-    billingPlanId: sdkRequired<String>(json['billingPlanId'] as String?, 'billingPlanId'),
-    details: json['details'] as String?,
-    end: json['end'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    price: sdkRequired<String>(json['price'] as String?, 'price'),
-    quantity: sdkRequired<double>((json['quantity'] as num?)?.toDouble(), 'quantity'),
-    resourceId: json['resourceId'] as String?,
-    start: json['start'] as String?,
-    total: sdkRequired<String>(json['total'] as String?, 'total'),
-    units: sdkRequired<String>(json['units'] as String?, 'units'),
-  ), json);
+  factory GetInvoiceResponseItemsItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetInvoiceResponseItemsItem(
+            billingPlanId: sdkRequired<String>(
+                json['billingPlanId'] as String?, 'billingPlanId'),
+            details: json['details'] as String?,
+            end: json['end'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            price: sdkRequired<String>(json['price'] as String?, 'price'),
+            quantity: sdkRequired<double>(
+                (json['quantity'] as num?)?.toDouble(), 'quantity'),
+            resourceId: json['resourceId'] as String?,
+            start: json['start'] as String?,
+            total: sdkRequired<String>(json['total'] as String?, 'total'),
+            units: sdkRequired<String>(json['units'] as String?, 'units'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'billingPlanId': billingPlanId,
-    if (details case final value?) 'details': value,
-    if (end case final value?) 'end': value,
-    'name': name,
-    'price': price,
-    'quantity': quantity,
-    if (resourceId case final value?) 'resourceId': value,
-    if (start case final value?) 'start': value,
-    'total': total,
-    'units': units,
-  };
+        'billingPlanId': billingPlanId,
+        if (details case final value?) 'details': value,
+        if (end case final value?) 'end': value,
+        'name': name,
+        'price': price,
+        'quantity': quantity,
+        if (resourceId case final value?) 'resourceId': value,
+        if (start case final value?) 'start': value,
+        'total': total,
+        'units': units,
+      };
 }
 
 /// Subscription period for this billing cycle. ISO 8601 timestamps.
@@ -326,24 +415,29 @@ class GetInvoiceResponsePeriod implements SdkJsonModel {
 
   const GetInvoiceResponsePeriod({required this.end, required this.start});
 
-  GetInvoiceResponsePeriod Function({String end, String start}) get copyWith => _copyWith;
+  GetInvoiceResponsePeriod Function({String end, String start}) get copyWith =>
+      _copyWith;
 
   GetInvoiceResponsePeriod _copyWith({
     Object? end = sdkOmittedValue,
     Object? start = sdkOmittedValue,
-  }) => GetInvoiceResponsePeriod(
-    end: identical(end, sdkOmittedValue) ? this.end : end as String,
-    start: identical(start, sdkOmittedValue) ? this.start : start as String,
-  );
+  }) =>
+      GetInvoiceResponsePeriod(
+        end: identical(end, sdkOmittedValue) ? this.end : end as String,
+        start: identical(start, sdkOmittedValue) ? this.start : start as String,
+      );
 
-  factory GetInvoiceResponsePeriod.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetInvoiceResponsePeriod(
-    end: sdkRequired<String>(json['end'] as String?, 'end'),
-    start: sdkRequired<String>(json['start'] as String?, 'start'),
-  ), json);
+  factory GetInvoiceResponsePeriod.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetInvoiceResponsePeriod(
+            end: sdkRequired<String>(json['end'] as String?, 'end'),
+            start: sdkRequired<String>(json['start'] as String?, 'start'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'end': end,
-    'start': start,
-  };
+        'end': end,
+        'start': start,
+      };
 }

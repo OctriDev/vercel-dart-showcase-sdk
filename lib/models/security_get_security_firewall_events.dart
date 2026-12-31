@@ -5,12 +5,12 @@ part of 'security_get_security.dart';
 
 // security_get_security domain models
 final class GetSecurityFirewallEventsAction {
-
   final String value;
 
   const GetSecurityFirewallEventsAction._(this.value);
 
-  factory GetSecurityFirewallEventsAction.fromJson(String value) => GetSecurityFirewallEventsAction._(value);
+  factory GetSecurityFirewallEventsAction.fromJson(String value) =>
+      GetSecurityFirewallEventsAction._(value);
 
   static const deny = GetSecurityFirewallEventsAction._('deny');
   static const challenge = GetSecurityFirewallEventsAction._('challenge');
@@ -20,73 +20,88 @@ final class GetSecurityFirewallEventsAction {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetSecurityFirewallEventsAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetSecurityFirewallEventsAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallEventsActionType {
-
   final String value;
 
   const GetSecurityFirewallEventsActionType._(this.value);
 
-  factory GetSecurityFirewallEventsActionType.fromJson(String value) => GetSecurityFirewallEventsActionType._(value);
+  factory GetSecurityFirewallEventsActionType.fromJson(String value) =>
+      GetSecurityFirewallEventsActionType._(value);
 
-  static const systemAction = GetSecurityFirewallEventsActionType._('system-action');
-  static const customerAction = GetSecurityFirewallEventsActionType._('customer-action');
+  static const systemAction =
+      GetSecurityFirewallEventsActionType._('system-action');
+  static const customerAction =
+      GetSecurityFirewallEventsActionType._('customer-action');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetSecurityFirewallEventsActionType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetSecurityFirewallEventsActionType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallEventsRuleKind {
-
   final String value;
 
   const GetSecurityFirewallEventsRuleKind._(this.value);
 
-  factory GetSecurityFirewallEventsRuleKind.fromJson(String value) => GetSecurityFirewallEventsRuleKind._(value);
+  factory GetSecurityFirewallEventsRuleKind.fromJson(String value) =>
+      GetSecurityFirewallEventsRuleKind._(value);
 
   static const system = GetSecurityFirewallEventsRuleKind._('system');
   static const custom = GetSecurityFirewallEventsRuleKind._('custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetSecurityFirewallEventsRuleKind && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetSecurityFirewallEventsRuleKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallEventsSort {
-
   final String value;
 
   const GetSecurityFirewallEventsSort._(this.value);
 
-  factory GetSecurityFirewallEventsSort.fromJson(String value) => GetSecurityFirewallEventsSort._(value);
+  factory GetSecurityFirewallEventsSort.fromJson(String value) =>
+      GetSecurityFirewallEventsSort._(value);
 
-  static const starttimeDesc = GetSecurityFirewallEventsSort._('startTime:desc');
+  static const starttimeDesc =
+      GetSecurityFirewallEventsSort._('startTime:desc');
   static const starttimeAsc = GetSecurityFirewallEventsSort._('startTime:asc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetSecurityFirewallEventsSort && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetSecurityFirewallEventsSort && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

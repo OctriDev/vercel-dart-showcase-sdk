@@ -8,12 +8,15 @@ part of 'domains_registrar_not.dart';
 class NotAuthorizedForScope implements SdkJsonModel {
   /// Required enumerated value serialized in the `status` wire field.
   final NotAuthorizedForScopeStatus status;
+
   /// Required enumerated value serialized in the `code` wire field.
   final NotAuthorizedForScopeCode code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const NotAuthorizedForScope({required this.status, required this.code, required this.message});
+  const NotAuthorizedForScope(
+      {required this.status, required this.code, required this.message});
 
   NotAuthorizedForScope Function({
     NotAuthorizedForScopeStatus status,
@@ -25,71 +28,102 @@ class NotAuthorizedForScope implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => NotAuthorizedForScope(
-    status: identical(status, sdkOmittedValue) ? this.status : status as NotAuthorizedForScopeStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as NotAuthorizedForScopeCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      NotAuthorizedForScope(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as NotAuthorizedForScopeStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as NotAuthorizedForScopeCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory NotAuthorizedForScope.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(NotAuthorizedForScope(
-    status: sdkRequired<NotAuthorizedForScopeStatus>(
-      json['status'] != null ? NotAuthorizedForScopeStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<NotAuthorizedForScopeCode>(
-      json['code'] != null ? NotAuthorizedForScopeCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory NotAuthorizedForScope.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          NotAuthorizedForScope(
+            status: sdkRequired<NotAuthorizedForScopeStatus>(
+              json['status'] != null
+                  ? NotAuthorizedForScopeStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<NotAuthorizedForScopeCode>(
+              json['code'] != null
+                  ? NotAuthorizedForScopeCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 /// Typed representation of the `NotFound` API schema.
 class NotFound implements SdkJsonModel {
   /// Required enumerated value serialized in the `status` wire field.
   final NotFoundStatus status;
+
   /// Required enumerated value serialized in the `code` wire field.
   final NotFoundCode code;
+
   /// Required `string` value serialized in the `message` wire field.
   final String message;
 
-  const NotFound({required this.status, required this.code, required this.message});
+  const NotFound(
+      {required this.status, required this.code, required this.message});
 
-  NotFound Function({NotFoundStatus status, NotFoundCode code, String message}) get copyWith => _copyWith;
+  NotFound Function({NotFoundStatus status, NotFoundCode code, String message})
+      get copyWith => _copyWith;
 
   NotFound _copyWith({
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => NotFound(
-    status: identical(status, sdkOmittedValue) ? this.status : status as NotFoundStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as NotFoundCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      NotFound(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as NotFoundStatus,
+        code:
+            identical(code, sdkOmittedValue) ? this.code : code as NotFoundCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory NotFound.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(NotFound(
-    status: sdkRequired<NotFoundStatus>(
-      json['status'] != null ? NotFoundStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<NotFoundCode>(
-      json['code'] != null ? NotFoundCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory NotFound.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      NotFound(
+        status: sdkRequired<NotFoundStatus>(
+          json['status'] != null
+              ? NotFoundStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<NotFoundCode>(
+          json['code'] != null
+              ? NotFoundCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

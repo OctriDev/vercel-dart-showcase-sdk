@@ -9,32 +9,40 @@ class CountEventsResponseQuery implements SdkJsonModel {
   final String since;
   final String until;
 
-  const CountEventsResponseQuery({this.filter, required this.since, required this.until});
+  const CountEventsResponseQuery(
+      {this.filter, required this.since, required this.until});
 
-  CountEventsResponseQuery Function({String? filter, String since, String until}) get copyWith => _copyWith;
+  CountEventsResponseQuery Function(
+      {String? filter, String since, String until}) get copyWith => _copyWith;
 
   CountEventsResponseQuery _copyWith({
     Object? filter = sdkOmittedValue,
     Object? since = sdkOmittedValue,
     Object? until = sdkOmittedValue,
-  }) => CountEventsResponseQuery(
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as String?,
-    since: identical(since, sdkOmittedValue) ? this.since : since as String,
-    until: identical(until, sdkOmittedValue) ? this.until : until as String,
-  );
+  }) =>
+      CountEventsResponseQuery(
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as String?,
+        since: identical(since, sdkOmittedValue) ? this.since : since as String,
+        until: identical(until, sdkOmittedValue) ? this.until : until as String,
+      );
 
-  factory CountEventsResponseQuery.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CountEventsResponseQuery(
-    filter: json['filter'] as String?,
-    since: sdkRequired<String>(json['since'] as String?, 'since'),
-    until: sdkRequired<String>(json['until'] as String?, 'until'),
-  ), json);
+  factory CountEventsResponseQuery.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CountEventsResponseQuery(
+            filter: json['filter'] as String?,
+            since: sdkRequired<String>(json['since'] as String?, 'since'),
+            until: sdkRequired<String>(json['until'] as String?, 'until'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (filter case final value?) 'filter': value,
-    'since': since,
-    'until': until,
-  };
+        if (filter case final value?) 'filter': value,
+        'since': since,
+        'until': until,
+      };
 }
 
 class CountEventsResponse implements SdkJsonModel {
@@ -43,7 +51,8 @@ class CountEventsResponse implements SdkJsonModel {
   final CountEventsResponseQuery query;
   final double version;
 
-  const CountEventsResponse({required this.data, required this.query, required this.version});
+  const CountEventsResponse(
+      {required this.data, required this.query, required this.version});
 
   CountEventsResponse Function({
     CountEventsResponseData data,
@@ -55,30 +64,46 @@ class CountEventsResponse implements SdkJsonModel {
     Object? data = sdkOmittedValue,
     Object? query = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => CountEventsResponse(
-    data: identical(data, sdkOmittedValue) ? this.data : data as CountEventsResponseData,
-    query: identical(query, sdkOmittedValue) ? this.query : query as CountEventsResponseQuery,
-    version: identical(version, sdkOmittedValue) ? this.version : version as double,
-  );
+  }) =>
+      CountEventsResponse(
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as CountEventsResponseData,
+        query: identical(query, sdkOmittedValue)
+            ? this.query
+            : query as CountEventsResponseQuery,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as double,
+      );
 
-  factory CountEventsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CountEventsResponse(
-    data: sdkRequired<CountEventsResponseData>(
-      json['data'] != null ? CountEventsResponseData.fromJson(json['data']) : null,
-      'data',
-    ),
-    query: sdkRequired<CountEventsResponseQuery>(
-      json['query'] != null ? CountEventsResponseQuery.fromJson(json['query'] as Map<String, dynamic>) : null,
-      'query',
-    ),
-    version: sdkRequired<double>((json['version'] as num?)?.toDouble(), 'version'),
-  ), json);
+  factory CountEventsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CountEventsResponse(
+            data: sdkRequired<CountEventsResponseData>(
+              json['data'] != null
+                  ? CountEventsResponseData.fromJson(json['data'])
+                  : null,
+              'data',
+            ),
+            query: sdkRequired<CountEventsResponseQuery>(
+              json['query'] != null
+                  ? CountEventsResponseQuery.fromJson(
+                      json['query'] as Map<String, dynamic>)
+                  : null,
+              'query',
+            ),
+            version: sdkRequired<double>(
+                (json['version'] as num?)?.toDouble(), 'version'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.toJson(),
-    'query': query.toJson(),
-    'version': version,
-  };
+        'data': data.toJson(),
+        'query': query.toJson(),
+        'version': version,
+      };
 }
 
 class CreateWebhookRequestBody implements SdkJsonModel {
@@ -86,7 +111,8 @@ class CreateWebhookRequestBody implements SdkJsonModel {
   final List<CreateWebhookRequestBodyEventsItem> events;
   final List<String>? projectIds;
 
-  const CreateWebhookRequestBody({required this.url, required this.events, this.projectIds});
+  const CreateWebhookRequestBody(
+      {required this.url, required this.events, this.projectIds});
 
   CreateWebhookRequestBody Function({
     String url,
@@ -98,45 +124,65 @@ class CreateWebhookRequestBody implements SdkJsonModel {
     Object? url = sdkOmittedValue,
     Object? events = sdkOmittedValue,
     Object? projectIds = sdkOmittedValue,
-  }) => CreateWebhookRequestBody(
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    events: identical(events, sdkOmittedValue) ? this.events : events as List<CreateWebhookRequestBodyEventsItem>,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>?,
-  );
+  }) =>
+      CreateWebhookRequestBody(
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        events: identical(events, sdkOmittedValue)
+            ? this.events
+            : events as List<CreateWebhookRequestBodyEventsItem>,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>?,
+      );
 
-  factory CreateWebhookRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateWebhookRequestBody(
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    events: sdkRequired<List<CreateWebhookRequestBodyEventsItem>>(
-      (json['events'] as List?)?.map((e) => CreateWebhookRequestBodyEventsItem.fromJson(e as String)).toList(),
-      'events',
-    ),
-    projectIds: (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory CreateWebhookRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateWebhookRequestBody(
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            events: sdkRequired<List<CreateWebhookRequestBodyEventsItem>>(
+              (json['events'] as List?)
+                  ?.map((e) =>
+                      CreateWebhookRequestBodyEventsItem.fromJson(e as String))
+                  .toList(),
+              'events',
+            ),
+            projectIds:
+                (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'url': url,
-    'events': events.map((item) => item.toJson()).toList(),
-    if (projectIds case final value?) 'projectIds': value,
-  };
+        'url': url,
+        'events': events.map((item) => item.toJson()).toList(),
+        if (projectIds case final value?) 'projectIds': value,
+      };
 }
 
 class CreateWebhookResponse implements SdkJsonModel {
   final List<String>? alertRuleIds;
+
   /// A number containing the date when the webhook was created in in milliseconds
   final double createdAt;
+
   /// The webhooks events
   final List<CreateWebhookResponseEventsItem> events;
+
   /// The webhook id
   final String id;
+
   /// The unique ID of the team the webhook belongs to
   final String ownerId;
+
   /// The ID of the projects the webhook is associated with
   final List<String>? projectIds;
+
   /// The webhook secret used to sign the payload
   final String secret;
+
   /// A number containing the date when the webhook was updated in in milliseconds
   final double updatedAt;
+
   /// A string with the URL of the webhook
   final String url;
 
@@ -174,61 +220,93 @@ class CreateWebhookResponse implements SdkJsonModel {
     Object? secret = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => CreateWebhookResponse(
-    alertRuleIds: identical(alertRuleIds, sdkOmittedValue) ? this.alertRuleIds : alertRuleIds as List<String>?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    events: identical(events, sdkOmittedValue) ? this.events : events as List<CreateWebhookResponseEventsItem>,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>?,
-    secret: identical(secret, sdkOmittedValue) ? this.secret : secret as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      CreateWebhookResponse(
+        alertRuleIds: identical(alertRuleIds, sdkOmittedValue)
+            ? this.alertRuleIds
+            : alertRuleIds as List<String>?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        events: identical(events, sdkOmittedValue)
+            ? this.events
+            : events as List<CreateWebhookResponseEventsItem>,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>?,
+        secret:
+            identical(secret, sdkOmittedValue) ? this.secret : secret as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory CreateWebhookResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateWebhookResponse(
-    alertRuleIds: (json['alertRuleIds'] as List?)?.map((e) => e as String).toList(),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    events: sdkRequired<List<CreateWebhookResponseEventsItem>>(
-      (json['events'] as List?)?.map((e) => CreateWebhookResponseEventsItem.fromJson(e as String)).toList(),
-      'events',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectIds: (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-    secret: sdkRequired<String>(json['secret'] as String?, 'secret'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory CreateWebhookResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateWebhookResponse(
+            alertRuleIds: (json['alertRuleIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            events: sdkRequired<List<CreateWebhookResponseEventsItem>>(
+              (json['events'] as List?)
+                  ?.map((e) =>
+                      CreateWebhookResponseEventsItem.fromJson(e as String))
+                  .toList(),
+              'events',
+            ),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectIds:
+                (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+            secret: sdkRequired<String>(json['secret'] as String?, 'secret'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alertRuleIds case final value?) 'alertRuleIds': value,
-    'createdAt': createdAt,
-    'events': events.map((item) => item.toJson()).toList(),
-    'id': id,
-    'ownerId': ownerId,
-    if (projectIds case final value?) 'projectIds': value,
-    'secret': secret,
-    'updatedAt': updatedAt,
-    'url': url,
-  };
+        if (alertRuleIds case final value?) 'alertRuleIds': value,
+        'createdAt': createdAt,
+        'events': events.map((item) => item.toJson()).toList(),
+        'id': id,
+        'ownerId': ownerId,
+        if (projectIds case final value?) 'projectIds': value,
+        'secret': secret,
+        'updatedAt': updatedAt,
+        'url': url,
+      };
 }
 
 class GetWebhookResponse implements SdkJsonModel {
   final List<String>? alertRuleIds;
+
   /// A number containing the date when the webhook was created in in milliseconds
   final double createdAt;
+
   /// The webhooks events
   final List<GetWebhookResponseEventsItem> events;
+
   /// The webhook id
   final String id;
+
   /// The unique ID of the team the webhook belongs to
   final String ownerId;
+
   /// The ID of the projects the webhook is associated with
   final List<String>? projectIds;
+
   /// A number containing the date when the webhook was updated in in milliseconds
   final double updatedAt;
+
   /// A string with the URL of the webhook
   final String url;
 
@@ -263,54 +341,84 @@ class GetWebhookResponse implements SdkJsonModel {
     Object? projectIds = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetWebhookResponse(
-    alertRuleIds: identical(alertRuleIds, sdkOmittedValue) ? this.alertRuleIds : alertRuleIds as List<String>?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    events: identical(events, sdkOmittedValue) ? this.events : events as List<GetWebhookResponseEventsItem>,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      GetWebhookResponse(
+        alertRuleIds: identical(alertRuleIds, sdkOmittedValue)
+            ? this.alertRuleIds
+            : alertRuleIds as List<String>?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        events: identical(events, sdkOmittedValue)
+            ? this.events
+            : events as List<GetWebhookResponseEventsItem>,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory GetWebhookResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetWebhookResponse(
-    alertRuleIds: (json['alertRuleIds'] as List?)?.map((e) => e as String).toList(),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    events: sdkRequired<List<GetWebhookResponseEventsItem>>(
-      (json['events'] as List?)?.map((e) => GetWebhookResponseEventsItem.fromJson(e as String)).toList(),
-      'events',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectIds: (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetWebhookResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetWebhookResponse(
+            alertRuleIds: (json['alertRuleIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            events: sdkRequired<List<GetWebhookResponseEventsItem>>(
+              (json['events'] as List?)
+                  ?.map(
+                      (e) => GetWebhookResponseEventsItem.fromJson(e as String))
+                  .toList(),
+              'events',
+            ),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectIds:
+                (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alertRuleIds case final value?) 'alertRuleIds': value,
-    'createdAt': createdAt,
-    'events': events.map((item) => item.toJson()).toList(),
-    'id': id,
-    'ownerId': ownerId,
-    if (projectIds case final value?) 'projectIds': value,
-    'updatedAt': updatedAt,
-    'url': url,
-  };
+        if (alertRuleIds case final value?) 'alertRuleIds': value,
+        'createdAt': createdAt,
+        'events': events.map((item) => item.toJson()).toList(),
+        'id': id,
+        'ownerId': ownerId,
+        if (projectIds case final value?) 'projectIds': value,
+        'updatedAt': updatedAt,
+        'url': url,
+      };
 }
 
 /// A list of the aliases assigned to the deployment
 class ListAliasesForDeploymentResponseAliasesItem implements SdkJsonModel {
   /// The alias name, it could be a `.vercel.app` subdomain or a custom domain
   final String alias;
+
   /// The date when the alias was created
   final String created;
+
   /// The protection bypass for the alias
-  final Map<String, ListAliasesForDeploymentResponseAliasesItemProtectionBypassValue>? protectionBypass;
+  final Map<String,
+          ListAliasesForDeploymentResponseAliasesItemProtectionBypassValue>?
+      protectionBypass;
+
   /// Target destination domain for redirect when the alias is a redirect
   final String? redirect;
+
   /// The unique identifier of the alias
   final String uid;
 
@@ -325,7 +433,9 @@ class ListAliasesForDeploymentResponseAliasesItem implements SdkJsonModel {
   ListAliasesForDeploymentResponseAliasesItem Function({
     String alias,
     String created,
-    Map<String, ListAliasesForDeploymentResponseAliasesItemProtectionBypassValue>? protectionBypass,
+    Map<String,
+            ListAliasesForDeploymentResponseAliasesItemProtectionBypassValue>?
+        protectionBypass,
     String? redirect,
     String uid,
   }) get copyWith => _copyWith;
@@ -336,42 +446,53 @@ class ListAliasesForDeploymentResponseAliasesItem implements SdkJsonModel {
     Object? protectionBypass = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
-  }) => ListAliasesForDeploymentResponseAliasesItem(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
-    created: identical(created, sdkOmittedValue) ? this.created : created as String,
-    protectionBypass: identical(
-      protectionBypass,
-      sdkOmittedValue,
-    )
-      ? this.protectionBypass
-      : protectionBypass as Map<String, ListAliasesForDeploymentResponseAliasesItemProtectionBypassValue>?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-  );
+  }) =>
+      ListAliasesForDeploymentResponseAliasesItem(
+        alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as String,
+        protectionBypass: identical(
+          protectionBypass,
+          sdkOmittedValue,
+        )
+            ? this.protectionBypass
+            : protectionBypass as Map<String,
+                ListAliasesForDeploymentResponseAliasesItemProtectionBypassValue>?,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+      );
 
-  factory ListAliasesForDeploymentResponseAliasesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAliasesForDeploymentResponseAliasesItem(
-    alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
-    created: sdkRequired<String>(json['created'] as String?, 'created'),
-    protectionBypass: json['protectionBypass'] == null
-      ? null
-      : Map<String, dynamic>.from(json['protectionBypass'] as Map).map(
-      (key, value) => MapEntry(key, ListAliasesForDeploymentResponseAliasesItemProtectionBypassValue.fromJson(value))
-    ),
-    redirect: json['redirect'] as String?,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-  ), json);
+  factory ListAliasesForDeploymentResponseAliasesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAliasesForDeploymentResponseAliasesItem(
+            alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
+            created: sdkRequired<String>(json['created'] as String?, 'created'),
+            protectionBypass: json['protectionBypass'] == null
+                ? null
+                : Map<String, dynamic>.from(json['protectionBypass'] as Map)
+                    .map((key, value) => MapEntry(
+                        key,
+                        ListAliasesForDeploymentResponseAliasesItemProtectionBypassValue
+                            .fromJson(value))),
+            redirect: json['redirect'] as String?,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'alias': alias,
-    'created': created,
-    if (protectionBypass case final value?) 'protectionBypass': value.map(
-      (key, value) => MapEntry(key, value.toJson())
-    ),
-    if (redirect case final value?) 'redirect': value,
-    'uid': uid,
-  };
+        'alias': alias,
+        'created': created,
+        if (protectionBypass case final value?)
+          'protectionBypass':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+        if (redirect case final value?) 'redirect': value,
+        'uid': uid,
+      };
 }
 
 class ListAliasesForDeploymentResponse implements SdkJsonModel {
@@ -380,29 +501,39 @@ class ListAliasesForDeploymentResponse implements SdkJsonModel {
 
   const ListAliasesForDeploymentResponse({required this.aliases});
 
-  ListAliasesForDeploymentResponse Function({
-    List<ListAliasesForDeploymentResponseAliasesItem> aliases
-  }) get copyWith => _copyWith;
+  ListAliasesForDeploymentResponse Function(
+          {List<ListAliasesForDeploymentResponseAliasesItem> aliases})
+      get copyWith => _copyWith;
 
-  ListAliasesForDeploymentResponse _copyWith({Object? aliases = sdkOmittedValue}) => ListAliasesForDeploymentResponse(
-    aliases: identical(
-      aliases,
-      sdkOmittedValue,
-    ) ? this.aliases : aliases as List<ListAliasesForDeploymentResponseAliasesItem>,
-  );
+  ListAliasesForDeploymentResponse _copyWith(
+          {Object? aliases = sdkOmittedValue}) =>
+      ListAliasesForDeploymentResponse(
+        aliases: identical(
+          aliases,
+          sdkOmittedValue,
+        )
+            ? this.aliases
+            : aliases as List<ListAliasesForDeploymentResponseAliasesItem>,
+      );
 
-  factory ListAliasesForDeploymentResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAliasesForDeploymentResponse(
-    aliases: sdkRequired<List<ListAliasesForDeploymentResponseAliasesItem>>(
-      (json['aliases'] as List?)?.map(
-        (e) => ListAliasesForDeploymentResponseAliasesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'aliases',
-    ),
-  ), json);
+  factory ListAliasesForDeploymentResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAliasesForDeploymentResponse(
+            aliases:
+                sdkRequired<List<ListAliasesForDeploymentResponseAliasesItem>>(
+              (json['aliases'] as List?)
+                  ?.map((e) =>
+                      ListAliasesForDeploymentResponseAliasesItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'aliases',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aliases': aliases.map((item) => item.toJson()).toList(),
-  };
+        'aliases': aliases.map((item) => item.toJson()).toList(),
+      };
 }

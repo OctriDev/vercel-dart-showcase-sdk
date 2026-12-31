@@ -4,79 +4,103 @@
 part of 'checks_v2.dart';
 
 // checks_v2 domain models
-class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation implements SdkJsonModel {
-  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind kind;
+class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation
+    implements SdkJsonModel {
+  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind
+      kind;
 
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation({required this.kind});
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation(
+      {required this.kind});
 
-  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation Function({
-    GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind kind
-  }) get copyWith => _copyWith;
+  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation Function(
+      {GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind
+          kind}) get copyWith => _copyWith;
 
-  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation _copyWith(
-    {Object? kind = sdkOmittedValue}
-  ) => GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind,
-  );
+  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation
+      _copyWith({Object? kind = sdkOmittedValue}) =>
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind,
+          );
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation(
-    kind: sdkRequired<GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind>(
-      json['kind'] != null
-        ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
-
-  @override
-  Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-  };
-}
-
-class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment implements SdkJsonModel {
-  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind kind;
-
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment({required this.kind});
-
-  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment Function({
-    GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind kind
-  }) get copyWith => _copyWith;
-
-  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment _copyWith(
-    {Object? kind = sdkOmittedValue}
-  ) => GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind,
-  );
-
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(
-    kind: sdkRequired<GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind>(
-      json['kind'] != null
-        ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation(
+            kind: sdkRequired<
+                GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind>(
+              json['kind'] != null
+                  ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-  };
+        'kind': kind.toJson(),
+      };
 }
 
-class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob implements SdkJsonModel {
+class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment
+    implements SdkJsonModel {
+  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind
+      kind;
+
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(
+      {required this.kind});
+
+  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment Function(
+      {GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind
+          kind}) get copyWith => _copyWith;
+
+  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment
+      _copyWith({Object? kind = sdkOmittedValue}) =>
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind,
+          );
+
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(
+            kind: sdkRequired<
+                GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind>(
+              json['kind'] != null
+                  ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+        'kind': kind.toJson(),
+      };
+}
+
+class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob
+    implements SdkJsonModel {
   final String job;
   final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind kind;
 
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob({required this.job, required this.kind});
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob(
+      {required this.job, required this.kind});
 
   GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob Function({
     String job,
@@ -86,37 +110,50 @@ class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob implements S
   GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob _copyWith({
     Object? job = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
-  }) => GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob(
-    job: identical(job, sdkOmittedValue) ? this.job : job as String,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind,
-  );
+  }) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob(
+        job: identical(job, sdkOmittedValue) ? this.job : job as String,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind
+                as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind,
+      );
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob(
-    job: sdkRequired<String>(json['job'] as String?, 'job'),
-    kind: sdkRequired<GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind>(
-      json['kind'] != null
-        ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob(
+            job: sdkRequired<String>(json['job'] as String?, 'job'),
+            kind: sdkRequired<
+                GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind>(
+              json['kind'] != null
+                  ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'job': job,
-    'kind': kind.toJson(),
-  };
+        'job': job,
+        'kind': kind.toJson(),
+      };
 }
 
-class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo implements SdkJsonModel {
-  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch? failIfNoMatch;
+class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo
+    implements SdkJsonModel {
+  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch?
+      failIfNoMatch;
   final List<String> filters;
-  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob job;
-  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind kind;
+  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob
+      job;
+  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind
+      kind;
   final String task;
 
   const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo({
@@ -128,146 +165,195 @@ class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo implem
   });
 
   GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo Function({
-    GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch? failIfNoMatch,
+    GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch?
+        failIfNoMatch,
     List<String> filters,
     GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob job,
-    GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind kind,
+    GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind
+        kind,
     String task,
   }) get copyWith => _copyWith;
 
-  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo _copyWith({
+  GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo
+      _copyWith({
     Object? failIfNoMatch = sdkOmittedValue,
     Object? filters = sdkOmittedValue,
     Object? job = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? task = sdkOmittedValue,
-  }) => GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo(
-    failIfNoMatch: identical(
-      failIfNoMatch,
-      sdkOmittedValue,
-    )
-      ? this.failIfNoMatch
-      : failIfNoMatch as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch?,
-    filters: identical(filters, sdkOmittedValue) ? this.filters : filters as List<String>,
-    job: identical(
-      job,
-      sdkOmittedValue,
-    ) ? this.job : job as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind,
-    task: identical(task, sdkOmittedValue) ? this.task : task as String,
-  );
+  }) =>
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo(
+            failIfNoMatch: identical(
+              failIfNoMatch,
+              sdkOmittedValue,
+            )
+                ? this.failIfNoMatch
+                : failIfNoMatch
+                    as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch?,
+            filters: identical(filters, sdkOmittedValue)
+                ? this.filters
+                : filters as List<String>,
+            job: identical(
+              job,
+              sdkOmittedValue,
+            )
+                ? this.job
+                : job
+                    as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob,
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind,
+            task: identical(task, sdkOmittedValue) ? this.task : task as String,
+          );
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo(
-    failIfNoMatch: json['failIfNoMatch'] != null
-      ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch.fromJson(json['failIfNoMatch'] as bool)
-      : null,
-    filters: sdkRequired<List<String>>((json['filters'] as List?)?.map((e) => e as String).toList(), 'filters'),
-    job: sdkRequired<GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob>(
-      json['job'] != null
-        ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob.fromJson(json['job'] as String)
-        : null,
-      'job',
-    ),
-    kind: sdkRequired<GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind>(
-      json['kind'] != null
-        ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    task: sdkRequired<String>(json['task'] as String?, 'task'),
-  ), json);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo(
+            failIfNoMatch: json['failIfNoMatch'] != null
+                ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch
+                    .fromJson(json['failIfNoMatch'] as bool)
+                : null,
+            filters: sdkRequired<List<String>>(
+                (json['filters'] as List?)?.map((e) => e as String).toList(),
+                'filters'),
+            job: sdkRequired<
+                GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob>(
+              json['job'] != null
+                  ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob
+                      .fromJson(json['job'] as String)
+                  : null,
+              'job',
+            ),
+            kind: sdkRequired<
+                GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind>(
+              json['kind'] != null
+                  ? GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            task: sdkRequired<String>(json['task'] as String?, 'task'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (failIfNoMatch case final value?) 'failIfNoMatch': value.toJson(),
-    'filters': filters,
-    'job': job.toJson(),
-    'kind': kind.toJson(),
-    'task': task,
-  };
+        if (failIfNoMatch case final value?) 'failIfNoMatch': value.toJson(),
+        'filters': filters,
+        'job': job.toJson(),
+        'kind': kind.toJson(),
+        'task': task,
+      };
 }
 
-sealed class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection extends SdkUnion {
+sealed class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection
+    extends SdkUnion {
   const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection();
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection.fromJson(Object? json) {
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
       try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation.fromJson(json);
+        final value =
+            GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationModel(value);
+          return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment.fromJson(json);
+        final value =
+            GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionGetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(value);
+          return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionGetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob.fromJson(json);
+        final value =
+            GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobModel(value);
+          return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo.fromJson(json);
+        final value =
+            GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoModel(value);
+          return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoModel(
+              value);
         }
       } catch (_) {}
     }
     try {
       return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationModel(
-        GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionGetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(
-        GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobModel(
-        GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoModel(
-        GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection");
+    throw FormatException(
+        "No variant matched for GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection");
   }
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationModel
-  extends GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection {
-  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation value;
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection {
+  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocation
+      value;
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionGetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment
-  extends GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection {
-  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment value;
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionGetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection {
+  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment
+      value;
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionGetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeployment(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobModel
-  extends GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection {
+    extends GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection {
   final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJob value;
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoModel
-  extends GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection {
-  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo value;
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentCheckRunResponseWithCheckIdSourceApiSelection {
+  final GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepo
+      value;
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

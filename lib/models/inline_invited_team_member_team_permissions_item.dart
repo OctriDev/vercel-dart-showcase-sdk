@@ -6,51 +6,68 @@ part of 'inline.dart';
 // Inline operation models
 /// The team permissions of the user
 final class InvitedTeamMemberTeamPermissionsItem {
-
   final String value;
 
   const InvitedTeamMemberTeamPermissionsItem._(this.value);
 
-  factory InvitedTeamMemberTeamPermissionsItem.fromJson(String value) => InvitedTeamMemberTeamPermissionsItem._(value);
+  factory InvitedTeamMemberTeamPermissionsItem.fromJson(String value) =>
+      InvitedTeamMemberTeamPermissionsItem._(value);
 
-  static const aigatewaybudgetmanager = InvitedTeamMemberTeamPermissionsItem._('AiGatewayBudgetManager');
-  static const aigatewaycredits = InvitedTeamMemberTeamPermissionsItem._('AiGatewayCredits');
-  static const aigatewaysettings = InvitedTeamMemberTeamPermissionsItem._('AiGatewaySettings');
-  static const aigatewaytranscriptsmanager = InvitedTeamMemberTeamPermissionsItem._('AiGatewayTranscriptsManager');
-  static const aigatewaytranscriptsviewer = InvitedTeamMemberTeamPermissionsItem._('AiGatewayTranscriptsViewer');
-  static const aigatewayuser = InvitedTeamMemberTeamPermissionsItem._('AiGatewayUser');
-  static const connectormanager = InvitedTeamMemberTeamPermissionsItem._('ConnectorManager');
-  static const createproject = InvitedTeamMemberTeamPermissionsItem._('CreateProject');
-  static const envvariablemanager = InvitedTeamMemberTeamPermissionsItem._('EnvVariableManager');
-  static const environmentmanager = InvitedTeamMemberTeamPermissionsItem._('EnvironmentManager');
-  static const fullproductiondeployment = InvitedTeamMemberTeamPermissionsItem._('FullProductionDeployment');
-  static const integrationmanager = InvitedTeamMemberTeamPermissionsItem._('IntegrationManager');
+  static const aigatewaybudgetmanager =
+      InvitedTeamMemberTeamPermissionsItem._('AiGatewayBudgetManager');
+  static const aigatewaycredits =
+      InvitedTeamMemberTeamPermissionsItem._('AiGatewayCredits');
+  static const aigatewaysettings =
+      InvitedTeamMemberTeamPermissionsItem._('AiGatewaySettings');
+  static const aigatewaytranscriptsmanager =
+      InvitedTeamMemberTeamPermissionsItem._('AiGatewayTranscriptsManager');
+  static const aigatewaytranscriptsviewer =
+      InvitedTeamMemberTeamPermissionsItem._('AiGatewayTranscriptsViewer');
+  static const aigatewayuser =
+      InvitedTeamMemberTeamPermissionsItem._('AiGatewayUser');
+  static const connectormanager =
+      InvitedTeamMemberTeamPermissionsItem._('ConnectorManager');
+  static const createproject =
+      InvitedTeamMemberTeamPermissionsItem._('CreateProject');
+  static const envvariablemanager =
+      InvitedTeamMemberTeamPermissionsItem._('EnvVariableManager');
+  static const environmentmanager =
+      InvitedTeamMemberTeamPermissionsItem._('EnvironmentManager');
+  static const fullproductiondeployment =
+      InvitedTeamMemberTeamPermissionsItem._('FullProductionDeployment');
+  static const integrationmanager =
+      InvitedTeamMemberTeamPermissionsItem._('IntegrationManager');
   static const orgadmin = InvitedTeamMemberTeamPermissionsItem._('OrgAdmin');
   static const orgviewer = InvitedTeamMemberTeamPermissionsItem._('OrgViewer');
-  static const usageviewer = InvitedTeamMemberTeamPermissionsItem._('UsageViewer');
+  static const usageviewer =
+      InvitedTeamMemberTeamPermissionsItem._('UsageViewer');
   static const v0builder = InvitedTeamMemberTeamPermissionsItem._('V0Builder');
   static const v0chatter = InvitedTeamMemberTeamPermissionsItem._('V0Chatter');
   static const v0viewer = InvitedTeamMemberTeamPermissionsItem._('V0Viewer');
-  static const workflowdecryptor = InvitedTeamMemberTeamPermissionsItem._('WorkflowDecryptor');
+  static const workflowdecryptor =
+      InvitedTeamMemberTeamPermissionsItem._('WorkflowDecryptor');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is InvitedTeamMemberTeamPermissionsItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is InvitedTeamMemberTeamPermissionsItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The team roles of the user
 final class InvitedTeamMemberTeamRolesItem {
-
   final String value;
 
   const InvitedTeamMemberTeamRolesItem._(this.value);
 
-  factory InvitedTeamMemberTeamRolesItem.fromJson(String value) => InvitedTeamMemberTeamRolesItem._(value);
+  factory InvitedTeamMemberTeamRolesItem.fromJson(String value) =>
+      InvitedTeamMemberTeamRolesItem._(value);
 
   static const billing = InvitedTeamMemberTeamRolesItem._('BILLING');
   static const contributor = InvitedTeamMemberTeamRolesItem._('CONTRIBUTOR');
@@ -59,99 +76,120 @@ final class InvitedTeamMemberTeamRolesItem {
   static const owner = InvitedTeamMemberTeamRolesItem._('OWNER');
   static const security = InvitedTeamMemberTeamRolesItem._('SECURITY');
   static const viewer = InvitedTeamMemberTeamRolesItem._('VIEWER');
-  static const viewerForPlus = InvitedTeamMemberTeamRolesItem._('VIEWER_FOR_PLUS');
+  static const viewerForPlus =
+      InvitedTeamMemberTeamRolesItem._('VIEWER_FOR_PLUS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is InvitedTeamMemberTeamRolesItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is InvitedTeamMemberTeamRolesItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `code` wire field.
 final class LanguageCodeRequiredCode {
-
   final String value;
 
   const LanguageCodeRequiredCode._(this.value);
 
-  factory LanguageCodeRequiredCode.fromJson(String value) => LanguageCodeRequiredCode._(value);
+  factory LanguageCodeRequiredCode.fromJson(String value) =>
+      LanguageCodeRequiredCode._(value);
 
-  static const languageCodeRequired = LanguageCodeRequiredCode._('language_code_required');
+  static const languageCodeRequired =
+      LanguageCodeRequiredCode._('language_code_required');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is LanguageCodeRequiredCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is LanguageCodeRequiredCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Required enumerated value serialized in the `status` wire field.
 final class LanguageCodeRequiredStatus {
-
   final int value;
 
   const LanguageCodeRequiredStatus._(this.value);
 
-  factory LanguageCodeRequiredStatus.fromJson(int value) => LanguageCodeRequiredStatus._(value);
+  factory LanguageCodeRequiredStatus.fromJson(int value) =>
+      LanguageCodeRequiredStatus._(value);
 
   static const v400 = LanguageCodeRequiredStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
-
-  @override bool operator ==(Object other) => other is LanguageCodeRequiredStatus && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged {
-
-  final bool value;
-
-  const ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged._(this.value);
-
-  factory ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged.fromJson(bool value) =>
-    ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged._(value);
-
-  static const false_ = ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged._(false);
-  static const true_ = ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged._(true);
-
-  bool toJson() => value;
-
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged && other.value == value;
+      other is LanguageCodeRequiredStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged {
+  final bool value;
+
+  const ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged._(
+      this.value);
+
+  factory ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged.fromJson(
+          bool value) =>
+      ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged._(value);
+
+  static const false_ =
+      ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged._(false);
+  static const true_ =
+      ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged._(true);
+
+  bool toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is ListAccessGroupsResponseObjectAccessGroupsItemIsDsyncManaged &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope {
   shareableLink;
 
-  static ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope fromJson(String value) {
+  static ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope
+      fromJson(String value) {
     switch (value) {
-      case 'shareable-link': return ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope.shareableLink;
-      default: throw ArgumentError(
-        'Unknown ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope: $value'
-      );
+      case 'shareable-link':
+        return ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope
+            .shareableLink;
+      default:
+        throw ArgumentError(
+            'Unknown ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope.shareableLink: return 'shareable-link';
+      case ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLinkScope
+            .shareableLink:
+        return 'shareable-link';
     }
   }
 
@@ -160,44 +198,58 @@ enum ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueShareableLi
 }
 
 final class ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess {
-
   final String value;
 
-  const ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess._(this.value);
+  const ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess._(
+      this.value);
 
-  factory ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess.fromJson(String value) =>
-    ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess._(value);
+  factory ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess.fromJson(
+          String value) =>
+      ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess
+          ._(value);
 
-  static const granted = ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess._('granted');
-  static const requested = ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess._('requested');
+  static const granted =
+      ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess
+          ._('granted');
+  static const requested =
+      ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess
+          ._('requested');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess && other.value == value;
+      other
+          is ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope {
   user;
 
-  static ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope fromJson(String value) {
+  static ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope
+      fromJson(String value) {
     switch (value) {
-      case 'user': return ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope.user;
-      default: throw ArgumentError(
-        'Unknown ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope: $value'
-      );
+      case 'user':
+        return ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope
+            .user;
+      default:
+        throw ArgumentError(
+            'Unknown ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope.user: return 'user';
+      case ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserScope
+            .user:
+        return 'user';
     }
   }
 
@@ -209,18 +261,22 @@ enum ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtec
   aliasProtectionOverride;
 
   static ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'alias-protection-override': return ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope.aliasProtectionOverride;
-      default: throw ArgumentError(
-        'Unknown ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope: $value'
-      );
+      case 'alias-protection-override':
+        return ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
+            .aliasProtectionOverride;
+      default:
+        throw ArgumentError(
+            'Unknown ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope.aliasProtectionOverride: return 'alias-protection-override';
+      case ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
+            .aliasProtectionOverride:
+        return 'alias-protection-override';
     }
   }
 
@@ -231,18 +287,23 @@ enum ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueAliasProtec
 enum ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope {
   emailInvite;
 
-  static ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope fromJson(String value) {
+  static ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope
+      fromJson(String value) {
     switch (value) {
-      case 'email_invite': return ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope.emailInvite;
-      default: throw ArgumentError(
-        'Unknown ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope: $value'
-      );
+      case 'email_invite':
+        return ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope
+            .emailInvite;
+      default:
+        throw ArgumentError(
+            'Unknown ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope.emailInvite: return 'email_invite';
+      case ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInviteScope
+            .emailInvite:
+        return 'email_invite';
     }
   }
 
@@ -253,18 +314,23 @@ enum ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueEmailInvite
 enum ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope {
   shareableLink;
 
-  static ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope fromJson(String value) {
+  static ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope
+      fromJson(String value) {
     switch (value) {
-      case 'shareable-link': return ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope.shareableLink;
-      default: throw ArgumentError(
-        'Unknown ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope: $value'
-      );
+      case 'shareable-link':
+        return ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope
+            .shareableLink;
+      default:
+        throw ArgumentError(
+            'Unknown ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope.shareableLink: return 'shareable-link';
+      case ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope
+            .shareableLink:
+        return 'shareable-link';
     }
   }
 
@@ -273,25 +339,32 @@ enum ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope {
 }
 
 final class ListAliasesResponseAliasesItemProtectionBypassValueUserAccess {
-
   final String value;
 
-  const ListAliasesResponseAliasesItemProtectionBypassValueUserAccess._(this.value);
+  const ListAliasesResponseAliasesItemProtectionBypassValueUserAccess._(
+      this.value);
 
-  factory ListAliasesResponseAliasesItemProtectionBypassValueUserAccess.fromJson(String value) =>
-    ListAliasesResponseAliasesItemProtectionBypassValueUserAccess._(value);
+  factory ListAliasesResponseAliasesItemProtectionBypassValueUserAccess.fromJson(
+          String value) =>
+      ListAliasesResponseAliasesItemProtectionBypassValueUserAccess._(value);
 
-  static const granted = ListAliasesResponseAliasesItemProtectionBypassValueUserAccess._('granted');
-  static const requested = ListAliasesResponseAliasesItemProtectionBypassValueUserAccess._('requested');
+  static const granted =
+      ListAliasesResponseAliasesItemProtectionBypassValueUserAccess._(
+          'granted');
+  static const requested =
+      ListAliasesResponseAliasesItemProtectionBypassValueUserAccess._(
+          'requested');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListAliasesResponseAliasesItemProtectionBypassValueUserAccess && other.value == value;
+      other is ListAliasesResponseAliasesItemProtectionBypassValueUserAccess &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

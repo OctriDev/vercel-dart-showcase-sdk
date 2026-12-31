@@ -5,268 +5,330 @@ part of 'inline.dart';
 
 // Inline operation models
 final class PutFirewallConfigRequestBodyCrsMaAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyCrsMaAction._(this.value);
 
   factory PutFirewallConfigRequestBodyCrsMaAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyCrsMaAction._(value);
+      PutFirewallConfigRequestBodyCrsMaAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyCrsMaAction._('deny');
   static const log = PutFirewallConfigRequestBodyCrsMaAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is PutFirewallConfigRequestBodyCrsMaAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyCrsMaAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyCrsPhpAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyCrsPhpAction._(this.value);
 
   factory PutFirewallConfigRequestBodyCrsPhpAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyCrsPhpAction._(value);
+      PutFirewallConfigRequestBodyCrsPhpAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyCrsPhpAction._('deny');
   static const log = PutFirewallConfigRequestBodyCrsPhpAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is PutFirewallConfigRequestBodyCrsPhpAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyCrsPhpAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyCrsRceAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyCrsRceAction._(this.value);
 
   factory PutFirewallConfigRequestBodyCrsRceAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyCrsRceAction._(value);
+      PutFirewallConfigRequestBodyCrsRceAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyCrsRceAction._('deny');
   static const log = PutFirewallConfigRequestBodyCrsRceAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is PutFirewallConfigRequestBodyCrsRceAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyCrsRceAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyCrsRfiAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyCrsRfiAction._(this.value);
 
   factory PutFirewallConfigRequestBodyCrsRfiAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyCrsRfiAction._(value);
+      PutFirewallConfigRequestBodyCrsRfiAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyCrsRfiAction._('deny');
   static const log = PutFirewallConfigRequestBodyCrsRfiAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is PutFirewallConfigRequestBodyCrsRfiAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyCrsRfiAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyCrsSdAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyCrsSdAction._(this.value);
 
   factory PutFirewallConfigRequestBodyCrsSdAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyCrsSdAction._(value);
+      PutFirewallConfigRequestBodyCrsSdAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyCrsSdAction._('deny');
   static const log = PutFirewallConfigRequestBodyCrsSdAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is PutFirewallConfigRequestBodyCrsSdAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyCrsSdAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyCrsSfAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyCrsSfAction._(this.value);
 
   factory PutFirewallConfigRequestBodyCrsSfAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyCrsSfAction._(value);
+      PutFirewallConfigRequestBodyCrsSfAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyCrsSfAction._('deny');
   static const log = PutFirewallConfigRequestBodyCrsSfAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is PutFirewallConfigRequestBodyCrsSfAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyCrsSfAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyCrsSqliAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyCrsSqliAction._(this.value);
 
   factory PutFirewallConfigRequestBodyCrsSqliAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyCrsSqliAction._(value);
+      PutFirewallConfigRequestBodyCrsSqliAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyCrsSqliAction._('deny');
   static const log = PutFirewallConfigRequestBodyCrsSqliAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigRequestBodyCrsSqliAction && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyCrsSqliAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyCrsXssAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyCrsXssAction._(this.value);
 
   factory PutFirewallConfigRequestBodyCrsXssAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyCrsXssAction._(value);
+      PutFirewallConfigRequestBodyCrsXssAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyCrsXssAction._('deny');
   static const log = PutFirewallConfigRequestBodyCrsXssAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is PutFirewallConfigRequestBodyCrsXssAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyCrsXssAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyIpsItemAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyIpsItemAction._(this.value);
 
   factory PutFirewallConfigRequestBodyIpsItemAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyIpsItemAction._(value);
+      PutFirewallConfigRequestBodyIpsItemAction._(value);
 
   static const deny = PutFirewallConfigRequestBodyIpsItemAction._('deny');
-  static const challenge = PutFirewallConfigRequestBodyIpsItemAction._('challenge');
+  static const challenge =
+      PutFirewallConfigRequestBodyIpsItemAction._('challenge');
   static const log = PutFirewallConfigRequestBodyIpsItemAction._('log');
   static const bypass = PutFirewallConfigRequestBodyIpsItemAction._('bypass');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is PutFirewallConfigRequestBodyIpsItemAction && other.value == value;
+  bool operator ==(Object other) =>
+      other is PutFirewallConfigRequestBodyIpsItemAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyRulesItemActionMitigateAction {
-
   final String value;
 
   const PutFirewallConfigRequestBodyRulesItemActionMitigateAction._(this.value);
 
-  factory PutFirewallConfigRequestBodyRulesItemActionMitigateAction.fromJson(String value) =>
-    PutFirewallConfigRequestBodyRulesItemActionMitigateAction._(value);
+  factory PutFirewallConfigRequestBodyRulesItemActionMitigateAction.fromJson(
+          String value) =>
+      PutFirewallConfigRequestBodyRulesItemActionMitigateAction._(value);
 
-  static const log = PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('log');
-  static const challenge = PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('challenge');
-  static const deny = PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('deny');
-  static const bypass = PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('bypass');
-  static const rateLimit = PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('rate_limit');
-  static const redirect = PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('redirect');
+  static const log =
+      PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('log');
+  static const challenge =
+      PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('challenge');
+  static const deny =
+      PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('deny');
+  static const bypass =
+      PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('bypass');
+  static const rateLimit =
+      PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('rate_limit');
+  static const redirect =
+      PutFirewallConfigRequestBodyRulesItemActionMitigateAction._('redirect');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PutFirewallConfigRequestBodyRulesItemActionMitigateAction && other.value == value;
+      other is PutFirewallConfigRequestBodyRulesItemActionMitigateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp {
-
   final String value;
 
-  const PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(this.value);
+  const PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+      this.value);
 
-  factory PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp.fromJson(String value) =>
-    PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(value);
+  factory PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp.fromJson(
+          String value) =>
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          value);
 
-  static const re = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('re');
-  static const eq = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('eq');
-  static const neq = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('neq');
-  static const ex = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('ex');
-  static const nex = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('nex');
-  static const inc = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('inc');
-  static const ninc = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('ninc');
-  static const pre = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('pre');
-  static const suf = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('suf');
-  static const sub = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('sub');
-  static const gt = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('gt');
-  static const gte = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('gte');
-  static const lt = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('lt');
-  static const lte = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('lte');
-  static const list = PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._('list');
+  static const re =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          're');
+  static const eq =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'eq');
+  static const neq =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'neq');
+  static const ex =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'ex');
+  static const nex =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'nex');
+  static const inc =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'inc');
+  static const ninc =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'ninc');
+  static const pre =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'pre');
+  static const suf =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'suf');
+  static const sub =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'sub');
+  static const gt =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'gt');
+  static const gte =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'gte');
+  static const lt =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'lt');
+  static const lte =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'lte');
+  static const list =
+      PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp._(
+          'list');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp && other.value == value;
+      other
+          is PutFirewallConfigRequestBodyRulesItemConditionGroupItemConditionsItemOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

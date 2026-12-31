@@ -4,35 +4,40 @@
 part of 'security_create.dart';
 
 // security_create domain models
-sealed class CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders extends SdkUnion {
+sealed class CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders
+    extends SdkUnion {
   const CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders();
-  factory CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders.fromJson(Object? json) {
+  factory CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersPresetModel(
-        CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersPreset.fromJson(json as String)
-      );
+          CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders"
-    );
+        "No variant matched for CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders");
   }
 }
 
 final class CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersList
-  extends CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders {
+    extends CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders {
   final List<String> value;
-  const CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersPresetModel
-  extends CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders {
-  final CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersPreset value;
-  const CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeaders {
+  final CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersPreset
+      value;
+  const CreateSecurityFirewallConfigByConfigVersionActivateResponseLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

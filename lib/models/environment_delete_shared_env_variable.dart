@@ -4,60 +4,77 @@
 part of 'environment.dart';
 
 // environment domain models
-sealed class DeleteSharedEnvVariableResponseFailedItemErrorTarget extends SdkUnion {
+sealed class DeleteSharedEnvVariableResponseFailedItemErrorTarget
+    extends SdkUnion {
   const DeleteSharedEnvVariableResponseFailedItemErrorTarget();
-  factory DeleteSharedEnvVariableResponseFailedItemErrorTarget.fromJson(Object? json) {
+  factory DeleteSharedEnvVariableResponseFailedItemErrorTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return DeleteSharedEnvVariableResponseFailedItemErrorTargetList(
-        json.map((item) => DeleteSharedEnvVariableResponseFailedItemErrorTargetItem.fromJson(item as String)).toList()
-      );
+      return DeleteSharedEnvVariableResponseFailedItemErrorTargetList(json
+          .map((item) =>
+              DeleteSharedEnvVariableResponseFailedItemErrorTargetItem.fromJson(
+                  item as String))
+          .toList());
     }
     try {
       return DeleteSharedEnvVariableResponseFailedItemErrorTargetPresetModel(
-        DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset.fromJson(json as String)
-      );
+          DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteSharedEnvVariableResponseFailedItemErrorTarget");
+    throw FormatException(
+        "No variant matched for DeleteSharedEnvVariableResponseFailedItemErrorTarget");
   }
 }
 
 final class DeleteSharedEnvVariableResponseFailedItemErrorTargetList
-  extends DeleteSharedEnvVariableResponseFailedItemErrorTarget {
+    extends DeleteSharedEnvVariableResponseFailedItemErrorTarget {
   final List<DeleteSharedEnvVariableResponseFailedItemErrorTargetItem> value;
   const DeleteSharedEnvVariableResponseFailedItemErrorTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class DeleteSharedEnvVariableResponseFailedItemErrorTargetPresetModel
-  extends DeleteSharedEnvVariableResponseFailedItemErrorTarget {
+    extends DeleteSharedEnvVariableResponseFailedItemErrorTarget {
   final DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset value;
-  const DeleteSharedEnvVariableResponseFailedItemErrorTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteSharedEnvVariableResponseFailedItemErrorTargetPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-sealed class DeleteSharedEnvVariableResponseFailedItemErrorValue extends SdkUnion {
+sealed class DeleteSharedEnvVariableResponseFailedItemErrorValue
+    extends SdkUnion {
   const DeleteSharedEnvVariableResponseFailedItemErrorValue();
-  factory DeleteSharedEnvVariableResponseFailedItemErrorValue.fromJson(Object? json) {
-    if (json is String) { return DeleteSharedEnvVariableResponseFailedItemErrorValueString(json); }
-    if (json is List) {
-      return DeleteSharedEnvVariableResponseFailedItemErrorValueList(
-        json.map((item) => DeleteSharedEnvVariableResponseFailedItemErrorValueItem.fromJson(item as String)).toList()
-      );
+  factory DeleteSharedEnvVariableResponseFailedItemErrorValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return DeleteSharedEnvVariableResponseFailedItemErrorValueString(json);
     }
-    throw FormatException("No variant matched for DeleteSharedEnvVariableResponseFailedItemErrorValue");
+    if (json is List) {
+      return DeleteSharedEnvVariableResponseFailedItemErrorValueList(json
+          .map((item) =>
+              DeleteSharedEnvVariableResponseFailedItemErrorValueItem.fromJson(
+                  item as String))
+          .toList());
+    }
+    throw FormatException(
+        "No variant matched for DeleteSharedEnvVariableResponseFailedItemErrorValue");
   }
 }
 
 final class DeleteSharedEnvVariableResponseFailedItemErrorValueString
-  extends DeleteSharedEnvVariableResponseFailedItemErrorValue {
+    extends DeleteSharedEnvVariableResponseFailedItemErrorValue {
   final String value;
   const DeleteSharedEnvVariableResponseFailedItemErrorValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteSharedEnvVariableResponseFailedItemErrorValueList
-  extends DeleteSharedEnvVariableResponseFailedItemErrorValue {
+    extends DeleteSharedEnvVariableResponseFailedItemErrorValue {
   final List<DeleteSharedEnvVariableResponseFailedItemErrorValueItem> value;
   const DeleteSharedEnvVariableResponseFailedItemErrorValueList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }

@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType {
   app;
 
-  static ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType fromJson(String value) {
+  static ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType
+      fromJson(String value) {
     switch (value) {
-      case 'app': return ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType.app;
-      default: throw ArgumentError('Unknown ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType: $value');
+      case 'app':
+        return ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType
+            .app;
+      default:
+        throw ArgumentError(
+            'Unknown ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType.app: return 'app';
+      case ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType
+            .app:
+        return 'app';
     }
   }
 
@@ -25,65 +32,79 @@ enum ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType {
 }
 
 final class ListTeamFlagSettingsResponseObjectDataItemEnabled {
-
   final bool value;
 
   const ListTeamFlagSettingsResponseObjectDataItemEnabled._(this.value);
 
-  factory ListTeamFlagSettingsResponseObjectDataItemEnabled.fromJson(bool value) =>
-    ListTeamFlagSettingsResponseObjectDataItemEnabled._(value);
+  factory ListTeamFlagSettingsResponseObjectDataItemEnabled.fromJson(
+          bool value) =>
+      ListTeamFlagSettingsResponseObjectDataItemEnabled._(value);
 
-  static const false_ = ListTeamFlagSettingsResponseObjectDataItemEnabled._(false);
-  static const true_ = ListTeamFlagSettingsResponseObjectDataItemEnabled._(true);
+  static const false_ =
+      ListTeamFlagSettingsResponseObjectDataItemEnabled._(false);
+  static const true_ =
+      ListTeamFlagSettingsResponseObjectDataItemEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListTeamFlagSettingsResponseObjectDataItemEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListTeamFlagSettingsResponseObjectDataItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListTeamFlagSettingsResponseObjectDataItemTypeName {
-
   final String value;
 
   const ListTeamFlagSettingsResponseObjectDataItemTypeName._(this.value);
 
-  factory ListTeamFlagSettingsResponseObjectDataItemTypeName.fromJson(String value) =>
-    ListTeamFlagSettingsResponseObjectDataItemTypeName._(value);
+  factory ListTeamFlagSettingsResponseObjectDataItemTypeName.fromJson(
+          String value) =>
+      ListTeamFlagSettingsResponseObjectDataItemTypeName._(value);
 
-  static const settings = ListTeamFlagSettingsResponseObjectDataItemTypeName._('settings');
+  static const settings =
+      ListTeamFlagSettingsResponseObjectDataItemTypeName._('settings');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListTeamFlagSettingsResponseObjectDataItemTypeName && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListTeamFlagSettingsResponseObjectDataItemTypeName &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType {
   vercelCi;
 
-  static ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType fromJson(String value) {
+  static ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType
+      fromJson(String value) {
     switch (value) {
-      case 'vercel-ci': return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType.vercelCi;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType: $value'
-      );
+      case 'vercel-ci':
+        return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType
+            .vercelCi;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType.vercelCi: return 'vercel-ci';
+      case ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType
+            .vercelCi:
+        return 'vercel-ci';
     }
   }
 
@@ -94,18 +115,23 @@ enum ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelCiType {
 enum ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType {
   vercelNativeChecks;
 
-  static ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType fromJson(String value) {
+  static ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType
+      fromJson(String value) {
     switch (value) {
-      case 'vercel-native-checks': return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType.vercelNativeChecks;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType: $value'
-      );
+      case 'vercel-native-checks':
+        return ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType
+            .vercelNativeChecks;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType.vercelNativeChecks: return 'vercel-native-checks';
+      case ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksType
+            .vercelNativeChecks:
+        return 'vercel-native-checks';
     }
   }
 
@@ -116,16 +142,23 @@ enum ListVercelCiInvocationAttemptsResponseAttemptsItemSourceVercelNativeChecksT
 enum ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType {
   vercelCi;
 
-  static ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType fromJson(String value) {
+  static ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType
+      fromJson(String value) {
     switch (value) {
-      case 'vercel-ci': return ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType.vercelCi;
-      default: throw ArgumentError('Unknown ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType: $value');
+      case 'vercel-ci':
+        return ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType
+            .vercelCi;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType.vercelCi: return 'vercel-ci';
+      case ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType
+            .vercelCi:
+        return 'vercel-ci';
     }
   }
 
@@ -136,18 +169,23 @@ enum ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType {
 enum ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType {
   vercelNativeChecks;
 
-  static ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType fromJson(String value) {
+  static ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType
+      fromJson(String value) {
     switch (value) {
-      case 'vercel-native-checks': return ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType.vercelNativeChecks;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType: $value'
-      );
+      case 'vercel-native-checks':
+        return ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType
+            .vercelNativeChecks;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType.vercelNativeChecks: return 'vercel-native-checks';
+      case ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType
+            .vercelNativeChecks:
+        return 'vercel-native-checks';
     }
   }
 
@@ -158,18 +196,23 @@ enum ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecksType 
 enum ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult {
   succeeded;
 
-  static ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult fromJson(String value) {
+  static ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult
+      fromJson(String value) {
     switch (value) {
-      case 'succeeded': return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult.succeeded;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult: $value'
-      );
+      case 'succeeded':
+        return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult
+            .succeeded;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult.succeeded: return 'succeeded';
+      case ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult
+            .succeeded:
+        return 'succeeded';
     }
   }
 
@@ -180,18 +223,23 @@ enum ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSucceededResult {
 enum ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult {
   failed;
 
-  static ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult fromJson(String value) {
+  static ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult
+      fromJson(String value) {
     switch (value) {
-      case 'failed': return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult.failed;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult: $value'
-      );
+      case 'failed':
+        return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult
+            .failed;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult.failed: return 'failed';
+      case ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult
+            .failed:
+        return 'failed';
     }
   }
 
@@ -202,18 +250,23 @@ enum ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionFailedResult {
 enum ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult {
   skipped;
 
-  static ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult fromJson(String value) {
+  static ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult
+      fromJson(String value) {
     switch (value) {
-      case 'skipped': return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult.skipped;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult: $value'
-      );
+      case 'skipped':
+        return ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult
+            .skipped;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult.skipped: return 'skipped';
+      case ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult
+            .skipped:
+        return 'skipped';
     }
   }
 
@@ -224,18 +277,23 @@ enum ListVercelCiJobRunsResponseJobRunsItemCompletedConclusionSkippedResult {
 enum ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind {
   command;
 
-  static ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind fromJson(String value) {
+  static ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+      fromJson(String value) {
     switch (value) {
-      case 'command': return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind.command;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind: $value'
-      );
+      case 'command':
+        return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+            .command;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind.command: return 'command';
+      case ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+            .command:
+        return 'command';
     }
   }
 
@@ -246,18 +304,23 @@ enum ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind 
 enum ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind {
   deployment;
 
-  static ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind fromJson(String value) {
+  static ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+      fromJson(String value) {
     switch (value) {
-      case 'deployment': return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind.deployment;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind: $value'
-      );
+      case 'deployment':
+        return ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+            .deployment;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind.deployment: return 'deployment';
+      case ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+            .deployment:
+        return 'deployment';
     }
   }
 
@@ -266,44 +329,58 @@ enum ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKi
 }
 
 final class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget {
-
   final String value;
 
-  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget._(this.value);
+  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget._(
+      this.value);
 
-  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget.fromJson(String value) =>
-    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget._(value);
+  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget.fromJson(
+          String value) =>
+      ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+          ._(value);
 
-  static const production = ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget._('production');
-  static const preview = ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget._('preview');
+  static const production =
+      ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+          ._('production');
+  static const preview =
+      ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+          ._('preview');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget && other.value == value;
+      other
+          is ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult {
   succeeded;
 
-  static ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult fromJson(String value) {
+  static ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult
+      fromJson(String value) {
     switch (value) {
-      case 'succeeded': return ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult.succeeded;
-      default: throw ArgumentError(
-        'Unknown ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult: $value'
-      );
+      case 'succeeded':
+        return ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult
+            .succeeded;
+      default:
+        throw ArgumentError(
+            'Unknown ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult.succeeded: return 'succeeded';
+      case ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSucceededResult
+            .succeeded:
+        return 'succeeded';
     }
   }
 

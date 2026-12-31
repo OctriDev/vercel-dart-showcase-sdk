@@ -5,12 +5,12 @@ part of 'bulk_redirects.dart';
 
 // bulk_redirects domain models
 final class GetRedirectsSortBy {
-
   final String value;
 
   const GetRedirectsSortBy._(this.value);
 
-  factory GetRedirectsSortBy.fromJson(String value) => GetRedirectsSortBy._(value);
+  factory GetRedirectsSortBy.fromJson(String value) =>
+      GetRedirectsSortBy._(value);
 
   static const source = GetRedirectsSortBy._('source');
   static const destination = GetRedirectsSortBy._('destination');
@@ -18,10 +18,13 @@ final class GetRedirectsSortBy {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetRedirectsSortBy && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetRedirectsSortBy && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

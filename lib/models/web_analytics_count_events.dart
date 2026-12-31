@@ -48,8 +48,7 @@ class CountEventsResponseDataWithBrowserName implements SdkJsonModel {
     required this.utmSource,
     required this.utmTerm,
     required this.visitorId,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   CountEventsResponseDataWithBrowserName Function({
@@ -96,131 +95,194 @@ class CountEventsResponseDataWithBrowserName implements SdkJsonModel {
     Object? utmSource = sdkOmittedValue,
     Object? utmTerm = sdkOmittedValue,
     Object? visitorId = sdkOmittedValue,
-  }) => CountEventsResponseDataWithBrowserName(
-    browserName: identical(browserName, sdkOmittedValue) ? this.browserName : browserName as String,
-    country: identical(country, sdkOmittedValue) ? this.country : country as String,
-    deviceType: identical(deviceType, sdkOmittedValue) ? this.deviceType : deviceType as String,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    eventData: identical(eventData, sdkOmittedValue) ? this.eventData : eventData as String,
-    eventName: identical(eventName, sdkOmittedValue) ? this.eventName : eventName as String,
-    flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String,
-    osName: identical(osName, sdkOmittedValue) ? this.osName : osName as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    referrerHostname: identical(referrerHostname, sdkOmittedValue) ? this.referrerHostname : referrerHostname as String,
-    requestHostname: identical(requestHostname, sdkOmittedValue) ? this.requestHostname : requestHostname as String,
-    requestPath: identical(requestPath, sdkOmittedValue) ? this.requestPath : requestPath as String,
-    route: identical(route, sdkOmittedValue) ? this.route : route as String,
-    utmCampaign: identical(utmCampaign, sdkOmittedValue) ? this.utmCampaign : utmCampaign as String,
-    utmContent: identical(utmContent, sdkOmittedValue) ? this.utmContent : utmContent as String,
-    utmMedium: identical(utmMedium, sdkOmittedValue) ? this.utmMedium : utmMedium as String,
-    utmSource: identical(utmSource, sdkOmittedValue) ? this.utmSource : utmSource as String,
-    utmTerm: identical(utmTerm, sdkOmittedValue) ? this.utmTerm : utmTerm as String,
-    visitorId: identical(visitorId, sdkOmittedValue) ? this.visitorId : visitorId as String,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      CountEventsResponseDataWithBrowserName(
+        browserName: identical(browserName, sdkOmittedValue)
+            ? this.browserName
+            : browserName as String,
+        country: identical(country, sdkOmittedValue)
+            ? this.country
+            : country as String,
+        deviceType: identical(deviceType, sdkOmittedValue)
+            ? this.deviceType
+            : deviceType as String,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        eventData: identical(eventData, sdkOmittedValue)
+            ? this.eventData
+            : eventData as String,
+        eventName: identical(eventName, sdkOmittedValue)
+            ? this.eventName
+            : eventName as String,
+        flags: identical(flags, sdkOmittedValue) ? this.flags : flags as String,
+        osName:
+            identical(osName, sdkOmittedValue) ? this.osName : osName as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        referrerHostname: identical(referrerHostname, sdkOmittedValue)
+            ? this.referrerHostname
+            : referrerHostname as String,
+        requestHostname: identical(requestHostname, sdkOmittedValue)
+            ? this.requestHostname
+            : requestHostname as String,
+        requestPath: identical(requestPath, sdkOmittedValue)
+            ? this.requestPath
+            : requestPath as String,
+        route: identical(route, sdkOmittedValue) ? this.route : route as String,
+        utmCampaign: identical(utmCampaign, sdkOmittedValue)
+            ? this.utmCampaign
+            : utmCampaign as String,
+        utmContent: identical(utmContent, sdkOmittedValue)
+            ? this.utmContent
+            : utmContent as String,
+        utmMedium: identical(utmMedium, sdkOmittedValue)
+            ? this.utmMedium
+            : utmMedium as String,
+        utmSource: identical(utmSource, sdkOmittedValue)
+            ? this.utmSource
+            : utmSource as String,
+        utmTerm: identical(utmTerm, sdkOmittedValue)
+            ? this.utmTerm
+            : utmTerm as String,
+        visitorId: identical(visitorId, sdkOmittedValue)
+            ? this.visitorId
+            : visitorId as String,
+        additionalProperties: additionalProperties,
+      );
 
-  factory CountEventsResponseDataWithBrowserName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CountEventsResponseDataWithBrowserName(
-    browserName: sdkRequired<String>(json['browserName'] as String?, 'browserName'),
-    country: sdkRequired<String>(json['country'] as String?, 'country'),
-    deviceType: sdkRequired<String>(json['deviceType'] as String?, 'deviceType'),
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    eventData: sdkRequired<String>(json['eventData'] as String?, 'eventData'),
-    eventName: sdkRequired<String>(json['eventName'] as String?, 'eventName'),
-    flags: sdkRequired<String>(json['flags'] as String?, 'flags'),
-    osName: sdkRequired<String>(json['osName'] as String?, 'osName'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    referrerHostname: sdkRequired<String>(json['referrerHostname'] as String?, 'referrerHostname'),
-    requestHostname: sdkRequired<String>(json['requestHostname'] as String?, 'requestHostname'),
-    requestPath: sdkRequired<String>(json['requestPath'] as String?, 'requestPath'),
-    route: sdkRequired<String>(json['route'] as String?, 'route'),
-    utmCampaign: sdkRequired<String>(json['utmCampaign'] as String?, 'utmCampaign'),
-    utmContent: sdkRequired<String>(json['utmContent'] as String?, 'utmContent'),
-    utmMedium: sdkRequired<String>(json['utmMedium'] as String?, 'utmMedium'),
-    utmSource: sdkRequired<String>(json['utmSource'] as String?, 'utmSource'),
-    utmTerm: sdkRequired<String>(json['utmTerm'] as String?, 'utmTerm'),
-    visitorId: sdkRequired<String>(json['visitorId'] as String?, 'visitorId'),
-    additionalProperties: Map.of(json)..removeWhere(
-      (key, _) => const <String>{
-        'browserName',
-        'country',
-        'deviceType',
-        'environment',
-        'eventData',
-        'eventName',
-        'flags',
-        'osName',
-        'projectId',
-        'projectName',
-        'referrerHostname',
-        'requestHostname',
-        'requestPath',
-        'route',
-        'utmCampaign',
-        'utmContent',
-        'utmMedium',
-        'utmSource',
-        'utmTerm',
-        'visitorId',
-      }.contains(key)
-    ),
-  ), json);
+  factory CountEventsResponseDataWithBrowserName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CountEventsResponseDataWithBrowserName(
+            browserName: sdkRequired<String>(
+                json['browserName'] as String?, 'browserName'),
+            country: sdkRequired<String>(json['country'] as String?, 'country'),
+            deviceType: sdkRequired<String>(
+                json['deviceType'] as String?, 'deviceType'),
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            eventData:
+                sdkRequired<String>(json['eventData'] as String?, 'eventData'),
+            eventName:
+                sdkRequired<String>(json['eventName'] as String?, 'eventName'),
+            flags: sdkRequired<String>(json['flags'] as String?, 'flags'),
+            osName: sdkRequired<String>(json['osName'] as String?, 'osName'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            referrerHostname: sdkRequired<String>(
+                json['referrerHostname'] as String?, 'referrerHostname'),
+            requestHostname: sdkRequired<String>(
+                json['requestHostname'] as String?, 'requestHostname'),
+            requestPath: sdkRequired<String>(
+                json['requestPath'] as String?, 'requestPath'),
+            route: sdkRequired<String>(json['route'] as String?, 'route'),
+            utmCampaign: sdkRequired<String>(
+                json['utmCampaign'] as String?, 'utmCampaign'),
+            utmContent: sdkRequired<String>(
+                json['utmContent'] as String?, 'utmContent'),
+            utmMedium:
+                sdkRequired<String>(json['utmMedium'] as String?, 'utmMedium'),
+            utmSource:
+                sdkRequired<String>(json['utmSource'] as String?, 'utmSource'),
+            utmTerm: sdkRequired<String>(json['utmTerm'] as String?, 'utmTerm'),
+            visitorId:
+                sdkRequired<String>(json['visitorId'] as String?, 'visitorId'),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{
+                    'browserName',
+                    'country',
+                    'deviceType',
+                    'environment',
+                    'eventData',
+                    'eventName',
+                    'flags',
+                    'osName',
+                    'projectId',
+                    'projectName',
+                    'referrerHostname',
+                    'requestHostname',
+                    'requestPath',
+                    'route',
+                    'utmCampaign',
+                    'utmContent',
+                    'utmMedium',
+                    'utmSource',
+                    'utmTerm',
+                    'visitorId',
+                  }.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'browserName': browserName,
-    'country': country,
-    'deviceType': deviceType,
-    'environment': environment,
-    'eventData': eventData,
-    'eventName': eventName,
-    'flags': flags,
-    'osName': osName,
-    'projectId': projectId,
-    'projectName': projectName,
-    'referrerHostname': referrerHostname,
-    'requestHostname': requestHostname,
-    'requestPath': requestPath,
-    'route': route,
-    'utmCampaign': utmCampaign,
-    'utmContent': utmContent,
-    'utmMedium': utmMedium,
-    'utmSource': utmSource,
-    'utmTerm': utmTerm,
-    'visitorId': visitorId,
-  };
+        ...additionalProperties,
+        'browserName': browserName,
+        'country': country,
+        'deviceType': deviceType,
+        'environment': environment,
+        'eventData': eventData,
+        'eventName': eventName,
+        'flags': flags,
+        'osName': osName,
+        'projectId': projectId,
+        'projectName': projectName,
+        'referrerHostname': referrerHostname,
+        'requestHostname': requestHostname,
+        'requestPath': requestPath,
+        'route': route,
+        'utmCampaign': utmCampaign,
+        'utmContent': utmContent,
+        'utmMedium': utmMedium,
+        'utmSource': utmSource,
+        'utmTerm': utmTerm,
+        'visitorId': visitorId,
+      };
 }
 
 class CountEventsResponseDataWithCount implements SdkJsonModel {
   final double count;
   final double visitors;
 
-  const CountEventsResponseDataWithCount({required this.count, required this.visitors});
+  const CountEventsResponseDataWithCount(
+      {required this.count, required this.visitors});
 
-  CountEventsResponseDataWithCount Function({double count, double visitors}) get copyWith => _copyWith;
+  CountEventsResponseDataWithCount Function({double count, double visitors})
+      get copyWith => _copyWith;
 
   CountEventsResponseDataWithCount _copyWith({
     Object? count = sdkOmittedValue,
     Object? visitors = sdkOmittedValue,
-  }) => CountEventsResponseDataWithCount(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    visitors: identical(visitors, sdkOmittedValue) ? this.visitors : visitors as double,
-  );
+  }) =>
+      CountEventsResponseDataWithCount(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        visitors: identical(visitors, sdkOmittedValue)
+            ? this.visitors
+            : visitors as double,
+      );
 
-  factory CountEventsResponseDataWithCount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CountEventsResponseDataWithCount(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    visitors: sdkRequired<double>((json['visitors'] as num?)?.toDouble(), 'visitors'),
-  ), json);
+  factory CountEventsResponseDataWithCount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CountEventsResponseDataWithCount(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            visitors: sdkRequired<double>(
+                (json['visitors'] as num?)?.toDouble(), 'visitors'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'visitors': visitors,
-  };
+        'count': count,
+        'visitors': visitors,
+      };
 }
 
 sealed class CountEventsResponseData extends SdkUnion {
@@ -229,42 +291,55 @@ sealed class CountEventsResponseData extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = CountEventsResponseDataWithBrowserName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CountEventsResponseDataWithBrowserNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return CountEventsResponseDataWithBrowserNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = CountEventsResponseDataWithCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CountEventsResponseDataWith(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return CountEventsResponseDataWith(value);
+        }
       } catch (_) {}
     }
     try {
       return CountEventsResponseDataWithBrowserNameModel(
-        CountEventsResponseDataWithBrowserName.fromJson(json as Map<String, dynamic>)
-      );
+          CountEventsResponseDataWithBrowserName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return CountEventsResponseDataWith(CountEventsResponseDataWithCount.fromJson(json as Map<String, dynamic>));
+      return CountEventsResponseDataWith(
+          CountEventsResponseDataWithCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for CountEventsResponseData");
   }
 }
 
-final class CountEventsResponseDataWithBrowserNameModel extends CountEventsResponseData {
+final class CountEventsResponseDataWithBrowserNameModel
+    extends CountEventsResponseData {
   final CountEventsResponseDataWithBrowserName value;
   const CountEventsResponseDataWithBrowserNameModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CountEventsResponseDataWith extends CountEventsResponseData {
   final CountEventsResponseDataWithCount value;
   const CountEventsResponseDataWith(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class CountEventsSince extends SdkUnion {
   const CountEventsSince();
   factory CountEventsSince.fromJson(Object? json) {
-    if (json is String) { return CountEventsSinceString(json); }
-    if (json is num) { return CountEventsSinceDouble(json.toDouble()); }
+    if (json is String) {
+      return CountEventsSinceString(json);
+    }
+    if (json is num) {
+      return CountEventsSinceDouble(json.toDouble());
+    }
     throw FormatException("No variant matched for CountEventsSince");
   }
 }
@@ -272,20 +347,26 @@ sealed class CountEventsSince extends SdkUnion {
 final class CountEventsSinceDouble extends CountEventsSince {
   final double value;
   const CountEventsSinceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CountEventsSinceString extends CountEventsSince {
   final String value;
   const CountEventsSinceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class CountEventsUntil extends SdkUnion {
   const CountEventsUntil();
   factory CountEventsUntil.fromJson(Object? json) {
-    if (json is String) { return CountEventsUntilString(json); }
-    if (json is num) { return CountEventsUntilDouble(json.toDouble()); }
+    if (json is String) {
+      return CountEventsUntilString(json);
+    }
+    if (json is num) {
+      return CountEventsUntilDouble(json.toDouble());
+    }
     throw FormatException("No variant matched for CountEventsUntil");
   }
 }
@@ -293,11 +374,13 @@ sealed class CountEventsUntil extends SdkUnion {
 final class CountEventsUntilDouble extends CountEventsUntil {
   final double value;
   const CountEventsUntilDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CountEventsUntilString extends CountEventsUntil {
   final String value;
   const CountEventsUntilString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

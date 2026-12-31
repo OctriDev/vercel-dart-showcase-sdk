@@ -5,173 +5,232 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled._(this.value);
+  const UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled._(value);
+  factory UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled
+          ._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled._(false);
-  static const true_ = UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled
+          ._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDefaultResourceConfigElasticConcurrencyEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta._(this.value);
+  const UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta._(value);
+  factory UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta._(
+          value);
 
-  static const false_ = UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta._(false);
-  static const true_ = UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta._(
+          false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDefaultResourceConfigEnableFunctionsBeta &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDefaultResourceConfigFluid {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseDefaultResourceConfigFluid._(this.value);
 
-  factory UpdateMicrofrontendsResponseDefaultResourceConfigFluid.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDefaultResourceConfigFluid._(value);
+  factory UpdateMicrofrontendsResponseDefaultResourceConfigFluid.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDefaultResourceConfigFluid._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseDefaultResourceConfigFluid._(false);
-  static const true_ = UpdateMicrofrontendsResponseDefaultResourceConfigFluid._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigFluid._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigFluid._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDefaultResourceConfigFluid && other.value == value;
+      other is UpdateMicrofrontendsResponseDefaultResourceConfigFluid &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType._(this.value);
+  const UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType.fromJson(String value) =>
-    UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType._(value);
+  factory UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._(value);
 
-  static const performance = UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType._('performance');
-  static const performanceXl = UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType._('performance_xl');
-  static const standard = UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType._('standard');
-  static const standardLegacy = UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType._('standard_legacy');
+  static const performance =
+      UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._('performance');
+  static const performanceXl =
+      UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._('performance_xl');
+  static const standard =
+      UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._('standard');
+  static const standardLegacy =
+      UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType
+          ._('standard_legacy');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDefaultResourceConfigFunctionDefaultMemoryType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover._(this.value);
+  const UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover._(value);
+  factory UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover
+          ._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover._(false);
-  static const true_ = UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover
+          ._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDefaultResourceConfigFunctionZeroConfigFailover &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled._(this.value);
+  const UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled._(value);
+  factory UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled._(false);
-  static const true_ = UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDefaultResourceConfigIsNSNBDisabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled._(this.value);
+  const UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled._(value);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled
+          ._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled._(false);
-  static const true_ = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled
+          ._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Customer-configurable deployment sources. Every deploy classifies to exactly one. JSON schema in
@@ -186,149 +245,190 @@ final class UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEna
 /// They're not in this union because they aren't customer-configurable; they bypass `checkDeploymentSources` entirely.
 /// v0 is intentionally NOT among them: like the CLI, it's a real product surface and is policy-controllable.
 final class UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(this.value);
+  const UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(String value) =>
-    UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._(value);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._(value);
 
-  static const cli = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('cli');
-  static const deployHook = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('deploy-hook');
-  static const git = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('git');
-  static const integration = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('integration');
-  static const restApi = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('rest-api');
-  static const v0 = UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem._('v0');
+  static const cli =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('cli');
+  static const deployHook =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('deploy-hook');
+  static const git =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('git');
+  static const integration =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('integration');
+  static const restApi =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('rest-api');
+  static const v0 =
+      UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled._(this.value);
+  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled._(value);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled._(
+          value);
 
-  static const false_ = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled._(false);
-  static const true_ = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled._(
+          false);
+  static const true_ =
+      UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDirectoryListing {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseDirectoryListing._(this.value);
 
   factory UpdateMicrofrontendsResponseDirectoryListing.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseDirectoryListing._(value);
+      UpdateMicrofrontendsResponseDirectoryListing._(value);
 
   static const false_ = UpdateMicrofrontendsResponseDirectoryListing._(false);
   static const true_ = UpdateMicrofrontendsResponseDirectoryListing._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseDirectoryListing && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseDirectoryListing &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemAction {
-
   final String value;
 
   const UpdateMicrofrontendsResponseDismissedToastsItemAction._(this.value);
 
-  factory UpdateMicrofrontendsResponseDismissedToastsItemAction.fromJson(String value) =>
-    UpdateMicrofrontendsResponseDismissedToastsItemAction._(value);
+  factory UpdateMicrofrontendsResponseDismissedToastsItemAction.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseDismissedToastsItemAction._(value);
 
-  static const accept = UpdateMicrofrontendsResponseDismissedToastsItemAction._('accept');
-  static const cancel = UpdateMicrofrontendsResponseDismissedToastsItemAction._('cancel');
-  static const delete = UpdateMicrofrontendsResponseDismissedToastsItemAction._('delete');
+  static const accept =
+      UpdateMicrofrontendsResponseDismissedToastsItemAction._('accept');
+  static const cancel =
+      UpdateMicrofrontendsResponseDismissedToastsItemAction._('cancel');
+  static const delete =
+      UpdateMicrofrontendsResponseDismissedToastsItemAction._('delete');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseDismissedToastsItemAction && other.value == value;
+      other is UpdateMicrofrontendsResponseDismissedToastsItemAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments._(this.value);
+  const UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments._(value);
+  factory UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments._(false);
-  static const true_ = UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments && other.value == value;
+      other is UpdateMicrofrontendsResponseEnableAffectedProjectsDeployments &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseEnableExternalRewriteCaching {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseEnableExternalRewriteCaching._(this.value);
 
-  factory UpdateMicrofrontendsResponseEnableExternalRewriteCaching.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseEnableExternalRewriteCaching._(value);
+  factory UpdateMicrofrontendsResponseEnableExternalRewriteCaching.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseEnableExternalRewriteCaching._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseEnableExternalRewriteCaching._(false);
-  static const true_ = UpdateMicrofrontendsResponseEnableExternalRewriteCaching._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseEnableExternalRewriteCaching._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseEnableExternalRewriteCaching._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseEnableExternalRewriteCaching && other.value == value;
+      other is UpdateMicrofrontendsResponseEnableExternalRewriteCaching &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

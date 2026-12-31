@@ -42,7 +42,6 @@ Future<GetRoutesResponse> getRoutes(ClientConfig config,
       .data;
 }
 
-
 /// Stages routing rules for a project and returns the new staged version. Set `overwrite` to replace all existing
 /// rules; otherwise, submitted rules are merged with existing rules by ID. Each item in `routes` must include an `id`,
 /// `name`, and route configuration with `src`.
@@ -68,11 +67,11 @@ Future<StageRoutesResponse> stageRoutes(ClientConfig config,
             'routes': SdkUtils.optional(routes)
           },
           operationId: 'stageRoutes',
-          fromJsonRaw: (value) => StageRoutesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              StageRoutesResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Adds a routing rule to a project and stages a new routing-rule version. Supply a `route` with its `name` and route
 /// configuration; the route configuration must include `src`. Use `position` to choose where to insert the rule, or
@@ -98,11 +97,11 @@ Future<AddRouteResponse> addRoute(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'route': route, 'position': SdkUtils.optional(position)},
           operationId: 'addRoute',
-          fromJsonRaw: (value) => AddRouteResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AddRouteResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes one or more routing rules from a project by ID and stages a new version with those rules removed. Supply the
 /// IDs in `routeIds`; the array must contain at least one route ID. The response includes the number of deleted rules
@@ -127,11 +126,11 @@ Future<DeleteRoutesResponse> deleteRoutes(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'routeIds': routeIds},
           operationId: 'deleteRoutes',
-          fromJsonRaw: (value) => DeleteRoutesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteRoutesResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a routing rule in a project by replacing it or restoring its value from the current production version.
 /// Supply `route` with the complete replacement rule, or set `restore` to restore the production value. The update
@@ -153,9 +152,10 @@ Future<EditRouteResponse> editRoute(ClientConfig config,
     EditRouteRequestBodyRoute? route,
     bool? restore,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<EditRouteResponse>('PATCH',
+  return (await sdkRequest<EditRouteResponse>(
+          'PATCH',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
-'/${SdkUtils.pathSegment('routeId', routeId)}',
+              '/${SdkUtils.pathSegment('routeId', routeId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -163,11 +163,11 @@ Future<EditRouteResponse> editRoute(ClientConfig config,
             'restore': SdkUtils.optional(restore)
           },
           operationId: 'editRoute',
-          fromJsonRaw: (value) => EditRouteResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              EditRouteResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Generates a suggested routing-rule configuration from a natural-language description. Provide the request in
 /// `prompt`, which can be up to 2000 characters, and optionally include `currentRoute` as context. Review the suggested
@@ -187,9 +187,10 @@ Future<GenerateRouteResponse> generateRoute(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateLength('prompt', prompt, max: 2000);
 
-  return (await sdkRequest<GenerateRouteResponse>('POST',
+  return (await sdkRequest<GenerateRouteResponse>(
+          'POST',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
-'/generate',
+              '/generate',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -197,11 +198,11 @@ Future<GenerateRouteResponse> generateRoute(ClientConfig config,
             'currentRoute': SdkUtils.optional(currentRoute)
           },
           operationId: 'generateRoute',
-          fromJsonRaw: (value) => GenerateRouteResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GenerateRouteResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the version history for a project's routing rules. The results include the staging version, when one exists,
 /// followed by production versions in descending recency. Use `isStaging` to identify the staged version and `isLive`
@@ -218,17 +219,18 @@ Future<GetRouteVersionsResponse> getRouteVersions(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetRouteVersionsResponse>('GET',
+  return (await sdkRequest<GetRouteVersionsResponse>(
+          'GET',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
-'/versions',
+              '/versions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getRouteVersions',
-          fromJsonRaw: (value) => GetRouteVersionsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetRouteVersionsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Promotes staged routing rules to production, restores an earlier production version, or discards staged changes.
 /// Supply the version `id` and choose an `action` of `promote`, `restore`, or `discard`. The response returns the
@@ -247,14 +249,16 @@ Future<UpdateRouteVersionsResponse> updateRouteVersions(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateRouteVersionsResponse>('POST',
+  return (await sdkRequest<UpdateRouteVersionsResponse>(
+          'POST',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
-'/versions',
+              '/versions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'id': id, 'action': action},
           operationId: 'updateRouteVersions',
-          fromJsonRaw: (value) => UpdateRouteVersionsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateRouteVersionsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

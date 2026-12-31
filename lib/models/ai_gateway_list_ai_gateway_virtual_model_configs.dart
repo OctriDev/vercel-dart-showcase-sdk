@@ -5,24 +5,29 @@ part of 'ai_gateway.dart';
 
 // ai_gateway domain models
 final class ListAiGatewayVirtualModelConfigsIncludeArchived {
-
   final String value;
 
   const ListAiGatewayVirtualModelConfigsIncludeArchived._(this.value);
 
-  factory ListAiGatewayVirtualModelConfigsIncludeArchived.fromJson(String value) =>
-    ListAiGatewayVirtualModelConfigsIncludeArchived._(value);
+  factory ListAiGatewayVirtualModelConfigsIncludeArchived.fromJson(
+          String value) =>
+      ListAiGatewayVirtualModelConfigsIncludeArchived._(value);
 
-  static const true_ = ListAiGatewayVirtualModelConfigsIncludeArchived._('true');
-  static const false_ = ListAiGatewayVirtualModelConfigsIncludeArchived._('false');
+  static const true_ =
+      ListAiGatewayVirtualModelConfigsIncludeArchived._('true');
+  static const false_ =
+      ListAiGatewayVirtualModelConfigsIncludeArchived._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListAiGatewayVirtualModelConfigsIncludeArchived && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListAiGatewayVirtualModelConfigsIncludeArchived &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -5,33 +5,36 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateProjectResponseLive {
-
   final bool value;
 
   const UpdateProjectResponseLive._(this.value);
 
-  factory UpdateProjectResponseLive.fromJson(bool value) => UpdateProjectResponseLive._(value);
+  factory UpdateProjectResponseLive.fromJson(bool value) =>
+      UpdateProjectResponseLive._(value);
 
   static const false_ = UpdateProjectResponseLive._(false);
   static const true_ = UpdateProjectResponseLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponseLive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseLive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseNodeVersion {
-
   final String value;
 
   const UpdateProjectResponseNodeVersion._(this.value);
 
-  factory UpdateProjectResponseNodeVersion.fromJson(String value) => UpdateProjectResponseNodeVersion._(value);
+  factory UpdateProjectResponseNodeVersion.fromJson(String value) =>
+      UpdateProjectResponseNodeVersion._(value);
 
   static const v10X = UpdateProjectResponseNodeVersion._('10.x');
   static const v12X = UpdateProjectResponseNodeVersion._('12.x');
@@ -46,261 +49,330 @@ final class UpdateProjectResponseNodeVersion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponseNodeVersion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseNodeVersion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not to generate OpenID Connect JSON Web Tokens.
 final class UpdateProjectResponseOidcTokenConfigEnabled {
-
   final bool value;
 
   const UpdateProjectResponseOidcTokenConfigEnabled._(this.value);
 
   factory UpdateProjectResponseOidcTokenConfigEnabled.fromJson(bool value) =>
-    UpdateProjectResponseOidcTokenConfigEnabled._(value);
+      UpdateProjectResponseOidcTokenConfigEnabled._(value);
 
   static const false_ = UpdateProjectResponseOidcTokenConfigEnabled._(false);
   static const true_ = UpdateProjectResponseOidcTokenConfigEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseOidcTokenConfigEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseOidcTokenConfigEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
 final class UpdateProjectResponseOidcTokenConfigIssuerMode {
-
   final String value;
 
   const UpdateProjectResponseOidcTokenConfigIssuerMode._(this.value);
 
-  factory UpdateProjectResponseOidcTokenConfigIssuerMode.fromJson(String value) =>
-    UpdateProjectResponseOidcTokenConfigIssuerMode._(value);
+  factory UpdateProjectResponseOidcTokenConfigIssuerMode.fromJson(
+          String value) =>
+      UpdateProjectResponseOidcTokenConfigIssuerMode._(value);
 
-  static const global = UpdateProjectResponseOidcTokenConfigIssuerMode._('global');
+  static const global =
+      UpdateProjectResponseOidcTokenConfigIssuerMode._('global');
   static const team = UpdateProjectResponseOidcTokenConfigIssuerMode._('team');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseOidcTokenConfigIssuerMode && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseOidcTokenConfigIssuerMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponsePassportDeploymentType {
-
   final String value;
 
   const UpdateProjectResponsePassportDeploymentType._(this.value);
 
   factory UpdateProjectResponsePassportDeploymentType.fromJson(String value) =>
-    UpdateProjectResponsePassportDeploymentType._(value);
+      UpdateProjectResponsePassportDeploymentType._(value);
 
   static const all = UpdateProjectResponsePassportDeploymentType._('all');
-  static const allExceptCustomDomains = UpdateProjectResponsePassportDeploymentType._('all_except_custom_domains');
-  static const preview = UpdateProjectResponsePassportDeploymentType._('preview');
+  static const allExceptCustomDomains =
+      UpdateProjectResponsePassportDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      UpdateProjectResponsePassportDeploymentType._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UpdateProjectResponsePassportDeploymentType._('prod_deployment_urls_and_all_previews');
+      UpdateProjectResponsePassportDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponsePassportDeploymentType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponsePassportDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponsePasswordProtectionDeploymentType {
-
   final String value;
 
   const UpdateProjectResponsePasswordProtectionDeploymentType._(this.value);
 
-  factory UpdateProjectResponsePasswordProtectionDeploymentType.fromJson(String value) =>
-    UpdateProjectResponsePasswordProtectionDeploymentType._(value);
+  factory UpdateProjectResponsePasswordProtectionDeploymentType.fromJson(
+          String value) =>
+      UpdateProjectResponsePasswordProtectionDeploymentType._(value);
 
-  static const all = UpdateProjectResponsePasswordProtectionDeploymentType._('all');
+  static const all =
+      UpdateProjectResponsePasswordProtectionDeploymentType._('all');
   static const allExceptCustomDomains =
-    UpdateProjectResponsePasswordProtectionDeploymentType._('all_except_custom_domains');
-  static const preview = UpdateProjectResponsePasswordProtectionDeploymentType._('preview');
+      UpdateProjectResponsePasswordProtectionDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      UpdateProjectResponsePasswordProtectionDeploymentType._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UpdateProjectResponsePasswordProtectionDeploymentType._('prod_deployment_urls_and_all_previews');
+      UpdateProjectResponsePasswordProtectionDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponsePasswordProtectionDeploymentType && other.value == value;
+      other is UpdateProjectResponsePasswordProtectionDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponsePaused {
-
   final bool value;
 
   const UpdateProjectResponsePaused._(this.value);
 
-  factory UpdateProjectResponsePaused.fromJson(bool value) => UpdateProjectResponsePaused._(value);
+  factory UpdateProjectResponsePaused.fromJson(bool value) =>
+      UpdateProjectResponsePaused._(value);
 
   static const false_ = UpdateProjectResponsePaused._(false);
   static const true_ = UpdateProjectResponsePaused._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponsePaused && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponsePaused && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseProductionDeploymentsFastLane {
-
   final bool value;
 
   const UpdateProjectResponseProductionDeploymentsFastLane._(this.value);
 
-  factory UpdateProjectResponseProductionDeploymentsFastLane.fromJson(bool value) =>
-    UpdateProjectResponseProductionDeploymentsFastLane._(value);
+  factory UpdateProjectResponseProductionDeploymentsFastLane.fromJson(
+          bool value) =>
+      UpdateProjectResponseProductionDeploymentsFastLane._(value);
 
-  static const false_ = UpdateProjectResponseProductionDeploymentsFastLane._(false);
-  static const true_ = UpdateProjectResponseProductionDeploymentsFastLane._(true);
+  static const false_ =
+      UpdateProjectResponseProductionDeploymentsFastLane._(false);
+  static const true_ =
+      UpdateProjectResponseProductionDeploymentsFastLane._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseProductionDeploymentsFastLane && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseProductionDeploymentsFastLane &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseProtectedSourcemaps {
-
   final bool value;
 
   const UpdateProjectResponseProtectedSourcemaps._(this.value);
 
   factory UpdateProjectResponseProtectedSourcemaps.fromJson(bool value) =>
-    UpdateProjectResponseProtectedSourcemaps._(value);
+      UpdateProjectResponseProtectedSourcemaps._(value);
 
   static const false_ = UpdateProjectResponseProtectedSourcemaps._(false);
   static const true_ = UpdateProjectResponseProtectedSourcemaps._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponseProtectedSourcemaps && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseProtectedSourcemaps && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection {
-
   final bool value;
 
-  const UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(this.value);
+  const UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(
+      this.value);
 
-  factory UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection.fromJson(bool value) =>
-    UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(value);
+  factory UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection.fromJson(
+          bool value) =>
+      UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection
+          ._(value);
 
-  static const false_ = UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(false);
-  static const true_ = UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(true);
+  static const false_ =
+      UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection
+          ._(false);
+  static const true_ =
+      UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection && other.value == value;
+      other
+          is UpdateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseResourceConfigBuildMachineElasticReason {
-
   final String value;
 
-  const UpdateProjectResponseResourceConfigBuildMachineElasticReason._(this.value);
+  const UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+      this.value);
 
-  factory UpdateProjectResponseResourceConfigBuildMachineElasticReason.fromJson(String value) =>
-    UpdateProjectResponseResourceConfigBuildMachineElasticReason._(value);
+  factory UpdateProjectResponseResourceConfigBuildMachineElasticReason.fromJson(
+          String value) =>
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(value);
 
-  static const basicFloor = UpdateProjectResponseResourceConfigBuildMachineElasticReason._('basic-floor');
+  static const basicFloor =
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'basic-floor');
   static const buildTimeoutFailure =
-    UpdateProjectResponseResourceConfigBuildMachineElasticReason._('build-timeout-failure');
-  static const enospcFailure = UpdateProjectResponseResourceConfigBuildMachineElasticReason._('enospc-failure');
-  static const enterpriseFloor = UpdateProjectResponseResourceConfigBuildMachineElasticReason._('enterprise-floor');
-  static const highPeakDisk = UpdateProjectResponseResourceConfigBuildMachineElasticReason._('high-peak-disk');
-  static const highPeakMemory = UpdateProjectResponseResourceConfigBuildMachineElasticReason._('high-peak-memory');
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'build-timeout-failure');
+  static const enospcFailure =
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'enospc-failure');
+  static const enterpriseFloor =
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'enterprise-floor');
+  static const highPeakDisk =
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'high-peak-disk');
+  static const highPeakMemory =
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'high-peak-memory');
   static const longBuildDuration =
-    UpdateProjectResponseResourceConfigBuildMachineElasticReason._('long-build-duration');
-  static const oomFailure = UpdateProjectResponseResourceConfigBuildMachineElasticReason._('oom-failure');
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'long-build-duration');
+  static const oomFailure =
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'oom-failure');
   static const shortBuildDuration =
-    UpdateProjectResponseResourceConfigBuildMachineElasticReason._('short-build-duration');
-  static const sustainedHighCpu = UpdateProjectResponseResourceConfigBuildMachineElasticReason._('sustained-high-cpu');
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'short-build-duration');
+  static const sustainedHighCpu =
+      UpdateProjectResponseResourceConfigBuildMachineElasticReason._(
+          'sustained-high-cpu');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseResourceConfigBuildMachineElasticReason && other.value == value;
+      other is UpdateProjectResponseResourceConfigBuildMachineElasticReason &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection {
-
   final String value;
 
-  const UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection._(this.value);
+  const UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection._(
+      this.value);
 
-  factory UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection.fromJson(String value) =>
-    UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection._(value);
+  factory UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection.fromJson(
+          String value) =>
+      UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection
+          ._(value);
 
-  static const downgrade = UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection._('downgrade');
-  static const upgrade = UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection._('upgrade');
+  static const downgrade =
+      UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection
+          ._('downgrade');
+  static const upgrade =
+      UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection
+          ._('upgrade');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection && other.value == value;
+      other
+          is UpdateProjectResponseResourceConfigBuildMachineElasticTransitionDirection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

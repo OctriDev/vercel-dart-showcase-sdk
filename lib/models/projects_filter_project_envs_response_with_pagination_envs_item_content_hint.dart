@@ -4,11 +4,14 @@
 part of 'projects_filter.dart';
 
 // projects_filter domain models
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType
+      type;
 
-  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl({required this.storeId, required this.type});
+  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl(
+      {required this.storeId, required this.type});
 
   FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl Function({
     String storeId,
@@ -18,458 +21,629 @@ class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl impleme
   FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType,
-  );
+  }) =>
+      FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType,
+      );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser implements SdkJsonModel {
+class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType type;
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType
+      type;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser Function({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType type,
+    FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser _copyWith({
+  FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType,
+          );
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }

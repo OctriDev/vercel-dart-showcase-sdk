@@ -8,7 +8,8 @@ class BuyCreditsResponseWithCheckoutSessionId implements SdkJsonModel {
   final String checkoutSessionId;
   final String checkoutSessionUrl;
 
-  const BuyCreditsResponseWithCheckoutSessionId({required this.checkoutSessionId, required this.checkoutSessionUrl});
+  const BuyCreditsResponseWithCheckoutSessionId(
+      {required this.checkoutSessionId, required this.checkoutSessionUrl});
 
   BuyCreditsResponseWithCheckoutSessionId Function({
     String checkoutSessionId,
@@ -18,46 +19,64 @@ class BuyCreditsResponseWithCheckoutSessionId implements SdkJsonModel {
   BuyCreditsResponseWithCheckoutSessionId _copyWith({
     Object? checkoutSessionId = sdkOmittedValue,
     Object? checkoutSessionUrl = sdkOmittedValue,
-  }) => BuyCreditsResponseWithCheckoutSessionId(
-    checkoutSessionId: identical(
-      checkoutSessionId,
-      sdkOmittedValue,
-    ) ? this.checkoutSessionId : checkoutSessionId as String,
-    checkoutSessionUrl: identical(
-      checkoutSessionUrl,
-      sdkOmittedValue,
-    ) ? this.checkoutSessionUrl : checkoutSessionUrl as String,
-  );
+  }) =>
+      BuyCreditsResponseWithCheckoutSessionId(
+        checkoutSessionId: identical(
+          checkoutSessionId,
+          sdkOmittedValue,
+        )
+            ? this.checkoutSessionId
+            : checkoutSessionId as String,
+        checkoutSessionUrl: identical(
+          checkoutSessionUrl,
+          sdkOmittedValue,
+        )
+            ? this.checkoutSessionUrl
+            : checkoutSessionUrl as String,
+      );
 
-  factory BuyCreditsResponseWithCheckoutSessionId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithCheckoutSessionId(
-    checkoutSessionId: sdkRequired<String>(json['checkoutSessionId'] as String?, 'checkoutSessionId'),
-    checkoutSessionUrl: sdkRequired<String>(json['checkoutSessionUrl'] as String?, 'checkoutSessionUrl'),
-  ), json);
+  factory BuyCreditsResponseWithCheckoutSessionId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithCheckoutSessionId(
+            checkoutSessionId: sdkRequired<String>(
+                json['checkoutSessionId'] as String?, 'checkoutSessionId'),
+            checkoutSessionUrl: sdkRequired<String>(
+                json['checkoutSessionUrl'] as String?, 'checkoutSessionUrl'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'checkoutSessionId': checkoutSessionId,
-    'checkoutSessionUrl': checkoutSessionUrl,
-  };
+        'checkoutSessionId': checkoutSessionId,
+        'checkoutSessionUrl': checkoutSessionUrl,
+      };
 }
 
 /// The dispute details, if any.
-class BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute implements SdkJsonModel {
+class BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute
+    implements SdkJsonModel {
   /// The disputed amount.
   final String amount;
+
   /// When the dispute was first recorded.
   final String createdAt;
+
   /// The dispute currency.
   final String currency;
+
   /// The unique ID of the dispute entity.
   final String id;
+
   /// The external provider dispute ID (e.g. Stripe dispute ID).
   final String providerId;
+
   /// The dispute reason.
   final String? reason;
+
   /// The dispute status.
   final String status;
+
   /// When the dispute was last updated.
   final String updatedAt;
 
@@ -92,50 +111,75 @@ class BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute implements SdkJs
     Object? reason = sdkOmittedValue,
     Object? status = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute(
-    amount: identical(amount, sdkOmittedValue) ? this.amount : amount as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    currency: identical(currency, sdkOmittedValue) ? this.currency : currency as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    providerId: identical(providerId, sdkOmittedValue) ? this.providerId : providerId as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute(
+        amount:
+            identical(amount, sdkOmittedValue) ? this.amount : amount as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        currency: identical(currency, sdkOmittedValue)
+            ? this.currency
+            : currency as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        providerId: identical(providerId, sdkOmittedValue)
+            ? this.providerId
+            : providerId as String,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute(
-    amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    currency: sdkRequired<String>(json['currency'] as String?, 'currency'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    providerId: sdkRequired<String>(json['providerId'] as String?, 'providerId'),
-    reason: json['reason'] as String?,
-    status: sdkRequired<String>(json['status'] as String?, 'status'),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute(
+            amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            currency:
+                sdkRequired<String>(json['currency'] as String?, 'currency'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            providerId: sdkRequired<String>(
+                json['providerId'] as String?, 'providerId'),
+            reason: json['reason'] as String?,
+            status: sdkRequired<String>(json['status'] as String?, 'status'),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'amount': amount,
-    'createdAt': createdAt,
-    'currency': currency,
-    'id': id,
-    'providerId': providerId,
-    'reason': reason,
-    'status': status,
-    'updatedAt': updatedAt,
-  };
+        'amount': amount,
+        'createdAt': createdAt,
+        'currency': currency,
+        'id': id,
+        'providerId': providerId,
+        'reason': reason,
+        'status': status,
+        'updatedAt': updatedAt,
+      };
 }
 
-class BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider implements SdkJsonModel {
+class BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider
+    implements SdkJsonModel {
   /// The currency conversion rate used by the provider
   final String? currencyConversionRate;
+
   /// Provider resource id
   final String resourceId;
+
   /// Whether a Stripe Shared Payment Token was used for this purchase. Only applicable when type is
   /// stripe_invoice_immediate.
-  final BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed? stripeSharedPaymentTokenUsed;
+  final BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed?
+      stripeSharedPaymentTokenUsed;
+
   /// The type of the purchase provider
   final BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType type;
 
@@ -149,7 +193,8 @@ class BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider implements SdkJ
   BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider Function({
     String? currencyConversionRate,
     String resourceId,
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed? stripeSharedPaymentTokenUsed,
+    BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed?
+        stripeSharedPaymentTokenUsed,
     BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType type,
   }) get copyWith => _copyWith;
 
@@ -158,67 +203,95 @@ class BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider implements SdkJ
     Object? resourceId = sdkOmittedValue,
     Object? stripeSharedPaymentTokenUsed = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider(
-    currencyConversionRate: identical(
-      currencyConversionRate,
-      sdkOmittedValue,
-    ) ? this.currencyConversionRate : currencyConversionRate as String?,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-    stripeSharedPaymentTokenUsed: identical(
-      stripeSharedPaymentTokenUsed,
-      sdkOmittedValue,
-    )
-      ? this.stripeSharedPaymentTokenUsed
-      : stripeSharedPaymentTokenUsed as BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType,
-  );
+  }) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider(
+        currencyConversionRate: identical(
+          currencyConversionRate,
+          sdkOmittedValue,
+        )
+            ? this.currencyConversionRate
+            : currencyConversionRate as String?,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+        stripeSharedPaymentTokenUsed: identical(
+          stripeSharedPaymentTokenUsed,
+          sdkOmittedValue,
+        )
+            ? this.stripeSharedPaymentTokenUsed
+            : stripeSharedPaymentTokenUsed
+                as BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType,
+      );
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider(
-    currencyConversionRate: json['currencyConversionRate'] as String?,
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-    stripeSharedPaymentTokenUsed: json['stripeSharedPaymentTokenUsed'] != null
-      ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed.fromJson(
-      json['stripeSharedPaymentTokenUsed'] as bool
-    ) : null,
-    type: sdkRequired<BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType>(
-      json['type'] != null
-        ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider(
+            currencyConversionRate: json['currencyConversionRate'] as String?,
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+            stripeSharedPaymentTokenUsed: json[
+                        'stripeSharedPaymentTokenUsed'] !=
+                    null
+                ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderStripeSharedPaymentTokenUsed
+                    .fromJson(json['stripeSharedPaymentTokenUsed'] as bool)
+                : null,
+            type: sdkRequired<
+                BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType>(
+              json['type'] != null
+                  ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentProviderType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (currencyConversionRate case final value?) 'currencyConversionRate': value,
-    'resourceId': resourceId,
-    if (stripeSharedPaymentTokenUsed case final value?) 'stripeSharedPaymentTokenUsed': value.toJson(),
-    'type': type.toJson(),
-  };
+        if (currencyConversionRate case final value?)
+          'currencyConversionRate': value,
+        'resourceId': resourceId,
+        if (stripeSharedPaymentTokenUsed case final value?)
+          'stripeSharedPaymentTokenUsed': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 /// The line items that make up the Purchase Intent.
-class BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem implements SdkJsonModel {
+class BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem
+    implements SdkJsonModel {
   /// The description of the line item
   final String description;
+
   /// The ID of the line item
   final String id;
+
   /// Optional metadata for the line item
   final Map<String, String>? metadata;
+
   /// The name of the line item
   final String name;
+
   /// The alias of the product being purchased
   final String? productAlias;
+
   /// The ID of the product being purchased
   final String productId;
+
   /// The quantity of the line item
   final String quantity;
+
   /// The amount of the line item that has been refunded
   final String? refund;
+
   /// The unit amount of the line item
   final String unitAmount;
 
@@ -256,77 +329,117 @@ class BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem implements
     Object? quantity = sdkOmittedValue,
     Object? refund = sdkOmittedValue,
     Object? unitAmount = sdkOmittedValue,
-  }) => BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, String>?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    productAlias: identical(productAlias, sdkOmittedValue) ? this.productAlias : productAlias as String?,
-    productId: identical(productId, sdkOmittedValue) ? this.productId : productId as String,
-    quantity: identical(quantity, sdkOmittedValue) ? this.quantity : quantity as String,
-    refund: identical(refund, sdkOmittedValue) ? this.refund : refund as String?,
-    unitAmount: identical(unitAmount, sdkOmittedValue) ? this.unitAmount : unitAmount as String,
-  );
+  }) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as Map<String, String>?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        productAlias: identical(productAlias, sdkOmittedValue)
+            ? this.productAlias
+            : productAlias as String?,
+        productId: identical(productId, sdkOmittedValue)
+            ? this.productId
+            : productId as String,
+        quantity: identical(quantity, sdkOmittedValue)
+            ? this.quantity
+            : quantity as String,
+        refund: identical(refund, sdkOmittedValue)
+            ? this.refund
+            : refund as String?,
+        unitAmount: identical(unitAmount, sdkOmittedValue)
+            ? this.unitAmount
+            : unitAmount as String,
+      );
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem(
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    metadata: json['metadata'] == null ? null : Map<String, dynamic>.from(json['metadata'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    productAlias: json['productAlias'] as String?,
-    productId: sdkRequired<String>(json['productId'] as String?, 'productId'),
-    quantity: sdkRequired<String>(json['quantity'] as String?, 'quantity'),
-    refund: json['refund'] as String?,
-    unitAmount: sdkRequired<String>(json['unitAmount'] as String?, 'unitAmount'),
-  ), json);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem(
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            productAlias: json['productAlias'] as String?,
+            productId:
+                sdkRequired<String>(json['productId'] as String?, 'productId'),
+            quantity:
+                sdkRequired<String>(json['quantity'] as String?, 'quantity'),
+            refund: json['refund'] as String?,
+            unitAmount: sdkRequired<String>(
+                json['unitAmount'] as String?, 'unitAmount'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'description': description,
-    'id': id,
-    if (metadata case final value?) 'metadata': value,
-    'name': name,
-    if (productAlias case final value?) 'productAlias': value,
-    'productId': productId,
-    'quantity': quantity,
-    if (refund case final value?) 'refund': value,
-    'unitAmount': unitAmount,
-  };
+        'description': description,
+        'id': id,
+        if (metadata case final value?) 'metadata': value,
+        'name': name,
+        if (productAlias case final value?) 'productAlias': value,
+        'productId': productId,
+        'quantity': quantity,
+        if (refund case final value?) 'refund': value,
+        'unitAmount': unitAmount,
+      };
 }
 
 /// The created purchase intent
-class BuyCreditsResponseWithPurchaseIntentPurchaseIntent implements SdkJsonModel {
-  final BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration configuration;
+class BuyCreditsResponseWithPurchaseIntentPurchaseIntent
+    implements SdkJsonModel {
+  final BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration
+      configuration;
+
   /// The datetime when the Purchase Intent was created.
   final String createdAt;
+
   /// The currency for the purchase intent
   final BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency currency;
+
   /// The dispute details, if any.
   final BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute? dispute;
+
   /// The unique ID of a Purchase Intent. Uses the format `pur_*`
   final String id;
+
   /// The line items that make up the Purchase Intent.
-  final List<BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem>? lineItems;
+  final List<BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem>?
+      lineItems;
+
   /// Optional metadata associated with the purchase intent
   final Map<String, String>? metadata;
+
   /// The ID of the owner of the Purchase Intent.
   final String ownerId;
   final BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider provider;
+
   /// The amount of the purchase intent that has been refunded
   final String? refund;
+
   /// The URL to redirect to after the purchase is complete
   final String? returnUrl;
+
   /// The status of the Purchase Intent.
   final BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus status;
+
   /// The subtotal of the Purchase Intent.
   final String subtotal;
+
   /// The tax due on the Purchase Intent.
   final String tax;
+
   /// The total balance due on the Purchase Intent.
   final String total;
+
   /// The datetime when the Purchase Intent was last updated.
   final String updatedAt;
 
@@ -350,12 +463,14 @@ class BuyCreditsResponseWithPurchaseIntentPurchaseIntent implements SdkJsonModel
   });
 
   BuyCreditsResponseWithPurchaseIntentPurchaseIntent Function({
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration configuration,
+    BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration
+        configuration,
     String createdAt,
     BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency currency,
     BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute? dispute,
     String id,
-    List<BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem>? lineItems,
+    List<BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem>?
+        lineItems,
     Map<String, String>? metadata,
     String ownerId,
     BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider provider,
@@ -385,106 +500,158 @@ class BuyCreditsResponseWithPurchaseIntentPurchaseIntent implements SdkJsonModel
     Object? tax = sdkOmittedValue,
     Object? total = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => BuyCreditsResponseWithPurchaseIntentPurchaseIntent(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    currency: identical(
-      currency,
-      sdkOmittedValue,
-    ) ? this.currency : currency as BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency,
-    dispute: identical(
-      dispute,
-      sdkOmittedValue,
-    ) ? this.dispute : dispute as BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    lineItems: identical(
-      lineItems,
-      sdkOmittedValue,
-    ) ? this.lineItems : lineItems as List<BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem>?,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, String>?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider,
-    refund: identical(refund, sdkOmittedValue) ? this.refund : refund as String?,
-    returnUrl: identical(returnUrl, sdkOmittedValue) ? this.returnUrl : returnUrl as String?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus,
-    subtotal: identical(subtotal, sdkOmittedValue) ? this.subtotal : subtotal as String,
-    tax: identical(tax, sdkOmittedValue) ? this.tax : tax as String,
-    total: identical(total, sdkOmittedValue) ? this.total : total as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntent(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        currency: identical(
+          currency,
+          sdkOmittedValue,
+        )
+            ? this.currency
+            : currency
+                as BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency,
+        dispute: identical(
+          dispute,
+          sdkOmittedValue,
+        )
+            ? this.dispute
+            : dispute
+                as BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        lineItems: identical(
+          lineItems,
+          sdkOmittedValue,
+        )
+            ? this.lineItems
+            : lineItems as List<
+                BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem>?,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as Map<String, String>?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider
+                as BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider,
+        refund: identical(refund, sdkOmittedValue)
+            ? this.refund
+            : refund as String?,
+        returnUrl: identical(returnUrl, sdkOmittedValue)
+            ? this.returnUrl
+            : returnUrl as String?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus,
+        subtotal: identical(subtotal, sdkOmittedValue)
+            ? this.subtotal
+            : subtotal as String,
+        tax: identical(tax, sdkOmittedValue) ? this.tax : tax as String,
+        total: identical(total, sdkOmittedValue) ? this.total : total as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithPurchaseIntentPurchaseIntent(
-    configuration: sdkRequired<BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration>(
-      json['configuration'] != null
-        ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration.fromJson(json['configuration'])
-        : null,
-      'configuration',
-    ),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    currency: sdkRequired<BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency>(
-      json['currency'] != null
-        ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency.fromJson(json['currency'] as String)
-        : null,
-      'currency',
-    ),
-    dispute: json['dispute'] != null
-      ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute.fromJson(json['dispute'] as Map<String, dynamic>)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    lineItems: (json['lineItems'] as List?)?.map(
-      (e) => BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    metadata: json['metadata'] == null ? null : Map<String, dynamic>.from(json['metadata'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    provider: sdkRequired<BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider>(
-      json['provider'] != null ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider.fromJson(
-        json['provider'] as Map<String, dynamic>
-      ) : null,
-      'provider',
-    ),
-    refund: json['refund'] as String?,
-    returnUrl: json['returnUrl'] as String?,
-    status: sdkRequired<BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus>(
-      json['status'] != null
-        ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    subtotal: sdkRequired<String>(json['subtotal'] as String?, 'subtotal'),
-    tax: sdkRequired<String>(json['tax'] as String?, 'tax'),
-    total: sdkRequired<String>(json['total'] as String?, 'total'),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntent(
+            configuration: sdkRequired<
+                BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration>(
+              json['configuration'] != null
+                  ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration
+                      .fromJson(json['configuration'])
+                  : null,
+              'configuration',
+            ),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            currency: sdkRequired<
+                BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency>(
+              json['currency'] != null
+                  ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency
+                      .fromJson(json['currency'] as String)
+                  : null,
+              'currency',
+            ),
+            dispute: json['dispute'] != null
+                ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentDispute
+                    .fromJson(json['dispute'] as Map<String, dynamic>)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            lineItems: (json['lineItems'] as List?)
+                ?.map((e) =>
+                    BuyCreditsResponseWithPurchaseIntentPurchaseIntentLineItemsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            provider: sdkRequired<
+                BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider>(
+              json['provider'] != null
+                  ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentProvider
+                      .fromJson(json['provider'] as Map<String, dynamic>)
+                  : null,
+              'provider',
+            ),
+            refund: json['refund'] as String?,
+            returnUrl: json['returnUrl'] as String?,
+            status: sdkRequired<
+                BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus>(
+              json['status'] != null
+                  ? BuyCreditsResponseWithPurchaseIntentPurchaseIntentStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            subtotal:
+                sdkRequired<String>(json['subtotal'] as String?, 'subtotal'),
+            tax: sdkRequired<String>(json['tax'] as String?, 'tax'),
+            total: sdkRequired<String>(json['total'] as String?, 'total'),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configuration': configuration.toJson(),
-    'createdAt': createdAt,
-    'currency': currency.toJson(),
-    if (dispute case final value?) 'dispute': value.toJson(),
-    'id': id,
-    if (lineItems case final value?) 'lineItems': value.map((item) => item.toJson()).toList(),
-    if (metadata case final value?) 'metadata': value,
-    'ownerId': ownerId,
-    'provider': provider.toJson(),
-    if (refund case final value?) 'refund': value,
-    if (returnUrl case final value?) 'returnUrl': value,
-    'status': status.toJson(),
-    'subtotal': subtotal,
-    'tax': tax,
-    'total': total,
-    'updatedAt': updatedAt,
-  };
+        'configuration': configuration.toJson(),
+        'createdAt': createdAt,
+        'currency': currency.toJson(),
+        if (dispute case final value?) 'dispute': value.toJson(),
+        'id': id,
+        if (lineItems case final value?)
+          'lineItems': value.map((item) => item.toJson()).toList(),
+        if (metadata case final value?) 'metadata': value,
+        'ownerId': ownerId,
+        'provider': provider.toJson(),
+        if (refund case final value?) 'refund': value,
+        if (returnUrl case final value?) 'returnUrl': value,
+        'status': status.toJson(),
+        'subtotal': subtotal,
+        'tax': tax,
+        'total': total,
+        'updatedAt': updatedAt,
+      };
 }

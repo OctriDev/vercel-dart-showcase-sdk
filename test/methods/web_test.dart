@@ -2,7 +2,8 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/methods/web.dart' as web_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -10,7 +11,8 @@ void main() {
   groupMethodTests('web', (config) {
     test('createWebInsightsToggle', () async {
       final example = MethodExample('createWebInsightsToggle');
-      final actual = await web_methods.createWebInsightsToggle(config, projectId: 'project-1', value_: false);
+      final actual = await web_methods.createWebInsightsToggle(config,
+          projectId: 'project-1', value_: false);
       example.expectAnswer(actual);
     });
   });

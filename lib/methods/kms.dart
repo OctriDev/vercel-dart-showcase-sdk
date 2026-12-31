@@ -25,17 +25,18 @@ Future<SignKmsMessageResponse> signKmsMessage(ClientConfig config,
   validateLength('message', message, max: 44000);
   sdkValidatePattern('message', message, '^[A-Za-z0-9+/]*={0,2}\$');
 
-  return (await sdkRequest<SignKmsMessageResponse>('POST',
+  return (await sdkRequest<SignKmsMessageResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}/sign'
-'/message',
+              '/message',
           config: config,
           body: {'message': message},
           operationId: 'signKmsMessage',
-          fromJsonRaw: (value) => SignKmsMessageResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              SignKmsMessageResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Signs a JWT with an issuer's active KMS signing key. Authenticate with a Vercel OIDC token in the `Authorization`
 /// header, and ensure the issuer's policies allow the workload to sign. You can provide claims and additional token
@@ -55,9 +56,10 @@ Future<SignKmsTokenResponse> signKmsToken(ClientConfig config,
     Map<String, dynamic>? headers,
     double? ttl,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<SignKmsTokenResponse>('POST',
+  return (await sdkRequest<SignKmsTokenResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}/sign'
-'/token',
+              '/token',
           config: config,
           body: {
             'claims': SdkUtils.optional(claims),
@@ -65,11 +67,11 @@ Future<SignKmsTokenResponse> signKmsToken(ClientConfig config,
             'ttl': SdkUtils.optional(ttl)
           },
           operationId: 'signKmsToken',
-          fromJsonRaw: (value) => SignKmsTokenResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              SignKmsTokenResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Lists KMS issuers belonging to the authenticated user's team. Use `limit` to control the page size and `next` to
 /// continue from a previous page; `teamId` or `slug` can scope the request to a team.
@@ -98,11 +100,11 @@ Future<ListKmsIssuersResponse> listKmsIssuers(ClientConfig config,
           config: config,
           query: {'limit': limit, 'next': next, 'teamId': teamId, 'slug': slug},
           operationId: 'listKmsIssuers',
-          fromJsonRaw: (value) => ListKmsIssuersResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListKmsIssuersResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a KMS issuer for the authenticated user's team to own asymmetric signing keys. Supply `name` and optionally
 /// configure the signing `algorithm`, claims validation schema, policy, or imported private key. The response includes
@@ -150,11 +152,11 @@ Future<CreateKmsIssuerResponse> createKmsIssuer(ClientConfig config,
             'importKeyId': SdkUtils.optional(importKeyId)
           },
           operationId: 'createKmsIssuer',
-          fromJsonRaw: (value) => CreateKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a signing key for a KMS issuer. Use `activation` to choose automatic or manual activation, and optionally
 /// configure the grace period before the previous key is revoked. For manual activation, use the activate endpoint
@@ -203,17 +205,18 @@ Future<CreateKmsSigningKeyResponse> createKmsSigningKey(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
             'activation': SdkUtils.optional(activation),
-            'revokePreviousAfterHours': SdkUtils.optional(revokePreviousAfterHours),
+            'revokePreviousAfterHours':
+                SdkUtils.optional(revokePreviousAfterHours),
             'revokePreviousAt': SdkUtils.optional(revokePreviousAt),
             'importKey': SdkUtils.optional(importKey),
             'importKeyId': SdkUtils.optional(importKeyId)
           },
           operationId: 'createKmsSigningKey',
-          fromJsonRaw: (value) => CreateKmsSigningKeyResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateKmsSigningKeyResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Activates a pending signing key so the issuer begins signing with it. Optionally set `revokePreviousAfterHours` to
 /// control how long the previously active key remains in use after activation. Use the key identifier returned when the
@@ -239,20 +242,22 @@ Future<ActivateKmsSigningKeyResponse> activateKmsSigningKey(ClientConfig config,
     validateRange('revokePreviousAfterHours', revokePreviousAfterHours, min: 0);
   }
 
-  return (await sdkRequest<ActivateKmsSigningKeyResponse>('POST',
+  return (await sdkRequest<ActivateKmsSigningKeyResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}/keys'
-'/${SdkUtils.pathSegment('keyId', keyId)}/activate',
+              '/${SdkUtils.pathSegment('keyId', keyId)}/activate',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
-            'revokePreviousAfterHours': SdkUtils.optional(revokePreviousAfterHours)
+            'revokePreviousAfterHours':
+                SdkUtils.optional(revokePreviousAfterHours)
           },
           operationId: 'activateKmsSigningKey',
-          fromJsonRaw: (value) => ActivateKmsSigningKeyResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ActivateKmsSigningKeyResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Revokes a signing key immediately when it is already scheduled for revocation. Identify the issuer and key with
 /// `issuerId` and `keyId`. The response contains the updated issuer and its signing keys.
@@ -270,17 +275,18 @@ Future<RevokeKmsSigningKeyResponse> revokeKmsSigningKey(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<RevokeKmsSigningKeyResponse>('POST',
+  return (await sdkRequest<RevokeKmsSigningKeyResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}/keys'
-'/${SdkUtils.pathSegment('keyId', keyId)}/revoke',
+              '/${SdkUtils.pathSegment('keyId', keyId)}/revoke',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'revokeKmsSigningKey',
-          fromJsonRaw: (value) => RevokeKmsSigningKeyResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RevokeKmsSigningKeyResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a KMS issuer by its identifier. Use a team bearer token for issuer management access or an OIDC token
 /// authorized by one of the issuer's policies for signing access. An OIDC-authorized response omits policies because
@@ -303,11 +309,11 @@ Future<GetKmsIssuerResponse> getKmsIssuer(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getKmsIssuer',
-          fromJsonRaw: (value) => GetKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a KMS issuer's name or claims schema. Include one or both fields to change; pass `null` for `claimsSchema`
 /// to remove the schema. The response contains the updated issuer.
@@ -336,11 +342,11 @@ Future<UpdateKmsIssuerResponse> updateKmsIssuer(ClientConfig config,
             'claimsSchema': SdkUtils.optional(claimsSchema)
           },
           operationId: 'updateKmsIssuer',
-          fromJsonRaw: (value) => UpdateKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a KMS issuer and its signing keys. Use `issuerId` to identify the issuer and optionally provide `teamId` or
 /// `slug` to select the team scope. The operation removes the issuer and its associated keys.
@@ -364,7 +370,6 @@ Future<void> deleteKmsIssuer(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a policy on a KMS issuer that grants a project's deployments permission to sign with the issuer. Supply
 /// `kind`, `projectId`, and at least one `environments` entry; optionally include `tokenClaims` for claims to add to
@@ -392,9 +397,10 @@ Future<CreateKmsIssuerPolicyResponse> createKmsIssuerPolicy(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateItems('environments', environments, min: 1);
 
-  return (await sdkRequest<CreateKmsIssuerPolicyResponse>('POST',
+  return (await sdkRequest<CreateKmsIssuerPolicyResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}'
-'/policies',
+              '/policies',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -408,7 +414,6 @@ Future<CreateKmsIssuerPolicyResponse> createKmsIssuerPolicy(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates an existing KMS issuer policy's environments or token claims. Use `environments` to change where a
 /// project-grant policy applies, and `tokenClaims` to change the claims included in signed JWTs. Pass `null` for
@@ -439,10 +444,11 @@ Future<UpdateKmsIssuerPolicyResponse> updateKmsIssuerPolicy(ClientConfig config,
     validateItems('environments', environments, min: 1);
   }
 
-  return (await sdkRequest<UpdateKmsIssuerPolicyResponse>('PATCH',
+  return (await sdkRequest<UpdateKmsIssuerPolicyResponse>(
+          'PATCH',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}'
-'/policies/${SdkUtils.pathSegment('kind', kind)}'
-'/${SdkUtils.pathSegment('policyKey', policyKey)}',
+              '/policies/${SdkUtils.pathSegment('kind', kind)}'
+              '/${SdkUtils.pathSegment('policyKey', policyKey)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -454,7 +460,6 @@ Future<UpdateKmsIssuerPolicyResponse> updateKmsIssuerPolicy(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a policy from a KMS issuer. Use `issuerId`, `kind`, and `policyKey` to identify the issuer policy, and use
 /// `teamId` or `slug` to specify the team context when needed.
@@ -473,10 +478,11 @@ Future<void> deleteKmsIssuerPolicy(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}'
-'/policies/${SdkUtils.pathSegment('kind', kind)}'
-'/${SdkUtils.pathSegment('policyKey', policyKey)}',
+              '/policies/${SdkUtils.pathSegment('kind', kind)}'
+              '/${SdkUtils.pathSegment('policyKey', policyKey)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,

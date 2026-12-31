@@ -8,18 +8,24 @@ class EditRedirectResponseVersion implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
   final String createdBy;
+
   /// The unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final EditRedirectResponseVersionIsLive? isLive;
+
   /// Whether this version has not been promoted to production yet and is not serving end users.
   final EditRedirectResponseVersionIsStaging? isStaging;
+
   /// The key of the version. The key may be duplicated across versions if the contents are the same as a different
   /// version.
   final String key;
   final double lastModified;
+
   /// Optional name for the version. If not provided, defaults to an ISO timestamp string.
   final String? name;
+
   /// The number of redirects in this version.
   final double? redirectCount;
 
@@ -57,47 +63,68 @@ class EditRedirectResponseVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? redirectCount = sdkOmittedValue,
-  }) => EditRedirectResponseVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(isLive, sdkOmittedValue) ? this.isLive : isLive as EditRedirectResponseVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as EditRedirectResponseVersionIsStaging?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirectCount: identical(redirectCount, sdkOmittedValue) ? this.redirectCount : redirectCount as double?,
-  );
+  }) =>
+      EditRedirectResponseVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(isLive, sdkOmittedValue)
+            ? this.isLive
+            : isLive as EditRedirectResponseVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging as EditRedirectResponseVersionIsStaging?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirectCount: identical(redirectCount, sdkOmittedValue)
+            ? this.redirectCount
+            : redirectCount as double?,
+      );
 
-  factory EditRedirectResponseVersion.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EditRedirectResponseVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null ? EditRedirectResponseVersionIsLive.fromJson(json['isLive'] as bool) : null,
-    isStaging: json['isStaging'] != null
-      ? EditRedirectResponseVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    name: json['name'] as String?,
-    redirectCount: (json['redirectCount'] as num?)?.toDouble(),
-  ), json);
+  factory EditRedirectResponseVersion.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRedirectResponseVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? EditRedirectResponseVersionIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? EditRedirectResponseVersionIsStaging.fromJson(
+                    json['isStaging'] as bool)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            name: json['name'] as String?,
+            redirectCount: (json['redirectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'key': key,
-    'lastModified': lastModified,
-    if (name case final value?) 'name': value,
-    if (redirectCount case final value?) 'redirectCount': value,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'key': key,
+        'lastModified': lastModified,
+        if (name case final value?) 'name': value,
+        if (redirectCount case final value?) 'redirectCount': value,
+      };
 }
 
 class EditRedirectResponse implements SdkJsonModel {
@@ -106,76 +133,104 @@ class EditRedirectResponse implements SdkJsonModel {
 
   const EditRedirectResponse({required this.alias, required this.version});
 
-  EditRedirectResponse Function({String? alias, EditRedirectResponseVersion version}) get copyWith => _copyWith;
+  EditRedirectResponse Function(
+      {String? alias,
+      EditRedirectResponseVersion version}) get copyWith => _copyWith;
 
   EditRedirectResponse _copyWith({
     Object? alias = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => EditRedirectResponse(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    version: identical(version, sdkOmittedValue) ? this.version : version as EditRedirectResponseVersion,
-  );
+  }) =>
+      EditRedirectResponse(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as EditRedirectResponseVersion,
+      );
 
-  factory EditRedirectResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EditRedirectResponse(
-    alias: json['alias'] as String?,
-    version: sdkRequired<EditRedirectResponseVersion>(
-      json['version'] != null ? EditRedirectResponseVersion.fromJson(json['version'] as Map<String, dynamic>) : null,
-      'version',
-    ),
-  ), json);
+  factory EditRedirectResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRedirectResponse(
+            alias: json['alias'] as String?,
+            version: sdkRequired<EditRedirectResponseVersion>(
+              json['version'] != null
+                  ? EditRedirectResponseVersion.fromJson(
+                      json['version'] as Map<String, dynamic>)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'alias': alias,
-    'version': version.toJson(),
-  };
+        'alias': alias,
+        'version': version.toJson(),
+      };
 }
 
 class RestoreRedirectsRequestBody implements SdkJsonModel {
   final String? name;
+
   /// The redirects to restore. The source of the redirect is used to match the redirect to restore.
   final List<String> redirects;
 
   const RestoreRedirectsRequestBody({this.name, required this.redirects});
 
-  RestoreRedirectsRequestBody Function({String? name, List<String> redirects}) get copyWith => _copyWith;
+  RestoreRedirectsRequestBody Function({String? name, List<String> redirects})
+      get copyWith => _copyWith;
 
   RestoreRedirectsRequestBody _copyWith({
     Object? name = sdkOmittedValue,
     Object? redirects = sdkOmittedValue,
-  }) => RestoreRedirectsRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirects: identical(redirects, sdkOmittedValue) ? this.redirects : redirects as List<String>,
-  );
+  }) =>
+      RestoreRedirectsRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirects: identical(redirects, sdkOmittedValue)
+            ? this.redirects
+            : redirects as List<String>,
+      );
 
-  factory RestoreRedirectsRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RestoreRedirectsRequestBody(
-    name: json['name'] as String?,
-    redirects: sdkRequired<List<String>>((json['redirects'] as List?)?.map((e) => e as String).toList(), 'redirects'),
-  ), json);
+  factory RestoreRedirectsRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RestoreRedirectsRequestBody(
+            name: json['name'] as String?,
+            redirects: sdkRequired<List<String>>(
+                (json['redirects'] as List?)?.map((e) => e as String).toList(),
+                'redirects'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (name case final value?) 'name': value,
-    'redirects': redirects,
-  };
+        if (name case final value?) 'name': value,
+        'redirects': redirects,
+      };
 }
 
 class RestoreRedirectsResponseVersion implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
   final String createdBy;
+
   /// The unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final RestoreRedirectsResponseVersionIsLive? isLive;
+
   /// Whether this version has not been promoted to production yet and is not serving end users.
   final RestoreRedirectsResponseVersionIsStaging? isStaging;
+
   /// The key of the version. The key may be duplicated across versions if the contents are the same as a different
   /// version.
   final String key;
   final double lastModified;
+
   /// Optional name for the version. If not provided, defaults to an ISO timestamp string.
   final String? name;
+
   /// The number of redirects in this version.
   final double? redirectCount;
 
@@ -213,48 +268,68 @@ class RestoreRedirectsResponseVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? redirectCount = sdkOmittedValue,
-  }) => RestoreRedirectsResponseVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(isLive, sdkOmittedValue) ? this.isLive : isLive as RestoreRedirectsResponseVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as RestoreRedirectsResponseVersionIsStaging?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirectCount: identical(redirectCount, sdkOmittedValue) ? this.redirectCount : redirectCount as double?,
-  );
+  }) =>
+      RestoreRedirectsResponseVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(isLive, sdkOmittedValue)
+            ? this.isLive
+            : isLive as RestoreRedirectsResponseVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging as RestoreRedirectsResponseVersionIsStaging?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirectCount: identical(redirectCount, sdkOmittedValue)
+            ? this.redirectCount
+            : redirectCount as double?,
+      );
 
   factory RestoreRedirectsResponseVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RestoreRedirectsResponseVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null ? RestoreRedirectsResponseVersionIsLive.fromJson(json['isLive'] as bool) : null,
-    isStaging: json['isStaging'] != null
-      ? RestoreRedirectsResponseVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    name: json['name'] as String?,
-    redirectCount: (json['redirectCount'] as num?)?.toDouble(),
-  ), json);
+      sdkKeepRawJson(
+          RestoreRedirectsResponseVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? RestoreRedirectsResponseVersionIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? RestoreRedirectsResponseVersionIsStaging.fromJson(
+                    json['isStaging'] as bool)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            name: json['name'] as String?,
+            redirectCount: (json['redirectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'key': key,
-    'lastModified': lastModified,
-    if (name case final value?) 'name': value,
-    if (redirectCount case final value?) 'redirectCount': value,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'key': key,
+        'lastModified': lastModified,
+        if (name case final value?) 'name': value,
+        if (redirectCount case final value?) 'redirectCount': value,
+      };
 }
 
 class RestoreRedirectsResponse implements SdkJsonModel {
@@ -262,7 +337,10 @@ class RestoreRedirectsResponse implements SdkJsonModel {
   final List<String> restored;
   final RestoreRedirectsResponseVersion version;
 
-  const RestoreRedirectsResponse({required this.failedToRestore, required this.restored, required this.version});
+  const RestoreRedirectsResponse(
+      {required this.failedToRestore,
+      required this.restored,
+      required this.version});
 
   RestoreRedirectsResponse Function({
     List<String> failedToRestore,
@@ -274,53 +352,74 @@ class RestoreRedirectsResponse implements SdkJsonModel {
     Object? failedToRestore = sdkOmittedValue,
     Object? restored = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => RestoreRedirectsResponse(
-    failedToRestore: identical(
-      failedToRestore,
-      sdkOmittedValue,
-    ) ? this.failedToRestore : failedToRestore as List<String>,
-    restored: identical(restored, sdkOmittedValue) ? this.restored : restored as List<String>,
-    version: identical(version, sdkOmittedValue) ? this.version : version as RestoreRedirectsResponseVersion,
-  );
+  }) =>
+      RestoreRedirectsResponse(
+        failedToRestore: identical(
+          failedToRestore,
+          sdkOmittedValue,
+        )
+            ? this.failedToRestore
+            : failedToRestore as List<String>,
+        restored: identical(restored, sdkOmittedValue)
+            ? this.restored
+            : restored as List<String>,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as RestoreRedirectsResponseVersion,
+      );
 
-  factory RestoreRedirectsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RestoreRedirectsResponse(
-    failedToRestore: sdkRequired<List<String>>(
-      (json['failedToRestore'] as List?)?.map((e) => e as String).toList(),
-      'failedToRestore',
-    ),
-    restored: sdkRequired<List<String>>((json['restored'] as List?)?.map((e) => e as String).toList(), 'restored'),
-    version: sdkRequired<RestoreRedirectsResponseVersion>(
-      json['version'] != null
-        ? RestoreRedirectsResponseVersion.fromJson(json['version'] as Map<String, dynamic>)
-        : null,
-      'version',
-    ),
-  ), json);
+  factory RestoreRedirectsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RestoreRedirectsResponse(
+            failedToRestore: sdkRequired<List<String>>(
+              (json['failedToRestore'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'failedToRestore',
+            ),
+            restored: sdkRequired<List<String>>(
+                (json['restored'] as List?)?.map((e) => e as String).toList(),
+                'restored'),
+            version: sdkRequired<RestoreRedirectsResponseVersion>(
+              json['version'] != null
+                  ? RestoreRedirectsResponseVersion.fromJson(
+                      json['version'] as Map<String, dynamic>)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'failedToRestore': failedToRestore,
-    'restored': restored,
-    'version': version.toJson(),
-  };
+        'failedToRestore': failedToRestore,
+        'restored': restored,
+        'version': version.toJson(),
+      };
 }
 
 class GetVersionsResponseVersionsItem implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
   final String createdBy;
+
   /// The unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final GetVersionsResponseVersionsItemIsLive? isLive;
+
   /// Whether this version has not been promoted to production yet and is not serving end users.
   final GetVersionsResponseVersionsItemIsStaging? isStaging;
+
   /// The key of the version. The key may be duplicated across versions if the contents are the same as a different
   /// version.
   final String key;
   final double lastModified;
+
   /// Optional name for the version. If not provided, defaults to an ISO timestamp string.
   final String? name;
+
   /// The number of redirects in this version.
   final double? redirectCount;
 
@@ -358,48 +457,68 @@ class GetVersionsResponseVersionsItem implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? redirectCount = sdkOmittedValue,
-  }) => GetVersionsResponseVersionsItem(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(isLive, sdkOmittedValue) ? this.isLive : isLive as GetVersionsResponseVersionsItemIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as GetVersionsResponseVersionsItemIsStaging?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirectCount: identical(redirectCount, sdkOmittedValue) ? this.redirectCount : redirectCount as double?,
-  );
+  }) =>
+      GetVersionsResponseVersionsItem(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(isLive, sdkOmittedValue)
+            ? this.isLive
+            : isLive as GetVersionsResponseVersionsItemIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging as GetVersionsResponseVersionsItemIsStaging?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirectCount: identical(redirectCount, sdkOmittedValue)
+            ? this.redirectCount
+            : redirectCount as double?,
+      );
 
   factory GetVersionsResponseVersionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVersionsResponseVersionsItem(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null ? GetVersionsResponseVersionsItemIsLive.fromJson(json['isLive'] as bool) : null,
-    isStaging: json['isStaging'] != null
-      ? GetVersionsResponseVersionsItemIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    name: json['name'] as String?,
-    redirectCount: (json['redirectCount'] as num?)?.toDouble(),
-  ), json);
+      sdkKeepRawJson(
+          GetVersionsResponseVersionsItem(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? GetVersionsResponseVersionsItemIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? GetVersionsResponseVersionsItemIsStaging.fromJson(
+                    json['isStaging'] as bool)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            name: json['name'] as String?,
+            redirectCount: (json['redirectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'key': key,
-    'lastModified': lastModified,
-    if (name case final value?) 'name': value,
-    if (redirectCount case final value?) 'redirectCount': value,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'key': key,
+        'lastModified': lastModified,
+        if (name case final value?) 'name': value,
+        if (redirectCount case final value?) 'redirectCount': value,
+      };
 }
 
 class GetVersionsResponse implements SdkJsonModel {
@@ -407,23 +526,31 @@ class GetVersionsResponse implements SdkJsonModel {
 
   const GetVersionsResponse({required this.versions});
 
-  GetVersionsResponse Function({List<GetVersionsResponseVersionsItem> versions}) get copyWith => _copyWith;
+  GetVersionsResponse Function({List<GetVersionsResponseVersionsItem> versions})
+      get copyWith => _copyWith;
 
-  GetVersionsResponse _copyWith({Object? versions = sdkOmittedValue}) => GetVersionsResponse(
-    versions: identical(versions, sdkOmittedValue) ? this.versions : versions as List<GetVersionsResponseVersionsItem>,
-  );
+  GetVersionsResponse _copyWith({Object? versions = sdkOmittedValue}) =>
+      GetVersionsResponse(
+        versions: identical(versions, sdkOmittedValue)
+            ? this.versions
+            : versions as List<GetVersionsResponseVersionsItem>,
+      );
 
-  factory GetVersionsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetVersionsResponse(
-    versions: sdkRequired<List<GetVersionsResponseVersionsItem>>(
-      (json['versions'] as List?)?.map(
-        (e) => GetVersionsResponseVersionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'versions',
-    ),
-  ), json);
+  factory GetVersionsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVersionsResponse(
+            versions: sdkRequired<List<GetVersionsResponseVersionsItem>>(
+              (json['versions'] as List?)
+                  ?.map((e) => GetVersionsResponseVersionsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'versions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'versions': versions.map((item) => item.toJson()).toList(),
-  };
+        'versions': versions.map((item) => item.toJson()).toList(),
+      };
 }

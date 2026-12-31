@@ -8,7 +8,8 @@ class UpdateRouteVersionsRequestBody implements SdkJsonModel {
   final String id;
   final UpdateRouteVersionsRequestBodyAction action;
 
-  const UpdateRouteVersionsRequestBody({required this.id, required this.action});
+  const UpdateRouteVersionsRequestBody(
+      {required this.id, required this.action});
 
   UpdateRouteVersionsRequestBody Function({
     String id,
@@ -18,43 +19,58 @@ class UpdateRouteVersionsRequestBody implements SdkJsonModel {
   UpdateRouteVersionsRequestBody _copyWith({
     Object? id = sdkOmittedValue,
     Object? action = sdkOmittedValue,
-  }) => UpdateRouteVersionsRequestBody(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    action: identical(action, sdkOmittedValue) ? this.action : action as UpdateRouteVersionsRequestBodyAction,
-  );
+  }) =>
+      UpdateRouteVersionsRequestBody(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as UpdateRouteVersionsRequestBodyAction,
+      );
 
   factory UpdateRouteVersionsRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateRouteVersionsRequestBody(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    action: sdkRequired<UpdateRouteVersionsRequestBodyAction>(
-      json['action'] != null ? UpdateRouteVersionsRequestBodyAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UpdateRouteVersionsRequestBody(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            action: sdkRequired<UpdateRouteVersionsRequestBodyAction>(
+              json['action'] != null
+                  ? UpdateRouteVersionsRequestBodyAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'action': action.toJson(),
-  };
+        'id': id,
+        'action': action.toJson(),
+      };
 }
 
 /// A version of routing rules stored in S3.
 class UpdateRouteVersionsResponseVersion implements SdkJsonModel {
   /// The staging alias for previewing this version.
   final String? alias;
+
   /// The user who created this version.
   final String createdBy;
+
   /// Unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final UpdateRouteVersionsResponseVersionIsLive? isLive;
+
   /// Whether this version is staged and not yet promoted to production.
   final UpdateRouteVersionsResponseVersionIsStaging? isStaging;
+
   /// Timestamp of when this version was last modified.
   final double lastModified;
+
   /// The number of routing rules in this version.
   final double? ruleCount;
+
   /// The S3 key where the routing rules are stored.
   final String s3Key;
 
@@ -89,45 +105,66 @@ class UpdateRouteVersionsResponseVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? ruleCount = sdkOmittedValue,
     Object? s3Key = sdkOmittedValue,
-  }) => UpdateRouteVersionsResponseVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(isLive, sdkOmittedValue) ? this.isLive : isLive as UpdateRouteVersionsResponseVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as UpdateRouteVersionsResponseVersionIsStaging?,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    ruleCount: identical(ruleCount, sdkOmittedValue) ? this.ruleCount : ruleCount as double?,
-    s3Key: identical(s3Key, sdkOmittedValue) ? this.s3Key : s3Key as String,
-  );
+  }) =>
+      UpdateRouteVersionsResponseVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(isLive, sdkOmittedValue)
+            ? this.isLive
+            : isLive as UpdateRouteVersionsResponseVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging as UpdateRouteVersionsResponseVersionIsStaging?,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        ruleCount: identical(ruleCount, sdkOmittedValue)
+            ? this.ruleCount
+            : ruleCount as double?,
+        s3Key: identical(s3Key, sdkOmittedValue) ? this.s3Key : s3Key as String,
+      );
 
-  factory UpdateRouteVersionsResponseVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateRouteVersionsResponseVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null ? UpdateRouteVersionsResponseVersionIsLive.fromJson(json['isLive'] as bool) : null,
-    isStaging: json['isStaging'] != null
-      ? UpdateRouteVersionsResponseVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    ruleCount: (json['ruleCount'] as num?)?.toDouble(),
-    s3Key: sdkRequired<String>(json['s3Key'] as String?, 's3Key'),
-  ), json);
+  factory UpdateRouteVersionsResponseVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateRouteVersionsResponseVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? UpdateRouteVersionsResponseVersionIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? UpdateRouteVersionsResponseVersionIsStaging.fromJson(
+                    json['isStaging'] as bool)
+                : null,
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            ruleCount: (json['ruleCount'] as num?)?.toDouble(),
+            s3Key: sdkRequired<String>(json['s3Key'] as String?, 's3Key'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'lastModified': lastModified,
-    if (ruleCount case final value?) 'ruleCount': value,
-    's3Key': s3Key,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'lastModified': lastModified,
+        if (ruleCount case final value?) 'ruleCount': value,
+        's3Key': s3Key,
+      };
 }
 
 class UpdateRouteVersionsResponse implements SdkJsonModel {
@@ -136,32 +173,41 @@ class UpdateRouteVersionsResponse implements SdkJsonModel {
 
   const UpdateRouteVersionsResponse({required this.version});
 
-  UpdateRouteVersionsResponse Function({UpdateRouteVersionsResponseVersion version}) get copyWith => _copyWith;
+  UpdateRouteVersionsResponse Function(
+      {UpdateRouteVersionsResponseVersion version}) get copyWith => _copyWith;
 
-  UpdateRouteVersionsResponse _copyWith({Object? version = sdkOmittedValue}) => UpdateRouteVersionsResponse(
-    version: identical(version, sdkOmittedValue) ? this.version : version as UpdateRouteVersionsResponseVersion,
-  );
+  UpdateRouteVersionsResponse _copyWith({Object? version = sdkOmittedValue}) =>
+      UpdateRouteVersionsResponse(
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as UpdateRouteVersionsResponseVersion,
+      );
 
-  factory UpdateRouteVersionsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateRouteVersionsResponse(
-    version: sdkRequired<UpdateRouteVersionsResponseVersion>(
-      json['version'] != null
-        ? UpdateRouteVersionsResponseVersion.fromJson(json['version'] as Map<String, dynamic>)
-        : null,
-      'version',
-    ),
-  ), json);
+  factory UpdateRouteVersionsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateRouteVersionsResponse(
+            version: sdkRequired<UpdateRouteVersionsResponseVersion>(
+              json['version'] != null
+                  ? UpdateRouteVersionsResponseVersion.fromJson(
+                      json['version'] as Map<String, dynamic>)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'version': version.toJson(),
-  };
+        'version': version.toJson(),
+      };
 }
 
 class GetProjectTraceResponseTraceResourcesItem implements SdkJsonModel {
   final Map<String, String> attributes;
   final String name;
 
-  const GetProjectTraceResponseTraceResourcesItem({required this.attributes, required this.name});
+  const GetProjectTraceResponseTraceResourcesItem(
+      {required this.attributes, required this.name});
 
   GetProjectTraceResponseTraceResourcesItem Function({
     Map<String, String> attributes,
@@ -171,27 +217,34 @@ class GetProjectTraceResponseTraceResourcesItem implements SdkJsonModel {
   GetProjectTraceResponseTraceResourcesItem _copyWith({
     Object? attributes = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetProjectTraceResponseTraceResourcesItem(
-    attributes: identical(attributes, sdkOmittedValue) ? this.attributes : attributes as Map<String, String>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      GetProjectTraceResponseTraceResourcesItem(
+        attributes: identical(attributes, sdkOmittedValue)
+            ? this.attributes
+            : attributes as Map<String, String>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory GetProjectTraceResponseTraceResourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectTraceResponseTraceResourcesItem(
-    attributes: sdkRequired<Map<String, String>>(
-      json['attributes'] == null ? null : Map<String, dynamic>.from(json['attributes'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'attributes',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory GetProjectTraceResponseTraceResourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectTraceResponseTraceResourcesItem(
+            attributes: sdkRequired<Map<String, String>>(
+              json['attributes'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['attributes'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'attributes',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attributes': attributes,
-    'name': name,
-  };
+        'attributes': attributes,
+        'name': name,
+      };
 }
 
 class GetProjectTraceResponseTraceSpansItemEventsItem implements SdkJsonModel {
@@ -215,91 +268,119 @@ class GetProjectTraceResponseTraceSpansItemEventsItem implements SdkJsonModel {
     Object? attributes = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? timestamp = sdkOmittedValue,
-  }) => GetProjectTraceResponseTraceSpansItemEventsItem(
-    attributes: identical(attributes, sdkOmittedValue) ? this.attributes : attributes as Map<String, Object?>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as List<double>,
-  );
+  }) =>
+      GetProjectTraceResponseTraceSpansItemEventsItem(
+        attributes: identical(attributes, sdkOmittedValue)
+            ? this.attributes
+            : attributes as Map<String, Object?>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as List<double>,
+      );
 
-  factory GetProjectTraceResponseTraceSpansItemEventsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectTraceResponseTraceSpansItemEventsItem(
-    attributes: sdkRequired<Map<String, Object?>>(
-      json['attributes'] == null
-        ? null
-        : Map<String, dynamic>.from(json['attributes'] as Map).map((key, value) => MapEntry(key, value)),
-      'attributes',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    timestamp: sdkRequired<List<double>>(
-      (json['timestamp'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'timestamp',
-    ),
-  ), json);
+  factory GetProjectTraceResponseTraceSpansItemEventsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectTraceResponseTraceSpansItemEventsItem(
+            attributes: sdkRequired<Map<String, Object?>>(
+              json['attributes'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['attributes'] as Map)
+                      .map((key, value) => MapEntry(key, value)),
+              'attributes',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            timestamp: sdkRequired<List<double>>(
+              (json['timestamp'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'timestamp',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attributes': attributes,
-    'name': name,
-    'timestamp': timestamp,
-  };
+        'attributes': attributes,
+        'name': name,
+        'timestamp': timestamp,
+      };
 }
 
 class GetProjectTraceResponseTraceSpansItemLibrary implements SdkJsonModel {
   final String name;
   final String? version;
 
-  const GetProjectTraceResponseTraceSpansItemLibrary({required this.name, this.version});
+  const GetProjectTraceResponseTraceSpansItemLibrary(
+      {required this.name, this.version});
 
-  GetProjectTraceResponseTraceSpansItemLibrary Function({String name, String? version}) get copyWith => _copyWith;
+  GetProjectTraceResponseTraceSpansItemLibrary Function(
+      {String name, String? version}) get copyWith => _copyWith;
 
   GetProjectTraceResponseTraceSpansItemLibrary _copyWith({
     Object? name = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => GetProjectTraceResponseTraceSpansItemLibrary(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    version: identical(version, sdkOmittedValue) ? this.version : version as String?,
-  );
+  }) =>
+      GetProjectTraceResponseTraceSpansItemLibrary(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as String?,
+      );
 
-  factory GetProjectTraceResponseTraceSpansItemLibrary.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectTraceResponseTraceSpansItemLibrary(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    version: json['version'] as String?,
-  ), json);
+  factory GetProjectTraceResponseTraceSpansItemLibrary.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectTraceResponseTraceSpansItemLibrary(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            version: json['version'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    if (version case final value?) 'version': value,
-  };
+        'name': name,
+        if (version case final value?) 'version': value,
+      };
 }
 
 class GetProjectTraceResponseTraceSpansItemStatus implements SdkJsonModel {
   final double code;
   final String? message;
 
-  const GetProjectTraceResponseTraceSpansItemStatus({required this.code, this.message});
+  const GetProjectTraceResponseTraceSpansItemStatus(
+      {required this.code, this.message});
 
-  GetProjectTraceResponseTraceSpansItemStatus Function({double code, String? message}) get copyWith => _copyWith;
+  GetProjectTraceResponseTraceSpansItemStatus Function(
+      {double code, String? message}) get copyWith => _copyWith;
 
   GetProjectTraceResponseTraceSpansItemStatus _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetProjectTraceResponseTraceSpansItemStatus(
-    code: identical(code, sdkOmittedValue) ? this.code : code as double,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String?,
-  );
+  }) =>
+      GetProjectTraceResponseTraceSpansItemStatus(
+        code: identical(code, sdkOmittedValue) ? this.code : code as double,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String?,
+      );
 
-  factory GetProjectTraceResponseTraceSpansItemStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectTraceResponseTraceSpansItemStatus(
-    code: sdkRequired<double>((json['code'] as num?)?.toDouble(), 'code'),
-    message: json['message'] as String?,
-  ), json);
+  factory GetProjectTraceResponseTraceSpansItemStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectTraceResponseTraceSpansItemStatus(
+            code:
+                sdkRequired<double>((json['code'] as num?)?.toDouble(), 'code'),
+            message: json['message'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    if (message case final value?) 'message': value,
-  };
+        'code': code,
+        if (message case final value?) 'message': value,
+      };
 }
 
 class GetProjectTraceResponseTraceSpansItem implements SdkJsonModel {
@@ -371,91 +452,140 @@ class GetProjectTraceResponseTraceSpansItem implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? traceFlags = sdkOmittedValue,
     Object? traceState = sdkOmittedValue,
-  }) => GetProjectTraceResponseTraceSpansItem(
-    attributes: identical(attributes, sdkOmittedValue) ? this.attributes : attributes as Map<String, Object?>,
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as List<double>,
-    endTime: identical(endTime, sdkOmittedValue) ? this.endTime : endTime as List<double>,
-    events: identical(
-      events,
-      sdkOmittedValue,
-    ) ? this.events : events as List<GetProjectTraceResponseTraceSpansItemEventsItem>,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as double,
-    library: identical(library, sdkOmittedValue) ? this.library : library as GetProjectTraceResponseTraceSpansItemLibrary,
-    links: identical(links, sdkOmittedValue) ? this.links : links as List<Map<String, Object?>>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    parentSpanId: identical(parentSpanId, sdkOmittedValue) ? this.parentSpanId : parentSpanId as String?,
-    resource: identical(resource, sdkOmittedValue) ? this.resource : resource as String,
-    spanId: identical(spanId, sdkOmittedValue) ? this.spanId : spanId as String,
-    startTime: identical(startTime, sdkOmittedValue) ? this.startTime : startTime as List<double>,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetProjectTraceResponseTraceSpansItemStatus,
-    traceFlags: identical(traceFlags, sdkOmittedValue) ? this.traceFlags : traceFlags as double,
-    traceState: identical(traceState, sdkOmittedValue) ? this.traceState : traceState as String?,
-  );
+  }) =>
+      GetProjectTraceResponseTraceSpansItem(
+        attributes: identical(attributes, sdkOmittedValue)
+            ? this.attributes
+            : attributes as Map<String, Object?>,
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as List<double>,
+        endTime: identical(endTime, sdkOmittedValue)
+            ? this.endTime
+            : endTime as List<double>,
+        events: identical(
+          events,
+          sdkOmittedValue,
+        )
+            ? this.events
+            : events as List<GetProjectTraceResponseTraceSpansItemEventsItem>,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as double,
+        library: identical(library, sdkOmittedValue)
+            ? this.library
+            : library as GetProjectTraceResponseTraceSpansItemLibrary,
+        links: identical(links, sdkOmittedValue)
+            ? this.links
+            : links as List<Map<String, Object?>>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        parentSpanId: identical(parentSpanId, sdkOmittedValue)
+            ? this.parentSpanId
+            : parentSpanId as String?,
+        resource: identical(resource, sdkOmittedValue)
+            ? this.resource
+            : resource as String,
+        spanId:
+            identical(spanId, sdkOmittedValue) ? this.spanId : spanId as String,
+        startTime: identical(startTime, sdkOmittedValue)
+            ? this.startTime
+            : startTime as List<double>,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetProjectTraceResponseTraceSpansItemStatus,
+        traceFlags: identical(traceFlags, sdkOmittedValue)
+            ? this.traceFlags
+            : traceFlags as double,
+        traceState: identical(traceState, sdkOmittedValue)
+            ? this.traceState
+            : traceState as String?,
+      );
 
-  factory GetProjectTraceResponseTraceSpansItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectTraceResponseTraceSpansItem(
-    attributes: sdkRequired<Map<String, Object?>>(
-      json['attributes'] == null
-        ? null
-        : Map<String, dynamic>.from(json['attributes'] as Map).map((key, value) => MapEntry(key, value)),
-      'attributes',
-    ),
-    duration: sdkRequired<List<double>>(
-      (json['duration'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'duration',
-    ),
-    endTime: sdkRequired<List<double>>(
-      (json['endTime'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'endTime',
-    ),
-    events: sdkRequired<List<GetProjectTraceResponseTraceSpansItemEventsItem>>(
-      (json['events'] as List?)?.map(
-        (e) => GetProjectTraceResponseTraceSpansItemEventsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'events',
-    ),
-    kind: sdkRequired<double>((json['kind'] as num?)?.toDouble(), 'kind'),
-    library: sdkRequired<GetProjectTraceResponseTraceSpansItemLibrary>(json['library'] != null ? GetProjectTraceResponseTraceSpansItemLibrary.fromJson(json['library'] as Map<String, dynamic>) : null, 'library'),
-    links: sdkRequired<List<Map<String, Object?>>>(
-      (json['links'] as List?)?.map(
-        (e) => Map<String, dynamic>.from(e as Map).map((key, value) => MapEntry(key, value))
-      ).toList(),
-      'links',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    parentSpanId: json['parentSpanId'] as String?,
-    resource: sdkRequired<String>(json['resource'] as String?, 'resource'),
-    spanId: sdkRequired<String>(json['spanId'] as String?, 'spanId'),
-    startTime: sdkRequired<List<double>>(
-      (json['startTime'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'startTime',
-    ),
-    status: sdkRequired<GetProjectTraceResponseTraceSpansItemStatus>(
-      json['status'] != null
-        ? GetProjectTraceResponseTraceSpansItemStatus.fromJson(json['status'] as Map<String, dynamic>)
-        : null,
-      'status',
-    ),
-    traceFlags: sdkRequired<double>((json['traceFlags'] as num?)?.toDouble(), 'traceFlags'),
-    traceState: json['traceState'] as String?,
-  ), json);
+  factory GetProjectTraceResponseTraceSpansItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectTraceResponseTraceSpansItem(
+            attributes: sdkRequired<Map<String, Object?>>(
+              json['attributes'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['attributes'] as Map)
+                      .map((key, value) => MapEntry(key, value)),
+              'attributes',
+            ),
+            duration: sdkRequired<List<double>>(
+              (json['duration'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'duration',
+            ),
+            endTime: sdkRequired<List<double>>(
+              (json['endTime'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'endTime',
+            ),
+            events: sdkRequired<
+                List<GetProjectTraceResponseTraceSpansItemEventsItem>>(
+              (json['events'] as List?)
+                  ?.map((e) =>
+                      GetProjectTraceResponseTraceSpansItemEventsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'events',
+            ),
+            kind:
+                sdkRequired<double>((json['kind'] as num?)?.toDouble(), 'kind'),
+            library: sdkRequired<GetProjectTraceResponseTraceSpansItemLibrary>(
+                json['library'] != null
+                    ? GetProjectTraceResponseTraceSpansItemLibrary.fromJson(
+                        json['library'] as Map<String, dynamic>)
+                    : null,
+                'library'),
+            links: sdkRequired<List<Map<String, Object?>>>(
+              (json['links'] as List?)
+                  ?.map((e) => Map<String, dynamic>.from(e as Map)
+                      .map((key, value) => MapEntry(key, value)))
+                  .toList(),
+              'links',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            parentSpanId: json['parentSpanId'] as String?,
+            resource:
+                sdkRequired<String>(json['resource'] as String?, 'resource'),
+            spanId: sdkRequired<String>(json['spanId'] as String?, 'spanId'),
+            startTime: sdkRequired<List<double>>(
+              (json['startTime'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'startTime',
+            ),
+            status: sdkRequired<GetProjectTraceResponseTraceSpansItemStatus>(
+              json['status'] != null
+                  ? GetProjectTraceResponseTraceSpansItemStatus.fromJson(
+                      json['status'] as Map<String, dynamic>)
+                  : null,
+              'status',
+            ),
+            traceFlags: sdkRequired<double>(
+                (json['traceFlags'] as num?)?.toDouble(), 'traceFlags'),
+            traceState: json['traceState'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attributes': attributes,
-    'duration': duration,
-    'endTime': endTime,
-    'events': events.map((item) => item.toJson()).toList(),
-    'kind': kind,
-    'library': library.toJson(),
-    'links': links,
-    'name': name,
-    if (parentSpanId case final value?) 'parentSpanId': value,
-    'resource': resource,
-    'spanId': spanId,
-    'startTime': startTime,
-    'status': status.toJson(),
-    'traceFlags': traceFlags,
-    if (traceState case final value?) 'traceState': value,
-  };
+        'attributes': attributes,
+        'duration': duration,
+        'endTime': endTime,
+        'events': events.map((item) => item.toJson()).toList(),
+        'kind': kind,
+        'library': library.toJson(),
+        'links': links,
+        'name': name,
+        if (parentSpanId case final value?) 'parentSpanId': value,
+        'resource': resource,
+        'spanId': spanId,
+        'startTime': startTime,
+        'status': status.toJson(),
+        'traceFlags': traceFlags,
+        if (traceState case final value?) 'traceState': value,
+      };
 }

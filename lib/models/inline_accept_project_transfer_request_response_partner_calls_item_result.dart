@@ -4,12 +4,14 @@
 part of 'inline.dart';
 
 // Inline operation models
-class AcceptProjectTransferRequestResponsePartnerCallsItemResult implements SdkJsonModel {
+class AcceptProjectTransferRequestResponsePartnerCallsItemResult
+    implements SdkJsonModel {
   final String? code;
   final Map<String, dynamic>? error;
   final AcceptProjectTransferRequestResponsePartnerCallsItemResultStatus status;
 
-  const AcceptProjectTransferRequestResponsePartnerCallsItemResult({this.code, this.error, required this.status});
+  const AcceptProjectTransferRequestResponsePartnerCallsItemResult(
+      {this.code, this.error, required this.status});
 
   AcceptProjectTransferRequestResponsePartnerCallsItemResult Function({
     String? code,
@@ -21,36 +23,50 @@ class AcceptProjectTransferRequestResponsePartnerCallsItemResult implements SdkJ
     Object? code = sdkOmittedValue,
     Object? error = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => AcceptProjectTransferRequestResponsePartnerCallsItemResult(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String?,
-    error: identical(error, sdkOmittedValue) ? this.error : error as Map<String, dynamic>?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as AcceptProjectTransferRequestResponsePartnerCallsItemResultStatus,
-  );
+  }) =>
+      AcceptProjectTransferRequestResponsePartnerCallsItemResult(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String?,
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as Map<String, dynamic>?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as AcceptProjectTransferRequestResponsePartnerCallsItemResultStatus,
+      );
 
-  factory AcceptProjectTransferRequestResponsePartnerCallsItemResult.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AcceptProjectTransferRequestResponsePartnerCallsItemResult(
-    code: json['code'] as String?,
-    error: json['error'] == null ? null : json['error'] as Map<String, dynamic>,
-    status: sdkRequired<AcceptProjectTransferRequestResponsePartnerCallsItemResultStatus>(
-      json['status'] != null
-        ? AcceptProjectTransferRequestResponsePartnerCallsItemResultStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory AcceptProjectTransferRequestResponsePartnerCallsItemResult.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AcceptProjectTransferRequestResponsePartnerCallsItemResult(
+            code: json['code'] as String?,
+            error: json['error'] == null
+                ? null
+                : json['error'] as Map<String, dynamic>,
+            status: sdkRequired<
+                AcceptProjectTransferRequestResponsePartnerCallsItemResultStatus>(
+              json['status'] != null
+                  ? AcceptProjectTransferRequestResponsePartnerCallsItemResultStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (code case final value?) 'code': value,
-    if (error case final value?) 'error': value,
-    'status': status.toJson(),
-  };
+        if (code case final value?) 'code': value,
+        if (error case final value?) 'error': value,
+        'status': status.toJson(),
+      };
 }
 
-class AcceptProjectTransferRequestResponsePartnerCallsItem implements SdkJsonModel {
+class AcceptProjectTransferRequestResponsePartnerCallsItem
+    implements SdkJsonModel {
   final String installationId;
   final List<String> resourceIds;
   final AcceptProjectTransferRequestResponsePartnerCallsItemResult result;
@@ -71,36 +87,50 @@ class AcceptProjectTransferRequestResponsePartnerCallsItem implements SdkJsonMod
     Object? installationId = sdkOmittedValue,
     Object? resourceIds = sdkOmittedValue,
     Object? result = sdkOmittedValue,
-  }) => AcceptProjectTransferRequestResponsePartnerCallsItem(
-    installationId: identical(installationId, sdkOmittedValue) ? this.installationId : installationId as String,
-    resourceIds: identical(resourceIds, sdkOmittedValue) ? this.resourceIds : resourceIds as List<String>,
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as AcceptProjectTransferRequestResponsePartnerCallsItemResult,
-  );
+  }) =>
+      AcceptProjectTransferRequestResponsePartnerCallsItem(
+        installationId: identical(installationId, sdkOmittedValue)
+            ? this.installationId
+            : installationId as String,
+        resourceIds: identical(resourceIds, sdkOmittedValue)
+            ? this.resourceIds
+            : resourceIds as List<String>,
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as AcceptProjectTransferRequestResponsePartnerCallsItemResult,
+      );
 
-  factory AcceptProjectTransferRequestResponsePartnerCallsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AcceptProjectTransferRequestResponsePartnerCallsItem(
-    installationId: sdkRequired<String>(json['installationId'] as String?, 'installationId'),
-    resourceIds: sdkRequired<List<String>>(
-      (json['resourceIds'] as List?)?.map((e) => e as String).toList(),
-      'resourceIds',
-    ),
-    result: sdkRequired<AcceptProjectTransferRequestResponsePartnerCallsItemResult>(
-      json['result'] != null
-        ? AcceptProjectTransferRequestResponsePartnerCallsItemResult.fromJson(json['result'] as Map<String, dynamic>)
-        : null,
-      'result',
-    ),
-  ), json);
+  factory AcceptProjectTransferRequestResponsePartnerCallsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AcceptProjectTransferRequestResponsePartnerCallsItem(
+            installationId: sdkRequired<String>(
+                json['installationId'] as String?, 'installationId'),
+            resourceIds: sdkRequired<List<String>>(
+              (json['resourceIds'] as List?)?.map((e) => e as String).toList(),
+              'resourceIds',
+            ),
+            result: sdkRequired<
+                AcceptProjectTransferRequestResponsePartnerCallsItemResult>(
+              json['result'] != null
+                  ? AcceptProjectTransferRequestResponsePartnerCallsItemResult
+                      .fromJson(json['result'] as Map<String, dynamic>)
+                  : null,
+              'result',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'installationId': installationId,
-    'resourceIds': resourceIds,
-    'result': result.toJson(),
-  };
+        'installationId': installationId,
+        'resourceIds': resourceIds,
+        'result': result.toJson(),
+      };
 }
 
 class AcceptProjectTransferRequestResponse implements SdkJsonModel {
@@ -128,116 +158,164 @@ class AcceptProjectTransferRequestResponse implements SdkJsonModel {
     Object? projectName = sdkOmittedValue,
     Object? resourceTransferErrors = sdkOmittedValue,
     Object? transferredStoreIds = sdkOmittedValue,
-  }) => AcceptProjectTransferRequestResponse(
-    partnerCalls: identical(partnerCalls, sdkOmittedValue) ? this.partnerCalls : partnerCalls as List<AcceptProjectTransferRequestResponsePartnerCallsItem>,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    resourceTransferErrors: identical(
-      resourceTransferErrors,
-      sdkOmittedValue,
-    ) ? this.resourceTransferErrors : resourceTransferErrors as List<Map<String, dynamic>>,
-    transferredStoreIds: identical(
-      transferredStoreIds,
-      sdkOmittedValue,
-    ) ? this.transferredStoreIds : transferredStoreIds as List<String>,
-  );
+  }) =>
+      AcceptProjectTransferRequestResponse(
+        partnerCalls: identical(partnerCalls, sdkOmittedValue)
+            ? this.partnerCalls
+            : partnerCalls
+                as List<AcceptProjectTransferRequestResponsePartnerCallsItem>,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        resourceTransferErrors: identical(
+          resourceTransferErrors,
+          sdkOmittedValue,
+        )
+            ? this.resourceTransferErrors
+            : resourceTransferErrors as List<Map<String, dynamic>>,
+        transferredStoreIds: identical(
+          transferredStoreIds,
+          sdkOmittedValue,
+        )
+            ? this.transferredStoreIds
+            : transferredStoreIds as List<String>,
+      );
 
-  factory AcceptProjectTransferRequestResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AcceptProjectTransferRequestResponse(
-    partnerCalls: sdkRequired<List<AcceptProjectTransferRequestResponsePartnerCallsItem>>((json['partnerCalls'] as List?)?.map((e) => AcceptProjectTransferRequestResponsePartnerCallsItem.fromJson(e as Map<String, dynamic>)).toList(), 'partnerCalls'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    resourceTransferErrors: sdkRequired<List<Map<String, dynamic>>>(
-      (json['resourceTransferErrors'] as List?)?.map((e) => e as Map<String, dynamic>).toList(),
-      'resourceTransferErrors',
-    ),
-    transferredStoreIds: sdkRequired<List<String>>(
-      (json['transferredStoreIds'] as List?)?.map((e) => e as String).toList(),
-      'transferredStoreIds',
-    ),
-  ), json);
+  factory AcceptProjectTransferRequestResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AcceptProjectTransferRequestResponse(
+            partnerCalls: sdkRequired<
+                    List<AcceptProjectTransferRequestResponsePartnerCallsItem>>(
+                (json['partnerCalls'] as List?)
+                    ?.map((e) =>
+                        AcceptProjectTransferRequestResponsePartnerCallsItem
+                            .fromJson(e as Map<String, dynamic>))
+                    .toList(),
+                'partnerCalls'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            resourceTransferErrors: sdkRequired<List<Map<String, dynamic>>>(
+              (json['resourceTransferErrors'] as List?)
+                  ?.map((e) => e as Map<String, dynamic>)
+                  .toList(),
+              'resourceTransferErrors',
+            ),
+            transferredStoreIds: sdkRequired<List<String>>(
+              (json['transferredStoreIds'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'transferredStoreIds',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'partnerCalls': partnerCalls.map((item) => item.toJson()).toList(),
-    'projectName': projectName,
-    'resourceTransferErrors': resourceTransferErrors,
-    'transferredStoreIds': transferredStoreIds,
-  };
+        'partnerCalls': partnerCalls.map((item) => item.toJson()).toList(),
+        'projectName': projectName,
+        'resourceTransferErrors': resourceTransferErrors,
+        'transferredStoreIds': transferredStoreIds,
+      };
 }
 
 /// Optional instructions for revoking and regenerating a automation bypass
 class UpdateProjectProtectionBypassRequestBodyRevoke implements SdkJsonModel {
   /// Automation bypass to revoked
   final String secret;
+
   /// Whether or not a new automation bypass should be created after the provided secret is revoked
   final bool regenerate;
 
-  const UpdateProjectProtectionBypassRequestBodyRevoke({required this.secret, required this.regenerate});
+  const UpdateProjectProtectionBypassRequestBodyRevoke(
+      {required this.secret, required this.regenerate});
 
-  UpdateProjectProtectionBypassRequestBodyRevoke Function({String secret, bool regenerate}) get copyWith => _copyWith;
+  UpdateProjectProtectionBypassRequestBodyRevoke Function(
+      {String secret, bool regenerate}) get copyWith => _copyWith;
 
   UpdateProjectProtectionBypassRequestBodyRevoke _copyWith({
     Object? secret = sdkOmittedValue,
     Object? regenerate = sdkOmittedValue,
-  }) => UpdateProjectProtectionBypassRequestBodyRevoke(
-    secret: identical(secret, sdkOmittedValue) ? this.secret : secret as String,
-    regenerate: identical(regenerate, sdkOmittedValue) ? this.regenerate : regenerate as bool,
-  );
+  }) =>
+      UpdateProjectProtectionBypassRequestBodyRevoke(
+        secret:
+            identical(secret, sdkOmittedValue) ? this.secret : secret as String,
+        regenerate: identical(regenerate, sdkOmittedValue)
+            ? this.regenerate
+            : regenerate as bool,
+      );
 
-  factory UpdateProjectProtectionBypassRequestBodyRevoke.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectProtectionBypassRequestBodyRevoke(
-    secret: sdkRequired<String>(json['secret'] as String?, 'secret'),
-    regenerate: sdkRequired<bool>(json['regenerate'] as bool?, 'regenerate'),
-  ), json);
+  factory UpdateProjectProtectionBypassRequestBodyRevoke.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectProtectionBypassRequestBodyRevoke(
+            secret: sdkRequired<String>(json['secret'] as String?, 'secret'),
+            regenerate:
+                sdkRequired<bool>(json['regenerate'] as bool?, 'regenerate'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'secret': secret,
-    'regenerate': regenerate,
-  };
+        'secret': secret,
+        'regenerate': regenerate,
+      };
 }
 
 /// Generate a new secret. If neither generate or revoke are provided, a new random secret will be generated.
 class UpdateProjectProtectionBypassRequestBodyGenerate implements SdkJsonModel {
   /// Optional value of the secret to generate, don't send it for oauth2 tokens
   final String? secret;
+
   /// Note to be displayed in the UI for this bypass
   final String? note;
 
-  const UpdateProjectProtectionBypassRequestBodyGenerate({this.secret, this.note});
+  const UpdateProjectProtectionBypassRequestBodyGenerate(
+      {this.secret, this.note});
 
-  UpdateProjectProtectionBypassRequestBodyGenerate Function({String? secret, String? note}) get copyWith => _copyWith;
+  UpdateProjectProtectionBypassRequestBodyGenerate Function(
+      {String? secret, String? note}) get copyWith => _copyWith;
 
   UpdateProjectProtectionBypassRequestBodyGenerate _copyWith({
     Object? secret = sdkOmittedValue,
     Object? note = sdkOmittedValue,
-  }) => UpdateProjectProtectionBypassRequestBodyGenerate(
-    secret: identical(secret, sdkOmittedValue) ? this.secret : secret as String?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-  );
+  }) =>
+      UpdateProjectProtectionBypassRequestBodyGenerate(
+        secret: identical(secret, sdkOmittedValue)
+            ? this.secret
+            : secret as String?,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+      );
 
-  factory UpdateProjectProtectionBypassRequestBodyGenerate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectProtectionBypassRequestBodyGenerate(
-    secret: json['secret'] as String?,
-    note: json['note'] as String?,
-  ), json);
+  factory UpdateProjectProtectionBypassRequestBodyGenerate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectProtectionBypassRequestBodyGenerate(
+            secret: json['secret'] as String?,
+            note: json['note'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (secret case final value?) 'secret': value,
-    if (note case final value?) 'note': value,
-  };
+        if (secret case final value?) 'secret': value,
+        if (note case final value?) 'note': value,
+      };
 }
 
 /// Update an existing bypass
 class UpdateProjectProtectionBypassRequestBodyUpdate implements SdkJsonModel {
   /// Automation bypass to updated
   final String secret;
+
   /// Whether or not this bypass is set as the VERCEL_AUTOMATION_BYPASS_SECRET environment variable on deployments
   final bool? isEnvVar;
+
   /// Note to be displayed in the UI for this bypass
   final String? note;
 
-  const UpdateProjectProtectionBypassRequestBodyUpdate({required this.secret, this.isEnvVar, this.note});
+  const UpdateProjectProtectionBypassRequestBodyUpdate(
+      {required this.secret, this.isEnvVar, this.note});
 
   UpdateProjectProtectionBypassRequestBodyUpdate Function({
     String secret,
@@ -249,36 +327,46 @@ class UpdateProjectProtectionBypassRequestBodyUpdate implements SdkJsonModel {
     Object? secret = sdkOmittedValue,
     Object? isEnvVar = sdkOmittedValue,
     Object? note = sdkOmittedValue,
-  }) => UpdateProjectProtectionBypassRequestBodyUpdate(
-    secret: identical(secret, sdkOmittedValue) ? this.secret : secret as String,
-    isEnvVar: identical(isEnvVar, sdkOmittedValue) ? this.isEnvVar : isEnvVar as bool?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-  );
+  }) =>
+      UpdateProjectProtectionBypassRequestBodyUpdate(
+        secret:
+            identical(secret, sdkOmittedValue) ? this.secret : secret as String,
+        isEnvVar: identical(isEnvVar, sdkOmittedValue)
+            ? this.isEnvVar
+            : isEnvVar as bool?,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+      );
 
-  factory UpdateProjectProtectionBypassRequestBodyUpdate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectProtectionBypassRequestBodyUpdate(
-    secret: sdkRequired<String>(json['secret'] as String?, 'secret'),
-    isEnvVar: json['isEnvVar'] as bool?,
-    note: json['note'] as String?,
-  ), json);
+  factory UpdateProjectProtectionBypassRequestBodyUpdate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectProtectionBypassRequestBodyUpdate(
+            secret: sdkRequired<String>(json['secret'] as String?, 'secret'),
+            isEnvVar: json['isEnvVar'] as bool?,
+            note: json['note'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'secret': secret,
-    if (isEnvVar case final value?) 'isEnvVar': value,
-    if (note case final value?) 'note': value,
-  };
+        'secret': secret,
+        if (isEnvVar case final value?) 'isEnvVar': value,
+        if (note case final value?) 'note': value,
+      };
 }
 
 class UpdateProjectProtectionBypassRequestBody implements SdkJsonModel {
   /// Optional instructions for revoking and regenerating a automation bypass
   final UpdateProjectProtectionBypassRequestBodyRevoke? revoke;
+
   /// Generate a new secret. If neither generate or revoke are provided, a new random secret will be generated.
   final UpdateProjectProtectionBypassRequestBodyGenerate? generate;
+
   /// Update an existing bypass
   final UpdateProjectProtectionBypassRequestBodyUpdate? update;
 
-  const UpdateProjectProtectionBypassRequestBody({this.revoke, this.generate, this.update});
+  const UpdateProjectProtectionBypassRequestBody(
+      {this.revoke, this.generate, this.update});
 
   UpdateProjectProtectionBypassRequestBody Function({
     UpdateProjectProtectionBypassRequestBodyRevoke? revoke,
@@ -290,77 +378,97 @@ class UpdateProjectProtectionBypassRequestBody implements SdkJsonModel {
     Object? revoke = sdkOmittedValue,
     Object? generate = sdkOmittedValue,
     Object? update = sdkOmittedValue,
-  }) => UpdateProjectProtectionBypassRequestBody(
-    revoke: identical(
-      revoke,
-      sdkOmittedValue,
-    ) ? this.revoke : revoke as UpdateProjectProtectionBypassRequestBodyRevoke?,
-    generate: identical(
-      generate,
-      sdkOmittedValue,
-    ) ? this.generate : generate as UpdateProjectProtectionBypassRequestBodyGenerate?,
-    update: identical(
-      update,
-      sdkOmittedValue,
-    ) ? this.update : update as UpdateProjectProtectionBypassRequestBodyUpdate?,
-  );
+  }) =>
+      UpdateProjectProtectionBypassRequestBody(
+        revoke: identical(
+          revoke,
+          sdkOmittedValue,
+        )
+            ? this.revoke
+            : revoke as UpdateProjectProtectionBypassRequestBodyRevoke?,
+        generate: identical(
+          generate,
+          sdkOmittedValue,
+        )
+            ? this.generate
+            : generate as UpdateProjectProtectionBypassRequestBodyGenerate?,
+        update: identical(
+          update,
+          sdkOmittedValue,
+        )
+            ? this.update
+            : update as UpdateProjectProtectionBypassRequestBodyUpdate?,
+      );
 
-  factory UpdateProjectProtectionBypassRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectProtectionBypassRequestBody(
-    revoke: json['revoke'] != null
-      ? UpdateProjectProtectionBypassRequestBodyRevoke.fromJson(json['revoke'] as Map<String, dynamic>)
-      : null,
-    generate: json['generate'] != null ? UpdateProjectProtectionBypassRequestBodyGenerate.fromJson(
-      json['generate'] as Map<String, dynamic>
-    ) : null,
-    update: json['update'] != null
-      ? UpdateProjectProtectionBypassRequestBodyUpdate.fromJson(json['update'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory UpdateProjectProtectionBypassRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectProtectionBypassRequestBody(
+            revoke: json['revoke'] != null
+                ? UpdateProjectProtectionBypassRequestBodyRevoke.fromJson(
+                    json['revoke'] as Map<String, dynamic>)
+                : null,
+            generate: json['generate'] != null
+                ? UpdateProjectProtectionBypassRequestBodyGenerate.fromJson(
+                    json['generate'] as Map<String, dynamic>)
+                : null,
+            update: json['update'] != null
+                ? UpdateProjectProtectionBypassRequestBodyUpdate.fromJson(
+                    json['update'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (revoke case final value?) 'revoke': value.toJson(),
-    if (generate case final value?) 'generate': value.toJson(),
-    if (update case final value?) 'update': value.toJson(),
-  };
+        if (revoke case final value?) 'revoke': value.toJson(),
+        if (generate case final value?) 'generate': value.toJson(),
+        if (update case final value?) 'update': value.toJson(),
+      };
 }
 
 class UpdateProjectProtectionBypassResponse implements SdkJsonModel {
-  final Map<String, UpdateProjectProtectionBypassResponseProtectionBypassValue>? protectionBypass;
+  final Map<String, UpdateProjectProtectionBypassResponseProtectionBypassValue>?
+      protectionBypass;
 
   const UpdateProjectProtectionBypassResponse({this.protectionBypass});
 
-  UpdateProjectProtectionBypassResponse Function({
-    Map<String, UpdateProjectProtectionBypassResponseProtectionBypassValue>? protectionBypass
-  }) get copyWith => _copyWith;
+  UpdateProjectProtectionBypassResponse Function(
+      {Map<String, UpdateProjectProtectionBypassResponseProtectionBypassValue>?
+          protectionBypass}) get copyWith => _copyWith;
 
-  UpdateProjectProtectionBypassResponse _copyWith({
-    Object? protectionBypass = sdkOmittedValue
-  }) => UpdateProjectProtectionBypassResponse(
-    protectionBypass: identical(
-      protectionBypass,
-      sdkOmittedValue,
-    )
-      ? this.protectionBypass
-      : protectionBypass as Map<String, UpdateProjectProtectionBypassResponseProtectionBypassValue>?,
-  );
+  UpdateProjectProtectionBypassResponse _copyWith(
+          {Object? protectionBypass = sdkOmittedValue}) =>
+      UpdateProjectProtectionBypassResponse(
+        protectionBypass: identical(
+          protectionBypass,
+          sdkOmittedValue,
+        )
+            ? this.protectionBypass
+            : protectionBypass as Map<String,
+                UpdateProjectProtectionBypassResponseProtectionBypassValue>?,
+      );
 
-  factory UpdateProjectProtectionBypassResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectProtectionBypassResponse(
-    protectionBypass: json['protectionBypass'] == null
-      ? null
-      : Map<String, dynamic>.from(json['protectionBypass'] as Map).map(
-      (key, value) => MapEntry(key, UpdateProjectProtectionBypassResponseProtectionBypassValue.fromJson(value))
-    ),
-  ), json);
+  factory UpdateProjectProtectionBypassResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectProtectionBypassResponse(
+            protectionBypass: json['protectionBypass'] == null
+                ? null
+                : Map<String, dynamic>.from(json['protectionBypass'] as Map)
+                    .map((key, value) => MapEntry(
+                        key,
+                        UpdateProjectProtectionBypassResponseProtectionBypassValue
+                            .fromJson(value))),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (protectionBypass case final value?) 'protectionBypass': value.map(
-      (key, value) => MapEntry(key, value.toJson())
-    ),
-  };
+        if (protectionBypass case final value?)
+          'protectionBypass':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 class UpdateProjectsRollbackDescriptionRequestBody implements SdkJsonModel {
@@ -369,21 +477,27 @@ class UpdateProjectsRollbackDescriptionRequestBody implements SdkJsonModel {
 
   const UpdateProjectsRollbackDescriptionRequestBody({this.description});
 
-  UpdateProjectsRollbackDescriptionRequestBody Function({String? description}) get copyWith => _copyWith;
+  UpdateProjectsRollbackDescriptionRequestBody Function({String? description})
+      get copyWith => _copyWith;
 
   UpdateProjectsRollbackDescriptionRequestBody _copyWith(
-    {Object? description = sdkOmittedValue}
-  ) => UpdateProjectsRollbackDescriptionRequestBody(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-  );
+          {Object? description = sdkOmittedValue}) =>
+      UpdateProjectsRollbackDescriptionRequestBody(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+      );
 
-  factory UpdateProjectsRollbackDescriptionRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectsRollbackDescriptionRequestBody(
-    description: json['description'] as String?,
-  ), json);
+  factory UpdateProjectsRollbackDescriptionRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectsRollbackDescriptionRequestBody(
+            description: json['description'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-  };
+        if (description case final value?) 'description': value,
+      };
 }
